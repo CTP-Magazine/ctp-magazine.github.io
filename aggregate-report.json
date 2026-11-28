@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-28T05:24:02.620992+00:00",
+  "generated": "2026-11-28T19:15:43.339337+00:00",
   "date_checked": "2026-11-28",
   "feeds_total": 114,
-  "feeds_succeeded": 111,
+  "feeds_succeeded": 110,
   "feeds_failed": [
     {
       "num": 17,
@@ -17,32 +17,227 @@
       "error": "ValueError: returned an HTML page, not a feed"
     },
     {
-      "num": 91,
-      "feed": "Bing News — near-death experience",
-      "url": "https://www.bing.com/news/search?q=near-death%20experience&format=rss",
+      "num": 58,
+      "feed": "Space Policy Online",
+      "url": "https://www.spacepolicyonline.com/feed/",
+      "error": "ValueError: returned an HTML page, not a feed"
+    },
+    {
+      "num": 60,
+      "feed": "UFO Joe",
+      "url": "https://www.ufojoe.net/feed/",
       "error": "ValueError: returned an HTML page, not a feed"
     }
   ],
-  "items_fetched": 1855,
-  "duplicates_removed": 56,
-  "near_duplicates_removed": 40,
+  "items_fetched": 1849,
+  "duplicates_removed": 57,
+  "near_duplicates_removed": 32,
   "near_duplicate_groups": [
+    {
+      "kept_title": "Pyramids FC vs MAS de Fès | Highlights | CAF Champions League - beIN SPORTS",
+      "kept_feed": "Google News — pyramids",
+      "kept_link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUHBnYTlrQmNucmFlTGx5aGk4ekVRekozbnVYdl9iaXRPbGg4OTY2Y2F5SlU3M1h1V1paS1I5bFhiQjdQLVNYY00zR3M2OGJDczI0VnRqcGJheHVHWkxxSXg0MlQ0RktfUHR6clpZZ3ZEcU54MzdEdFlOZGRTbFR4WnMxRTNDM2tNbDlfYzZucW5MS3lidmYweE1rcEE4OHk3bHJYVDRKMXF2RWd1eU5IQnBJWFA0VlRlUVBJOWRpZGp4b0FTNjJfQm1DWFNGbFc0c2JMSWgxN2MwMGs3YTZldkRONA?oc=5",
+      "dropped_title": "Espérance hit three as Zamalek and Pyramids secure winning starts in TotalEnergies CAF Champions League - CAFOnline.com",
+      "dropped_feed": "Google News — pyramids",
+      "dropped_link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObW5jbXRnc21KZHpaY1lsY2dKcmxRamRDWTk5V1BoV1VYdThobWd6eWROalNyVC1pc3BpOV8xLUFNTUdwRFl6NEdoSGdWREJwd1A3Q2c3RnJkTm4zcV80dE9pcWxDNTNYM2JDVmJOX2docWlEZWF1Q0k1MEhyTTdDUHJ5SVdmaGRHSFNFLWpSR085VGRrdV9oM2sxUG5qMEJDUkZydUd6UE1TdDNqVkZsY2oxT3ZOWEJRWl9KaE54eGZPWnI0Ui1rLTVLalVNTzVtRDJld1AyMUJ2X1ZmczAzeFgzdlY5M3RFNnNCaQ?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Timeline: The afterlife of the Van Buren Bridge - Corvallis Gazette-Times",
+      "kept_feed": "Google News — afterlife",
+      "kept_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSVdXb05KYU8tVFYzNkpXLWJ0T1ZGdHIwWjIxdHIxdjhBTjlWTUphSGstdUFiMGRmN0NiX25qQ3VmUFVMN0NCOGx4b0d3b1Q2VVQzWGRqRmo4cFNzenMxU2NWaWpfTVVOaVhfUnp6ZV93b0c4Y2N6V2tlVlFzUlFGZWRtNWxreWVvdksxOTlR?oc=5",
+      "dropped_title": "Timeline: The afterlife of the Van Buren Bridge - Albany Democrat-Herald",
+      "dropped_feed": "Google News — afterlife",
+      "dropped_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0t4U1RlMUc1NXdYWHBJSEhGM2hkejNBUFEwWGJXYkp3Rl9feElUOGwtQ1ZFeWhJQWE1aFpzeE95dEN5WEtYNE0wYVMwVzFuY01UUE53VWFRMVE4ZW1ZcmY1dEduNUxnM3RMV0xISERYaWRidVBsMm9MUHJncHVQM2tnYnRXNXFITFBoLWJxcE8?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "How moon dust and recycled cardboard could help NASA build its lunar base",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/astronomy/moon/how-moon-dust-and-recycled-cardboard-could-help-nasa-build-its-lunar-base",
+      "dropped_title": "How moon dust and recycled cardboard could help NASA build its lunar base - Space",
+      "dropped_feed": "Google News — space",
+      "dropped_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRW94anIwc0VzSEFrSXV6dHhNdUVpanVPbHlIeEVub1BSczJBdGE0UW5pMUFCUkZueVJMMzFKZGQwMzZZbGJCZ0RkQV9jUnV4ZUE5bEplcjFpaTlObHhXMEowS2V5WWdpd1p2T2lyY1JKRmZoemdqRk13YjVBVUM4UzV3UUVETWhmSkFKSDZWTW1vRDBKNFBIdV9MOXlhRjJUbnM2TVIxZEFaSXlmVjZB?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "On this day in space! Nov. 28, 1967: Astronomers Jocelyn Bell and Antony Hewish disover the 1st pulsar with Little Green Men 1 signal",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/space-exploration/on-this-day-in-space-november-28-2026",
+      "dropped_title": "On this day in space! Nov. 28, 1967: Astronomers Jocelyn Bell and Antony Hewish disover the 1st pulsar with Little Green Men 1 signal - Space",
+      "dropped_feed": "Google News — space",
+      "dropped_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR2M4VU9yN3AzQmF0RHZiSHZ1RnJNUkVYd25WU29xb3d5MjVDS1NxNUVvWTE5aDZtRkRlVldRWUwyMFpKYVpwaVU2MnI5V29xOHFEdDJuSU9nQTl3NVZqNkVUS2tid2ozeDI0ZXh2YkZzV1U4ZTl3d3pEeXROLXVqcW91SQ?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Food Insecurity and Extreme Weather Linked to Climate Science Suspicion - Bioengineer.org",
+      "kept_feed": "Google News — extreme weather",
+      "kept_link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUURaeEJZMXkzdFhkRTN1bmNJOVZ2cFlObTA0X2JmMjFvQlRJNk1nckY0ZXIyME9zSE9pS3B5Zno1akJqTy1iR0JJbzRwTlYwdDNUOTR2LUtHNjhpSDRIRmlOaFhBaHREbXlxN0FRYV9YcHNGNDdLalJXV3JvenFxZlc5WURHS3lRRXc4QjFHMkhTOS1EaXltVU92OUE?oc=5",
+      "dropped_title": "Companies are getting less accurate data on extreme weather just when they need it the most | The Conversation - PennLive.com",
+      "dropped_feed": "Google News — extreme weather",
+      "dropped_link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTGlNTXNJbjlqSzZ3cDItelFPeVNlckpmSjhBZzBKMVc3LUx6OE1sRUdZWk44ZnZ5ZEZkX0lfdTVkVmx6V25QbEl1Qzl4ZzV6aXJqQ2RZY0lOM3hYbEQ1T0Rpbk9oR3FHMzI0VVpRb1BVWW5za1V1dlNaMEtGSEdTY1N0b1RmdUFERUR0YXpzcUI2VHowVFJNejFhYm40QkZtSmZwclJuOWRpQkV5VW1GZFdiNzM3dGxsTDJnVkZrNDlzWVlCQTYtQXNFR2RuRUt3bmtXM200UWJlZ1dlMWl5VHhiVTRMMzEyTFE?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Space in Macy’s 100 Thanksgiving Day parades",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/entertainment/100-macys-thanksgiving-day-parades-a-look-at-the-big-events-space-ties-from-the-giant-spaceman-to-astronaut-snoopy",
+      "dropped_title": "100 Macy’s Thanksgiving Day parades: A look at the big event's space ties - Space",
+      "dropped_feed": "Google News — space",
+      "dropped_link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONUhkZWg5cGxPUFJfQkwwcGZsa1RYOEstNWE1azNFaW9PWnE4VVVwT0paRWpkLXZMa2plRDAxYWJBMjhhUUo0azdWMU5qZ0otREl1cjhBU1B5R3NtblJrdjd2Q05SakNBMUtNeVJoUXlOc250RlpOV19xanl1Szk3M1hxRW8zME1UQ01KYTNwRXA1LUtfV2FyQjZzTEx1Y0ZKdlVvRnE0V003WENIWnp5VWJBUkpCQ0hMUlJuTUlGUk85Z2FtZHRwN0o2YUVTQWI5TGFYZTh5WFNsQWFodkFtYVFSOGw?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Your Weekly Horoscope, November 29-December 5, 2026: No Longer Holding Yourself Back - Yoga Journal",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ0k5VlZJT2hQRGlpR29Kbkluc29xVTctYWFPTF9yYVpCQTNuRWVfemdxZlVSTUFRVDdIV2VESkFTWV9ENDdMVGdROVN2ZFJJSnJ1UURObDBrekVBalRHaDAzdE85enUwd1VfOTdXelFlNHo1NkF0Z1JfTWRWU2toUFQ4dm0wcUhTRmlvNjRaakFHSUwwZjBKUg?oc=5",
+      "dropped_title": "Virgo, Weekly Horoscope, November 29 to December 05, 2026: Career opportunities improve as you overcome f - The Times of India",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOTHJBcjFPWndXdjR5RDI0NjY0Yk91SHlOSEVMS05nY3pVVXE0OXU0bG9FNm5RTTRJc29uTHFtM2haVnhGT1JPd2RiZ2lWUS1meVZWVUJEOTNHakpiTl9EQUFyWnZoaW5WSEZQWHJ4anVsRUtlUFY3RkRnUlpHQkE5Y3lUX3NROTNnaE0tXzU5bnBXN1BtZXdrenZZYmZuUjJBRThJNmVmUGUwZERTNENJZENORE5ZZlVkSktGYUtqWHdUTWlqb1JhOHR2ODBhcW1RRlZSSHB2Zms0aHFmOXZoNUVOWVFfUkpQNDdQbkY2dVdZSHpuWnNLUFRQaVA0dGUyY29KdDRSVTQzYklNMkhDMGc1NkRENEZvZlUzZHY0LWZ1UTFWd0JXaUhVYlFqNXlwdHNaS0wyZXJGbk3SAcACQVVfeXFMT3I1UTUwamRkdFN2ZlgzTmE2RE5rMjRzR3h6OUhFZkNNX3BEOU1jUU5aQm96X1RhT2dLMDdUUDc3M051LWZJYVpGcjFGX3dvdHVycExUazB3VktvQnVMTzFYNk45WjNrSzFRN21YTFVmcmVseGRzQVVhMG5FY0hkR2dLM1NzRVl2X1o5WTBMd1RCU2M0LTVvTk8yd3hxWXV3cjF6Uk9mbU5mNUJ2clJacUJBbjNUTWlvNXNocjV6N3ZTaWhSLWV4X2thUE80LWFQcEdzWnQ5aG14THpxdHNfRkZFQmllMktqOGgyZGRrc2QteGZvUU4tcFZIVmpEVjBXWWFtYldSTFNSZmFEOWpNdUloU0VWUGJhdFprUmdhN2VFY09PbkpDcTkwcFlOdEdvdXlSR19oMHpncjBXNENiRU0?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Swift Saw the Secrets of Space Before Falling to Earth",
+      "kept_feed": "Wired — Science",
+      "kept_link": "https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/",
+      "dropped_title": "Swift Saw the Secrets of Space Before Falling to Earth - WIRED",
+      "dropped_feed": "Google News — space",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY3VHVTMzbjd3Q21VMDdfcWZFbHNrSkJCRWhzcFhBX1FLY1pQLUR2QmdjZUh2OThLZFhzdFFiSjVuZUlMRHZBRS1ROGdfa2F5by1lWlMzdVVDYlFKMFFNVFVydENzcjZFM2xXaFBkUnF2TFk3QkxhVGpSdXBlaHFhQlFENlhBd0c3OURn?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "12 grains of dust found high in Earth's atmosphere reveal secrets of water at the edge of the solar system",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/astronomy/solar-system/12-grains-of-dust-found-high-in-earths-atmosphere-reveal-secrets-of-water-at-the-edge-of-the-solar-system",
+      "dropped_title": "12 grains of dust found high in Earth's atmosphere reveal secrets of water at the edge of the solar system - Space",
+      "dropped_feed": "Google News — space",
+      "dropped_link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQak5DZ1F5emsyajRMVS1UU1g5NVNrdkdRRFdpT2ZqY0stZ1VRbDlfeV81VnpkWXVOMjV5MUppVVQxUUZxZEdqUC03ai0zVGxMbzd3QUo5akVoUGJyUXo3bUFSMndYU2xjdk1oTWJlOU9vV3lhTkNIdHh4YXp5Q2RmeGhMTGVNV1VrMDBFbVZNZ3QzLTRQcGk2VklSN0psX291ekh2eDd6bWF5bFhyVHdUMkszcERaWUd4dmpyR1lJNDhwdGdod2ZYcjJrSnByWDU1YWFvSmJZaGNnYVpPdnpNYUJQbVA?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Aries Horoscope Tomorrow, November 29, 2026: Moon Trine Saturn Brings Steady Love - The Times of India",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONnhtbUwzSzUwTmtkWUs4dGdBLXF1Y3ZSajQzWWhPYUwxVDRrYVQwWE82STF6NGlOclpmQW90WnZ2b3lsYzMxSkN3bDNuWG5mVUJHSUQ1MDNtMnhwdkVqZmNqdGJwenQ2ZS1NbjhVWTQ0aEdHMF9IMDVqNEMyZmF3b3VkUm1ybW5BeGlSRG9CZlFJNnd2YmRrVWNiMUEzMFg0MldobWhyQUpnVzJKd0hlS2c0LTlvLTZraVk5aXpoaFZlVVpKeUc5amRvczhSY2RIMHNGZzg4Z2VURnBXcGVDX3pWUFJaYmN2TlpSSkJQVm5hQdIB9wFBVV95cUxQMGJKVFUxTFZ0b3dQbzZ4bjI0WjFGMC1IQ2kzUDhsN05vakhnMW5xZUhnT3Eta3d4ZFB3WkJiNWlwVXZGS3ZxTk9QTll3a1dTY1pqb05lUjZtc1NTVHhFVFNQRVFCeE4tRzB5M2NzdHd5eVluTWw1MmdYbGNsMnRhX2trZ2JQLWRPMzc1WHY5QXI4c1kwZ0VHRDI1b2tXU1g5OW5LaTJJOFdmWDI1NzFfZHBwU1E3ZTk1SWVLOVNzUk5BMk9XcHIxRERvTGJWS2RMSGozVVVidE5pN3dQaENZeXAxdHdZQXZXNDNCdEJISGVNbE1vY0hR?oc=5",
+      "dropped_title": "Your December 2026 Horoscope: This Month Brings the Calm After the Storm - Condé Nast Traveler",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcTJOVG5wbVh5VDlOU09GLVZfUm5Db3pkS0NBMXFrSGNzbklNVmNha1RyVVlfOVBlZDJKdk4xNzNraHhrUjNqcnRJTTZTTFFmN2dEakxXZXh5ejdQektmTkdrd3JPTy1tYW9pZjVwUGZ4QkxwZ1ZlbG5hUzRwY1Etb1FzZkZpQVJEZUZEZ0JGanNvVXZBWmdKRHBSb3J0VDY5dG1yeFY2MA?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Tired of spending all your money on Black Friday deals? Our free giveaway gives you the chance to win a Dwarf Mini smart telescope",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/stargazing/skywatching-kit/skip-black-friday-shopping-win-a-dwarf-mini-telescope",
+      "dropped_title": "Tired of spending all your money on Black Friday deals? Our free giveaway gives you the chance to win a Dwarf Mini smart telescope",
+      "dropped_feed": "Bing News — space",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b285b99f7406192bbd26e26ce3380&url=https%3a%2f%2fwww.space.com%2fstargazing%2fskywatching-kit%2fskip-black-friday-shopping-win-a-dwarf-mini-telescope&c=7667242725064747988&mkt=en-us",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Aries Horoscope Tomorrow, November 29, 2026: Moon Trine Saturn Brings Steady Love - The Times of India",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONnhtbUwzSzUwTmtkWUs4dGdBLXF1Y3ZSajQzWWhPYUwxVDRrYVQwWE82STF6NGlOclpmQW90WnZ2b3lsYzMxSkN3bDNuWG5mVUJHSUQ1MDNtMnhwdkVqZmNqdGJwenQ2ZS1NbjhVWTQ0aEdHMF9IMDVqNEMyZmF3b3VkUm1ybW5BeGlSRG9CZlFJNnd2YmRrVWNiMUEzMFg0MldobWhyQUpnVzJKd0hlS2c0LTlvLTZraVk5aXpoaFZlVVpKeUc5amRvczhSY2RIMHNGZzg4Z2VURnBXcGVDX3pWUFJaYmN2TlpSSkJQVm5hQdIB9wFBVV95cUxQMGJKVFUxTFZ0b3dQbzZ4bjI0WjFGMC1IQ2kzUDhsN05vakhnMW5xZUhnT3Eta3d4ZFB3WkJiNWlwVXZGS3ZxTk9QTll3a1dTY1pqb05lUjZtc1NTVHhFVFNQRVFCeE4tRzB5M2NzdHd5eVluTWw1MmdYbGNsMnRhX2trZ2JQLWRPMzc1WHY5QXI4c1kwZ0VHRDI1b2tXU1g5OW5LaTJJOFdmWDI1NzFfZHBwU1E3ZTk1SWVLOVNzUk5BMk9XcHIxRERvTGJWS2RMSGozVVVidE5pN3dQaENZeXAxdHdZQXZXNDNCdEJISGVNbE1vY0hR?oc=5",
+      "dropped_title": "Daily Astrology News Alert, 28 November 2026: Moon Returns to Cancer in Punarvasu, Second Chances for Fam - The Times of India",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMimANBVV95cUxNUGlKLTMtaVNaazR4M29sOUhlaGFmbldkQXlkWkRlaWNZYmFhY2x2M2FvQ0N4U29xalJpUl9scUVsWXZDUDl2ZEMwYjgyQUwxbUlIang5UFp6WmpMd2o2ajk4UVhETXI1dk9RZVQ2cy1NdFRiTnl1M0JfM1VyTHQ1Z2RmVmtmU2pjNHBPamszcDlxaWpnVWhXWWRWRnY0ejV5SEdfaGxVdEhhRDcySG1rcy10LXlsRmtfZW5ha1BiblZHQzlmN3hKVlk3bEViTXlKTHI3VGQzb2s1NmFxeTJnNWhGdWY0Ykl4dy15V0pOaEpXdEVVaHhXdVlxRk4wVDNYSm9Tc19tekVsNm94LW82TEFMNkJCbEdLWGJfMml1WGlqc1V2ZVRpUFE5RXEycGpZWXBFT3diY0Z6U3RpLTg0N3ppTWE0TGt2bU4tZ1MwdWt1bE9EdUtBZFdNOUdIZDlWYVdBRk9CQlNZUVBpZzlrVGFuNmMzWWZkQkZHZi01WDZpd21sUm5vcEhvVUF4ZHFXSm53cmY5UWPSAc4CQVVfeXFMTzBmRVdNZXNuUDQydWc1SVBvYks4bjNockpWeUJaMXV5QlpLYmRVUXFyZEszZU1pbDFKVG5xQUNFdXhETGUyZEhmbWFQZlZfNUtycFVuZDRWUU9OZ2tNZ0s3YWgtcEZobWtZTlhmSHYwbllQUjlIMkltanZWc3dZVGx5Ul9XeXlqaEFIeWNGSUdFX1BfbWxOeEpsYXh6Yko3LVRuSW1iR25ZcDVkV1BIX2dTOHBkMXpXazdaSGZ2Mlk2SWJtY283Z0xuX29tZkpaZDlUcDZaTDkzZE5HVlNJYTRFa3NfV2RyQUFDM180QjN0TlYyRmZoVy1rNl8xS2RweC1Za2lfNWdnNm5iUUlsb3V0RXh1RVFRNHpaMUVISGM0cnI2eTYxeVkyNXlBRUdKNmZSUjZRMzFUTVhPQjgzbU1GY05MU0VjUXJldVh1QQ?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Ex-Bills Pro Bowler Calls Out Ownership's Decision to Keep New Highmark Stadium Roofless After Josh Allen's Struggles in Extreme Weather - Yahoo Sports",
+      "kept_feed": "Google News — extreme weather",
+      "kept_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbTI1N0pTeXFlaGlyRGlOTGhOR3I0LWstVEo5ZXNKeWFNMjB1RXBvSEh4N2JBT0hZMXRuS0cxZDV1ZnBYaVV5WW4xYjg2RDlUemI4S1c5YTRIY3dITTEwelFHdFlySXpUOEdtQ2xKdmdOcXQxbk44RXhiWTRTS3llRkl1Ulo?oc=5",
+      "dropped_title": "California Extreme Weather - Bakersfield.com",
+      "dropped_feed": "Google News — extreme weather",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM2F6VkNJUjlabHZhMHd6LUp2WERkalI3UnBwLXBUX2ZpTXVmSU81S1h3QkFZa0NOZmJPSENDT0xjVnR6RkFKMG8tOGtMVHF4M3M5aDZqN0FqRHIxbEhXU2Y2LTBxWVBMZEYwMEVqVnBidDh6N3VhLTBSYWh2aDRGZy1udTBjd09EV3A3N1NENzlKX1N4U2oyYmo0NXRmZzl1Y2Joa1FjVENOeHNPNzlMVEZGRHE0Zm5KcVE?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "How Weak Clues Add Up to Evidence of Consciousness - Psychology Today",
+      "kept_feed": "Google News — consciousness",
+      "kept_link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbnNKR00xWDU3N0diSzZ0QklTUGZkVFRtS2lnZkR1ajJqOHNDSlV5VTBrWG5TTkJ5MnNRVVVOY25la0ctQ1dSdGdWdHZOYnZ4TzdxbWpkNXhsRy0xREZCUUhCcG1rVmN4ZmhtRHZkMFJYcDhnS3ZmOXFnZm8yRUdtM1V4Z3AxZmVRcFFoVTRWYVpYc3J6TGVSV0c0ankzMmQySG1tZW5PZTlkQVhqUWxnYmFJeF9PRkxwM3FFMw?oc=5",
+      "dropped_title": "How Weak Clues Add Up to Evidence of Consciousness",
+      "dropped_feed": "Bing News — consciousness",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b285bcfc84bf7ba67468632987343&url=https%3a%2f%2fwww.psychologytoday.com%2fus%2fblog%2fscience-and-philosophy%2f202611%2fhow-weak-clues-add-up-to-evidence-of-consciousness&c=14961214655583462753&mkt=en-us",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Congress demands Pentagon stop stonewalling on release of UFO files — including mysterious flying triangles - New York Post",
+      "kept_feed": "Google News — UAP",
+      "kept_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUWZhY1d1T2p3NDFZNWx3eU5lOGhoaEtQUnF0N2ZCTU4zdzVCNHo3RGd5ZkJCR1oyQkxkUlpxeUlzbVdsR1RmM0U3MDVOb3czcnpLLVd2aG9RRjl1TkhjYzFSN2k1eTNhNTFFbDFWQ2NsUWxtLTQtaF9mRU5TMnE2bzlDMFNrZWp1MGtuejJJV2doNFVNZ0hkOENOa3ZhQUdYTEVJRzZUb2c0dFdWQWtySUkyVXA2OFZ4UU5kNFpkbTJWeGl4dVowbU1RQXozMXMyOEc4c1pNbHNicnlB?oc=5",
+      "dropped_title": "Congress demands Pentagon stop stonewalling on release of UFO files — including mysterious flying triangles",
+      "dropped_feed": "Bing News — UFO",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b285bd90e47ae840cd8394f057915&url=https%3a%2f%2fnypost.com%2f2026%2f11%2f28%2fus-news%2fcongress-demands-pentagon-stop-stonewalling-on-release-of-ufo-files-including-mysterious-flying-triangles%2f&c=3288279174425925619&mkt=en-us",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "How moon dust and recycled cardboard could help NASA build its lunar base",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/astronomy/moon/how-moon-dust-and-recycled-cardboard-could-help-nasa-build-its-lunar-base",
+      "dropped_title": "How moon dust and recycled cardboard could help NASA build its lunar base",
+      "dropped_feed": "Bing News — space",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b285b99f7406192bbd26e26ce3380&url=https%3a%2f%2fwww.space.com%2fastronomy%2fmoon%2fhow-moon-dust-and-recycled-cardboard-could-help-nasa-build-its-lunar-base&c=1492177079222790844&mkt=en-us",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "On this day in space! Nov. 28, 1967: Astronomers Jocelyn Bell and Antony Hewish disover the 1st pulsar with Little Green Men 1 signal",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/space-exploration/on-this-day-in-space-november-28-2026",
+      "dropped_title": "On this day in space! Nov. 28, 1967: Astronomers Jocelyn Bell and Antony Hewish disover the 1st pulsar with Little Green Men 1 signal",
+      "dropped_feed": "Bing News — space",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b285b99f7406192bbd26e26ce3380&url=https%3a%2f%2fwww.space.com%2fspace-exploration%2fon-this-day-in-space-november-28-2026&c=2320900364618446217&mkt=en-us",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Space in Macy’s 100 Thanksgiving Day parades",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/entertainment/100-macys-thanksgiving-day-parades-a-look-at-the-big-events-space-ties-from-the-giant-spaceman-to-astronaut-snoopy",
+      "dropped_title": "100 Macy’s Thanksgiving Day parades: A look at the big event's space ties, from the 'Giant Spaceman' to Astronaut Snoopy",
+      "dropped_feed": "Bing News — space",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b285b99f7406192bbd26e26ce3380&url=https%3a%2f%2fwww.space.com%2fentertainment%2f100-macys-thanksgiving-day-parades-a-look-at-the-big-events-space-ties-from-the-giant-spaceman-to-astronaut-snoopy&c=3136958431124847571&mkt=en-us",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "'Flying saucers,' a 1,650 mph radar track and Skinwalker Ranch troops: 10 wild finds in unsealed UFO files - Fox News",
+      "kept_feed": "Google News — UAP",
+      "kept_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOXzhZZ0tDaUtTNXh2WXNlYXNsck5ZUGFUOTB0T3Z2MEwwUENoN3FOTnZiOGlxSE5xR2hZOVUtVGdvbUZnVmYzZVZ3by02T2toZ1o3Q0hSSUROdUlGc25Id0dqOF83d1RWSGF5RE52Ui04NVAzN1lRbnhST3hSdlBBX3NHVG4teER1SVpuelBjdzhXVHhva05NajdQY0cyT2llV0p6LVBRREhRRnpVUzVJelhRdTcybVVMMHBB0gHAAUFVX3lxTE5VZFpNY2FURnV0dk9qQzZ2Wmt6ZVc1SlhKazI3YVA5eVBsZWkxczFoaW5YaXRzbHBoX0R6WEpDaTN2bHg4dzRBdUQ1MjN0TTZHQTZMWUF5SHhpalBxSzdyUlNGZWdRUnVSTTNQVkFkajFvS1RXV1dZREdnV1REYXBReHZsNXZULTNJOTlvMjQ0NE9mU3dmTXRJTkFxNjZLWWVVU0xOd1J3X1hReExKX0tRNmcyWXFZa2luUU9aU2Z6SA?oc=5",
+      "dropped_title": "'Flying saucers,' a 1,650 mph radar track and Skinwalker Ranch troops: 10 wild finds in unsealed UFO files",
+      "dropped_feed": "Bing News — UFO",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b285bd90e47ae840cd8394f057915&url=https%3a%2f%2fwww.msn.com%2fen-us%2flifestyle%2fother%2fflying-saucers-a-1-650-mph-radar-track-and-skinwalker-ranch-troops-10-wild-finds-in-unsealed-ufo-files%2far-AA2ipvoy&c=9995321248854875078&mkt=en-us",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Astronomers Detect Evidence of Vast Tunnels Beneath The Surface of The Moon - ScienceAlert",
+      "kept_feed": "Google News — astronomy",
+      "kept_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVXRjSDRXTGlqZmo0U1FvRGtkeUNXcUdNdUZ2MlVSVk9KcGFNNTNlSTZNa2lDeWlTRlBuUHpfNU94M1kxcmEwSXlwU2ZXRlROLWpIeDAyMjZENUdoUEFMeDhlRnZnZl9XT0ZpeWVtOHlsekE5UXBvcDhlY3Z0dnR4VUpJbEpRZk12NXJlQldMbzFTV2xpdmpEOE1pTUpBTE9LUktPR0E4bw?oc=5",
+      "dropped_title": "Astronomers Detect Evidence of Vast Tunnels Beneath The Surface of The Moon",
+      "dropped_feed": "ScienceAlert",
+      "dropped_link": "https://www.sciencealert.com/astronomers-detect-evidence-of-vast-tunnels-beneath-the-surface-of-the-moon",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "12 grains of dust found high in Earth's atmosphere reveal secrets of water at the edge of the solar system",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/astronomy/solar-system/12-grains-of-dust-found-high-in-earths-atmosphere-reveal-secrets-of-water-at-the-edge-of-the-solar-system",
+      "dropped_title": "12 grains of dust found high in Earth's atmosphere reveal secrets of water at the edge of the solar system",
+      "dropped_feed": "Bing News — space",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b285b99f7406192bbd26e26ce3380&url=https%3a%2f%2fwww.space.com%2fastronomy%2fsolar-system%2f12-grains-of-dust-found-high-in-earths-atmosphere-reveal-secrets-of-water-at-the-edge-of-the-solar-system&c=2921504681493823559&mkt=en-us",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Should space data centers run on solar panels, nuclear reactors or both?",
+      "kept_feed": "Phys.org — Space News",
+      "kept_link": "https://phys.org/news/2026-11-space-centers-solar-panels-nuclear.html",
+      "dropped_title": "Should space data centers run on solar panels, nuclear reactors or both? - Phys.org",
+      "dropped_feed": "Google News — space",
+      "dropped_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3eGVZRnpyTmV0S2FvN3haUHFFNTYxT0ZweDZOMnN0TDQ5YXZRUUd5X3d3RGFQLVdqOUV2c0V1M2k0cHFpcXU5ZnRqQkRTTFg2Q2N1aGYwYXVjZ2xSd2hFY0hGMlF2enJPVENfNFp1VWZIWWp0V0w4cA?oc=5",
+      "signal": "title-similarity"
+    },
     {
       "kept_title": "Daily Horoscope for November 28, 2026 - Hartford Courant",
       "kept_feed": "Google News — astrology",
       "kept_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fMzBsNEJ0S0d1cnRIdkNYNmJKVzBHNUlTWG1lMHlvNXB4d0lRWl9YcmMzeHZ0SUV0ek8tVEdnQVpEMWw4YUV0bThucE9lNThZN1NyZ2lXT0JGMEhSdnNONFhBakJ1M2xpVmpkdEhraDlEZlRtQmJiQ2wyaC0?oc=5",
-      "dropped_title": "Pisces Horoscope Today, November 28, 2026: Choose an enjoyable activity that fits your energy and budget - The Times of India",
+      "dropped_title": "Daily Horoscope for November 28, 2026 - Chicago Tribune",
       "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOenJRT2doZlRFNzRwdlJWU2w3NVp5NFJLOUhqbWk5QVBXRVEzMGJFR192Y1NoeUhvY2dKMTZXbm5sbXVaODdQUHJmcG9HN1pyTmwwVmFNQkRsbDJGalNueE01WlVpa3V0QVhGd1B4RTF6eDktVlFfMEtWOXF1UGppVU92LTFNNEZlNHNLVW5Hd3NIejMyYzVtNHI2ZXR3MUNUM3JFUkV1MzUwcVJhRldDQllQakxpMVk3OWdjZGdzQlhuWEVyZU0zMEIzSXlYTHRyUFo4dEp4T0lxeDhvU0hjWU81Uk9LWWNvdFJJOEpWUTd6ay1LaDZPSlhPdGZjZm16eXZJbFlxZEQ1cWRvNzdMWNIBlgJBVV95cUxPbzRleExldlJRVkctV3I3VkpCM080UmM5TjNsTUpRc3BGTG5xSW4tWkVTTHY5QnBnZllNV2xCOUdlZzdKbzl3cUFucFh1TTFMaG91SnJoV1dHSHFscVVUVWZfenQ2c3JybDVsRmpZdEp5U3hKZVBxanlsenF4OHFjVExTN2Uxd1hKT1pIWlB5TExGUi1nMC1MbE1vWnFzbUpDQThYeVh0WUxOekFKTG1aUFFQU2hVN0ZGWVpuUGdnZ1lweldxcktDNDdIa09vZTNWbWRqNE4xUTVqRmNLMzNsb2FYcElHb2p5UVRWLUxVUlRxOWYzdE9pTFVQR3lKSTMwWkpxU1FnampaeHZRU0ZjN1ZmRDZydw?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "All the Gaps We See in Protoplanetary Disks Aren't From Planets",
-      "kept_feed": "Universe Today",
-      "kept_link": "https://www.universetoday.com/articles/all-the-gaps-we-see-in-protoplanetary-disks-arent-from-planets",
-      "dropped_title": "All the Gaps We See in Protoplanetary Disks Aren't From Planets - Universe Today",
-      "dropped_feed": "Google News — astronomy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDE2a0tBVmdPeUI1Ri1ORU03QWVDTHZxSFlDRzRPb3BrbWlmNkl6NW04cy1Rdi1sTDdPdVRYR19DRDBCeS15d2gtcDJINzNvODRZWjNvcEN0SGRiSVNXMkJvbGViQUZKX3hwUndiUFlFRXBaSWYweFY3LTVfZDJodEtTOTlQbjR1Wm90NktmQVZKMlEwTVhNYUhKR0pRSG9HcXFr?oc=5",
+      "dropped_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN3Q5dExDRDZiMDkxcTJNaVktaWFNTHd5WVJvM2JRWmJYNTRRNWJzQVNvWXU5ZUtSRU8xQ3Zfa3VwdjBJV3dZOGYxREhUVUs5VHRKYlAyTFFmWjRPUkNaSXpkU2JzTXFUS3lTVTE4TENCeXRFLXNraGZ3OXJsYWxmUlJkOVZBQQ?oc=5",
       "signal": "title-similarity"
     },
     {
@@ -55,66 +250,12 @@
       "signal": "aggregator-event"
     },
     {
-      "kept_title": "Discover the 4 Birth Months Linked to Creative Souls in Astrology - Yahoo",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSV8ydVhRS0NseldSa0tJRjFZWWM3LVFSUFJiNER6LTVUYWR6dl9RLXBVVFR1eWZsWGs1WG9UVGhDRkEwb1JBc3M4eXBVcGhVVWZzZkRpLVRENmp1elI0SmNqQ0FLeUhXcUJMakIzeEZ6bkd0YlcxSzN6TlE1UUdoQ1RFZnBVTGFtWVNoQ0hwVQ?oc=5",
-      "dropped_title": "Discover the 4 Birth Months Linked to Creative Souls in Astrology - AOL.com",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FdnpLUXdWWm5OU1E1RWd5clp3MnVvOGpXQTMwQW9xZE03Q2V2aHNkOTZfVlJtRU1EVnhvVGpMUlRCeENYM0NZSmdOeGNyMzR2ZG1PSlVQaUdCLUdCU2lQVmhNb0lqX0s0ZkV4SXctZ2JyRWstUUMwODRJOG1mMmM?oc=5",
-      "signal": "title-similarity"
-    },
-    {
       "kept_title": "More REM sleep is linked to lower risk of dozens of diseases, wearable data from 95,000 adults suggest - PsyPost",
       "kept_feed": "Google News — REM sleep",
       "kept_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUXpnNFRlRHF2dWFXd2JPSnIxNnYxVlF6THF1MXYzVFZoRXEwdHdiSTkwakJFR1J3alBWVXhKeTRrTWN6NmtLeV9iZmZIa3dpNk9PeGl4dnZyYXBmWmFXejV5WjIxdTlVMmVubVpjN1BEMWlCTUtkcDhnS3d1N1FucnVXRGlTbk51ZURIRlpBTHpHWVphTk5LTHJ3U2xtV1E5NTl5RUgtcU1ubm91bTQzYTlsYjgzMU83NV9ObmJlUkxnMVk?oc=5",
       "dropped_title": "More REM sleep is linked to lower risk of dozens of diseases, wearable data from 95,000 adults suggest",
       "dropped_feed": "PsyPost",
       "dropped_link": "https://www.psypost.org/more-rem-sleep-is-linked-to-lower-risk-of-dozens-of-diseases-wearable-data-from-95000-adults-suggest/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "The Next Frontier for Cancer Research? Space - Nautilus | Science Connected",
-      "kept_feed": "Google News — space",
-      "kept_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrYURKMFY4cnVnbjJESjFNbFRoZEV5YTFJZTF1a2xxOUpoMmdnZFU3YU8xVEdwQVkxSXFMWV9reEFMbTd6bEtENkpyOWFNNGZfcnpjdmJFcmw4SlBWUFRfQnNTS18zZ0tDZlNWRVU5eXg5YjJlcU5JQw?oc=5",
-      "dropped_title": "The Next Frontier for Cancer Research? Space",
-      "dropped_feed": "Nautilus",
-      "dropped_link": "https://nautil.us/the-next-frontier-for-cancer-research-space-1287099/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Dropping missiles from orbit? 2 European companies sign agreement to study the idea",
-      "kept_feed": "Space.com",
-      "kept_link": "https://www.space.com/technology/dropping-missiles-from-orbit-2-european-companies-sign-agreement-to-study-the-idea",
-      "dropped_title": "Dropping missiles from orbit? 2 European companies sign agreement to study the idea - Space",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdHJrS1dNQmpRbjFLa1ZOOTU4UGpoZlVXdnN1U1ItUWZ0WVI1elpXVnVSbE1jUm4xM1VqckNGMEhhdmtHNnpUY2xQRjA5OHUtOVh2cGNEQVQ1aklTZnc5QUppelVMVk80c3ZFOUNzWk5zazIxTVdUUzZSVkl3T2NlcElNQjZXVGdrQ1JweFZ1a01MZ1I3SmN5ekFGc0dTWW85REE1cG9Wb3RGTmk3R0tVS3J1T0ZpQQ?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "APTOPIX New Jersey Extreme Weather - Bedford Gazette",
-      "kept_feed": "Google News — extreme weather",
-      "kept_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTDM2Z0I4bnNCc2tuaUlKcC0xRTJCSm9DQzZwRnpJVDluZ2ZDSmlpSEQxcDUzWWxDLXFzWHo1MUFGclZWREZhZFNMU3VKN2hITi1wZDNOWnJ0U2NzUjNHRWs5eHBqNFVJNk9vQzQyWlY3cW45LW85UkJab3JNT3VITDZoV3RrYnk4bVRXd0lQTG8ySFJNdVBuUXlwTlVHb1FyOU8tRWtMZU5mMW1WQWRReU9LZjVmbEtMWFE5VkFFNXo1Q0E?oc=5",
-      "dropped_title": "US Delaware Extreme Weather - Bedford Gazette",
-      "dropped_feed": "Google News — extreme weather",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNlEzQzlrTlNpYm9LVWVqLXdNMl9DM1ZTTE9KdmpRbHZWVF9wV19lcHR1V3VzdlFvUjk4VlBfQ3pyeXQxcVZaVGJZRGF5by1mWHhSZVpJSjlxYkNLVFVzeTFrTTFFZlhYQmFFTmZJMHY3Wm5zRGhzTi1mQ2Zvc1Z3RkdlV1VmSndTV2doVTdzc2lpSVNMTUtEZFlXLWczVU12OWZpd1RZei10VnRRWE1UaGY3U0trZnptaEE?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Preview: Perfect Pyramids FC eye Champions League Group D flying start against Morocco’s MAS Fes - Ahram Online",
-      "kept_feed": "Google News — pyramids",
-      "kept_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wa2VXem8tRUc0T3ZNWXpWZjA3a184SmNqLVFydC1FZlVFNG1reVo4azNOTW9XNm9XcmRkcDRzaDVDY0pmSkhvLVZtVXVwLTB1MEkwV2ZUeG0?oc=5",
-      "dropped_title": "Pyramids prepare to face Maghreb Fez in the CAF Champions League - News.com.au",
-      "dropped_feed": "Google News — pyramids",
-      "dropped_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSEY1NG5RQ19rMHV2UndON0JOZ1FYWlNQRVlDQVR2NmRGZFdCbnZoQ3JYUVdoNzdqSU9xUktDNWxIVThlLWRTeFNqOGgyVFJHa0dMbDlzMHBoSmNRQWtGTVJVTXhwRkg3OHdIMXBYeDd6REkxTGw4WEJnUUhnQXZud045Vjd1NEQ5U1BkX0JIdVpPTzhkZjl5LVlWR0hsUHY5X0g0UXJaZE9vNVBMQV9PY3R5Zjg4d3VnRG42MVlDU0Nfc0FKcDF5T2NWTUtqUdIB0wFBVV95cUxPbEZURnNrU0JzR21lM0RLbFNlbFpTeXNneEZqcEFIeFctcWlzOGpoSFdoeTBNQzg2ZTl4QXhqOU9uVk5PZzRySjh5NHNRYXJZWTBuSy1NOUhGM0RkV1l2dU9rSWJkZDZWQnBMbHVhbmtVTUVwb2otamRuRnh3YUJEQ3lycWhlYXY1NklhQ01BUUo4LVlUak1HeTJNN0RuRHF0N2hTQ3BKOS1zV1psek5zYkppZ0xMVUpIcG1heEJWLVRLQ0QyYjEtQ0hRbm54aklUMG5V?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Robots, not astronauts, will have to fix space data centers",
-      "kept_feed": "Phys.org — Space News",
-      "kept_link": "https://phys.org/news/2026-11-robots-astronauts-space-centers.html",
-      "dropped_title": "Robots, not astronauts, will have to fix space data centers - Phys.org",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmZW1ubHhMOVNmS3QxZ2FiaE1IdnhRb0phNWVFejkzajNQM0FYbHBuYzFUVTl2bUQ4cEU1bU9ncXNxLTFYTTVQajdKbTFiOE5IT1FhZWMteWtlMGd0bGtSVXpHVVB3dWJyVUpuQ0VtOFRScFl1?oc=5",
       "signal": "title-similarity"
     },
     {
@@ -127,39 +268,12 @@
       "signal": "aggregator-event"
     },
     {
-      "kept_title": "Preview: Perfect Pyramids FC eye Champions League Group D flying start against Morocco’s MAS Fes - Ahram Online",
-      "kept_feed": "Google News — pyramids",
-      "kept_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wa2VXem8tRUc0T3ZNWXpWZjA3a184SmNqLVFydC1FZlVFNG1reVo4azNOTW9XNm9XcmRkcDRzaDVDY0pmSkhvLVZtVXVwLTB1MEkwV2ZUeG0?oc=5",
-      "dropped_title": "Pyramids FC vs MAS de Fès LIVE: How to Watch - beIN SPORTS",
-      "dropped_feed": "Google News — pyramids",
-      "dropped_link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVzlpZEtDMzJjRXpxRHh5d2FyZWR6NloxSnQ4TWVxd1lfdVVqRjliT2ZDei1XNFZtbXVNYnRJdVQ5azljZjhUV05QakFtN0p0MVN6QU9FTmp6dFdtMThuTUx2a3lqSTBadldzVm9fWWxTMEQ2QldJT2tMRmJ0UGR3Yy1FV2VHc1ZUY2lteDlhWlUwdW1RSjJaMktGZVg3ek5yZzM0eVlrMDVzVlBmOGM5ak9LaE5FdlJQRmZWVldubVAzaTZIRUtnd3F0cjc5ZTQ5UmRaMHc3ODRYLTRCVG9UaWx6ZlpMTGNIM1E?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Astronomers Discover the Sun Contains 55% More Silver Than Previously Thought",
-      "kept_feed": "SciTechDaily",
-      "kept_link": "https://scitechdaily.com/astronomers-discover-the-sun-contains-55-more-silver-than-previously-thought/",
-      "dropped_title": "Astronomers Discover the Sun Contains 55% More Silver Than Previously Thought - SciTechDaily",
-      "dropped_feed": "Google News — astronomy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSzcwYlcwT3dTZXR2ZS1Cb3lBSGV0WTlTRzRnVzdCREpfOWZUN0FCWGtTbUY1NUxKdTMzYWUtbVluUzJiYkVMODhoVzBVUHRCbk53VE12bXFmcGdibEtBRWktc3hna3FhdXl4WEdOTndRdWVlNnY2LUdUcnc0SUdrTTdRVDJxYTBNMk5MRnNNVzZUb084Q3haaFoxM2tVcm15bF8wTg?oc=5",
-      "signal": "title-similarity"
-    },
-    {
       "kept_title": "On this day in space! Nov. 27, 1885: Astronomer captures 1st known photo of a meteor during an Andromedid meteor storm",
       "kept_feed": "Space.com",
       "kept_link": "https://www.space.com/space-exploration/on-this-day-in-space-november-27-2026",
       "dropped_title": "On this day in space! Nov. 27, 1885: Astronomer captures 1st known photo of a meteor during an Andromedid meteor storm - Space",
       "dropped_feed": "Google News — astronomy",
       "dropped_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOWlvS0lTZ19kWmpJRFFSZzdVNVdKNk1BTFk1QThRN2hUMDVVYnU0WHVRRXZfSnFFLUZjRDlFbzVTYzBDT2hRQ1lhY2haRHhmSjJydHZPV05RQk1oMmk4ZFNWSHh6OHpoTzl3aFBhNEZwdHpOdDJjd2V2QnJORzk1cmFDZw?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
-      "kept_feed": "SpaceNews",
-      "kept_link": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/",
-      "dropped_title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates - SpaceNews",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZElkMWxEdnZLNGtiNTQxa3RGNWdjZUhGcnVzYjJrRENoQlRfWE91Q0ZYQzR4QzV4YW15Q2ZvVUdZYl9sUTFaeUllaFl2VXctTkVrVjc1Q01EOFBGZExMUWZFQmVjTDU2cy1XU1U3ZHFuVUM1TVJWX1pJb2xib1BFRHlhR1N2Rmphdl9hajdTaHpVVHlFQk1sNXlRMXAydFVuRzFfVFJ3?oc=5",
       "signal": "title-similarity"
     },
     {
@@ -178,15 +292,6 @@
       "dropped_title": "'Bad Omen': Ancient Pyramid in Mexico Collapsed Into A Heap of Rubble",
       "dropped_feed": "ScienceAlert",
       "dropped_link": "https://www.sciencealert.com/bad-omen-ancient-pyramid-in-mexico-collapsed-into-a-heap-of-rubble",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Pastors at UFO meeting warn humanity will come face-to-face with aliens next year - AOL.com",
-      "kept_feed": "Google News — UFO disclosure",
-      "kept_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNHJteWI1aDE3LS1YaU1CaTRhNFBQYTd4UWlTVEJZTVNKRmVsNVJ0RW8zZk1WUHJ6Wi1UY0FMN2JFcHcyRy1OeGcweHNNU1F6anV4U0k1VlhjSWhKbW9PUHUyYm9CRms2Nmt2MTZmeXhMclhBbnpQVHRPZk90UDNDNE1yWQ?oc=5",
-      "dropped_title": "Pastors at UFO meeting warn humanity will come face-to-face with aliens next year",
-      "dropped_feed": "Bing News — UFO",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a656e19d94461a99f2ab383fae1e8&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fpastors-at-ufo-meeting-warn-humanity-will-come-face-to-face-with-aliens-next-year%2far-AA2iogVW&c=7007575380024940438&mkt=en-us",
       "signal": "title-similarity"
     },
     {
@@ -213,198 +318,27 @@
       "kept_link": "https://www.space.com/entertainment/space-toys-lego/love-star-wars-andy-weir-or-ryan-gosling-these-lego-star-wars-and-project-hail-mary-sets-are-my-favorites",
       "dropped_title": "Love Star Wars, Andy Weir or Ryan Gosling? These Lego Star Wars and Project Hail Mary sets are my favorites",
       "dropped_feed": "Bing News — space",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a656e02d741f9ad39cff3e722e756&url=https%3a%2f%2fwww.space.com%2fentertainment%2fspace-toys-lego%2flove-star-wars-andy-weir-or-ryan-gosling-these-lego-star-wars-and-project-hail-mary-sets-are-my-favorites&c=15687729906291873634&mkt=en-us",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Record temperature surge in November fuels extreme weather - Financial Times",
-      "kept_feed": "Google News — extreme weather",
-      "kept_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVmNFYmdIeDc4c3VpWVUxMUwyaTk3SER2UUMtREhDZHNYYjMwY2I4VW1yV2dnVWxTV093d01UQWNKUW14UVhuaFAzSnRnSDMtT1h6NW9rOFU0Q05XWEhDMFJpQ2dza0lKLWptMFBEcmhmTnFsN0NxZlp3Rm90ZzVzczh0eDk?oc=5",
-      "dropped_title": "Macy's postpones New York Thanksgiving Day Parade amid extreme weather - DW.com",
-      "dropped_feed": "Google News — extreme weather",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU3NxaFZ5ZFNYSGhkbFB2azBub0lfc1p6My1NM2Nodmt1M2gzNUVBNDVYakxtUzE1MlA2VmVrNGd1VDBaTzlROE10TUg2TnFDN29GRmNCMmpkVE4zaG9QdVZUaVRaT21rdkgxMlp0RTBfbmRTMk5xWEk1dDdoNWE0YUh4a1cyN3ZOc2J4Z3FCb2ZyLW9OOGc2NF9IRW1wc2duT01QM1Z0bGpKdw?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Pastors at UFO meeting warn humanity will come face-to-face with aliens next year - AOL.com",
-      "kept_feed": "Google News — UFO disclosure",
-      "kept_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNHJteWI1aDE3LS1YaU1CaTRhNFBQYTd4UWlTVEJZTVNKRmVsNVJ0RW8zZk1WUHJ6Wi1UY0FMN2JFcHcyRy1OeGcweHNNU1F6anV4U0k1VlhjSWhKbW9PUHUyYm9CRms2Nmt2MTZmeXhMclhBbnpQVHRPZk90UDNDNE1yWQ?oc=5",
-      "dropped_title": "Pastors at a secret UFO meeting warn humanity will come face-to-face with alien beings in 2027",
-      "dropped_feed": "Bing News — UFO",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a656e19d94461a99f2ab383fae1e8&url=https%3a%2f%2fwww.msn.com%2fen-au%2fscience%2faeronautics%2fpastors-at-a-secret-ufo-meeting-warn-humanity-will-come-face-to-face-with-alien-beings-in-2027%2far-AA2ioipM&c=979780622113685308&mkt=en-us",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "The lowest price ever on the Canon EOS R6 II tops some of the best Black Friday camera deals we've seen today",
-      "kept_feed": "Space.com",
-      "kept_link": "https://www.space.com/stargazing/astrophotography/the-lowest-price-ever-on-the-canon-eos-r6-ii-tops-some-of-the-best-black-friday-camera-deals-weve-seen-today",
-      "dropped_title": "The lowest price ever on the Canon EOS R6 II tops some of the best Black Friday camera deals we've seen today",
-      "dropped_feed": "Bing News — space",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a656e02d741f9ad39cff3e722e756&url=https%3a%2f%2fwww.space.com%2fstargazing%2fastrophotography%2fthe-lowest-price-ever-on-the-canon-eos-r6-ii-tops-some-of-the-best-black-friday-camera-deals-weve-seen-today&c=4561904319310333134&mkt=en-us",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Astronomers watch a red giant star greedily devour a stellar 'Bao bun' before erupting: 'We couldn't quite believe our luck'",
-      "kept_feed": "Space.com",
-      "kept_link": "https://www.space.com/astronomy/stars/astronomers-watch-a-red-giant-star-greedily-devour-a-stellar-bao-bun-before-erupting-we-couldnt-quite-believe-our-luck",
-      "dropped_title": "Astronomers watch a red giant star greedily devour a stellar 'Bao bun' before erupting: 'We couldn't quite believe our luck' - Space",
-      "dropped_feed": "Google News — astronomy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRWlGWUJRWHFFc2tQaWE2T0lJWVJvOHlwYTFzYkNueWY4YThybDllSFdEbUtGVHFQU1N2MkVEdXNwWGIwbG9ZTGRERG90LU9oNXlLSlA5R3BBUFVCckJZNVVxbnlrVHJSTVNDMjVINjliSEpRUE96elV6eF9XUExuWmxLYS14Yk5DWFg4RDBLbWhoenRxTG1jUFlKQ1RTUWxQa0xVQ0h5TVFsZ0V1Nmp3aWdaMHFTVlc0S2FFYzNwTVFMSE5rcGtsYVFad1lta09JLXJ4ZWp1R2FodTN4RVppOXEtZzRBS3FMaGliVA?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Dropping missiles from orbit? 2 European companies sign agreement to study the idea",
-      "kept_feed": "Space.com",
-      "kept_link": "https://www.space.com/technology/dropping-missiles-from-orbit-2-european-companies-sign-agreement-to-study-the-idea",
-      "dropped_title": "Dropping missiles from orbit? 2 European companies sign agreement to study the idea",
-      "dropped_feed": "Bing News — space",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a656e02d741f9ad39cff3e722e756&url=https%3a%2f%2fwww.space.com%2ftechnology%2fdropping-missiles-from-orbit-2-european-companies-sign-agreement-to-study-the-idea&c=3035868271989764565&mkt=en-us",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Your Daily Horoscope by Madame Clairevoyant: November 27, 2026 - The Cut",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQW1HSHNuZENqSF9LcDdkNmJtQ1BxNWlMVjVLRFFzb2k1d0Z3WEk5RmtVUFRrVVRKY0VsMUFyUDZLUTN2NWlKUW1FOWJpQmtRRU03STVfXzlaNktmMHpnZGk5MFpQb1oxeGtjclhVV0ZqdjA5V2gxbXVTUVVfSDRIODlXSkpqNzJrbWxaVmFRYVE0VzhSUUow?oc=5",
-      "dropped_title": "Horoscopes Today, November 27, 2026 - USA Today",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb1EwWkV1b0E2d0UxSmFzTjNIdVR6MjJjOFBra3ktWnczbFZRbExldmlFT3EtdUtiRlJkWGtmUG9xdWJkNC1OQ3RITHpISHhLaXJMdXdSazFQWFBoX0ZrTGRqUkNIdHg3eEd6UlJfellPNmJoTldTVHVOWDFKUWc5dHZnQU9uQlFxR09yWThPLUQ?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Your Daily Horoscope by Madame Clairevoyant: November 27, 2026 - The Cut",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQW1HSHNuZENqSF9LcDdkNmJtQ1BxNWlMVjVLRFFzb2k1d0Z3WEk5RmtVUFRrVVRKY0VsMUFyUDZLUTN2NWlKUW1FOWJpQmtRRU03STVfXzlaNktmMHpnZGk5MFpQb1oxeGtjclhVV0ZqdjA5V2gxbXVTUVVfSDRIODlXSkpqNzJrbWxaVmFRYVE0VzhSUUow?oc=5",
-      "dropped_title": "Daily Astrology News Alert for November 27, 2026: The moon is in Gemini and it’s Ardra Nakshatra, which m - The Times of India",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQaVFTckRiMkUxN2lwblBPRExpam9kNm53dnRKNXBVeU10WDY3U09NTlMzLVh0MG0yZUxmNjhCakg5eDlTbDE4b2RGblVFb1FZM0NrekFGc2QtVmlVS01TcVZpYzdValZaVGE5eE16SW4wN1BtQnZCazdmQzJ6cWhrLV8yc0g0MWViY0RxMUJyMGVPYW1ZZjAwX1NjOXlvVk9XOXJOSzFVd0ZoRy1lWUVtNTdUNVc1bWNjZUlDcHI5QlQ2dXVBLVNZajFUZ1EzZno5bUs1aWZrcWJBVXk5TGFuaW05OVVhNUlYbk01MWFKUU53aW9POHBQMWFiUjZzLUFCWFZtZ01WUC0zWExTNFh5M0dWYmFpWXN6Tks4d011S1RwaWdDbi05eGZURnBNakJmT1dHRDJZMTc3Ti1hc0tCbGUxV1hDUWcxS0tPc0dMTjJybTlRM09HRjEtZ0xrM3ZDTjRZ0gHoAkFVX3lxTE9XRE1LdHNRc09seDJ6M2NxMklWRzZKaEVhM0JCa2RoaS15YVhZelVUenpwT1c2RmlUQUdKRVAxcWc0bE9tNDRjeklRSlNXUjVjTWIzcDNoU1lXWXZxbko5QkRRV1hQTEZFc2htVk56bXpMTFFBR19GY0hhRktfQVY5eGhUeHM0RElhVTJRM0x1Z3pXZ1J6aTBPRWRzSFc1VlI3U3lPSDRsUFdZQ29PY3RYNTRJNVdqTDN2M2NYLXpSMG1kMVJwY0JBV1hGb0pWdWYxVGw5NjlJcXZwX2MzQzNFVEVGU08tVVZLbGUzUml5NzRDM2tJNG1PN29qNjUzOUpYSW1SdV9sZFBkbUpQcG9mckNDLTBGTFVNTlFTTzN4SEROVlo2X3NPRXFyX0N3RVl1LU5lQ2llSnJPZzFNa1FFQW9ib1BvQTg4X1hoQ3NhSjNGa2FVeFNOaDVKTmZrSjlXQWlPQUtGWA?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Who turned the W upside down? Why Cassiopeia won't sit still",
-      "kept_feed": "Space.com",
-      "kept_link": "https://www.space.com/stargazing/who-turned-the-w-upside-down-why-cassiopeia-wont-sit-still",
-      "dropped_title": "Who turned the W upside down? Why Cassiopeia won't sit still",
-      "dropped_feed": "Bing News — space",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a656e02d741f9ad39cff3e722e756&url=https%3a%2f%2fwww.space.com%2fstargazing%2fwho-turned-the-w-upside-down-why-cassiopeia-wont-sit-still&c=1128413391712672435&mkt=en-us",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "On this day in space! Nov. 27, 1885: Astronomer captures 1st known photo of a meteor during an Andromedid meteor storm",
-      "kept_feed": "Space.com",
-      "kept_link": "https://www.space.com/space-exploration/on-this-day-in-space-november-27-2026",
-      "dropped_title": "On this day in space! Nov. 27, 1885: Astronomer captures 1st known photo of a meteor during an Andromedid meteor storm",
-      "dropped_feed": "Bing News — space",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a656e02d741f9ad39cff3e722e756&url=https%3a%2f%2fwww.space.com%2fspace-exploration%2fon-this-day-in-space-november-27-2026&c=11379100009808071249&mkt=en-us",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Artemis III astronauts meet their spacecraft | Space photo of the day for Nov. 27, 2026",
-      "kept_feed": "Space.com",
-      "kept_link": "https://www.space.com/space-exploration/artemis/artemis-iii-astronauts-meet-their-moonship-space-photo-of-the-day-for-nov-27-2026",
-      "dropped_title": "Artemis III astronauts meet their spacecraft | Space photo of the day for Nov. 27, 2026",
-      "dropped_feed": "Bing News — space",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a656e02d741f9ad39cff3e722e756&url=https%3a%2f%2fwww.space.com%2fspace-exploration%2fartemis%2fartemis-iii-astronauts-meet-their-moonship-space-photo-of-the-day-for-nov-27-2026&c=5053011228769458869&mkt=en-us",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Giant Underground UFO Bunker Plan Revealed in Pentagon Docs - Newsweek",
-      "kept_feed": "Google News — UAP",
-      "kept_link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjV195bEN0eFdCcm5VTmlLbXJjbHktZ3ZJZjA5RjlHNGNoV0hUeklzSzVjZkFydURnb0ltNi1zVE9zZnMtMVNzOWx5c3FtZ29oRFd0M3EtdjNfaVU1Vm5TN0FXM2V2eGkyd1R5NzJ1UlZJNUoxeWJfd3ZqUQ?oc=5",
-      "dropped_title": "Giant Underground UFO Bunker Plan Revealed in Pentagon Docs",
-      "dropped_feed": "Bing News — UFO",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a656e19d94461a99f2ab383fae1e8&url=https%3a%2f%2fwww.newsweek.com%2fgiant-underground-ufo-bunker-pentagon-12773453&c=13789235734287795624&mkt=en-us",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "The Sky This Week from November 27 to December 4: Brilliant Venus - Astronomy Magazine",
-      "kept_feed": "Google News — astronomy",
-      "kept_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaXNka29yVFBzU2w2OWNPa3pEbGM0aExmdWhkS3RkTVEzREY5ZkxpLU1xVU5VMk54amhDaUFaajhTR2NZYndybkVvOEU5Z1BYNld5aUgtdm5NajZ3TDBoOE1XdVoxdTJVYk5fQnlhRlAtVlNuaGZsaGtaSmFwM09RNjByZUttY2RoMWRBbzNwekF3d2Z0eHNUdzFUYjhzTXc?oc=5",
-      "dropped_title": "The Sky This Week from November 27 to December 4: Brilliant Venus",
-      "dropped_feed": "Astronomy Magazine",
-      "dropped_link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-november-27-to-december-4-2026/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "APOD: 2026 November 27 – The Moon Watchers",
-      "kept_feed": "NASA Breaking News",
-      "kept_link": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
-      "dropped_title": "APOD: 2026 November 27 – The Moon Watchers - NASA Science (.gov)",
-      "dropped_feed": "Google News — astronomy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN056cUpPd090WUlCSHQ3bGk1bWpiZW0wZjNZSVYycWFVZ3Q4QzVvdXNIOEwycDFySnhSVzBPaUJNVTFwX1R0aWNnWENqcDFqaS1EdGtTR0pZZ0dGNHRSdU44Z1BwWWZ1RGthd0JMZHJvRXZTRUhURXBycUdCakdEZlcxLU1zQQ?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "What We Got Wrong About Comas - The Atlantic",
-      "kept_feed": "Google News — consciousness",
-      "kept_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpbWQ0ZlQ1VndTeV9EN1Rxb0ZZN3VNSG8xQWtQLWI5d2FvMDQySHZKTEIyZjRGSklGb2tzS0V0UTMtSnAzcl9SUEx2bVRQdnlsd1ZVdXdHWDc4RVI4OTFpQnktM3QtV2dLTUN4V0hxRlZJM1V4NGZsM3JB?oc=5",
-      "dropped_title": "What We Got Wrong About Comas",
-      "dropped_feed": "Bing News — consciousness",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a656e78f94be18bc486ff40d58fb7&url=https%3a%2f%2fwww.theatlantic.com%2fscience%2f2026%2f11%2fcoma-consciousness%2f689574%2f&c=7503515483372254268&mkt=en-us",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Astronomers watch a red giant star greedily devour a stellar 'Bao bun' before erupting: 'We couldn't quite believe our luck'",
-      "kept_feed": "Space.com",
-      "kept_link": "https://www.space.com/astronomy/stars/astronomers-watch-a-red-giant-star-greedily-devour-a-stellar-bao-bun-before-erupting-we-couldnt-quite-believe-our-luck",
-      "dropped_title": "Astronomers watch a red giant star greedily devour a stellar 'Bao bun' before erupting: 'We couldn't quite believe our luck'",
-      "dropped_feed": "Bing News — space",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a656e02d741f9ad39cff3e722e756&url=https%3a%2f%2fwww.space.com%2fastronomy%2fstars%2fastronomers-watch-a-red-giant-star-greedily-devour-a-stellar-bao-bun-before-erupting-we-couldnt-quite-believe-our-luck&c=623967810668621291&mkt=en-us",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Daily Horoscope for November 28, 2026 - Hartford Courant",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fMzBsNEJ0S0d1cnRIdkNYNmJKVzBHNUlTWG1lMHlvNXB4d0lRWl9YcmMzeHZ0SUV0ek8tVEdnQVpEMWw4YUV0bThucE9lNThZN1NyZ2lXT0JGMEhSdnNONFhBakJ1M2xpVmpkdEhraDlEZlRtQmJiQ2wyaC0?oc=5",
-      "dropped_title": "Daily Horoscope for November 27, 2026 - Chicago Tribune",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ3lFaWs5a2YzUXpONEd4UnBmNms0TTdYWTQ3aXN1a0FlMHR4dnBuQlEyMk5sZVdZcUpWSGVjT0lCbHhhVVM5ck9TcFlzbnZCU0cyMV9DaWtiWFY3SDlVSUU4WTdFSFBKRWZxQmhpNGJQNU5SUy15SFRHdDdURzlBMmJnYlItdw?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Astronomers Discover a Hidden Binary in a Star System Used to Calibrate the JWST",
-      "kept_feed": "Universe Today",
-      "kept_link": "https://www.universetoday.com/articles/astronomers-discover-a-hidden-binary-in-a-star-system-used-to-calibrate-the-jwst",
-      "dropped_title": "Astronomers Discover a Hidden Binary in a Star System Used to Calibrate the JWST - Universe Today",
-      "dropped_feed": "Google News — astronomy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPemZHVGc1czIxclNrNDNNUjU5cmtEUXBNbkE0YU5aLTM1UVU4ZUhCcGtFVDJmLUwycnlpVGJpblN2QmltR29QUjhfdTR6YWlGTHVjNTJVbC1YWHdxbmN1cWJOQ2VMMllEQmg0dDdvZ09FNkkxajNhcHpnVUtfTllxLVBlbE5fNEVmaXV6VjdudjJHSnMxdmpiQkJuQWx0bEFpbFo4RVB6UHRhMUVxWDNDT29NX2ZZNXZDY19z?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "We’re one step closer to understanding consciousness - The Japan Times",
-      "kept_feed": "Google News — consciousness",
-      "kept_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYTM1Y2g5MmNSN2JMZ1NyQlJ5NW5SQ0FkYW1ReU85TlA0NWdDRU9xSVQwR3hOV3pJRWQtSjRnM1FSMkthY20tbTRBTkpZZVZEYlR5VTllNnRFT1p0cTdmQ0xucnpFT19FYnNSOG4yT3hhNlVNYmJnLVc1NTFrUDBHVkhIb3FUUjhVa2hiTE11cERCQjQzNWVxM1l3?oc=5",
-      "dropped_title": "We’re one step closer to understanding consciousness",
-      "dropped_feed": "Bing News — consciousness",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a656e78f94be18bc486ff40d58fb7&url=https%3a%2f%2fwww.japantimes.co.jp%2fcommentary%2f2026%2f11%2f27%2fworld%2fclose-to-understanding-consciousness%2f&c=13517408844478753159&mkt=en-us",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "The Sky This Week from November 27 to December 4: Brilliant Venus - Astronomy Magazine",
-      "kept_feed": "Google News — astronomy",
-      "kept_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaXNka29yVFBzU2w2OWNPa3pEbGM0aExmdWhkS3RkTVEzREY5ZkxpLU1xVU5VMk54amhDaUFaajhTR2NZYndybkVvOEU5Z1BYNld5aUgtdm5NajZ3TDBoOE1XdVoxdTJVYk5fQnlhRlAtVlNuaGZsaGtaSmFwM09RNjByZUttY2RoMWRBbzNwekF3d2Z0eHNUdzFUYjhzTXc?oc=5",
-      "dropped_title": "The Sky This Week from November 27 to December 4: Brilliant Venus",
-      "dropped_feed": "Bing News — astronomy",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a656ede6d4e029ac348309f3b4534&url=https%3a%2f%2fwww.astronomy.com%2fthe-sky-this-week%2fthe-sky-this-week-from-november-27-to-december-4-2026%2f&c=2513990104879365100&mkt=en-us",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b285b99f7406192bbd26e26ce3380&url=https%3a%2f%2fwww.space.com%2fentertainment%2fspace-toys-lego%2flove-star-wars-andy-weir-or-ryan-gosling-these-lego-star-wars-and-project-hail-mary-sets-are-my-favorites&c=15687729906291873634&mkt=en-us",
       "signal": "title-similarity"
     }
   ],
-  "articles_written": 260,
+  "articles_written": 268,
   "excerpt_over_limit": 0,
-  "images_logged": 138,
-  "images_usable": 4,
-  "images_hero_eligible": 3,
+  "images_logged": 154,
+  "images_usable": 3,
+  "images_hero_eligible": 2,
   "terms_breakdown": {
-    "full_text": 6,
+    "full_text": 3,
     "abstract": 0,
-    "excerpt": 254
+    "excerpt": 265
   },
   "topic_breakdown": {
     "Space & Astronomy": 66,
-    "UFOs & UAPs": 11,
-    "Consciousness": 61,
-    "Near-Death Experiences": 4,
-    "Physics & Preprints": 7,
-    "Science & the Future": 111
+    "UFOs & UAPs": 13,
+    "Consciousness": 73,
+    "Near-Death Experiences": 6,
+    "Physics & Preprints": 3,
+    "Science & the Future": 107
   },
   "articles_without_topic": 0
 }
