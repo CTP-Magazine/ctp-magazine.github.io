@@ -29,7 +29,6 @@
         }
         function randomNext() {
           if (document.hidden) return;
-          if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
           var n = idx;
           while (n === idx) { n = Math.floor(Math.random() * sites.length); }
           show(n);
