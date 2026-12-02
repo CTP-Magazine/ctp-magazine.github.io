@@ -1,0 +1,14 @@
+{{ $posts := slice }}{{ range .Site.RegularPages }}{{ if in .File.Path "l-files/posts/" }}{{ $posts = $posts | append . }}{{ end }}{{ end }}
+{{ $posts = sort $posts "Date" "desc" }}
+[{{ range $i, $p := $posts }}{{ if $i }},{{ end }}
+{
+  "date": "{{ $p.Date.Format "2006-01-02T15:04:05-07:00" }}",
+  "title": {{ $p.Title | jsonify }},
+  "permalink": {{ $p.RelPermalink | jsonify }},
+  "linkedin": {{ $p.Params.permalink | jsonify }},
+  "source": {{ $p.Params.source | default "" | jsonify }},
+  "tags": {{ $p.Params.hashtags | default (slice) | jsonify }},
+  "categories": {{ index $p.Params "c-domain-topics" | default (slice) | jsonify }},
+  "lane": {{ $p.Params.lane | default "general" | jsonify }}
+}{{ end }}
+]

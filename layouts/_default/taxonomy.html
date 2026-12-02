@@ -1,0 +1,23 @@
+{{ define "main" }}
+{{ $raw := .Data.Term | replaceRE "^[^/]+/" "" }}
+{{ $term := $raw }}
+{{ if strings.HasPrefix .RelPermalink "/hashtags/" }}{{ $term = strings.Title $raw }}{{ end }}
+<div class="layout">
+{{ partial "sidebar-left.html" . }}
+<main class="col col-center">
+<section class="module" aria-label="{{ $term }}">
+<div class="module-title">{{ $term }}</div>
+<div class="module-body">
+<p class="small muted">{{ len .Pages }} post{{ if ne (len .Pages) 1 }}s{{ end }}</p>
+{{ .Content }}
+<ul style="margin:10px 0 0; padding-left:17px">
+{{ range .Pages.ByDate.Reverse }}
+<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> — {{ .Date.Format "2 January 2006" }}</li>
+{{ end }}
+</ul>
+</div>
+</section>
+</main>
+{{ partial "sidebar-right.html" . }}
+</div>
+{{ end }}

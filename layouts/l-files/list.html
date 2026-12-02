@@ -1,0 +1,39 @@
+{{ define "main" }}
+<div class="layout">
+{{ partial "sidebar-left.html" . }}
+<main class="col col-center">
+{{ if eq .RelPermalink "/l-files/" }}
+<div class="lf-hero"><img src="/assets/hero/l-files-hero-banner.png" alt="The L-Files — The LinkedIn archive" width="1920" height="1080" /></div>
+{{ end }}
+<section class="module" aria-label="{{ .Title }}">
+<div class="module-title">{{ .Title }}</div>
+<div class="module-body">
+{{ .Content }}
+{{ $showPosts := or (eq .RelPermalink "/l-files/") (strings.HasPrefix .RelPermalink "/l-files/posts/") }}
+{{ if $showPosts }}
+{{ $posts := slice }}
+{{ range .RegularPagesRecursive }}{{ if in .File.Path "/posts/" }}{{ $posts = $posts | append . }}{{ end }}{{ end }}
+{{ $posts = sort $posts "Date" "desc" }}
+{{ if eq (len $posts) 0 }}
+<p class="small muted">No posts here yet.</p>
+{{ else }}
+<p class="small muted">{{ len $posts }} posts published so far. More years arrive one chunk at a time.</p>
+{{ $paginator := .Paginate $posts }}
+<ul style="margin:10px 0 0; padding-left:17px">
+{{ range $paginator.Pages }}
+<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> — {{ .Date.Format "2 January 2006" }}</li>
+{{ end }}
+</ul>
+<div class="lf-pager">
+<span>{{ if $paginator.HasPrev }}<a href="{{ $paginator.Prev.URL }}">← Newer</a>{{ end }}</span>
+<span>Page {{ $paginator.PageNumber }} of {{ $paginator.TotalPages }}</span>
+<span>{{ if $paginator.HasNext }}<a href="{{ $paginator.Next.URL }}">Older →</a>{{ end }}</span>
+</div>
+{{ end }}
+{{ end }}
+</div>
+</section>
+</main>
+{{ partial "sidebar-right.html" . }}
+</div>
+{{ end }}

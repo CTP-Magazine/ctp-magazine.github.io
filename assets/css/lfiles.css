@@ -1,0 +1,20 @@
+/* L-Files section extras. The theme system lives in main.css — untouched. */
+.lf-hero { line-height: 0; margin: 0 0 12px; }
+.lf-hero img { display: block; width: 100%; height: auto; }
+/* Menu hint lines + compact lists (the Magazine's main.css has no .hint). */
+.hint { display: block; font-size: 0.82em; opacity: 0.65; }
+.menu.compact li { margin-bottom: 2px; }
+.small { font-size: 0.9em; }
+.muted { opacity: 0.7; }
+.lf-post-meta { font-size: 0.85em; opacity: 0.8; margin: 2px 0 10px; }
+.lf-post-meta a { text-decoration: underline; }
+.lf-source { margin-top: 16px; padding-top: 10px; border-top: 1px solid var(--hatch-widget-border, #444); font-size: 0.9em; }
+.lf-source .lf-source-label { font-weight: bold; }
+.lf-image { margin: 12px 0; text-align: center; }
+.lf-image img { width: 250px; max-width: 100%; height: auto; }
+.lf-image figcaption { font-size: 0.85em; opacity: 0.8; margin-top: 4px; }
+.lf-placeholder { margin: 12px 0; padding: 14px; border: 1px dashed var(--hatch-widget-border, #888); text-align: center; font-size: 0.9em; opacity: 0.85; }
+.lf-placeholder .lf-ph-label { font-weight: bold; display: block; margin-bottom: 4px; }
+.lf-pager { display: flex; justify-content: space-between; margin-top: 16px; }
+.lf-taglist { margin: 10px 0 0; padding: 0; list-style: none; }
+.lf-taglist li { display: inline-block; margin: 0 10px 6px 0; }

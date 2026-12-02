@@ -1,0 +1,22 @@
+{{ define "main" }}
+<div class="layout">
+{{ partial "sidebar-left.html" . }}
+<main class="col col-center">
+<section class="module" aria-label="{{ .Title }}">
+<div class="module-title">{{ .Title }}</div>
+<div class="module-body">
+{{ .Content }}
+{{ $isHashtags := strings.HasPrefix .RelPermalink "/hashtags/" }}
+<ul style="margin:10px 0 0; padding-left:17px">
+{{ range .Data.Terms.ByCount }}
+{{ $term := .Page.Data.Term | replaceRE "^[^/]+/" "" }}
+{{ if $isHashtags }}{{ $term = strings.Title $term }}{{ end }}
+<li><a href="{{ .Page.RelPermalink }}">{{ $term }}</a> <span class="hint">{{ .Count }} post{{ if ne .Count 1 }}s{{ end }}</span></li>
+{{ end }}
+</ul>
+</div>
+</section>
+</main>
+{{ partial "sidebar-right.html" . }}
+</div>
+{{ end }}

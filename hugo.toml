@@ -3,8 +3,16 @@ title = "CTP Magazine"
 languageCode = "en"
 enableRobotsTXT = true
 
-# No taxonomies are used on this magazine.
-disableKinds = ["taxonomy", "term", "RSS"]
+disableKinds = ["RSS"]
+
+# Taxonomies: the L-Files section files its posts under plain categories
+# (c-domain-topics/) and hashtags. No other Magazine content uses them.
+[taxonomies]
+  category = "c-domain-topics"
+  tag = "hashtags"
+
+[pagination]
+  pagerSize = 20
 
 [markup]
   [markup.goldmark]

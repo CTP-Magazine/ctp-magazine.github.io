@@ -1,7 +1,7 @@
 <aside class="col col-left">
         <section class="module" aria-label="CTP Magazine Organization">
           <div class="module-title">CTP Magazine Organization</div>
-          <div class="module-body" style="line-height:0;"><a href="https://github.com/CTP-Magazine" target="_blank" rel="noopener" title="CTP Magazine on GitHub — visit the organization page"><img src="assets/branding/ctp-magazine-1254x1254.png" alt="CTP Magazine" width="1254" height="1254" style="display:block; width:100%; height:auto;" /></a></div>
+          <div class="module-body" style="line-height:0;"><a href="https://github.com/CTP-Magazine" target="_blank" rel="noopener" title="CTP Magazine on GitHub — visit the organization page"><img src="/assets/branding/ctp-magazine-1254x1254.png" alt="CTP Magazine" width="1254" height="1254" style="display:block; width:100%; height:auto;" /></a></div>
         </section>
 
         <section class="module" aria-label="Main menu">
@@ -19,6 +19,22 @@
             <li><a href="/dev-record/">Dev Record</a></li>
           </ul>
         </section>
+
+        {{ if strings.HasPrefix .RelPermalink "/l-files/" }}
+        <section class="module" aria-label="The L-Files">
+          <div class="module-title">The L-Files</div>
+          <ul class="menu">
+            <li><a href="/l-files/">The L-Files<span class="hint">The LinkedIn archive</span></a></li>
+            <li><a href="/l-files/posts/2021/">2021<span class="hint">December 2021 — the pilot year</span></a></li>
+            <li><a href="/l-files/l-articles/">L Articles<span class="hint">LinkedIn Articles — separate from posts</span></a></li>
+            <li><a href="/c-domain-topics/">Topics<span class="hint">Space, UFOs, Health, Biology, Neuroscience…</span></a></li>
+            <li><a href="/hashtags/">Hashtags<span class="hint">Every tag in the archive</span></a></li>
+            <li><a href="/l-files/memoirs-of-drazen/">Memoirs of Drazen<span class="hint">His series on Drazen Premate</span></a></li>
+            <li><a href="/l-files/about/">About the L-Files<span class="hint">What this archive is</span></a></li>
+            <li><a href="/">CTP Magazine<span class="hint">Back to the magazine home</span></a></li>
+          </ul>
+        </section>
+        {{ end }}
 
         <section class="module" id="topics" aria-label="Topics">
           <div class="module-title">Topics</div>
@@ -45,7 +61,7 @@
           <div class="module-title">CTP Ads</div>
           <div class="module-body" style="padding:0">
             <a href="https://linktr.ee/resofactor" target="_blank" rel="noopener noreferrer" style="display:block;line-height:0" aria-label="CTP Energy Science (also called CTPSci) — visit Resofactor on Linktree">
-              <img src="assets/ads/ctpsci.jpg" alt="CTP Energy Science (also called CTPSci) — Share CTP Content. Take the Disclosure out yourself! Get involved with the CTP is Disclosure Movement and CTP-EOS Linux. Get in touch with 'Reso' to find out more." width="154" height="638" loading="lazy" style="display:block;width:100%;height:auto" />
+              <img src="/assets/ads/ctpsci.jpg" alt="CTP Energy Science (also called CTPSci) — Share CTP Content. Take the Disclosure out yourself! Get involved with the CTP is Disclosure Movement and CTP-EOS Linux. Get in touch with 'Reso' to find out more." width="154" height="638" loading="lazy" style="display:block;width:100%;height:auto" />
             </a>
           </div>
         </section>

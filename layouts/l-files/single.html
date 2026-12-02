@@ -1,0 +1,32 @@
+{{ define "main" }}
+<div class="layout">
+{{ partial "sidebar-left.html" . }}
+<main class="col col-center">
+<section class="module" aria-label="{{ .Title }}">
+<div class="module-title">The L-Files</div>
+<div class="module-body">
+<h2>{{ .Title }}</h2>
+<p class="lf-post-meta">{{ .Date.Format "2 January 2006, 15:04" }} · <a href="{{ .Params.permalink }}" target="_blank" rel="noopener">View on LinkedIn</a>{{ with index .Params "c-domain-topics" }} · {{ range $i, $c := . }}{{ if $i }}, {{ end }}<a href="/c-domain-topics/{{ $c | urlize }}/">{{ $c }}</a>{{ end }}{{ end }}{{ with .Params.hashtags }} · {{ range $i, $t := . }}{{ if $i }} {{ end }}<a href="/hashtags/{{ $t | urlize }}/">#{{ $t }}</a>{{ end }}{{ end }}</p>
+{{ with .Params.images }}
+{{ range . }}
+<figure class="lf-image"><img src="{{ .url }}" alt="{{ .alt }}" width="250" /><figcaption>{{ .caption }}</figcaption></figure>
+{{ end }}
+{{ end }}
+{{ with .Params.placeholder }}
+<div class="lf-placeholder"><span class="lf-ph-label">Image to come</span>{{ . }}</div>
+{{ end }}
+{{ .Content }}
+{{ with .Params.source }}
+<div class="lf-source"><span class="lf-source-label">Source:</span> <a href="{{ . }}" target="_blank" rel="noopener">{{ . }}</a></div>
+{{ end }}
+<div class="lf-pager">
+<span>{{ with .PrevInSection }}<a href="{{ .RelPermalink }}">← {{ .Title | truncate 40 }}</a>{{ end }}</span>
+<span><a href="/l-files/">All posts</a></span>
+<span>{{ with .NextInSection }}<a href="{{ .RelPermalink }}">{{ .Title | truncate 40 }} →</a>{{ end }}</span>
+</div>
+</div>
+</section>
+</main>
+{{ partial "sidebar-right.html" . }}
+</div>
+{{ end }}
