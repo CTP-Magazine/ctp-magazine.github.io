@@ -1,26 +1,4 @@
 <aside class="col col-right">
-        {{ if or (strings.HasPrefix .RelPermalink "/l-files/") (eq .Kind "term") (eq .Kind "taxonomy") }}
-        <section class="module" aria-label="Hashtags">
-          <div class="module-title"><a href="/hashtags/">Hashtags</a></div>
-          <div class="module-body">
-            <p class="small muted" style="margin:6px 0 2px">The most-used tags in the archive. Every tag has its own page.</p>
-            <ul class="menu compact">
-            {{ range first 30 (index .Site.Taxonomies "hashtags").ByCount }}
-              <li><a href="{{ .Page.RelPermalink }}">#{{ .Page.Data.Term | replaceRE "^[^/]+/" "" | strings.Title }}</a> <span class="hint">{{ .Count }}</span></li>
-            {{ end }}
-            </ul>
-            <p class="small" style="margin:8px 0 2px"><a href="/hashtags/">All hashtags →</a></p>
-          </div>
-        </section>
-
-        <section class="module" aria-label="Memoirs of Drazen">
-          <div class="module-title"><a href="/l-files/memoirs-of-drazen/">Memoirs of Drazen</a></div>
-          <div class="module-body">
-            <p class="small">Resofactor's series on Drazen Premate — the mentor whose CTP work he continues. None fall in December 2021; the module fills as the archive grows.</p>
-          </div>
-        </section>
-        {{ end }}
-
         <section class="module" id="ctp-music" aria-label="CTP Music">
           <div class="module-title"><a href="https://ctp-music.github.io/" target="_blank" rel="noopener">CTP Music</a></div>
           <div class="module-body">
@@ -305,6 +283,24 @@
             <p style="margin-top:10px;">On CTP Magazine, Club CTP is the membership layer of the magazine itself — the identity that carries across CTP Music, CTP University and the whole CTPVerse. <a href="https://ctp-music.github.io/#club" target="_blank" rel="noopener">See Club CTP on the Music Portal</a></p>
           </div>
         </section>
+        {{ if or (strings.HasPrefix .RelPermalink "/l-files/") (eq .Kind "term") (eq .Kind "taxonomy") }}
+        <section class="module" aria-label="Hashtags">
+          <div class="module-title"><a href="/hashtags/">Hashtags</a></div>
+          <div class="module-body">
+            <p class="small muted" style="margin:6px 0 8px">The most-used tags in the archive. Every tag has its own page.</p>
+            <div class="tag-cloud">
+            {{ $n := 0 }}
+            {{ range (index .Site.Taxonomies "hashtags").ByCount }}
+              {{ if and (gt .Count 2) (lt $n 30) }}
+              <a href="{{ .Page.RelPermalink }}">#{{ .Page.Data.Term | replaceRE "^[^/]+/" "" | strings.Title }}</a>
+              {{ $n = add $n 1 }}
+              {{ end }}
+            {{ end }}
+            </div>
+            <p class="small" style="margin:8px 0 2px"><a href="/hashtags/">All hashtags →</a></p>
+          </div>
+        </section>
+        {{ end }}
 <section class="module" id="support-ctp-paypal" aria-label="Support CTP via PayPal">
           <div class="module-title">Support CTP — PayPal</div>
           <a class="paypal-logo-link" href="https://www.paypal.com/donate?business=ctpenergy@gmail.com" target="_blank" rel="noopener" aria-label="Donate to CTP via PayPal"><span class="paypal-logo" aria-hidden="true"><span class="paypal-mark"><span class="pp pp-dark">P</span><span class="pp pp-light">P</span></span><span class="paypal-word"><span class="pay">Pay</span><span class="pal">Pal</span></span></span></a>
