@@ -1,5 +1,5 @@
 ---
-title: "Here's another ante on the table to consider;"
+title: "Here's Another Ante on the Table to Consider;"
 date: 2021-12-29T16:46:12-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881998789767393280"
 hashtags: []

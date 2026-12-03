@@ -1,5 +1,5 @@
 ---
-title: "Song I recorded while living in Orlando."
+title: "Song I Recorded While Living in Orlando."
 date: 2021-12-28T17:23:39-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881645822686056448"
 source: "https://soundcloud.com/torsioneffect/three-days-ago?si=bce2013888a1430bab907f607fee733e&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing"

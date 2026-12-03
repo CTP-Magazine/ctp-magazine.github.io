@@ -1,5 +1,5 @@
 ---
-title: "Don't really care to be all business no fun here..."
+title: "Don't Really Care to Be All Business No Fun Here..."
 date: 2021-12-28T23:11:21-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881733326164520960"
 hashtags: []

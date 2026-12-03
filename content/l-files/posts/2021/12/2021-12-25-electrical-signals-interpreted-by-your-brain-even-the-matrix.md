@@ -1,5 +1,5 @@
 ---
-title: "Electrical signals interpreted by your brain... even the Matrix blew peoples minds in the late 90s."
+title: "Electrical Signals Interpreted by Your Brain... Even the Matrix Blew Peoples Minds in the Late 90s."
 date: 2021-12-25T04:11:20-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880359268151885824"
 hashtags: []

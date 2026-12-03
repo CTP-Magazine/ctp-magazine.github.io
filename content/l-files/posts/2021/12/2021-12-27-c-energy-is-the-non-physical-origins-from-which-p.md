@@ -1,5 +1,5 @@
 ---
-title: "C-energy is the non-physical origins from which P-energy solar/photonic emissions originates via C-d"
+title: "C-energy Is the Non-Physical Origins from Which P-energy Solar/Photonic Emissions Originates Via C-d"
 date: 2021-12-27T02:06:42-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881052677153796096"
 hashtags: []

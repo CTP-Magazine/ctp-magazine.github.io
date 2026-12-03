@@ -1,5 +1,5 @@
 ---
-title: "Just did non-physical C-energy healing session with Pixie Xele."
+title: "Just Did Non-Physical C-energy Healing Session with Pixie Xele."
 date: 2021-12-29T07:19:00-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881856045690433536"
 hashtags: []

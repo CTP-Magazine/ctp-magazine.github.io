@@ -1,5 +1,5 @@
 ---
-title: "ArcoLinux is one of my favorite Linux distributions."
+title: "ArcoLinux Is One of My Favorite Linux Distributions."
 date: 2021-12-22T05:36:40-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879293580175912960"
 hashtags: []

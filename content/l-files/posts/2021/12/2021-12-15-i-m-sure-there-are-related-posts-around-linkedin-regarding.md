@@ -1,5 +1,5 @@
 ---
-title: "I'm sure there are related posts around LinkedIn regarding this topic, however, I'm quite surprised "
+title: "I'm Sure There Are Related Posts Around LinkedIn Regarding This Topic, However, I'm Quite Surprised "
 date: 2021-12-15T02:53:30-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6876715801479561216"
 source: "https://www.amazon.com/Fourth-Industrial-Revolution-Klaus-Schwab/dp/1524758868"

@@ -1,5 +1,5 @@
 ---
-title: "Guess I have to Meme in the mean time."
+title: "Guess I Have to Meme in the Mean Time."
 date: 2021-12-28T03:00:51-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881428692640260096"
 hashtags: []

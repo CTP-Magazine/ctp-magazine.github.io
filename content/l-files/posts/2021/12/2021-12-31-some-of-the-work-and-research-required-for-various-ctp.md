@@ -1,5 +1,5 @@
 ---
-title: "Some of the work and research required for various CTP Energy Systems Visual Relay Systems were alre"
+title: "Some of the Work and Research Required for Various CTP Energy Systems Visual Relay Systems Were Alre"
 date: 2021-12-31T23:58:39-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882832394525655040"
 hashtags: []

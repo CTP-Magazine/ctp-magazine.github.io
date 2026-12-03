@@ -1,5 +1,5 @@
 ---
-title: "This is true. While we're at it (I'm NOT joking) Google smart toilets."
+title: "This Is True. While We're at It (I'm NOT Joking) Google Smart Toilets."
 date: 2021-12-16T16:57:30-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6877290587737903104"
 hashtags: []

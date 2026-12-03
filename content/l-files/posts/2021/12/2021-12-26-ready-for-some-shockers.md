@@ -1,5 +1,5 @@
 ---
-title: "Ready for some shockers?"
+title: "Ready for Some Shockers?"
 date: 2021-12-26T01:25:53-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880680019274821632"
 hashtags: []

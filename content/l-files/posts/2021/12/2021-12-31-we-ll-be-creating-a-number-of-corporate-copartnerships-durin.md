@@ -1,5 +1,5 @@
 ---
-title: "We'll be creating a number of corporate copartnerships during 2022 interfacing the beginnings of our"
+title: "We'll Be Creating a Number of Corporate Copartnerships During 2022 Interfacing the Beginnings of Our"
 date: 2021-12-31T16:38:05-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882721519454195712"
 hashtags: []

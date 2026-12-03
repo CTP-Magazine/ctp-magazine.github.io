@@ -1,5 +1,5 @@
 ---
-title: "Before I was some way out-there trans-dimensional scientist, I really just wanted to be an electroni"
+title: "Before I Was Some Way Out-There Trans-Dimensional Scientist, I Really Just Wanted to Be an Electroni"
 date: 2021-12-27T00:56:34-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881035027765858304"
 hashtags: []

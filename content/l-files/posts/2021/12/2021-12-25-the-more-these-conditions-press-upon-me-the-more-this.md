@@ -1,5 +1,5 @@
 ---
-title: "The more these conditions press upon me, the more this goes forward, the very thoughts I keep thinki"
+title: "The More These Conditions Press Upon Me, the More This Goes Forward, the Very Thoughts I Keep Thinki"
 date: 2021-12-25T20:00:42-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880598182946992128"
 hashtags: []

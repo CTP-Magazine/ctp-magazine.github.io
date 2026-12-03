@@ -1,5 +1,5 @@
 ---
-title: "Anyone care to wonder why all this mass hysteria is breaking out across the globe now? Would you lik"
+title: "Anyone Care to Wonder Why All This Mass Hysteria Is Breaking Out Across the Globe Now? Would You Lik"
 date: 2021-12-28T04:57:23-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881458022162411521"
 hashtags: ["upgrade", "consciousness", "collapse", "supernova"]

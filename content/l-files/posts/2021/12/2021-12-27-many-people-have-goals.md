@@ -1,5 +1,5 @@
 ---
-title: "Many people have goals."
+title: "Many People Have Goals."
 date: 2021-12-27T14:53:46-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881245715918528512"
 hashtags: []

@@ -1,5 +1,5 @@
 ---
-title: "Every day I'm on here, I really struggle with things. As I'm writing the first CTP Energy Book (not "
+title: "Every Day I'm on Here, I Really Struggle with Things. As I'm Writing the First CTP Energy Book (Not "
 date: 2021-12-31T00:56:13-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882484491823132672"
 hashtags: []

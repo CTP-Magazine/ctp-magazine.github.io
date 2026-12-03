@@ -1,5 +1,5 @@
 ---
-title: "Have you ever wondered why things, buildings, industry, places, cities, etc. often just seem to go t"
+title: "Have You Ever Wondered Why Things, Buildings, Industry, Places, Cities, Etc. Often Just Seem to Go t"
 date: 2021-12-28T13:47:55-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881591532697206784"
 hashtags: []

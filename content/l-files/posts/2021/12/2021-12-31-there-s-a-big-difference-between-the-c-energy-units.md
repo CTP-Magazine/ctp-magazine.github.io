@@ -1,5 +1,5 @@
 ---
-title: "There's a big difference between the C-energy Units that make up the C-mind of men or women."
+title: "There's a Big Difference Between the C-energy Units That Make Up the C-mind of Men Or Women."
 date: 2021-12-31T05:31:00-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882553642344304640"
 hashtags: []

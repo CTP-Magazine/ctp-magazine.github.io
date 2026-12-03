@@ -1,5 +1,5 @@
 ---
-title: "Hire me Reso!"
+title: "Hire Me Reso!"
 date: 2021-12-30T16:25:19-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882355922006482944"
 hashtags: []

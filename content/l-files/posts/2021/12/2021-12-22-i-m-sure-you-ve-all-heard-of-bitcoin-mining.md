@@ -1,5 +1,5 @@
 ---
-title: "I'm sure you've all heard of Bitcoin mining, right? Part of what we're proposing is something else e"
+title: "I'm Sure You've All Heard of Bitcoin Mining, Right? Part of What We're Proposing Is Something Else e"
 date: 2021-12-22T07:51:08-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879327417744392192"
 hashtags: []

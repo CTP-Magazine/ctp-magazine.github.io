@@ -1,5 +1,5 @@
 ---
-title: "This is sooooooooo beyond me. To even begin to explain."
+title: "This Is Sooooooooo Beyond Me. to Even Begin to Explain."
 date: 2021-12-29T04:52:55-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881819284671107072"
 hashtags: []

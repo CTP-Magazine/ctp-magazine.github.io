@@ -1,5 +1,5 @@
 ---
-title: "In partnering with leading aerospace companies across the world, CTP Energy Science will bring forwa"
+title: "In Partnering with Leading Aerospace Companies Across the World, CTP Energy Science Will Bring Forwa"
 date: 2021-12-24T14:14:14-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880148605064355840"
 hashtags: []

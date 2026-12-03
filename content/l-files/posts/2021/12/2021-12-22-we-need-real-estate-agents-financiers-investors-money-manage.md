@@ -1,5 +1,5 @@
 ---
-title: "We need real-estate agents, financiers, investors, money managers, etc. you name, we'll likely need "
+title: "We Need Real-Estate Agents, Financiers, Investors, Money Managers, Etc. You Name, We'll Likely Need "
 date: 2021-12-22T20:01:19-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879511173717467136"
 hashtags: []

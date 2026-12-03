@@ -1,5 +1,5 @@
 ---
-title: "In the technocratic era - I'm all for workspace virtualization."
+title: "In the Technocratic Era - I'm All for Workspace Virtualization."
 date: 2021-12-20T07:33:03-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6878598093147914240"
 hashtags: []

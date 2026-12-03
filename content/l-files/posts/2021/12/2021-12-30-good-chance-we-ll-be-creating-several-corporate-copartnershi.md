@@ -1,5 +1,5 @@
 ---
-title: "Good chance we'll be creating several corporate copartnerships next year tying in what we're doing w"
+title: "Good Chance We'll Be Creating Several Corporate Copartnerships Next Year Tying in What We're Doing w"
 date: 2021-12-30T17:20:16-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882369749838249985"
 hashtags: []

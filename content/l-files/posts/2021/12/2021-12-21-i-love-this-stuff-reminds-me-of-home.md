@@ -1,5 +1,5 @@
 ---
-title: "I love this stuff. Reminds me of home :)"
+title: "I Love This Stuff. Reminds Me of Home :)"
 date: 2021-12-21T12:33:25-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879036068365266944"
 hashtags: []

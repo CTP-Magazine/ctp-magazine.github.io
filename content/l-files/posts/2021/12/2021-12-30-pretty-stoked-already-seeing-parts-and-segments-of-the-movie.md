@@ -1,5 +1,5 @@
 ---
-title: "Pretty stoked already seeing parts and segments of the movie storyboard coming together."
+title: "Pretty Stoked Already Seeing Parts and Segments of the Movie Storyboard Coming Together."
 date: 2021-12-30T04:26:24-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882174998270750720"
 hashtags: []

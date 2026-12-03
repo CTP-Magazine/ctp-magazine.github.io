@@ -1,5 +1,5 @@
 ---
-title: "Imagine my position:"
+title: "Imagine My Position:"
 date: 2021-12-31T03:06:30-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882517276973654016"
 hashtags: []

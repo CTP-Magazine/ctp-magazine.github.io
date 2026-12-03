@@ -1,5 +1,5 @@
 ---
-title: "Wouldn't surprise me if this was Cyber Polygon related."
+title: "Wouldn't Surprise Me If This Was Cyber Polygon Related."
 date: 2021-12-19T03:05:15-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6878168309641072640"
 hashtags: []

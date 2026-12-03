@@ -1,5 +1,5 @@
 ---
-title: "Folks that help me in early phases here..."
+title: "Folks That Help Me in Early Phases Here..."
 date: 2021-12-22T02:08:35-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879241212931506176"
 hashtags: []

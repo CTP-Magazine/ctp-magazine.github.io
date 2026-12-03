@@ -1,5 +1,5 @@
 ---
-title: "What makes a smart investor?"
+title: "What Makes a Smart Investor?"
 date: 2021-12-29T20:11:42-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882050504562618369"
 hashtags: []

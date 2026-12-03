@@ -1,5 +1,5 @@
 ---
-title: "Jeremiah gets it."
+title: "Jeremiah Gets It."
 date: 2021-12-28T00:33:22-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881391579756556288"
 source: "https://www.youtube.com/watch?v=GyAoLvq2m74&t=908s"

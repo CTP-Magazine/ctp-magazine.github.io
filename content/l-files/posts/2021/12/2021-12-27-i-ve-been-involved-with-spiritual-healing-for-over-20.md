@@ -1,5 +1,5 @@
 ---
-title: "I've been involved with spiritual healing for over 20 years."
+title: "I've Been Involved with Spiritual Healing for Over 20 Years."
 date: 2021-12-27T05:00:04-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881096309453938688"
 hashtags: []

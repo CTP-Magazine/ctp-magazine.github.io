@@ -1,5 +1,5 @@
 ---
-title: "Nikola Tesla didn't discovery electricity, but he understood how to use it. To carry it. His applica"
+title: "Nikola Tesla Didn't Discovery Electricity, But He Understood How to Use It. to Carry It. His Applica"
 date: 2021-12-25T22:11:53-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880631197525913600"
 hashtags: []

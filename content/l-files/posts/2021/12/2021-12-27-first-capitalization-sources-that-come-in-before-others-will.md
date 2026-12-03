@@ -1,5 +1,5 @@
 ---
-title: "First capitalization sources that come in before others will be cited in the planned CTP Energy Scie"
+title: "First Capitalization Sources That Come in Before Others Will Be Cited in the Planned CTP Energy Scie"
 date: 2021-12-27T20:31:06-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881330611336835072"
 hashtags: []

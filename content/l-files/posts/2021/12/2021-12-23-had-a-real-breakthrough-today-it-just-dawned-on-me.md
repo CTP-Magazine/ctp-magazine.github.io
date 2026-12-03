@@ -1,5 +1,5 @@
 ---
-title: "Had a real breakthrough today. It just dawned on me earlier."
+title: "Had a Real Breakthrough Today. It Just Dawned on Me Earlier."
 date: 2021-12-23T23:36:31-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879927721389096960"
 hashtags: []

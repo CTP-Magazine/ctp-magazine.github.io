@@ -1,5 +1,5 @@
 ---
-title: "In life, why sell yourself short?"
+title: "In Life, Why Sell Yourself Short?"
 date: 2021-12-21T10:01:21-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6878997801322319872"
 hashtags: []

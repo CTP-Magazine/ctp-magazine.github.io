@@ -1,5 +1,5 @@
 ---
-title: "OMG - there's PORN on your desktop! lol"
+title: "OMG - There's PORN on Your Desktop! Lol"
 date: 2021-12-28T19:12:07-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881673122844557312"
 hashtags: []

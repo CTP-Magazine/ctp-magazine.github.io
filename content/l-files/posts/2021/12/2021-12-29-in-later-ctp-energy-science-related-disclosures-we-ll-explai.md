@@ -1,5 +1,5 @@
 ---
-title: "In later CTP Energy Science related disclosures, we'll explain exactly how drugs, psychedelics, etc."
+title: "In Later CTP Energy Science Related Disclosures, We'll Explain Exactly How Drugs, Psychedelics, Etc."
 date: 2021-12-29T02:13:47-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881779236600868864"
 hashtags: []

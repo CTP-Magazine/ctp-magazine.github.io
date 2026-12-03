@@ -1,5 +1,5 @@
 ---
-title: "I've given the information already on topics the world over have wondered about their entire lives f"
+title: "I've Given the Information Already on Topics the World Over Have Wondered About Their Entire Lives f"
 date: 2021-12-25T19:04:21-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880584002026143744"
 hashtags: []

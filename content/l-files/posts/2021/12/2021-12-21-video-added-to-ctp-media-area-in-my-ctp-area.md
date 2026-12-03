@@ -1,5 +1,5 @@
 ---
-title: "Video added to CTP media area in my CTP area description."
+title: "Video Added to CTP Media Area in My CTP Area Description."
 date: 2021-12-21T10:17:19-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879001818630897664"
 hashtags: []

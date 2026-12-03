@@ -1,5 +1,5 @@
 ---
-title: "We have the capacity to bring UNIVERSAL education to Earth and introduce humankind to entirely new u"
+title: "We Have the Capacity to Bring UNIVERSAL Education to Earth and Introduce Humankind to Entirely New u"
 date: 2021-12-25T18:39:36-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880577776089346048"
 hashtags: []

@@ -1,5 +1,5 @@
 ---
-title: "I've just attached a tri-fold brochure .pdf that Drazen drafted up while he was with us to the media"
+title: "I've Just Attached a Tri-Fold Brochure .Pdf That Drazen Drafted Up While He Was with Us to the Media"
 date: 2021-12-21T21:28:48-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879170805201272832"
 hashtags: []

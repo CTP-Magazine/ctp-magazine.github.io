@@ -1,5 +1,5 @@
 ---
-title: "What is Group C-energy Attraction or GCA?"
+title: "What Is Group C-energy Attraction Or GCA?"
 date: 2021-12-27T01:42:02-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881046470502449152"
 hashtags: []

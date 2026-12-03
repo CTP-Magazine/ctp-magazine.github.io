@@ -1,5 +1,5 @@
 ---
-title: "Many on my list have contacted me directly and asked..."
+title: "Many on My List Have Contacted Me Directly and Asked..."
 date: 2021-12-25T02:16:39-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880330408702173184"
 hashtags: []

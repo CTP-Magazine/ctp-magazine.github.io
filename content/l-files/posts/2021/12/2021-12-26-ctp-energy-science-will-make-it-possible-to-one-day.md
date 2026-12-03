@@ -1,5 +1,5 @@
 ---
-title: "CTP Energy Science will make it possible to one day fully re-rehabilitate violent offenders in ways "
+title: "CTP Energy Science Will Make It Possible to One Day Fully Re-Rehabilitate Violent Offenders in Ways "
 date: 2021-12-26T02:27:03-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880695410738921472"
 hashtags: []

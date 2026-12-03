@@ -1,5 +1,5 @@
 ---
-title: "Croatian born space scientist Drazen Premate, born 100 years after The Father of Modern Electricity "
+title: "Croatian Born Space Scientist Drazen Premate, Born 100 Years After the Father of Modern Electricity "
 date: 2021-12-23T10:04:36-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3AgroupPost%3A76119-6879723394208813056"
 hashtags: []

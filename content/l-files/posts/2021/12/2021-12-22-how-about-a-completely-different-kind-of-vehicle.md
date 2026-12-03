@@ -1,5 +1,5 @@
 ---
-title: "How about a completely DIFFERENT kind of vehicle!?"
+title: "How About a Completely DIFFERENT Kind of Vehicle!?"
 date: 2021-12-22T19:23:55-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879501764794683392"
 hashtags: []

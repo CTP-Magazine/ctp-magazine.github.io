@@ -1,5 +1,5 @@
 ---
-title: "I am the world's leading public scientific authority on UFOs."
+title: "I Am the World's Leading Public Scientific Authority on UFOs."
 date: 2021-12-23T15:08:30-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879799874414632960"
 hashtags: ["world", "scientist"]

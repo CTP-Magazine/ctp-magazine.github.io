@@ -1,5 +1,5 @@
 ---
-title: "Every day and every exchange - I take a look around my list, and some of you out there truly have te"
+title: "Every Day and Every Exchange - I Take a Look Around My List, and Some of You Out There Truly Have Te"
 date: 2021-12-27T01:15:13-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881039722236399616"
 hashtags: []

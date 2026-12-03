@@ -1,5 +1,5 @@
 ---
-title: "I'm looking for space angels."
+title: "I'm Looking for Space Angels."
 date: 2021-12-31T08:07:22-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882592993568681984"
 hashtags: []

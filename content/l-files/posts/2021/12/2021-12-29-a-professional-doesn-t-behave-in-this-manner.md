@@ -1,5 +1,5 @@
 ---
-title: "A professional doesn't behave in this manner"
+title: "A Professional Doesn't Behave in This Manner"
 date: 2021-12-29T05:35:14-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881829934910730240"
 hashtags: []

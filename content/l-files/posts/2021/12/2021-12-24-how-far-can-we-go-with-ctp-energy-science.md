@@ -1,5 +1,5 @@
 ---
-title: "How far can we go with CTP Energy Science?"
+title: "How Far Can We Go with CTP Energy Science?"
 date: 2021-12-24T01:12:09-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879951786455781376"
 hashtags: []

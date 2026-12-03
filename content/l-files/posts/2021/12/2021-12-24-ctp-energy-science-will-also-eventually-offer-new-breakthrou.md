@@ -1,5 +1,5 @@
 ---
-title: "CTP Energy Science will also eventually offer new breakthroughs for elderly care, including day-to-d"
+title: "CTP Energy Science Will Also Eventually Offer New Breakthroughs for Elderly Care, Including Day-to-d"
 date: 2021-12-24T15:41:54-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880170666247774208"
 hashtags: []

@@ -1,5 +1,5 @@
 ---
-title: "Good pages created yesterday for the CTP Energy book."
+title: "Good Pages Created Yesterday for the CTP Energy Book."
 date: 2021-12-25T21:46:35-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880624832191455232"
 hashtags: []

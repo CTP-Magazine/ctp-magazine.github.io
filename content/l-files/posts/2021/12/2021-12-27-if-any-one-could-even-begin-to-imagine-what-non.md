@@ -1,5 +1,5 @@
 ---
-title: "If any one could even begin to imagine what non-physical C-side meant...  I get it. I've studied it "
+title: "If Any One Could Even Begin to Imagine What Non-Physical C-side Meant...  I Get It. I've Studied It "
 date: 2021-12-27T03:34:00-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881074647811530752"
 hashtags: []

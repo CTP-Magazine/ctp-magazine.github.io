@@ -1,5 +1,5 @@
 ---
-title: "Via study and application of CTP Energy Science, within the upcoming two decades or less; will have "
+title: "Via Study and Application of CTP Energy Science, Within the Upcoming Two Decades Or Less; Will Have "
 date: 2021-12-29T00:07:55-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881747561577775104"
 hashtags: []

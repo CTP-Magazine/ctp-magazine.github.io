@@ -1,5 +1,5 @@
 ---
-title: "Other than various goals on my roster and projects I'm working on or working towards, I know nothing"
+title: "Other Than Various Goals on My Roster and Projects I'm Working on Or Working Towards, I Know Nothing"
 date: 2021-12-17T17:26:04-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6877660164275662849"
 hashtags: ["zen"]

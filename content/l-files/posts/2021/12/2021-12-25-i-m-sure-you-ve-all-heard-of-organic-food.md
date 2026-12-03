@@ -1,5 +1,5 @@
 ---
-title: "I'm sure you've all heard of organic food before yes?"
+title: "I'm Sure You've All Heard of Organic Food Before Yes?"
 date: 2021-12-25T02:00:16-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880326284912787457"
 hashtags: []

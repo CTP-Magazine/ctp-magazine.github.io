@@ -1,5 +1,5 @@
 ---
-title: "Management consultants like Roderick are the type of characters we'd love to consider having involve"
+title: "Management Consultants Like Roderick Are the Type of Characters We'd Love to Consider Having Involve"
 date: 2021-12-24T19:57:53-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880235086617415680"
 hashtags: []

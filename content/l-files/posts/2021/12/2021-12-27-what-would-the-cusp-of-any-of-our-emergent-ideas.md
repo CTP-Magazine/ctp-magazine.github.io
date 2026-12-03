@@ -1,5 +1,5 @@
 ---
-title: "What would the cusp of any of our emergent ideas mean?"
+title: "What Would the Cusp of Any of Our Emergent Ideas Mean?"
 date: 2021-12-27T00:37:35-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881030254056488960"
 hashtags: []

@@ -1,5 +1,5 @@
 ---
-title: "Have you ever wondered how (not the hoaxes - the real ones) Crop Circles were formed?"
+title: "Have You Ever Wondered How (Not the Hoaxes - the Real Ones) Crop Circles Were Formed?"
 date: 2021-12-27T22:02:52-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881353706038685696"
 hashtags: []

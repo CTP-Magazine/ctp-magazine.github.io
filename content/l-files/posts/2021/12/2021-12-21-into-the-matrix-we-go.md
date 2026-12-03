@@ -1,5 +1,5 @@
 ---
-title: "Into the Matrix we go"
+title: "Into the Matrix We Go"
 date: 2021-12-21T05:15:02-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6878925747038371840"
 hashtags: []

@@ -1,5 +1,5 @@
 ---
-title: "Around the 1:18-1:20 mark in the mid upper half of the screen,"
+title: "Around the 1:18-1:20 Mark in the Mid Upper Half of the Screen,"
 date: 2021-12-21T06:22:43-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6878942782225022976"
 hashtags: []

@@ -1,5 +1,5 @@
 ---
-title: "Us, eventually. There isn't one vertical that applies to us."
+title: "Us, Eventually. There Isn't One Vertical That Applies to Us."
 date: 2021-12-30T11:52:59-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A6882287384944226304"
 hashtags: []

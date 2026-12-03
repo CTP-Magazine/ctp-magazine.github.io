@@ -1,5 +1,5 @@
 ---
-title: "Kindness and pressure differentials can be a real bitch when you're looking for space angels and mir"
+title: "Kindness and Pressure Differentials Can Be a Real Bitch When You're Looking for Space Angels and Mir"
 date: 2021-12-31T21:31:50-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882795443651137536"
 hashtags: []

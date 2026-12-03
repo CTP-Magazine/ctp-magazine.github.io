@@ -1,5 +1,5 @@
 ---
-title: "sudo pacman -Syu"
+title: "Sudo Pacman -Syu"
 date: 2021-12-24T10:08:37-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880086793241419776"
 hashtags: []

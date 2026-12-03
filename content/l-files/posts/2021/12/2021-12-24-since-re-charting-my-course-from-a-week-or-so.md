@@ -1,5 +1,5 @@
 ---
-title: "Since re-charting my course from a week or so ago from wanna-be Aspiring Linux Professional, to taki"
+title: "Since Re-Charting My Course from a Week Or So Ago from Wanna-Be Aspiring Linux Professional, to Taki"
 date: 2021-12-24T22:17:03-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880270107793342465"
 hashtags: []

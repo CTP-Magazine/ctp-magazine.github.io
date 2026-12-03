@@ -1,5 +1,5 @@
 ---
-title: "The best way to 'shut me' up other than blocking me,"
+title: "The Best Way to 'Shut Me' Up Other Than Blocking Me,"
 date: 2021-12-23T15:56:23-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879811924352212992"
 hashtags: []

@@ -1,5 +1,5 @@
 ---
-title: "An embarrassing topic to say the least;"
+title: "An Embarrassing Topic to Say the Least;"
 date: 2021-12-27T16:51:48-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881275421296496640"
 hashtags: []

@@ -1,5 +1,5 @@
 ---
-title: "I've worked prior with hosting providers such as Host Gator, GoDaddy, and Siteground on a number of "
+title: "I've Worked Prior with Hosting Providers Such As Host Gator, GoDaddy, and Siteground on a Number Of "
 date: 2021-12-16T16:31:56-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6877284154237620224"
 hashtags: []

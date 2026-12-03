@@ -1,5 +1,5 @@
 ---
-title: "Got great tip from this guy https://lnkd.in/gm6XdvJp regarding improvements to my profile."
+title: "Got Great Tip from This Guy https://lnkd.in/gm6XdvJp Regarding Improvements to My Profile."
 date: 2021-12-22T22:01:13-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879541350996557824"
 hashtags: []

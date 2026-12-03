@@ -1,5 +1,5 @@
 ---
-title: "You wanted STAR TREK? CTP Energy Science will offer to our world the fabric of Reality, itself!"
+title: "You Wanted STAR TREK? CTP Energy Science Will Offer to Our World the Fabric of Reality, Itself!"
 date: 2021-12-23T10:12:36-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879725406463897600"
 hashtags: []

@@ -1,5 +1,5 @@
 ---
-title: "We often think about wealth in material terms, assets, portfolios, our job earnings."
+title: "We Often Think About Wealth in Material Terms, Assets, Portfolios, Our Job Earnings."
 date: 2021-12-25T21:55:55-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880627177612709888"
 hashtags: []

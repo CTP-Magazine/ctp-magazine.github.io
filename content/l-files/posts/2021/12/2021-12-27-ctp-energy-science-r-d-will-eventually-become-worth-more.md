@@ -1,5 +1,5 @@
 ---
-title: "CTP Energy Science R&D will eventually become worth more value than the entire global stem cell indu"
+title: "CTP Energy Science R&D Will Eventually Become Worth More Value Than the Entire Global Stem Cell Indu"
 date: 2021-12-27T19:21:04-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881312987152453632"
 hashtags: []

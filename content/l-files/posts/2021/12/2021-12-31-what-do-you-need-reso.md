@@ -1,5 +1,5 @@
 ---
-title: "What do you need Reso?"
+title: "What Do You Need Reso?"
 date: 2021-12-31T02:49:19-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882512954244272128"
 hashtags: []

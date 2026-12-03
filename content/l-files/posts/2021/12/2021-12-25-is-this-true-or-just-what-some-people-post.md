@@ -1,5 +1,5 @@
 ---
-title: "Is this true or just what some people post?"
+title: "Is This True Or Just What Some People Post?"
 date: 2021-12-25T16:27:31-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880544535152336897"
 hashtags: []

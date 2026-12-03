@@ -1,5 +1,5 @@
 ---
-title: "The Cost of CERN: The Large Hadron Collider took a decade to build and cost\u00a0around $4.75 billion. CE"
+title: "The Cost of CERN: The Large Hadron Collider Took a Decade to Build and Cost\u00a0Around $4.75 Billion. CE"
 date: 2021-12-27T19:40:12-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881317800439246848"
 hashtags: []

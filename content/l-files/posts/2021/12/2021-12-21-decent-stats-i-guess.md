@@ -1,5 +1,5 @@
 ---
-title: "Decent stats I guess."
+title: "Decent Stats I Guess."
 date: 2021-12-21T02:05:01-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6878877928155947008"
 hashtags: ["growth", "views", "networking"]

@@ -1,5 +1,5 @@
 ---
-title: "Someone close to Dan Aykroyd heard about our ideas years ago. Went about as far as lump of coal tryi"
+title: "Someone Close to Dan Aykroyd Heard About Our Ideas Years Ago. Went About As Far As Lump of Coal Tryi"
 date: 2021-12-26T00:32:46-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880666651776319488"
 hashtags: []

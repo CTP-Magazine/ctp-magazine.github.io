@@ -1,5 +1,5 @@
 ---
-title: "This is a peek into the home office and main console workspace."
+title: "This Is a Peek Into the Home Office and Main Console Workspace."
 date: 2021-12-30T18:48:51-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882392043117670400"
 hashtags: []

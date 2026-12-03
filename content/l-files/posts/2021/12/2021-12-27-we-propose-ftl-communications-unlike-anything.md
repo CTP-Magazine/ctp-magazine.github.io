@@ -1,5 +1,5 @@
 ---
-title: "We propose FTL communications unlike anything."
+title: "We Propose FTL Communications Unlike Anything."
 date: 2021-12-27T03:40:39-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881076322223853568"
 hashtags: []

@@ -1,5 +1,5 @@
 ---
-title: "Newton's 3 Laws of Motion defined Classic Mechanics."
+title: "Newton's 3 Laws of Motion Defined Classic Mechanics."
 date: 2021-12-23T10:59:06-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879737108978892800"
 hashtags: ["1"]

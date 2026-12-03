@@ -1,5 +1,5 @@
 ---
-title: "Have you ever wondered why hair color turns grey, white, or even falls out? Yet in the TNG era of th"
+title: "Have You Ever Wondered Why Hair Color Turns Grey, White, Or Even Falls Out? Yet in the TNG Era of Th"
 date: 2021-12-28T20:26:07-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881691743645913088"
 hashtags: []

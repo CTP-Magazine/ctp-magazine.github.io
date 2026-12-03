@@ -1,5 +1,5 @@
 ---
-title: "Other areas of CTP Energy Science will be to explore to greater understandings of matters regarding "
+title: "Other Areas of CTP Energy Science Will Be to Explore to Greater Understandings of Matters Regarding "
 date: 2021-12-28T14:11:09-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881597378869129216"
 hashtags: []

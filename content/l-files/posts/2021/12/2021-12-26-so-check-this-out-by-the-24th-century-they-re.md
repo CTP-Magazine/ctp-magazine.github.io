@@ -1,5 +1,5 @@
 ---
-title: "So check this out, by the 24th Century, they're still stuck on neurotransmitters and thinking it's y"
+title: "So Check This Out, by the 24th Century, They're Still Stuck on Neurotransmitters and Thinking It's y"
 date: 2021-12-26T00:40:18-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880668548767719424"
 hashtags: []

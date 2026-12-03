@@ -1,5 +1,5 @@
 ---
-title: "Any Gary Numan fans around? When I first heard Cars when I was 7 years old I was like OMG - wow!"
+title: "Any Gary Numan Fans Around? When I First Heard Cars When I Was 7 Years Old I Was Like OMG - Wow!"
 date: 2021-12-27T23:20:32-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881373249763086336"
 hashtags: []

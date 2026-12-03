@@ -1,5 +1,5 @@
 ---
-title: "Really looking forward to 2022."
+title: "Really Looking Forward to 2022."
 date: 2021-12-30T12:43:20-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882300058209931264"
 hashtags: ["2022"]

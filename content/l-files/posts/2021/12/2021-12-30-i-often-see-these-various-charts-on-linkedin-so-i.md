@@ -1,5 +1,5 @@
 ---
-title: "I often see these various charts on LinkedIn so I thought I'd contribute one of my own. lool"
+title: "I Often See These Various Charts on LinkedIn So I Thought I'd Contribute One of My Own. Lool"
 date: 2021-12-30T13:31:03-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882312064379981824"
 hashtags: []

@@ -1,5 +1,5 @@
 ---
-title: "Why all this bickering these days? Why can't we just focus on going to space (un)like we used to foc"
+title: "Why All This Bickering These Days? Why Can't We Just Focus on Going to Space (Un)Like We Used to Foc"
 date: 2021-12-31T17:47:36-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882739015473213440"
 hashtags: []

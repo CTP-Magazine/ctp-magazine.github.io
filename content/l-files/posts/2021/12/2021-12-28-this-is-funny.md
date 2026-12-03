@@ -1,5 +1,5 @@
 ---
-title: "This is funny."
+title: "This Is Funny."
 date: 2021-12-28T18:02:13-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881655531543527424"
 hashtags: []

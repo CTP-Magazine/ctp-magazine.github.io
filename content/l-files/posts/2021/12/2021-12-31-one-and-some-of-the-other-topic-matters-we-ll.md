@@ -1,5 +1,5 @@
 ---
-title: "One and some of the other topic matters we'll eventually discuss and explain via CTP Energy Science "
+title: "One and Some of the Other Topic Matters We'll Eventually Discuss and Explain Via CTP Energy Science "
 date: 2021-12-31T06:24:10-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882567024636108800"
 hashtags: []

@@ -1,5 +1,5 @@
 ---
-title: "Many see Genius and character qualities on social media that relate to on-world success; current soc"
+title: "Many See Genius and Character Qualities on Social Media That Relate to on-World Success; Current Soc"
 date: 2021-12-28T13:23:23-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881585361269596160"
 hashtags: []

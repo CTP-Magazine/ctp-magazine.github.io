@@ -1,5 +1,5 @@
 ---
-title: "My ante as Drazen's protege? I am the only one that spearheads CTP Energy Science in the entire worl"
+title: "My Ante As Drazen's Protege? I Am the Only One That Spearheads CTP Energy Science in the Entire Worl"
 date: 2021-12-29T03:58:11-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881805510757117952"
 hashtags: []

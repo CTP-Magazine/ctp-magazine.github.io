@@ -1,5 +1,5 @@
 ---
-title: "Via new understandings made possible with CTP Energy Science, we can explain them all."
+title: "Via New Understandings Made Possible with CTP Energy Science, We Can Explain Them All."
 date: 2021-12-29T16:37:45-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881996660516388864"
 hashtags: []

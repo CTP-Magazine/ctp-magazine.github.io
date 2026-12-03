@@ -1,5 +1,5 @@
 ---
-title: "Don't talk about gravity modulation craft. That just seems crazy."
+title: "Don't Talk About Gravity Modulation Craft. That Just Seems Crazy."
 date: 2021-12-17T22:09:13-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6877731422312955904"
 hashtags: []

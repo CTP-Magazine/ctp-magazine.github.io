@@ -1,5 +1,5 @@
 ---
-title: "The irony is rather significant."
+title: "The Irony Is Rather Significant."
 date: 2021-12-29T08:19:41-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881871320045367296"
 hashtags: []

@@ -1,5 +1,5 @@
 ---
-title: "Where does CTP Energy Science position itself with the various religions of the world?"
+title: "Where Does CTP Energy Science Position Itself with the Various Religions of the World?"
 date: 2021-12-23T13:21:37-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879772977177739268"
 hashtags: []

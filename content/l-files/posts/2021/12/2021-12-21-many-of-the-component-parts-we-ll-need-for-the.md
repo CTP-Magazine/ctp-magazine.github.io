@@ -1,5 +1,5 @@
 ---
-title: "Many of the component parts we'll need for the CTP gravity control system, will need to be made with"
+title: "Many of the Component Parts We'll Need for the CTP Gravity Control System, Will Need to Be Made With"
 date: 2021-12-21T12:36:23-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879036814527729664"
 hashtags: []

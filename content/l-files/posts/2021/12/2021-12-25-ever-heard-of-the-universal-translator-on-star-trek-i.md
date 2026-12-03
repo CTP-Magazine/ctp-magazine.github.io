@@ -1,5 +1,5 @@
 ---
-title: "Ever heard of the Universal Translator on Star Trek? I'm sure most of us have by now."
+title: "Ever Heard of the Universal Translator on Star Trek? I'm Sure Most of Us Have by Now."
 date: 2021-12-25T16:54:19-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880551281027624960"
 hashtags: []

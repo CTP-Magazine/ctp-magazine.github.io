@@ -1,5 +1,5 @@
 ---
-title: "I'm not going to go into all kinds of bingo lingo - I'll just say this for the evening and be done w"
+title: "I'm Not Going to Go Into All Kinds of Bingo Lingo - I'll Just Say This for the Evening and Be Done w"
 date: 2021-12-27T03:46:04-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881077683908829184"
 hashtags: []

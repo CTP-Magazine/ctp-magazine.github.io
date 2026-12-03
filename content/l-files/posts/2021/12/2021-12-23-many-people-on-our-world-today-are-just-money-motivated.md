@@ -1,5 +1,5 @@
 ---
-title: "Many people on our world today are just money motivated."
+title: "Many People on Our World Today Are Just Money Motivated."
 date: 2021-12-23T15:17:02-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879802021491412993"
 hashtags: []

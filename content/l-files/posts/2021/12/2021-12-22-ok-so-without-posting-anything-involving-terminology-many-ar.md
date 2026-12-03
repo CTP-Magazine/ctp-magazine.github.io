@@ -1,5 +1,5 @@
 ---
-title: "Ok, so without posting anything involving terminology many are still struggling to process..."
+title: "Ok, So Without Posting Anything Involving Terminology Many Are Still Struggling to Process..."
 date: 2021-12-22T17:28:22-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879472685567631360"
 hashtags: []

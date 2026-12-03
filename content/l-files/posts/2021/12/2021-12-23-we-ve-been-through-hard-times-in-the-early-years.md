@@ -1,5 +1,5 @@
 ---
-title: "We've been through hard times in the early years, especially when the first responses started coming"
+title: "We've Been Through Hard Times in the Early Years, Especially When the First Responses Started Coming"
 date: 2021-12-23T04:08:20-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879633735436914688"
 hashtags: []

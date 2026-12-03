@@ -1,5 +1,5 @@
 ---
-title: "What is Reality? What do we really know of it?"
+title: "What Is Reality? What Do We Really Know of It?"
 date: 2021-12-21T14:36:40-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879067085721489409"
 hashtags: []

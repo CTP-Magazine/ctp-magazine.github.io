@@ -1,5 +1,5 @@
 ---
-title: "Inventor meets with an investment board."
+title: "Inventor Meets with an Investment Board."
 date: 2021-12-22T06:24:04-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879305509699248128"
 hashtags: []

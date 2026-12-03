@@ -1,5 +1,5 @@
 ---
-title: "The success of ever hoping to become an advanced space-faring civilization via what CTP Energy Scien"
+title: "The Success of Ever Hoping to Become an Advanced Space-Faring Civilization Via What CTP Energy Scien"
 date: 2021-12-22T14:37:32-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879429692059987968"
 hashtags: []

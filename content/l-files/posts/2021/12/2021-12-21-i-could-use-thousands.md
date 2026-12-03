@@ -1,5 +1,5 @@
 ---
-title: "I could use thousands. :)"
+title: "I Could Use Thousands. :)"
 date: 2021-12-21T14:45:12-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879069232517259264"
 hashtags: []

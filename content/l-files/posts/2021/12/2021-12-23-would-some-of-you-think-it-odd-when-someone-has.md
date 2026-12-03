@@ -1,5 +1,5 @@
 ---
-title: "Would some of you think it odd when someone has"
+title: "Would Some of You Think It Odd When Someone Has"
 date: 2021-12-23T17:03:00-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879828687840256000"
 hashtags: ["faith", "future", "innovation", "technology", "entrepreneurship"]

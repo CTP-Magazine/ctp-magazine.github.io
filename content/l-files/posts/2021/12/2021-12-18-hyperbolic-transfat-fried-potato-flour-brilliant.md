@@ -1,5 +1,5 @@
 ---
-title: "Hyperbolic transfat fried potato flour. Brilliant."
+title: "Hyperbolic Transfat Fried Potato Flour. Brilliant."
 date: 2021-12-18T18:11:48-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6878034064826269696"
 hashtags: []

@@ -1,5 +1,5 @@
 ---
-title: "I've actually had many people inbox me, showing passionate interest in things I'm working on. Overwh"
+title: "I've Actually Had Many People Inbox Me, Showing Passionate Interest in Things I'm Working on. Overwh"
 date: 2021-12-28T19:45:46-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881681587965042688"
 hashtags: []

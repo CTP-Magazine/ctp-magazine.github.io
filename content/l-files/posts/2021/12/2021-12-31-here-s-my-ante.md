@@ -1,5 +1,5 @@
 ---
-title: "Here's my ante:"
+title: "Here's My Ante:"
 date: 2021-12-31T20:21:28-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882777736272736256"
 source: "https://www.reportlinker.com/p05960044/Global-Skydiving-Equipment-Industry.html?utm_source=GNW"

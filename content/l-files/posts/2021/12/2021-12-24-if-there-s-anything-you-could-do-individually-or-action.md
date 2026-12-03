@@ -1,5 +1,5 @@
 ---
-title: "If there's anything you could do individually or Action Items needed for instruction:"
+title: "If There's Anything You Could Do Individually Or Action Items Needed for Instruction:"
 date: 2021-12-24T13:47:06-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880141776775200768"
 hashtags: []

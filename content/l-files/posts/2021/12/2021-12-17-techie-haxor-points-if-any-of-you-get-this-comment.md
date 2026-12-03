@@ -1,5 +1,5 @@
 ---
-title: "Techie-haxor points if any of you get this Comment, I posted elsewhere on LinkedIn..."
+title: "Techie-Haxor Points If Any of You Get This Comment, I Posted Elsewhere on LinkedIn..."
 date: 2021-12-17T08:51:45-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6877530733196439552"
 hashtags: []

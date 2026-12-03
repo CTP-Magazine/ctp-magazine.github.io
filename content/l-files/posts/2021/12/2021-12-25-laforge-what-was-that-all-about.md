@@ -1,5 +1,5 @@
 ---
-title: "LAFORGE: What was that all about?"
+title: "LAFORGE: What Was That All About?"
 date: 2021-12-25T22:40:10-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880638315482124288"
 hashtags: []

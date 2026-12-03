@@ -1,5 +1,5 @@
 ---
-title: "CYLON - Cybernetic Life Node aka toaster."
+title: "CYLON - Cybernetic Life Node Aka Toaster."
 date: 2021-12-16T23:29:05-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A6877389134193852416"
 hashtags: ["2045", "avatar", "virtualself"]

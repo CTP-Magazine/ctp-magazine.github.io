@@ -1,5 +1,5 @@
 ---
-title: "This is some of my wife's music."
+title: "This Is Some of My Wife's Music."
 date: 2021-12-25T13:30:27-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880499974031970304"
 hashtags: []

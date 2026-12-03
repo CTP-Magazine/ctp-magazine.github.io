@@ -1,5 +1,5 @@
 ---
-title: "Have you ever wondered why it is you can't seem to remember most of your dreams and how they often s"
+title: "Have You Ever Wondered Why It Is You Can't Seem to Remember Most of Your Dreams and How They Often s"
 date: 2021-12-22T15:33:46-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879443844287594496"
 hashtags: ["dreams"]

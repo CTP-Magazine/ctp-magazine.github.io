@@ -1,5 +1,5 @@
 ---
-title: "Before I return to C-domain this evening, yes, I'm definitely doing something wrong on LinkedIn."
+title: "Before I Return to C-domain This Evening, Yes, I'm Definitely Doing Something Wrong on LinkedIn."
 date: 2021-12-31T08:49:54-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882603699307347968"
 hashtags: []

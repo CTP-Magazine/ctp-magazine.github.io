@@ -1,5 +1,5 @@
 ---
-title: "CTP Energy Science will also provide training and educational materials to inmates currently incarce"
+title: "CTP Energy Science Will Also Provide Training and Educational Materials to Inmates Currently Incarce"
 date: 2021-12-24T13:59:12-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880144820690673664"
 hashtags: []

@@ -1,5 +1,5 @@
 ---
-title: "Going back past some of my archives and records I still have, I will say I have at least have Master"
+title: "Going Back Past Some of My Archives and Records I Still Have, I Will Say I Have at Least Have Master"
 date: 2021-12-25T03:48:48-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880353598795067392"
 hashtags: []

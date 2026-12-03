@@ -1,5 +1,5 @@
 ---
-title: "There they go with the brain thing again."
+title: "There They Go with the Brain Thing Again."
 date: 2021-12-30T04:48:47-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882180633649532928"
 hashtags: []

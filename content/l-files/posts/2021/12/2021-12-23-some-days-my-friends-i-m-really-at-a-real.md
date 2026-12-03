@@ -1,5 +1,5 @@
 ---
-title: "Some days my friends, I'm really at a real loss about things."
+title: "Some Days My Friends, I'm Really at a Real Loss About Things."
 date: 2021-12-23T22:20:28-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879908579667775488"
 hashtags: []

@@ -1,5 +1,5 @@
 ---
-title: "A radiologist I know recently said to me that not long ago our body of medical knowledge used to dou"
+title: "A Radiologist I Know Recently Said to Me That Not Long Ago Our Body of Medical Knowledge Used to Dou"
 date: 2021-12-17T22:26:34-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6877735791129346048"
 hashtags: []

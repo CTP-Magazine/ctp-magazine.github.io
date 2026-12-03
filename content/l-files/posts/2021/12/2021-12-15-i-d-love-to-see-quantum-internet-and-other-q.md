@@ -1,5 +1,5 @@
 ---
-title: "I'd love to see Quantum Internet and other Q-based systems hacked if possible as they're rolled out."
+title: "I'd Love to See Quantum Internet and Other Q-Based Systems Hacked If Possible As They're Rolled Out."
 date: 2021-12-15T15:34:17-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6876907259406929920"
 hashtags: []

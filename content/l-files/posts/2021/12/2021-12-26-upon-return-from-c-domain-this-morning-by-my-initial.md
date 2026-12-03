@@ -1,5 +1,5 @@
 ---
-title: "Upon return from C-domain this morning, by my initial estimates I've made at least 500 new discoveri"
+title: "Upon Return from C-domain This Morning, by My Initial Estimates I've Made at Least 500 New Discoveri"
 date: 2021-12-26T13:50:39-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880867445565861888"
 hashtags: ["terrestrial", "time", "discovery", "discoveries", "discovering", "research", "breakthroughs"]

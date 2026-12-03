@@ -1,5 +1,5 @@
 ---
-title: "Made another significant CEMAS #discovery a few hours ago for new healing applications."
+title: "Made Another Significant CEMAS #discovery a Few Hours Ago for New Healing Applications."
 date: 2021-12-28T17:44:39-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881651110155718656"
 hashtags: ["discovery"]

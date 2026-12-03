@@ -1,5 +1,5 @@
 ---
-title: "We plan to introduce a new form of learning to our world, which is even better than the limbic neura"
+title: "We Plan to Introduce a New Form of Learning to Our World, Which Is Even Better Than the Limbic Neura"
 date: 2021-12-26T14:57:26-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880884251378647040"
 hashtags: ["learning", "education", "realities", "cdomain"]

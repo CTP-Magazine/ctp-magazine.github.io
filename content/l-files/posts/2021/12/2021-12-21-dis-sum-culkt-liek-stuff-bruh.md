@@ -1,5 +1,5 @@
 ---
-title: "Dis sum culkt liek stuff bruh"
+title: "Dis Sum Culkt Liek Stuff Bruh"
 date: 2021-12-21T22:30:00-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879186206714933248"
 hashtags: []

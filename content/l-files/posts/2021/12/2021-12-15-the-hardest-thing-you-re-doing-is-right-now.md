@@ -1,5 +1,5 @@
 ---
-title: "The hardest thing you're doing is right now!"
+title: "The Hardest Thing You're Doing Is Right Now!"
 date: 2021-12-15T05:00:39-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6876747801175355392"
 hashtags: []

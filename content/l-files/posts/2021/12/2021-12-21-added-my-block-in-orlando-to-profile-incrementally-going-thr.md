@@ -1,5 +1,5 @@
 ---
-title: "Added my block in Orlando to profile. Incrementally going through my experience."
+title: "Added My Block in Orlando to Profile. Incrementally Going Through My Experience."
 date: 2021-12-21T03:58:14-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6878906417823272960"
 hashtags: []

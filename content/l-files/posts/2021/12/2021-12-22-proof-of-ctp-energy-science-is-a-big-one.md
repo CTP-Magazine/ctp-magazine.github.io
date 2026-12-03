@@ -1,5 +1,5 @@
 ---
-title: "Proof of CTP Energy Science is a big one."
+title: "Proof of CTP Energy Science Is a Big One."
 date: 2021-12-22T08:42:29-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879340342760620032"
 hashtags: []

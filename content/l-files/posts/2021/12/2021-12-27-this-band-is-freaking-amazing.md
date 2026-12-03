@@ -1,5 +1,5 @@
 ---
-title: "This band is freaking amazing"
+title: "This Band Is Freaking Amazing"
 date: 2021-12-27T03:13:40-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881069532857802752"
 hashtags: []

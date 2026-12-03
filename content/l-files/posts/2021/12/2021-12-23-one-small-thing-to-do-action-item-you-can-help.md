@@ -1,5 +1,5 @@
 ---
-title: "One small thing to do Action Item you can help me with?"
+title: "One Small Thing to Do Action Item You Can Help Me With?"
 date: 2021-12-23T09:26:52-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879713899323777024"
 hashtags: ["highermind", "hashtag", "highavailability", "hiddenjobs", "godsplan"]

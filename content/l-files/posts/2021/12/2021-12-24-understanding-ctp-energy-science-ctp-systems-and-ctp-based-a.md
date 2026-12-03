@@ -1,5 +1,5 @@
 ---
-title: "Understanding CTP Energy Science, CTP Systems, and CTP based applications will one day allow us to u"
+title: "Understanding CTP Energy Science, CTP Systems, and CTP Based Applications Will One Day Allow Us to u"
 date: 2021-12-24T22:42:02-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880276397013782528"
 hashtags: []

@@ -1,5 +1,5 @@
 ---
-title: "Here's something else to consider, if you would..."
+title: "Here's Something Else to Consider, If You Would..."
 date: 2021-12-23T12:46:12-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879764063107338240"
 hashtags: []

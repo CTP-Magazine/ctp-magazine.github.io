@@ -1,5 +1,5 @@
 ---
-title: "I'm not looking for thanks on this, however it's something I should tell everyone. It's important to"
+title: "I'm Not Looking for Thanks on This, However It's Something I Should Tell Everyone. It's Important To"
 date: 2021-12-23T04:59:58-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879646731106168832"
 hashtags: []

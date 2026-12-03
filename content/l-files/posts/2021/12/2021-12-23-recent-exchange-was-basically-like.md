@@ -1,5 +1,5 @@
 ---
-title: "Recent exchange was basically like"
+title: "Recent Exchange Was Basically Like"
 date: 2021-12-23T16:29:13-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879820186212556800"
 hashtags: []

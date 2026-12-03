@@ -1,5 +1,5 @@
 ---
-title: "Our research reaches into the non-quantum world."
+title: "Our Research Reaches Into the Non-Quantum World."
 date: 2021-12-26T14:51:58-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880882877517574144"
 hashtags: []

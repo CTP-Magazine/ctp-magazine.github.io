@@ -1,5 +1,5 @@
 ---
-title: "What are some of the traits and differences between the people of Earth, and more advanced civilizat"
+title: "What Are Some of the Traits and Differences Between the People of Earth, and More Advanced Civilizat"
 date: 2021-12-22T16:08:07-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879452489524088832"
 hashtags: ["1"]

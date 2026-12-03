@@ -1,5 +1,5 @@
 ---
-title: "This is what we're doing to ourselves? Going into a new age of darkness? Over a disease?"
+title: "This Is What We're Doing to Ourselves? Going Into a New Age of Darkness? Over a Disease?"
 date: 2021-12-25T22:30:11-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880635801344999424"
 hashtags: []

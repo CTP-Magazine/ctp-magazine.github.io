@@ -1,5 +1,5 @@
 ---
-title: "I find it funny to be in this position..."
+title: "I Find It Funny to Be in This Position..."
 date: 2021-12-27T20:14:20-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881326392638750720"
 hashtags: []

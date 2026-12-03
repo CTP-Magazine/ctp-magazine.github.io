@@ -1,5 +1,5 @@
 ---
-title: "Too many abstraction layers."
+title: "Too Many Abstraction Layers."
 date: 2021-12-20T07:44:05-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6878600868166549504"
 hashtags: []

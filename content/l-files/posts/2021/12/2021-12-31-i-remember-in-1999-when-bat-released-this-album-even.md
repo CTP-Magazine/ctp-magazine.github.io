@@ -1,5 +1,5 @@
 ---
-title: "I remember in 1999 when Bat released this album. Even the Industrial contemporary underground scene "
+title: "I Remember in 1999 When Bat Released This Album. Even the Industrial Contemporary Underground Scene "
 date: 2021-12-31T02:01:20-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882500881149919232"
 hashtags: []

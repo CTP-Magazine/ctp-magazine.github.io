@@ -1,5 +1,5 @@
 ---
-title: "Have you ever grieved over the passing of a loved one?"
+title: "Have You Ever Grieved Over the Passing of a Loved One?"
 date: 2021-12-27T19:27:57-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881314719865565184"
 hashtags: []

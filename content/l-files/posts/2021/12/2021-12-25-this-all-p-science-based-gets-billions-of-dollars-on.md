@@ -1,5 +1,5 @@
 ---
-title: "This all P-science based. Gets billions of dollars on investment. Where C is under it all."
+title: "This All P-science Based. Gets Billions of Dollars on Investment. Where C Is Under It All."
 date: 2021-12-25T19:09:11-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880585220056195072"
 hashtags: []

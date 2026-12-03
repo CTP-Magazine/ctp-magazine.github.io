@@ -1,5 +1,5 @@
 ---
-title: "This is Science Fiction via DUNE wiki."
+title: "This Is Science Fiction Via DUNE Wiki."
 date: 2021-12-27T01:26:05-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881042457774063616"
 hashtags: []

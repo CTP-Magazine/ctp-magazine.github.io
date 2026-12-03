@@ -1,5 +1,5 @@
 ---
-title: "Need to be honest..."
+title: "Need to Be Honest..."
 date: 2021-12-29T06:38:12-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881845779695194112"
 hashtags: []

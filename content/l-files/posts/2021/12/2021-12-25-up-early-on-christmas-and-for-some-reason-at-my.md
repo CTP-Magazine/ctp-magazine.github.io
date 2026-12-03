@@ -1,5 +1,5 @@
 ---
-title: "Up early on Christmas and for some reason at my desk, working. Wondering what kind of discoveries wi"
+title: "Up Early on Christmas and for Some Reason at My Desk, Working. Wondering What Kind of Discoveries Wi"
 date: 2021-12-25T12:13:50-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880480693802151936"
 hashtags: []

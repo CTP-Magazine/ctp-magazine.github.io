@@ -1,5 +1,5 @@
 ---
-title: "Anyone has good stats on top Lenovo gaming laptop with highest CPU, RAM, HD space specs?"
+title: "Anyone Has Good Stats on Top Lenovo Gaming Laptop with Highest CPU, RAM, HD Space Specs?"
 date: 2021-12-30T04:15:16-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882172196509249536"
 hashtags: []

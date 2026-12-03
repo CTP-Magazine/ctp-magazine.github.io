@@ -1,5 +1,5 @@
 ---
-title: "It's the questions that haunt me"
+title: "It's the Questions That Haunt Me"
 date: 2021-12-31T01:38:12-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882495056876462080"
 source: "https://www.youtube.com/watch?v=Kpj_sg0zL5U&t=308s"

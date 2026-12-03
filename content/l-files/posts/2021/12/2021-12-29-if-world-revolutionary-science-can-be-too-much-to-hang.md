@@ -1,5 +1,5 @@
 ---
-title: "If world revolutionary science can be too much to hang with that's ok."
+title: "If World Revolutionary Science Can Be Too Much to Hang with That's Ok."
 date: 2021-12-29T01:20:03-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881765712617082880"
 source: "https://soundcloud.com/torsioneffect/good-sex?si=7619c948d44e4a3b90cb792b4616b12d&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing"

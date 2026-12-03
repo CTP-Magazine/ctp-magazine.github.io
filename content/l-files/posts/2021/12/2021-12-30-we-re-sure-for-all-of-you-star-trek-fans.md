@@ -1,5 +1,5 @@
 ---
-title: "We're sure for all of you Star Trek fans you're familiar with the shuttle bays on the Enterprise-D o"
+title: "We're Sure for All of You Star Trek Fans You're Familiar with the Shuttle Bays on the Enterprise-D o"
 date: 2021-12-30T14:42:44-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882330105394298880"
 hashtags: []

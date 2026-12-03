@@ -1,5 +1,5 @@
 ---
-title: "Made a discovery recently and coming to a better understanding of how C-energy amplification via CEM"
+title: "Made a Discovery Recently and Coming to a Better Understanding of How C-energy Amplification Via CEM"
 date: 2021-12-30T12:33:46-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882297648712302592"
 hashtags: []

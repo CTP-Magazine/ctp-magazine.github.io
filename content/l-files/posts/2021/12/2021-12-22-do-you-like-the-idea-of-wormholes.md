@@ -1,5 +1,5 @@
 ---
-title: "Do you like the idea of wormholes?"
+title: "Do You Like the Idea of Wormholes?"
 date: 2021-12-22T20:55:19-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879524765900636160"
 hashtags: []

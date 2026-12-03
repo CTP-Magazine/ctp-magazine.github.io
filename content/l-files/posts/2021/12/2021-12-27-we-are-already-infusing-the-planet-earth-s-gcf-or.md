@@ -1,5 +1,5 @@
 ---
-title: "We are already infusing the planet Earth's GCF or Group C-energy Frequency (GCF) - with non-physical"
+title: "We Are Already Infusing the Planet Earth's GCF Or Group C-energy Frequency (GCF) - with Non-Physical"
 date: 2021-12-27T02:20:23-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881056120253751296"
 hashtags: []

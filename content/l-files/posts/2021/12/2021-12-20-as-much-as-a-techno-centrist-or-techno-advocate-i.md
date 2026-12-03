@@ -1,5 +1,5 @@
 ---
-title: "As much as a techno-centrist or techno-advocate I could ever hope to be; I do not want to put these "
+title: "As Much As a Techno-Centrist Or Techno-Advocate I Could Ever Hope to Be; I Do Not Want to Put These "
 date: 2021-12-20T09:22:12-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6878625559862222848"
 hashtags: []

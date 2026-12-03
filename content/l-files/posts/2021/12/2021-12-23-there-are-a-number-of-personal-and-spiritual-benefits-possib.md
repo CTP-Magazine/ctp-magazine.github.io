@@ -1,5 +1,5 @@
 ---
-title: "There are a number of personal and spiritual benefits possible via CTP Energy Science."
+title: "There Are a Number of Personal and Spiritual Benefits Possible Via CTP Energy Science."
 date: 2021-12-23T12:07:56-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879754434562396160"
 hashtags: []

@@ -1,5 +1,5 @@
 ---
-title: "We could fix this problem in less than 10 years with what I'm working with... but nooooooooooooooooo"
+title: "We Could Fix This Problem in Less Than 10 Years with What I'm Working with... But Nooooooooooooooooo"
 date: 2021-12-30T16:26:47-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882356288005656576"
 hashtags: []

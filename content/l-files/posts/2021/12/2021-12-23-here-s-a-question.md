@@ -1,5 +1,5 @@
 ---
-title: "Here's a question:"
+title: "Here's a Question:"
 date: 2021-12-23T03:17:44-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879621002641457152"
 hashtags: ["highermind"]

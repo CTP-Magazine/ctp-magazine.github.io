@@ -1,5 +1,5 @@
 ---
-title: "In my Attachments is a file called Conditions"
+title: "In My Attachments Is a File Called Conditions"
 date: 2021-12-23T11:35:48-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879746346539200512"
 hashtags: []

@@ -1,5 +1,5 @@
 ---
-title: "A NEW interstellar commerce and space based economy!"
+title: "A NEW Interstellar Commerce and Space Based Economy!"
 date: 2021-12-24T00:50:07-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879946242856775680"
 hashtags: []

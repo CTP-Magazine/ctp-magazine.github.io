@@ -1,5 +1,5 @@
 ---
-title: "Imagine if you would that you had a new product or service you wanted to roll out."
+title: "Imagine If You Would That You Had a New Product Or Service You Wanted to Roll Out."
 date: 2021-12-26T14:06:59-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6880871556906536960"
 hashtags: ["sales", "commerce", "interstellarcommerce"]

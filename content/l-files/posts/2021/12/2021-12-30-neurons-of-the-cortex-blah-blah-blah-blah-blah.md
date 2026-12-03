@@ -1,5 +1,5 @@
 ---
-title: "Neurons of the cortex blah blah blah blah blah"
+title: "Neurons of the Cortex Blah Blah Blah Blah Blah"
 date: 2021-12-30T16:21:09-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6882354873975758849"
 hashtags: []

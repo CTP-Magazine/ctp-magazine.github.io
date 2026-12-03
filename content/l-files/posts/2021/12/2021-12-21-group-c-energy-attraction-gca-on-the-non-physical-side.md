@@ -1,5 +1,5 @@
 ---
-title: "Group C-energy Attraction (GCA) on the non-physical side. It all starts there."
+title: "Group C-energy Attraction (GCA) on the Non-Physical Side. It All Starts There."
 date: 2021-12-21T20:36:16-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879157582011994112"
 source: "http://NewScientist.com"

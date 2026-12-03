@@ -1,5 +1,5 @@
 ---
-title: "I was sitting on the couch earlier, trying not to think about CTP. When you're in my position, it's "
+title: "I Was Sitting on the Couch Earlier, Trying Not to Think About CTP. When You're in My Position, It's "
 date: 2021-12-23T00:42:02-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879581818136485888"
 hashtags: []

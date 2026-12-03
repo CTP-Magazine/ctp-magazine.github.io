@@ -1,5 +1,5 @@
 ---
-title: "Linux is a helluva lot better than Windows."
+title: "Linux Is a Helluva Lot Better Than Windows."
 date: 2021-12-28T17:06:29-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6881641502322237440"
 hashtags: []

@@ -1,5 +1,5 @@
 ---
-title: "When the streets of the cities were once lined with kerosene lamps, the idea of electrical lighting "
+title: "When the Streets of the Cities Were Once Lined with Kerosene Lamps, the Idea of Electrical Lighting "
 date: 2021-12-23T14:12:45-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879785845197561856"
 hashtags: []

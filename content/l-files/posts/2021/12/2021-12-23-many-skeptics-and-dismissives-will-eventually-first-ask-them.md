@@ -1,5 +1,5 @@
 ---
-title: "Many skeptics and dismissives will eventually first ask themselves..."
+title: "Many Skeptics and Dismissives Will Eventually First Ask Themselves..."
 date: 2021-12-23T02:40:09-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879611544121020416"
 hashtags: ["keys", "discovery", "breakthrough"]

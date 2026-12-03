@@ -1,5 +1,5 @@
 ---
-title: "Need a Cold Fusion programmer to see if a prior Cold Fusion site I have is still salvageable. Not su"
+title: "Need a Cold Fusion Programmer to See If a Prior Cold Fusion Site I Have Is Still Salvageable. Not Su"
 date: 2021-12-22T01:34:01-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6879232512737079296"
 hashtags: ["coldfusion"]
