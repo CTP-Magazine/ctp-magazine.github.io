@@ -87,3 +87,4 @@ The site code in this repository is licensed under the **MIT License** (see `LIC
 - CTPIDM: https://ctpidm.github.io/
 - CTPTGP: The Great Pyramid Project & Campus: https://ctp-tgp.github.io/
 - CTPENN: https://ctpenn.github.io/
+- Club CTP: https://club-ctp.github.io/
