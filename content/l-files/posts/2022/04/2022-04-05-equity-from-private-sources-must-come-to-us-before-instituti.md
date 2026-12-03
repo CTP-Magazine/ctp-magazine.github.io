@@ -1,5 +1,5 @@
 ---
-title: "Equity from Private Sources Must Come to Us Before Institutional Capital. the Types of Cofounders We"
+title: "Equity from Private Sources Must Come to Us Before Institutional Capital. The Types of Cofounders We"
 date: 2022-04-05T08:01:23-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6917018337885470720"
 hashtags: []

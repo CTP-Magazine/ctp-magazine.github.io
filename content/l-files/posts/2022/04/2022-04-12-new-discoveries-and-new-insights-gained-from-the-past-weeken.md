@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-New discoveries and new insights gained from the past weekend, have led me to new insights and at least four to five new discoveries just over the past hour. "
-""
-"All without the need for physical lab equipment or one dime of funding. I see it! This new fork is a major catalyst and switch of direction forward including further understanding into CTP related systems engineering across the tiers. Eureka!
+New discoveries and new insights gained from the past weekend, have led me to new insights and at least four to five new discoveries just over the past hour.
+
+All without the need for physical lab equipment or one dime of funding. I see it! This new fork is a major catalyst and switch of direction forward including further understanding into CTP related systems engineering across the tiers. Eureka!

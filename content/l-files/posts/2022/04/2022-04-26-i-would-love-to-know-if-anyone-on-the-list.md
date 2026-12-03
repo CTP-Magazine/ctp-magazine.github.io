@@ -1,5 +1,5 @@
 ---
-title: "I Would Love to Know If Anyone on the List Has Their Own Money to Fabricate a Spaceship That Uses a "
+title: "I Would Love to Know If Anyone on the List Has Their Own Money to Fabricate a Spaceship That Uses A "
 date: 2022-04-26T20:19:05-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A6924814131896176640"
 hashtags: []

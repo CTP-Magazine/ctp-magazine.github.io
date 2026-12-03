@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Some of the most grievous matters I often face are regarding much of the work and research we are involved with. There are still many matters of social stigma surrounding many of these topics. "
-""
-"The idea that a new vision or new science could have made new headway and gained new insights into many of these various topics still seem outside of the realm of many currently accepted paradigms as is.
+Some of the most grievous matters I often face are regarding much of the work and research we are involved with. There are still many matters of social stigma surrounding many of these topics.
+
+The idea that a new vision or new science could have made new headway and gained new insights into many of these various topics still seem outside of the realm of many currently accepted paradigms as is.

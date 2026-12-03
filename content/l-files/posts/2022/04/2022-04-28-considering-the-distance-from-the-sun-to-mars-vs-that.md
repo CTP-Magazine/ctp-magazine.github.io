@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Considering the distance from the Sun to Mars vs that of Earth, CEMAS™ Power Generation Technologies would make much more sense. "
-""
-"#powergeneration #new #science #energy
+Considering the distance from the Sun to Mars vs that of Earth, CEMAS™ Power Generation Technologies would make much more sense.
+
+\#powergeneration #new #science #energy

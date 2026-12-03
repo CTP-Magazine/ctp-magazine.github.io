@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"To cause at will the birth and death of matter would be man's grandest deed, which would give him the mastery of physical creation, make him fulfill his ultimate destiny.“ - Nikola Tesla"
-""
-"Nikola Tesla's prediction and foretelling of Drazen's discovery of the Unified Field Theory, represented by the CTP Energy Cycle™. (https://lnkd.in/eWwDrevV)
+"To cause at will the birth and death of matter would be man's grandest deed, which would give him the mastery of physical creation, make him fulfill his ultimate destiny.“ - Nikola Tesla
+
+Nikola Tesla's prediction and foretelling of Drazen's discovery of the Unified Field Theory, represented by the CTP Energy Cycle™. [link](https://lnkd.in/eWwDrevV)

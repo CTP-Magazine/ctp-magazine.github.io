@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-There was Einstein. Drazen completed Newton's, Einstein's, and Tesla's work. What did he get for any of it? Nothing. Because Drazen did not conform to the norm. Drazen went where no other field of science has gone before."
-""
-"#tesla
+There was Einstein. Drazen completed Newton's, Einstein's, and Tesla's work. What did he get for any of it? Nothing. Because Drazen did not conform to the norm. Drazen went where no other field of science has gone before.
+
+\#tesla

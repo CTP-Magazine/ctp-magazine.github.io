@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Better to migrate the people via new science and new vision. "
-""
-"#science #people
+Better to migrate the people via new science and new vision.
+
+\#science #people

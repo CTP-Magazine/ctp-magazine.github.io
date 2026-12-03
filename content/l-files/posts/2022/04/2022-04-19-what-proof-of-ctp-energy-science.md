@@ -7,12 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"What proof of CTP Energy Science?""
-""
-"At a cosmic scale, if T-energy doesn't read it from C-domain, the non-physical C-patterns will not be "coded in" to physical, P, reality.  "
-""
-"#science #energy "
-""
-""
-""
-"https://lnkd.in/e7cEGZsA
+"What proof of CTP Energy Science?"
+
+At a cosmic scale, if T-energy doesn't read it from C-domain, the non-physical C-patterns will not be "coded in" to physical, P, reality.
+
+\#science #energy
+
+https://lnkd.in/e7cEGZsA

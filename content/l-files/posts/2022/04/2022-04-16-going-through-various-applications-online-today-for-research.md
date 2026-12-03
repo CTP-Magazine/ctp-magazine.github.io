@@ -7,8 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Going through various applications online today for research support. "
-""
-"I wonder if/whom will have the foresight to see and understand the depths of what we propose for the future. We are a field of science like no other on our planet today. "
-""
-"#research #science #future #researchanddevelopment
+Going through various applications online today for research support.
+
+I wonder if/whom will have the foresight to see and understand the depths of what we propose for the future. We are a field of science like no other on our planet today.
+
+\#research #science #future #researchanddevelopment

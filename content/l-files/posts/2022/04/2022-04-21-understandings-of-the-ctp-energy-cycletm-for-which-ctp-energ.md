@@ -7,9 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Understandings of the CTP Energy Cycle™ for which CTP Energy Science is named after does not use conventional methods such as solar, wind, hydroelectric, or other known forms of energy today. "
-""
-"CTP proposals are an entirely new alternative unlike anything else."
-""
-""
-"#science #energy #solar #solarenergy #solarpanels #solar #sustainable #sustanability #technology #innovation
+Understandings of the CTP Energy Cycle™ for which CTP Energy Science is named after does not use conventional methods such as solar, wind, hydroelectric, or other known forms of energy today.
+
+CTP proposals are an entirely new alternative unlike anything else.
+
+\#science #energy #solar #solarenergy #solarpanels #solar #sustainable #sustanability #technology #innovation

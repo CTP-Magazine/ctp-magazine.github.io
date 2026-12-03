@@ -1,5 +1,5 @@
 ---
-title: "The Global Anti-Aging Industry Alone with Worth $300 Billion in Recent Figures. WAKE UP LINKEDIN!"
+title: "The Global Anti-Aging Industry Alone with Worth $300 Billion in Recent Figures. Wake Up LinkedIn!"
 date: 2022-04-30T14:29:22-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6926175672092512256"
 hashtags: []

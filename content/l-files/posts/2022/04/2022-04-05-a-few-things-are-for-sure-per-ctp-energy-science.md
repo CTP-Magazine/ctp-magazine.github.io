@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-A few things are for sure per CTP Energy Science valuation..."
-""
-"...you just simply cannot modulate gravitational forces or travel FTL by squeezing produce in your hands.
+A few things are for sure per CTP Energy Science valuation...
+
+...you just simply cannot modulate gravitational forces or travel FTL by squeezing produce in your hands.

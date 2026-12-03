@@ -7,6 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Uh huh. Guess what they really are?"
-"Guess who understands them better than anyone else?"
-"Spell it out in three letters that don't start with a "U".
+Uh huh. Guess what they really are?
+
+Guess who understands them better than anyone else?
+
+Spell it out in three letters that don't start with a "U".

@@ -7,10 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-It is with a rather heavy heart I have some rather sad news to share..."
-""
-"Donatello, the chihuahua passed Feb 21st, of this year 2022. Please check out "Donatello's World" on YouTube."
-""
-"Donatello was a rescue chihuahua and his owners are still working doggie rescue via his Facebook page. He was a great little guy."
-""
-"https://lnkd.in/gj3qS_Nc
+It is with a rather heavy heart I have some rather sad news to share...
+
+Donatello, the chihuahua passed Feb 21st, of this year 2022. Please check out "Donatello's World" on YouTube.
+
+Donatello was a rescue chihuahua and his owners are still working doggie rescue via his Facebook page. He was a great little guy.
+
+https://lnkd.in/gj3qS_Nc

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-When modulation of CTP (anti)gravitic forces engages, one does not want or wish to be in the immediate outside vicinity of such a craft. Radiation is not the issue. "
-""
-"The reported exposure effects and side effects are T-energy related.
+When modulation of CTP (anti)gravitic forces engages, one does not want or wish to be in the immediate outside vicinity of such a craft. Radiation is not the issue.
+
+The reported exposure effects and side effects are T-energy related.

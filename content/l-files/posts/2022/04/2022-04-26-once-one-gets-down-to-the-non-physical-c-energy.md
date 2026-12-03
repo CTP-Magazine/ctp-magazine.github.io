@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Once one gets down to the non-physical C-energy and T-energy it's over. All of their physics experiments at that point no longer matter."
-""
-"#energy #physics #nonphysics
+Once one gets down to the non-physical C-energy and T-energy it's over. All of their physics experiments at that point no longer matter.
+
+\#energy #physics #nonphysics

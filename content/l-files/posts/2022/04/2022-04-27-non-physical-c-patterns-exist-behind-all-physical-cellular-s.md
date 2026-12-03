@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Biology", "Technology"]
 lane: "general"
 ---
 
-Non-physical C-patterns exist behind all physical cellular structures, including DNA, RNA, and all nucleotides; down to the complex and basic molecules, the elements, atoms, and the corresponding non-physical codes below the quantum layer, past the T-threshold of our physical p-reality. "
-""
-"The emergence of CTP Energy Science defines the next century and the future. "
-""
-"#science #scienceandtechnology #energy #future #bioengineering
+Non-physical C-patterns exist behind all physical cellular structures, including DNA, RNA, and all nucleotides; down to the complex and basic molecules, the elements, atoms, and the corresponding non-physical codes below the quantum layer, past the T-threshold of our physical p-reality.
+
+The emergence of CTP Energy Science defines the next century and the future.
+
+\#science #scienceandtechnology #energy #future #bioengineering

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Their graduate schools and their institutions and the majority of your currently accepted worldviews did not produce Drazen's genius of discovering the Unified Field Theory represented by Drazen's discovery of the CTP Energy Cycle™."
-""
-"Only individuality and ingenuity did.
+Their graduate schools and their institutions and the majority of your currently accepted worldviews did not produce Drazen's genius of discovering the Unified Field Theory represented by Drazen's discovery of the CTP Energy Cycle™.
+
+Only individuality and ingenuity did.

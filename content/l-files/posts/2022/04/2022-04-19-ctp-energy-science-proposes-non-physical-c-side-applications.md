@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-CTP Energy Science proposes non-physical C-side applications as well."
-""
-"#energy #science
+CTP Energy Science proposes non-physical C-side applications as well.
+
+\#energy #science

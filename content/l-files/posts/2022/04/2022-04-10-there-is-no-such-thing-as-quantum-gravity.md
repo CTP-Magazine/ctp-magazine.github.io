@@ -7,5 +7,6 @@ c-domain-topics: ["Technology"]
 lane: "general"
 ---
 
-There is no such thing as Quantum Gravity."
-"The universe is not a hologram.
+There is no such thing as Quantum Gravity.
+
+The universe is not a hologram.

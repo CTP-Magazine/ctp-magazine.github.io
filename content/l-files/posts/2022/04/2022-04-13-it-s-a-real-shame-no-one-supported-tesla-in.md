@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"It's a real shame no one supported Tesla in his day." I often see posted on social media and in your various free-energy and other fringe groups."
-""
-"And yet if another Nikola Tesla were alive today, I wonder if the same bemoaners would support Nikola Tesla's research today."
-""
-"Honestly, they likely would not. That is why Drazen passed from our world without anyone noticing.
+"It's a real shame no one supported Tesla in his day." I often see posted on social media and in your various free-energy and other fringe groups.
+
+And yet if another Nikola Tesla were alive today, I wonder if the same bemoaners would support Nikola Tesla's research today.
+
+Honestly, they likely would not. That is why Drazen passed from our world without anyone noticing.

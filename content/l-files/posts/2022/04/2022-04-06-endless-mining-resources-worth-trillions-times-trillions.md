@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Endless mining resources: worth trillions times trillions."
-""Forward into the Nth Industrial Revolution™""
-""
-"(https://lnkd.in/gWrM2Uhw)
+Endless mining resources: worth trillions times trillions.
+
+"Forward into the Nth Industrial Revolution™"
+
+[link](https://lnkd.in/gWrM2Uhw)

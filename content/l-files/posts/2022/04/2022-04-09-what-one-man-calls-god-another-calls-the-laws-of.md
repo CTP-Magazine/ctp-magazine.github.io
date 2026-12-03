@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"What one man calls God, another calls the laws of physics.“ - Nikola Tesla"
-""
-""What one man calls non-physics, is the science of God." - Resofactor
+"What one man calls God, another calls the laws of physics.“ - Nikola Tesla
+
+"What one man calls non-physics, is the science of God." - Resofactor

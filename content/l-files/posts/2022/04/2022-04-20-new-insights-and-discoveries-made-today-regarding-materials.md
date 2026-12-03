@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-New insights and discoveries made today regarding materials and fabrication requirements regarding how proposed CEMAS™ Power Generation Technologies will work for no emissions sustainable energy applications."
-""
-" #sustainable #powergeneration #energy
+New insights and discoveries made today regarding materials and fabrication requirements regarding how proposed CEMAS™ Power Generation Technologies will work for no emissions sustainable energy applications.
+
+ #sustainable #powergeneration #energy

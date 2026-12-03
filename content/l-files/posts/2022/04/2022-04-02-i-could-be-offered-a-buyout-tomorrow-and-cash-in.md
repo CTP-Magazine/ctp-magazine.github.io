@@ -7,10 +7,10 @@ c-domain-topics: ["Space", "Technology"]
 lane: "space"
 ---
 
-I could be offered a buyout tomorrow and cash in."
-""
-"No one else would have a freaking clue where to take any of our projects or our ideas or anything forward. "
-""
-"Our vision is unlike any on the entire planet. "
-""
-"We are not just another SaaS app or cellphone app or blockchain thingy. lol
+I could be offered a buyout tomorrow and cash in.
+
+No one else would have a freaking clue where to take any of our projects or our ideas or anything forward.
+
+Our vision is unlike any on the entire planet.
+
+We are not just another SaaS app or cellphone app or blockchain thingy. lol

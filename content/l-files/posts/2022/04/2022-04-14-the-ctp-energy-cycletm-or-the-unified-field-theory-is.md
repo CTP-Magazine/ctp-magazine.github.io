@@ -9,16 +9,14 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-The CTP Energy Cycle™ or the Unified Field Theory is summarized in one simple, elegant expression; CTP: the Theory of Everything."
-""
-""
-""The Standard Model of particle physics is the most successful scientific theory of all time. It describes how everything in the universe is made of 12 different types of matter particles, interacting with three forces, all bound together by a rather special particle called the Higgs boson. It’s the pinnacle of 400 years of science and gives the correct answer to hundreds of thousands of experiments. "
-""
-"In this explainer, Cambridge University physicist David Tong recreates the model, piece by piece, to provide some intuition for how the fundamental building blocks of our universe fit together. At the end of the video, he also points out what’s missing from the model and what work is left to do in order to complete the Theory of Everything.""
-""
-""
-"Please, feel free. Watch this video. "
-""
-"Many will no doubt come to understand "why" and "how" Drazen solved the missing pieces: the non-physical C-energy and T-energy. Simple. Elegant. "
-""
-"#science #energy
+The CTP Energy Cycle™ or the Unified Field Theory is summarized in one simple, elegant expression; CTP: the Theory of Everything.
+
+"The Standard Model of particle physics is the most successful scientific theory of all time. It describes how everything in the universe is made of 12 different types of matter particles, interacting with three forces, all bound together by a rather special particle called the Higgs boson. It’s the pinnacle of 400 years of science and gives the correct answer to hundreds of thousands of experiments.
+
+In this explainer, Cambridge University physicist David Tong recreates the model, piece by piece, to provide some intuition for how the fundamental building blocks of our universe fit together. At the end of the video, he also points out what’s missing from the model and what work is left to do in order to complete the Theory of Everything."
+
+Please, feel free. Watch this video.
+
+Many will no doubt come to understand "why" and "how" Drazen solved the missing pieces: the non-physical C-energy and T-energy. Simple. Elegant.
+
+\#science #energy

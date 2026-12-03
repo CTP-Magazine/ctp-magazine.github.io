@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Our science could save billions in costs and space-based operations alone."
-""
-"https://lnkd.in/enC6RmVp
+Our science could save billions in costs and space-based operations alone.
+
+https://lnkd.in/enC6RmVp

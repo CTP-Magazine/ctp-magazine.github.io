@@ -1,5 +1,5 @@
 ---
-title: "FTL Space Travel Does NOT Involve Speed. #travel"
+title: "FTL Space Travel Does Not Involve Speed. #travel"
 date: 2022-04-26T22:25:58-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6924846060553039872"
 hashtags: ["travel"]

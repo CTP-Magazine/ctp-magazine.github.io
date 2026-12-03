@@ -7,16 +7,20 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Many involved in the sciences are obsessed with several matters they regard as..."
-" "
-""violating the laws of Relativity" "
-""violating the laws of thermodynamics""
-""violating the laws of causality""
-""violating the laws of physics""
-""violating the laws of (insert here)""
-""
-"and the like. "
-""
-"What our new science proposes effectively does not "violate the laws..." of anything. Non-physical laws go around physical laws completely." - Resofactor"
-""
-"#science
+Many involved in the sciences are obsessed with several matters they regard as...
+
+"violating the laws of Relativity"
+
+"violating the laws of thermodynamics"
+
+"violating the laws of causality"
+
+"violating the laws of physics"
+
+"violating the laws of (insert here)"
+
+and the like.
+
+What our new science proposes effectively does not "violate the laws..." of anything. Non-physical laws go around physical laws completely." - Resofactor
+
+\#science

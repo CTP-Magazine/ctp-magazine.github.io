@@ -7,8 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Think landing rockets back on station is impressive?"
-""
-"Just wait until the day comes when our research is funded and in time we produce new spacecraft capable of traveling from 0 mph to Mach 40 in less than one second. "
-""
-"https://lnkd.in/eqxUxCqE
+Think landing rockets back on station is impressive?
+
+Just wait until the day comes when our research is funded and in time we produce new spacecraft capable of traveling from 0 mph to Mach 40 in less than one second.
+
+https://lnkd.in/eqxUxCqE

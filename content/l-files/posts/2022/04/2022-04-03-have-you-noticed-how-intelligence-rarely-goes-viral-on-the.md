@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Have you noticed how intelligence rarely goes viral on the web or TV but stupidity, uselessness, dumbness, or craziness does?"
-""
-"A nation or a civilization becomes like the content of the media representing it.
+Have you noticed how intelligence rarely goes viral on the web or TV but stupidity, uselessness, dumbness, or craziness does?
+
+A nation or a civilization becomes like the content of the media representing it.

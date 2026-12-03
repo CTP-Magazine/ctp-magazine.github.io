@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Remove the main wings, the outboard engines, and the stabilizers. No emissions. "
-""
-"To some, this may sound crazy, to me... the pure genius of new science."
-""
-"#science #aircraft #airtravel
+Remove the main wings, the outboard engines, and the stabilizers. No emissions.
+
+To some, this may sound crazy, to me... the pure genius of new science.
+
+\#science #aircraft #airtravel

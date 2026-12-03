@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-"Full understanding of the CTP Energy Cycle™ will allow us to directly control the gravitational forces as a new form of propulsion applied directly to CTP-powered craft thus revolutionizing space travel." - Resofactor"
-""
-"#travel #energy #space #spacetechnology #spaceindustry #spaceexploration #spacex #spaceflight #spacecraft #spacesustainability #spacetourism
+"Full understanding of the CTP Energy Cycle™ will allow us to directly control the gravitational forces as a new form of propulsion applied directly to CTP-powered craft thus revolutionizing space travel." - Resofactor
+
+\#travel #energy #space #spacetechnology #spaceindustry #spaceexploration #spacex #spaceflight #spacecraft #spacesustainability #spacetourism

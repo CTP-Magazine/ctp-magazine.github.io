@@ -7,7 +7,8 @@ c-domain-topics: ["CTP", "Business"]
 lane: "general"
 ---
 
-A business interest recently sent me an email to the effect..."
-""Reso, what are the assets, etc., etc., etc.?""
-""
-"Various CTP Energy Science applications can be scaled across at least 16 industries by my initial counts. Possibly more.
+A business interest recently sent me an email to the effect...
+
+"Reso, what are the assets, etc., etc., etc.?"
+
+Various CTP Energy Science applications can be scaled across at least 16 industries by my initial counts. Possibly more.

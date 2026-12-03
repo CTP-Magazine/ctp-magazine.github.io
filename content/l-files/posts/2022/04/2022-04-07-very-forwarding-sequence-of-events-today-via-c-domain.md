@@ -7,10 +7,12 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Very forwarding sequence of events today via C-domain. "
-"Three cofounder applications were received today alone. "
-""
-"Working on getting a podcast/interview set up."
-"Will post links event information when confirmed. "
-""
-"Hope your day is going well LinkedIn-ers.
+Very forwarding sequence of events today via C-domain.
+
+Three cofounder applications were received today alone.
+
+Working on getting a podcast/interview set up.
+
+Will post links event information when confirmed.
+
+Hope your day is going well LinkedIn-ers.

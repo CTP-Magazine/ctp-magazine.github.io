@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Life is really a trip some days folks. Please enjoy your Saturday! :)"
-""
-"I am going to attempt to find myself something to get in trouble with or just enough! lol Have fun! ❤ 😜 😍
+Life is really a trip some days folks. Please enjoy your Saturday! :)
+
+I am going to attempt to find myself something to get in trouble with or just enough! lol Have fun! ❤ 😜 😍

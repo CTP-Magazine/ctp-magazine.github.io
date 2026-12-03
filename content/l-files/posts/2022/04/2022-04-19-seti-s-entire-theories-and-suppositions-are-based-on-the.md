@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-SETI's entire theories and suppositions are based on the principles that advanced civilizations across the universe use radio waves and radio telescopes or parts of the EM spectrum to communicate across vast intergalactic distances. They do not."
-""
-"#SETI #ET #civilizations #universe #radio #radioastronomy #communication #communications #telecommunication #telecommunications
+SETI's entire theories and suppositions are based on the principles that advanced civilizations across the universe use radio waves and radio telescopes or parts of the EM spectrum to communicate across vast intergalactic distances. They do not.
+
+\#SETI #ET #civilizations #universe #radio #radioastronomy #communication #communications #telecommunication #telecommunications

@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Very, very small view of the possible future..."
-""
-""
-"#energy #energyaccess #energydemand #alternativeenergy #alternativefuels #alternatives #alternative #disruption #disruptiveinnovation #disruptivetechnologies #disruptive #disruptivetechnology #disrupt #disruptors #disruptivetech #disruptiveleadership #disruptivethinking #disrupt "
-"#sustainability #sustainable #sustainablecities  #future #sustainabilitymatters #sustainablefuture #sustainableinnovation #disruptivesuccessor
+Very, very small view of the possible future...
+
+\#energy #energyaccess #energydemand #alternativeenergy #alternativefuels #alternatives #alternative #disruption #disruptiveinnovation #disruptivetechnologies #disruptive #disruptivetechnology #disrupt #disruptors #disruptivetech #disruptiveleadership #disruptivethinking #disrupt
+
+\#sustainability #sustainable #sustainablecities  #future #sustainabilitymatters #sustainablefuture #sustainableinnovation #disruptivesuccessor

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-CTP Energy Science will require different alloys for different reasons most notably their various non-physical C and T properties. Completely different field(s) of materials sciences from our current understandings of materials sciences. "
-""
-"#science #energy #materialscience #materialsscience
+CTP Energy Science will require different alloys for different reasons most notably their various non-physical C and T properties. Completely different field(s) of materials sciences from our current understandings of materials sciences.
+
+\#science #energy #materialscience #materialsscience

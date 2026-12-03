@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-I was recently DM'd "What does it take to become a cofounder with CTP?" towards our CTP Energy Science Mission? (https://lnkd.in/epd8J93g)"
-""
-"A fugton of "risk", personal investment, and stake-in-the-game! As well as the commitment and effort to match. No stake? No commitment? No effort? No place.
+I was recently DM'd "What does it take to become a cofounder with CTP?" towards our CTP Energy Science Mission? [link](https://lnkd.in/epd8J93g)
+
+A fugton of "risk", personal investment, and stake-in-the-game! As well as the commitment and effort to match. No stake? No commitment? No effort? No place.

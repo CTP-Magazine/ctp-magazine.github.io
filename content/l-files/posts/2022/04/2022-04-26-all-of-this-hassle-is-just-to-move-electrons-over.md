@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-All of this hassle is just to move electrons over a conductor. Purely ridiculous. "
-""
-"https://lnkd.in/e42GHesC
+All of this hassle is just to move electrons over a conductor. Purely ridiculous.
+
+https://lnkd.in/e42GHesC

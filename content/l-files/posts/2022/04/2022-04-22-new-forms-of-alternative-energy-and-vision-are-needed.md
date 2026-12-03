@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-New forms of alternative energy and vision are needed. "
-""
-"#alternativeenergy
+New forms of alternative energy and vision are needed.
+
+\#alternativeenergy

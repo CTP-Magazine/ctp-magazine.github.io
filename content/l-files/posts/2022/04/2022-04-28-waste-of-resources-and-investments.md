@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Waste of resources and investments. "
-""
-"#investments #resources #resourcesharing #resourcemanagement
+Waste of resources and investments.
+
+\#investments #resources #resourcesharing #resourcemanagement

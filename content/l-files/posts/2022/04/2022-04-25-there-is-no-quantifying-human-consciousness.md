@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Neuroscience", "Technology"]
 lane: "general"
 ---
 
-There is no "quantifying human consciousness." "
-""
-"Non-physical C-energy Units which make up the human non-physical C-body are not bound to quantum states. "
-""
-"#energy #consciousness #science
+There is no "quantifying human consciousness."
+
+Non-physical C-energy Units which make up the human non-physical C-body are not bound to quantum states.
+
+\#energy #consciousness #science

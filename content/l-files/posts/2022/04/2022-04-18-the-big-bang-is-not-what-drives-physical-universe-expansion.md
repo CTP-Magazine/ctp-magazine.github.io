@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-The Big Bang is not what drives physical universe expansion. There was never such an event. These matters also do not take into account the millions of C-energy Frequency Ranges of C-domain. "
-""
-"(https://lnkd.in/efPZiTBU)"
-""
-"#event #energy
+The Big Bang is not what drives physical universe expansion. There was never such an event. These matters also do not take into account the millions of C-energy Frequency Ranges of C-domain.
+
+[link](https://lnkd.in/efPZiTBU)
+
+\#event #energy

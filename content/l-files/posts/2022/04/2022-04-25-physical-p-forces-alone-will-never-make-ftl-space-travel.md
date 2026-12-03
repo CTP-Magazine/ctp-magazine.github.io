@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Physical p-forces alone will never make FTL space travel possible. "
-""
-"#travel #space #spacetourism
+Physical p-forces alone will never make FTL space travel possible.
+
+\#travel #space #spacetourism

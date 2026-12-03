@@ -7,8 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Maybe we should not be putting so much space junk in low earth orbit?"
-""
-""There are no rules, or even guidelines, about which satellite has the right of way in such scenarios.""
-""
-"The same guidelines for air traffic or maritime traffic should common sensically apply: the vehicle or satellite with the least maneuverability has the right-of-way.
+Maybe we should not be putting so much space junk in low earth orbit?
+
+"There are no rules, or even guidelines, about which satellite has the right of way in such scenarios."
+
+The same guidelines for air traffic or maritime traffic should common sensically apply: the vehicle or satellite with the least maneuverability has the right-of-way.

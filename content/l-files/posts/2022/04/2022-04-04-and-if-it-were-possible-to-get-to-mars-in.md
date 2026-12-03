@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-And if it were possible to get to Mars in 30 minutes or less or even a few moments with the realization of a new field of science?"
-""
-"The idea of being adrift THREE years at a time or even several months (at best) via current limitations of current conventional space systems and approaches, frankly, is quite insane.
+And if it were possible to get to Mars in 30 minutes or less or even a few moments with the realization of a new field of science?
+
+The idea of being adrift THREE years at a time or even several months (at best) via current limitations of current conventional space systems and approaches, frankly, is quite insane.

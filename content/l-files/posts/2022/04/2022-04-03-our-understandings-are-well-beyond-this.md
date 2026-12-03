@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Our understandings are well beyond this..."
-""
-"https://lnkd.in/e7x3x_id
+Our understandings are well beyond this...
+
+https://lnkd.in/e7x3x_id

@@ -7,12 +7,12 @@ c-domain-topics: ["Technology"]
 lane: "general"
 ---
 
-Future interview and podcast requests will no longer be through protracted measures or lengthy form applications or filling out YOUR scheduling software. "
-""
-"Then nine days later you don't even give me the consideration of forwarding your podcast application, to begin with. "
-""
-"If you want me for an interview or a guest spot on your podcast, these matters can be done with higher efficiency and simple "Yes, ok what time?" Done. "
-""
-"I have ZERO interest in filling out your scheduling software for an appointment."
-""
-"#future #software #podcast #interview
+Future interview and podcast requests will no longer be through protracted measures or lengthy form applications or filling out YOUR scheduling software.
+
+Then nine days later you don't even give me the consideration of forwarding your podcast application, to begin with.
+
+If you want me for an interview or a guest spot on your podcast, these matters can be done with higher efficiency and simple "Yes, ok what time?" Done.
+
+I have ZERO interest in filling out your scheduling software for an appointment.
+
+\#future #software #podcast #interview

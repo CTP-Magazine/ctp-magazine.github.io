@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Image for the linked article \u2014 description to be filled in."
 ---
 
-Newton's Three Laws of Motion defined a leap in our understandings of physics and remain just as relevant today as they were hundreds of years ago. "
-""
-"CTP Energy Science has 10 non-physical laws defining a new era. - http://bit.ly/9yNSSP - #science
+Newton's Three Laws of Motion defined a leap in our understandings of physics and remain just as relevant today as they were hundreds of years ago.
+
+CTP Energy Science has 10 non-physical laws defining a new era. - http://bit.ly/9yNSSP - #science

@@ -7,11 +7,12 @@ c-domain-topics: ["Film"]
 lane: "general"
 ---
 
-"Why" I am struggling some days to find funding for our research or our proposed media productions is often beyond me. We have the next best thing since the freaking X-files. IRL. (https://lnkd.in/eTwqErDb)"
-""
-""
-"How much did X-Files make?"
-""
-"The X-Files (film)"
-"Budget $66 million"
-"Box office $189.2 million
+"Why" I am struggling some days to find funding for our research or our proposed media productions is often beyond me. We have the next best thing since the freaking X-files. IRL. [link](https://lnkd.in/eTwqErDb)
+
+How much did X-Files make?
+
+The X-Files (film)
+
+Budget $66 million
+
+Box office $189.2 million

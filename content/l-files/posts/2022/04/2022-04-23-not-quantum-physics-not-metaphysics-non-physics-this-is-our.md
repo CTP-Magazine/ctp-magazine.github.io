@@ -7,9 +7,8 @@ c-domain-topics: ["CTP", "Neuroscience", "Technology"]
 lane: "general"
 ---
 
-"Not quantum physics, not metaphysics, non-physics": this is our motto."
-""
-"A different science entirely applies to Consciousness, the CTP Energy Science; the science of non-physics, C-energy, and non-physical C-domain."
-""
-""
-"#science #energy #consciousness #consciousplanet #paradigm  #paradigmshift #thought #mindset #mindsetreset #mindsetmentor #mindsetmatters #mindsetshift #mindsetcreator
+"Not quantum physics, not metaphysics, non-physics": this is our motto.
+
+A different science entirely applies to Consciousness, the CTP Energy Science; the science of non-physics, C-energy, and non-physical C-domain.
+
+\#science #energy #consciousness #consciousplanet #paradigm  #paradigmshift #thought #mindset #mindsetreset #mindsetmentor #mindsetmatters #mindsetshift #mindsetcreator

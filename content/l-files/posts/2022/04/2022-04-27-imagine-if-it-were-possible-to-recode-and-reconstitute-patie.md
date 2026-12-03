@@ -7,9 +7,8 @@ c-domain-topics: ["CTP", "Health"]
 lane: "general"
 ---
 
-Imagine if it were possible to "recode" and reconstitute patients' own damaged or diseased organs via CTP Energy Science's proposed CTP "bioregenesis" vision?"
-""
-""
-"https://lnkd.in/es9V2Tee"
-""
-"#science #vision #biotech #biotechnology #innovation #health
+Imagine if it were possible to "recode" and reconstitute patients' own damaged or diseased organs via CTP Energy Science's proposed CTP "bioregenesis" vision?
+
+https://lnkd.in/es9V2Tee
+
+\#science #vision #biotech #biotechnology #innovation #health

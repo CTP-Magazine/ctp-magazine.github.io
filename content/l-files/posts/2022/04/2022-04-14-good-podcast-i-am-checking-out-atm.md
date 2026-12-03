@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Good podcast I am checking out atm. "
-""
-"#podcast
+Good podcast I am checking out atm.
+
+\#podcast

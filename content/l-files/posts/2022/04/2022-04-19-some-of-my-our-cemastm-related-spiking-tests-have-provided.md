@@ -7,7 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Some of my-our CEMAS™ related "spiking" tests have provided positive results this evening. A most welcome and pleasant (un)expected discovery. These results will forward us into the future. New areas of research will open."
-""
-""
-"#science #energy #researchanddevelopment #research #powergeneration #power #poweringthefuture #powerfortodayandtomorrow #future
+Some of my-our CEMAS™ related "spiking" tests have provided positive results this evening. A most welcome and pleasant (un)expected discovery. These results will forward us into the future. New areas of research will open.
+
+\#science #energy #researchanddevelopment #research #powergeneration #power #poweringthefuture #powerfortodayandtomorrow #future

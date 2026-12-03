@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Happy Keppler-22b Day! "
-""
-"(https://lnkd.in/eVi7Ty4h) "
-""
-"#earthday2022 #earthday #earthweek #keppler22b #earthandspacesciences #scienceandenvironment #earth #spaceindustry #spacetechnology
+Happy Keppler-22b Day!
+
+[link](https://lnkd.in/eVi7Ty4h)
+
+\#earthday2022 #earthday #earthweek #keppler22b #earthandspacesciences #scienceandenvironment #earth #spaceindustry #spacetechnology

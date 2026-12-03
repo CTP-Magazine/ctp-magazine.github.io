@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Great message!"
-""
-"To that, I will add... "If we can attain intergalactic space travel in our lifetimes, and we have a good part of the pieces figured out how to attain such travel, considering that matter alone combined with our CTP Energy Science vision is enough reason to attempt in the effort, to go for it!"
+Great message!
+
+To that, I will add... "If we can attain intergalactic space travel in our lifetimes, and we have a good part of the pieces figured out how to attain such travel, considering that matter alone combined with our CTP Energy Science vision is enough reason to attempt in the effort, to go for it!"

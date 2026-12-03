@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Far out stuff, huh? lol"
-""
-"Enjoy your dinner, folks.
+Far out stuff, huh? lol
+
+Enjoy your dinner, folks.

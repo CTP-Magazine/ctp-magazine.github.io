@@ -7,21 +7,24 @@ c-domain-topics: ["UFOs"]
 lane: "general"
 ---
 
-Gonzo journalism and gaslighting at its finest. "
-""
-""
-""Dude, totally!" With that, we return to the day's "real" news."
-""
-"Update at 3:10 p.m. ET. And One Final Thing About The Lights:"
-"Several commenters have joked about the lights aboard the Starhip Enterprise. How about the ones on that alien ship in Close Encounters of the Third Kind?"
-""
-""
-"Talk about lights."
-"PR Newswire/HBO"
-"Update at 1:40 p.m. ET. More On The Debate Over Lights:"
-"Astrophysicist Adam Frank at the 13.7 blog agrees with those who question why any such visitors would put lights on their ships. As he says:"
-""Yeah. Good point. Are the aliens scared of running into a deer?""
-""
-"#journalism #pr "
-""
-"https://lnkd.in/ezfYJkjh
+Gonzo journalism and gaslighting at its finest.
+
+"Dude, totally!" With that, we return to the day's "real" news.
+
+Update at 3:10 p.m. ET. And One Final Thing About The Lights:
+
+Several commenters have joked about the lights aboard the Starhip Enterprise. How about the ones on that alien ship in Close Encounters of the Third Kind?
+
+Talk about lights.
+
+PR Newswire/HBO
+
+Update at 1:40 p.m. ET. More On The Debate Over Lights:
+
+Astrophysicist Adam Frank at the 13.7 blog agrees with those who question why any such visitors would put lights on their ships. As he says:
+
+"Yeah. Good point. Are the aliens scared of running into a deer?"
+
+\#journalism #pr
+
+https://lnkd.in/ezfYJkjh

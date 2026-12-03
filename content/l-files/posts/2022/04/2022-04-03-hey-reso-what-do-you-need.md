@@ -7,6 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Hey Reso, what do you need?""
-"Obviously, I need a thneed. "
-"For a thneed, is a wonderful thing, indeed.
+"Hey Reso, what do you need?"
+
+Obviously, I need a thneed.
+
+For a thneed, is a wonderful thing, indeed.

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Motivating social media posts won't lead us to travel across the universe. Only our science will. It's worth billions likely more. "
-""
-"#science #travel #socialmedia #scienceandtechnology
+Motivating social media posts won't lead us to travel across the universe. Only our science will. It's worth billions likely more.
+
+\#science #travel #socialmedia #scienceandtechnology

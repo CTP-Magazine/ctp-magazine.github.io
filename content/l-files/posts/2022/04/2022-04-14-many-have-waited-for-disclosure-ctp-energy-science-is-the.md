@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "UFOs"]
 lane: "disclosure"
 ---
 
-Many have waited for Disclosure. CTP Energy Science is the science of Disclosure. Advanced civilizations use C-technologies which are at the core of our research."
-""
-"#research #science #energy #researchanddevelopment #innovation  #paradigmshift #paradigm
+Many have waited for Disclosure. CTP Energy Science is the science of Disclosure. Advanced civilizations use C-technologies which are at the core of our research.
+
+\#research #science #energy #researchanddevelopment #innovation  #paradigmshift #paradigm

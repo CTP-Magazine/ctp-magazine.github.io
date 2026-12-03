@@ -7,10 +7,10 @@ c-domain-topics: ["CTP", "Business"]
 lane: "general"
 ---
 
-Many of our quests for sustainability and "clean energy" unfortunately are all coming from rather similar places of thinking. "
-""
-"Not just in terms of energy, industry, or market; however, the ENTIRE concept of energy generation from an understanding of physics to physical forces. To our world. Something is OUT-OF-SYNC! We ALL feel it."
-""
-"As boastful as this may sound to many, many of your ideas for energy and a sustainable vision of the future towards tomorrow are "out of step" with both nature, and natural law, along-and with the nature of reality - a certain holism is missing. This is where CTP Energy Science differs from all."
-""
-"#sustainability #sustainable #energy #future #cleanenergy  #science
+Many of our quests for sustainability and "clean energy" unfortunately are all coming from rather similar places of thinking.
+
+Not just in terms of energy, industry, or market; however, the ENTIRE concept of energy generation from an understanding of physics to physical forces. To our world. Something is OUT-OF-SYNC! We ALL feel it.
+
+As boastful as this may sound to many, many of your ideas for energy and a sustainable vision of the future towards tomorrow are "out of step" with both nature, and natural law, along-and with the nature of reality - a certain holism is missing. This is where CTP Energy Science differs from all.
+
+\#sustainability #sustainable #energy #future #cleanenergy  #science

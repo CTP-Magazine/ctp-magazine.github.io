@@ -7,7 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Our science and understanding can make this possible for a fraction of the costs and at fractions less worth of the risks. Win-win."
-""
-""
-"#science #energy #power #spacetravel #spaceindustry #spacetechnology #spaceexploration #spacetourism
+Our science and understanding can make this possible for a fraction of the costs and at fractions less worth of the risks. Win-win.
+
+\#science #energy #power #spacetravel #spaceindustry #spacetechnology #spaceexploration #spacetourism

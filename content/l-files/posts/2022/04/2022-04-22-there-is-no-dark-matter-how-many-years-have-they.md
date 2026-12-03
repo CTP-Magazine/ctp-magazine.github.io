@@ -7,9 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-There is no "dark matter". How many years have they been after this? How many decades have they been looking? "
-""
-"Physical sciences attempting to compensate for non-physical phenomena and forces do not work. These matters are rather elementary, my dear social media."
-""
-""
-"#work #socialmedia #linkedinnews #linkedin #linkedinarticle #twitter #twitternews #science #astrophysics #particlephysics
+There is no "dark matter". How many years have they been after this? How many decades have they been looking?
+
+Physical sciences attempting to compensate for non-physical phenomena and forces do not work. These matters are rather elementary, my dear social media.
+
+\#work #socialmedia #linkedinnews #linkedin #linkedinarticle #twitter #twitternews #science #astrophysics #particlephysics

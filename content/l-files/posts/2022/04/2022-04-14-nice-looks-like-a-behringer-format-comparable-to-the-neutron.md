@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Nice. Looks like a Behringer format comparable to the Neutron and in Eurorack format. Nice. Patchable, too. "
-""
-"https://lnkd.in/ec2--cn5
+Nice. Looks like a Behringer format comparable to the Neutron and in Eurorack format. Nice. Patchable, too.
+
+https://lnkd.in/ec2--cn5

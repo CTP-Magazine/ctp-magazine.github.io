@@ -7,13 +7,12 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-In a manner yes. Earth is a form of a C-entity."
-""
-"For all physical matter and atoms that consist of the entirety of the structure and composition of planet Earth, there are entire groupings of non-physical C-energy Units existing behind all physical matter and atoms giving Earth its own unique overall C-energy Frequency. "
-""
-"Knowing Earth's unique GCF is how other advanced civilizations in C-domain can find us and travel here instantaneously via their C-body or via a physical CTP Energy-powered craft using the C-energy Frequency Modulator™. "
-""
-"Each unique solar or planetary body and other across our universe has its own unique C-energy Frequency no other has."
-""
-""
-"#energy #solar #travel #spacetravel #cdomain
+In a manner yes. Earth is a form of a C-entity.
+
+For all physical matter and atoms that consist of the entirety of the structure and composition of planet Earth, there are entire groupings of non-physical C-energy Units existing behind all physical matter and atoms giving Earth its own unique overall C-energy Frequency.
+
+Knowing Earth's unique GCF is how other advanced civilizations in C-domain can find us and travel here instantaneously via their C-body or via a physical CTP Energy-powered craft using the C-energy Frequency Modulator™.
+
+Each unique solar or planetary body and other across our universe has its own unique C-energy Frequency no other has.
+
+\#energy #solar #travel #spacetravel #cdomain

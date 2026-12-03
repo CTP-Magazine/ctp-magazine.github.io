@@ -7,7 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Non-physical C creates P via T."
-""
-""
-"#science #space #reality
+Non-physical C creates P via T.
+
+\#science #space #reality

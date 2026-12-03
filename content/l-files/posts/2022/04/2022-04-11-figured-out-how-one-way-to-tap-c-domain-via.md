@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Figured out how (one way) to tap C-domain via the CTP Energy Cycle™ and via CEMAS™ to produce a minimal amount of power over the weekend, thus validating C and P sides and both positions of Rule 10 of  CTP Energy Science. "
-""
-"Demonstrably validating a number of Drazen's theories. Challenges are in realizing more amplification and fine-tuning CEMAS™. Progress is slow, however, certain.
+Figured out how (one way) to tap C-domain via the CTP Energy Cycle™ and via CEMAS™ to produce a minimal amount of power over the weekend, thus validating C and P sides and both positions of Rule 10 of  CTP Energy Science.
+
+Demonstrably validating a number of Drazen's theories. Challenges are in realizing more amplification and fine-tuning CEMAS™. Progress is slow, however, certain.

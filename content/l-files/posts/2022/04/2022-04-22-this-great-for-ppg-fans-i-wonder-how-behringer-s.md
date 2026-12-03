@@ -7,7 +7,6 @@ c-domain-topics: ["Technology"]
 lane: "general"
 ---
 
-This great for PPG fans. I wonder how Behringer's offering will compare to the original hardware or the Waldorf VSTi software?"
-""
-""
-"https://lnkd.in/edJZbBEH
+This great for PPG fans. I wonder how Behringer's offering will compare to the original hardware or the Waldorf VSTi software?
+
+https://lnkd.in/edJZbBEH

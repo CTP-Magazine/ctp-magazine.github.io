@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Relying on rocketry-based propulsion for these projects is definitely delusional. Another more efficient form of propulsion technology will be required. "
-""
-"#projects #technology
+Relying on rocketry-based propulsion for these projects is definitely delusional. Another more efficient form of propulsion technology will be required.
+
+\#projects #technology

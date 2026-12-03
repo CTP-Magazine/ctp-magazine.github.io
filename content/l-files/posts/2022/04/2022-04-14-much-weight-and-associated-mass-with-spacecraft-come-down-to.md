@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Much weight and associated mass with spacecraft come down to fuel and-or the engines. "
-""
-"Throw out fuel, fuel pods, gain stages, and the engines altogether and you will have already increased the efficiency of your spacecraft many times over.
+Much weight and associated mass with spacecraft come down to fuel and-or the engines.
+
+Throw out fuel, fuel pods, gain stages, and the engines altogether and you will have already increased the efficiency of your spacecraft many times over.

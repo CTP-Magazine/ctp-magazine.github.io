@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Twitter campaigns and new followers are ramping up more than LinkedIn as of late."
-""
-"Should I put this slide in the front, middle, or towards the back of a "pitch deck"? Or maybe different use of wording? Asking for a friend.
+Twitter campaigns and new followers are ramping up more than LinkedIn as of late.
+
+Should I put this slide in the front, middle, or towards the back of a "pitch deck"? Or maybe different use of wording? Asking for a friend.

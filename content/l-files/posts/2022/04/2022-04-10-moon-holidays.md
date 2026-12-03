@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-"Moon holidays"? "
-""
-"How about spaceliners?
+"Moon holidays"?
+
+How about spaceliners?

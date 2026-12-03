@@ -7,10 +7,12 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-I don't think it over tooooooo much."
-""
-"Content comes when it does via C-domain. "
-""
-"Share the story "where we are"."
-"Relevant actions items."
-"New insights along the way.
+I don't think it over tooooooo much.
+
+Content comes when it does via C-domain.
+
+Share the story "where we are".
+
+Relevant actions items.
+
+New insights along the way.

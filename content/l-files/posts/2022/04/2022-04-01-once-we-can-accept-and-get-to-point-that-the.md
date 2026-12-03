@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-Once we can accept and get to point that the non-physical C-body made of C-energy Units generates the thought, all of these matters, no pun intended, are immaterial. "
-""
-"https://lnkd.in/gEGewiUP
+Once we can accept and get to point that the non-physical C-body made of C-energy Units generates the thought, all of these matters, no pun intended, are immaterial.
+
+https://lnkd.in/gEGewiUP

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Flying is reserved for the angels." - Bishop Wright, father of the Wright Brothers."
-""
-"#daring #boldness #innovation #vision #paradigm #antigraviticpropulsion #CTP
+"Flying is reserved for the angels." - Bishop Wright, father of the Wright Brothers.
+
+\#daring #boldness #innovation #vision #paradigm #antigraviticpropulsion #CTP

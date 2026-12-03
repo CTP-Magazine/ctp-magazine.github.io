@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-This is sooooooooooo funny. Waste of time! lol"
-""
-"Advanced civilizations in C-domain know exactly where we are per the GCF of planet Earth. They are just waiting for us to demonstrate a basic understanding of CTP Energy Science. CTP Energy Science is the benchmark of spiritual evolution.
+This is sooooooooooo funny. Waste of time! lol
+
+Advanced civilizations in C-domain know exactly where we are per the GCF of planet Earth. They are just waiting for us to demonstrate a basic understanding of CTP Energy Science. CTP Energy Science is the benchmark of spiritual evolution.

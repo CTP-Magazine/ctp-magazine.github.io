@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Love Mike Herberts approaches."
-""
-"We can (with proper resources) produce a 15(-20) seconds commercial demonstrating how CTP Energy-powered craft travel light-years of distances at a time, instantaneously, to other galaxies and to other worlds across our universe!
+Love Mike Herberts approaches.
+
+We can (with proper resources) produce a 15(-20) seconds commercial demonstrating how CTP Energy-powered craft travel light-years of distances at a time, instantaneously, to other galaxies and to other worlds across our universe!

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Society"]
 lane: "general"
 ---
 
-"universities are not particularly good (in fact very poor)"... "
-""
-"Matters expressed here are EXACTLY WHY CTP Energy Science remains a private and exclusive field related to CTP R&D and our various proposed CTP Energy Systems. #research #education #science #energy #universities
+"universities are not particularly good (in fact very poor)"...
+
+Matters expressed here are EXACTLY WHY CTP Energy Science remains a private and exclusive field related to CTP R&D and our various proposed CTP Energy Systems. #research #education #science #energy #universities

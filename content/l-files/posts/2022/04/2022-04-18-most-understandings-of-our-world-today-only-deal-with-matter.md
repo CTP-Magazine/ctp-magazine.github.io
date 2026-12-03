@@ -7,10 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Most understandings of our world today only deal with matters of various physical or chemical P-level surface properties. "
-""
-"CTP Energy Science deals with the non-physical T-sublayers and directly with the very underlying forces of reality, itself. "
-""
-"https://lnkd.in/epWD6TpR"
-""
-"#energy #chemical #science #reality #realitybasedapplications
+Most understandings of our world today only deal with matters of various physical or chemical P-level surface properties.
+
+CTP Energy Science deals with the non-physical T-sublayers and directly with the very underlying forces of reality, itself.
+
+https://lnkd.in/epWD6TpR
+
+\#energy #chemical #science #reality #realitybasedapplications

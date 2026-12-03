@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I am with Daniel here on this matter..."
-""
-""Self-reliance is the answer. We aren't even discussing this."
+I am with Daniel here on this matter...
+
+"Self-reliance is the answer. We aren't even discussing this."

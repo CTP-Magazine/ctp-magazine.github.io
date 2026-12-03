@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-What "proof"? Only decades worth of CE1sightings, including CE2 physical evidence left behind since the 1940s. CE3 reported events as well."
-""
-""Unacceptable evidence!" the skeptics will denounce."
-""
-"Do you know what else was "unacceptable evidence"? Galileo Galilei showing the officials of the church the greater moons of Jupiter in his telescope. Same attitude.
+What "proof"? Only decades worth of CE1sightings, including CE2 physical evidence left behind since the 1940s. CE3 reported events as well.
+
+"Unacceptable evidence!" the skeptics will denounce.
+
+Do you know what else was "unacceptable evidence"? Galileo Galilei showing the officials of the church the greater moons of Jupiter in his telescope. Same attitude.

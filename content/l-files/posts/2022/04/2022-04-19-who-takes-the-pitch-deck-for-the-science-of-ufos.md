@@ -7,6 +7,6 @@ c-domain-topics: ["UFOs"]
 lane: "disclosure"
 ---
 
-Who takes the pitch deck for the science of UFOs? "
-""
-"#science
+Who takes the pitch deck for the science of UFOs?
+
+\#science

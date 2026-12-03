@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Great Tweet and image of interacting galaxies NGC 5426 (on the right) and NGC 5427 (on the left). "
-""
-"The pair is about 120 million light-years away or instantaneously traveled via C-domain and the C-manifolds (not wormholes)."
-""
-"https://lnkd.in/e5QPBXWa
+Great Tweet and image of interacting galaxies NGC 5426 (on the right) and NGC 5427 (on the left).
+
+The pair is about 120 million light-years away or instantaneously traveled via C-domain and the C-manifolds (not wormholes).
+
+https://lnkd.in/e5QPBXWa

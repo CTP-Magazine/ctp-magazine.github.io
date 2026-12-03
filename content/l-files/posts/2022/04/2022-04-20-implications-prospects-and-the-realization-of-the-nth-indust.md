@@ -7,11 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Implications, prospects, and the realization of the Nth Industrial Revolution and its applications of CTP Energy Science represent a fundamental shift in the entire realm of human existence. "
-""
-"Unlike prior industrial revolutions which were rather imbalanced, disharmonious, and destructive in parts of their approaches and needed advances..."
-""
-"...the Nth Industrial Revolution which is founded upon CTP Energy Science represents a new future and standard of human existence which is more properly aligned with both the forces of nature and our true spiritual selves." - Resofactor"
-""
-""
-"#science #energy #future #nthindustrialrevolution
+"Implications, prospects, and the realization of the Nth Industrial Revolution and its applications of CTP Energy Science represent a fundamental shift in the entire realm of human existence.
+
+Unlike prior industrial revolutions which were rather imbalanced, disharmonious, and destructive in parts of their approaches and needed advances...
+
+...the Nth Industrial Revolution which is founded upon CTP Energy Science represents a new future and standard of human existence which is more properly aligned with both the forces of nature and our true spiritual selves." - Resofactor
+
+\#science #energy #future #nthindustrialrevolution

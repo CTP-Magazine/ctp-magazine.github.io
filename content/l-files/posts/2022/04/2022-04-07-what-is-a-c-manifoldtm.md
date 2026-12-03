@@ -7,6 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"What is a C-manifold™?""
-"Discovered by Resofactor"
-"Category: Non-physics.
+"What is a C-manifold™?"
+
+Discovered by Resofactor
+
+Category: Non-physics.

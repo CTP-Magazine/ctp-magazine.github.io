@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I am a first and last born."
-""
-"Which are you on this chart?
+I am a first and last born.
+
+Which are you on this chart?

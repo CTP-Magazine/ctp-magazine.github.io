@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Never enough "thank yous" in our day, thus expressed..."
-"thankyou(nth)
+Never enough "thank yous" in our day, thus expressed...
+
+thankyou(nth)

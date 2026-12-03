@@ -9,7 +9,6 @@ lane: "general"
 placeholder: "Image for the linked article \u2014 description to be filled in."
 ---
 
-Battery-powered vehicles = sameness."
-""
-""
-"https://lnkd.in/e2zqTUNH
+Battery-powered vehicles = sameness.
+
+https://lnkd.in/e2zqTUNH

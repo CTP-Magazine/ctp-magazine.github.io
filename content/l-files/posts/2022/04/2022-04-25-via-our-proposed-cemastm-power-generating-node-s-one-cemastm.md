@@ -7,7 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Via our proposed CEMAS™ power generating node(s), one CEMAS™ node will be substantially smaller than your average windmill as well as more highly efficient and includes the added bonus(es) of fewer materials and resources to construct. "
-""
-""
-"#powergeneration #powergen #power #wind #windenergy #windpower #windturbines #energy #sustainable #sustainability
+Via our proposed CEMAS™ power generating node(s), one CEMAS™ node will be substantially smaller than your average windmill as well as more highly efficient and includes the added bonus(es) of fewer materials and resources to construct.
+
+\#powergeneration #powergen #power #wind #windenergy #windpower #windturbines #energy #sustainable #sustainability

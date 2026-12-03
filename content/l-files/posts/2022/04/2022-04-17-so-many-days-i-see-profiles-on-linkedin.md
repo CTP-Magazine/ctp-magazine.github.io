@@ -7,12 +7,14 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-So many days I see profiles on LinkedIn, "
-""I help empower businesses." "
-""We empower entrepreneurs and founders." "
-""
-""
-""Well you see, Reso, you're just not far enough for me to help you.""
-""Well you see, Reso, Item B on our prerequisite form doesn't match.""
-""
-"Uh-huh.
+So many days I see profiles on LinkedIn,
+
+"I help empower businesses."
+
+"We empower entrepreneurs and founders."
+
+"Well you see, Reso, you're just not far enough for me to help you."
+
+"Well you see, Reso, Item B on our prerequisite form doesn't match."
+
+Uh-huh.

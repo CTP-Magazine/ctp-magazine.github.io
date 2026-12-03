@@ -7,10 +7,10 @@ c-domain-topics: ["CTP", "Space", "Neuroscience", "Society"]
 lane: "space"
 ---
 
-Many issues we see happening across our planet and various downgrades and downfalls and collapse of society are not just directly linked with the downfall in education or science..."
-""
-"Much of what we are seeing is also due to the collapse in the nature of consciousness, itself, and the nature of our thinking!"
-""
-"We need more GRAND and NEW ways of thinking and vision to carry us upwards and forward! New hope and a new future to believe in!"
-""
-"The CTP Energy Science Decade! Or the coming "Decade of Wonder"...
+Many issues we see happening across our planet and various downgrades and downfalls and collapse of society are not just directly linked with the downfall in education or science...
+
+Much of what we are seeing is also due to the collapse in the nature of consciousness, itself, and the nature of our thinking!
+
+We need more GRAND and NEW ways of thinking and vision to carry us upwards and forward! New hope and a new future to believe in!
+
+The CTP Energy Science Decade! Or the coming "Decade of Wonder"...

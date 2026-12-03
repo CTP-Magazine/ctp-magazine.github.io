@@ -7,7 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Yet so many posts on LinkedIn daily are obsessed with battery-powered vehicles from eVTOL, e-aircraft, and battery-powered cars. "
-""
-""
-"#aircraft #linkedin #cars #energy #sustainable
+Yet so many posts on LinkedIn daily are obsessed with battery-powered vehicles from eVTOL, e-aircraft, and battery-powered cars.
+
+\#aircraft #linkedin #cars #energy #sustainable

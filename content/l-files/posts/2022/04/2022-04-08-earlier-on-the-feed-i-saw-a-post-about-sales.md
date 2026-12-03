@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Earlier on the feed, I saw a post about sales teams that also train on the weekend and matters concerning "average" thinking. Great! Awesome!"
-""
-"That being said, it won't be "average" ho-hum thinking that leads humankind to achieve off-world civilizations light-years away.
+Earlier on the feed, I saw a post about sales teams that also train on the weekend and matters concerning "average" thinking. Great! Awesome!
+
+That being said, it won't be "average" ho-hum thinking that leads humankind to achieve off-world civilizations light-years away.

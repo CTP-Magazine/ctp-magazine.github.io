@@ -9,6 +9,6 @@ lane: "music"
 placeholder: "LinkedIn post embed image"
 ---
 
-Part of our research in order to fabricate proposed CTP Energy-powered craft has recently led us into the fascinating world of laser welding. (https://lnkd.in/gsYMPX63)"
-""
-"#welding #stainlesssteel #business #music #success #money  #building #science #research #energy
+Part of our research in order to fabricate proposed CTP Energy-powered craft has recently led us into the fascinating world of laser welding.
+
+\#welding #stainlesssteel #business #music #success #money  #building #science #research #energy

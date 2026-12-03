@@ -7,8 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Loved this article. "
-""
-""Fundamentally you have to believe that individuals with tremendous willpower can do things. Great, shocking, inconceivable things.""
-""
-""Or build a spaceship to go to another planet." with a new form of propulsion proposed. That would be us.
+Loved this article.
+
+"Fundamentally you have to believe that individuals with tremendous willpower can do things. Great, shocking, inconceivable things."
+
+"Or build a spaceship to go to another planet." with a new form of propulsion proposed. That would be us.

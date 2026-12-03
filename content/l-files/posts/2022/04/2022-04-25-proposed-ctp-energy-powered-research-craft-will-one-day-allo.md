@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Proposed CTP Energy-powered research craft will one day allow us to instantaneously travel to and explore exoplanets across the universe. "
-""
-"Such craft will be vital to gathering land, air, sea, and botanical specimens in order to evaluate such worlds as possible candidates for human resettlement and colonization."
-""
-"#energy #research #travel
+Proposed CTP Energy-powered research craft will one day allow us to instantaneously travel to and explore exoplanets across the universe.
+
+Such craft will be vital to gathering land, air, sea, and botanical specimens in order to evaluate such worlds as possible candidates for human resettlement and colonization.
+
+\#energy #research #travel

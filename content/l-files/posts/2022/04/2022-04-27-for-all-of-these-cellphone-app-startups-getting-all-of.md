@@ -7,8 +7,8 @@ c-domain-topics: ["Technology", "Business"]
 lane: "general"
 ---
 
-For all of these cellphone app startups getting all of this VC money, holy shit, some software teams don't deliver on time, yet still got funded. "
-""
-"WTF would anyone expect Reso's science to pull a freaking spaceship out of his garage? The logic escapes even me. "
-""
-"#startup #startups #productmanagement #science #software #venture
+For all of these cellphone app startups getting all of this VC money, holy shit, some software teams don't deliver on time, yet still got funded.
+
+WTF would anyone expect Reso's science to pull a freaking spaceship out of his garage? The logic escapes even me.
+
+\#startup #startups #productmanagement #science #software #venture

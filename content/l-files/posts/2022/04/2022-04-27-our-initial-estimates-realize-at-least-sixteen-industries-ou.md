@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Business"]
 lane: "general"
 ---
 
-Our initial estimates realize at least sixteen industries our science can serve as well as create new additional industries and niches never considered before: CTP."
-""
-"#corporatevision #niche #startup #startuplife #innovation #innovationmanagement #coaches #mentoring #energy #sustainability #science
+Our initial estimates realize at least sixteen industries our science can serve as well as create new additional industries and niches never considered before: CTP.
+
+\#corporatevision #niche #startup #startuplife #innovation #innovationmanagement #coaches #mentoring #energy #sustainability #science

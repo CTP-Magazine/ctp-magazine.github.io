@@ -7,15 +7,14 @@ c-domain-topics: ["CTP", "UFOs"]
 lane: "disclosure"
 ---
 
-"What proof do you have of CTP Energy Science, Reso?" "
-""
-"Other advanced civilizations have figured out higher tiers of CEMAS™ based power amplification. https://lnkd.in/eu-n7jAR "
-""
-""
-"The Balwyn UFO Photo - Melbourne, Australia - April 2nd, 1966."
-"2 p.m. Just a few days before Westall. "
-""
-""
-"#science #energy #power #spacetravel #spaceindustry #spacetechnology #spaceexploration #spacetourism "
-""
-"#UFO #UFOs #Ufology #UFOTwitter #UFOHistory #BalwynUFO #UFOAustralia #australia #melbourne
+"What proof do you have of CTP Energy Science, Reso?"
+
+Other advanced civilizations have figured out higher tiers of CEMAS™ based power amplification. https://lnkd.in/eu-n7jAR
+
+The Balwyn UFO Photo - Melbourne, Australia - April 2nd, 1966.
+
+2 p.m. Just a few days before Westall.
+
+\#science #energy #power #spacetravel #spaceindustry #spacetechnology #spaceexploration #spacetourism
+
+\#UFO #UFOs #Ufology #UFOTwitter #UFOHistory #BalwynUFO #UFOAustralia #australia #melbourne

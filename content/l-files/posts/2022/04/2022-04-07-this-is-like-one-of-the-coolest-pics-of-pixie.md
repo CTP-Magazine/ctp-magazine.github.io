@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-This is like one of the coolest pics of Pixie ever "
-"(https://lnkd.in/emBbEjvK)
+This is like one of the coolest pics of Pixie ever
+
+[link](https://lnkd.in/emBbEjvK)

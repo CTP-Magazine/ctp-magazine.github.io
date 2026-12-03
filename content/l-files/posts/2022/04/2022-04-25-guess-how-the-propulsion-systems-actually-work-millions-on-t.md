@@ -7,7 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Guess how the propulsion systems actually work? Millions on Twitter and millions of my coming followers will eventually come to find out."
-""
-""
-"#science #energy #power #spacetravel #spaceindustry #spacetechnology #spaceexploration #spacetourism
+Guess how the propulsion systems actually work? Millions on Twitter and millions of my coming followers will eventually come to find out.
+
+\#science #energy #power #spacetravel #spaceindustry #spacetechnology #spaceexploration #spacetourism

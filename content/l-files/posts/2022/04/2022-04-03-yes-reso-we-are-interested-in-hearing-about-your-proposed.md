@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-"Yes, Reso, we are interested in hearing about your proposed CTP Energy-powered spacecraft. Can you give us an engine demonstration before the craft is built?""
-""
-""There is no engine."
+"Yes, Reso, we are interested in hearing about your proposed CTP Energy-powered spacecraft. Can you give us an engine demonstration before the craft is built?"
+
+"There is no engine."

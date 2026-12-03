@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-It is not just a matter of the materials that are the issue, the matter comes down to the CTP Energy Science employed by such craft."
-""
-"#science #energy
+It is not just a matter of the materials that are the issue, the matter comes down to the CTP Energy Science employed by such craft.
+
+\#science #energy

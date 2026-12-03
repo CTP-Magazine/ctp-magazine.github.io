@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Feel free to follow my Twitter. Thank you."
-""
-"https://lnkd.in/eUw8hHsC
+Feel free to follow my Twitter. Thank you.
+
+https://lnkd.in/eUw8hHsC

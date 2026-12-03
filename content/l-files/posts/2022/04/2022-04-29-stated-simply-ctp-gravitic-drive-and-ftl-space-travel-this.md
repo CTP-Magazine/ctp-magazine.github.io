@@ -7,5 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Stated simply: CTP gravitic drive and FTL space travel. This is our vision. "
-"#travel #spacetravel #tech #techinnovation
+Stated simply: CTP gravitic drive and FTL space travel. This is our vision.
+
+\#travel #spacetravel #tech #techinnovation

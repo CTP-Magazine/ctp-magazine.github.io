@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-From numerous considerations and physical conditions across our planet, there are corresponding physical attributes. "
-""
-"Below the "reality" threshold there are corresponding C-energy & T-energy non-physical attributes - guess what happens when you deal with those non-physical attributes, directly, at the sub-reality/source level? I invite you each to think it over."
-""
-"We are the Holy Grail of all of the sciences.
+From numerous considerations and physical conditions across our planet, there are corresponding physical attributes.
+
+Below the "reality" threshold there are corresponding C-energy & T-energy non-physical attributes - guess what happens when you deal with those non-physical attributes, directly, at the sub-reality/source level? I invite you each to think it over.
+
+We are the Holy Grail of all of the sciences.

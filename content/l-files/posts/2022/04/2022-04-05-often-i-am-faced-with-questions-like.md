@@ -7,13 +7,18 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Often I am faced with questions like..."
-""Reso, what has Drazen done?""
-""Reso, what have you done?""
-""
-"Instead of responses such as..."
-""
-""Reso, what can you do?""
-""Reso, what can we do?""
-""Reso, let's do it!""
-""Reso, we can do it!"
+Often I am faced with questions like...
+
+"Reso, what has Drazen done?"
+
+"Reso, what have you done?"
+
+Instead of responses such as...
+
+"Reso, what can you do?"
+
+"Reso, what can we do?"
+
+"Reso, let's do it!"
+
+"Reso, we can do it!"

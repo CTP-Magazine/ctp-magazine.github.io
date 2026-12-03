@@ -7,7 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Just imagine if humankind were truly united in vision and a greater sense of purpose towards the future? I've said this before and you are each welcome to reshare this quote..."
-""
-""
-""If your hate, energy, resources, and capital were directed towards other more productive ends, we would already be traveling the cosmos!" - Resofactor
+Just imagine if humankind were truly united in vision and a greater sense of purpose towards the future? I've said this before and you are each welcome to reshare this quote...
+
+"If your hate, energy, resources, and capital were directed towards other more productive ends, we would already be traveling the cosmos!" - Resofactor

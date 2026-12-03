@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Invest, R&D, and test?! "
-"What a novel idea.
+Invest, R&D, and test?!
+
+What a novel idea.

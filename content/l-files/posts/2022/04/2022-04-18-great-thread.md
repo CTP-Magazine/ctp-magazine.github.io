@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Great thread. "
-""
-"https://lnkd.in/e2H6rDfn
+Great thread.
+
+https://lnkd.in/e2H6rDfn

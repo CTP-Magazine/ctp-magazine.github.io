@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Proposed CTP Energy-powered craft will one day be able to use CTP Energy Science forms of "gravitational tow-beams" to (re)move incoming asteroids and remove their threat to us here on Earth. The same asteroids can then be collected for hard materials including precious and industrial minerals, metals, and elements."
-""
-"Later of the many, many planned industrial applications for CTP Energy-powered craft will include the realization of asteroid belt mining industries. Trillions of earnings and profits in space-based mining projects and operations will be possible.
+Proposed CTP Energy-powered craft will one day be able to use CTP Energy Science forms of "gravitational tow-beams" to (re)move incoming asteroids and remove their threat to us here on Earth. The same asteroids can then be collected for hard materials including precious and industrial minerals, metals, and elements.
+
+Later of the many, many planned industrial applications for CTP Energy-powered craft will include the realization of asteroid belt mining industries. Trillions of earnings and profits in space-based mining projects and operations will be possible.

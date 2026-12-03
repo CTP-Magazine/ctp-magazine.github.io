@@ -7,22 +7,28 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-This made me lulz, but I get it."
-""
-"Chidiebere Ama"
-" "
-"out of network"
-"3rd+"
-"Direct Response Copywriter - I help SaaS Companies Convert Prospects into Paying Customers"
-"1h"
-"Amateur sellers:"
-""
-"$150 product, $40 shipping cost"
-""
-"Pro sellers:"
-""
-"$190 product, FREE SHIPPING"
-""
-"."
-"."
-"Nothing beats a good offer
+This made me lulz, but I get it.
+
+Chidiebere Ama
+
+out of network
+
+3rd+
+
+Direct Response Copywriter - I help SaaS Companies Convert Prospects into Paying Customers
+
+1h
+
+Amateur sellers:
+
+$150 product, $40 shipping cost
+
+Pro sellers:
+
+$190 product, FREE SHIPPING
+
+.
+
+.
+
+Nothing beats a good offer

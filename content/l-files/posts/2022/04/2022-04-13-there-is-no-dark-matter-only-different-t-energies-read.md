@@ -7,9 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-There is no dark matter. Only different T-energies read in other C-energy Frequency Ranges."
-""
-""
-""Cosmologists don't know what triggered inflation" "
-""
-"Exactly. It is because their understandings are coming from physical world understandings alone and are missing the non-physical components.
+There is no dark matter. Only different T-energies read in other C-energy Frequency Ranges.
+
+"Cosmologists don't know what triggered inflation"
+
+Exactly. It is because their understandings are coming from physical world understandings alone and are missing the non-physical components.

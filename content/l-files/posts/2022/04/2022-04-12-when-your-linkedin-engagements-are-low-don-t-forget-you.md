@@ -1,5 +1,5 @@
 ---
-title: "When Your LinkedIn Engagements Are Low, Don't Forget You Can Boost Your Engagements by Wearing MORE "
+title: "When Your LinkedIn Engagements Are Low, Don't Forget You Can Boost Your Engagements by Wearing More "
 date: 2022-04-12T23:04:30-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6919782329972355072"
 hashtags: []

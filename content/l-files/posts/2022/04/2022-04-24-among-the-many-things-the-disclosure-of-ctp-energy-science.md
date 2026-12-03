@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "UFOs"]
 lane: "disclosure"
 ---
 
-"Among the many things the disclosure of CTP Energy Science represents is truly spiritual, yes, spiritual innovation and the dawn of a new era." - Resofactor"
-""
-"#innovation #science #energy
+"Among the many things the disclosure of CTP Energy Science represents is truly spiritual, yes, spiritual innovation and the dawn of a new era." - Resofactor
+
+\#innovation #science #energy

@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Many of us are familiar with the Old Testament tale of "The Waters of Strife" and Moses from the Old Testament yes?"
-""
-"While sounding fantastical or unbelievable, CTP Energy Science is envisioning what we refer to as "reality-based" applications via C-domain. "
-""
-"Drazen's discovery of the CTP Energy Cycle™ (https://lnkd.in/gUX44zeg) represents the single most significant discoveries in the history of humankind.
+Many of us are familiar with the Old Testament tale of "The Waters of Strife" and Moses from the Old Testament yes?
+
+While sounding fantastical or unbelievable, CTP Energy Science is envisioning what we refer to as "reality-based" applications via C-domain.
+
+Drazen's discovery of the CTP Energy Cycle™ [link](https://lnkd.in/gUX44zeg) represents the single most significant discoveries in the history of humankind.

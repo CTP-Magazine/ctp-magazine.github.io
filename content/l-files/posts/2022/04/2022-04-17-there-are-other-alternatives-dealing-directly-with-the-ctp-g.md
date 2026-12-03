@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-There are other alternatives. Dealing directly with the CTP gravitational forces. Proposed CTP Energy-powered craft will burn no fuels and produce no emissions."
-""
-"Offer increased costs efficiencies, no fueling efficiencies, less maintenance, faster travel, ecological benefits, and many, many other benefits.
+There are other alternatives. Dealing directly with the CTP gravitational forces. Proposed CTP Energy-powered craft will burn no fuels and produce no emissions.
+
+Offer increased costs efficiencies, no fueling efficiencies, less maintenance, faster travel, ecological benefits, and many, many other benefits.

@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Make the switch to clean energy" they say. This is funny."
-""
-"Wind, solar, and all your other tried-out options that still are not meeting the demands. "
-""
-"#solar #cleanenergy
+"Make the switch to clean energy" they say. This is funny.
+
+Wind, solar, and all your other tried-out options that still are not meeting the demands.
+
+\#solar #cleanenergy

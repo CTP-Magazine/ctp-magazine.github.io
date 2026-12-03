@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Often I see articles like this posted to various websites, Medium dot com included, and can only shake my head at how ignorant many of these columnists are regarding these matters. "
-""
-"https://lnkd.in/gkc4jgt9
+Often I see articles like this posted to various websites, Medium dot com included, and can only shake my head at how ignorant many of these columnists are regarding these matters.
+
+https://lnkd.in/gkc4jgt9

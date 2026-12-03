@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Awesome start of the week! 😎"
-"Hope yours goes well! 😍
+Awesome start of the week! 😎
+
+Hope yours goes well! 😍

@@ -7,10 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-A view of the coming future via a new science... "reality-based" applications via C-domain. "
-""
-""
-"New forms of environmental remediation technologies and methodologies will be realized for a cleaner and purer Earth. "
-""
-""
-"#earthday2022 #earthday #earthdayeveryday #earthday22 #environmental #science #future
+A view of the coming future via a new science... "reality-based" applications via C-domain.
+
+New forms of environmental remediation technologies and methodologies will be realized for a cleaner and purer Earth.
+
+\#earthday2022 #earthday #earthdayeveryday #earthday22 #environmental #science #future

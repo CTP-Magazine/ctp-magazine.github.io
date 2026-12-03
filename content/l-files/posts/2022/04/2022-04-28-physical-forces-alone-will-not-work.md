@@ -7,8 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Physical forces alone will not work."
-""
-""...some researchers have considered the possibility of using magnetic reconnection in spacecraft thrusters.""
-""
-"#science #scienceandtechnology #energy #propulsion
+Physical forces alone will not work.
+
+"...some researchers have considered the possibility of using magnetic reconnection in spacecraft thrusters."
+
+\#science #scienceandtechnology #energy #propulsion

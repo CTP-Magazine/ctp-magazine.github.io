@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Yes, thank them, and thank even some of you all."
-""
-"My heart burns with more fire and vision beyond that of Elon Musk.
+Yes, thank them, and thank even some of you all.
+
+My heart burns with more fire and vision beyond that of Elon Musk.

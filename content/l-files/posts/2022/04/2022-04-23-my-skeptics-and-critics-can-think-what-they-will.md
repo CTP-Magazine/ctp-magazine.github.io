@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-My skeptics and critics can think what they will! "
-""
-"I continue on daily in the new field of science Nikola Tesla predicted!"
-""
-"#tesla #science
+My skeptics and critics can think what they will!
+
+I continue on daily in the new field of science Nikola Tesla predicted!
+
+\#tesla #science

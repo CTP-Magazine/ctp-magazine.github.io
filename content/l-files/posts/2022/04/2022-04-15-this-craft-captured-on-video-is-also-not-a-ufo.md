@@ -7,9 +7,8 @@ c-domain-topics: ["CTP", "UFOs"]
 lane: "disclosure"
 ---
 
-This craft captured on video is also not a UFO. If one understands the CTP Energy Science such craft use in their propulsion systems, these craft then become known entities and identified."
-""
-""
-"https://lnkd.in/eK4juVp4"
-""
-"#spaceexploration #earthandspacesciences #science #energy #video
+This craft captured on video is also not a UFO. If one understands the CTP Energy Science such craft use in their propulsion systems, these craft then become known entities and identified.
+
+https://lnkd.in/eK4juVp4
+
+\#spaceexploration #earthandspacesciences #science #energy #video

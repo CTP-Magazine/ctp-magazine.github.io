@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-Explain consciousness in non-physical terms where it rightly, correctly, and aptly belongs for an all-bracing view of the universe via CTP Energy Science."
-""
-""And if we can’t explain consciousness in physical terms, how do we find a place for it in an all-embracing view of the universe?"
+Explain consciousness in non-physical terms where it rightly, correctly, and aptly belongs for an all-bracing view of the universe via CTP Energy Science.
+
+"And if we can’t explain consciousness in physical terms, how do we find a place for it in an all-embracing view of the universe?"

@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-CEMAS™ Power Generation Technologies will likely use a fraction of the materials that other forms of alternative energy production demand."
-""
-"Top priorities regarding the application of CTP Energy Science: efficiency and economics."
-""
-"#science #energy #powergeneration #economics #alternativeenergy
+CEMAS™ Power Generation Technologies will likely use a fraction of the materials that other forms of alternative energy production demand.
+
+Top priorities regarding the application of CTP Energy Science: efficiency and economics.
+
+\#science #energy #powergeneration #economics #alternativeenergy

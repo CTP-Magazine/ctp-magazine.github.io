@@ -7,6 +7,6 @@ c-domain-topics: ["Biology"]
 lane: "general"
 ---
 
-Ultimately, whatever technologies and innovations they come up with, the distribution model in the end... is always the same."
-""
-""TPV cells would convert the heat into electricity, and dispatch the energy to a power grid."
+Ultimately, whatever technologies and innovations they come up with, the distribution model in the end... is always the same.
+
+"TPV cells would convert the heat into electricity, and dispatch the energy to a power grid."

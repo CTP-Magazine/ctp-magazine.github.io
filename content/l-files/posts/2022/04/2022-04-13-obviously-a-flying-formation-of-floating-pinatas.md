@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "X/Twitter post embed image"
 ---
 
-Obviously, a flying formation of floating piñatas."
-""
-"https://lnkd.in/ejia6UvZ
+Obviously, a flying formation of floating piñatas.
+
+https://lnkd.in/ejia6UvZ

@@ -7,9 +7,10 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-"Intergalactic space travel is impossible! "
-"We can't go faster than the speed of light!""
-""
-"Whatever."
-""
-"#travel
+"Intergalactic space travel is impossible!
+
+We can't go faster than the speed of light!"
+
+Whatever.
+
+\#travel

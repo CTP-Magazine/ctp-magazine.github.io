@@ -7,6 +7,6 @@ c-domain-topics: ["UFOs"]
 lane: "disclosure"
 ---
 
-Who has the science of UFOs? It isn't Elon Musk. "
-""
-"#science #scienceandtechnology #innovation
+Who has the science of UFOs? It isn't Elon Musk.
+
+\#science #scienceandtechnology #innovation

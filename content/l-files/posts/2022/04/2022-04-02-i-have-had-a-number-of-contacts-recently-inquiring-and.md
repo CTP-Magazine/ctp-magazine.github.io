@@ -7,6 +7,6 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-I have had a number of contacts recently inquiring and asking what is our assessed market valuation and IP worth? "
-""
-"Feel free to DM me to find out more. I am more than happy to answer and discuss these matters.
+I have had a number of contacts recently inquiring and asking what is our assessed market valuation and IP worth?
+
+Feel free to DM me to find out more. I am more than happy to answer and discuss these matters.

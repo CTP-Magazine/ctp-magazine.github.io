@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Our proposed CTP Energy-powered craft will require no launch platforms or similar expensive resource-intensive infrastructure and with less environmental impact. "
-""
-"Such CTP Energy-powered craft will be able to launch directly from tarmac to orbit without nearly a sound and no exhaust plume or without using fuel of any type.
+Our proposed CTP Energy-powered craft will require no launch platforms or similar expensive resource-intensive infrastructure and with less environmental impact.
+
+Such CTP Energy-powered craft will be able to launch directly from tarmac to orbit without nearly a sound and no exhaust plume or without using fuel of any type.

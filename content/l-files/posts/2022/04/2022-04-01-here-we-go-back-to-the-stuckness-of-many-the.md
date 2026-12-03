@@ -7,8 +7,8 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-Here we go back to the "stuckness" of many the world over. "
-""
-""An unusual new idea in neuroscience suggests that our consciousness is derived from a field of electromagnetic waves given off by neurons as they fire.""
-""
-"They often reiterate and reiterate again and again that consciousness is a physical "energy field" produced by transmission of information across the neurons. It isn't.
+Here we go back to the "stuckness" of many the world over.
+
+"An unusual new idea in neuroscience suggests that our consciousness is derived from a field of electromagnetic waves given off by neurons as they fire."
+
+They often reiterate and reiterate again and again that consciousness is a physical "energy field" produced by transmission of information across the neurons. It isn't.

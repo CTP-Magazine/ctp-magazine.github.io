@@ -9,7 +9,6 @@ lane: "general"
 placeholder: "Article image: The mystery of the miracle year (Dwarkesh Patel)"
 ---
 
-CTP Energy Science is the science of non-physics. "
-""
-""
-"https://lnkd.in/eGEi8x3n
+CTP Energy Science is the science of non-physics.
+
+https://lnkd.in/eGEi8x3n

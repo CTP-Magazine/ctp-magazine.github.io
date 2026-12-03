@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "X/Twitter post embed image"
 ---
 
-One of the engineering problems we will face eventually... how to produce deck lighting one day in our proposed spaceliners without generators as we understand them today. "
-""
-"https://lnkd.in/eaNHNNRB
+One of the engineering problems we will face eventually... how to produce deck lighting one day in our proposed spaceliners without generators as we understand them today.
+
+https://lnkd.in/eaNHNNRB

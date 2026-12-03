@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Technology"]
 lane: "general"
 ---
 
-Quantum physics, quantum mechanics, and all forms of quanta-related sciences, proposals, and positions will NEVER achieve what CTP Energy Science proposes or envisions. "
-""
-"New science and new vision are required and are needed for such in order to break the quantum threshold: non-physics.
+Quantum physics, quantum mechanics, and all forms of quanta-related sciences, proposals, and positions will NEVER achieve what CTP Energy Science proposes or envisions.
+
+New science and new vision are required and are needed for such in order to break the quantum threshold: non-physics.

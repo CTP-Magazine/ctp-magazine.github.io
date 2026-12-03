@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Ask world-famous celebrity scientists the world over "What have you (they) discovered new today?" They will tell you and their likely response will be "nothing"."
-""
-"I have made numerous upon numerous discoveries spanning these past three to four months directly applicable to CTP Energy Science. Without a dime of funding." - Resofactor
+"Ask world-famous celebrity scientists the world over "What have you (they) discovered new today?" They will tell you and their likely response will be "nothing".
+
+I have made numerous upon numerous discoveries spanning these past three to four months directly applicable to CTP Energy Science. Without a dime of funding." - Resofactor

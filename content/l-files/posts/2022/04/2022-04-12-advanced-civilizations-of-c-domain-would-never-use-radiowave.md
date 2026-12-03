@@ -7,4 +7,4 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Advanced civilizations of C-domain would never use radiowaves or radio telescope arrays such as these or such as those of the Arecibo Observatory. Other sciences and CTP related technologies are used.
+Advanced civilizations of C-domain would never use radiowaves or radio telescope arrays such as these or such as those of the Arecibo Observatory. Other sciences and CTP related technologies are used.

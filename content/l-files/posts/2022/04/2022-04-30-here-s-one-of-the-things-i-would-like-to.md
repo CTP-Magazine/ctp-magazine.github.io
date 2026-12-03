@@ -7,10 +7,10 @@ c-domain-topics: ["UFOs"]
 lane: "disclosure"
 ---
 
-Here's one of the things I would like to ask the skeptics, if all of the video and-or photo footage taken of "saucers" between 1947-1980, even to the current date..."
-""
-"if they were all "fakes", "hoaxes" and "models", how come when you go to Google images and look up "UFO toys" or "UFO models" how come damned near NONE of the image returns are as compelling as vetted photos deemed to be "authentic"?"
-""
-"I mean if someone were "faking" everything via homemade UFO models, you would think such designs and models would be readily available for purchase? They are not. I would imagine models also kick up ground dust to scale?"
-""
-"Taken Santa Ana, CA 1965. Ruled authentic.
+Here's one of the things I would like to ask the skeptics, if all of the video and-or photo footage taken of "saucers" between 1947-1980, even to the current date...
+
+if they were all "fakes", "hoaxes" and "models", how come when you go to Google images and look up "UFO toys" or "UFO models" how come damned near NONE of the image returns are as compelling as vetted photos deemed to be "authentic"?
+
+I mean if someone were "faking" everything via homemade UFO models, you would think such designs and models would be readily available for purchase? They are not. I would imagine models also kick up ground dust to scale?
+
+Taken Santa Ana, CA 1965. Ruled authentic.

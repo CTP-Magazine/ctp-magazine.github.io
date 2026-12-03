@@ -7,9 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-The new breakthrough in physics is non-physics. "
-""
-""
-""If the finding really is the result of new fundamental particles then it will finally be the breakthrough that physicists have been yearning for for decades.""
-""
-"https://lnkd.in/eybRZrjn
+The new breakthrough in physics is non-physics.
+
+"If the finding really is the result of new fundamental particles then it will finally be the breakthrough that physicists have been yearning for for decades."
+
+https://lnkd.in/eybRZrjn

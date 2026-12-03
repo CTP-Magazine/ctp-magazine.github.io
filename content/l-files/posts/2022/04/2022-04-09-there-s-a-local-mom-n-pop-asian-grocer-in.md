@@ -7,6 +7,6 @@ c-domain-topics: ["Food"]
 lane: "general"
 ---
 
-There's a local mom-n-pop Asian grocer in our area we regularly shop. Needed some pickled daikon and some other items (We cook many, many Asian dishes (Thai, Vietnamese, Chinese, Japanese, Korean) here at our place of residence - btw)"
-""
-"While shopping Pixie had seen this container item. It contains these small jelly/fruit pods you see in front. After the small jelly/fruit pods are consumed, there's a small slot in the back of the dog's head, that allows one to transform the container into a little piggy bank. Pixie insisted we purchase this item. It is, after all, Saturday. lol
+There's a local mom-n-pop Asian grocer in our area we regularly shop. Needed some pickled daikon and some other items (We cook many, many Asian dishes (Thai, Vietnamese, Chinese, Japanese, Korean) here at our place of residence - btw)
+
+While shopping Pixie had seen this container item. It contains these small jelly/fruit pods you see in front. After the small jelly/fruit pods are consumed, there's a small slot in the back of the dog's head, that allows one to transform the container into a little piggy bank. Pixie insisted we purchase this item. It is, after all, Saturday. lol

@@ -7,13 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-I find it humorous and appalling to no end the myth that battery-powered electric vehicles in the wake of their #unsustainable resource demands and many of today's ways of the same level of thinking are the greenlight forward to a sustainable future when there are other alternatives that our radical, new, visionary science represents towards a new future never imagined. "
-""
-""
-"We are the science Nikola Tesla predicted and foretold would be discovered one day. We are CTP Energy Science."
-""
-""
-""The day science begins to study non-physical phenomena, it will make more progress in one decade, than in all the previous centuries of its existence." - Nikola Tesla "
-""
-""
-"#electricvehicles #electricvehiclesarethefuture #electricvehicle #electricaircraft #electriccars #electricaviation #electricaldistribution #electricalenergy #science #sustainable #sustainability #sustainableaviation #sustainablefuture #sustainableaviationfuel #sustainablecities #sustainableinnovation #sustainabilityleadership #sustainableagriculture #sustainablemobility #sustainabledevelopment #sustainablefinance #sustainablejobs #sustainablebuildings #sust #tesla
+I find it humorous and appalling to no end the myth that battery-powered electric vehicles in the wake of their #unsustainable resource demands and many of today's ways of the same level of thinking are the greenlight forward to a sustainable future when there are other alternatives that our radical, new, visionary science represents towards a new future never imagined.
+
+We are the science Nikola Tesla predicted and foretold would be discovered one day. We are CTP Energy Science.
+
+"The day science begins to study non-physical phenomena, it will make more progress in one decade, than in all the previous centuries of its existence." - Nikola Tesla
+
+\#electricvehicles #electricvehiclesarethefuture #electricvehicle #electricaircraft #electriccars #electricaviation #electricaldistribution #electricalenergy #science #sustainable #sustainability #sustainableaviation #sustainablefuture #sustainableaviationfuel #sustainablecities #sustainableinnovation #sustainabilityleadership #sustainableagriculture #sustainablemobility #sustainabledevelopment #sustainablefinance #sustainablejobs #sustainablebuildings #sust #tesla

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-So then perhaps if we cannot evolve to becoming a species capable of reaching exoplanets per our vision and many proposals, we will otherwise destroy ourselves? "
-""
-"Not $1 was donated to forward our research today. A grim vision indeed, when our proposals at least offer some hope.
+So then perhaps if we cannot evolve to becoming a species capable of reaching exoplanets per our vision and many proposals, we will otherwise destroy ourselves?
+
+Not $1 was donated to forward our research today. A grim vision indeed, when our proposals at least offer some hope.

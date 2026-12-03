@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Reminds me of the "Smug" episode from South Park."
-""
-""Theeennnks!" lol
+Reminds me of the "Smug" episode from South Park.
+
+"Theeennnks!" lol

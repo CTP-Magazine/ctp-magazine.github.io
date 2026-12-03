@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Good. Wonder which firm will offer the best deal? "
-"Or do we have to wait in line or pick a number? lol
+Good. Wonder which firm will offer the best deal?
+
+Or do we have to wait in line or pick a number? lol

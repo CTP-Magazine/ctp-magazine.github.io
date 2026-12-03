@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Currently going through at least 8-10 candidates that have applied for the cofounder(s) position(s). It turns out more had come in than I had known about. "
-""
-" LinkedIn screening processes sent out at least 4-5 denial letters to candidates I had not even had a chance to speak with. Yay, automation. Several more are coming in. "
-""
-"I will avail myself to speak with as many candidates as possible.
+Currently going through at least 8-10 candidates that have applied for the cofounder(s) position(s). It turns out more had come in than I had known about.
+
+ LinkedIn screening processes sent out at least 4-5 denial letters to candidates I had not even had a chance to speak with. Yay, automation. Several more are coming in.
+
+I will avail myself to speak with as many candidates as possible.

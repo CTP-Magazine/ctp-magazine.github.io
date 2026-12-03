@@ -7,19 +7,26 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-Entrepreneur Media's list of "10 Behaviors of Smart People" really seems to miss a most important factor that was completed omitted from their list. "
-""
-"Sometimes smart people do not have the best social skills. lol"
-""
-""
-"I agree."
-"Completely agree."
-"Well said. "
-"Love it. "
-"Tell me more."
-"Thank you for sharing."
-"Marvelous."
-"Inspiring."
-"You're a powerhouse."
-""
-"#people #peopleperson #personperson #media #entrepreneur #social #softskills #softskillsdevelopment
+Entrepreneur Media's list of "10 Behaviors of Smart People" really seems to miss a most important factor that was completed omitted from their list.
+
+Sometimes smart people do not have the best social skills. lol
+
+I agree.
+
+Completely agree.
+
+Well said.
+
+Love it.
+
+Tell me more.
+
+Thank you for sharing.
+
+Marvelous.
+
+Inspiring.
+
+You're a powerhouse.
+
+\#people #peopleperson #personperson #media #entrepreneur #social #softskills #softskillsdevelopment

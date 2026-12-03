@@ -7,11 +7,10 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-"Elon Musk sells cars and some delight in their current #tesla and #teslamotors shares. How novel and quaint!"
-""
-"I hold an entirely new field of science, discovered by Drazen Premate, the successor of Nikola Tesla, himself, and forward the proposals for an entirely new industrial revolution and a new vision forward for an entirely new epoch for the future humanity." - Resofactor"
-""
-""
-"And the revolutionary new science to get us here..."
-""
-"Comprising three spiral galaxies and one elliptical, the NGC 3190 group (Hickson 44) is rich in variety for the visual observer. The bizarre NGC 3187 appears at top with NGC 3193, NGC 3190, and NGC 3185 in a row from left to right. North is at upper right. Photo credits: Stephen Leshin. Source Link: (https://lnkd.in/e6TfuqH2)
+"Elon Musk sells cars and some delight in their current #tesla and #teslamotors shares. How novel and quaint!
+
+I hold an entirely new field of science, discovered by Drazen Premate, the successor of Nikola Tesla, himself, and forward the proposals for an entirely new industrial revolution and a new vision forward for an entirely new epoch for the future humanity." - Resofactor
+
+And the revolutionary new science to get us here...
+
+Comprising three spiral galaxies and one elliptical, the NGC 3190 group (Hickson 44) is rich in variety for the visual observer. The bizarre NGC 3187 appears at top with NGC 3193, NGC 3190, and NGC 3185 in a row from left to right. North is at upper right. Photo credits: Stephen Leshin. Source Link: [link](https://lnkd.in/e6TfuqH2)

@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Rocketry-based space travel is over-bloated and overly costly. "
-""
-"Investors are getting reamed in expenditures and losses to other more cost-effective alternatives our science proposes. #science #travel
+Rocketry-based space travel is over-bloated and overly costly.
+
+Investors are getting reamed in expenditures and losses to other more cost-effective alternatives our science proposes. #science #travel

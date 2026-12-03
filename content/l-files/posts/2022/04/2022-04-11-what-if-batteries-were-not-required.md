@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-What if batteries were not required?"
-""
-""The metals in our batteries are not renewable resources"
+What if batteries were not required?
+
+"The metals in our batteries are not renewable resources"
