@@ -1,9 +1,39 @@
 {
-  "generated": "2026-12-02T09:42:17.476041+00:00",
-  "date_checked": "2026-12-02",
+  "generated": "2026-12-03T14:04:53.309917+00:00",
+  "date_checked": "2026-12-03",
   "feeds_total": 114,
-  "feeds_succeeded": 112,
+  "feeds_succeeded": 95,
   "feeds_failed": [
+    {
+      "num": 1,
+      "feed": "NASA Breaking News",
+      "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 2,
+      "feed": "NASA Image of the Day",
+      "url": "https://www.nasa.gov/rss/dyn/lg_image_of_the_day.rss",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 3,
+      "feed": "NASA — main news feed",
+      "url": "https://www.nasa.gov/feed/",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 4,
+      "feed": "NASA — International Space Station",
+      "url": "https://www.nasa.gov/missions/station/feed/",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 6,
+      "feed": "NASA — Technology",
+      "url": "https://www.nasa.gov/technology/feed/",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
     {
       "num": 17,
       "feed": "Space Daily",
@@ -11,241 +41,286 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
+      "num": 19,
+      "feed": "Liberation Times",
+      "url": "https://www.liberationtimes.com/home/rss.xml",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 31,
+      "feed": "arXiv — Astrophysics (all)",
+      "url": "http://arxiv.org/rss/astro-ph",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 32,
+      "feed": "arXiv — Cosmology & Extragalactic (astro-ph.CO)",
+      "url": "http://arxiv.org/rss/astro-ph.CO",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 33,
+      "feed": "arXiv — Earth & Planetary (astro-ph.EP)",
+      "url": "http://arxiv.org/rss/astro-ph.EP",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 34,
+      "feed": "arXiv — Physics (all)",
+      "url": "https://arxiv.org/rss/physics",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 35,
+      "feed": "arXiv — Quantum Physics (quant-ph)",
+      "url": "http://arxiv.org/rss/quant-ph",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
       "num": 57,
       "feed": "Everyday Astronaut",
       "url": "https://www.everydayastronaut.com/feed/",
       "error": "ValueError: returned an HTML page, not a feed"
+    },
+    {
+      "num": 58,
+      "feed": "Space Policy Online",
+      "url": "https://www.spacepolicyonline.com/feed/",
+      "error": "ValueError: returned an HTML page, not a feed"
+    },
+    {
+      "num": 60,
+      "feed": "UFO Joe",
+      "url": "https://www.ufojoe.net/feed/",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "num": 75,
+      "feed": "arXiv — High Energy Physics, Theory (hep-th)",
+      "url": "http://arxiv.org/rss/hep-th",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 76,
+      "feed": "arXiv — General Physics (physics.gen-ph)",
+      "url": "https://arxiv.org/rss/physics.gen-ph",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 93,
+      "feed": "Bing News — UAP",
+      "url": "https://www.bing.com/news/search?q=UAP&format=rss",
+      "error": "ValueError: returned an HTML page, not a feed"
+    },
+    {
+      "num": 96,
+      "feed": "Bing News — spirituality",
+      "url": "https://www.bing.com/news/search?q=spirituality&format=rss",
+      "error": "ValueError: returned an HTML page, not a feed"
     }
   ],
-  "items_fetched": 1869,
-  "duplicates_removed": 51,
-  "near_duplicates_removed": 23,
+  "items_fetched": 1745,
+  "duplicates_removed": 41,
+  "near_duplicates_removed": 20,
   "near_duplicate_groups": [
     {
-      "kept_title": "Gaia unveils two-billion-star map of our galaxy and beyond - ESA",
-      "kept_feed": "Google News — space",
-      "kept_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTVVXy1sazBRT0trMzhzT2Rhaldoc0R1Um5COTg5RmtvUS1RWlZGbUpzai1DeTV4NXFmN0RMcFVNS3J1UFlUZmI5T1JBY1E5N1lzdlFub1hMMlRFNjFrc1ZmTkt4MjdacDV4bW42WE9xY1U3NFNMeXJQV09CT0o1ZWEtajI5SjU3MG5zbmVmMURqNnZzeHI3NFdWbkdmajlKWFotYWFCbkN0UEVzd0RPeGx0ZFpSS1pJU0VYZFNEWQ?oc=5",
-      "dropped_title": "Gaia unveils two-billion-star map of our galaxy and beyond - University of Cambridge",
-      "dropped_feed": "Google News — astronomy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51N2s1cVRHWXRReVJNUVo2c21Uemt6eFJ2UkFMZzJKQ2YwR1VHbDR6NTRpRC1SQkc1WUZzRmRhVUNGQ3NfMTRHWXNiSnZMOWx0Ri1mRGtB?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope - WRAL",
-      "kept_feed": "Google News — space",
-      "kept_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPczJLREJCZnVkbUpfc1EtRDdUMF9qTnZoWGY2alJBWU9JVkJfMVVwVkJjYXA4aVE4dmhpM1lGNVB1OHRRZWJZclNaZm9yS1NqWmJNbmdWZ0NmeWFnNl9sY3liTWJSYlRld2EtRlNQWlpxZk5HYXh4a05ldU9RVmhwTTVCM0FCc2NhY0c2YUQxRGpTNTRiLVlvUnZ2cEZLNEdzb0FnZW9tc1JVVldBRllfVzZ2enlUZHlQZ3lScF9ENldOUnc?oc=5",
-      "dropped_title": "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope - KSAT",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYVp2bHI4LWZ6Vk1uWThLeGNNOXppQl8tekpwLS1hR0lpNjQzWC1zZ1NwZGY5VWpQYlBheWRWQ2MwNElhYVpobHk0bUw0SWpiaWRydlNMdndlYW0wUEhjUlYydnVtSExSOTZTVDNJX1BlYldLcC1uY19MejZraXQ3V0ZjejVZTE5CYVBjN2EtZVZNX0NZOGZtN1hqQ2Y3ZGNjeWRoX0ZBbElFVjNQbkQzcm1MZWo5S2hka0hBWFp3bG1VOHMzVXc?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Christmas tree farmers adapt to extreme weather to keep trees green - Toronto Star",
+      "kept_title": "El Niño Set To Continue Until March 2027, More Disruptive Weather Ahead - Health Policy Watch",
       "kept_feed": "Google News — extreme weather",
-      "kept_link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPckNCZGYzQzQzWEJFUHh5RDdodTlhRTZBaFNLQkR3QnE5Ukt6M0o0Q1ZpdUJGVlpkTGx6RDE2dUtEVlZWZWUxZUZJbU40d3FpZlZuN0dlQ0pPQ2YyVnlkbnhGc3VxbUw3ZzBSTFRlRXVQWDRRSlFhTEpJM0pHNVM5dTdyRXgwVy1URURmN3NoWm5KaTBKN2hXQWNDNlBQcHBnQ0VCVmF5ZHJlTEg0UmQwN2o0bk9hdnRmM0VDeW5wSkVqUnBYMDFCN0Q0YXBtTnRJQ0hmb2xaTnllWHJCaDJ4U3IwczQ?oc=5",
-      "dropped_title": "Christmas tree farmers adapt to extreme weather to keep trees green - Yahoo! Finance Canada",
+      "kept_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcmlfZWtFZGR2aDBqTjFJQzVIN3AxRDU2cHd3eUlvOXYtekZpbzVMOHA3VDJwTGdoaW1ENGVPWVY0b2p3alhEWmhFUGN3b1RjRW9aei1DRllxeU5RQ2Z5M3pVNGo2MjhYMU5DS2dJdkctVE1RTlZXcGo0a3JBZUpOUWgxZlR0NlQycERINkxiT3ZtVWxIU2sxZnhjMERsMEp5ZHhNUmhB?oc=5",
+      "dropped_title": "Super El Niño likely to continue until May 2027 - New Scientist",
       "dropped_feed": "Google News — extreme weather",
-      "dropped_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYTBnek1YczlRbGlzNnM1RmdXSVBTaGZVem9wb3habVB6czlOdjNjNDBJcGlqVEg2SXU0ODJWVndpeEJMVC0tTEVLRXE5LUlqNHJNUjRnOTEwNkprOG95bUJKaEVaVGZMbUZHaWRPX1g3MHZMNTRBelRCTzJ4aGdHX0tqdGNKcW9WbFhFajZ3?oc=5",
+      "dropped_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNemREZEZ4eWhiNW1TeGMwRS1YZFMwQXFXS2VUX042NXBkSXdfZ3FVRHBzbkJtVHlKcUVoZHdnSTQ2RjJ0MW1tR1BTRWs4amlycldkM0E4NkxWVVlxdGJwNlpoM2ZvSkFDNXVMVVFYUjRBTXFsSjRsTzA5Qk9qWVZ6VENDVC1RZDJmTVllekk5VEtjdUtxNnZsNg?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Greek astronaut shoots for the stars with first space foray",
+      "kept_feed": "Phys.org — Space News",
+      "kept_link": "https://phys.org/news/2026-12-greek-astronaut-stars-space-foray.html",
+      "dropped_title": "Greek astronaut shoots for the stars with first space foray - Phys.org",
+      "dropped_feed": "Google News — space",
+      "dropped_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vNFBXd0VrOFdrbXNwbmFPczZrc2lvdlN1YzdLZGJubXdKQXIyaGpYWl9LN2g1QWxkeGVlRFl0ZG5ZcERUQ3diSjdmbTcxYXZkZi00VUFGVDJxRHFJOTdicUFVLVVOdGRBYUlMQXZOcXFFSmpUYUZn?oc=5",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "The Sky Today on Wednesday, December 2: Vesta stands still - Astronomy Magazine",
+      "kept_title": "NASA's Europa Clipper slingshots around Earth today on its way to the Jupiter system",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system",
+      "dropped_title": "NASA's Europa Clipper slingshots around Earth today on its way to the Jupiter system - Space",
+      "dropped_feed": "Google News — space",
+      "dropped_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRFhINF9OTHRTckV1VmJoaHBmbkdpZzgxNkxqNUxRZlBZWWtoeFNHRFY3c09MVUxfSWxXZ1VFMGtsVm9aZlRoRjJLdW9TTzNJOXc1QlhkMGFyTzZ2a045QUZSclFweUJaVGdMOHlvbWRsVW5DQnVoZkZGLTJrNjlmT0hOUXVHV0lQaFNjSllBZGZFdlRDZXl4c1NxQ2VnSk9FQ3JjZnJ4bS1BX0hHRXJuTVhvcWt1SzY0Sm9rbE5MT0lnY3d6cGFSa3JEbkE3RjBjRmpvb0wtTHhoeTQ?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "The ‘Godzilla’ El Niño is here. Can California survive it? – Stateside with Kai and Carter - The Guardian",
+      "kept_feed": "Google News — extreme weather",
+      "kept_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeXZXcmxiNzhpM3JhZ3RnUGRrZFhETzVHaUVLczIzaGZsUEtVXzg1M19QMjEzR21Hc0ZYZUU3VGRwWHpLQlpNSHBsRlI4QU1kSnY2VjBieDdodTVLSzJIc2FXcXU2N2d4WUQ1T1pVTXk1WHJCNDJHTXBzaEk2SmtFRTRGR01TNVF2Q0xhMWF3NTRpcXc5Wk1OWFFxUEpwdTg?oc=5",
+      "dropped_title": "Supersized El Niño to persist into 2027, prolonging extreme weather risk, WMO says - TradingView",
+      "dropped_feed": "Google News — extreme weather",
+      "dropped_link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMkVfTzUzOFI3c2E3OXBTZFMxNjNDMl9KbzZfUHRsSkhSWXhDdHJ6VHBNN3ZCc3d6SmphX0lxVklEckU4dXNVc29JR0VlcFdDbzdaR2VJYm1qemxLNEMzVWhOOExhcjBFWWZwOTR2bkV5TDk2UEVaTEMxVWVnV016eHJyUnB5dV9BZWpHYmpQcHJCVjZ5QWo3YWZSb2l4ZGVHTURhckZNRDQ4cjBuMFdGc0xtWndvZUFQV3B1WnlLR196Q09jTHdheDM5Vm1KanJxMmVLTHcyVUNCUENpWXNLOHVnRlk?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Astronomers discover a triple-star system that should not exist just 28 light-years away - Science Daily",
       "kept_feed": "Google News — astronomy",
-      "kept_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZTc2OUhhZGw2ZkxBRkFCbUpETjhSZHMwM2s4ejdFZ0kzYWdBUHZhdDhyMkRzM1FXRW95MXpGakxaMmhVb20tQUdnUjBSVFAyb2gtWl9xaGhNUU5lai1QMkE2alU1M1JEWFlRdEVJaTBhYkM2UFpPZExTLXY3QWl4Z2h3?oc=5",
-      "dropped_title": "The Sky Today on Wednesday, December 2: Vesta stands still",
-      "dropped_feed": "Astronomy Magazine",
-      "dropped_link": "https://www.astronomy.com/observing/the-sky-today-wednesday-december-2-2026/",
+      "kept_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zZDFtVUM0eUYzZE8xU3JwdlhLVHJGYm1ESFh6T09wSFBYd0NUa2ZKTl9vb0dIS2dYakdNUmN5Q2hmN3d0ZmRMVEtlMDJzMV9KTHJ5bTdTeGkyM3hJdm5IOV80UFV2WFFXaE5zcGQ1NA?oc=5",
+      "dropped_title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+      "dropped_feed": "ScienceDaily — Space & Time",
+      "dropped_link": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today - Space",
+      "kept_title": "Your Daily Horoscope by Madame Clairevoyant: December 3, 2026 - The Cut",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdTFEZUROdU9IS3VWOV9XQmpCVUplWkNrV1pzdjhxRUlRb3JGSkdDdDdiajZyVW00NmpWeEFjSC0xQ21XWnRndkpQYWxJbTh3d1EzSmFTV3RkLWpDeXc0OThoU1JQeDlWT3lIR0lKRDVVdGJrcTBSZ0FzX2dFOXk4RE1ZSzA3eVVaYTE1bXZOeUllVHpyZEE?oc=5",
+      "dropped_title": "Horoscopes Today, December 3, 2026 - USA Today",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX056YlBDcWk0MmI0dnVQNVl3NFB3SVU4WW1BNDVET3ZFWGZxcGZzclV1anMxX1BqMDJUQlpHRkY5SzJHTHgxYzNFYkN2MmVtT3JHa1VWQ0VkMUo5Sm83SWdJcVpnZnBCcl9EZFI5NWNyQXpiY1ZMUXZaaEpVVzFsVmg2VGwwbHp5QW9EMVdSX3I?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Climate data budget cuts occurring as extreme weather intensifies - The Palm Beach Post",
+      "kept_feed": "Google News — extreme weather",
+      "kept_link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUmVzWjhGOVpDa3Rfc25rZ3MtOURVVlM4TGs1Y2l2RnNWVmVidWF2d1piSVYyY2xXaEs0ZlZZSkpoZVhfY0toLUd3LTMzR0pHMEtsR3dNTVBpTFlac1QwT1hjTDJVSUhNMm83dU9ieWtESTZGQlJPT05IRHB3Vm91ZGVzWlFOV0lEWThXV0tTLW11VTNiYnNKYWpwM0NwNmVaMjJMbzZSeG9sU19sZU4xUWM3MTBrRHd5TlhTTmx2YjhvQi00QU1DSHlHa1FhRksyV0xxUW9SdTNWQXl3U0RzRUR3?oc=5",
+      "dropped_title": "Greenwatch: Telcos plan for more extreme weather as climate talks stall - Light Reading",
+      "dropped_feed": "Google News — extreme weather",
+      "dropped_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLWFiTS1EdGJnZzlwd3RHaDFYZjJWWW5yU2FLd1hvLVJUUTNON0M0cnRYc2t3WFJjekxBZmFtNmlYUDJObDdhMXMyOWQ4OEg4VXNfeGtWaFhiSEpGUG1nQURqRU5kdFRCNzFsUVBHejgyM3Y0UXBiOEpvM1Q4R0I4bGt3UU1YZDFkNkxXNnFPWjhJM3hUY2syYVFZVXRheERnNEdCdE5yUUpYOG16Mkx4bTRmOXVpdFE?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Russia tells the UN it will no longer report its military satellites, violating a 50-year agreement",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/space-exploration/satellites/russia-stops-reporting-its-military-satellites-violating-a-50-year-international-agreement",
+      "dropped_title": "Russia tells the UN it will no longer report its military satellites, violating a 50-year agreement",
+      "dropped_feed": "Bing News — space",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1176b7f8fc475896558c90acf29967&url=https%3a%2f%2fwww.space.com%2fspace-exploration%2fsatellites%2frussia-stops-reporting-its-military-satellites-violating-a-50-year-international-agreement&c=7678595039200390744&mkt=en-us",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "An Important Turning Point Finally Arrives For 4 Zodiac Signs Before The End Of December - YourTango",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWjNVQWI0bFVnVFVtdXM1X0o5UTJUbnJwS2FjbmYtZ2ZVTVRObVFiOHZ5blQ4LTJuN0Y5ZTJvMlhfZS1XUzVKNTU0M09HMk9WM3FDbHhqY3F0WXE1RUZVSWZLU01CcVN4amR1Y0RwNHhTNnNON2tQRXZvVDU5Q1EwS1JhN3gwei1WTE1B?oc=5",
+      "dropped_title": "Rahu-Ketu Transit: Remedies for all 12 zodiac signs - The Times of India",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVEVCdl9qNU1BRXlrTFBEeXROQTZGbWJkS2g0UGlZSzVfc2tibDVXZ1Y0N0s3NVNBYkd3MENWSUxvazFZSUtXX29CVVZuSWNwdWhkTWQ5TW0wYjVrYU54S1pKZTY3RnhRaHNSSERncjJ6VFR6T0lqaVk5dVVoZWU2TjZUcl9HUmRnemMtNlVHU3M2dEV2MjNpS1R3a0RWTUw5OGNHRmlzV1FWSXVlUFpjOXdlS0RfdTd2RVpYYnVrTXhPTU5vZXptZERlaWJTb00xOElfTm530gHbAUFVX3lxTE5ZNlBUaTZGLTMwTlk2c3J6RmpjeUdMR1lCcU1LcnlldmYyLW1mTnZhcG9kN0RiUnJxc3NhLU5qZVhfbjZjeENUek5YTHlLQmVaOUlLS0hDQnhyMnY0TUh4WldXaVlKa1RUbHJfYlhka2t4cUJtMEZoZ3JLWERydGlwTVRFMHVWQWRnNUhmOU9pVkRKa1U0eWFGR0VEVjJwbHNPdjNqVFQ1eVdrVEhOd3lTdWNrX0VjRlNmR0g2YV9PSldtSFZnampfTkZleGFQV3JIQlFNTktKdk5Ldw?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "NASA's Europa Clipper slingshots around Earth today on its way to the Jupiter system",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system",
+      "dropped_title": "NASA's Europa Clipper slingshots around Earth today on its way to the Jupiter system",
+      "dropped_feed": "Bing News — space",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1176b7f8fc475896558c90acf29967&url=https%3a%2f%2fwww.space.com%2fspace-exploration%2flaunches-spacecraft%2fnasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system&c=8656723117478616418&mkt=en-us",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "China’s recent space test adds to orbital weapon drumbeat - Defense One",
       "kept_feed": "Google News — space",
-      "kept_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTzZSQl9CaW9mLVJIaWtTUkhaUTFYTlFzWTdTYVQ2UGZ1dFdtcm9pNlZ0UjYwVWlHTE9WNGxSbTBhd1ppTkZyQ2x5VW4xYlNRM21GMHcxaEVnak53ekdRaEY5RlhranFMeDh4LXZ3MVpJczVrbkx2aThQY3B3bmtWTER6QlFWeDY1UmdjdmFNU0pvYjA4TDFJNnh5R0liOGxBbUxTanZlU1FJcXJVSGVHNVZzV2loS0xs?oc=5",
-      "dropped_title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
-      "dropped_feed": "Space.com",
-      "dropped_link": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Companies are manufacturing medicines in space and returning them to Earth at 29,000 km/h",
-      "kept_feed": "Phys.org — Space News",
-      "kept_link": "https://phys.org/news/2026-12-companies-medicines-space-earth-kmh.html",
-      "dropped_title": "Companies are manufacturing medicines in space and returning them to Earth at 29,000 km/h - Phys.org",
+      "kept_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWHhYandFVlZHUElFcEtrMVU5ZndMOVdwa2hqMDcwOVktVnczNVNtTnFTck8tZW5aSmNIT0FUdGFqaVRiczVweXdrNFQ4RTgzRmhtcS1ic0pjbTduQy1TTEZucmh3UGxHckE5U1RScVVKanN4TXhwc01TQWtrOXpNNEtNNmkwWmVkbGVpM1BPVExPdndTbkpmeTdONG5VS0tnVkx3VkV6Zw?oc=5",
+      "dropped_title": "Here’s what we know about China’s recent test of a space weapon - Ars Technica",
       "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EWS1fT2R2UG9HdWdhQzRNZnNuWDFrQ0s3RlpzVlgxOFN3cUhoekREQWZoTUlqVUkzQy1QOHkxOTdGYmNQNDgwNTM3ejh4em0wLTVpZnQ3UFdRZXhHTmh2bUVhQTJCNzVyQXhPSTNvME1nSkxTSWlKbFFB?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Leo Monthly Horoscope December-2026: Here is what astrological predictions tell about love, career and money - The Indian Express",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOGRqOWhpQXVjT1JIb0ktZEdlMTktMVdIcG5JYVR1VHdJTGtWc2N3aTk4VDZzUzI3QjRJSnhLSWJJSXpnNVRycEJ2WjhYZHJ6cjdKUUdpZmtjaFMwcGZvaTBnM0cwaGlXdUtLZDIzdGt2OGdrZ3VaQmUzemc0bXBwTWI4dHlqOWJudFdlT2ZLbHBxRlFJNzBIb25HLXY0b256eGh6ZHUxVUdCX3paSGgyMmI4UGxBUFJBRVRIWXR4Q3pLNzJRTUVuUjVjSXZwU1lZNFR5X1c5WHd5YWlnNURB0gHmAUFVX3lxTE44bm5xNFZuX3RkSHlDbXFfVDBpXy10dzVNWmhSREppYi1SclVKZEZ4NlZLTWpJbEcxNVFkVUFGa1FkQ3VNYmJ1MEYwRC0tZzdlYVg5eFZVcEF4Mk1BOUk5SDJrOUFVc0Uwa3N2NjFjb0ptek45TlJQdkNOLU4td002UTQtVlpFQVBEdkRmNEVfMmgyQ2NtbDNGZHRsa2wzbmw4WC1aOWV6RE5tWlhyRENpOHUzSFJ1U3Nmd0NTTkRablJUa3pDVHF5bG5PMU02SFVHUWJuTjZXczF2MXNPMWI3WmZvQ3J3?oc=5",
-      "dropped_title": "Daily Horoscope for December 02, 2026 - Hartford Courant",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04cDJ6alZGTE96dWo5VGp4ajdPRno5LUFfaXBVSlpjYW9lVkdfMmpPMG45YVdPVWRxcGhETVB2Z2RIQ19BNGpmeU12QVNtNzBkejVSaHByNnlLYXZPMEY1ZTd0RGwyV2dUTS1QN1YzNFEtZWlJRF82YTVJSms?oc=5",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcThfeVFKdk93TEE0TXczM3I1VUV5bi14Sl9aeC05bTdXLWZiOXEyR2kzQ0dFVm0tbmlfaUhSTHhrNE9yVG90WURYR1oyc3FBZzRrbE9kN05TUUJCakdsQi15UEtTc1d0ZW1rdFN4YVVGNi1ZVUc0eXZ0QWhQNnVpdVU3eDhPdGQxZXZwSWZvQmhyb042SlQySFBMYWl0dHVjOFZJ?oc=5",
       "signal": "aggregator-event"
     },
     {
-      "kept_title": "How Climate Change and El Niño Are Making the Southern California Flooding More Intense - Time Magazine",
+      "kept_title": "California Extreme Weather - Columbia Missourian",
       "kept_feed": "Google News — extreme weather",
-      "kept_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTFiSjVJM0hFWDFYazU4dTJsd3VGaE5FN0Z6RDZXXy10VmxmdlVBQVQ2YjBVRTllNl9hZDE3THpYZFZMcTVxeVk1TndQTVR0LTQ5aDA0Q3l2NFA3N0VFTnBBRGdNZTFtOUVtdUZhaXRYUWN3UTVYZmEza2pGRUhObVlvSVpCNmJn?oc=5",
-      "dropped_title": "Massive Southern California storm unleashes mudslides and widespread flooding - KTVN",
+      "kept_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR0hCaGxsZnVRVXp2RnBWSlIyaGswZU5meWp3MVpNZTVqZ2xXYmRRSmtUTzJNTEZ3SE56bG5nOVdDaFp0aWctcTZGcGdFai1yeW9zQXRQb3J1RzVEeTJCdnNwM1RKS25mSk1rSm1CbThWRFIxcS1zbjl4MlBVUXpZQWRBMmtHbFFLNWdBendCbmZWcjRoeS1URENPcXo1eDZlVHBld2xEc3Jzc09BSm0yUVJXZGd1YVNmN3BDcEl2dkx2Yy1uSmc?oc=5",
+      "dropped_title": "Perspective | Anchors of stability and resilience: Connecting early child development and extreme weather - EdNC",
       "dropped_feed": "Google News — extreme weather",
-      "dropped_link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNOFBwMFdJRUNJbHlFd2ZueVNVemZmeWtlRFRPOUxKQUcyQ1ZEbTlkbkMzczdJOXdUdU5sWjF4U3ZSLTZsWTllNTdvVS0wdS1qU0VfcmdZZFViellsS05fMTQwNkUxS3dtYTdBZjQ3b0NZb24tM0llYXhTUDhSaDVTbWxYbnpnemZ1elZ2eXI4NVFWSXNQMVpqRTVHMkJ5Z1VQSktoVEpudmVOcVN0LUNzcUdVbGczb2ZELXRPdTAwMXNpRmVYQ2JMdDl3aHY3bWxqMVJRUFJCUjhFNlZoQktydzN1RVFoRUhzWGR6R2xsdkNpZHpS?oc=5",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbzZoc3htVzI2a0J6bGZPNk9QNXVRR0NRc1BMbnQyMEM3Wi1UM18zTGFoNGY2TmRWbnZoYmRWdXlKcVI4RzRSRmp2UVhmX1c3dGJIa25VbDloYS1naG5NS0FYcEgxWXVOZnJwaVpNRjZjc1IxbUZ3YTI5c2Q5YnhVZVJnWndqQ2xWVmc0UmxVMnJ1TFZ5MU9DOW9mUm84WTl0UjVuRDVLcTh4ZWp0Q1Rac2hYMXhLZnpMZFhMaXdLUkZYdw?oc=5",
       "signal": "aggregator-event"
     },
     {
-      "kept_title": "How Climate Change and El Niño Are Making the Southern California Flooding More Intense - Time Magazine",
+      "kept_title": "California Extreme Weather - Columbia Missourian",
       "kept_feed": "Google News — extreme weather",
-      "kept_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTFiSjVJM0hFWDFYazU4dTJsd3VGaE5FN0Z6RDZXXy10VmxmdlVBQVQ2YjBVRTllNl9hZDE3THpYZFZMcTVxeVk1TndQTVR0LTQ5aDA0Q3l2NFA3N0VFTnBBRGdNZTFtOUVtdUZhaXRYUWN3UTVYZmEza2pGRUhObVlvSVpCNmJn?oc=5",
-      "dropped_title": "Super El Niño tightens its grip on US weather as powerful storms continue to batter the nation - FOX Weather",
+      "kept_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR0hCaGxsZnVRVXp2RnBWSlIyaGswZU5meWp3MVpNZTVqZ2xXYmRRSmtUTzJNTEZ3SE56bG5nOVdDaFp0aWctcTZGcGdFai1yeW9zQXRQb3J1RzVEeTJCdnNwM1RKS25mSk1rSm1CbThWRFIxcS1zbjl4MlBVUXpZQWRBMmtHbFFLNWdBendCbmZWcjRoeS1URENPcXo1eDZlVHBld2xEc3Jzc09BSm0yUVJXZGd1YVNmN3BDcEl2dkx2Yy1uSmc?oc=5",
+      "dropped_title": "Lyme Climate Scientist to Discuss Extreme Weather and Rising Seas, Dec. 16 - LymeLine.com",
       "dropped_feed": "Google News — extreme weather",
-      "dropped_link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUjh2UTJhZ1hiT0FLTEN5UTBkOEpja1c2Z054OUlTblIwTnh1WDlkQ2JQNlNNOVRwdEYxVGx6R09qYTJ4dnRzdWtIOHV1c3Q2WTRsTGFTQUpJeXFxY2s3a1p3NDhtY0JEZmRFcWNHVDdBSFpmTElGcWViX2J6UlhhbF9wSG92ZDN6TXpQWlJaVdIBlAFBVV95cUxQU1hkWVNHa0ltY0F3eWhWZWZlMmNfV1VCeE1MZjZDWUtzRnhuRzFSU0NqUFRNWTFGeExXQlRzbVVRLVpRMjBxa3VITDRwVXJvdW5iWHFqUkFIREd5UDNSbnlJamNlLU5BYzBFSTdCRi11Smk4RGJKQXFaNEpvOGdaN2JTR05BZ3NUSjFYQTlzOWM0c0o4?oc=5",
+      "dropped_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEhSVWlOUXplNXVhOVNfaDlpcWtDdFV5aWpZYV9EZFQxZEgtYXpONk5FNzBaVjhMdWE0MWtUR3dST0ZpVFl0RjAydkVWSk0ySkxjVEZ2UEJacWZoV1IxUENaQVkzVUJ2N1h6ZmtISmdDaGFzdDNCZThRV0h3dHcyLXlEQ29Cai1pUkJvZXQ0ZVZSVXRCSks4U2phZmNuaHBrbFNSUg?oc=5",
       "signal": "aggregator-event"
     },
     {
-      "kept_title": "California Extreme Weather - dailyrecordnews.com",
+      "kept_title": "People who leave organized religion aren't simply losing God — dropping the label is linked to strained ties at home, two studies found - PsyPost",
+      "kept_feed": "Google News — spirituality",
+      "kept_link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNekNyZUxfUzI4QTY2OUFHRHBCckVxUTdiTWpuR3EtWGt3NmtoZlZiN0Y5OVItM0F2Uk1VRWprX2dKdnJlT2lUQW1IOFRkQkh4WWpCa21YS3BYSm9xdFZoX2VOckNnVF90eE1Oc3hBdW9DaExMRU5wSVdhUEpJMjRtMzBnMTBmby10Q3lJS28wQXVsbHBnbmJPaW5MVU1wbzM0THhZRy1BSjVkaTRCbUdqRzh0Q3g0NzhUTm5PVU11amhJbVhHdXZ0dkpDbUtKX193QjQ0bEJucWFmUTNCTDdiLTgzTHY4cDl6UW53Vw?oc=5",
+      "dropped_title": "People who leave organized religion aren’t simply losing God — dropping the label is linked to strained ties at home, two studies found",
+      "dropped_feed": "PsyPost",
+      "dropped_link": "https://www.psypost.org/people-who-leave-organized-religion-arent-simply-losing-god-dropping-the-label-is-linked-to-strained-ties-at-home-two-studies-found/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Extreme weather shrinks crops at Christmas tree farm - WPRI.com",
       "kept_feed": "Google News — extreme weather",
-      "kept_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUmhPbmxqMkhrOF9iRzdBNVN1bTkzdDUyTnN4UkVZTlIzanlNMWpRYnNYblZWY3R0T1VZWS1KeXlwSEhaRGdjVnE5OW50MnpycXVWRXBUY05NOS1kYlYyTEFSRU11Wmp6MlJLLVZGLVpTUUhDRDI4dEE2bXQ5Q2dnaHVTb2doY3Z3Tml1S1k0NU1nV0ZONm0xUHpSalFBNV9hVHQzd29IQjVkOTRWSTZHbHRIcWhOejhC?oc=5",
-      "dropped_title": "California Extreme Weather - The Killeen Daily Herald",
+      "kept_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc1dsV2FIODVaMi11SExFTHdqbmIzSWlkd2hpVk0tY0hlbTZjU284SFJGdE1iOG5aS2RGeWtCMHJkcnZqZXBKNGRRRXNQa1lXejEyaW5zMGZEVlBYZFFrRnFfLVk1YWRGVHVUOEo5VUxWRWlCaldmQWhmcHFMZzNKUlAzbXlOdmdfRk5rQzhDV0dBQdIBlwFBVV95cUxPc1lod3ktdy1xUzVNc0ZQMVdQb2xqN3lSb3RwVklFckVrT1hObnl4eHk2WURTS05FMDBidXdUVDM5QTJJUFNmamlmT09aMVRrejdaZWlaTFFoVGtNUk9UWE1rLTlQWlpqMi1yZHlVQk0zV240ZUVqQ0l1M2l6dlVKM2NTcnBlNzlocWRNNXkwLXZGbnpCaWlZ?oc=5",
+      "dropped_title": "CORRECTION Mexico Extreme Weather - Springfield News-Sun",
       "dropped_feed": "Google News — extreme weather",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeXJGTWF5ZDAwb01vdnpxSUlQSFN2b1BDTTluU2FRRjhiaHRxSGVxUkZISlNfLVBBY1BjLUN1UTUtSURIYjFwdDhraE9ZRU93S09kTEttNFZZRHZsZUJTakhFSGFBMm5hVEtucU45a3dlYUJ4Q0l6ZEZWY3lmVFhNY0hQQVN2VjVqM2VrVWFlczhndll4WUk5ejNkMl9kOGswZHJsLTFvSGIzUQ?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "California Extreme Weather - dailyrecordnews.com",
-      "kept_feed": "Google News — extreme weather",
-      "kept_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUmhPbmxqMkhrOF9iRzdBNVN1bTkzdDUyTnN4UkVZTlIzanlNMWpRYnNYblZWY3R0T1VZWS1KeXlwSEhaRGdjVnE5OW50MnpycXVWRXBUY05NOS1kYlYyTEFSRU11Wmp6MlJLLVZGLVpTUUhDRDI4dEE2bXQ5Q2dnaHVTb2doY3Z3Tml1S1k0NU1nV0ZONm0xUHpSalFBNV9hVHQzd29IQjVkOTRWSTZHbHRIcWhOejhC?oc=5",
-      "dropped_title": "California Extreme Weather - The Herald Journal",
-      "dropped_feed": "Google News — extreme weather",
-      "dropped_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORG4tZ0JoUHYwenF4OWdhYWd5UE5YblhFS2h1Y0VfSmRRUkw2OVZFLUhsVFRhY2hrME90dGRDcUUxVkJ1V1hVWW8zQ0JpaVJwOWR4UWdXMW1RR2U1aGlhZnJvcXM1NXVOd29UT2lrZVVpUExpRXpXWWxHLWUwWnhQSGd2aDNUTTJqN19naU9DSnNWWHBpZ2xHb3M4VjJOdUk4LWxOeHVOMFZpMWJ5ZWU1cA?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Meet Spectrum Super Heavy: Isar Aerospace announces powerful new reusable rocket",
-      "kept_feed": "Space.com",
-      "kept_link": "https://www.space.com/space-exploration/launches-spacecraft/meet-spectrum-super-heavy-isar-aerospace-announces-powerful-new-reusable-rocket",
-      "dropped_title": "Meet Spectrum Super Heavy: Isar Aerospace announces powerful new reusable rocket - Space",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc1Y0U0lSbXR2ZkNQX0c2M21jN1VZeFA2ejRHLXJ1UFdIdkpkZHlTdjJHODdfNmxMSnpjRFl6b0x4ZWNEbHllcjRhbGdCOXprVGhTYVJfYTdjX3JFQlYxRkRJSHRpajh2MHpBV0lqOTlBbGJJelBOT2ZJemdadVpnODBRMEVGZkdQS1pEODVhNmhqOTdlUC1rRkVCQUwxNUZPV0tIWkFpTU9LQ0VrQ1pUYUwtUjJLendwaHJyb05TTTFKcG5SLWNBYW0xRzZud2xUTVJhMzVR?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "New model helps detect sources on degraded historical astronomical plates",
-      "kept_feed": "Phys.org — Space News",
-      "kept_link": "https://phys.org/news/2026-12-sources-degraded-historical-astronomical-plates.html",
-      "dropped_title": "New model helps detect sources on degraded historical astronomical plates - Phys.org",
-      "dropped_feed": "Google News — astronomy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeWR4MVFyUlY0aERGX2RQdThtZEU3aXhhZk1taHVxS21sVEVGeGxYRG5sOUFPZzZDRjh6UUlXYmJtTXBndUpVeWIzTW85dUNmQm5KUnVSX1lpZUVYdU9KMlc2RXdhNFdOTGlNRUlxeWlQazlnWUpnN0Z3NGRRQmZ0bU1lQTVrVWk1VUE?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "December 2026 Astrology: Between Who You Were and Who You’re Becoming - Yahoo",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWHpVdFBaQzZaN2RXaDIxS0V6aFVTVDRFZ0pncXp3d21la3RHSnd0ei1UU0dJSjltUDJXS3lwMjB6cl9za0tSOUJKMUpPbGlQSUFUb3FlQnV5bHQzX2t6Y1lYV0ZFdmlONllLQUZaUmFoSHBpZjBwYzhucGFnVk1NXzZkSmRScndRRnliUy1tVUhWVWxBTm1QV3AtS21ETkZJQWFtXw?oc=5",
-      "dropped_title": "December 2026 Astrology: The Dates That Shape the End of Your Year - Yahoo",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYkRrNC1lQ0VsN2pBV1BoZXBuYU5lSkxiQ1pvQllQZTdCRmJUc0NUc2RndURUWEVXc2wtVF8zMXZCNlFOSUFPQi1KU2tGLWhCNGM0aV9zS0ZqWVlRQ0x5cVRNUEIwN09va05BZzJJX2ZYM2g3RjFMay1UR1FCbm1scXJ6Y1ZyeFZKRFhVbnE3QWlmcW95aGJodk5qeGxvb19pcmRv?oc=5",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkpPNVB6WDQxZ1ZJdHByN1pyNkpnQy1tc2V1bmtxNUdndWRkcjhkdkJjbHF6ZkpOelpkamgtMk1uZ2xRQ3JXb1UzZTFwN2Naajh5T2xJdHpLdXVPdXNpSDlqUGZoUVlldHJUZUluUzFsd1pzMlFoenU3bkxoS1NQajI1MjV4LV9xV21NMThqQmNSS0NzRkJYZklZVkRGckpael9TNHIxemh4bS16UUFweDhEU0tLZUFramRiV2tCOEdYV3ZwNGdDTA?oc=5",
       "signal": "aggregator-event"
     },
     {
-      "kept_title": "The Monthly Tarot Horoscope Has A Message For Your Zodiac Sign About December 2026 - YourTango",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DMmx0bWY2ZjAwSmtVS2dVd1VybkN2TmFrXzQ3am1EUFFXMjVYSUNWOWgxaTdjcFdnb3FYTUdseThfSFdBSGRPUndvZmhNV2Zra2tac1p3VnVNdUY3VXV0VzloZ3RZUl94VThKMWdmYlRzTzctX3BaN2x3?oc=5",
-      "dropped_title": "December Horoscope: The 6 Zodiac Signs Ending 2026 With Closure—and Hope - W Magazine",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRzhYS3NiN0o0OFdSYWZaakdLbi1Fd3Q4ZTlFRWxTdnpUZ3ZvLWlsdVMyUTZJVWtmRmNVUnI5QThFanB2THdkSFB5RkdjUGhzd091MkU2dEx6OFNtYkVTREwyT2VLMDd6WVFMaUo2Mm1qRG1EMUFKR1JUTmdoal9hMENSNm9PMldyelNTa3Bic2prRzEzaWJuOTA0WjRoR3Rka3RIci1mUVU?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "The Monthly Tarot Horoscope Has A Message For Your Zodiac Sign About December 2026 - YourTango",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DMmx0bWY2ZjAwSmtVS2dVd1VybkN2TmFrXzQ3am1EUFFXMjVYSUNWOWgxaTdjcFdnb3FYTUdseThfSFdBSGRPUndvZmhNV2Zra2tac1p3VnVNdUY3VXV0VzloZ3RZUl94VThKMWdmYlRzTzctX3BaN2x3?oc=5",
-      "dropped_title": "December 2026 Horoscopes: What the Month Is Bringing for Your Sign - TODAY.com",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSHZMSFZKS2V1ZUZlc3pyWTVSSWlQMmVOd1I1Zk5kZlZDVXJYSmhDbmhtY2ZrekRlS0NEZlhJZE5nVWliMUlzcjBzdk0wSWJVcUF5cnFJdmVtSC1pU1pOTjFpQ2J2UGJNOUxXNHZEY1NWX0VtSi1qUTdsMmN3QkowVHp4cXdRd3BR?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Hubble Spots Sea of Stars",
-      "kept_feed": "NASA Image of the Day",
-      "kept_link": "https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/",
-      "dropped_title": "Hubble Spots Sea of Stars",
-      "dropped_feed": "NASA Breaking News",
-      "dropped_link": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today - Space",
+      "kept_title": "China recently tested space weapon, Pentagon says - The Washington Post",
       "kept_feed": "Google News — space",
-      "kept_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTzZSQl9CaW9mLVJIaWtTUkhaUTFYTlFzWTdTYVQ2UGZ1dFdtcm9pNlZ0UjYwVWlHTE9WNGxSbTBhd1ppTkZyQ2x5VW4xYlNRM21GMHcxaEVnak53ekdRaEY5RlhranFMeDh4LXZ3MVpJczVrbkx2aThQY3B3bmtWTER6QlFWeDY1UmdjdmFNU0pvYjA4TDFJNnh5R0liOGxBbUxTanZlU1FJcXJVSGVHNVZzV2loS0xs?oc=5",
-      "dropped_title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
-      "dropped_feed": "Bing News — space",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fe7eabee14644b37b58b46e392aca&url=https%3a%2f%2fwww.space.com%2fastronomy%2fwatch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today&c=17137378626890558017&mkt=en-us",
+      "kept_link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQTJ3eDkwcWhVWnc1elVLRXoySHJwSDAwSmZUalIwVm13VjJ2ZmFFQXF1elMwQXJEQWQ4RVYwN1hlQ19HQjZxSG9IbXU2NnQwdUN4a0hoTG5ZY1pma3pIY1d2cGxnb1VKSlI4RkVtWGQwUzV2OGlDWTlZOEo5aVY2NUh6TlpPWjUwYmI2Q1JHTEYtS25GdjMtUlB6bWo3WkcxakE?oc=5",
+      "dropped_title": "Pentagon says China recently tested space weapon in Earth’s orbit - The Guardian",
+      "dropped_feed": "Google News — space",
+      "dropped_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQjhWbnJZLURicERxTjRpTkxoenJOaFlTNHc3bEw4SzN5OFpMTV9lWThrYWtFLWtOSWNUaG5mMkRHNGptZ1F3YnA0VzdpT1RwMnpUNGNFRmNGMGFSRnExa0hmR0g4TzY1TGxWUGhJZDgtM3B6S1JRNDlXNG5ObXdCQzBvaFh5V3ZjT2hhTHB3?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Dark energy may emerge from the same force that holds the universe together",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/astronomy/dark-universe/dark-energy-may-emerge-from-the-same-force-that-holds-the-universe-together",
+      "dropped_title": "Dark energy may emerge from the same force that holds the universe together - Space",
+      "dropped_feed": "Google News — space",
+      "dropped_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaDYyQmhWRGJUU0xuSXlvaFJYeFFmRmpRMUpNOUhWTzFPZC1jR2VyTHktODBoUFc4aURLSjJRRnpJdGROVV9sVWl5enJROU0xOWdrakg3V1pEWGpDQ0JQMWo0bV9MWWJGTW5oekd4aGpZazB0MV9sdFV2RkhuZ0N4ek1zVHVQUGx3Vkh1Uy1Sdkl6cGhnSF9EWm9RMW9sd1RPWWtzSzN2WTI2ZlpleFluY1ZrNmVKTTRZN3c3LUJB?oc=5",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "International Association for Near-Death Studies Opens 2027 Conference Call for Proposals - Detroit Free Press",
-      "kept_feed": "Google News — near-death experience",
-      "kept_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVFIybzNJaGxVdXVrMFV5TlZnN1pXVFotX0ZhU2hmYm1aRkxOMjBheXF6U3lXQ1JTeVpRR1VYSl9Xalg1MnBPUF9zbEhHaVdQNWxCWk1wMGpDaWxGYlVEU1d0ajhBVE14Rnp6MVEtZ2oyV3pRN2dscnVCUmJyTVRGTWVyNV9ENWFPQVdjb0NDeUM2Q1ViRmdfZmt5dm8yeWU0cWNUNi1VS2VtWERzbm1nQ29QWERrejZEUV90dmZlRldxcER0SkgtMlFpVkN1R3FTQ3UyQTZR?oc=5",
-      "dropped_title": "International Association for Near-Death Studies Opens 2027 Conference Call for Proposals",
-      "dropped_feed": "Bing News — near-death experience",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fe7ea28a042dd96e63fa30581cb0d&url=https%3a%2f%2fwww.desmoinesregister.com%2fpress-release%2fstory%2f159881%2finternational-association-for-near-death-studies-opens-2027-conference-call-for-proposals%2f&c=14997551040029371688&mkt=en-us",
+      "kept_title": "Meet Variety’s Faith and Spirituality in Entertainment Honorees - IMDb",
+      "kept_feed": "Google News — spirituality",
+      "kept_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjUzB6ZzBCdkRIVWc2bHJvNXVoci02NU12dS05MGhIMlJGTTh6RVVWa3NVclJ4cUpGeWpYQXRqeUZxWFpiY2hGZ2ZlT19sSGNVQkRYY3ktLWx0aXpXc2p1by1tb2dZQQ?oc=5",
+      "dropped_title": "Meet Variety’s Faith and Spirituality in Entertainment Honorees - Variety",
+      "dropped_feed": "Google News — spirituality",
+      "dropped_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT2NFeUJ4V1lXSmFudTc2Y2VKdzFwYzN5Yld6RHkxZTJObjBTNFVKd0VQTnB0TWg3T3djc3haT0NybEpXZ3lZSlQ4XzVfYjJWMG1ITzVnTmJRcHBXYVdnMnQtV1NYYy14TjNEcVd5NG5maDFxUTV0NXZ5ZjFOSk13eDZuZmR4cXMyNEtmRl93Q005a0FWQzliTFhsVWFvb01CLU1Od2Zn?oc=5",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Astronomers find a little red dot blasting out a fast wind",
+      "kept_title": "Astronomers unveil the most precise 3D map of the Milky Way ever compiled",
       "kept_feed": "Phys.org — Space News",
-      "kept_link": "https://phys.org/news/2026-11-astronomers-red-dot-blasting-fast.html",
-      "dropped_title": "Astronomers find a little red dot blasting out a fast wind - Phys.org",
+      "kept_link": "https://phys.org/news/2026-12-astronomers-unveil-precise-3d-milky.html",
+      "dropped_title": "Astronomers unveil unprecedented map of the Milky Way - CNN",
       "dropped_feed": "Google News — astronomy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mYy1wWnRYV1ZZSGlVbEctLWdaSTMzYV9mMVlDYi1EZ2U3Skh3S0Rhdm5CczlvU1JocWpNWXFybnpPMGs1UkRzQWxRZXVoOGFpYXBMZU9Xb0RYMUhfZklHMW1hVGI3NnJCOEJnZGhsZ0Mtakwtb29J?oc=5",
+      "dropped_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5RDhlYngxZUQ1TzJWWVdoRzhQclE0RnhxZzFmeVFlLXFvQzRiSmpEWjBKZlhNZTFIWXNoYWhzUTEzemVFdWtkNlc4SkZKaElWdU5yS0lMZFZlWXpsdHIzaWxZTzd6dXpGQkQ3MHR3?oc=5",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Robert Pattinson is the new James Bond, and we think it's high time that 007 went back to space with a 'Moonraker' reboot",
-      "kept_feed": "Space.com",
-      "kept_link": "https://www.space.com/entertainment/space-movies-shows/robert-pattinson-is-the-new-james-bond-and-we-think-its-high-time-that-007-went-back-to-space-with-a-moonraker-reboot",
-      "dropped_title": "Robert Pattinson is the new James Bond, and we think it's high time that 007 went back to space with a 'Moonraker' reboot",
-      "dropped_feed": "Bing News — space",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fe7eabee14644b37b58b46e392aca&url=https%3a%2f%2fwww.space.com%2fentertainment%2fspace-movies-shows%2frobert-pattinson-is-the-new-james-bond-and-we-think-its-high-time-that-007-went-back-to-space-with-a-moonraker-reboot&c=12423531069126052448&mkt=en-us",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "How warmer weather pushes shoppers to pick cheaper private‑label brands",
-      "kept_feed": "Phys.org — all science",
-      "kept_link": "https://phys.org/news/2026-12-warmer-weather-shoppers-cheaper-privatelabel.html",
-      "dropped_title": "How warmer weather pushes shoppers to pick cheaper private-label brands",
-      "dropped_feed": "The Conversation — US",
-      "dropped_link": "https://theconversation.com/how-warmer-weather-pushes-shoppers-to-pick-cheaper-private-label-brands-296647",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
-      "kept_feed": "Space.com",
-      "kept_link": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
-      "dropped_title": "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
-      "dropped_feed": "Bing News — space",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fe7eabee14644b37b58b46e392aca&url=https%3a%2f%2fwww.space.com%2fspace-exploration%2fsatellites%2fthe-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites&c=3619963054819171855&mkt=en-us",
-      "signal": "title-similarity"
+      "kept_title": "5 ways to prepare for El Niño’s extreme weather this winter - ABC17NEWS",
+      "kept_feed": "Google News — extreme weather",
+      "kept_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY2VSWGsycjRWTlZzcTRFZDJTR0lfeHFZY0RmWERlY1FYN3ZzMDlqOXVtVk5rUHRBbFk3ejVlZWRSODlLa014RTZPUGJiQ1NTdVlZNk1DNGxJdDBjS1FHX2xrc0ZmWWRrWU54TUJETExUUHJJeTJlbkhLY0RSeE9GS29OUDA1UTQtcmVuUTZtWTJxbXY2ZUFpTlRiVld3QzBtVjF3NEp3TjBnTzg?oc=5",
+      "dropped_title": "Mexico Extreme Weather - The Herald Journal",
+      "dropped_feed": "Google News — extreme weather",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaUNfaWxOalhobVN3SGtWc1RaMlVuTDh2a0dtX1gzQktaa2t2NkN1VnlvNDNHeGN6clN0amVrZ3VjVGZOTnZQaVVZdUdob3R4bVRMMXdZZEJhRFllQnNndGFyNHNqZWVQanViXy1jeWZQUXFtNkdlTC1sX1BOSXlfcVRNRWJrT2dIQXJXT3J1UnBVLVFZWEo1S3hZWl81VE1KTDNYZlpqNWVDR1k?oc=5",
+      "signal": "aggregator-event"
     }
   ],
-  "articles_written": 277,
+  "articles_written": 280,
   "excerpt_over_limit": 0,
-  "images_logged": 138,
-  "images_usable": 6,
-  "images_hero_eligible": 4,
+  "images_logged": 135,
+  "images_usable": 0,
+  "images_hero_eligible": 0,
   "terms_breakdown": {
-    "full_text": 47,
+    "full_text": 16,
     "abstract": 0,
-    "excerpt": 230
+    "excerpt": 264
   },
   "topic_breakdown": {
-    "Space & Astronomy": 75,
-    "UFOs & UAPs": 9,
-    "Consciousness": 86,
-    "Near-Death Experiences": 7,
-    "Physics & Preprints": 6,
-    "Science & the Future": 94
+    "Space & Astronomy": 67,
+    "UFOs & UAPs": 13,
+    "Consciousness": 82,
+    "Near-Death Experiences": 10,
+    "Physics & Preprints": 7,
+    "Science & the Future": 101
   },
   "articles_without_topic": 0
 }
