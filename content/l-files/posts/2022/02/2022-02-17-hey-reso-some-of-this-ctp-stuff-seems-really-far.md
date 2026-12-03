@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-"Hey Reso, some of this CTP stuff seems really far-out!""
-""
-"Yes! It is! Gladly! ;D"
-""
-"Meta, electric cars, and rockets are rather dull in comparison.😆
+"Hey Reso, some of this CTP stuff seems really far-out!"
+
+Yes! It is! Gladly! ;D
+
+Meta, electric cars, and rockets are rather dull in comparison.😆

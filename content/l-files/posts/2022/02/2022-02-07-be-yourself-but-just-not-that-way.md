@@ -7,6 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Be yourself, but just not that way""
-""We have this Type A Corporate Personality Model which would suit you much better""
-""You will be Corg. You must comply. Resistance is futile."
+"Be yourself, but just not that way"
+
+"We have this Type A Corporate Personality Model which would suit you much better"
+
+"You will be Corg. You must comply. Resistance is futile."

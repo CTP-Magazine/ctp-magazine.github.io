@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Unless they can explain GCA on the non-physical C-side, "
-"they haven't found anything.
+Unless they can explain GCA on the non-physical C-side,
+
+they haven't found anything.

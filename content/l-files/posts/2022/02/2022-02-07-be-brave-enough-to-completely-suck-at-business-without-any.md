@@ -7,6 +7,6 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-Be brave enough to completely suck at business without any cofounders, teams, stakeholders, or advisors. "
-""
-"Party on Wayne.
+Be brave enough to completely suck at business without any cofounders, teams, stakeholders, or advisors.
+
+Party on Wayne.

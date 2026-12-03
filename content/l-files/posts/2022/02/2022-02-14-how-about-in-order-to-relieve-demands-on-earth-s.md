@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-How about in order to relieve demands on Earth's resources, we begin to seriously start having conversations regarding what CTP Energy-powered craft would make possible for off-world resettlement?"
-""
-"The universe is vast. New worlds await us.
+How about in order to relieve demands on Earth's resources, we begin to seriously start having conversations regarding what CTP Energy-powered craft would make possible for off-world resettlement?
+
+The universe is vast. New worlds await us.

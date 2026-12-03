@@ -7,7 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-We also have plans for the Arts and Humanities as well!"
-""
-"Check out Marlene's work!"
-"Really "vibes" up a space if I do say so myself.
+We also have plans for the Arts and Humanities as well!
+
+Check out Marlene's work!
+
+Really "vibes" up a space if I do say so myself.

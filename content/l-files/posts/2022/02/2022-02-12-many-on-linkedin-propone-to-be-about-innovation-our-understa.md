@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Many on LinkedIn propone to be about innovation. Our understandings surpass space-time geometry/geometries."
-""
-"Many of the innovations I've seen proposed on LinkedIn are rather dull in comparison to the science offerings of C-domain.
+Many on LinkedIn propone to be about innovation. Our understandings surpass space-time geometry/geometries.
+
+Many of the innovations I've seen proposed on LinkedIn are rather dull in comparison to the science offerings of C-domain.

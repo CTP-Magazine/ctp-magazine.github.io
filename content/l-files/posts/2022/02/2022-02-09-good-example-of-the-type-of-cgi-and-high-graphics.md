@@ -7,6 +7,4 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Good example of the type of CGI and high graphics and visuals we'll require for planned CTP Energy Science media."
-""
-"
+Good example of the type of CGI and high graphics and visuals we'll require for planned CTP Energy Science media.

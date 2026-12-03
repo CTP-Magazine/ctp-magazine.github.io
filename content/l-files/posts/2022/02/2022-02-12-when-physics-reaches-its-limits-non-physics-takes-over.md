@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-When physics reaches its limits, non-physics takes over."
-""
-"https://lnkd.in/eudvudca
+When physics reaches its limits, non-physics takes over.
+
+https://lnkd.in/eudvudca

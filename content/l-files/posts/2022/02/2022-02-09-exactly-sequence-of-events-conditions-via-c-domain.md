@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Exactly. Sequence of Events & Conditions via C-domain."
-""
-"All this money and all these ventures and their SAME understandings and limited physical world view bottoming out.
+Exactly. Sequence of Events & Conditions via C-domain.
+
+All this money and all these ventures and their SAME understandings and limited physical world view bottoming out.

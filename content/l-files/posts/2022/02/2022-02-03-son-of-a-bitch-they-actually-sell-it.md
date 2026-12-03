@@ -9,8 +9,8 @@ lane: "general"
 placeholder: "Product image: Amazon listing"
 ---
 
-Son-of-a-bitch! They actually sell it!"
-""
-"Would be great in CTP corp rec rooms eventually."
-""
-"https://lnkd.in/eeQWj9me
+Son-of-a-bitch! They actually sell it!
+
+Would be great in CTP corp rec rooms eventually.
+
+https://lnkd.in/eeQWj9me

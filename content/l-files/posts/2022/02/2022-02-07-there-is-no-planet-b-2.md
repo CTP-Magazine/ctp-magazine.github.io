@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-"There is no Planet B""
-""
-";)
+"There is no Planet B"
+
+;)

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Always great to see ventures receiving support for their ideas, even if it's for none of our own. "
-""
-"Makes me look forward to the day our ventures will be posting similar announcements.
+Always great to see ventures receiving support for their ideas, even if it's for none of our own.
+
+Makes me look forward to the day our ventures will be posting similar announcements.

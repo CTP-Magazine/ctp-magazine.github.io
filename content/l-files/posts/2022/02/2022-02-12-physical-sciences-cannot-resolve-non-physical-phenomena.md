@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Physical sciences cannot resolve non-physical phenomena; "
-"only non-physical science can.
+Physical sciences cannot resolve non-physical phenomena;
+
+only non-physical science can.

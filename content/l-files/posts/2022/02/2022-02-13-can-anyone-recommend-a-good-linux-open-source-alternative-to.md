@@ -7,12 +7,12 @@ c-domain-topics: ["Technology", "Business"]
 lane: "eos"
 ---
 
-Can anyone recommend a good Linux/Open Source alternative to MS Visio for Linux? "
-""
-"We have some extensive business modeling projects we need to do. "
-""
-"Would rather have a heads-up ATM, than just blindly search around the PAMAC software applications manager or Google."
-""
-"Thanks in advance."
-""
-"BTW - I use Arch (based Linux distros)
+Can anyone recommend a good Linux/Open Source alternative to MS Visio for Linux?
+
+We have some extensive business modeling projects we need to do.
+
+Would rather have a heads-up ATM, than just blindly search around the PAMAC software applications manager or Google.
+
+Thanks in advance.
+
+BTW - I use Arch (based Linux distros)

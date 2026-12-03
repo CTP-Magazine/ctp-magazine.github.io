@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Most sciences in our world today are based on various quantification or observations one can see. "
-""
-"CTP Energy Science isn't based on what one can see, directly. CTP Energy Science is based on what one can't see, directly. And that, my friends, is where things get really interesting at this level.
+Most sciences in our world today are based on various quantification or observations one can see.
+
+CTP Energy Science isn't based on what one can see, directly. CTP Energy Science is based on what one can't see, directly. And that, my friends, is where things get really interesting at this level.

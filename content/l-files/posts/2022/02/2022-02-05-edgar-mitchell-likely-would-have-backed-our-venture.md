@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Edgar Mitchell likely would have backed our venture."
-""
-"You bet!
+Edgar Mitchell likely would have backed our venture.
+
+You bet!

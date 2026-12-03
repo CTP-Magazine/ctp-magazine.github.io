@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Appropriately fitting this week, considering current events..."
-""
-"“If your hate could be turned into electricity, it would light up the whole world.” - Nikola Tesla
+Appropriately fitting this week, considering current events...
+
+“If your hate could be turned into electricity, it would light up the whole world.” - Nikola Tesla

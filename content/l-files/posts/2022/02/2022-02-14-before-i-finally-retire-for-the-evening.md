@@ -9,14 +9,14 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Before I finally retire for the evening..."
-""
-"In short, there is no "Dark Matter" or "Dark Energy"."
-""
-"The governing interactions, forces, and processes of the CTP Energy Cycle cover this, succinctly. "
-""
-"Only different T-energies being read and "coded" in different physical C-energy Reality Ranges, their respective "gravitational bleed throughs" as T-energy creates gravity in other physical or P-domain(s) and non-physical C-energy."
-""
-"We've already covered this in another post over the past few days or so."
-""
-"In the near future, a number of CTP Energy Science planned documentaries and other CTP Energy media will go more into these matters and others.
+Before I finally retire for the evening...
+
+In short, there is no "Dark Matter" or "Dark Energy".
+
+The governing interactions, forces, and processes of the CTP Energy Cycle cover this, succinctly.
+
+Only different T-energies being read and "coded" in different physical C-energy Reality Ranges, their respective "gravitational bleed throughs" as T-energy creates gravity in other physical or P-domain(s) and non-physical C-energy.
+
+We've already covered this in another post over the past few days or so.
+
+In the near future, a number of CTP Energy Science planned documentaries and other CTP Energy media will go more into these matters and others.

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"It is fascinating, yet very little is understood.""
-""
-"We understand the exact science.
+"It is fascinating, yet very little is understood."
+
+We understand the exact science.

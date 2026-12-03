@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space", "Film"]
 lane: "space"
 ---
 
-We've all been of the understanding or assuming for decades that near FTL or even Faster than FTL (warp-drive principles alluded to in Star Trek) based travel was based on velocity and speed-of-light through a vacuum. "
-""
-"Nothing could be further from the truth!"
-""
-"As remarkable or as unbelievable as it sounds, deep FTL CTP Energy-based space travel principles (currently being utilized/used by other advanced civilizations in C-domain that are visiting the Earth) do not involve speed at all.
+We've all been of the understanding or assuming for decades that near FTL or even Faster than FTL (warp-drive principles alluded to in Star Trek) based travel was based on velocity and speed-of-light through a vacuum.
+
+Nothing could be further from the truth!
+
+As remarkable or as unbelievable as it sounds, deep FTL CTP Energy-based space travel principles (currently being utilized/used by other advanced civilizations in C-domain that are visiting the Earth) do not involve speed at all.

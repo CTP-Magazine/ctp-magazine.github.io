@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-First Rule of Team Engagement: "
-"Have a freaking team on board with the core mission. lol
+First Rule of Team Engagement:
+
+Have a freaking team on board with the core mission. lol

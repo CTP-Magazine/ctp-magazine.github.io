@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I've always had a certain "resonance" with Old Japan."
-""
-"An affinity towards Zen and the harmony embodied. "
-""
-"I also have an extensive Haiku collection. PM if you'd like the link. Thanks.
+I've always had a certain "resonance" with Old Japan.
+
+An affinity towards Zen and the harmony embodied.
+
+I also have an extensive Haiku collection. PM if you'd like the link. Thanks.

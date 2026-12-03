@@ -7,10 +7,10 @@ c-domain-topics: ["Neuroscience", "Business"]
 lane: "general"
 ---
 
-You can't always cloister your mind from negative thoughts. "
-""
-"It's unhealthy to deny ourselves growth moments negative thoughts can make possible. Dwelling on them is another matter entirely, yes?"
-""
-"Love meme and Brad's ideas shared. "
-""
-"It made me lulz 😆
+You can't always cloister your mind from negative thoughts.
+
+It's unhealthy to deny ourselves growth moments negative thoughts can make possible. Dwelling on them is another matter entirely, yes?
+
+Love meme and Brad's ideas shared.
+
+It made me lulz 😆

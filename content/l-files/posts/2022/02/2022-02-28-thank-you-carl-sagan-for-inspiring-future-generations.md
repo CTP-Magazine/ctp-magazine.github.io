@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Thank you, Carl Sagan, for inspiring future generations, "
-"and quotes and sentiments that endure to this day.
+Thank you, Carl Sagan, for inspiring future generations,
+
+and quotes and sentiments that endure to this day.

@@ -7,5 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-None of them propose FTL communication or FTL space travel."
-"Or exoplanetary resettlement across our universe.
+None of them propose FTL communication or FTL space travel.
+
+Or exoplanetary resettlement across our universe.

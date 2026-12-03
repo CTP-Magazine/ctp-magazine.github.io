@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-"No problem can be solved from the same level of consciousness that created it." - Albert Einstein"
-""
-"Exactly. Consider many of CTP Energy Science's proposals already vented and expressed here.
+"No problem can be solved from the same level of consciousness that created it." - Albert Einstein
+
+Exactly. Consider many of CTP Energy Science's proposals already vented and expressed here.

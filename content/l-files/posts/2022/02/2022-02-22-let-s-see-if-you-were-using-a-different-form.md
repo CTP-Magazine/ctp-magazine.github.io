@@ -7,10 +7,12 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Let's see... if you were using a different form of propulsion, that didn't use aerodynamics, lift principles, or thrust as we know it, and dealt directly with gravitational forces..."
-""
-"Take off the main wings and engines."
-"Take off the main tail rudder."
-"Take off the horizontal stabilizers."
-""
-"Such a passenger craft would look, well, rather "cigar-shaped", wouldn't it?
+Let's see... if you were using a different form of propulsion, that didn't use aerodynamics, lift principles, or thrust as we know it, and dealt directly with gravitational forces...
+
+Take off the main wings and engines.
+
+Take off the main tail rudder.
+
+Take off the horizontal stabilizers.
+
+Such a passenger craft would look, well, rather "cigar-shaped", wouldn't it?

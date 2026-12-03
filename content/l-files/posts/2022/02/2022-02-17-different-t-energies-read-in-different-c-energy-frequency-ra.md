@@ -9,8 +9,8 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Different T-energies read in different C-energy Frequency Ranges."
-""
-""Is it possible that we just don't understand gravity?" - Physics Girl"
-""
-"That's exactly the case.
+Different T-energies read in different C-energy Frequency Ranges.
+
+"Is it possible that we just don't understand gravity?" - Physics Girl
+
+That's exactly the case.

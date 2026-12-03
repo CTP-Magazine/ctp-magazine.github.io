@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
- Omnipresence of Tesla's Work and Ideas"
-""
-"https://web.cs.ucla.edu › ~milos › TeslaTalk-Sept2010.pdf"
-"Tesla's Work and Ideas Miloš D. Ercegovac Computer Science Department UCLA "The present is theirs; the future, for which I really worked, is mine." Nikola Tesla (1856-1943) Tuesday, September 7, 2010
+ Omnipresence of Tesla's Work and Ideas
+
+https://web.cs.ucla.edu › ~milos › TeslaTalk-Sept2010.pdf
+
+Tesla's Work and Ideas Miloš D. Ercegovac Computer Science Department UCLA "The present is theirs; the future, for which I really worked, is mine." Nikola Tesla (1856-1943) Tuesday, September 7, 2010

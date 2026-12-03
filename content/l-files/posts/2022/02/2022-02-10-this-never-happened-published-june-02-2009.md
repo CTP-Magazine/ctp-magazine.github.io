@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-This never happened. Published June 02, 2009"
-""
-"Can't wait on bureaucracy for innovation.
+This never happened. Published June 02, 2009
+
+Can't wait on bureaucracy for innovation.

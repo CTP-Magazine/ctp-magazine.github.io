@@ -7,11 +7,12 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-Very true. Consider that it all comes down to a matter of thought."
-""
-"Dubai and the UAE are visionaries. "
-"They're DOING VISIONARY THINGS!"
-""
-"Look at the nature of the destructive thoughts we tolerate in the West and in cities across America and most of all from our leaders and our media."
-""
-"Want our world to become a better place? It really comes down to the manner of thinking we embody.
+Very true. Consider that it all comes down to a matter of thought.
+
+Dubai and the UAE are visionaries.
+
+They're DOING VISIONARY THINGS!
+
+Look at the nature of the destructive thoughts we tolerate in the West and in cities across America and most of all from our leaders and our media.
+
+Want our world to become a better place? It really comes down to the manner of thinking we embody.

@@ -7,10 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-It's been an interesting past few weeks. Just within the last week or so, it came to me..."
-""
-"I haven't even fully manifested one company, and already thinking about creating over 15 other subsidiaries via C-domain."
-""
-"If only we had the cofounders and stakeholders that could grasp the entirety of the vision involved and what's to be created in the process."
-""
-"These matters alone leave over 16 websites, one for each subsidiary, needing to be made, possibly more.
+It's been an interesting past few weeks. Just within the last week or so, it came to me...
+
+I haven't even fully manifested one company, and already thinking about creating over 15 other subsidiaries via C-domain.
+
+If only we had the cofounders and stakeholders that could grasp the entirety of the vision involved and what's to be created in the process.
+
+These matters alone leave over 16 websites, one for each subsidiary, needing to be made, possibly more.

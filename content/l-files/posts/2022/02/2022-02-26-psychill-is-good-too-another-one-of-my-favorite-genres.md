@@ -9,8 +9,8 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Psychill is good too. Another one of my favorite genres."
-""
-"We will have a lot of involvement with spiritual musicians, spiritual artists, and related artistic content."
-""
-"Enjoy!
+Psychill is good too. Another one of my favorite genres.
+
+We will have a lot of involvement with spiritual musicians, spiritual artists, and related artistic content.
+
+Enjoy!

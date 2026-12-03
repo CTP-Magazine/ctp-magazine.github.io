@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-None of these approaches will work."
-""
-"The End References cited and included in the footer and at the end of this article are equally all pointless. Each one of them.
+None of these approaches will work.
+
+The End References cited and included in the footer and at the end of this article are equally all pointless. Each one of them.

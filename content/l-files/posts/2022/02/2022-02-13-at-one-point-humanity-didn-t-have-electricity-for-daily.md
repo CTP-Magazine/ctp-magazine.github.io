@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-At one point, humanity didn't have electricity for daily use or airplanes for air travel."
-""
-"How will our innovations and proposals shape the next 100 years? Let alone the next decade?
+At one point, humanity didn't have electricity for daily use or airplanes for air travel.
+
+How will our innovations and proposals shape the next 100 years? Let alone the next decade?

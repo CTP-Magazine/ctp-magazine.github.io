@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Matters we see playing out will increase."
-""
-"Wavefronts are coming in ways we can't even consider.
+Matters we see playing out will increase.
+
+Wavefronts are coming in ways we can't even consider.

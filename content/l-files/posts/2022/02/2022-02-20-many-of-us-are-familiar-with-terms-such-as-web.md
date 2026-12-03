@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Many of us are familiar with terms such as "web-based applications"."
-""
-"In the upcoming CTP Energy Science Decade..."
-""
-"new seminars and lectures are planned to discuss and define what we refer to as "reality-based applications".
+Many of us are familiar with terms such as "web-based applications".
+
+In the upcoming CTP Energy Science Decade...
+
+new seminars and lectures are planned to discuss and define what we refer to as "reality-based applications".

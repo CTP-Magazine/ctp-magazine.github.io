@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-By the time I get to our own TED/TEDx talks, "
-"I'll know whom to thank along the way.
+By the time I get to our own TED/TEDx talks,
+
+I'll know whom to thank along the way.

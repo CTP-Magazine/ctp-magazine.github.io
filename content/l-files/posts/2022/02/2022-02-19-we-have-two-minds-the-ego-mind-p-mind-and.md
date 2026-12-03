@@ -7,9 +7,10 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-"We have two minds, the Ego Mind (P-mind) and the Higher Mind (C-mind) within the same non-physical C-body. "
-""
-"It is much like and akin to two different hard drives running on different file system formats or much like running two different operating systems on the same PC; "
-"one doesn't exactly communicate with the other. "
-""
-"That is why over 99% of our non-physical C-domain existence and C-domain experiences are mostly unknown or unrecalled to us in the physical domain."
+"We have two minds, the Ego Mind (P-mind) and the Higher Mind (C-mind) within the same non-physical C-body.
+
+It is much like and akin to two different hard drives running on different file system formats or much like running two different operating systems on the same PC;
+
+one doesn't exactly communicate with the other.
+
+That is why over 99% of our non-physical C-domain existence and C-domain experiences are mostly unknown or unrecalled to us in the physical domain."

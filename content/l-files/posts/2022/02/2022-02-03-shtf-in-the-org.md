@@ -7,7 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-SHTF in the org?"
-""
-"Cite Rule 5 of CTP Energy Science. "
-"All team members read, pause, reflect.
+SHTF in the org?
+
+Cite Rule 5 of CTP Energy Science.
+
+All team members read, pause, reflect.

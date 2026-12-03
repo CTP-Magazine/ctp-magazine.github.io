@@ -7,5 +7,6 @@ c-domain-topics: ["Music"]
 lane: "music"
 ---
 
-My dad was "red-pilling" me in the mid-80s "
-"telling me these days were coming.
+My dad was "red-pilling" me in the mid-80s
+
+telling me these days were coming.

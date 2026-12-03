@@ -7,10 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Nixed the Tesla name suffix on profile. 2/23/2022"
-""
-"I believe after being active here on LinkedIn for the past two months, and receiving enough profile views, I believe I've made the point well enough. "
-""
-"Now for new science to come."
-""
-"*Placeholder: Profile issues
+Nixed the Tesla name suffix on profile. 2/23/2022
+
+I believe after being active here on LinkedIn for the past two months, and receiving enough profile views, I believe I've made the point well enough.
+
+Now for new science to come.
+
+*Placeholder: Profile issues

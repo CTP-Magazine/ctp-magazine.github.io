@@ -7,12 +7,12 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Some of the most forwarding CTP Energy Science research currently being undertaken usually happens between 2am-4am in my local time zone."
-""
-"The neighborhood is quiet. I'm one of the few awake at these hours. "
-""
-"There's a certain serenity of these hours. In a way, in some manners almost feels like what I would imagine tending a lighthouse would feel like, in the deep night. "
-""
-"A bit of progress tonight that may actually lead into a CTP Energy Science presentation or coursework materials just unto itself. Just on one CTP Energy Science term alone."
-""
-"*Placeholder: C-domain
+Some of the most forwarding CTP Energy Science research currently being undertaken usually happens between 2am-4am in my local time zone.
+
+The neighborhood is quiet. I'm one of the few awake at these hours.
+
+There's a certain serenity of these hours. In a way, in some manners almost feels like what I would imagine tending a lighthouse would feel like, in the deep night.
+
+A bit of progress tonight that may actually lead into a CTP Energy Science presentation or coursework materials just unto itself. Just on one CTP Energy Science term alone.
+
+*Placeholder: C-domain

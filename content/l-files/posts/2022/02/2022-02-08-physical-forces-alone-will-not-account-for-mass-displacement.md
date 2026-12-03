@@ -7,10 +7,10 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Physical forces alone will not account for mass displacement and mass nullification requirements for FTL space propulsion. "
-""
-"Only the T-Realities Phase Interchange will allow for mass nullification!"
-""
-"Still a long way off. "
-""
-"CTP Energy Science CEMAS Tier 5-7 will likely have many failures along the way. Even current Tier 0-1 is difficult enough as is.
+Physical forces alone will not account for mass displacement and mass nullification requirements for FTL space propulsion.
+
+Only the T-Realities Phase Interchange will allow for mass nullification!
+
+Still a long way off.
+
+CTP Energy Science CEMAS Tier 5-7 will likely have many failures along the way. Even current Tier 0-1 is difficult enough as is.

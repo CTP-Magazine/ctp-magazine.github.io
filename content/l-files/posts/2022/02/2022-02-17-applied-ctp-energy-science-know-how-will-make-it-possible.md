@@ -1,5 +1,5 @@
 ---
-title: "Applied CTP Energy Science Know-How Will Make It Possible to Grow Trees to Twice the Size of Their a"
+title: "Applied CTP Energy Science Know-How Will Make It Possible to Grow Trees to Twice the Size of Their A"
 date: 2022-02-17T03:47:11-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6899922135406440448"
 hashtags: []

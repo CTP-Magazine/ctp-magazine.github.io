@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-If any of you believe political differences are bad enough, look at what we do to ourselves over different religious differences. "
-""
-"https://lnkd.in/eTff_7kS
+If any of you believe political differences are bad enough, look at what we do to ourselves over different religious differences.
+
+https://lnkd.in/eTff_7kS

@@ -7,8 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Drazen Premate 2004: "
-"CTP Energy & the CTP Energy Cycle"
-"Non-physics"
-""
-"#nonphysics
+Drazen Premate 2004:
+
+CTP Energy & the CTP Energy Cycle
+
+Non-physics
+
+\#nonphysics

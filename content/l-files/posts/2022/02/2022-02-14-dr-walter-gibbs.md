@@ -7,9 +7,14 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Dr. Walter Gibbs:"
-"Ha, ha. You've got to expect some static. After all, computers are just machines; they can't think."
-"Alan Bradley:"
-"Some programs will be thinking soon."
-"Dr. Walter Gibbs:"
-"Won't that be grand? Computers and the programs will start thinking and the people will stop.
+Dr. Walter Gibbs:
+
+Ha, ha. You've got to expect some static. After all, computers are just machines; they can't think.
+
+Alan Bradley:
+
+Some programs will be thinking soon.
+
+Dr. Walter Gibbs:
+
+Won't that be grand? Computers and the programs will start thinking and the people will stop.

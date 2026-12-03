@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-We have the perfect solution to overcrowded urbanized areas during the course of our lifetime. Nothing short of revolutionary."
-""
-"Nothing short of packing our bags, hitching the wagon, and moving out West. Westward light-years away.
+We have the perfect solution to overcrowded urbanized areas during the course of our lifetime. Nothing short of revolutionary.
+
+Nothing short of packing our bags, hitching the wagon, and moving out West. Westward light-years away.

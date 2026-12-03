@@ -7,14 +7,14 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-It is really interesting some days what we are working on here. "
-""
-"An unexpected moment of discovery or insight one was not anticipating. Going over prior research notes. A "Eureka!" moment. Ah-ha!"
-""
-"Then seeing where it applies in the overall picture of things. The connections to other connections. To other connections."
-""
-"Even if certain processes or the creation of events cannot be executed or implemented at the moment the knowledge remains. "
-""
-"The seed is planted. Insight grows over time. Contemplation. Breakthrough. Invention awaits."
-""
-"*Placeholder: CTP Energy Systems
+It is really interesting some days what we are working on here.
+
+An unexpected moment of discovery or insight one was not anticipating. Going over prior research notes. A "Eureka!" moment. Ah-ha!
+
+Then seeing where it applies in the overall picture of things. The connections to other connections. To other connections.
+
+Even if certain processes or the creation of events cannot be executed or implemented at the moment the knowledge remains.
+
+The seed is planted. Insight grows over time. Contemplation. Breakthrough. Invention awaits.
+
+*Placeholder: CTP Energy Systems

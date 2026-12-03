@@ -1,5 +1,5 @@
 ---
-title: "Web 3.0 Is Rather Boring in Comparison to Our Proposals. Our Visions Lead Where No Others Do. It's a"
+title: "Web 3.0 Is Rather Boring in Comparison to Our Proposals. Our Visions Lead Where No Others Do. It's A"
 date: 2022-02-19T15:06:23-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6900817836738961408"
 hashtags: []

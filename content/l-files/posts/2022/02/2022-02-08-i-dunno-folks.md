@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I dunno folks..."
-""
-"The next 100 years of science and the cusp of the second Neo-Copernican Revolution over the past 400 years happening in our lifetimes coinciding with the current "Great Awakening" seems big enough.
+I dunno folks...
+
+The next 100 years of science and the cusp of the second Neo-Copernican Revolution over the past 400 years happening in our lifetimes coinciding with the current "Great Awakening" seems big enough.

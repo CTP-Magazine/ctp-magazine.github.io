@@ -9,7 +9,8 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-There's a lot of cool things I can appreciate about India and various Eastern philosophies."
-""
-"Goa Trance wouldn't be what it was over 20 years ago, "
-"and today's Psytrance wouldn't be the same without legacy era of Goa's influence.
+There's a lot of cool things I can appreciate about India and various Eastern philosophies.
+
+Goa Trance wouldn't be what it was over 20 years ago,
+
+and today's Psytrance wouldn't be the same without legacy era of Goa's influence.

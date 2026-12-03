@@ -7,8 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-CTP Energy Science: "
-""Non-physical solutions to physical problems.™""
-""
-"Join us as we boldly venture forward into the next century!"
-"New discoveries await us!
+CTP Energy Science:
+
+"Non-physical solutions to physical problems.™"
+
+Join us as we boldly venture forward into the next century!
+
+New discoveries await us!

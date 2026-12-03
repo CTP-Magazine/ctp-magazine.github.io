@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-So instead of going on and out into nature and into the wild and into the natural world of our natural planet... the "eco-friendly solution" is going into a VR/AR video game, essentially?"
-""
-"Small, very small. Very small, limited thinking.
+So instead of going on and out into nature and into the wild and into the natural world of our natural planet... the "eco-friendly solution" is going into a VR/AR video game, essentially?
+
+Small, very small. Very small, limited thinking.

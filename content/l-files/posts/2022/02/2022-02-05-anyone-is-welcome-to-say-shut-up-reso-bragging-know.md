@@ -9,8 +9,8 @@ lane: "space"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Anyone is welcome to say "Shut up Reso", "bragging', "know it all" or whatever. This relativistic and space-time crap is sooooooo backward it's not even funny. "
-""
-"This is all cringe and all garbage. Including all of the 'toroidal' 'vector equilibrium' issues, other fringe considerations, or other fractal-whatevers, that have already been proposed. "
-""
-"None of this applies to how FTL travel is actually accomplished via non-physical C-domain in conjunction with applications of the CTP Energy Cycle.
+Anyone is welcome to say "Shut up Reso", "bragging', "know it all" or whatever. This relativistic and space-time crap is sooooooo backward it's not even funny.
+
+This is all cringe and all garbage. Including all of the 'toroidal' 'vector equilibrium' issues, other fringe considerations, or other fractal-whatevers, that have already been proposed.
+
+None of this applies to how FTL travel is actually accomplished via non-physical C-domain in conjunction with applications of the CTP Energy Cycle.

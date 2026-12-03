@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Science is but a perversion of itself unless it has as its ultimate goal"
-"the betterment of humanity." - Nikola Tesla
+"Science is but a perversion of itself unless it has as its ultimate goal
+
+the betterment of humanity." - Nikola Tesla

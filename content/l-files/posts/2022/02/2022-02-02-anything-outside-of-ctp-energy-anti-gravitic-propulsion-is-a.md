@@ -7,10 +7,10 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Anything outside of CTP Energy anti-gravitic propulsion is awkward, cumbersome, and incurs additional expenses. "
-""
-"We have some ways to go to get there."
-""
-"Some are shooting for the Moon or Mars. "
-""
-"Our vision spans the very depths and across the universe.
+Anything outside of CTP Energy anti-gravitic propulsion is awkward, cumbersome, and incurs additional expenses.
+
+We have some ways to go to get there.
+
+Some are shooting for the Moon or Mars.
+
+Our vision spans the very depths and across the universe.

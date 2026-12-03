@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-If anyone was waiting for return communications from me today, it may be a while. I thinking about taking the day off and spending the rest of it with my wife. "
-""
-"I hope you all receive and give as much love as you're able to on this. Happy Valentines Day all.
+If anyone was waiting for return communications from me today, it may be a while. I thinking about taking the day off and spending the rest of it with my wife.
+
+I hope you all receive and give as much love as you're able to on this. Happy Valentines Day all.

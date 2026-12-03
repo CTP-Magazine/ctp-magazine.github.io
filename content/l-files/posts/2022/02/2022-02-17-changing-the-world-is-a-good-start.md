@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Changing the world is a good start. "
-""
-"Then there is the transforming the reality of human experience.
+Changing the world is a good start.
+
+Then there is the transforming the reality of human experience.

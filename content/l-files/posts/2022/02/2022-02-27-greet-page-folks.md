@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Greet page, folks. "
-"Be sure to give SPECTRUM Architecture a follow.
+Greet page, folks.
+
+Be sure to give SPECTRUM Architecture a follow.

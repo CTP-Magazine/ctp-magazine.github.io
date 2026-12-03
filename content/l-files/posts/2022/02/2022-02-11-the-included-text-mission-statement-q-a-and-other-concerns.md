@@ -11,10 +11,10 @@ images:
     caption: "First page of the CTP Mission Statement / Q&A document uploaded with this post (cover image retrieved from the LinkedIn export, Rich_Media Feb 11 9:49 AM)."
 ---
 
-The included text, Mission Statement, Q&A, and other concerns addressed in this 5-page document are mostly unaltered from the original 2005 version."
-""
-"We've taken out the dead links and cleaned up a few things and better formatted the content. "
-""
-"This document/attachment should help transition more newcomers to CTP Energy Science to understand more of what CTP Energy Science is about."
-""
-"New Mission Statement(s), updates, and other revisions are to come in the near future.
+The included text, Mission Statement, Q&A, and other concerns addressed in this 5-page document are mostly unaltered from the original 2005 version.
+
+We've taken out the dead links and cleaned up a few things and better formatted the content.
+
+This document/attachment should help transition more newcomers to CTP Energy Science to understand more of what CTP Energy Science is about.
+
+New Mission Statement(s), updates, and other revisions are to come in the near future.

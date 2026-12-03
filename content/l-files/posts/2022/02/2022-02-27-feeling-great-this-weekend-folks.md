@@ -7,6 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Feeling great this weekend folks!"
-"Hope yours is treating you well! "
-"😍 😎
+Feeling great this weekend folks!
+
+Hope yours is treating you well!
+
+😍 😎

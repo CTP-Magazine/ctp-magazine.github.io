@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Really love contemporary landscaping accents."
-""
-"This is a new page to me I've just followed as of late."
-"Please do enjoy.
+Really love contemporary landscaping accents.
+
+This is a new page to me I've just followed as of late.
+
+Please do enjoy.

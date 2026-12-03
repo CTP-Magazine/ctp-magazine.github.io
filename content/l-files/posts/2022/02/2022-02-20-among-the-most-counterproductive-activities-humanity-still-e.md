@@ -7,12 +7,14 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Among the most counterproductive activities humanity still engages in today, spanning 1000s of years past, are wars and conflicts between group-egos and individuals, and are among the matters of differences in theological debate; from differences of spiritual, religious, faith-based issues, to matters of discipleship and-or personal practice, and arguing of different belief systems."
-""
-""But Reso, that's different because..."
-"That's different because I believe...""
-"...that's exactly the point."
-""
-"No one debates the influencing effects of gravity here on Earth. Or the standards that define voltage, resistance, or capacitance across a circuit. Think about it."
-""
-"The same reasoning applies here per CTP Energy Science.
+Among the most counterproductive activities humanity still engages in today, spanning 1000s of years past, are wars and conflicts between group-egos and individuals, and are among the matters of differences in theological debate; from differences of spiritual, religious, faith-based issues, to matters of discipleship and-or personal practice, and arguing of different belief systems.
+
+"But Reso, that's different because...
+
+That's different because I believe..."
+
+...that's exactly the point.
+
+No one debates the influencing effects of gravity here on Earth. Or the standards that define voltage, resistance, or capacitance across a circuit. Think about it.
+
+The same reasoning applies here per CTP Energy Science.

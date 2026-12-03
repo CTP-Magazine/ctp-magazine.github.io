@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-A transformative life is a good life!"
-""
-"Here's to getting "unstuck" on whatever it is YOU are doing!"
-"Here's to your existence folks!
+A transformative life is a good life!
+
+Here's to getting "unstuck" on whatever it is YOU are doing!
+
+Here's to your existence folks!

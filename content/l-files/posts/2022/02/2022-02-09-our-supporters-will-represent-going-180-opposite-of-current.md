@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Our supporters will represent going 180* opposite of current trends as we establish our own new paradigms."
-""
-"Space is no longer the final frontier."
-""
-"We will chart into undiscovered C-energy Realities of C-domain.
+Our supporters will represent going 180* opposite of current trends as we establish our own new paradigms.
+
+Space is no longer the final frontier.
+
+We will chart into undiscovered C-energy Realities of C-domain.

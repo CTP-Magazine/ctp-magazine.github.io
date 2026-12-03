@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Hats off to the UAE. "
-"Their leaders are thinking of the future.
+Hats off to the UAE.
+
+Their leaders are thinking of the future.

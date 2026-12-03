@@ -7,6 +7,6 @@ c-domain-topics: ["Health"]
 lane: "general"
 ---
 
-There's "the healthcare system" then there is real care for health and well-being. "
-""
-"Applauds Mary Talley Bowden MD for your awesomeness in this case.
+There's "the healthcare system" then there is real care for health and well-being.
+
+Applauds Mary Talley Bowden MD for your awesomeness in this case.

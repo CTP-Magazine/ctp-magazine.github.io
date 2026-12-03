@@ -7,6 +7,6 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-"Are you looking for a job, LinkedIn candidate?""
-""
-"No, I'm looking to realize innovation(s) unlike anything else.
+"Are you looking for a job, LinkedIn candidate?"
+
+No, I'm looking to realize innovation(s) unlike anything else.

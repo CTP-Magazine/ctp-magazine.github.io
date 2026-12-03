@@ -7,7 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Hey fellow space fiends, this is a great paper."
-"Gives me chills. Enjoy."
-""
-"https://lnkd.in/eWqjwthi
+Hey fellow space fiends, this is a great paper.
+
+Gives me chills. Enjoy.
+
+https://lnkd.in/eWqjwthi

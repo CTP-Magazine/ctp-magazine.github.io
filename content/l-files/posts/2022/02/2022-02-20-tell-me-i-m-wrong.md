@@ -9,5 +9,6 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-"Tell me I'm wrong,"
-"I don't really care..."
+"Tell me I'm wrong,
+
+I don't really care..."

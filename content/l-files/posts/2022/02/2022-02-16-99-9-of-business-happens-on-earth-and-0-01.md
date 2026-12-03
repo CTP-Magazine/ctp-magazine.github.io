@@ -7,6 +7,6 @@ c-domain-topics: ["Space", "Business"]
 lane: "space"
 ---
 
-"99,9 % of business happens on Earth and 0,01 % in space. If you are not on Earth or in space you cannot do business.""
-""
-"That's a business model we aim to address otherwise.
+"99,9 % of business happens on Earth and 0,01 % in space. If you are not on Earth or in space you cannot do business."
+
+That's a business model we aim to address otherwise.

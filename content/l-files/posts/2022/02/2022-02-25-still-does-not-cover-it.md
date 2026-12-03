@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Still does not cover it."
-""
-"Proverbial pissing in the wind.
+Still does not cover it.
+
+Proverbial pissing in the wind.

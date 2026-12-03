@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "X/Twitter post embed image"
 ---
 
-OMGoodness. Really shouldn't be watching sushi-making videos around lunchtime. "
-""
-"https://lnkd.in/e_Uap8VQ
+OMGoodness. Really shouldn't be watching sushi-making videos around lunchtime.
+
+https://lnkd.in/e_Uap8VQ

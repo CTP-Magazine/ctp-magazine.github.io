@@ -7,10 +7,10 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-My wife's a school teacher."
-""
-"The other day she was sharing with me her daily report of happenings during her workday, including the types of lazy attitudes, and lack of thought processes or efforts she encounters from her students often enough; "I don't get it!""
-""
-"It gave me an idea the other day for this LinkedIn post... "I don't get it!""
-""
-""I don't get it!" has no power.
+My wife's a school teacher.
+
+The other day she was sharing with me her daily report of happenings during her workday, including the types of lazy attitudes, and lack of thought processes or efforts she encounters from her students often enough; "I don't get it!"
+
+It gave me an idea the other day for this LinkedIn post... "I don't get it!"
+
+"I don't get it!" has no power.

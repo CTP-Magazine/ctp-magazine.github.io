@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Even many of the best break and bottom out. "
-""
-"Great post Andy.
+Even many of the best break and bottom out.
+
+Great post Andy.

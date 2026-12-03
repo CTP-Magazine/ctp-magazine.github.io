@@ -7,8 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-If it weren't for debunker Channels on YouTube;"
-""
-"I'm really glad to most accounts of various UAPs can be gaslit or "reasoned" down to faked CGI animation, hoax videos, ducks, geese, and pelicans at high altitude, weather balloons, and the planet Venus. "
-""
-"Makes all of our lives much easier. <_<
+If it weren't for debunker Channels on YouTube;
+
+I'm really glad to most accounts of various UAPs can be gaslit or "reasoned" down to faked CGI animation, hoax videos, ducks, geese, and pelicans at high altitude, weather balloons, and the planet Venus.
+
+Makes all of our lives much easier. <_<

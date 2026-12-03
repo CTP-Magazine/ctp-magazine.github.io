@@ -7,6 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Our proposed CTP-energy powered craft: "
-"those are truly galactic in scope "
-"via the C-energy Frequency Modulator.
+Our proposed CTP-energy powered craft:
+
+those are truly galactic in scope
+
+via the C-energy Frequency Modulator.

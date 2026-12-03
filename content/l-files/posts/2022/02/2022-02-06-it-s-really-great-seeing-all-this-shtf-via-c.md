@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-It's really great seeing all this SHTF via C-domain."
-""
-"It's been building up for a while now and was inevitable.
+It's really great seeing all this SHTF via C-domain.
+
+It's been building up for a while now and was inevitable.

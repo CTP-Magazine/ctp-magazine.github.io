@@ -7,8 +7,8 @@ c-domain-topics: ["Film"]
 lane: "general"
 ---
 
-Great article. But what kind of person would want to come in on a venture with some guy calling himself an heir of Nikola Tesla? "
-""
-"Makes no sense! Tesla didn't even have children!"
-""
-"That's freaking cray, yo. And what the freak with those goggles everywhere? The dude looks like a casting call reject from the Matrix! 😆
+Great article. But what kind of person would want to come in on a venture with some guy calling himself an heir of Nikola Tesla?
+
+Makes no sense! Tesla didn't even have children!
+
+That's freaking cray, yo. And what the freak with those goggles everywhere? The dude looks like a casting call reject from the Matrix! 😆

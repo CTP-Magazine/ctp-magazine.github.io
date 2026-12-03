@@ -9,15 +9,16 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-What are the limits of thought? "
-""
-"Consider also, this comment on YouTube..."
-""
-""
-"ThePhilosorpheus"
-"2 years ago"
-""We understand nearly everything that there is to know about the way the universe was born and continues to evolve". Except we don´t know what 80% of the matter and 70% of what the energy in the universe are (dark matter and dark energy) and we can´t reconcile quantum physics with relativity, the two main theories that comprise the foundation of physics and cosmology. We know next to nothing about the universe."
-""
-""We can´t reconcile quantum physics with relativity", the answer T-energy."
-""
-"Via understanding the governing interactions, forces, and processes of the CTP Energy Cycle it makes even more sense to consider and reconsider everything.
+What are the limits of thought?
+
+Consider also, this comment on YouTube...
+
+ThePhilosorpheus
+
+2 years ago
+
+"We understand nearly everything that there is to know about the way the universe was born and continues to evolve". Except we don´t know what 80% of the matter and 70% of what the energy in the universe are (dark matter and dark energy) and we can´t reconcile quantum physics with relativity, the two main theories that comprise the foundation of physics and cosmology. We know next to nothing about the universe.
+
+"We can´t reconcile quantum physics with relativity", the answer T-energy.
+
+Via understanding the governing interactions, forces, and processes of the CTP Energy Cycle it makes even more sense to consider and reconsider everything.

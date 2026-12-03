@@ -7,10 +7,10 @@ c-domain-topics: ["CTP", "Music"]
 lane: "music"
 ---
 
-Despite a number of my posts that may seem contrary or dispassionate towards other fields of endeavor, vs to my own passionate enthusiasm for our own non-physical CTP Energy Science system; I have a great love for the physical sciences, including mathematics. "
-""
-"After all, the purpose of science and research should be to add, augment, and culminate greater insights and understandings to the total body of knowledge of humanity and applied towards the elevation and totality of human experience, aren't they?"
-""
-"Some interests I find most inspiring and curious are indeed "strange attractors" and Lorenz Attractors, among others. "
-""
-"In the event, that anyone is into chaos systems, fractals, fractal art, fractal music, fractal algorithms, and others these are great topics before us.
+Despite a number of my posts that may seem contrary or dispassionate towards other fields of endeavor, vs to my own passionate enthusiasm for our own non-physical CTP Energy Science system; I have a great love for the physical sciences, including mathematics.
+
+After all, the purpose of science and research should be to add, augment, and culminate greater insights and understandings to the total body of knowledge of humanity and applied towards the elevation and totality of human experience, aren't they?
+
+Some interests I find most inspiring and curious are indeed "strange attractors" and Lorenz Attractors, among others.
+
+In the event, that anyone is into chaos systems, fractals, fractal art, fractal music, fractal algorithms, and others these are great topics before us.

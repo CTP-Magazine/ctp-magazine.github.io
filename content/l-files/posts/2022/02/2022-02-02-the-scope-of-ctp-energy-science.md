@@ -7,7 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-The scope of CTP Energy Science "
-"ultimately is not concerned with particle physics. "
-""
-"We're a different field altogether.
+The scope of CTP Energy Science
+
+ultimately is not concerned with particle physics.
+
+We're a different field altogether.

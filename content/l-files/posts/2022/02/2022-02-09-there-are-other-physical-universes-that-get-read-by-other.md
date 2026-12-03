@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"There are other physical universes that get read by other T-energies, and we don't see them." - Drazen Premate, 2nd Tesla. "
-""
-"On the discourse of C-energy Realities, CTP Energy Science, and C-domain.
+"There are other physical universes that get read by other T-energies, and we don't see them." - Drazen Premate, 2nd Tesla.
+
+On the discourse of C-energy Realities, CTP Energy Science, and C-domain.

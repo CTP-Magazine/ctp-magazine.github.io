@@ -7,6 +7,6 @@ c-domain-topics: ["Space", "Neuroscience"]
 lane: "space"
 ---
 
-All the more reason for private space companies to come online, go into low orbit, and start producing MPIS components for new industries. "
-""
-"Never let large collective bureaucracies be the consent reality at the price of innovation. Such thought processes do not contribute to innovation. Human progress suffers.
+All the more reason for private space companies to come online, go into low orbit, and start producing MPIS components for new industries.
+
+Never let large collective bureaucracies be the consent reality at the price of innovation. Such thought processes do not contribute to innovation. Human progress suffers.

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"In the twenty-first century, the robot will take the place which slave labor occupied in ancient civilization." - Nikola Tesla"
-""
-"Foretelling consequences of the coming 4th Industrial Revolution
+"In the twenty-first century, the robot will take the place which slave labor occupied in ancient civilization." - Nikola Tesla
+
+Foretelling consequences of the coming 4th Industrial Revolution

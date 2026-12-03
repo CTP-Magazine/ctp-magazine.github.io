@@ -7,10 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-New CTP Energy Science term(s) for the night:"
-""
-"The CTP Inversionary Principle or the PTC Energy Cycle"
-""
-"Explanations pending later date."
-""
-"*Placeholder: CTP Energy Science Terms
+New CTP Energy Science term(s) for the night:
+
+The CTP Inversionary Principle or the PTC Energy Cycle
+
+Explanations pending later date.
+
+*Placeholder: CTP Energy Science Terms

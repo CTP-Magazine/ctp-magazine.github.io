@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Really amazing minds and persons I've been interacting with recently via LinkedIn. "
-""
-"Just LOOK at all of that human potential and capacity! Wow!"
-""
-"You're something else!
+Really amazing minds and persons I've been interacting with recently via LinkedIn.
+
+Just LOOK at all of that human potential and capacity! Wow!
+
+You're something else!

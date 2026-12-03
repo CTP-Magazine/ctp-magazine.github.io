@@ -7,8 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Here's one score towards innovation and leadership..."
-""
-"All of the various forms of space travel we've seen alluded to in all of our favorite TV shows and movies spanning almost the past 100 years of science fiction are all inherently flawed. "
-""
-"Including more modern contemporary ideas proposed such as the Alcubierre Drive and others.
+Here's one score towards innovation and leadership...
+
+All of the various forms of space travel we've seen alluded to in all of our favorite TV shows and movies spanning almost the past 100 years of science fiction are all inherently flawed.
+
+Including more modern contemporary ideas proposed such as the Alcubierre Drive and others.

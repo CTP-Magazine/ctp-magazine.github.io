@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-A daily reminder..."
-""
-""You're doing something wrong on Linkedin!""
-""
-"lol
+A daily reminder...
+
+"You're doing something wrong on Linkedin!"
+
+lol

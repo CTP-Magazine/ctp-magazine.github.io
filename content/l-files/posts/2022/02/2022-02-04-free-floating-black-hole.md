@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Free- floating black hole""
-""
-"Yet more evidence non-physical C creates P via T. "
-""
-"T-energy codes matter into this unique C-energy Frequency Range.
+"Free- floating black hole"
+
+Yet more evidence non-physical C creates P via T.
+
+T-energy codes matter into this unique C-energy Frequency Range.

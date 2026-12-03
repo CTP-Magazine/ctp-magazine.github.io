@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Great article. "
-"Love materials sciences.
+Great article.
+
+Love materials sciences.

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-It has been a most productive weekend on the R&D front."
-""
-"A pleasant morning to all and to the beginning of your week.
+It has been a most productive weekend on the R&D front.
+
+A pleasant morning to all and to the beginning of your week.

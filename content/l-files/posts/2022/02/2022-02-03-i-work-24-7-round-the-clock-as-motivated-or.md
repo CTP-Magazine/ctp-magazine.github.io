@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I work 24/7 round the clock as motivated or needed."
-""
-"Time in between for screwing off, leisure, arts, etc. as motivated.
+I work 24/7 round the clock as motivated or needed.
+
+Time in between for screwing off, leisure, arts, etc. as motivated.

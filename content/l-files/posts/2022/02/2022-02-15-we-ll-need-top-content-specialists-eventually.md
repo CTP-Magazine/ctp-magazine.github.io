@@ -7,6 +7,6 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-We'll need top Content Specialists eventually."
-""
-"Persons such as Candice here may be able to help your org or business.
+We'll need top Content Specialists eventually.
+
+Persons such as Candice here may be able to help your org or business.

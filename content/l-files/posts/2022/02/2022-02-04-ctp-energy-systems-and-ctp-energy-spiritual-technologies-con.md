@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-CTP Energy Systems and CTP Energy Spiritual Technologies connecting P to C-domain will actually make many of our science labors much more efficient than many current approaches and for a much lower TCO. "
-""
-"Including uses for various CTP Energy Science off-world applications.
+CTP Energy Systems and CTP Energy Spiritual Technologies connecting P to C-domain will actually make many of our science labors much more efficient than many current approaches and for a much lower TCO.
+
+Including uses for various CTP Energy Science off-world applications.

@@ -7,11 +7,12 @@ c-domain-topics: ["CTP", "Film"]
 lane: "general"
 ---
 
-Many these days are now obsessed with Meta, VR, AR, and the like."
-""
-"I never would have imagined humankind so willing to dive itself into the digital and even more all-encompassing version of "The Matrix" IRL."
-""
-"CTP Energy Science proposes diving into "hyper-realities" of C-domain; "
-"our non-physical domain of origin."
-""
-"Out of the physical matrix and into "the real world".
+Many these days are now obsessed with Meta, VR, AR, and the like.
+
+I never would have imagined humankind so willing to dive itself into the digital and even more all-encompassing version of "The Matrix" IRL.
+
+CTP Energy Science proposes diving into "hyper-realities" of C-domain;
+
+our non-physical domain of origin.
+
+Out of the physical matrix and into "the real world".

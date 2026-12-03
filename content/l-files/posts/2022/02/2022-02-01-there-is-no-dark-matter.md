@@ -7,9 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-There is no Dark Matter. "
-""
-"Only different dedicated T-energy Units Groups in other C-energy Frequency Ranges (that make up the entirety of C-domain) that are not visible or detectable from our observational capacity from the unique C-energy Frequency Range that defines our physical universe (ΔCeFR:0). "
-""
-"This is an example among many regarding the topic of"
-""The C-energy Realities Exclusionary Principle"
+There is no Dark Matter.
+
+Only different dedicated T-energy Units Groups in other C-energy Frequency Ranges (that make up the entirety of C-domain) that are not visible or detectable from our observational capacity from the unique C-energy Frequency Range that defines our physical universe (ΔCeFR:0).
+
+This is an example among many regarding the topic of
+
+"The C-energy Realities Exclusionary Principle"

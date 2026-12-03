@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-New Followers:"
-""
-"Please add Jeremiah Emanuel Josey to discover more information regarding future energy production via Thorium Salt reactors.
+New Followers:
+
+Please add Jeremiah Emanuel Josey to discover more information regarding future energy production via Thorium Salt reactors.

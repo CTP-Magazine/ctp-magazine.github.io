@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Nice. Great way to start a day."
-"Feel great. Really great. "
-""
-"👍
+Nice. Great way to start a day.
+
+Feel great. Really great.
+
+👍

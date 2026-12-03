@@ -7,5 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-CTP Energy Personal Pod Transit System "
-"actually makes much more sense.
+CTP Energy Personal Pod Transit System
+
+actually makes much more sense.

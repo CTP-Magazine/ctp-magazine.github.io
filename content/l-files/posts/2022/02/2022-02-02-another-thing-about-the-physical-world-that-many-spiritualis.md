@@ -9,18 +9,30 @@ lane: "music"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Another thing about the physical world that many spiritualists and religious types go on about (while these views have merits and cause in their own time and place) so what?"
-""
-"Get out there! "
-"Exercise! "
-"Touch! Embrace others!"
-"Dine together!"
-"Sew a freaking shawl with yarn! "
-"Compose music! "
-"I do. "
-"Evil's Toy is one of my favorite freaking bands."
-"A big influence on my own work under the "Torsion Effect" project."
-"Along with many other industrial/ebm projects."
-"Dance! "
-"Move!"
-"We are also physical beings!
+Another thing about the physical world that many spiritualists and religious types go on about (while these views have merits and cause in their own time and place) so what?
+
+Get out there!
+
+Exercise!
+
+Touch! Embrace others!
+
+Dine together!
+
+Sew a freaking shawl with yarn!
+
+Compose music!
+
+I do.
+
+Evil's Toy is one of my favorite freaking bands.
+
+A big influence on my own work under the "Torsion Effect" project.
+
+Along with many other industrial/ebm projects.
+
+Dance!
+
+Move!
+
+We are also physical beings!

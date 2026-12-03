@@ -7,8 +7,8 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-When some of you and your Silicon Valley friends go to "Burning Man", and microdose with each other to deal with the overburdening emotional impacts of partying for a week in the middle of nowhere. 😆 "
-""
-"I'll save many of you the clickbait. lol"
-""
-""Harriet de Wit, Ph.D., Professor of Psychiatry and Behavioral Neuroscience at UChicago, noted that the study doesn't disprove microdosing's possible benefits, and that more investigation is needed."
+When some of you and your Silicon Valley friends go to "Burning Man", and microdose with each other to deal with the overburdening emotional impacts of partying for a week in the middle of nowhere. 😆
+
+I'll save many of you the clickbait. lol
+
+"Harriet de Wit, Ph.D., Professor of Psychiatry and Behavioral Neuroscience at UChicago, noted that the study doesn't disprove microdosing's possible benefits, and that more investigation is needed."

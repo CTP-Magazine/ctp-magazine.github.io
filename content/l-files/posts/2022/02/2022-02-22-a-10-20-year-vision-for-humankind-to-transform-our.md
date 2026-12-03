@@ -7,7 +7,8 @@ c-domain-topics: ["CTP", "Space", "Film"]
 lane: "space"
 ---
 
-A 10-20 year vision for humankind to transform our planet and attain an even post-Star Trek level of existence."
-""
-""The previously unimagined via C-domain!™""
-"It is not just a slogan. It is who we are.
+A 10-20 year vision for humankind to transform our planet and attain an even post-Star Trek level of existence.
+
+"The previously unimagined via C-domain!™"
+
+It is not just a slogan. It is who we are.

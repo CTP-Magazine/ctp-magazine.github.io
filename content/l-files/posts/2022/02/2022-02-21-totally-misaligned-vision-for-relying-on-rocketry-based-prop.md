@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Totally misaligned vision for relying on rocketry-based propulsion for deep space excursions. "
-""
-"Not only impractical and more dangerous, but even much more risks demand on crews and crew safety.
+Totally misaligned vision for relying on rocketry-based propulsion for deep space excursions.
+
+Not only impractical and more dangerous, but even much more risks demand on crews and crew safety.

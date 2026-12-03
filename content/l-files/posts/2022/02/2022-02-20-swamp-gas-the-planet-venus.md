@@ -1,5 +1,5 @@
 ---
-title: "Swamp Gas. the Planet Venus."
+title: "Swamp Gas. The Planet Venus."
 date: 2022-02-20T10:52:31-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6901116336253014016"
 source: "https://youtube.com/watch?v=IFL_omb1P_o&feature=share"

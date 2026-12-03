@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Here's an idea: "
-""
-"New Singapore is set on the backdrop on another planet's skyline.
+Here's an idea:
+
+New Singapore is set on the backdrop on another planet's skyline.

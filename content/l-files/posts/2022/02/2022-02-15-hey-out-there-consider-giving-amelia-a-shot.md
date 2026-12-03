@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Hey out there! Consider giving Amelia a shot!"
-""
-"Penguins need a lot of ice!"
-"Thank you!
+Hey out there! Consider giving Amelia a shot!
+
+Penguins need a lot of ice!
+
+Thank you!

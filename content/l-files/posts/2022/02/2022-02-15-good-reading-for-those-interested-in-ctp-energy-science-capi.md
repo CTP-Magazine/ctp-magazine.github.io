@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Good reading for those interested in CTP Energy Science. Capitalization portions for CTP et al go towards our own CTP Energy Science R&D. "
-""
-"We cannot expect third-party agencies to support us. We are our own yardstick. All CTP Energy Science R&D is proprietary and (will be) under exclusive license.
+Good reading for those interested in CTP Energy Science. Capitalization portions for CTP et al go towards our own CTP Energy Science R&D.
+
+We cannot expect third-party agencies to support us. We are our own yardstick. All CTP Energy Science R&D is proprietary and (will be) under exclusive license.

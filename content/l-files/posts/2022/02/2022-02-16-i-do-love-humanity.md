@@ -7,12 +7,12 @@ c-domain-topics: ["CTP", "Music"]
 lane: "music"
 ---
 
-I do love humanity. "
-""
-"From the rather regrettable conflicts and bloody skirmishes of Alexander the Great's push Eastward. Imagine today we no longer have to war upon tribes to learn about other cultures."
-""
-"A world of culinary cuisines, music, and arts is available for us to learn the customs and traditions of others. The world over in the 21st Century."
-""
-"How will we adapt as we cross the next nexus, to protocols or introductions of humankind to other off-world species and other more advanced civilizations of C-domain?"
-""
-"Will/would we great them with a gun or sword?
+I do love humanity.
+
+From the rather regrettable conflicts and bloody skirmishes of Alexander the Great's push Eastward. Imagine today we no longer have to war upon tribes to learn about other cultures.
+
+A world of culinary cuisines, music, and arts is available for us to learn the customs and traditions of others. The world over in the 21st Century.
+
+How will we adapt as we cross the next nexus, to protocols or introductions of humankind to other off-world species and other more advanced civilizations of C-domain?
+
+Will/would we great them with a gun or sword?

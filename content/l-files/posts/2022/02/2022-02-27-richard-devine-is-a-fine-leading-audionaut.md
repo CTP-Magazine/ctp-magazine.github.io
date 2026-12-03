@@ -7,8 +7,8 @@ c-domain-topics: ["Neuroscience", "Music"]
 lane: "music"
 ---
 
-Richard Devine is a fine leading audionaut."
-""
-"For any involved in desktop music production, recording, or fellow synthesizer enthusiasts please add-or and follow his work."
-""
-"Mind-blowing sounds and environments he creates, to say the least!
+Richard Devine is a fine leading audionaut.
+
+For any involved in desktop music production, recording, or fellow synthesizer enthusiasts please add-or and follow his work.
+
+Mind-blowing sounds and environments he creates, to say the least!

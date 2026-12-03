@@ -7,8 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-I care about sailing to other planetary shores, my dear humanity."
-"Can we do it? Are you up for it?"
-""
-"C-energy Amplification Tiers 5-10 via CEMAS "
-"and applications of the CTP Energy Cycle!
+I care about sailing to other planetary shores, my dear humanity.
+
+Can we do it? Are you up for it?
+
+C-energy Amplification Tiers 5-10 via CEMAS
+
+and applications of the CTP Energy Cycle!

@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-Casefiles and claims presentations offer themselves up daily to our arguments and positions via C-domain. "
-""
-"Look at this level of limited physical sciences imagination and thought, or lack thereof. Completely disagree with every fiber in my being."
-""
-"https://lnkd.in/eYaj87x9
+Casefiles and claims presentations offer themselves up daily to our arguments and positions via C-domain.
+
+Look at this level of limited physical sciences imagination and thought, or lack thereof. Completely disagree with every fiber in my being.
+
+https://lnkd.in/eYaj87x9

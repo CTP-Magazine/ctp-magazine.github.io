@@ -9,10 +9,10 @@ lane: "music"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Popular music has almost always often been used as a social engineering tool of the establishment. "
-""
-"The 1950's gave us the marketing invention of the "teen-ager" for one example."
-""
-"The past few decades have been highly calculated by "The Hidden Persuaders", btw a great book. (https://lnkd.in/eAauVNgf)"
-""
-"Felix Rex is a great "red-pilling" Channel on YouTube.
+Popular music has almost always often been used as a social engineering tool of the establishment.
+
+The 1950's gave us the marketing invention of the "teen-ager" for one example.
+
+The past few decades have been highly calculated by "The Hidden Persuaders", btw a great book. [link](https://lnkd.in/eAauVNgf)
+
+Felix Rex is a great "red-pilling" Channel on YouTube.

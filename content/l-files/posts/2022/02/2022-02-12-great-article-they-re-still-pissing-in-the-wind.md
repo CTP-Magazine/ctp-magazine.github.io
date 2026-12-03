@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Great article. They're still pissing in the wind."
-""
-"Considering all other physics and physical related considerations, they're no closer to understanding gravity.
+Great article. They're still pissing in the wind.
+
+Considering all other physics and physical related considerations, they're no closer to understanding gravity.

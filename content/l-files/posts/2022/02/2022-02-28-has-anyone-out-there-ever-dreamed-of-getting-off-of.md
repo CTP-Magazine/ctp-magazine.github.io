@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Has anyone out there ever dreamed of getting off of this rock and going "out there"? "
-""
-"In light of our various margins of interpersonal differences, we are already good friends as far as I am concerned.
+Has anyone out there ever dreamed of getting off of this rock and going "out there"?
+
+In light of our various margins of interpersonal differences, we are already good friends as far as I am concerned.

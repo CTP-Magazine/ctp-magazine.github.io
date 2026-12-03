@@ -9,6 +9,6 @@ lane: "music"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Weekend music junkie!"
-""
-"I really do appreciate me some fine synthesizer engineering, yo.
+Weekend music junkie!
+
+I really do appreciate me some fine synthesizer engineering, yo.

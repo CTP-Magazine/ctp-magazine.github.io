@@ -9,5 +9,6 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-This one is for all the psybernauts out there."
-"Love this channel.
+This one is for all the psybernauts out there.
+
+Love this channel.

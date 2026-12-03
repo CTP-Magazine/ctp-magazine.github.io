@@ -7,4 +7,4 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Add two more undiscovered forces that are behind the creation of the 4 Fundamental Forces of Nature (https://lnkd.in/ernigB3Z) and you have the next revolution in science!
+Add two more undiscovered forces that are behind the creation of the 4 Fundamental Forces of Nature [link](https://lnkd.in/ernigB3Z) and you have the next revolution in science!

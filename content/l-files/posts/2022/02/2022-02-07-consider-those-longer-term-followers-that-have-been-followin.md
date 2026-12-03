@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Consider those longer-term followers that have been following content on this profile for over the past month or so, prior to recent additions or both;"
-""
-"What pray tell does anyone have to believe or conclude CTP Energy Science would say about these matters? Curious, indeed.
+Consider those longer-term followers that have been following content on this profile for over the past month or so, prior to recent additions or both;
+
+What pray tell does anyone have to believe or conclude CTP Energy Science would say about these matters? Curious, indeed.

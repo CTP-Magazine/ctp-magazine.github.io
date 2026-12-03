@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-One of the most common things I've heard from various family or friends over the years, especially going back to 2004 when contemplating my own initial ventures then... "don't bother.""
-""
-"Some advice, huh?
+One of the most common things I've heard from various family or friends over the years, especially going back to 2004 when contemplating my own initial ventures then... "don't bother."
+
+Some advice, huh?

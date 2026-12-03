@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Music"]
 lane: "music"
 ---
 
-Love world foods and world cultures."
-""
-"Can we even begin to consider what off-world cultural exchange, including foods, arts, and music with other worlds in C-domain would entail?"
-""
-"Can we imagine that far?
+Love world foods and world cultures.
+
+Can we even begin to consider what off-world cultural exchange, including foods, arts, and music with other worlds in C-domain would entail?
+
+Can we imagine that far?

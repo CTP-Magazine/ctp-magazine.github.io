@@ -7,6 +7,6 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-Most people thought the Wright Brothers were crazy."
-""
-"Guess that's a good company to keep and mentors to follow.
+Most people thought the Wright Brothers were crazy.
+
+Guess that's a good company to keep and mentors to follow.

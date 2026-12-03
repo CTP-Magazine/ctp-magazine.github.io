@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Did I really just meme this? lol "
-"I guess I did.
+Did I really just meme this? lol
+
+I guess I did.

@@ -9,6 +9,6 @@ lane: "disclosure"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-"We need more proof of your CTP Energy Science claims, Reso!""
-""
-"Not UFOs or UAPs; CTP Energy-powered craft. Obviously, advanced civilizations figured out C-energy Amplification Tier 5-6.
+"We need more proof of your CTP Energy Science claims, Reso!"
+
+Not UFOs or UAPs; CTP Energy-powered craft. Obviously, advanced civilizations figured out C-energy Amplification Tier 5-6.

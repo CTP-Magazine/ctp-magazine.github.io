@@ -7,5 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-CTP Energy Planetary Excursion Craft "
-"has a much cooler ring to it than a "flying car".
+CTP Energy Planetary Excursion Craft
+
+has a much cooler ring to it than a "flying car".

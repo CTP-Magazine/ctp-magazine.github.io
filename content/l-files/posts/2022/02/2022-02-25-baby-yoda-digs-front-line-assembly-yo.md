@@ -9,5 +9,6 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Baby Yoda digs Front Line Assembly, yo."
-"As do I.
+Baby Yoda digs Front Line Assembly, yo.
+
+As do I.

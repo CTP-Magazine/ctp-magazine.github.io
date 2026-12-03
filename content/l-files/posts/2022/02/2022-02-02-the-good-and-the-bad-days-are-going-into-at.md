@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-The good and the bad days are going into at least one of the books. Writing on it each day at least now. "
-""
-"Going forward, I plan to document as much regarding the reemergence of CTP Energy Science as possible, even pray tell we get to stages of testing the C-energy Frequency Modulator."
-""
-"That my friends are among one of the peak achievements for a civilization.
+The good and the bad days are going into at least one of the books. Writing on it each day at least now.
+
+Going forward, I plan to document as much regarding the reemergence of CTP Energy Science as possible, even pray tell we get to stages of testing the C-energy Frequency Modulator.
+
+That my friends are among one of the peak achievements for a civilization.

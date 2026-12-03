@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Raises some good points."
-""
-"This excerpt is from a Steven Speilberg documentary produced after Close Encounters of the 3rd Kind. Many don't know about this documentary.
+Raises some good points.
+
+This excerpt is from a Steven Speilberg documentary produced after Close Encounters of the 3rd Kind. Many don't know about this documentary.

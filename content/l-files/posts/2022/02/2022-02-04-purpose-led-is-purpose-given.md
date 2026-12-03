@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Purpose-led is purpose given."
-""
-"There's no denying purpose.
+Purpose-led is purpose given.
+
+There's no denying purpose.

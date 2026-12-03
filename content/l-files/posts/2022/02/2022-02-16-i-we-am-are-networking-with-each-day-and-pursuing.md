@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Business"]
 lane: "general"
 ---
 
-I-we am-are networking with each day and pursuing leads to find principles and stakeholders to address global environmental industrial-scaled remediation and reforestation projects to help contribute to solving soil degradation issues via innovative programs and new applications of CTP Energy Science."
-""
-"We will transform our world into a new and revitalized oasis among the stars and the spirit of humanity with it."
-""
-"While these proposals can indeed seem difficult, challenging, or even almost unachievable; our proposed solutions are rather simple, efficient, and easy in their own way.
+I-we am-are networking with each day and pursuing leads to find principles and stakeholders to address global environmental industrial-scaled remediation and reforestation projects to help contribute to solving soil degradation issues via innovative programs and new applications of CTP Energy Science.
+
+We will transform our world into a new and revitalized oasis among the stars and the spirit of humanity with it.
+
+While these proposals can indeed seem difficult, challenging, or even almost unachievable; our proposed solutions are rather simple, efficient, and easy in their own way.

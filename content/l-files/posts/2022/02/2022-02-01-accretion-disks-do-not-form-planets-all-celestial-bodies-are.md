@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Accretion disks do not form planets. All celestial bodies are formed and created by governing interactions and processes of the CTP Energy Cycle. "
-""
-"Group C-energy Attraction or GCA drives processes of matter collection on the non-physical C-side, first via GCA. "
-""
-"It is from the GCA and the non-physical C-energy Units on the C-side, that gravity, and gravitational forces originate from via C-domain, and then "coded" in by T-energy into the vibrations of our physical universe, which is a unique and exclusive C-energy Frequency Range we denote as ΔCeFR:0.
+Accretion disks do not form planets. All celestial bodies are formed and created by governing interactions and processes of the CTP Energy Cycle.
+
+Group C-energy Attraction or GCA drives processes of matter collection on the non-physical C-side, first via GCA.
+
+It is from the GCA and the non-physical C-energy Units on the C-side, that gravity, and gravitational forces originate from via C-domain, and then "coded" in by T-energy into the vibrations of our physical universe, which is a unique and exclusive C-energy Frequency Range we denote as ΔCeFR:0.

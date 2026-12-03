@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Looking for graphics artists. "
-"Something rather futuristic looking, sci-fi, hi-fi, tech.
+Looking for graphics artists.
+
+Something rather futuristic looking, sci-fi, hi-fi, tech.

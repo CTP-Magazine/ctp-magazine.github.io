@@ -7,6 +7,6 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-And many thought "Brave New World" was Science Fiction? "
-""
-"https://lnkd.in/eBfYy7ya
+And many thought "Brave New World" was Science Fiction?
+
+https://lnkd.in/eBfYy7ya

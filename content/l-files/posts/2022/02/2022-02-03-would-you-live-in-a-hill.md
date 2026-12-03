@@ -7,6 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Would you "live in a hill"? "
-"You betcha! "
-"I've always wanted a modern "shire" hobbity-home! ;D
+Would you "live in a hill"?
+
+You betcha!
+
+I've always wanted a modern "shire" hobbity-home! ;D

@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Only 1206 light-years away. "
-"What's the big deal, yo?
+Only 1206 light-years away.
+
+What's the big deal, yo?

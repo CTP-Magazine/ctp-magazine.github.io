@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-All accepted cosmology models held today are highly flawed."
-""
-""galaxies do not grow by merging with each other. Instead, they are formed from rotating gas clouds that become more and more condensed."
+All accepted cosmology models held today are highly flawed.
+
+"galaxies do not grow by merging with each other. Instead, they are formed from rotating gas clouds that become more and more condensed."

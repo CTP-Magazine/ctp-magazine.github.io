@@ -7,6 +7,6 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-Hey, network great "chap" for networking leads I recommend out..."
-""
-"https://lnkd.in/eMCfsaEn
+Hey, network great "chap" for networking leads I recommend out...
+
+https://lnkd.in/eMCfsaEn

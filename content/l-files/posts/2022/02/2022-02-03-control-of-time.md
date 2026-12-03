@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Control of Time" "
-""
-"That's funny.
+"Control of Time"
+
+That's funny.

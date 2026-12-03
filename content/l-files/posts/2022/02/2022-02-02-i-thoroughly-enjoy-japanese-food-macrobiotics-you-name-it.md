@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I thoroughly enjoy Japanese food, macrobiotics, you name it."
-""
-"Nothing beats a good Miso with a few wakame shreds and a side of pickled shibazuke.
+I thoroughly enjoy Japanese food, macrobiotics, you name it.
+
+Nothing beats a good Miso with a few wakame shreds and a side of pickled shibazuke.

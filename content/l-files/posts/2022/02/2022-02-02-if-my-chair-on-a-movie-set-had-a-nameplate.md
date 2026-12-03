@@ -7,6 +7,6 @@ c-domain-topics: ["Film"]
 lane: "general"
 ---
 
-If my chair on a movie set had a nameplate behind it, I doubt it would say 3rd Tesla. "
-""
-"The nameplate on the back of my chair would likely have prestigious names on the nameplate such as failure, douchebag, or arrogant prick.
+If my chair on a movie set had a nameplate behind it, I doubt it would say 3rd Tesla.
+
+The nameplate on the back of my chair would likely have prestigious names on the nameplate such as failure, douchebag, or arrogant prick.

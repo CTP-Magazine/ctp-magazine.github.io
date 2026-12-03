@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Biology", "Neuroscience"]
 lane: "general"
 ---
 
-More desperate attempts for those that cling to the idea that your brain is "who you are" and is where your memories are stored; a dominant materialistic world view held by many. "
-""
-"If memories were stored in brain cells (which they are not), to that which I would ask, "What would be the purpose of memories of our physical life, here, then in Heaven, and non-physical C-domain existence?" "
-""
-"I would invite you all to consider these matters in your time and your own thoughts.
+More desperate attempts for those that cling to the idea that your brain is "who you are" and is where your memories are stored; a dominant materialistic world view held by many.
+
+If memories were stored in brain cells (which they are not), to that which I would ask, "What would be the purpose of memories of our physical life, here, then in Heaven, and non-physical C-domain existence?"
+
+I would invite you all to consider these matters in your time and your own thoughts.

@@ -9,6 +9,6 @@ lane: "music"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Good work music when the coffee isn't enough."
-""
-"Enjoy.
+Good work music when the coffee isn't enough.
+
+Enjoy.

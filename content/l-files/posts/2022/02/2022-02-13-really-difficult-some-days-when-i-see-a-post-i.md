@@ -7,9 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Really difficult some days when I see a post I want to comment on, (especially regarding some of these Elon fanboy posts) and after consideration via C-domain..."
-""
-""Hold the sequence! Hold the sequence!" "
-""Do nothing! Do nothing!""
-""
-"lol
+Really difficult some days when I see a post I want to comment on, (especially regarding some of these Elon fanboy posts) and after consideration via C-domain...
+
+"Hold the sequence! Hold the sequence!"
+
+"Do nothing! Do nothing!"
+
+lol

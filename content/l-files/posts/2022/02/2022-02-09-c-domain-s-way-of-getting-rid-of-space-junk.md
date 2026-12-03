@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-C-domain's way of getting rid of space junk? lol"
-""
-"We really shouldn't be cluttering up low-earth orbit as is.
+C-domain's way of getting rid of space junk? lol
+
+We really shouldn't be cluttering up low-earth orbit as is.

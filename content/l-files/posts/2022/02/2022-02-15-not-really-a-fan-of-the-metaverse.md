@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Not really a fan of the "metaverse"."
-""
-"Our considerations are 180* opposite.
+Not really a fan of the "metaverse".
+
+Our considerations are 180* opposite.

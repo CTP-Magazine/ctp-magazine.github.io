@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Ok Carl, drop it! "
-""Billions and billions..."
+Ok Carl, drop it!
+
+"Billions and billions..."

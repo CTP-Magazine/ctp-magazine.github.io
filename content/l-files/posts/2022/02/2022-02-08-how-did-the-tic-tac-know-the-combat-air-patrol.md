@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-"How did the Tic-Tac Know the Combat Air Patrol (CAP) Point?""
-""
-"We understand exactly the "how" per CTP Energy Science.
+"How did the Tic-Tac Know the Combat Air Patrol (CAP) Point?"
+
+We understand exactly the "how" per CTP Energy Science.

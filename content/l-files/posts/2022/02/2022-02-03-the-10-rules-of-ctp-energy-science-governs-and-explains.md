@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Technology"]
 lane: "general"
 ---
 
-The 10 Rules of CTP Energy Science governs and explains the non-physical laws of the physical universe (which is just one of the many overall C-energy Frequency Ranges of the entirety of C-domain);"
-""
-"via the understandings of the governing interactions, forces, and processes of the CTP Energy Cycle which reside underneath the T-threshold of physical reality."
-""
-""To realize the awesome nature of this discovery, one will remember that two laws of physics govern the universe: classical physics and quantum physics."
+The 10 Rules of CTP Energy Science governs and explains the non-physical laws of the physical universe (which is just one of the many overall C-energy Frequency Ranges of the entirety of C-domain);
+
+via the understandings of the governing interactions, forces, and processes of the CTP Energy Cycle which reside underneath the T-threshold of physical reality.
+
+"To realize the awesome nature of this discovery, one will remember that two laws of physics govern the universe: classical physics and quantum physics."

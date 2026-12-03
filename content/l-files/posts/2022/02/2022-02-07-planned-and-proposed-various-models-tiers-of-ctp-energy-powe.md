@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Planned and proposed various models/tiers of CTP Energy-powered craft fall into none of these other classes of contemporary VTOL peer groups."
-""
-"Air-turbine engineers have no place or application in realizing CTP Energy exoplanetary expeditions.
+Planned and proposed various models/tiers of CTP Energy-powered craft fall into none of these other classes of contemporary VTOL peer groups.
+
+Air-turbine engineers have no place or application in realizing CTP Energy exoplanetary expeditions.

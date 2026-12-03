@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Business"]
 lane: "general"
 ---
 
-This is a great article."
-""
-"Imagine working at any of the various companies that are planned that will be part of the overall CTP et all business structures where the topics we cover are just part of the day-to-day of things?"
-""
-"How many other workplaces can you say that about?
+This is a great article.
+
+Imagine working at any of the various companies that are planned that will be part of the overall CTP et all business structures where the topics we cover are just part of the day-to-day of things?
+
+How many other workplaces can you say that about?

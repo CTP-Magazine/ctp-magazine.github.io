@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Not associated with Elon Musk or Tesla Motors, or Richard Branson or Virgin Galactic. Please do not compare or associate us."
-""
-"Elon Musk or Richard Branson do NOT propose CTP anti-gravitic propulsion technologies for exoplanetary space exploration applications across the universe-spanning light-years of distances, FTL communications, or FTL propulsion concepts."
-""
-"Only CTP Energy Science et al does.
+Not associated with Elon Musk or Tesla Motors, or Richard Branson or Virgin Galactic. Please do not compare or associate us.
+
+Elon Musk or Richard Branson do NOT propose CTP anti-gravitic propulsion technologies for exoplanetary space exploration applications across the universe-spanning light-years of distances, FTL communications, or FTL propulsion concepts.
+
+Only CTP Energy Science et al does.

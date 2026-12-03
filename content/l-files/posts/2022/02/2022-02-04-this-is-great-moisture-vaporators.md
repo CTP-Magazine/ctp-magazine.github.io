@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-This is great; Moisture-vaporators. "
-"There's plenty of suspended H20 in the air.
+This is great; Moisture-vaporators.
+
+There's plenty of suspended H20 in the air.

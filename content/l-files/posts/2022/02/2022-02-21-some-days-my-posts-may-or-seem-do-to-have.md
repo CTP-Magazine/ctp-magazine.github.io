@@ -7,10 +7,10 @@ c-domain-topics: ["CTP", "Business"]
 lane: "general"
 ---
 
-Some days my posts may (or seem/do) to have a rather catty or cagey tone, considering some of the various business front matters I sometimes experience, but hey, please hear me out!"
-""
-"Spanning from the many verticals we cover from holistic sciences to environmental remediation, to agriculture, to aerospace, and the other many CTP Energy Science applications they all apply to..."
-""
-"I LOVE MY-OUR-US WORK! Wouldn't change or trade it for anything!"
-""
-"There's this blue jewel that needs some love and polish!
+Some days my posts may (or seem/do) to have a rather catty or cagey tone, considering some of the various business front matters I sometimes experience, but hey, please hear me out!
+
+Spanning from the many verticals we cover from holistic sciences to environmental remediation, to agriculture, to aerospace, and the other many CTP Energy Science applications they all apply to...
+
+I LOVE MY-OUR-US WORK! Wouldn't change or trade it for anything!
+
+There's this blue jewel that needs some love and polish!

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Great article."
-""
-"*Placeholder: restructuring
+Great article.
+
+*Placeholder: restructuring

@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-May your evening be filled with fireflies. "
-"Have a good one.
+May your evening be filled with fireflies.
+
+Have a good one.

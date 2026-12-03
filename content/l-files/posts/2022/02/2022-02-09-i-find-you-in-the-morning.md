@@ -9,7 +9,10 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-I find you in the morning"
-"After dreams of distant signs"
-"You pour yourself over me"
-"Like the sun through the blinds
+I find you in the morning
+
+After dreams of distant signs
+
+You pour yourself over me
+
+Like the sun through the blinds

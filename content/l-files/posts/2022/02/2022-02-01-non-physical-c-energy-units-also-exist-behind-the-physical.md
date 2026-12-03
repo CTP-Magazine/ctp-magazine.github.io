@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Non-physical C-energy Units also exist behind the physical tissues of the pancreas, thus "coded" into physical reality by T-energy, via the governing forces and interactions of the CTP Energy Cycle."
-""
-"Consider future CTP Energy Science "bioregenesis" applications for various pancreatic degenerative issues.
+Non-physical C-energy Units also exist behind the physical tissues of the pancreas, thus "coded" into physical reality by T-energy, via the governing forces and interactions of the CTP Energy Cycle.
+
+Consider future CTP Energy Science "bioregenesis" applications for various pancreatic degenerative issues.

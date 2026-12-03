@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Love and totally endorse this page."
-"WTD always has the best photos.
+Love and totally endorse this page.
+
+WTD always has the best photos.

@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Sales" are what you put on a boat."
-""
-"I really dislike the term altogether. My first sales coaches were vipers and used "sales" and disingenuous psychological manipulation techniques just to close a sale."
-""
-"There will be no "sales positions" or titles in any of our organizations.
+"Sales" are what you put on a boat.
+
+I really dislike the term altogether. My first sales coaches were vipers and used "sales" and disingenuous psychological manipulation techniques just to close a sale.
+
+There will be no "sales positions" or titles in any of our organizations.

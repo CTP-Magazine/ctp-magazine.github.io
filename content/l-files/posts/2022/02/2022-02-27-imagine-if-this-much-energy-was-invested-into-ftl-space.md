@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Imagine if this much energy was invested into FTL space travel via C-domain and CTP Energy Science vision?"
-""
-"We would otherwise already be traveling the cosmos.
+Imagine if this much energy was invested into FTL space travel via C-domain and CTP Energy Science vision?
+
+We would otherwise already be traveling the cosmos.

@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-All conflicts are driven by Group Ego-Super Ego."
-""
-"Want more proof of CTP Energy Science? It applies directly to the nature of the consciousness of humanity, itself."
-""
-"As well as the thought processes of states and societies. Even down to the individual.
+All conflicts are driven by Group Ego-Super Ego.
+
+Want more proof of CTP Energy Science? It applies directly to the nature of the consciousness of humanity, itself.
+
+As well as the thought processes of states and societies. Even down to the individual.

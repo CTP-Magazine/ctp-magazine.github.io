@@ -7,5 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Materials Sciences and materials testing will be/"
-"are at the core of various CTP Energy Science R&D.
+Materials Sciences and materials testing will be/
+
+are at the core of various CTP Energy Science R&D.

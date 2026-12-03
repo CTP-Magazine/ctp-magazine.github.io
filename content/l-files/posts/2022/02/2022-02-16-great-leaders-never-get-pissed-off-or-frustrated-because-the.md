@@ -7,14 +7,14 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-Great leaders never get pissed off or frustrated because they're like superhuman buddhas yo. All omming and unaffected by changing events and conditions in the wake of things up in the 5D."
-""
-""Great Leaders Are Thoughtful and Deliberate, Not Impulsive and Reactive""
-""
-"From the angle they're leading this, it also sounds like spontaneity and instincts are grievous sins as well."
-""
-"For one, I embrace spontaneous reaction where appropriate and sense oncoming events. It can make all the difference if you're in that auto accident or not sometimes."
-""
-"Those intuitions and senses are also important in business, and in both personal and spiritual life. Though I doubt Harvard Business Review would ever acknowledge either. "
-""
-"Can't say I follow HBR that closely to begin with.
+Great leaders never get pissed off or frustrated because they're like superhuman buddhas yo. All omming and unaffected by changing events and conditions in the wake of things up in the 5D.
+
+"Great Leaders Are Thoughtful and Deliberate, Not Impulsive and Reactive"
+
+From the angle they're leading this, it also sounds like spontaneity and instincts are grievous sins as well.
+
+For one, I embrace spontaneous reaction where appropriate and sense oncoming events. It can make all the difference if you're in that auto accident or not sometimes.
+
+Those intuitions and senses are also important in business, and in both personal and spiritual life. Though I doubt Harvard Business Review would ever acknowledge either.
+
+Can't say I follow HBR that closely to begin with.

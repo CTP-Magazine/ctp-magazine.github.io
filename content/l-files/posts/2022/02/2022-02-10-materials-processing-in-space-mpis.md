@@ -7,8 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Materials Processing in Space (MPIS) "
-"isn't the only field that benefits from microgravity R&D. "
-""
-""
-"https://lnkd.in/eC8t_bDH
+Materials Processing in Space (MPIS)
+
+isn't the only field that benefits from microgravity R&D.
+
+https://lnkd.in/eC8t_bDH

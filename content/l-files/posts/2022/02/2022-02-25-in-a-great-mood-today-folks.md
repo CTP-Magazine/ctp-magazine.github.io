@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-In a great mood today folks!"
-"Hope yours is treating you well.
+In a great mood today folks!
+
+Hope yours is treating you well.

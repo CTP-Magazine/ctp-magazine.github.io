@@ -7,6 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Awkward space applications. "
-"Overly costly. Over resource taxing."
-"Redundant.
+Awkward space applications.
+
+Overly costly. Over resource taxing.
+
+Redundant.

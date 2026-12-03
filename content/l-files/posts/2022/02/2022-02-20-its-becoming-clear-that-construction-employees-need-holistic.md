@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"it’s becoming clear that construction employees need holistic support to keep them injury-free, engaged, happy, and productive.""
-""
-"These concerns are also part of a number of our various CTP Energy Science mission objectives.
+"it’s becoming clear that construction employees need holistic support to keep them injury-free, engaged, happy, and productive."
+
+These concerns are also part of a number of our various CTP Energy Science mission objectives.

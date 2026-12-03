@@ -7,22 +7,36 @@ c-domain-topics: ["CTP", "Society"]
 lane: "general"
 ---
 
-CTP Energy proposed planetary migration would humanely address a number of concerns and other matters simultaneously:"
-""
-"*Carbon emissions"
-"*Climate change"
-"*Deforestation"
-"*Energy demand"
-"*Food production"
-"*Landfills"
-"*Over-consumption of terrestrial earth resources"
-"*Over-farming"
-"*Over-fishing"
-"*Overpopulation"
-"*Over taxation and demands upon the biosphere and the environment"
-"*Pollution"
-"*Soil depletion"
-"*Soil preservation"
-"*Sustainability"
-""
-"and others.
+CTP Energy proposed planetary migration would humanely address a number of concerns and other matters simultaneously:
+
+*Carbon emissions
+
+*Climate change
+
+*Deforestation
+
+*Energy demand
+
+*Food production
+
+*Landfills
+
+*Over-consumption of terrestrial earth resources
+
+*Over-farming
+
+*Over-fishing
+
+*Overpopulation
+
+*Over taxation and demands upon the biosphere and the environment
+
+*Pollution
+
+*Soil depletion
+
+*Soil preservation
+
+*Sustainability
+
+and others.

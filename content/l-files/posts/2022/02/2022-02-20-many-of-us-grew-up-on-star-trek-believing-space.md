@@ -7,6 +7,6 @@ c-domain-topics: ["Space", "Neuroscience", "Film"]
 lane: "space"
 ---
 
-Many of us grew up on Star Trek, believing space was the final frontier. That is what we have been told for decades. Truly this is not the case. "
-""
-"The "final frontier" in all actuality is the domain of the human mind.
+Many of us grew up on Star Trek, believing space was the final frontier. That is what we have been told for decades. Truly this is not the case.
+
+The "final frontier" in all actuality is the domain of the human mind.

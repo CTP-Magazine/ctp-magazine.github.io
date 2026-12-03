@@ -7,8 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Solid rocket boosters or SRBs or solid rocket fuel SRF typically leave a bright white and orange exhaust plume as the SRB propellant oxidizes when the exhaust is exposed to the air and during its ignition to burn phases. "
-""
-"I've witnessed several shuttle launches from the residence I was staying at during my time in Orlando. I could see shuttle and Atlas launches with the naked eye from where I lived. "
-""
-"But this one is blue and clearly a "Russian missle test" amireet? Uh huh Sure.
+Solid rocket boosters or SRBs or solid rocket fuel SRF typically leave a bright white and orange exhaust plume as the SRB propellant oxidizes when the exhaust is exposed to the air and during its ignition to burn phases.
+
+I've witnessed several shuttle launches from the residence I was staying at during my time in Orlando. I could see shuttle and Atlas launches with the naked eye from where I lived.
+
+But this one is blue and clearly a "Russian missle test" amireet? Uh huh Sure.

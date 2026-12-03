@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I remember how it felt like when I figured out how to do a freestyle skateboarding trick I called the Pop-Airwalk. "
-""
-"Never could get the extension Rodney Mullen could on his Ollie-Airwalk, so I adapted and invented a new trick instead.
+I remember how it felt like when I figured out how to do a freestyle skateboarding trick I called the Pop-Airwalk.
+
+Never could get the extension Rodney Mullen could on his Ollie-Airwalk, so I adapted and invented a new trick instead.

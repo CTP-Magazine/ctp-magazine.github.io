@@ -7,10 +7,10 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-In this capacity they are correct..."
-""
-""These are essential since missions that take astronauts far from Earth cannot depend upon resupply missions from the surface to Low Earth Orbit (LEO).""
-""
-"Today's proposed Moon and Mars missions concepts actually place many would-be astronauts in incredibly difficult positions relying on rocketry-based propulsion for deep space travel. "
-""
-"Our proposed CTP Energy-powered craft are the most common sense, and practical in comparison. Energy and cost-effecient. Safety factors. Speed. And other.
+In this capacity they are correct...
+
+"These are essential since missions that take astronauts far from Earth cannot depend upon resupply missions from the surface to Low Earth Orbit (LEO)."
+
+Today's proposed Moon and Mars missions concepts actually place many would-be astronauts in incredibly difficult positions relying on rocketry-based propulsion for deep space travel.
+
+Our proposed CTP Energy-powered craft are the most common sense, and practical in comparison. Energy and cost-effecient. Safety factors. Speed. And other.

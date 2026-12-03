@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-For many, their heroes are the likes of Elon Musk, Bill Gates, Warren Buffet, or Jeff Bezos. "
-""
-"My heroes of the likes are Pythagoras, Ptolemy, Copernicus, Magellan, Galileo, Tesla, the spirit of Chuck Yeager, and the Mercury 7. Gemini. Apollo. STS. Drazen."
-""
-"As well as the poor and unforgotten names and souls that dared and ventured to carry us out this far.
+For many, their heroes are the likes of Elon Musk, Bill Gates, Warren Buffet, or Jeff Bezos.
+
+My heroes of the likes are Pythagoras, Ptolemy, Copernicus, Magellan, Galileo, Tesla, the spirit of Chuck Yeager, and the Mercury 7. Gemini. Apollo. STS. Drazen.
+
+As well as the poor and unforgotten names and souls that dared and ventured to carry us out this far.

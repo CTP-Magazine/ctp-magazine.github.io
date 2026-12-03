@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-In the coming "Decade of Wonder" or what is also referred to as the CTP Energy Science Decade..."
-""
-"Our view of space travel, spacecraft, and space technologies will transform considerably to being completely unrecognizable from what prior visions have been spanning the entire history of aerospace."
-""
-"Credits to Ted Brown for capturing the best of the past several decades.
+In the coming "Decade of Wonder" or what is also referred to as the CTP Energy Science Decade...
+
+Our view of space travel, spacecraft, and space technologies will transform considerably to being completely unrecognizable from what prior visions have been spanning the entire history of aerospace.
+
+Credits to Ted Brown for capturing the best of the past several decades.

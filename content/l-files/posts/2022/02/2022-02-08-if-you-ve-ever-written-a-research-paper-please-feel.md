@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-If you've ever written a research paper, please feel free to direct me to some of your work for review. I/we will require a number of research writers in the not-so-distant future. Thanks again in advance."
-""
-"Reso
+If you've ever written a research paper, please feel free to direct me to some of your work for review. I/we will require a number of research writers in the not-so-distant future. Thanks again in advance.
+
+Reso

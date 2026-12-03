@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Hey Reso, let's discuss prime commercial real estate in Miami?""
-""
-"Let's discuss lighthouse real estate options instead. lol"
-""
-"Love the post Ameena ;D
+"Hey Reso, let's discuss prime commercial real estate in Miami?"
+
+Let's discuss lighthouse real estate options instead. lol
+
+Love the post Ameena ;D

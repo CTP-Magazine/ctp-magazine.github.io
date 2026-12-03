@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Technology"]
 lane: "general"
 ---
 
-"Exactly what they are doing but more to the point is we don't even have the right language to do so so the quantum language we do use is so much suited to the idea of making statistical predictions that using that language we can't even say for certainty where a particle is going so we need to modify our language and I'm convinced that this is something in our future of in the future of science to figure out a language that doesn't need statistics" - Professor Gerard ‘t Hooft."
-""
-"CTP Energy Science
+"Exactly what they are doing but more to the point is we don't even have the right language to do so so the quantum language we do use is so much suited to the idea of making statistical predictions that using that language we can't even say for certainty where a particle is going so we need to modify our language and I'm convinced that this is something in our future of in the future of science to figure out a language that doesn't need statistics" - Professor Gerard ‘t Hooft.
+
+CTP Energy Science

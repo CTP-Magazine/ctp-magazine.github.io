@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Matters many people aren't aware of this that the EPCOT we see today is only the theme park. There were to be actual housing extensions and communities near the outside park area and an actual community hub. "
-""
-"Various Florida development, housing, and other regulatory agencies authorities essentially blocked development for the actual EPCOT town, habitats, and housing areas and were never realized.
+Matters many people aren't aware of this that the EPCOT we see today is only the theme park. There were to be actual housing extensions and communities near the outside park area and an actual community hub.
+
+Various Florida development, housing, and other regulatory agencies authorities essentially blocked development for the actual EPCOT town, habitats, and housing areas and were never realized.

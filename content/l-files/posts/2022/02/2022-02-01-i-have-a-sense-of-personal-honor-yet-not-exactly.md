@@ -7,8 +7,8 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-I have a sense of personal honor (yet not exactly my own), that is shared with more and more of common humanity as we're going through this "Great Awakening" as it were."
-""
-"Matt Shewbridge does a great job laying things out there."
-""
-"It's really great seeing the transformational nature of reality we're witnessing these days.
+I have a sense of personal honor (yet not exactly my own), that is shared with more and more of common humanity as we're going through this "Great Awakening" as it were.
+
+Matt Shewbridge does a great job laying things out there.
+
+It's really great seeing the transformational nature of reality we're witnessing these days.

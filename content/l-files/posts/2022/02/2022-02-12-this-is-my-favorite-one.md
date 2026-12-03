@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-This is my favorite one."
-""
-"8: If your smart friends tell you about a new idea, don't wait to understand it before you put a small bet on it. If you wait for society to educate you, you'll be too late.
+This is my favorite one.
+
+8: If your smart friends tell you about a new idea, don't wait to understand it before you put a small bet on it. If you wait for society to educate you, you'll be too late.

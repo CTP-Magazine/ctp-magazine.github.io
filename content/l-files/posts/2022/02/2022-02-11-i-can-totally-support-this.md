@@ -7,14 +7,14 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I can totally support this."
-""
-"I believe one of my biggest areas of dispassion for sales and salespersons in general, really comes down to the fact that my first real "sales" jobs were in the fields of IT Recruiting and Executive Search."
-""
-"Most of the places I found employment in were all "boiler room" agencies and honestly felt like a den of vipers. Narrow self-minded interest just looking for the candidate placement and the check and the commission."
-""
-"It all sucked every minute. Great way to be groomed into sales, yes?"
-""
-"On the 180*, I can totally support thinking such as Andy Paul here."
-""
-"Pre-order your copy: https://lnkd.in/eiGrH_WS
+I can totally support this.
+
+I believe one of my biggest areas of dispassion for sales and salespersons in general, really comes down to the fact that my first real "sales" jobs were in the fields of IT Recruiting and Executive Search.
+
+Most of the places I found employment in were all "boiler room" agencies and honestly felt like a den of vipers. Narrow self-minded interest just looking for the candidate placement and the check and the commission.
+
+It all sucked every minute. Great way to be groomed into sales, yes?
+
+On the 180*, I can totally support thinking such as Andy Paul here.
+
+Pre-order your copy: https://lnkd.in/eiGrH_WS

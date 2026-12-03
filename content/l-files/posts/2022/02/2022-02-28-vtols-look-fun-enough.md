@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-VTOLs look fun enough. "
-""
-"There is enough room in the "marketplace of ideas".
+VTOLs look fun enough.
+
+There is enough room in the "marketplace of ideas".

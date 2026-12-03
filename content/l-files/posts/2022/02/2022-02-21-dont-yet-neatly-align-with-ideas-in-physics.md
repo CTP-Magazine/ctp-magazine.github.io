@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"...don’t yet neatly align with ideas in physics.""
-""
-"Exactly.
+"...don’t yet neatly align with ideas in physics."
+
+Exactly.

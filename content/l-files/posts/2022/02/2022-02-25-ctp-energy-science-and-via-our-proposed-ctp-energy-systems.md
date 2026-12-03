@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-CTP Energy Science and via our proposed CTP Energy Systems will realize an entirely new line of deepsea submersibles, also capable of much more than just deepsea expeditions and deepsea research. "
-""
-"Capable of reaching depths no other line of deepsea submersibles or other corporate product lines or other submarine vehicles are currently capable of across the entire planet.
+CTP Energy Science and via our proposed CTP Energy Systems will realize an entirely new line of deepsea submersibles, also capable of much more than just deepsea expeditions and deepsea research.
+
+Capable of reaching depths no other line of deepsea submersibles or other corporate product lines or other submarine vehicles are currently capable of across the entire planet.

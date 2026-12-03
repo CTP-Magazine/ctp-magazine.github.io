@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-I really don't understand those that idolize Elon just because."
-""
-"Visions and concepts already forwarded on this profile already supersede everything he's already put forward. "
-""
-"CTP Energy Science is the Thought Leader via C-domain.
+I really don't understand those that idolize Elon just because.
+
+Visions and concepts already forwarded on this profile already supersede everything he's already put forward.
+
+CTP Energy Science is the Thought Leader via C-domain.

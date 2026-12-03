@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Imagine if instead of war(s), social division(s), and group-ego-based conflict(s) - we were to invest our collective vision of humanity into achieving interstellar and intergalactic space travel via C-domain per CTP Energy Science vision?"
-""
-"The previously unimagined, indeed!
+Imagine if instead of war(s), social division(s), and group-ego-based conflict(s) - we were to invest our collective vision of humanity into achieving interstellar and intergalactic space travel via C-domain per CTP Energy Science vision?
+
+The previously unimagined, indeed!

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Just tested a theory/hypothesis via C-domain. Confirmed via LinkedIn."
-""
-"While I dislike sounding vague on this one, it checks out. Corporate work over the past 16 years or more, really has taught me a great deal. Confirmation was sent.
+Just tested a theory/hypothesis via C-domain. Confirmed via LinkedIn.
+
+While I dislike sounding vague on this one, it checks out. Corporate work over the past 16 years or more, really has taught me a great deal. Confirmation was sent.

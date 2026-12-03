@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Several new discoveries just over the past few days alone."
-"Many of these will apply directly to systems and other R&D.
+Several new discoveries just over the past few days alone.
+
+Many of these will apply directly to systems and other R&D.
