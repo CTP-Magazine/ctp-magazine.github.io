@@ -1,0 +1,12 @@
+---
+title: "Latest #LinkedIn #banner/#eflyer #linkedin #visionary #startup #founder #founderstories #founderjour"
+date: 2022-08-18T01:57:15-05:00
+permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6965849063065853952"
+hashtags: ["linkedin", "banner", "eflyer", "visionary", "startup", "founder", "founderstories", "founderjourney", "founderlife", "founderextraordinaire", "work", "experience", "learning", "energy", "science", "mindset", "mindfulliving", "mindsetgrowth", "mindsetmatters", "mind", "mindgrowth", "mindsetiseverything", "empowerment", "thought", "thoughtleaders", "thoughtfortoday", "thoughts", "thoughtprocess", "thoughtworks", "thoughtprovoking", "thoughtmachine", "mentalaquity", "ctp", "ctpenergy", "ctpenergyscience", "growthmindset", "future", "spiritualtechnology", "space", "spacetechnology", "spaceplanning", "spaceeconomy", "spaceindustry", "spacejobs", "spacetech", "spacetravel", "spaceexploration", "spaceexplorationmatters", "spaceventure", "spacesociety", "spacecivilization", "spacesustainability", "startrek", "stars", "startravel", "starship", "starcraft", "thoughtleader", "paradigm", "paradigmshift", "paradigmind", "paradigmmindset", "paradigminnovator", "paradigmvisualizer", "paradigmengineer", "paradigmvision", "paradigmfocus", "newtomorrow", "newdreams", "nikolatesla", "drazen", "intergalactic"]
+c-domain-topics: ["CTP", "Space", "Neuroscience", "Business"]
+lane: "space"
+---
+
+Latest #LinkedIn #banner/#eflyer #linkedin #visionary #startup #founder #founderstories #founderjourney #founderlife #founder #founderextraordinaire
+
+\#work #experience #learning #energy #science #mindset #mindfulliving #mindsetgrowth #mindsetmatters #mind #mindgrowth #mindsetiseverything #empowerment #thought #thoughtleaders #thoughtfortoday #thoughts #thoughtprocess #thoughtworks #thoughtprovoking #thoughtmachine #mentalaquity #ctp #ctpenergy #ctpenergyscience #growthmindset #future #spiritualtechnology #space #spacetechnology #spaceplanning #spaceeconomy #spaceindustry #spacejobs #spacetech #spacetravel #spaceexploration #spaceexplorationmatters #spaceventure #spacesociety #spacecivilization #spacesustainability #space #startrek #stars #startravel #starship #starcraft #thoughtleader #paradigm #paradigmshift #paradigmind #paradigmmindset #paradigminnovator #paradigmvisualizer #paradigmengineer #paradigmvision #paradigmfocus #newtomorrow #newdreams #nikolatesla #drazen #intergalactic
