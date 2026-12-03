@@ -1334,8 +1334,8 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
       .art-search { margin-bottom: 12px; }
       .art-search label { display: block; font-size: 13px; font-weight: 700; margin-bottom: 4px; color: var(--text); }
       .view-toggle { display: flex; gap: 6px; align-items: center; margin-bottom: 10px; font-size: 13px; color: var(--text-2); }
-      .view-toggle .btn { padding: 4px 10px; font-size: 13px; }
-      .view-toggle .btn.is-active { background: var(--blue-wash); font-weight: 700; }
+      .view-toggle .btn { padding: 4px 10px; font-size: 13px; margin-top: 0; background: transparent; color: var(--text) !important; }
+      .view-toggle .btn.is-active { background: var(--blue-wash); color: var(--text) !important; font-weight: 700; }
       #articleList.grid-view { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
       #articleList.grid-view .article-card { padding: 10px; border: 1px solid var(--border-faint); }
       #articleList.grid-view .article-card:first-child { padding-top: 10px; }
