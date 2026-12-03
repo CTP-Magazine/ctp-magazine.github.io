@@ -22,12 +22,24 @@
         var prevBtn = document.getElementById('artPrev');
         var nextBtn = document.getElementById('artNext');
         var pageEl = document.getElementById('artPage');
+        var listViewBtn = document.getElementById('artListView');
+        var gridViewBtn = document.getElementById('artGridView');
         var searchEl = document.getElementById('artSearch');
         var topicMenu = document.getElementById('topicMenu');
         var tagCloud = document.getElementById('tagCloud');
         var topicLine = document.getElementById('artTopicLine');
         var all = [];
         var page = 1;
+
+        /* List / Grid view — grid shows the articles two across as cards. */
+        function setView(grid) {
+          if (listEl) listEl.classList.toggle('grid-view', grid);
+          if (listViewBtn) listViewBtn.classList.toggle('is-active', !grid);
+          if (gridViewBtn) gridViewBtn.classList.toggle('is-active', grid);
+        }
+        if (listViewBtn) listViewBtn.addEventListener('click', function () { setView(false); });
+        if (gridViewBtn) gridViewBtn.addEventListener('click', function () { setView(true); });
+        setView(true);
         /* Active topic filter ('' = all topics). Each article carries a
            `topic` from aggregate.py, so a topic returns exactly the
            stories from its own feeds — like MSN, each topic shows
