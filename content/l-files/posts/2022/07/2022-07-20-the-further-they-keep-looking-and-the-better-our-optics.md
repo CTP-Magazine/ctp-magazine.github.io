@@ -9,8 +9,8 @@ lane: "general"
 placeholder: "Article image: JWST has found the oldest galaxy we have ever seen in the universe | New Scientist (Newscientist)"
 ---
 
-The further they keep looking and the better our optics get, the more they will see... it never ends. Big Bang Theory will be put to rest within a decade or less. "
-""
-"It is not a singular explosion that drives cosmic inflation and physical universe expansion, however, but the governing interactions, forces, and processes of the CTP Energy Cycle™. #energy #universe "
-""
-"https://lnkd.in/ejBd6rh9
+The further they keep looking and the better our optics get, the more they will see... it never ends. Big Bang Theory will be put to rest within a decade or less.
+
+It is not a singular explosion that drives cosmic inflation and physical universe expansion, however, but the governing interactions, forces, and processes of the CTP Energy Cycle™. #energy #universe
+
+https://lnkd.in/ejBd6rh9

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Testimonies and citations regarding craft performance our CTP Energy Science can make possible. CTP Energy craft utilize the non-physical laws of C-domain. #science #paradigmshift  "
-""
-"https://lnkd.in/eM84wzVS
+Testimonies and citations regarding craft performance our CTP Energy Science can make possible. CTP Energy craft utilize the non-physical laws of C-domain. #science #paradigmshift
+
+https://lnkd.in/eM84wzVS

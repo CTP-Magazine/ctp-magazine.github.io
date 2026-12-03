@@ -1,5 +1,5 @@
 ---
-title: "Blackouts in Rome? Too Much Energy Use? WHY Are We Still Depending on Centralized Energy Distributio"
+title: "Blackouts in Rome? Too Much Energy Use? Why Are We Still Depending on Centralized Energy Distributio"
 date: 2022-07-08T12:05:14-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6951144161194516480"
 hashtags: []

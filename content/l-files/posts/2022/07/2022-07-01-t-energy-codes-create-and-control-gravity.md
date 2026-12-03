@@ -7,11 +7,12 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-T-energy codes create and control gravity."
-""
-""
-""That's nice Reso. "
-"Do you mean Lipton iced tea? Earl Grey tea? Chai tea?"
-"Or a soothing cup of herbal tea?""
-""
-"https://lnkd.in/gzGrqBwZ
+T-energy codes create and control gravity.
+
+"That's nice Reso.
+
+Do you mean Lipton iced tea? Earl Grey tea? Chai tea?
+
+Or a soothing cup of herbal tea?"
+
+https://lnkd.in/gzGrqBwZ

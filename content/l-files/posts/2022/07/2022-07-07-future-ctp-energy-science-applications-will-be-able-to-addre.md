@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Future CTP Energy Science applications will be able to address both of these air pollution issues, simultaneously. "
-""
-"Even if it takes 10 years or 10 million posts on LinkedIn before anyone backs our vision and resolve. #energy #science #linkedin #future
+Future CTP Energy Science applications will be able to address both of these air pollution issues, simultaneously.
+
+Even if it takes 10 years or 10 million posts on LinkedIn before anyone backs our vision and resolve. #energy #science #linkedin #future

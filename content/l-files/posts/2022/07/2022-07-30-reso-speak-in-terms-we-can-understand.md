@@ -7,16 +7,24 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Reso, speak in terms we can understand...""
-""
-"ok"
-""
-"Funded me."
-"Create companies."
-"Work with me."
-"Make'um new type spaceship."
-"Spaceship gooooo whoooooooooooosh! 🛸🛸🛸"
-"Travel stars! 🛸🛸🛸"
-"Gooooo Vrooooooooooooom! 😆 🛸🛸🛸🛸🛸"
-"Live in new house. 🏡"
-"On other plament 🌐
+"Reso, speak in terms we can understand..."
+
+ok
+
+Funded me.
+
+Create companies.
+
+Work with me.
+
+Make'um new type spaceship.
+
+Spaceship gooooo whoooooooooooosh! 🛸🛸🛸
+
+Travel stars! 🛸🛸🛸
+
+Gooooo Vrooooooooooooom! 😆 🛸🛸🛸🛸🛸
+
+Live in new house. 🏡
+
+On other plament 🌐

@@ -7,9 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Welcome new followers to list. "
-""
-"Please consider doing me a small favor? "
-""
-"LinkedIn is likely throttling some of my posts. The best way you can help - is if you see a post you like is to please reshare it to your network. Many thanks."
-"#linkedin #help #network #like
+Welcome new followers to list.
+
+Please consider doing me a small favor?
+
+LinkedIn is likely throttling some of my posts. The best way you can help - is if you see a post you like is to please reshare it to your network. Many thanks.
+
+\#linkedin #help #network #like

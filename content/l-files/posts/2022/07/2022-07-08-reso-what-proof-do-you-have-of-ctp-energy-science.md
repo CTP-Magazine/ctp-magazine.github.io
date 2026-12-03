@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space", "Neuroscience"]
 lane: "space"
 ---
 
-"Reso, what proof do you have of CTP Energy Science?" they oft demand."
-""
-"Group human consciousness: what is occurring globally right now at macro-micro scaled events and the breakdowns we are witnessing are all C-domain driven. "
-""
-"Our reality and consciousness of the planet are going through an "update" as it were. These events will play out however they do. #energy #science #events
+"Reso, what proof do you have of CTP Energy Science?" they oft demand.
+
+Group human consciousness: what is occurring globally right now at macro-micro scaled events and the breakdowns we are witnessing are all C-domain driven.
+
+Our reality and consciousness of the planet are going through an "update" as it were. These events will play out however they do. #energy #science #events

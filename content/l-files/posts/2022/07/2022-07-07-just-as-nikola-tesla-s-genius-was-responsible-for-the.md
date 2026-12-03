@@ -7,11 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Just as Nikola Tesla's genius was responsible for the 2nd Industrial Revolution (https://lnkd.in/ge6GhdeV) - Drazen's genius of the CTP Energy Science will lead to and incur its own associated industrial revolution. "
-""
-""
-"What did Nikola Tesla do for the 2nd industrial revolution?"
-""
-"Tesla held 80 U.S. patents for the technology underlying radio and TV transmission, mobile phones, radar, fluorescent and neon lighting, X-rays, robotics and remote guidance systems, sparking a new industrial revolution. (https://lnkd.in/g6r4y6mc)"
-""
-"#energy #science #technology #tesla
+Just as Nikola Tesla's genius was responsible for the 2nd Industrial Revolution [link](https://lnkd.in/ge6GhdeV) - Drazen's genius of the CTP Energy Science will lead to and incur its own associated industrial revolution.
+
+What did Nikola Tesla do for the 2nd industrial revolution?
+
+Tesla held 80 U.S. patents for the technology underlying radio and TV transmission, mobile phones, radar, fluorescent and neon lighting, X-rays, robotics and remote guidance systems, sparking a new industrial revolution. [link](https://lnkd.in/g6r4y6mc)
+
+\#energy #science #technology #tesla

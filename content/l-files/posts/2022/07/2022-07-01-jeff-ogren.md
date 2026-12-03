@@ -7,10 +7,14 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Jeff Ogren"
-"3 days ago"
-"We are now talking about “different physics” that we just don’t know about."
-""
-"Reso Factor"
-"1 second ago"
-"Not physics, non-physics.
+Jeff Ogren
+
+3 days ago
+
+We are now talking about “different physics” that we just don’t know about.
+
+Reso Factor
+
+1 second ago
+
+Not physics, non-physics.

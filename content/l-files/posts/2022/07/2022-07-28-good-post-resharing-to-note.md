@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Good post. Resharing to note..."
-""
-"Love the type of thinking from some people that believe one can just gather small funds to assemble a spaceship in their garage.
+Good post. Resharing to note...
+
+Love the type of thinking from some people that believe one can just gather small funds to assemble a spaceship in their garage.

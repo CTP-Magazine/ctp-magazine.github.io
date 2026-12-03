@@ -7,15 +7,16 @@ c-domain-topics: ["CTP", "Space", "UFOs"]
 lane: "disclosure"
 ---
 
-AFAIC - the majority of what we see going on with the whole UAP matters going on right now, in public theater regarding these topics - is a dog and pony show. "
-""
-""NASA is studying UFOs, "
-"the Galileo Project at Harvard is studying UFOs""
-""
-"CTP Energy Science's goal is to replicate this technology via the new "Science of the non-physical" Nikola Tesla predicted would one day be discovered. "
-""
-"Craft others refer to as UFO/UAPs utilize the CTP Energy Cycle™ to modulate the CTP gravitic forces for propulsion. "
-""
-"New followers to my profile are also invited to follow my Twitter. Thank you. www.twitter.com/resofactor "
-""
-"#project #energy #science #technology #tesla
+AFAIC - the majority of what we see going on with the whole UAP matters going on right now, in public theater regarding these topics - is a dog and pony show.
+
+"NASA is studying UFOs,
+
+the Galileo Project at Harvard is studying UFOs"
+
+CTP Energy Science's goal is to replicate this technology via the new "Science of the non-physical" Nikola Tesla predicted would one day be discovered.
+
+Craft others refer to as UFO/UAPs utilize the CTP Energy Cycle™ to modulate the CTP gravitic forces for propulsion.
+
+New followers to my profile are also invited to follow my Twitter. Thank you. www.twitter.com/resofactor
+
+\#project #energy #science #technology #tesla

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Imagine that. "Forging their own path." How novel. "
-""
-"From the sippy-sips of my cuppy-cups, cheery-cheers. =D
+Imagine that. "Forging their own path." How novel.
+
+From the sippy-sips of my cuppy-cups, cheery-cheers. =D

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Imagine a type of craft that doesn't need engines or that the very forces of reality were the engine, itself. Pure genius. That was Drazen. Decades ahead of the world."
-""
-"I remember the day of that one conversation, "T-energy just reads it."
+Imagine a type of craft that doesn't need engines or that the very forces of reality were the engine, itself. Pure genius. That was Drazen. Decades ahead of the world.
+
+I remember the day of that one conversation, "T-energy just reads it."

@@ -7,4 +7,4 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Mine the asteroid belt via new science and new vision. (https://bit.ly/3aKnN5B)
+Mine the asteroid belt via new science and new vision. [link](https://bit.ly/3aKnN5B)

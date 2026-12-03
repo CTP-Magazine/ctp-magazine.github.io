@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Even if we could convert CO2 to oxygen on Mars, there's still the negative gravity and extreme cold we'd have to deal with."
-""
-"https://lnkd.in/g7VAMVd5
+Even if we could convert CO2 to oxygen on Mars, there's still the negative gravity and extreme cold we'd have to deal with.
+
+https://lnkd.in/g7VAMVd5

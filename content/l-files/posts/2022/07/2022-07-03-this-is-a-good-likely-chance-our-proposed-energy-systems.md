@@ -7,7 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-This is a good likely chance our proposed energy systems will not be subject to solar anomalies at this scale or similar as they will not be tied to a centralized grid. "
-""
-""
-"https://lnkd.in/g23iT9zb
+This is a good likely chance our proposed energy systems will not be subject to solar anomalies at this scale or similar as they will not be tied to a centralized grid.
+
+https://lnkd.in/g23iT9zb

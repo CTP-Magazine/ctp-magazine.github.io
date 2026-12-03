@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Reality-based applications via C-domain" "
-""
-"Proposed CTP Energy Cycle™ applications will one-day code out pollutants from the very fabric of our physical p-reality. #future #energy #pollution
+"Reality-based applications via C-domain"
+
+Proposed CTP Energy Cycle™ applications will one-day code out pollutants from the very fabric of our physical p-reality. #future #energy #pollution

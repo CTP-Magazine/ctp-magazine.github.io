@@ -1,5 +1,5 @@
 ---
-title: "If a Next Tesla Type Came Along, You'd Think Investors Would Be Interested in Such Vision? How Far a"
+title: "If a Next Tesla Type Came Along, You'd Think Investors Would Be Interested in Such Vision? How Far A"
 date: 2022-07-13T22:01:14-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6953106090356047872"
 hashtags: []

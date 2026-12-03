@@ -7,4 +7,4 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-The observable (to date) physical p-universe we see is but only one narrow C-energy Frequency Range (CeFR) of total C-domain (https://lnkd.in/gTvRubEN).
+The observable (to date) physical p-universe we see is but only one narrow C-energy Frequency Range (CeFR) of total C-domain [link](https://lnkd.in/gTvRubEN).

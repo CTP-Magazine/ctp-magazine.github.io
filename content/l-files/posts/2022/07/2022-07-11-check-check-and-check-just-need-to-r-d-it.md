@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Check, check, and check. Just need to R&D it."
-""
-""meet global competition that demands innovation and cost-reduction?" "
-"#innovation #efficacy #effectiveness #costeffective
+Check, check, and check. Just need to R&D it.
+
+"meet global competition that demands innovation and cost-reduction?"
+
+\#innovation #efficacy #effectiveness #costeffective

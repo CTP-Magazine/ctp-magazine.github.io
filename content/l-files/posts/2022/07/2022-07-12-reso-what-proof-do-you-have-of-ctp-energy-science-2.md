@@ -7,7 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Reso, what proof do you have of CTP Energy Science?" they oft demand."
-""
-"Citing third-party reporting as evidence. "
-"#energy #science #spirituality
+"Reso, what proof do you have of CTP Energy Science?" they oft demand.
+
+Citing third-party reporting as evidence.
+
+\#energy #science #spirituality

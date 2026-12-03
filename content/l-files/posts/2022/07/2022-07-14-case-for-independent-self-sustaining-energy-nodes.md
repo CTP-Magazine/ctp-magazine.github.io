@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Article image: Green Dogma Behind Fall Of Sri Lanka (Michaelshellenberger)"
 ---
 
-Case for independent self-sustaining energy nodes. "
-""
-"https://lnkd.in/eQwkZp4z
+Case for independent self-sustaining energy nodes.
+
+https://lnkd.in/eQwkZp4z

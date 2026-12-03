@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-If one knows the GCF of their destination target via C-domain..."
-""
-"Even distances of 93 billion light-years can be traversed instantaneously via C-manifolds. #spacetravel
+If one knows the GCF of their destination target via C-domain...
+
+Even distances of 93 billion light-years can be traversed instantaneously via C-manifolds. #spacetravel

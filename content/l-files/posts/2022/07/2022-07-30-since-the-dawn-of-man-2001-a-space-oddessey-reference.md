@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Since the Dawn of Man (2001: A Space Oddessey) reference - humankind has believed that to produce the energy we need to burn/consume something because of the Laws of Thermodynamics and other physical world assessments of our limited understandings of physics and energy. "
-""
-"CTP Energy Science is not based on cavemen and primates swaddling around a black obelisk afraid or hesitant to touch it. #energy #science #reference
+Since the Dawn of Man (2001: A Space Oddessey) reference - humankind has believed that to produce the energy we need to burn/consume something because of the Laws of Thermodynamics and other physical world assessments of our limited understandings of physics and energy.
+
+CTP Energy Science is not based on cavemen and primates swaddling around a black obelisk afraid or hesitant to touch it. #energy #science #reference

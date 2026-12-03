@@ -7,11 +7,10 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Drazen was saying this almost 20 years ago. "
-""
-"Advanced civilizations of C-domain do not use radio waves (a form of P-energy) to communicate with one another at interstellar and intergalactic distances."
-""
-"Principles of CTP Energy Science and communication via C-domain are used otherwise. #energy #science #communication "
-""
-""
-"https://lnkd.in/gcz2_kRT
+Drazen was saying this almost 20 years ago.
+
+Advanced civilizations of C-domain do not use radio waves (a form of P-energy) to communicate with one another at interstellar and intergalactic distances.
+
+Principles of CTP Energy Science and communication via C-domain are used otherwise. #energy #science #communication
+
+https://lnkd.in/gcz2_kRT

@@ -7,6 +7,8 @@ c-domain-topics: ["CTP", "Film"]
 lane: "general"
 ---
 
-"Reso, how much will your first CTP-related movie cost to produce?""
-"Estimates place around 5m. Significant projected earnings."
-"Not counting other media or licensing. (https://lnkd.in/efCd7u6b)
+"Reso, how much will your first CTP-related movie cost to produce?"
+
+Estimates place around 5m. Significant projected earnings.
+
+Not counting other media or licensing. [link](https://lnkd.in/efCd7u6b)

@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-From the Pony Express to the electrical telegraph; obsolescence is the price of progress. "
-""
-"CTP Energy Science innovation will carry forth its own new paradigms making others in the wake - obsolete. CTP Energy Science will create entirely new markets never before imagined in the realization of its own Nth Industrial Revolution™. "
-""
-"#science #innovation #markets #energy #electrical
+From the Pony Express to the electrical telegraph; obsolescence is the price of progress.
+
+CTP Energy Science innovation will carry forth its own new paradigms making others in the wake - obsolete. CTP Energy Science will create entirely new markets never before imagined in the realization of its own Nth Industrial Revolution™.
+
+\#science #innovation #markets #energy #electrical

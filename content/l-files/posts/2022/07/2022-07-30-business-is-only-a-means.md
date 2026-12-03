@@ -7,6 +7,8 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-Business is only a means."
-"My driving motivation factors question is..."
-""How can we take planetary humanity to the next level?"
+Business is only a means.
+
+My driving motivation factors question is...
+
+"How can we take planetary humanity to the next level?"

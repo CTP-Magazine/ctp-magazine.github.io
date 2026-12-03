@@ -1,5 +1,5 @@
 ---
-title: "New Alternatives and New Science Are Needed. the System Is Overburdened. in the Face of the Doubts a"
+title: "New Alternatives and New Science Are Needed. The System Is Overburdened. In the Face of the Doubts A"
 date: 2022-07-21T16:57:04-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6955928644754022401"
 hashtags: []

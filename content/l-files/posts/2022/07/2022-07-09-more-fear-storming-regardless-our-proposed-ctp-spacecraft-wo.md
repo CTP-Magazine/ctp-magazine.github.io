@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-More fear storming. Regardless, our proposed CTP spacecraft won't produce emissions, exhaust, or any type of soot or air pollution."
-""
-"When? That really depends on how fast creative forces rally behind us and our proposals. #creative
+More fear storming. Regardless, our proposed CTP spacecraft won't produce emissions, exhaust, or any type of soot or air pollution.
+
+When? That really depends on how fast creative forces rally behind us and our proposals. #creative

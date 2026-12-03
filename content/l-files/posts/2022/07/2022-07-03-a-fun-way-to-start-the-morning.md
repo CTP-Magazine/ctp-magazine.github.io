@@ -7,5 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-A fun way to start the morning: "
-"anti-ctp/criticism memes 🤣 😂 😆 🤣
+A fun way to start the morning:
+
+anti-ctp/criticism memes 🤣 😂 😆 🤣

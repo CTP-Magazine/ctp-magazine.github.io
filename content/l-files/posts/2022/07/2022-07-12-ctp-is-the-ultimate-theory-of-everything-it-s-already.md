@@ -7,9 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-CTP is the ultimate "Theory of Everything". It's already here."
-""
-""
-""The editorial of New Scientist of 10 December 2005 is headlined: "
-"“Ideas needed: The hunt for a theory of everything is going nowhere fast.”"
-"#energy #science
+CTP is the ultimate "Theory of Everything". It's already here.
+
+"The editorial of New Scientist of 10 December 2005 is headlined:
+
+“Ideas needed: The hunt for a theory of everything is going nowhere fast.”
+
+\#energy #science

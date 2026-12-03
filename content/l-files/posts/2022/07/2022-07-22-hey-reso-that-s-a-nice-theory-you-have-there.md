@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Hey Reso, that's a nice theory you have there. Prove it. "
-"Get back to me when the rest of the world believes you."
+"Hey Reso, that's a nice theory you have there. Prove it.
+
+Get back to me when the rest of the world believes you."

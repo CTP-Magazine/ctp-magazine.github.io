@@ -9,8 +9,8 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Posted recently to The History Channel"
-""
-"Visiting off-world CTP craft utilize the CTP Energy Cycle™ for modulation of the CTP gravitic forces for propulsion. "
-""
-"Such craft are not bound to limitations of physics as understood by our current physical sciences or physical laws, as such, employ non-physical laws of C-domain.
+Posted recently to The History Channel
+
+Visiting off-world CTP craft utilize the CTP Energy Cycle™ for modulation of the CTP gravitic forces for propulsion.
+
+Such craft are not bound to limitations of physics as understood by our current physical sciences or physical laws, as such, employ non-physical laws of C-domain.

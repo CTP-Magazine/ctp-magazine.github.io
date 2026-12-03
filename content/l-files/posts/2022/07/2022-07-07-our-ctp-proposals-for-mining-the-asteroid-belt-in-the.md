@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Our CTP proposals for mining the asteroid belt (https://lnkd.in/g_8huyEN) in the coming decade or so will pose no threat to aquatic wildlife or the environment. "
-""
-"The current valuation of the asteroid Psyche (https://lnkd.in/gYcmZeGE) is currently valued at more than the current GDP of the entire planet."
-""
-"Forward vision into the future implications of the Nth Industrial Revolution™.
+Our CTP proposals for mining the asteroid belt [link](https://lnkd.in/g_8huyEN) in the coming decade or so will pose no threat to aquatic wildlife or the environment.
+
+The current valuation of the asteroid Psyche [link](https://lnkd.in/gYcmZeGE) is currently valued at more than the current GDP of the entire planet.
+
+Forward vision into the future implications of the Nth Industrial Revolution™.

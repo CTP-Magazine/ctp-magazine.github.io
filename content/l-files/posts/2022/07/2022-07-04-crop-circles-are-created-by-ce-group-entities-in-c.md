@@ -7,7 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Crop circles are created by CE group entities in C-domain. "
-""
-""
-"This process will be explained on our upcoming site later this year.
+Crop circles are created by CE group entities in C-domain.
+
+This process will be explained on our upcoming site later this year.

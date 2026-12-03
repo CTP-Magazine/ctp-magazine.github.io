@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Hey Reso, what do you think of this latest discovery? Neat, huh?""
-""
-""It is neat. However, particle physics is not a great focus of CTP Energy Science.""
-""
-""What!? Then what the!!!?"
+"Hey Reso, what do you think of this latest discovery? Neat, huh?"
+
+"It is neat. However, particle physics is not a great focus of CTP Energy Science."
+
+"What!? Then what the!!!?"

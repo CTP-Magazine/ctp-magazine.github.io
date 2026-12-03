@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-Drazen already solved this mystery this over two decades ago. Memories are stored in the non-physical C-energy Units of the non-physical C-body."
-""
-""The new research could someday help scientists solve one of neuroscience’s greatest mysteries: where does the brain ‘store’ memories."
+Drazen already solved this mystery this over two decades ago. Memories are stored in the non-physical C-energy Units of the non-physical C-body.
+
+"The new research could someday help scientists solve one of neuroscience’s greatest mysteries: where does the brain ‘store’ memories."

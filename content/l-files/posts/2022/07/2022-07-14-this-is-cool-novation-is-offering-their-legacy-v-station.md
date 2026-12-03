@@ -7,9 +7,10 @@ c-domain-topics: ["Music"]
 lane: "music"
 ---
 
-This is cool. Novation is offering their legacy V-station/Bass Station plug-ins for desktop music production for free now. "
-""
-"https://lnkd.in/edP6pMV2"
-""
-"Direct link "
-"(https://lnkd.in/eSDFKhF5)
+This is cool. Novation is offering their legacy V-station/Bass Station plug-ins for desktop music production for free now.
+
+https://lnkd.in/edP6pMV2
+
+Direct link
+
+[link](https://lnkd.in/eSDFKhF5)

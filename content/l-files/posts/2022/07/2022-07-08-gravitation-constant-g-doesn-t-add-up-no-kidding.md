@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Gravitation constant, G doesn't add up? No kidding?"
-""
-"Drazen solved the mysteries of gravity over 20 years ago.
+Gravitation constant, G doesn't add up? No kidding?
+
+Drazen solved the mysteries of gravity over 20 years ago.

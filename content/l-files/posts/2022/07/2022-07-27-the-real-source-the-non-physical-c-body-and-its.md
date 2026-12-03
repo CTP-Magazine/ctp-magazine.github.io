@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-The real source - the non-physical C-body and its respective C-energy Units generate thought."
-""
-""But the real source could lie in a much more complex genetic puzzle."
+The real source - the non-physical C-body and its respective C-energy Units generate thought.
+
+"But the real source could lie in a much more complex genetic puzzle."

@@ -7,5 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Yes, 10 parsecs or 33 light-years is nothing. "
-"No physical distances exist via the C-manifolds of C-domain.
+Yes, 10 parsecs or 33 light-years is nothing.
+
+No physical distances exist via the C-manifolds of C-domain.

@@ -1,5 +1,5 @@
 ---
-title: "Human Beings Are ET Life. the Non-Physical C-energy Units (y)Our Own Spiritual Or C-body Is Made Of "
+title: "Human Beings Are ET Life. The Non-Physical C-energy Units (y)Our Own Spiritual Or C-body Is Made Of "
 date: 2022-07-16T09:24:50-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6954002897432936448"
 hashtags: []

@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Business"]
 lane: "general"
 ---
 
-"Hey Reso, how will stakeholders in CTP make money?""
-""
-"If anyone wants to get out here and bring their industry with it -  we will need new science to do it. #science #money #investment #revenues #innovation "
-""
-"Time to market requires R&D: there is no way around it.
+"Hey Reso, how will stakeholders in CTP make money?"
+
+If anyone wants to get out here and bring their industry with it -  we will need new science to do it. #science #money #investment #revenues #innovation
+
+Time to market requires R&D: there is no way around it.

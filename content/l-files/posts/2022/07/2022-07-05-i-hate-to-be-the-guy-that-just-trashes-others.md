@@ -1,5 +1,5 @@
 ---
-title: "I Hate to Be the Guy That Just Trashes Others' Work for No Reason. While I'm Sure the View and the i"
+title: "I Hate to Be the Guy That Just Trashes Others' Work for No Reason. While I'm Sure the View and the I"
 date: 2022-07-05T16:36:09-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6950125178324480000"
 hashtags: []

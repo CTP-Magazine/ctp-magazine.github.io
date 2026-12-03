@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-The physical universe we observe, at its source, from non-physical C-domain, is an outer coded reality displayed by T-energy Units coding our p-reality into existence via the governing interactions, forces, and processes of the CTP Energy Cycle™. "
-""
-"The interplay and expression of C-energy Units and T-energy Units are what create and define celestial bodies and other universal structures we observe in P-domain.
+The physical universe we observe, at its source, from non-physical C-domain, is an outer coded reality displayed by T-energy Units coding our p-reality into existence via the governing interactions, forces, and processes of the CTP Energy Cycle™.
+
+The interplay and expression of C-energy Units and T-energy Units are what create and define celestial bodies and other universal structures we observe in P-domain.

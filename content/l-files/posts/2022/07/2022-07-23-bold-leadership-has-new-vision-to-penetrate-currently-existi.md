@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Bold leadership has new vision to penetrate currently existing markets, as well as create new markets, inspire new demand, and envision the application of new and unrealized emergent industries. Foresight into the future. True pioneering. "
-""
-"#leadership #markets #vision #innovation #precidence
+Bold leadership has new vision to penetrate currently existing markets, as well as create new markets, inspire new demand, and envision the application of new and unrealized emergent industries. Foresight into the future. True pioneering.
+
+\#leadership #markets #vision #innovation #precidence

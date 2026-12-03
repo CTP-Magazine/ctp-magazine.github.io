@@ -7,6 +7,6 @@ c-domain-topics: ["Space", "UFOs"]
 lane: "disclosure"
 ---
 
-Many quotes don't make mainstream media..."
-""
-""At no time, when the astronauts were in space were they alone: there was a constant surveillance by UFOs." ~ Astronaut Scott Carpenter - Carpenter photographed a UFO while in orbit on May 24, 1962. NASA still has not released the photograph.
+Many quotes don't make mainstream media...
+
+"At no time, when the astronauts were in space were they alone: there was a constant surveillance by UFOs." ~ Astronaut Scott Carpenter - Carpenter photographed a UFO while in orbit on May 24, 1962. NASA still has not released the photograph.

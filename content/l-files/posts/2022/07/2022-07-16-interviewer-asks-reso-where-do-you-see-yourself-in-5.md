@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Interviewer asks... "Reso, where do you see yourself in 5 years?""
-""
-"CTP Energy Science will have made at least ONE historic milestone. Possibly more.
+Interviewer asks... "Reso, where do you see yourself in 5 years?"
+
+CTP Energy Science will have made at least ONE historic milestone. Possibly more.

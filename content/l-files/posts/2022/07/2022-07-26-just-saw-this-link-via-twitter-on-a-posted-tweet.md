@@ -9,8 +9,8 @@ lane: "general"
 placeholder: "Product image: Amazon listing"
 ---
 
-Just saw this link via Twitter on a posted Tweet."
-""
-"https://amzn.to/3vjSHJ7"
-""
-""Paranormal through Quantum Physics" that's great conceptually speaking, however, to fully understand paranormal phenomena, one will have to learn new science. A science that exists outside of the domain of quantum physics.
+Just saw this link via Twitter on a posted Tweet.
+
+https://amzn.to/3vjSHJ7
+
+"Paranormal through Quantum Physics" that's great conceptually speaking, however, to fully understand paranormal phenomena, one will have to learn new science. A science that exists outside of the domain of quantum physics.

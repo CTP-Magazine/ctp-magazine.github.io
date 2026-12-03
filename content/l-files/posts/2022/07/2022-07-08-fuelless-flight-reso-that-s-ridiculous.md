@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Fuelless flight, Reso? That's ridiculous!""
-""
-"Maybe I should pitch to the President of Sri Lanka to back our CTP-related R&D? Their country obviously would benefit.
+"Fuelless flight, Reso? That's ridiculous!"
+
+Maybe I should pitch to the President of Sri Lanka to back our CTP-related R&D? Their country obviously would benefit.

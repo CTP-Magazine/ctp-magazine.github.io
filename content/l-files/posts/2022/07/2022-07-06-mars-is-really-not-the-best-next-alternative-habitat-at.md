@@ -7,9 +7,10 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Mars is really not the best next alternative habitat at -62% 1G. "
-""
-"Long-term exposure on Mars will be as bad for human physiology as extended long-term space exposure is today on the ISS. "
-""
-"New possibilities to contemplate and explore via C-domain. "
-"Other exoplanetary worlds we can one day reach.
+Mars is really not the best next alternative habitat at -62% 1G.
+
+Long-term exposure on Mars will be as bad for human physiology as extended long-term space exposure is today on the ISS.
+
+New possibilities to contemplate and explore via C-domain.
+
+Other exoplanetary worlds we can one day reach.

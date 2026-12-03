@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Imagine if everyone tore themselves away from this dog and pony show and invested their energy into more productive goals? "
-""
-"We would already be traveling the cosmos.
+Imagine if everyone tore themselves away from this dog and pony show and invested their energy into more productive goals?
+
+We would already be traveling the cosmos.

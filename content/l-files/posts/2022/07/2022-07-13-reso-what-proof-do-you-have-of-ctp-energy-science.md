@@ -7,12 +7,16 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-"Reso, what proof do you have of CTP Energy Science?" they oft demand."
-""
-"Reso: "Do you see those non-physical C-energy Units and T-energy Units behind the physical structure of those celestial bodies there?" "
-"Them: "No.""
-"Reso: "Do you see all that empty space out there?""
-"Them: "Yes.""
-"Reso: "There, it's been peer-reviewed. Consult Rule 10, CTP Energy Science." "
-""
-"#energy #science
+"Reso, what proof do you have of CTP Energy Science?" they oft demand.
+
+Reso: "Do you see those non-physical C-energy Units and T-energy Units behind the physical structure of those celestial bodies there?"
+
+Them: "No."
+
+Reso: "Do you see all that empty space out there?"
+
+Them: "Yes."
+
+Reso: "There, it's been peer-reviewed. Consult Rule 10, CTP Energy Science."
+
+\#energy #science

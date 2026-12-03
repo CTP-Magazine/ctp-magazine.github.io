@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Compare the positions expressed in this article from sscspace or CTP's? "
-""
-"This is what they say “If we could reach a tenth of the speed of light, a spacecraft could get there in forty years”"
-""
-"We say "C-energy Frequency Modulation via C-domain" for instantaneous travel regardless of the physical distance, or spanning light-years to gigaparsecs involved." Which ride would you want to book? #energy #travel
+Compare the positions expressed in this article from sscspace or CTP's?
+
+This is what they say “If we could reach a tenth of the speed of light, a spacecraft could get there in forty years”
+
+We say "C-energy Frequency Modulation via C-domain" for instantaneous travel regardless of the physical distance, or spanning light-years to gigaparsecs involved." Which ride would you want to book? #energy #travel

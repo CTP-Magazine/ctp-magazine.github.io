@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Drazen was nothing like Tesla in temperament or personality. "
-""
-"https://lnkd.in/gNekGd69
+Drazen was nothing like Tesla in temperament or personality.
+
+https://lnkd.in/gNekGd69

@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Gravitic modulation requires no fuel. "
-"Will have further range. Much faster.
+Gravitic modulation requires no fuel.
+
+Will have further range. Much faster.

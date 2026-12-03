@@ -7,12 +7,12 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"pollution crises" - We will take CTP Energy Science to the forefront of the cusp of reality and sciences known to our world to date. "
-""
-"We will eventually implement numerous applications of the CTP Energy Cycle™ to literally code pollution and physical pollutants out of physical p-reality, altogether.  "
-""
-"Welcome to the dawn of the CTP Energy Age. "
-""
-"The CTP Energy Science is the science of the New Heaven and the New Earth. "
-""
-"#energy #science
+"pollution crises" - We will take CTP Energy Science to the forefront of the cusp of reality and sciences known to our world to date.
+
+We will eventually implement numerous applications of the CTP Energy Cycle™ to literally code pollution and physical pollutants out of physical p-reality, altogether.
+
+Welcome to the dawn of the CTP Energy Age.
+
+The CTP Energy Science is the science of the New Heaven and the New Earth.
+
+\#energy #science

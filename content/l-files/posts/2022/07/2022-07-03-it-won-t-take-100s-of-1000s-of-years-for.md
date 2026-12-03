@@ -7,10 +7,12 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-It won't take 100s of 1000s of years for humanity to become an intergalactic capable civilization, either. The questions are..."
-""
-""How bad do you want it?""
-""How far are we willing to go?""
-""Are we ready to commit to the path CTP has brought before us?""
-""
-"I already have. Can we do it? Let's do it!
+It won't take 100s of 1000s of years for humanity to become an intergalactic capable civilization, either. The questions are...
+
+"How bad do you want it?"
+
+"How far are we willing to go?"
+
+"Are we ready to commit to the path CTP has brought before us?"
+
+I already have. Can we do it? Let's do it!

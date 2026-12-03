@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Technology"]
 lane: "general"
 ---
 
-CTP Energy Science is not based on quantum physics. "
-""
-"The proposals of CTP Energy Science and C-domain Communication™ will not only connect domains of physical and non-physical existences together, but, will also connect our world with other worlds across our universe, and to other worlds within the millions of other C-energy Realities of C-domain."
-""
-"(https://lnkd.in/gWReGRdK) #science #energy  #communication
+CTP Energy Science is not based on quantum physics.
+
+The proposals of CTP Energy Science and C-domain Communication™ will not only connect domains of physical and non-physical existences together, but, will also connect our world with other worlds across our universe, and to other worlds within the millions of other C-energy Realities of C-domain.
+
+[link](https://lnkd.in/gWReGRdK) #science #energy  #communication

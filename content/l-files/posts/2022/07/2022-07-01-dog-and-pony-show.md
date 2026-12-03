@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Dog and pony show "
-""
-"https://lnkd.in/gYiy7cME
+Dog and pony show
+
+https://lnkd.in/gYiy7cME

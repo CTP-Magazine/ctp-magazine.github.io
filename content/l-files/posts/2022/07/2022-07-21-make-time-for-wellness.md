@@ -7,6 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Make time for Wellness! "
-":D "
-"=)
+Make time for Wellness!
+
+:D
+
+=)

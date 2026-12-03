@@ -7,9 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Happy birthday, friend Nikola Tesla"
-""
-""
-""The day science begins to study non-physical phenomena, "
-"it will make more progress in one decade,"
-"than in all the previous centuries of its existence." - Nikola Tesla.
+Happy birthday, friend Nikola Tesla
+
+"The day science begins to study non-physical phenomena,
+
+it will make more progress in one decade,
+
+than in all the previous centuries of its existence." - Nikola Tesla.

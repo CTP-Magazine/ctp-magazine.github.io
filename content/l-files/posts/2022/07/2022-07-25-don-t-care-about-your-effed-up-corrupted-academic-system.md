@@ -7,7 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Don't care about your effed-up corrupted academic system and bias. "
-"Drazen had very good reasons to ignore them. As do I. "
-"CTP Energy Science will be built (independently) on its own."
-"Not waiting around on others to adapt to our innovation schedule.
+Don't care about your effed-up corrupted academic system and bias.
+
+Drazen had very good reasons to ignore them. As do I.
+
+CTP Energy Science will be built (independently) on its own.
+
+Not waiting around on others to adapt to our innovation schedule.

@@ -7,13 +7,12 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Reso, what proof do you have of CTP Energy Science?" they oft demand."
-""
-"Ever heard of those BIG  rectangular craft (https://bit.ly/3uCX4yF) reported on popular TV shows such as "Unsolved Mysteries" and others? Or the ones reported over China's airport, and several other CE1 sightings? (https://bit.ly/3bS8QhS)"
-""
-"Much akin to intergalactic Carnival Cruise lines that use CTP Energy Science as well as the CTP propulsion (https://lnkd.in/ghgQjKaN) used by smaller CTP vessels."
-""
-""
-"Ever achieving CTP Energy-powered spaceliners in our lifetime will be, as far as I am concerned, one of our most glorious and crowning achievements of any of the CTP Energy-related proposals on deck. #energy #science #like #china #spacetravel"
-""
-"Pre-ordered tickets, however, may take 10-15 years to be valid. BIG project(s).
+"Reso, what proof do you have of CTP Energy Science?" they oft demand.
+
+Ever heard of those BIG  rectangular craft [link](https://bit.ly/3uCX4yF) reported on popular TV shows such as "Unsolved Mysteries" and others? Or the ones reported over China's airport, and several other CE1 sightings? [link](https://bit.ly/3bS8QhS)
+
+Much akin to intergalactic Carnival Cruise lines that use CTP Energy Science as well as the CTP propulsion [link](https://lnkd.in/ghgQjKaN) used by smaller CTP vessels.
+
+Ever achieving CTP Energy-powered spaceliners in our lifetime will be, as far as I am concerned, one of our most glorious and crowning achievements of any of the CTP Energy-related proposals on deck. #energy #science #like #china #spacetravel
+
+Pre-ordered tickets, however, may take 10-15 years to be valid. BIG project(s).

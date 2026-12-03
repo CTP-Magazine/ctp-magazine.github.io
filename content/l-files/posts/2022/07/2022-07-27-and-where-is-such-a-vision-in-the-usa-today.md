@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-And where is such a vision in the USA today?"
-"Where is purpose? Where is the intent?
+And where is such a vision in the USA today?
+
+Where is purpose? Where is the intent?

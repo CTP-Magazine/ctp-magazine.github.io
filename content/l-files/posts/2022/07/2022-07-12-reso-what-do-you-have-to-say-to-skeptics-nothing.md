@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Reso, what do you have to say to skeptics?" Nothing. "
-"I speak to visionaries and to the future.
+"Reso, what do you have to say to skeptics?" Nothing.
+
+I speak to visionaries and to the future.

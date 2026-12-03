@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-The fundamental non-physical particles of reality were already discovered over two decades ago "
-""
-"https://lnkd.in/gQJVKKxY
+The fundamental non-physical particles of reality were already discovered over two decades ago
+
+https://lnkd.in/gQJVKKxY

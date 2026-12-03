@@ -7,10 +7,12 @@ c-domain-topics: ["CTP", "Technology"]
 lane: "general"
 ---
 
-It never gets old, each day, each month in, present to the magnitude of what Drazen really discovered. It's almost like a mantra at times, in its purest refrain..."
-""
-""Not quantum physics."
-"Not metaphysics."
-"Non-physics.""
-""
-"This is the CTP Energy Science motto. #energy #science
+It never gets old, each day, each month in, present to the magnitude of what Drazen really discovered. It's almost like a mantra at times, in its purest refrain...
+
+"Not quantum physics.
+
+Not metaphysics.
+
+Non-physics."
+
+This is the CTP Energy Science motto. #energy #science

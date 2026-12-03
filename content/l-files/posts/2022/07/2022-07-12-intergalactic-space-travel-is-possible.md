@@ -7,5 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Intergalactic space travel is possible."
-"We can do it.
+Intergalactic space travel is possible.
+
+We can do it.

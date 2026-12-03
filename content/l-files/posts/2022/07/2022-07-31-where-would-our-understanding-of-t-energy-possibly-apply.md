@@ -7,5 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Where would our understanding of T-energy possibly apply? "
-"What can advances in new science make possible?
+Where would our understanding of T-energy possibly apply?
+
+What can advances in new science make possible?

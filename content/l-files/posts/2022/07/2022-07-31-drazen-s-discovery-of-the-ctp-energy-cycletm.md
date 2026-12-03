@@ -7,5 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Drazen's discovery of the CTP Energy Cycle™ "
-"is the long sought-after elusive Unified Field Theory.
+Drazen's discovery of the CTP Energy Cycle™
+
+is the long sought-after elusive Unified Field Theory.

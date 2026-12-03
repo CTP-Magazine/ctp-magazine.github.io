@@ -7,4 +7,4 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Mysteries of Dark Matter were solved over 20 years ago. That's how far ahead Drazen was of the rest of the world (https://bit.ly/3zfZZyA)
+Mysteries of Dark Matter were solved over 20 years ago. That's how far ahead Drazen was of the rest of the world [link](https://bit.ly/3zfZZyA)

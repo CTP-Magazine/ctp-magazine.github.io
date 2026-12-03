@@ -7,6 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Imagine if CTP were backed."
-"CTP will win this derby race hands-down."
-"Our systems won't require fuel.
+Imagine if CTP were backed.
+
+CTP will win this derby race hands-down.
+
+Our systems won't require fuel.

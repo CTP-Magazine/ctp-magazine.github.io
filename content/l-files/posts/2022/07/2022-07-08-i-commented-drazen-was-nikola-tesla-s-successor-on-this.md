@@ -1,5 +1,5 @@
 ---
-title: "I Commented Drazen Was Nikola Tesla's Successor. on This Post. It Will Be Interesting to Watch for a"
+title: "I Commented Drazen Was Nikola Tesla's Successor. On This Post. It Will Be Interesting to Watch for A"
 date: 2022-07-08T18:49:36-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6951245923670798336"
 hashtags: ["tesla"]

@@ -7,4 +7,4 @@ c-domain-topics: ["CTP", "UFOs"]
 lane: "disclosure"
 ---
 
-UFOs/UAPs utilize the CTP Energy Cycle™ in order to modulate the CTP gravitic forces for propulsion. (https://www.uap.guide/)
+UFOs/UAPs utilize the CTP Energy Cycle™ in order to modulate the CTP gravitic forces for propulsion. [uap.guide](https://www.uap.guide/)

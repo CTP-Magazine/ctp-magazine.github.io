@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Ahhhh, can't do it. Deleted that last low-level moral outrage emotional click-bait post to trigger others."
-""
-"In good conscience - it's just not who I am. Will just keep doing my thing over here, on my own, away from the people issues and drama."
-""
-"Science and innovation are first to bring us forward.
+Ahhhh, can't do it. Deleted that last low-level moral outrage emotional click-bait post to trigger others.
+
+In good conscience - it's just not who I am. Will just keep doing my thing over here, on my own, away from the people issues and drama.
+
+Science and innovation are first to bring us forward.

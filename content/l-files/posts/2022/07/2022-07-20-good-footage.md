@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Good footage "
-""
-"https://lnkd.in/efHWQK-2
+Good footage
+
+https://lnkd.in/efHWQK-2

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Some of the best things about CTP Gravitic Craft, vs conventional spacecraft..."
-""
-"when you are inside of the C-domain Compression Manifold which envelops the craft, the craft occupants have their own internal natural gravity (also immune to outside inertial forces). Also - no bone loss or muscular atrophy.
+Some of the best things about CTP Gravitic Craft, vs conventional spacecraft...
+
+when you are inside of the C-domain Compression Manifold which envelops the craft, the craft occupants have their own internal natural gravity (also immune to outside inertial forces). Also - no bone loss or muscular atrophy.

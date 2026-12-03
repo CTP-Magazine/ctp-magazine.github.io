@@ -7,9 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Which option would you prefer?"
-""
-"*Highly combustible hydrogen on your passenger vehicle and potentially be at risk of another Hindenburg incident? "
-"*Or ride the CTP Energy Express once we're able to replicate gravitic modulation?"
-""
-"Yea, I totally get it, LinkedIn... Hindenburg option it is!🤣😆
+Which option would you prefer?
+
+*Highly combustible hydrogen on your passenger vehicle and potentially be at risk of another Hindenburg incident?
+
+*Or ride the CTP Energy Express once we're able to replicate gravitic modulation?
+
+Yea, I totally get it, LinkedIn... Hindenburg option it is!🤣😆

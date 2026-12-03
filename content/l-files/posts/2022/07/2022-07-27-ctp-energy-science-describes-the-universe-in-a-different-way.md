@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "UFOs"]
 lane: "general"
 ---
 
-CTP Energy Science describes the universe in a different way, based on the principles of CTP Energy, and has discovered the non-physical laws of C-domain. "
-""
-""I always wondered, if we ever met an intelligent alien race, would they have discovered the same physics laws as we have, or might they describe the universe in a different way?" #energy #science #innovation #innovationmindset
+CTP Energy Science describes the universe in a different way, based on the principles of CTP Energy, and has discovered the non-physical laws of C-domain.
+
+"I always wondered, if we ever met an intelligent alien race, would they have discovered the same physics laws as we have, or might they describe the universe in a different way?" #energy #science #innovation #innovationmindset

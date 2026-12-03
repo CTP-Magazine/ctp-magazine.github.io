@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Mindfulness > mindlessness"
-"#mindfulness
+Mindfulness > mindlessness
+
+\#mindfulness

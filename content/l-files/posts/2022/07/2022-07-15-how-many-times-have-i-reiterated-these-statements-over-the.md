@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "UFOs"]
 lane: "disclosure"
 ---
 
-How many times have I reiterated these statements over the past few months? "
-""
-"UFOs/UAPs utilize the non-physical laws of C-domain and modulation of the CTP gravitic forces for propulsion.
+How many times have I reiterated these statements over the past few months?
+
+UFOs/UAPs utilize the non-physical laws of C-domain and modulation of the CTP gravitic forces for propulsion.

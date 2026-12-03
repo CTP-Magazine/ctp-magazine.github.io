@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-"Reso, what proof do you have of CTP Energy Science?" they oft demand."
-""
-"The term Groupthink was first coined in 1952 by William H. Whyte Jr. The term is directly related to a number of CTP Energy Science posits regarding consciousness and (group) conscious dynamics. https://lnkd.in/eF6wJSBf #socialpsychology
+"Reso, what proof do you have of CTP Energy Science?" they oft demand.
+
+The term Groupthink was first coined in 1952 by William H. Whyte Jr. The term is directly related to a number of CTP Energy Science posits regarding consciousness and (group) conscious dynamics. https://lnkd.in/eF6wJSBf #socialpsychology

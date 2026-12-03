@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Not applicable to gravitic modulation"
-""
-"https://lnkd.in/emw8u3cf
+Not applicable to gravitic modulation
+
+https://lnkd.in/emw8u3cf

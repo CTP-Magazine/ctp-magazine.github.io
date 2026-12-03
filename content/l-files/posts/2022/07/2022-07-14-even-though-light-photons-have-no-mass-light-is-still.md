@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Even though light photons have no mass, light is still a form of physical or P-energy relative to CTP Energy Science terms and distinctions. "
-""
-"Thus P-energy is affected by T-energy codes of gravity traveling through space even at the speed of light. #energy #science
+Even though light photons have no mass, light is still a form of physical or P-energy relative to CTP Energy Science terms and distinctions.
+
+Thus P-energy is affected by T-energy codes of gravity traveling through space even at the speed of light. #energy #science

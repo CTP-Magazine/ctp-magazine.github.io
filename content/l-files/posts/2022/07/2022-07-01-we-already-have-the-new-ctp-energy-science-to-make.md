@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-We already have the new CTP Energy Science to make this possible."
-""
-"#science #energy
+We already have the new CTP Energy Science to make this possible.
+
+\#science #energy

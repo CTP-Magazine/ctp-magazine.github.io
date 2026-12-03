@@ -9,8 +9,8 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Rather popular enough YouTube Channel. "
-""
-"Yes, the past exists in C-domain as well as memories, thoughts, and "recordings" of such (un)filtered events do still exist within the C-energy Units of C-domain. "
-""
-"We will eventually cover more of these topics in the future as production requirements and demands are met. #energy #future #events
+Rather popular enough YouTube Channel.
+
+Yes, the past exists in C-domain as well as memories, thoughts, and "recordings" of such (un)filtered events do still exist within the C-energy Units of C-domain.
+
+We will eventually cover more of these topics in the future as production requirements and demands are met. #energy #future #events

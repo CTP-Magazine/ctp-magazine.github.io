@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Technology"]
 lane: "general"
 ---
 
-Eventually, many critics of our CTP Energy Science proposals will inevitably cite Carl Sagan's "Extraordinary claims require extraordinary evidence.", as an attempted position of power, platform, or posture. "
-""
-"Mainly in order to solicit a reaction and defend and validate their own scorn and disbelief.  This is understandable. To that, I respond for the record... "
-""
-""Extraordinary doubts and cynicisms require no effort and elicit no vision." - Resofactor
+Eventually, many critics of our CTP Energy Science proposals will inevitably cite Carl Sagan's "Extraordinary claims require extraordinary evidence.", as an attempted position of power, platform, or posture.
+
+Mainly in order to solicit a reaction and defend and validate their own scorn and disbelief.  This is understandable. To that, I respond for the record...
+
+"Extraordinary doubts and cynicisms require no effort and elicit no vision." - Resofactor

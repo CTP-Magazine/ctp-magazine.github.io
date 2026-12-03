@@ -7,9 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Regardless of timing or sequence of events and conditions via C-domain (we will cover this more later - as an entire CTP Energy Science course), I have reservations about ever taking any aspect of CTP et al public or any of our planned subsidiaries to IPO stages, if ever. Just an FYI to any talents or onboarding we plan to ever take in at top management levels. I have my reasons."
-""
-""
-"Here is a list of the Top 20 largest private U.S. companies in 2021, by revenue (in billion U.S. dollars) 👉  (https://lnkd.in/esrmvyus)"
-""
-" #science #energy #management #events #funding #private #equity #ownership
+Regardless of timing or sequence of events and conditions via C-domain (we will cover this more later - as an entire CTP Energy Science course), I have reservations about ever taking any aspect of CTP et al public or any of our planned subsidiaries to IPO stages, if ever. Just an FYI to any talents or onboarding we plan to ever take in at top management levels. I have my reasons.
+
+Here is a list of the Top 20 largest private U.S. companies in 2021, by revenue (in billion U.S. dollars) 👉  [link](https://lnkd.in/esrmvyus)
+
+ #science #energy #management #events #funding #private #equity #ownership

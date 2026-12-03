@@ -7,11 +7,12 @@ c-domain-topics: ["CTP", "Business"]
 lane: "general"
 ---
 
-Sunday 7/24/2022 was a rather momentous day in the entire 40 years of history of the emergence of CTP Energy Science, as well as my own networking efforts on Linkedin for the past 8 months to date - carrying forward the torch to bring humankind into the new CTP Energy Age..."
-""
-"On this date, I was asked for the first time since Dec 2021, and picking up the mantel and charge from Drazen to carry CTP Energy Science forward, essentially, "What do you need, Reso?" has occurred. Or verbatim..."
-""
-""Oh one more thing..."
-"What do you need to get operational?""
-""
-"At least one record-breaking milestone to connect CTP Energy Science to the Earth has now occurred. #linkedin #networking #energy #science
+Sunday 7/24/2022 was a rather momentous day in the entire 40 years of history of the emergence of CTP Energy Science, as well as my own networking efforts on Linkedin for the past 8 months to date - carrying forward the torch to bring humankind into the new CTP Energy Age...
+
+On this date, I was asked for the first time since Dec 2021, and picking up the mantel and charge from Drazen to carry CTP Energy Science forward, essentially, "What do you need, Reso?" has occurred. Or verbatim...
+
+"Oh one more thing...
+
+What do you need to get operational?"
+
+At least one record-breaking milestone to connect CTP Energy Science to the Earth has now occurred. #linkedin #networking #energy #science

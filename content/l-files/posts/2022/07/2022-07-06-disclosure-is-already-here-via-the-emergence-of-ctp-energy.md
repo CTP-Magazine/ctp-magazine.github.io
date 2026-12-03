@@ -7,11 +7,10 @@ c-domain-topics: ["CTP", "UFOs"]
 lane: "disclosure"
 ---
 
-Disclosure is already here, via the emergence of CTP Energy Science, however, not in the manner, most were expecting. https://lnkd.in/g37JKdjT #energy #science "
-""
-""
-"Embarrassing for whom? The scientific establishment? The status quo?"
-""
-"They will just gaslight and slander nonconforming and individualistic views. This article is an obvious hit piece against Kaku. Why would Drazen submit papers on CTP Energy to and against such? Only to be contested or ridiculed? Or mocked?"
-""
-"Cheers for individual think and daring, Kaku.
+Disclosure is already here, via the emergence of CTP Energy Science, however, not in the manner, most were expecting. https://lnkd.in/g37JKdjT #energy #science
+
+Embarrassing for whom? The scientific establishment? The status quo?
+
+They will just gaslight and slander nonconforming and individualistic views. This article is an obvious hit piece against Kaku. Why would Drazen submit papers on CTP Energy to and against such? Only to be contested or ridiculed? Or mocked?
+
+Cheers for individual think and daring, Kaku.

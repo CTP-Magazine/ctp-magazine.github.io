@@ -7,10 +7,12 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-𝐌𝐢𝐭𝐜𝐡 𝐇𝐨𝐫𝐨𝐰𝐢𝐭𝐳"
-""
-"@MitchHorowitz"
-"·"
-"14h"
-""
-"It is vastly better to be nobly alone than to settle for low company. Never neglect this power in yourself.
+𝐌𝐢𝐭𝐜𝐡 𝐇𝐨𝐫𝐨𝐰𝐢𝐭𝐳
+
+@MitchHorowitz
+
+·
+
+14h
+
+It is vastly better to be nobly alone than to settle for low company. Never neglect this power in yourself.

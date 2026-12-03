@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "UFOs", "Technology", "Business", "Film"]
 lane: "disclosure"
 ---
 
-Considering the markets of the X-files, What the Bleep, Quantum Spirituality, every UFO/paranormal blockbuster movie ever made, science fiction market, major History Channel and Discovery Channel shows (Ancient Aliens, Skin Walker Ranch, UFO Hunters, etc), UAP events in the mainstream media, lists of prior NYT best-sellers in these topics, the market and demand for CTP Energy Science is there. "
-""
-"There will come a day my friends and scoffers - CTP Energy Science will be a GLOBAL phenomenon. #energy #science #markets #media
+Considering the markets of the X-files, What the Bleep, Quantum Spirituality, every UFO/paranormal blockbuster movie ever made, science fiction market, major History Channel and Discovery Channel shows (Ancient Aliens, Skin Walker Ranch, UFO Hunters, etc), UAP events in the mainstream media, lists of prior NYT best-sellers in these topics, the market and demand for CTP Energy Science is there.
+
+There will come a day my friends and scoffers - CTP Energy Science will be a GLOBAL phenomenon. #energy #science #markets #media

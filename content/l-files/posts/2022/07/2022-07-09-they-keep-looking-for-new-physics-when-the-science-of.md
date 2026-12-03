@@ -7,4 +7,4 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-They keep looking for "new physics" - when the science of non-physics Nikola Tesla predicted is already here. The CTP Energy Cycle™ (https://lnkd.in/ggvj4nGz) and the non-physical C-energy & T-energy/forces most of our research is focused on are obviously beyond the Standard Model. #energy #science #research #tesla
+They keep looking for "new physics" - when the science of non-physics Nikola Tesla predicted is already here. The CTP Energy Cycle™ [link](https://lnkd.in/ggvj4nGz) and the non-physical C-energy & T-energy/forces most of our research is focused on are obviously beyond the Standard Model. #energy #science #research #tesla

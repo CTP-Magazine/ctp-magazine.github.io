@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Already solved nearly 20 years ago: CTP Energy"
-""
-""This work is helping solve the mysteries of the formation and nature of the universe"
+Already solved nearly 20 years ago: CTP Energy
+
+"This work is helping solve the mysteries of the formation and nature of the universe"

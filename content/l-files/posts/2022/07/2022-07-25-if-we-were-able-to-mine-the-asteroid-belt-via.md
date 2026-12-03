@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-If we were able to mine the asteroid belt via our proposals, that would mean our space mining operations wouldn't strip mine the Earth."
-""
-"Maybe I'm completely crazy or onto something? You tell me?
+If we were able to mine the asteroid belt via our proposals, that would mean our space mining operations wouldn't strip mine the Earth.
+
+Maybe I'm completely crazy or onto something? You tell me?

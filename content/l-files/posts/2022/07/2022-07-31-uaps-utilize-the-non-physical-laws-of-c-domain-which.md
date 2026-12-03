@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-UAPs utilize the non-physical laws of C-domain, which employ the two missing Fundamental Forces of Nature. There are indeed 6 total forces of nature."
-""
-"5 Observables are covered further here (https://lnkd.in/ef5CqXBp). The CTP Energy Science used by UAPs is not based on human physics.
+UAPs utilize the non-physical laws of C-domain, which employ the two missing Fundamental Forces of Nature. There are indeed 6 total forces of nature.
+
+5 Observables are covered further here [link](https://lnkd.in/ef5CqXBp). The CTP Energy Science used by UAPs is not based on human physics.

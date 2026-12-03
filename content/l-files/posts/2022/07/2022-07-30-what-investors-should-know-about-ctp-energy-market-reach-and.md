@@ -7,14 +7,12 @@ c-domain-topics: ["CTP", "Technology", "Business"]
 lane: "general"
 ---
 
-What investors should know about CTP Energy market reach and demographics..."
-""
-"$1.2 TRILLION RELIGIOUS ECONOMY IN U.S."
-""
-""
-"CTP Energy Science is NOT a religion or a cult. CTP Energy Science is the precise synthesis between religion and sciences and the assumed connection between quantum physics and spirituality (which is more popular today, however, quantum physics applies in no way to spirituality - another science, CTP Energy applies.)"
-""
-""
-"CTP Energy is a scientific way of understanding one's spirituality that is completely in step with the modern world of today. We are a new paradigm on our own."
-""
-"#science #economy #spirituality #spiritual #spiritualentrepreneur
+What investors should know about CTP Energy market reach and demographics...
+
+$1.2 TRILLION RELIGIOUS ECONOMY IN U.S.
+
+CTP Energy Science is NOT a religion or a cult. CTP Energy Science is the precise synthesis between religion and sciences and the assumed connection between quantum physics and spirituality (which is more popular today, however, quantum physics applies in no way to spirituality - another science, CTP Energy applies.)
+
+CTP Energy is a scientific way of understanding one's spirituality that is completely in step with the modern world of today. We are a new paradigm on our own.
+
+\#science #economy #spirituality #spiritual #spiritualentrepreneur

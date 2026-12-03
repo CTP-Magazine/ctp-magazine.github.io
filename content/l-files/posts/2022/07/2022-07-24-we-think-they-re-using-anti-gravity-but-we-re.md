@@ -9,8 +9,8 @@ lane: "space"
 placeholder: "Article image: Verifying Device (The-sun)"
 ---
 
-"We think they're using anti-gravity, but we're not sure if/how they do it." Many analysts would claim. No kidding?"
-""
-"Scientists the world over still have no real concept of "what" gravity is other than something they believe to be due to the physical mass of an object or a "curvature of space-time" or whatever they think gravity is. "
-""
-"Neither positions of physics truly account for whereas CTP Energy Science does. #energy #science
+"We think they're using anti-gravity, but we're not sure if/how they do it." Many analysts would claim. No kidding?
+
+Scientists the world over still have no real concept of "what" gravity is other than something they believe to be due to the physical mass of an object or a "curvature of space-time" or whatever they think gravity is.
+
+Neither positions of physics truly account for whereas CTP Energy Science does. #energy #science

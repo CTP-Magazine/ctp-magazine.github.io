@@ -7,6 +7,6 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-World peace will only happen once the conflicts within the internal human mind are quieted and resolved from within, most importantly those within the minds of the policymakers that fan the psyche of the public mind to murder our brother and sister humans. "
-""
-"Ages of human history and lives lost over petty differences, disagreements, lust for power - when we can travel the stars. Aim for what we dream to achieve, and be prepared to be amazed at what we do achieve. This is the way forward.
+World peace will only happen once the conflicts within the internal human mind are quieted and resolved from within, most importantly those within the minds of the policymakers that fan the psyche of the public mind to murder our brother and sister humans.
+
+Ages of human history and lives lost over petty differences, disagreements, lust for power - when we can travel the stars. Aim for what we dream to achieve, and be prepared to be amazed at what we do achieve. This is the way forward.

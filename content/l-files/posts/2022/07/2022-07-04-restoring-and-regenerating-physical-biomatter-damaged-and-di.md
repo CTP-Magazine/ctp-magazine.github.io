@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Restoring and regenerating physical biomatter, damaged and diseased tissues, and organs via CTP Energy Science "bioregenesis" applications are another core area of our proposed CTP life sciences division. Our CTP Energy vision is like no other."
-""
-"#energy #science #lifesciences #like
+Restoring and regenerating physical biomatter, damaged and diseased tissues, and organs via CTP Energy Science "bioregenesis" applications are another core area of our proposed CTP life sciences division. Our CTP Energy vision is like no other.
+
+\#energy #science #lifesciences #like

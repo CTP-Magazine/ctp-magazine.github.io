@@ -7,8 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Where is the collective will to back our proposed lifeboat options?"
-""
-"Either way, our proposals within less than a lifetime will allow..."
-"A) Universal exploration & resettlement"
-"B) Universal exploration & resettlement
+Where is the collective will to back our proposed lifeboat options?
+
+Either way, our proposals within less than a lifetime will allow...
+
+A) Universal exploration & resettlement
+
+B) Universal exploration & resettlement

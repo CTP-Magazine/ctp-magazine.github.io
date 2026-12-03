@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-SHTF all over the world. "
-""
-"However, let's not trouble ourselves over conditions of reality spreading across our planet! Some of us still have deals to make, and a professional image to maintain! lol
+SHTF all over the world.
+
+However, let's not trouble ourselves over conditions of reality spreading across our planet! Some of us still have deals to make, and a professional image to maintain! lol

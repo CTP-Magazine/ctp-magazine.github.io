@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Business"]
 lane: "general"
 ---
 
-The initial growth phases of CTP Energy Science may be rather lackluster in the earliest years since its inception. However, Nikola Tesla foretold of our arrival. "
-""
-"The CTP Energy Science Decade will be ours. Our commitment to humanity."
-""
-"#energy #science #growth #tesla
+The initial growth phases of CTP Energy Science may be rather lackluster in the earliest years since its inception. However, Nikola Tesla foretold of our arrival.
+
+The CTP Energy Science Decade will be ours. Our commitment to humanity.
+
+\#energy #science #growth #tesla

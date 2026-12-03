@@ -7,5 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-FTL space travel doesn't involve speed or momentum. "
-"One must bypass Special Relativity altogether.
+FTL space travel doesn't involve speed or momentum.
+
+One must bypass Special Relativity altogether.

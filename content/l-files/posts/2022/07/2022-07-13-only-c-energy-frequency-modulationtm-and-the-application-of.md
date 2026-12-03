@@ -7,10 +7,10 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Only C-energy Frequency Modulation™ and the application of the CTP Energy Cycle™ is the only way to ever be able to traverse such physical distances. "
-""
-"There is no other form of space travel or p-science that will allow this. "
-""
-""detecting the distinct signature of water in a planetary atmosphere 1,150 light-years away." "
-""
-"#science #travel #energy #water
+Only C-energy Frequency Modulation™ and the application of the CTP Energy Cycle™ is the only way to ever be able to traverse such physical distances.
+
+There is no other form of space travel or p-science that will allow this.
+
+"detecting the distinct signature of water in a planetary atmosphere 1,150 light-years away."
+
+\#science #travel #energy #water

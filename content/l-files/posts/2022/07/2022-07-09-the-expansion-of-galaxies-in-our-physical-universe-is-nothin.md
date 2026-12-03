@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-"The expansion of galaxies in our physical universe is nothing more than the expansion of C-energy in C-domain as coded by T-energy Units in our physical world. "
-""
-"CTP Energy Cycle™ is also the elusive Unified Field Theory that scientists have been trying to formulate unsuccessfully for over 100 years since the formula always required a non-physical energy component to make it work." - from Basic Background #energy
+"The expansion of galaxies in our physical universe is nothing more than the expansion of C-energy in C-domain as coded by T-energy Units in our physical world.
+
+CTP Energy Cycle™ is also the elusive Unified Field Theory that scientists have been trying to formulate unsuccessfully for over 100 years since the formula always required a non-physical energy component to make it work." - from Basic Background #energy

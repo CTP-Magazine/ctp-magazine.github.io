@@ -7,4 +7,4 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-“When all men think alike, no one thinks very much.” - Walter Lipman
+“When all men think alike, no one thinks very much.” - Walter Lipman

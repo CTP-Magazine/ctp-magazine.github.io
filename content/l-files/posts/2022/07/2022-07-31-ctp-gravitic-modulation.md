@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-CTP gravitic modulation"
-""
-"https://lnkd.in/ezV9_NdV
+CTP gravitic modulation
+
+https://lnkd.in/ezV9_NdV

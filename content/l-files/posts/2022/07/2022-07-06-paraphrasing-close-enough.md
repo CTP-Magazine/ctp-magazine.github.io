@@ -7,15 +7,20 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Paraphrasing close enough..."
-""You don't see any form of exhaust or propulsion.""
-"Modulation of the CTP gravitic forces."
-""
-"Transmedium... 'our physics will not allow' "
-"Exactly, non-physical propulsion."
-"Non-physical CTP Energy Science.  "
-"Non-physical laws. "
-""
-"#energy #science "
-""
-"https://lnkd.in/gEB8e6Th
+Paraphrasing close enough...
+
+"You don't see any form of exhaust or propulsion."
+
+Modulation of the CTP gravitic forces.
+
+Transmedium... 'our physics will not allow'
+
+Exactly, non-physical propulsion.
+
+Non-physical CTP Energy Science.
+
+Non-physical laws.
+
+\#energy #science
+
+https://lnkd.in/gEB8e6Th

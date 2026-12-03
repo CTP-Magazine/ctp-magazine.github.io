@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "UFOs"]
 lane: "disclosure"
 ---
 
-If in the event you are a new follower to the list and have(n't) seen any related posts regarding these topics..."
-""
-"Visiting off-world CTP craft utilize the CTP Energy Cycle™ for modulation of the CTP gravitic forces for propulsion."
-""
-""UFOs" or "UAPs" are rather outdated terms now as their power and propulsion source, systems, and craft type have all now been identified.
+If in the event you are a new follower to the list and have(n't) seen any related posts regarding these topics...
+
+Visiting off-world CTP craft utilize the CTP Energy Cycle™ for modulation of the CTP gravitic forces for propulsion.
+
+"UFOs" or "UAPs" are rather outdated terms now as their power and propulsion source, systems, and craft type have all now been identified.

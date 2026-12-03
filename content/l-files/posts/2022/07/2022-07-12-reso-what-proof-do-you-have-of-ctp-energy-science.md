@@ -7,9 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Reso, what proof do you have of CTP Energy Science?" they oft demand."
-""
-"First few seconds of this video posted to Twitter... one will observe CTP craft "code" out via T-energy and via application of the CTP Energy Cycle™ to shift the ranges of C-energy Frequencies the craft are located in via C-domain and via a process we refer to as C-energy Frequency Modulation™ or CeFM. (https://lnkd.in/ghTmgg-9) "
-""
-""
-"Other videos linked within my Featured Posts also have CTP craft demonstrating these very same CTP Energy processes. #energy #science #video
+"Reso, what proof do you have of CTP Energy Science?" they oft demand.
+
+First few seconds of this video posted to Twitter... one will observe CTP craft "code" out via T-energy and via application of the CTP Energy Cycle™ to shift the ranges of C-energy Frequencies the craft are located in via C-domain and via a process we refer to as C-energy Frequency Modulation™ or CeFM. [link](https://lnkd.in/ghTmgg-9)
+
+Other videos linked within my Featured Posts also have CTP craft demonstrating these very same CTP Energy processes. #energy #science #video

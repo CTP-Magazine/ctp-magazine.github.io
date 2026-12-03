@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"It is paradoxical, yet true, to say, that the more we know, the more ignorant we become in the absolute sense, for it is only through enlightenment that we become conscious of our limitations. "
-""
-"Precisely one of the most gratifying results of intellectual evolution is the continuous opening up of new and greater prospects." - Nikola Tesla #tesla
+"It is paradoxical, yet true, to say, that the more we know, the more ignorant we become in the absolute sense, for it is only through enlightenment that we become conscious of our limitations.
+
+Precisely one of the most gratifying results of intellectual evolution is the continuous opening up of new and greater prospects." - Nikola Tesla #tesla

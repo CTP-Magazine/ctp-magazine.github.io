@@ -7,7 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Obviously, US military flares over Malaysia lol"
-""
-""
-"Keep them coming Lee. Thank you.
+Obviously, US military flares over Malaysia lol
+
+Keep them coming Lee. Thank you.

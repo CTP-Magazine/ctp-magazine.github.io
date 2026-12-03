@@ -7,6 +7,6 @@ c-domain-topics: ["UFOs"]
 lane: "disclosure"
 ---
 
-We're going to MacGuyver a freaking UFO with two rubber bands, a paperclip, and a freaking plastic button before giving up, folks. "
-""
-"Somewhere in this world is daring and innovation vision to match ours.
+We're going to MacGuyver a freaking UFO with two rubber bands, a paperclip, and a freaking plastic button before giving up, folks.
+
+Somewhere in this world is daring and innovation vision to match ours.

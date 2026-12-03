@@ -7,4 +7,4 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Yet many of these drugs have failed. They have been notable mostly for having a 99% failure rate in human trials."
+"Yet many of these drugs have failed. They have been notable mostly for having a 99% failure rate in human trials."

@@ -7,9 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Here's a fun puzzle game for friends and followers on list..."
-""
-""Gridlock" is based on an old Flash game. "
-"31 or so odd levels. Enjoy."
-""
-"https://lnkd.in/gPEeRkY4
+Here's a fun puzzle game for friends and followers on list...
+
+"Gridlock" is based on an old Flash game.
+
+31 or so odd levels. Enjoy.
+
+https://lnkd.in/gPEeRkY4

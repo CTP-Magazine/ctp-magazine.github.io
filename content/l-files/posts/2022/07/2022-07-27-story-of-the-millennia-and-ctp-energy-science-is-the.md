@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "UFOs"]
 lane: "disclosure"
 ---
 
-"Story of the millennia" and CTP Energy Science is the science these craft use. "
-""
-"7.27.22 Former CIA Officer Discusses Involvement With UFOs (https://lnkd.in/eDadsmzJ)"
-""
-"Start-up backer types out there - someone else will get our deal if you don't.
+"Story of the millennia" and CTP Energy Science is the science these craft use.
+
+7.27.22 Former CIA Officer Discusses Involvement With UFOs [link](https://lnkd.in/eDadsmzJ)
+
+Start-up backer types out there - someone else will get our deal if you don't.

@@ -7,8 +7,8 @@ c-domain-topics: ["Technology"]
 lane: "eos"
 ---
 
-I dunno folks. Tiling Window Managers on Linux desktops such as I3, Q-tile, BSPWM, or DWM - pulse the 3 monitors on my main system, added with Linux virtual desktops really for my requirements void the need for an "augmented reality" HUD."
-""
-"What do you think?"
-""
-"#linux #augmentedreality
+I dunno folks. Tiling Window Managers on Linux desktops such as I3, Q-tile, BSPWM, or DWM - pulse the 3 monitors on my main system, added with Linux virtual desktops really for my requirements void the need for an "augmented reality" HUD.
+
+What do you think?
+
+\#linux #augmentedreality

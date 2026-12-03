@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Drazen's discovery of CTP Energy Science moves into the domain of a completely new field of science, the non-physical CTP Energy Science, which Nikola Tesla foretold would eventually be discovered."
-""
-"We will make more progress in one decade than in the entire history of all of the physical sciences combined; the science of non-physics.
+Drazen's discovery of CTP Energy Science moves into the domain of a completely new field of science, the non-physical CTP Energy Science, which Nikola Tesla foretold would eventually be discovered.
+
+We will make more progress in one decade than in the entire history of all of the physical sciences combined; the science of non-physics.

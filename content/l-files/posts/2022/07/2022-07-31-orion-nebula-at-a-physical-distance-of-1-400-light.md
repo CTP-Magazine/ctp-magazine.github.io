@@ -7,5 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Orion Nebula: at a physical distance of 1,400 light-years."
-"No distances via the C-manifolds of C-domain.
+Orion Nebula: at a physical distance of 1,400 light-years.
+
+No distances via the C-manifolds of C-domain.

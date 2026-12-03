@@ -7,5 +7,6 @@ c-domain-topics: ["Film"]
 lane: "general"
 ---
 
-There were a number of movies based on this premise..."
-""Logan's Run" and "The Matrix"
+There were a number of movies based on this premise...
+
+"Logan's Run" and "The Matrix"

@@ -7,5 +7,6 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-Here's a funny little quote I just thought of..."
-""Just because u fundit, dunt mean u rundit"
+Here's a funny little quote I just thought of...
+
+"Just because u fundit, dunt mean u rundit"

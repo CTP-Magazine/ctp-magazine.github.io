@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Non-physical CT energies/forces which define our physical p-reality, and that which exist behind all physical p-biomatter contain associated non-physical codes and relative non-physical "instructions" that are embedded within the non-physical C-energy Units at the C-layer source from which physical reality is created. "
-""
-"Revolutionary sciences, research, and new applications can be explored.
+Non-physical CT energies/forces which define our physical p-reality, and that which exist behind all physical p-biomatter contain associated non-physical codes and relative non-physical "instructions" that are embedded within the non-physical C-energy Units at the C-layer source from which physical reality is created.
+
+Revolutionary sciences, research, and new applications can be explored.

@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Article image: On Neptune and Uranus, Diamonds Rain Down from the Sky (Popularmechanics)"
 ---
 
-In our lifetime - CTP Energy will not only make it possible to mine the asteroid belt - we'll mine diamonds from the skies of the outer gas giants. #scienceandenvironment #earthandspacesciences "
-""
-"https://lnkd.in/eDhMBid6
+In our lifetime - CTP Energy will not only make it possible to mine the asteroid belt - we'll mine diamonds from the skies of the outer gas giants. #scienceandenvironment #earthandspacesciences
+
+https://lnkd.in/eDhMBid6

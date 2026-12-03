@@ -7,15 +7,16 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-There's a problem with this quote, guess what it is?"
-""
-""Great minds discuss ideas; average minds discuss events; small minds discuss people." - Eleanor Roosevelt"
-""
-"Engagement rates. Allow me to elaborate as it also definitely applies on LinkedIn and social media in general..."
-""
-""
-"Discuss people - Highest engagements"
-"Discuss events - Medium engagements"
-"Discuss ideas   - Lowest engagements"
-""
-"#people #socialmedia #linkedin #events #engagement
+There's a problem with this quote, guess what it is?
+
+"Great minds discuss ideas; average minds discuss events; small minds discuss people." - Eleanor Roosevelt
+
+Engagement rates. Allow me to elaborate as it also definitely applies on LinkedIn and social media in general...
+
+Discuss people - Highest engagements
+
+Discuss events - Medium engagements
+
+Discuss ideas   - Lowest engagements
+
+\#people #socialmedia #linkedin #events #engagement

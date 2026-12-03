@@ -7,12 +7,14 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-"Space" at micro and macro scales is the non-physical C-energy."
-""
-"Have you ever wondered what made the atoms of the physical world?"
-"Or why is there so much empty space on the atomic and galactic level that could not be explained?"
-"Or why is there a lack of mass in the observable Universe?"
-""
-"As discovered by Drazen, successor to Nikola Tesla, the CTP Energy Cycle™, constantly creates new atoms in new physical realities and other C-energy Frequency Ranges of C-domain. "
-""
-"Our Mission is to explain this process in great detail. #energy #tesla
+"Space" at micro and macro scales is the non-physical C-energy.
+
+Have you ever wondered what made the atoms of the physical world?
+
+Or why is there so much empty space on the atomic and galactic level that could not be explained?
+
+Or why is there a lack of mass in the observable Universe?
+
+As discovered by Drazen, successor to Nikola Tesla, the CTP Energy Cycle™, constantly creates new atoms in new physical realities and other C-energy Frequency Ranges of C-domain.
+
+Our Mission is to explain this process in great detail. #energy #tesla

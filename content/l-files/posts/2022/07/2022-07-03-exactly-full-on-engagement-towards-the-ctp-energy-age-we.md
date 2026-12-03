@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Exactly. Full-on engagement towards the CTP Energy Age we go."
-""
-"#energy #engagement
+Exactly. Full-on engagement towards the CTP Energy Age we go.
+
+\#energy #engagement

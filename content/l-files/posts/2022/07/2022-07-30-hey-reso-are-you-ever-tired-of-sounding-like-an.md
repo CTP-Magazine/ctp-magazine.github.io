@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Hey Reso, are you ever tired of sounding like an infomercial? C'mon!" "
-""
-"lol Yea, ok, here's a picture of me in my home office during my Orlando years. #homeoffice
+"Hey Reso, are you ever tired of sounding like an infomercial? C'mon!"
+
+lol Yea, ok, here's a picture of me in my home office during my Orlando years. #homeoffice

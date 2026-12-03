@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Non-physical C creates P via T. "
-"This is the nature of physical p-reality.
+Non-physical C creates P via T.
+
+This is the nature of physical p-reality.

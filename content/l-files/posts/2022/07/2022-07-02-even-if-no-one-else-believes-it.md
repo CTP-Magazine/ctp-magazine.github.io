@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Even if no one else believes it."
-""
-"The ill opinion and doubts of others are a reflection of their reality, not yours. Power on with whatever you're doing. You're not alone.
+Even if no one else believes it.
+
+The ill opinion and doubts of others are a reflection of their reality, not yours. Power on with whatever you're doing. You're not alone.

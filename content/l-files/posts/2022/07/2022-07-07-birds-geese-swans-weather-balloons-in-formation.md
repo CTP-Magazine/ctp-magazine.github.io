@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Birds. Geese. Swans. Weather balloons in formation. "
-""
-"https://lnkd.in/ga3yrX-D
+Birds. Geese. Swans. Weather balloons in formation.
+
+https://lnkd.in/ga3yrX-D

@@ -7,12 +7,14 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Reso was going to say something cool about some CTP Energy Science terms no one understands. T-energy something. Science Holy Grail whatever. Nice theory. "
-""
-"Followed by LinkedIn followers' blank stares... "
-""
-"<_< "
-"O.o"
-">_>"
-""
-" Blah blah blah blah blah. Blah blah blah blah blah.
+Reso was going to say something cool about some CTP Energy Science terms no one understands. T-energy something. Science Holy Grail whatever. Nice theory.
+
+Followed by LinkedIn followers' blank stares...
+
+<_<
+
+O.o
+
+>_>
+
+ Blah blah blah blah blah. Blah blah blah blah blah.

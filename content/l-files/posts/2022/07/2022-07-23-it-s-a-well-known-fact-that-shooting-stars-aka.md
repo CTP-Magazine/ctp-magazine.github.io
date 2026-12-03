@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "X/Twitter post embed image"
 ---
 
-It's a well-known fact that shooting stars aka meteorites fall up! lol (satire)"
-""
-"https://lnkd.in/eF26-7Zj
+It's a well-known fact that shooting stars aka meteorites fall up! lol (satire)
+
+https://lnkd.in/eF26-7Zj

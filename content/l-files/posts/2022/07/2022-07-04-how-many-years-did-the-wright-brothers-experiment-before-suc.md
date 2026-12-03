@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-How many years did the Wright brothers experiment before successfully flying?"
-""
-"Between 1899 and 1905, the Wright brothers conducted a program of aeronautical research and experimentation that led to the first successful powered airplane in 1903 and a refined, practical flying machine two years later. #research #innovation #ctpgraviticmodulation #paradigm #paradigmshift #future
+How many years did the Wright brothers experiment before successfully flying?
+
+Between 1899 and 1905, the Wright brothers conducted a program of aeronautical research and experimentation that led to the first successful powered airplane in 1903 and a refined, practical flying machine two years later. #research #innovation #ctpgraviticmodulation #paradigm #paradigmshift #future

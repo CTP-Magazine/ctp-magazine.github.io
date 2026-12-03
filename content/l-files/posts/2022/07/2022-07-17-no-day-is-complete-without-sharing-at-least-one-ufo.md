@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "UFOs"]
 lane: "disclosure"
 ---
 
-No day is complete without sharing at least one UFO/UAP article showing a craft in action modulating the CTP gravitic forces. Love sharing these articles. We can call these posts related to "proof of concept"."
-""
-"https://lnkd.in/eFfj9_rs
+No day is complete without sharing at least one UFO/UAP article showing a craft in action modulating the CTP gravitic forces. Love sharing these articles. We can call these posts related to "proof of concept".
+
+https://lnkd.in/eFfj9_rs

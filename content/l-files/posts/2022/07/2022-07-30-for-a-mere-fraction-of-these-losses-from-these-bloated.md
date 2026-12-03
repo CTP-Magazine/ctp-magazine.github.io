@@ -1,5 +1,5 @@
 ---
-title: "For a Mere Fraction of These Losses from These Bloated and Miserably Failed BIG Pork Projects - CTP "
+title: "For a Mere Fraction of These Losses from These Bloated and Miserably Failed Big Pork Projects - CTP "
 date: 2022-07-30T01:53:57-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6958962861763092480"
 hashtags: ["energy", "science", "projects", "solar", "travel", "system", "spaceindustry", "spaceexploration", "ctp"]

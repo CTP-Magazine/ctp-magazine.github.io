@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Centralized dependency. Feels good, doesn't it?"
-""
-"https://lnkd.in/e3_muDSZ
+Centralized dependency. Feels good, doesn't it?
+
+https://lnkd.in/e3_muDSZ

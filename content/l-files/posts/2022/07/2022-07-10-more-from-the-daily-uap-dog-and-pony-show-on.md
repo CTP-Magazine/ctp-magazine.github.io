@@ -7,6 +7,6 @@ c-domain-topics: ["UFOs"]
 lane: "disclosure"
 ---
 
-More from the daily UAP dog and pony show on Twitter "
-""
-"https://lnkd.in/g_GKGgAB
+More from the daily UAP dog and pony show on Twitter
+
+https://lnkd.in/g_GKGgAB

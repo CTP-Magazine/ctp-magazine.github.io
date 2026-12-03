@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "UFOs"]
 lane: "general"
 ---
 
-Not alien physics, non-physics. "
-""
-"The CTP Energy Science is already here!
+Not alien physics, non-physics.
+
+The CTP Energy Science is already here!

@@ -7,7 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Imagine what would be CTP's competitive edge?"
-""Which one is the better bargain?""
-"Hands down, ours will NOT require fuel."
-"Near zero launch costs. Reusable.
+Imagine what would be CTP's competitive edge?
+
+"Which one is the better bargain?"
+
+Hands down, ours will NOT require fuel.
+
+Near zero launch costs. Reusable.

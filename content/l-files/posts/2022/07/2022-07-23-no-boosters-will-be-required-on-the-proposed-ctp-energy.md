@@ -7,7 +7,8 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-No boosters will be required on the proposed CTP Energy-powered craft. No mission delays will ever be incurred due to booster, fuel, pressurization, cryogenics, coolants, leak issues, or other related matters. "
-""
-"We will save investors' and stakeholders' fortunes and investments. Their capital invested will produce more with CTP Energy than many of our contemporaries."
-"#space #spaceindustry #energy #investments
+No boosters will be required on the proposed CTP Energy-powered craft. No mission delays will ever be incurred due to booster, fuel, pressurization, cryogenics, coolants, leak issues, or other related matters.
+
+We will save investors' and stakeholders' fortunes and investments. Their capital invested will produce more with CTP Energy than many of our contemporaries.
+
+\#space #spaceindustry #energy #investments

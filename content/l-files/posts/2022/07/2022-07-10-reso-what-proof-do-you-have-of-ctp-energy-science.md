@@ -7,10 +7,12 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Reso, what proof do you have of CTP Energy Science?" they oft demand."
-""
-"Claim: "
-""We have devolved to a greatly spiritually misaligned worldview.""
-""
-"Evidence cited..."
-"#energy #science
+"Reso, what proof do you have of CTP Energy Science?" they oft demand.
+
+Claim:
+
+"We have devolved to a greatly spiritually misaligned worldview."
+
+Evidence cited...
+
+\#energy #science

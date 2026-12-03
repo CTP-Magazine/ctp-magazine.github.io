@@ -7,6 +7,8 @@ c-domain-topics: ["UFOs"]
 lane: "disclosure"
 ---
 
-It's really just easier to gaslight the photo and call it a duck."
-"UFOs are flat in the air. Ducks are also flat in the air. "
-"Thus local news crews and experts conclude - it's a duck.
+It's really just easier to gaslight the photo and call it a duck.
+
+UFOs are flat in the air. Ducks are also flat in the air.
+
+Thus local news crews and experts conclude - it's a duck.

@@ -7,7 +7,8 @@ c-domain-topics: ["CTP", "Business"]
 lane: "general"
 ---
 
-Here's another use eventually for CTP Energy Science within the coming decade..."
-""
-"We can utilize CTP Energy Science know-how for accelerated growth and reforestation applications to speed botanical regrowth of deforested areas."
-"#energy #science #growth
+Here's another use eventually for CTP Energy Science within the coming decade...
+
+We can utilize CTP Energy Science know-how for accelerated growth and reforestation applications to speed botanical regrowth of deforested areas.
+
+\#energy #science #growth

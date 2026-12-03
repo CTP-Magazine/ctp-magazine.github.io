@@ -7,4 +7,4 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-“If you put your mind to it, you can accomplish anything.” - George McFly
+“If you put your mind to it, you can accomplish anything.” - George McFly

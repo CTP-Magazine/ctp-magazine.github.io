@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Aerocontrol surfaces are irrelevant to modulating the CTP gravitic forces. "
-""
-"Compact and simple hull designs make the most sense due to how internal CEMAS™ nodes work with CTP Energy forces internally within the craft structure.
+Aerocontrol surfaces are irrelevant to modulating the CTP gravitic forces.
+
+Compact and simple hull designs make the most sense due to how internal CEMAS™ nodes work with CTP Energy forces internally within the craft structure.

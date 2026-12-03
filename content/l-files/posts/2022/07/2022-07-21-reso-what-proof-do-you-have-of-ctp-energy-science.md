@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Reso, what proof do you have of CTP Energy Science?" they oft demand."
-""
-"It's not just CTP Energy Science saying this. #science #energy
+"Reso, what proof do you have of CTP Energy Science?" they oft demand.
+
+It's not just CTP Energy Science saying this. #science #energy

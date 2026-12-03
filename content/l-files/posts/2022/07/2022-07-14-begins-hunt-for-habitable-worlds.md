@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Begins hunt for habitable worlds...""
-""
-"Well, if we are referring to expanses of light-years worth of distances at a time, C-energy Frequency Modulation is the only way to traverse such incredible distances. There is no other way and no other science than CTP Energy Science in this case.
+"Begins hunt for habitable worlds..."
+
+Well, if we are referring to expanses of light-years worth of distances at a time, C-energy Frequency Modulation is the only way to traverse such incredible distances. There is no other way and no other science than CTP Energy Science in this case.

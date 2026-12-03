@@ -7,7 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Mark Twain was a good friend of Nikola Tesla's. "
-"Enter the emergence of CTP Energy Science. "
-""
-"#energy #science #tesla
+Mark Twain was a good friend of Nikola Tesla's.
+
+Enter the emergence of CTP Energy Science.
+
+\#energy #science #tesla

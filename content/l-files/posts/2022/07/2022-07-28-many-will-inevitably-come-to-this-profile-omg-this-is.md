@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Many will inevitably come to this profile, "OMG this is too far out!", but hear me out. Once one decouples from the limitations of physical laws via the non-physical CT forces - the entire universe and a new paradigm of human travel and human civilization come with it. "
-""
-"It's worth the pursuit; the emergence of the final frontier: C-domain.
+Many will inevitably come to this profile, "OMG this is too far out!", but hear me out. Once one decouples from the limitations of physical laws via the non-physical CT forces - the entire universe and a new paradigm of human travel and human civilization come with it.
+
+It's worth the pursuit; the emergence of the final frontier: C-domain.

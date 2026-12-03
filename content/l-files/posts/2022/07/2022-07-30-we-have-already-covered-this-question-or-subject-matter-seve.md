@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Biology", "Neuroscience"]
 lane: "general"
 ---
 
-We have already covered this question or subject matter several times..."
-""
-"Memories are not stored in the physical brain cells. Memories are stored in the non-physical C-energy Units of the C-body.
+We have already covered this question or subject matter several times...
+
+Memories are not stored in the physical brain cells. Memories are stored in the non-physical C-energy Units of the C-body.

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Our thoughts about energy production, distribution, and consumption are completely backward. "
-""
-"All it takes is one giant to turn off the valve and then the holy shit-fit hits the fan.
+Our thoughts about energy production, distribution, and consumption are completely backward.
+
+All it takes is one giant to turn off the valve and then the holy shit-fit hits the fan.

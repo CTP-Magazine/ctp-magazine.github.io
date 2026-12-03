@@ -7,5 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-For a mere fraction of these cited costs, "
-"we could already be traveling the cosmos.
+For a mere fraction of these cited costs,
+
+we could already be traveling the cosmos.

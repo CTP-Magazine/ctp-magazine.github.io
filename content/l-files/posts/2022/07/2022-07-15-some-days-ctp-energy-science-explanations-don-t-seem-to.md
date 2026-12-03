@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Some days CTP Energy Science explanations don't seem to work or go over well, so today, we're doing memes leading into the weekend. #energy #science lol "
-""
-"Example: Drag coefficients do not apply (much if at all). (https://lnkd.in/eZssxGKZ)
+Some days CTP Energy Science explanations don't seem to work or go over well, so today, we're doing memes leading into the weekend. #energy #science lol
+
+Example: Drag coefficients do not apply (much if at all). [link](https://lnkd.in/eZssxGKZ)

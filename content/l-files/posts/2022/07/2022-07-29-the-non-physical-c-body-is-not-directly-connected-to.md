@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-The non-physical C-body is not directly connected to the physical or P-body either. So how does this work?"
-""
-"These topics will be covered more in the forthcoming CTP site being deployed later this year.
+The non-physical C-body is not directly connected to the physical or P-body either. So how does this work?
+
+These topics will be covered more in the forthcoming CTP site being deployed later this year.

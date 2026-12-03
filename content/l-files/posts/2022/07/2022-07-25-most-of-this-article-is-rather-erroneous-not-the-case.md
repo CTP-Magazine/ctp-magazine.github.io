@@ -7,6 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Most of this article is rather erroneous. Not the case."
-"It's about the non-physics of FTL travel."
-"One has to bypass Special Relativity altogether via the CTP energies/forces.
+Most of this article is rather erroneous. Not the case.
+
+It's about the non-physics of FTL travel.
+
+One has to bypass Special Relativity altogether via the CTP energies/forces.

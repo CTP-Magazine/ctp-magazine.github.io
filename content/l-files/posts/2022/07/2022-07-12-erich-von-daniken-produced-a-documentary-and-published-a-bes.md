@@ -7,7 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Erich von Däniken produced a documentary and published a best-selling book during the 1970s titled "Chariots of the Gods"."
-""
-"CTP Energy Science will serve humanity as "Chariots to the Stars"."
-"#energy #science #stars #spacetravel
+Erich von Däniken produced a documentary and published a best-selling book during the 1970s titled "Chariots of the Gods".
+
+CTP Energy Science will serve humanity as "Chariots to the Stars".
+
+\#energy #science #stars #spacetravel

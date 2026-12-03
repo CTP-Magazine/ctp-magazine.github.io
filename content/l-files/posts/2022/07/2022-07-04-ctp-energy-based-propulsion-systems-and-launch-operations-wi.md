@@ -1,5 +1,5 @@
 ---
-title: "CTP Energy-Based Propulsion Systems and Launch Operations Will Contribute ZERO Air Pollutants Or Emi"
+title: "CTP Energy-Based Propulsion Systems and Launch Operations Will Contribute Zero Air Pollutants Or Emi"
 date: 2022-07-04T10:35:42-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6949672077503205376"
 hashtags: ["energy", "launch"]

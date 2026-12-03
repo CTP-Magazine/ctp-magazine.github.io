@@ -1,5 +1,5 @@
 ---
-title: "One Day I Was Admonished in a Message by Someone Demanding to Know Why I Wasn't Further Along. for o"
+title: "One Day I Was Admonished in a Message by Someone Demanding to Know Why I Wasn't Further Along. For o"
 date: 2022-07-01T14:48:25-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6948648512150544384"
 hashtags: []

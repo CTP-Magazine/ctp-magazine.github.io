@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-How many countries are currently experiencing political unrest?"
-""
-"Over 230 significant antigovernment protests have erupted worldwide. More than 110 countries have experienced significant protests. "
-""
-"https://lnkd.in/g4f_yqM3
+How many countries are currently experiencing political unrest?
+
+Over 230 significant antigovernment protests have erupted worldwide. More than 110 countries have experienced significant protests.
+
+https://lnkd.in/g4f_yqM3

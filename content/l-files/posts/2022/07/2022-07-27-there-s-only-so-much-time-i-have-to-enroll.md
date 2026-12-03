@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-There's only so much time I have to "enroll" others or "inspire" others. "
-""
-"CTP Energy requires the onboarding of top management that can hit the ground running. We have much ground to cover towards the realization of the Nth Industrial Revolution we propose.
+There's only so much time I have to "enroll" others or "inspire" others.
+
+CTP Energy requires the onboarding of top management that can hit the ground running. We have much ground to cover towards the realization of the Nth Industrial Revolution we propose.

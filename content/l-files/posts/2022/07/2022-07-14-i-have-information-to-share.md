@@ -7,9 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-I have information to share: "
-"T-energy codes create and control gravity. "
-""
-"https://lnkd.in/eX-VHdry"
-""
-"#energy #share
+I have information to share:
+
+T-energy codes create and control gravity.
+
+https://lnkd.in/eX-VHdry
+
+\#energy #share

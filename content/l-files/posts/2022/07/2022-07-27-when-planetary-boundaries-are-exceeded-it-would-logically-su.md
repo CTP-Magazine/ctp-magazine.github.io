@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-When planetary boundaries are exceeded, it would logically suggest that now is the time to consider cross-planetary options. "
-""
-"With rocketry-based propulsion systems, however, such proposals are completely illogical.
+When planetary boundaries are exceeded, it would logically suggest that now is the time to consider cross-planetary options.
+
+With rocketry-based propulsion systems, however, such proposals are completely illogical.

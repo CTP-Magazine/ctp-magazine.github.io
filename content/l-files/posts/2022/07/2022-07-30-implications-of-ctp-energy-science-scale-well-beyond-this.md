@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Article image: forbes.com (Forbes)"
 ---
 
-Implications of CTP Energy Science scale well beyond this..."
-""
-"https://lnkd.in/essZwRSW
+Implications of CTP Energy Science scale well beyond this...
+
+https://lnkd.in/essZwRSW

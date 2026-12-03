@@ -7,10 +7,10 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-Each day I find it rather personally liberating that our proposals are sooooooooooooooooo far ahead of the curve of known trends or considerations of our world today, that we/CTP Energy Science are not even on the radar."
-""
-"Our vision and proposals can easily scale to the year 2100 at least. "
-""
-"How's that for being a "Thought Leader"? "Science of the next century?" Indeed..."
-""
-"#leader #leadership #innovation #innovationmindset #innovationecosystem
+Each day I find it rather personally liberating that our proposals are sooooooooooooooooo far ahead of the curve of known trends or considerations of our world today, that we/CTP Energy Science are not even on the radar.
+
+Our vision and proposals can easily scale to the year 2100 at least.
+
+How's that for being a "Thought Leader"? "Science of the next century?" Indeed...
+
+\#leader #leadership #innovation #innovationmindset #innovationecosystem

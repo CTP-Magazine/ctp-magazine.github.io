@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Today's level of mechanical engineering and industrial automation would look like magic to colonial Americans of the 1700s. https://lnkd.in/eqFrjH8i "
-""
-"#like #mechanicalengineering #industrialautomation
+Today's level of mechanical engineering and industrial automation would look like magic to colonial Americans of the 1700s. https://lnkd.in/eqFrjH8i
+
+\#like #mechanicalengineering #industrialautomation

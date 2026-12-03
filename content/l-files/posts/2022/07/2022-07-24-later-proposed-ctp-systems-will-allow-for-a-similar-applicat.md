@@ -7,4 +7,4 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Later proposed CTP systems will allow for a similar application, however, in CTP Energy Science's case; we will be viewing other worlds across our physical p-universe, or view/interact with other worlds of other civilizations across the C-energy Realities of C-domain thus allowing for interplanetary and inter-reality #communication via C-domain Communication™ (https://lnkd.in/gWReGRdK)
+Later proposed CTP systems will allow for a similar application, however, in CTP Energy Science's case; we will be viewing other worlds across our physical p-universe, or view/interact with other worlds of other civilizations across the C-energy Realities of C-domain thus allowing for interplanetary and inter-reality #communication via C-domain Communication™ [link](https://lnkd.in/gWReGRdK)

@@ -7,10 +7,12 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Applicants to our Cofounder position:"
-""
-"I will be getting back to you all soon. Looking good out there."
-"Thank you."
-""
-"Sincerely,"
-"Reso
+Applicants to our Cofounder position:
+
+I will be getting back to you all soon. Looking good out there.
+
+Thank you.
+
+Sincerely,
+
+Reso

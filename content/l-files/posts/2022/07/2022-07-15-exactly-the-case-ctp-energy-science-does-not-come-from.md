@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-Exactly the case. CTP Energy Science does not come from such level of consciousness, but another entirely. Applies to our energy debacle worldwide. #energy #science "
-""
-""No problem can be solved from the same level of consciousness that created it." - Albert Einstein
+Exactly the case. CTP Energy Science does not come from such level of consciousness, but another entirely. Applies to our energy debacle worldwide. #energy #science
+
+"No problem can be solved from the same level of consciousness that created it." - Albert Einstein

@@ -7,7 +7,8 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Our identity is the most stand out on the entire planet."
-""
-""CTP Energy: The Previously Unimagined via C-domain"™"
-"It's not just a corporate slogan. It is who we are.
+Our identity is the most stand out on the entire planet.
+
+"CTP Energy: The Previously Unimagined via C-domain"™
+
+It's not just a corporate slogan. It is who we are.

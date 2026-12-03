@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Too volatile and explosive. Bad idea. Just waiting for another Hindenburg event and setting up for human loss and injury. Hasn't history taught us anything? "
-""
-"CTP Energy production will be non-combustible producing no emissions.
+Too volatile and explosive. Bad idea. Just waiting for another Hindenburg event and setting up for human loss and injury. Hasn't history taught us anything?
+
+CTP Energy production will be non-combustible producing no emissions.

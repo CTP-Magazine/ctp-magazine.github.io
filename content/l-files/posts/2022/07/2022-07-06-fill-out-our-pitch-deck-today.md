@@ -7,6 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Fill out our pitch deck today!" "
-"resounds to me much like..."
-""Apply Online Today!"
+"Fill out our pitch deck today!"
+
+resounds to me much like...
+
+"Apply Online Today!"

@@ -7,12 +7,16 @@ c-domain-topics: ["Neuroscience", "Business"]
 lane: "general"
 ---
 
-These are the type of exemplary posts and comments that sometimes difficult days in the business cycle more than make up for. Kunal exhibits such greatness."
-""
-"Kunal Mehta"
-"Author"
-"Global Director - Marketing and Communication : DSM Nutritional Products | Nestlé | Britannia | FMCG | B2B | Strategic Brand Management | MICA"
-"3m"
-""The human mind can achieve what seems impossible and unfathomable today.""
-""
-"#marketing #management #communication #b2b #brand #b2b #fmcg
+These are the type of exemplary posts and comments that sometimes difficult days in the business cycle more than make up for. Kunal exhibits such greatness.
+
+Kunal Mehta
+
+Author
+
+Global Director - Marketing and Communication : DSM Nutritional Products | Nestlé | Britannia | FMCG | B2B | Strategic Brand Management | MICA
+
+3m
+
+"The human mind can achieve what seems impossible and unfathomable today."
+
+\#marketing #management #communication #b2b #brand #b2b #fmcg

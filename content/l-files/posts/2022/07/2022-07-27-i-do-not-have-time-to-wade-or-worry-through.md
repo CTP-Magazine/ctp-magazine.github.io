@@ -7,9 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"I do not have time to wade or worry through other people's seas of doubt""
-""
-""
-"That one is definitely going into the 2nd CTP Energy book."
-"*Placeholder: CTP Energy, book 2"
-"#work #energy #people #doubt #hestitation #skepticism
+"I do not have time to wade or worry through other people's seas of doubt"
+
+That one is definitely going into the 2nd CTP Energy book.
+
+*Placeholder: CTP Energy, book 2
+
+\#work #energy #people #doubt #hestitation #skepticism

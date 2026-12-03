@@ -7,6 +7,6 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-Longer than a five-year plan..."
-""
-""Start with the end in mind and create a five-year plan to make those actionable goals a reality."
+Longer than a five-year plan...
+
+"Start with the end in mind and create a five-year plan to make those actionable goals a reality."

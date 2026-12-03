@@ -7,11 +7,12 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Reso, what proof do you have of CTP Energy Science?" they oft demand."
-""
-"Around 01 sec in - you'll see a craft "code in" via T-energy, "
-"Around 12 sec in - see another craft "codes in" via T-energy."
-"Around 28 sec in - you'll see a craft "code out" via T-energy. "
-""
-""
-"All via processes of what we refer to as C-energy Frequency Modulation™. Military flares do not vertically change and arc to upward trajectories as demonstrated or demonstrate independent flight capabilities. CTP craft utilize CTP Energy Science.
+"Reso, what proof do you have of CTP Energy Science?" they oft demand.
+
+Around 01 sec in - you'll see a craft "code in" via T-energy,
+
+Around 12 sec in - see another craft "codes in" via T-energy.
+
+Around 28 sec in - you'll see a craft "code out" via T-energy.
+
+All via processes of what we refer to as C-energy Frequency Modulation™. Military flares do not vertically change and arc to upward trajectories as demonstrated or demonstrate independent flight capabilities. CTP craft utilize CTP Energy Science.

@@ -9,8 +9,8 @@ lane: "general"
 placeholder: "X/Twitter post embed image"
 ---
 
-Did I share this one last night? Who cares? Resharing."
-""
-"CTP gravitic modulation. Truly a wonder to behold seeing these CTP craft in action, even if it is not one of ours (yet)."
-""
-"https://lnkd.in/ehaXGAYH
+Did I share this one last night? Who cares? Resharing.
+
+CTP gravitic modulation. Truly a wonder to behold seeing these CTP craft in action, even if it is not one of ours (yet).
+
+https://lnkd.in/ehaXGAYH

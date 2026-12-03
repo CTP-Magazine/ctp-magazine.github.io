@@ -7,7 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-CTP Energy"
-""
-""If we are to explore the universe, what will our fuel source be?""
-"#energy
+CTP Energy
+
+"If we are to explore the universe, what will our fuel source be?"
+
+\#energy

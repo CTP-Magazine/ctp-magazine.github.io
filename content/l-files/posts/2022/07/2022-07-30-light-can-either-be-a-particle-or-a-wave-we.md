@@ -7,15 +7,14 @@ c-domain-topics: ["CTP", "UFOs"]
 lane: "disclosure"
 ---
 
-Light can either be a particle or a wave. We call this in the physical sciences Wave-Particle Duality (https://bit.ly/3zlTquh)"
-""
-"However, in CTP Energy Science's lexicon, we understand light to be one form of P-energy, only. Follow so far?"
-""
-""
-"T-energy has dualistic physical and non-physical properties. "
-""
-"Because of this, T-energy can behave like C-energy or P-energy, as T-energy dualistically intermediates and connects between two sides (or more) of different realities."
-""
-"T-energy make 'um spaceship/UFO🛸 go whooooosh!"
-""
-"#energy #science
+Light can either be a particle or a wave. We call this in the physical sciences Wave-Particle Duality [link](https://bit.ly/3zlTquh)
+
+However, in CTP Energy Science's lexicon, we understand light to be one form of P-energy, only. Follow so far?
+
+T-energy has dualistic physical and non-physical properties.
+
+Because of this, T-energy can behave like C-energy or P-energy, as T-energy dualistically intermediates and connects between two sides (or more) of different realities.
+
+T-energy make 'um spaceship/UFO🛸 go whooooosh!
+
+\#energy #science

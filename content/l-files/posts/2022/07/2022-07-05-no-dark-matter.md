@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-No dark matter. "
-""
-"G constant is off for a reason.
+No dark matter.
+
+G constant is off for a reason.

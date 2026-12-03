@@ -7,4 +7,4 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Wow. 33 years of conceptualization, planning, construction, and commissioning. Here's to winning and LONG-TERM projects. #construction #projects #planning
+Wow. 33 years of conceptualization, planning, construction, and commissioning. Here's to winning and LONG-TERM projects. #construction #projects #planning

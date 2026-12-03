@@ -7,8 +7,8 @@ c-domain-topics: ["Food"]
 lane: "general"
 ---
 
-Hey new followers! Some far-out stuff, huh? lol"
-""
-"In the meantime, dinner this evening calls for Red Thai Curry Chicken. Enjoy! And enjoy yours - whatever you're having! :)"
-""
-"https://lnkd.in/gBV3A-eX #foodanddrink #lifestyleandleisure #thai
+Hey new followers! Some far-out stuff, huh? lol
+
+In the meantime, dinner this evening calls for Red Thai Curry Chicken. Enjoy! And enjoy yours - whatever you're having! :)
+
+https://lnkd.in/gBV3A-eX #foodanddrink #lifestyleandleisure #thai

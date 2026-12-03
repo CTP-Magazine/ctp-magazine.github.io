@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-This is a backward approach and position. "
-"Going in the wrong direction, completely.
+This is a backward approach and position.
+
+Going in the wrong direction, completely.

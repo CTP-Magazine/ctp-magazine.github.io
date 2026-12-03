@@ -7,5 +7,6 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-Drazen's mind quite surpassed even that of Nikola Tesla's. "
-"However, many to most of you will have never known.
+Drazen's mind quite surpassed even that of Nikola Tesla's.
+
+However, many to most of you will have never known.

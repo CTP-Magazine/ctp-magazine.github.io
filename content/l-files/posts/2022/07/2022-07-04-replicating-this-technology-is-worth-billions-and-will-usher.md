@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Replicating this technology is worth billions and will usher in a new era of human existence and a new era of affordable space travel. Lower cost, increased safety."
-""
-"We already have much of the basic science involved figured out. R&D to replicate such craft is expected to require a minimum of 2-5 years.  #technology #travel
+Replicating this technology is worth billions and will usher in a new era of human existence and a new era of affordable space travel. Lower cost, increased safety.
+
+We already have much of the basic science involved figured out. R&D to replicate such craft is expected to require a minimum of 2-5 years.  #technology #travel

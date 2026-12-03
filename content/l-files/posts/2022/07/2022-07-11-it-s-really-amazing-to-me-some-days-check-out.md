@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-It's really amazing to me some days. Check out the "Who's viewed your profile" section often. Really high caliber types checking out the profile. I wonder how far many of the visitors get into the content? lol"
-""
-"Then? Not a word. No DM. No questions about CTP Energy Science. Nada. Quiet doldrums. Then I wonder, "Is it my deodorant?" lol
+It's really amazing to me some days. Check out the "Who's viewed your profile" section often. Really high caliber types checking out the profile. I wonder how far many of the visitors get into the content? lol
+
+Then? Not a word. No DM. No questions about CTP Energy Science. Nada. Quiet doldrums. Then I wonder, "Is it my deodorant?" lol

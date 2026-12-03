@@ -9,6 +9,6 @@ lane: "music"
 placeholder: "Product image: Amazon listing"
 ---
 
-I love those 70s (and 80s) inspired book covers"
-""
-"https://amzn.to/3nY4MiY
+I love those 70s (and 80s) inspired book covers
+
+https://amzn.to/3nY4MiY

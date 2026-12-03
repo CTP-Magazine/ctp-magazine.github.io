@@ -7,7 +7,8 @@ c-domain-topics: ["CTP", "Health"]
 lane: "general"
 ---
 
-This is a funny quote..."
-"“there’s been limited progress in the world of atoms”."
-""
-"Just wait until the world understands the implications of the non-physical C-energy Units and T-energy Units which create atoms and all forms of P-energy via the governing interactions, forces, and processes of the CTP Energy Cycle™. #energy #healing #innovationinhealthcare #innovationecosystem  #tesla #innovation #graviticmodulation #paradigmshift #paradigm #spacetravel
+This is a funny quote...
+
+“there’s been limited progress in the world of atoms”.
+
+Just wait until the world understands the implications of the non-physical C-energy Units and T-energy Units which create atoms and all forms of P-energy via the governing interactions, forces, and processes of the CTP Energy Cycle™. #energy #healing #innovationinhealthcare #innovationecosystem  #tesla #innovation #graviticmodulation #paradigmshift #paradigm #spacetravel

@@ -7,5 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-"Have the science required for intergalactic space travel. "
-"Humankind can aim for the stars."
+"Have the science required for intergalactic space travel.
+
+Humankind can aim for the stars."
