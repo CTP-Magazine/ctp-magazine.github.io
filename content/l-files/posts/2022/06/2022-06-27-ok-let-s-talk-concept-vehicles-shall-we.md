@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Ok. Let's talk concept vehicles - shall we? "
-""
-"If YOU were a ticket-buying customer - would you rather purchase a ticket on this big lumbering piece of garbage?"
-""
-"Or a ticket on a proper CTP Spaceliner to Butterfly Nebula and then stop by the Sombrero Galaxy?
+Ok. Let's talk concept vehicles - shall we?
+
+If YOU were a ticket-buying customer - would you rather purchase a ticket on this big lumbering piece of garbage?
+
+Or a ticket on a proper CTP Spaceliner to Butterfly Nebula and then stop by the Sombrero Galaxy?

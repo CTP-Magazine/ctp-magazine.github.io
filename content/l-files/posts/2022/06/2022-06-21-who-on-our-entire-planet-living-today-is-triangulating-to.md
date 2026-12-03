@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Who on our entire planet living today - is triangulating to achieve intergalactic space travel within the next 20 years? #travel "
-""
-""especially if you triangulate with others"
+Who on our entire planet living today - is triangulating to achieve intergalactic space travel within the next 20 years? #travel
+
+"especially if you triangulate with others"

@@ -9,7 +9,6 @@ lane: "space"
 placeholder: "Image for the linked article \u2014 description to be filled in."
 ---
 
-The entire physical universe is but one C-energy Frequency Range. "
-""
-""
-"Hubble Deep Field: This photo was taken by focusing the Hubble Telescope in the emptiest part of space for 10 days. Every blip in this photo is not a star, it's an entire galaxy More: https://cutt.ly/qKhMh0F
+The entire physical universe is but one C-energy Frequency Range.
+
+Hubble Deep Field: This photo was taken by focusing the Hubble Telescope in the emptiest part of space for 10 days. Every blip in this photo is not a star, it's an entire galaxy More: https://cutt.ly/qKhMh0F

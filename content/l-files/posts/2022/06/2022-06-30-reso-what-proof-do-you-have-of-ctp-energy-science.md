@@ -9,10 +9,10 @@ lane: "general"
 placeholder: "Image for the linked article \u2014 description to be filled in."
 ---
 
-"Reso, what proof do you have of CTP Energy Science?" they oft demand."
-""
-"Clear daylight CE1 sightings accounting for CTP gravitic modulation craft in action seen by entire groups of people."
-""
-"One can dismiss the evidence if they wish - denial and skepticism does not alter the evidence."
-""
-"#energy #science #people #accounting
+"Reso, what proof do you have of CTP Energy Science?" they oft demand.
+
+Clear daylight CE1 sightings accounting for CTP gravitic modulation craft in action seen by entire groups of people.
+
+One can dismiss the evidence if they wish - denial and skepticism does not alter the evidence.
+
+\#energy #science #people #accounting

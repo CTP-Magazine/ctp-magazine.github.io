@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Obviously, these are spotlights from a local casino <_<"
-""
-"lol"
-""
-"https://lnkd.in/gNMdaEkp
+Obviously, these are spotlights from a local casino <_<
+
+lol
+
+https://lnkd.in/gNMdaEkp

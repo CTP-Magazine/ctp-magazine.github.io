@@ -7,5 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-FTL space travel does not involve speed. "
-"Special Relativity is bypassed altogether.
+FTL space travel does not involve speed.
+
+Special Relativity is bypassed altogether.

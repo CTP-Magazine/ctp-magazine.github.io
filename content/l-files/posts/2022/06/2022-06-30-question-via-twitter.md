@@ -7,14 +7,16 @@ c-domain-topics: ["CTP", "UFOs"]
 lane: "disclosure"
 ---
 
-Question via Twitter"
-""
-"Greg Black"
-"@gregblack_ET"
-""
-"Replying to @resofactor"
-"How do you know that ALL UFOs use the same science?"
-""
-"The CTP Energy Science principles are universal as much as our understanding of E=mc2 or application of the CTP Energy Cycle™ is universal at this level of development. - CTP Reply Dept "
-""
-"#energy #science #development
+Question via Twitter
+
+Greg Black
+
+@gregblack_ET
+
+Replying to @resofactor
+
+How do you know that ALL UFOs use the same science?
+
+The CTP Energy Science principles are universal as much as our understanding of E=mc2 or application of the CTP Energy Cycle™ is universal at this level of development. - CTP Reply Dept
+
+\#energy #science #development

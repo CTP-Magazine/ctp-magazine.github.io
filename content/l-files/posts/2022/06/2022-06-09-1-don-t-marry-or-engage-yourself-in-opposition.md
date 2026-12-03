@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-\#1 don't marry or engage yourself in opposition. "
-"They have NOTHING for you.
+\#1 don't marry or engage yourself in opposition.
+
+They have NOTHING for you.

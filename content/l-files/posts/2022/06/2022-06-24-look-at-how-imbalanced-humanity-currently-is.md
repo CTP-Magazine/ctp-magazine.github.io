@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Look at how imbalanced humanity currently is. "
-""
-"Just imagine if humankind were to align itself with truly higher and yes, spiritual principles. What could we achieve? For one, our energy requirements would be met. We would travel the cosmos."
-""
-"What can CTP Energy Science achieve just within one generation or less? Will we ever know?
+Look at how imbalanced humanity currently is.
+
+Just imagine if humankind were to align itself with truly higher and yes, spiritual principles. What could we achieve? For one, our energy requirements would be met. We would travel the cosmos.
+
+What can CTP Energy Science achieve just within one generation or less? Will we ever know?

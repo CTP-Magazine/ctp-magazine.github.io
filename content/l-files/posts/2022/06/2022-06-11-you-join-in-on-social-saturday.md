@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-You join in on Social Saturday."
-""
-"#SocialSaturday is the biggest and best weekly event on LinkedIn. It is designed to help you build a community and grow your network. #network #community #event #linkedin
+You join in on Social Saturday.
+
+\#SocialSaturday is the biggest and best weekly event on LinkedIn. It is designed to help you build a community and grow your network. #network #community #event #linkedin

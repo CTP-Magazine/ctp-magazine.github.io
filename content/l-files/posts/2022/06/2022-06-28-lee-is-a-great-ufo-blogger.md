@@ -7,5 +7,6 @@ c-domain-topics: ["UFOs"]
 lane: "disclosure"
 ---
 
-Lee is a great UFO blogger. "
-"Please follow his site/RSS Feed if you're into these topics.
+Lee is a great UFO blogger.
+
+Please follow his site/RSS Feed if you're into these topics.

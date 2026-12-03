@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Filling out pitch deck applications and online forms for VCs via their websites is about as productive as "Apply Online Today!" on most major corporate websites. "
-""
-"Not interested in filling out your damned webforms. Can find backers elsewhere. Not a productive way to begin."
-""
-""This is the way everyone else has to do it." I'm not everyone else.
+Filling out pitch deck applications and online forms for VCs via their websites is about as productive as "Apply Online Today!" on most major corporate websites.
+
+Not interested in filling out your damned webforms. Can find backers elsewhere. Not a productive way to begin.
+
+"This is the way everyone else has to do it." I'm not everyone else.

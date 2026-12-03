@@ -9,15 +9,14 @@ lane: "general"
 placeholder: "Image for the linked article \u2014 description to be filled in."
 ---
 
-MPIS or MPS will be a growth industry in the coming decade. Many CTP Energy Systems components will also benefit from MPIS/MPS."
-""
-"A number of our ideas for new alloys (at this stage) and new materials sciences and materials processing are new alloys intended for their non-physical C & T properties in relation to CEMAS™ and CEMAS™-based applications for CTP Energy Science. "
-""
-""
-""Mr Bacon continued: “Say you’re making an aluminium alloy. On Earth if you’re mixing the metals together they will separate into two layers with the heavy lead below and the aluminium at the top. But in microgravity you don’t have that problem and you can actually mix them together properly.""
-""
-"https://lnkd.in/gJAbwz2P"
-""
-"Related article by Drazen (https://lnkd.in/gG5d_bk2)"
-""
-"#energy #science #growth #stage
+MPIS or MPS will be a growth industry in the coming decade. Many CTP Energy Systems components will also benefit from MPIS/MPS.
+
+A number of our ideas for new alloys (at this stage) and new materials sciences and materials processing are new alloys intended for their non-physical C & T properties in relation to CEMAS™ and CEMAS™-based applications for CTP Energy Science.
+
+"Mr Bacon continued: “Say you’re making an aluminium alloy. On Earth if you’re mixing the metals together they will separate into two layers with the heavy lead below and the aluminium at the top. But in microgravity you don’t have that problem and you can actually mix them together properly."
+
+https://lnkd.in/gJAbwz2P
+
+Related article by Drazen [link](https://lnkd.in/gG5d_bk2)
+
+\#energy #science #growth #stage

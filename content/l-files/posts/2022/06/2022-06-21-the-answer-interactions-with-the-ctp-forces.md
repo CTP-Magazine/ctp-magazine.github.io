@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "UFOs"]
 lane: "disclosure"
 ---
 
-The answer: interactions with the CTP forces. "
-""
-"Most posts I see on LinkedIn, Twitter, the #ufotwitter #uaptwitter hashes on Twitter, Skinwalker Ranch, History Channel, Ancient Aliens, Luis Elizondo, Jeremy Corbell, Steven Greer, the recent congressional hearings, etc. regarding UFOs... that's all part of the dog and pony show."
-""
-""studied the UFO reports with the intention of determining UFO propulsion methods."
+The answer: interactions with the CTP forces.
+
+Most posts I see on LinkedIn, Twitter, the #ufotwitter #uaptwitter hashes on Twitter, Skinwalker Ranch, History Channel, Ancient Aliens, Luis Elizondo, Jeremy Corbell, Steven Greer, the recent congressional hearings, etc. regarding UFOs... that's all part of the dog and pony show.
+
+"studied the UFO reports with the intention of determining UFO propulsion methods."

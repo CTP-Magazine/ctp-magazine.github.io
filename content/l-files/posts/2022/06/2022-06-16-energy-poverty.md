@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Article image: Taoiseach says Budget to focus on rising cost of living (RT\u00c9)"
 ---
 
-"Energy poverty""
-""
-"https://lnkd.in/gex45iUg
+"Energy poverty"
+
+https://lnkd.in/gex45iUg

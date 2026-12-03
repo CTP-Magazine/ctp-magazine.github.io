@@ -7,10 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-We need to R&D new decentralized power systems that are self-producing and not tied to a grid. "
-""
-"And I am NOT referring to wind, solar, or the mainstay of popular renewables. I am referring to NEW alternatives to explore."
-""
-"Such as? Good question. “Would You Like to Know More?”"
-""
-"#solar #renewables #like #power #decentralization
+We need to R&D new decentralized power systems that are self-producing and not tied to a grid.
+
+And I am NOT referring to wind, solar, or the mainstay of popular renewables. I am referring to NEW alternatives to explore.
+
+Such as? Good question. “Would You Like to Know More?”
+
+\#solar #renewables #like #power #decentralization

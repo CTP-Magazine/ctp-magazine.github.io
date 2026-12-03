@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Trust the science" - turns out there's a judge in California that ruled "bees can be fish". Thus, bumble bees can be fish! "
-""
-"Check please! Ight! Imma head out.
+"Trust the science" - turns out there's a judge in California that ruled "bees can be fish". Thus, bumble bees can be fish!
+
+Check please! Ight! Imma head out.

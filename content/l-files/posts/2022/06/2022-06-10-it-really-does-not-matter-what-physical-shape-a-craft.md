@@ -7,9 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-It really does not matter what physical shape a craft has that is visiting Earth. All advanced civilizations of C-domain utilize CTP Energy Science in all of their propulsion systems. "
-""
-"T-energy codes gravity.: a truly universal principle."
-""
-""
-"#energy #science
+It really does not matter what physical shape a craft has that is visiting Earth. All advanced civilizations of C-domain utilize CTP Energy Science in all of their propulsion systems.
+
+T-energy codes gravity.: a truly universal principle.
+
+\#energy #science

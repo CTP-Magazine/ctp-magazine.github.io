@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Want to go faster than chemical based or nuclear rocketry, ion drive, or any other alternative form of p-energy propulsion systems proposals ever imagined? "
-""
-"CTP Energy Gravitic Propulsion.
+Want to go faster than chemical based or nuclear rocketry, ion drive, or any other alternative form of p-energy propulsion systems proposals ever imagined?
+
+CTP Energy Gravitic Propulsion.

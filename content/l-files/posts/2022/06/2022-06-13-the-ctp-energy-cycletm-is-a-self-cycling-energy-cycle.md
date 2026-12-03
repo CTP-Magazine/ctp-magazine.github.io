@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-The CTP Energy Cycle™ is a self-cycling energy cycle. Applied to physical spacecraft it means fuelless spaceflight."
-""
-"Greater speeds possible, greater safety, greater efficiency, and reduced costs.
+The CTP Energy Cycle™ is a self-cycling energy cycle. Applied to physical spacecraft it means fuelless spaceflight.
+
+Greater speeds possible, greater safety, greater efficiency, and reduced costs.

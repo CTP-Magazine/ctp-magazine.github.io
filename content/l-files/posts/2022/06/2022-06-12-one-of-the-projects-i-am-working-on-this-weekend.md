@@ -7,10 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-One of the projects I am working on this weekend is one of the first CTP Energy Systems prototypes since Drazen's era of CTP Energy et al in almost 20 years."
-""
-"Basics of a CEMAS™ Healer, Tier 1: prototype; all procured for under $100 USD. "
-""
-"While not necessarily indicative of all of the other CTP Energy Systems allotments or R&D costs or manufacturing costs to be incurred to make other CTP Energy Systems units - highlights the efficiency of CTP Energy Science in scale and scope. "
-""
-"CTP Energy Science will be/is more cost-effective than any of our contemporaries or competition in many industries the world over. #projects #energy #science
+One of the projects I am working on this weekend is one of the first CTP Energy Systems prototypes since Drazen's era of CTP Energy et al in almost 20 years.
+
+Basics of a CEMAS™ Healer, Tier 1: prototype; all procured for under $100 USD.
+
+While not necessarily indicative of all of the other CTP Energy Systems allotments or R&D costs or manufacturing costs to be incurred to make other CTP Energy Systems units - highlights the efficiency of CTP Energy Science in scale and scope.
+
+CTP Energy Science will be/is more cost-effective than any of our contemporaries or competition in many industries the world over. #projects #energy #science

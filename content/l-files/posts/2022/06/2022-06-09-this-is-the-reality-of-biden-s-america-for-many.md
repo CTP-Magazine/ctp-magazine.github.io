@@ -7,10 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-This is the reality of Biden's America for many."
-""
-"We live in a world with CERN accelerators, cloud computing, eVTOLs, the capability to put humans into Low Earth Orbit, and incredible living standards for a select few. Yet we still have not advanced far enough. "
-""
-""
-""
-"https://lnkd.in/gsYseEtf
+This is the reality of Biden's America for many.
+
+We live in a world with CERN accelerators, cloud computing, eVTOLs, the capability to put humans into Low Earth Orbit, and incredible living standards for a select few. Yet we still have not advanced far enough.
+
+https://lnkd.in/gsYseEtf

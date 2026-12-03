@@ -7,4 +7,4 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-“Our virtues and our failings are inseparable, like force and matter. When they separate, man is no more.” - Nikola Tesla
+“Our virtues and our failings are inseparable, like force and matter. When they separate, man is no more.” - Nikola Tesla

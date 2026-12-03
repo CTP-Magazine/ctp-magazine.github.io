@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-How will CTP Energy Science be used for reforestation? "
-""
-"#energy #science
+How will CTP Energy Science be used for reforestation?
+
+\#energy #science

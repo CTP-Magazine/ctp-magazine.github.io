@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-For all the skeptics and naysayers that think to themselves "Reso, what have you got?" "Yea, just what I thought... you have nothing.""
-""
-"CTP Energy Science has the future. #energy #science #future "
-""
-"The big things always start with the vision, first.
+For all the skeptics and naysayers that think to themselves "Reso, what have you got?" "Yea, just what I thought... you have nothing."
+
+CTP Energy Science has the future. #energy #science #future
+
+The big things always start with the vision, first.

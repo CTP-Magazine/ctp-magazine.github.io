@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Reso, what proof do you have of CTP Energy Science?" they oft demand."
-""
-"If you click the link for this blog entry and review the pictures of several craft captured through the post, what do they ALL have in common? They're "floating" without any visible means of propulsion. "
-""
-"All of these craft utilize the CTP Energy Cycle™ in order to modulate the CTP gravitic forces for propulsion.
+"Reso, what proof do you have of CTP Energy Science?" they oft demand.
+
+If you click the link for this blog entry and review the pictures of several craft captured through the post, what do they ALL have in common? They're "floating" without any visible means of propulsion.
+
+All of these craft utilize the CTP Energy Cycle™ in order to modulate the CTP gravitic forces for propulsion.

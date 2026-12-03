@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Clearly a "glowing weather balloon" lol"
-""
-"https://lnkd.in/gtCUYwSP
+Clearly a "glowing weather balloon" lol
+
+https://lnkd.in/gtCUYwSP

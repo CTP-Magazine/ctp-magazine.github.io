@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-It's a CTP Energy-powered spaceliner. "
-""
-"Just imagine if someone wanted to do the R&D required to eventually fabricate, manufacture, and place such vessels into service? Where could humanity travel?"
-""
-"BTW - such craft will require Tier 10 on the CEMAS™ Factor Scale relative to CeAMP and CePOW. #energy #travel #spacetravel #innovation
+It's a CTP Energy-powered spaceliner.
+
+Just imagine if someone wanted to do the R&D required to eventually fabricate, manufacture, and place such vessels into service? Where could humanity travel?
+
+BTW - such craft will require Tier 10 on the CEMAS™ Factor Scale relative to CeAMP and CePOW. #energy #travel #spacetravel #innovation

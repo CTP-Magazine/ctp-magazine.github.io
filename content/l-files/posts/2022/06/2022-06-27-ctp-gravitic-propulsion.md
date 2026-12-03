@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-CTP Gravitic Propulsion "
-""
-"https://lnkd.in/g8488Jtg #scienceandenvironment
+CTP Gravitic Propulsion
+
+https://lnkd.in/g8488Jtg #scienceandenvironment

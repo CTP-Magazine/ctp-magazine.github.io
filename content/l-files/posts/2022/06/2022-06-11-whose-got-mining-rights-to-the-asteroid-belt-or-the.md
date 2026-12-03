@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Whose got mining rights to the asteroid belt or the universe? "
-""
-"#mining
+Whose got mining rights to the asteroid belt or the universe?
+
+\#mining

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Mars is not an ideal planetary settlement option regardless of what the clickbait and trade sites say. Think of the worst environmental conditions on Earth. Mars is much worse and at - 62% gravity."
-""
-"Proposed CTP craft using CeFM to travel to and explore exoplanetary bodies similar to Earth remains our best option and best hope. #travel #environmental
+Mars is not an ideal planetary settlement option regardless of what the clickbait and trade sites say. Think of the worst environmental conditions on Earth. Mars is much worse and at - 62% gravity.
+
+Proposed CTP craft using CeFM to travel to and explore exoplanetary bodies similar to Earth remains our best option and best hope. #travel #environmental

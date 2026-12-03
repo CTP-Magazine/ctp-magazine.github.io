@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-One of the social stigmas I see on LinkedIn - we can have congressional hearings on UAPs and others sharing mainstream news articles regarding UAPs; however, as part of a mission objective or project..., that's a no-no because no one could have figured out the science behind these crafts' operations or propulsion systems."
-""
-"And CTP Energy Science? or Drazen? What's that? Who's that? Doesn't count. "
-""
-" #projects #science
+One of the social stigmas I see on LinkedIn - we can have congressional hearings on UAPs and others sharing mainstream news articles regarding UAPs; however, as part of a mission objective or project..., that's a no-no because no one could have figured out the science behind these crafts' operations or propulsion systems.
+
+And CTP Energy Science? or Drazen? What's that? Who's that? Doesn't count.
+
+ #projects #science

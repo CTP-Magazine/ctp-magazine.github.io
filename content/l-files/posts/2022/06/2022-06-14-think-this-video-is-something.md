@@ -7,10 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Think this video is something? "
-""
-"Just wait until we get to the point of in-depth talks and lectures, discussing how combinations of various CTP Energy Systems work and how the principles of the GCF Locator™ all work together."
-""
-"#energy #work #video #lecture "
-""
-"https://lnkd.in/g_Cw4HMP
+Think this video is something?
+
+Just wait until we get to the point of in-depth talks and lectures, discussing how combinations of various CTP Energy Systems work and how the principles of the GCF Locator™ all work together.
+
+\#energy #work #video #lecture
+
+https://lnkd.in/g_Cw4HMP

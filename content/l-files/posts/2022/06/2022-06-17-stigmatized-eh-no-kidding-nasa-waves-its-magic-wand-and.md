@@ -1,5 +1,5 @@
 ---
-title: "Stigmatized Eh? No Kidding! NASA Waves Its Magic Wand and Then Becomes Public Writ. an Independent r"
+title: "Stigmatized Eh? No Kidding! NASA Waves Its Magic Wand and Then Becomes Public Writ. An Independent r"
 date: 2022-06-17T14:15:04-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6943566692287471616"
 hashtags: []

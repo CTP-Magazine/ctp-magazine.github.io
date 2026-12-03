@@ -7,10 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-T-codes code matter into the C-energy Frequency Range that defines our physical universe, or it doesn't. "
-""
-"Bernard 68 Void, a 330 Million lightyear diameter expanse exemplifies this CTP Energy Science principle. #energy #science "
-""
-""
-""
-"https://lnkd.in/gsScUeqh
+T-codes code matter into the C-energy Frequency Range that defines our physical universe, or it doesn't.
+
+Bernard 68 Void, a 330 Million lightyear diameter expanse exemplifies this CTP Energy Science principle. #energy #science
+
+https://lnkd.in/gsScUeqh

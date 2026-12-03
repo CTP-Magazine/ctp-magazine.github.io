@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-There are six forces of nature:"
-""
-"The 4 Fundamental Forces of Nature and then the non-physical C and T forces behind the rest of the 4 Fundamental Forces.
+There are six forces of nature:
+
+The 4 Fundamental Forces of Nature and then the non-physical C and T forces behind the rest of the 4 Fundamental Forces.

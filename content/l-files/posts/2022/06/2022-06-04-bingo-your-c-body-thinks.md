@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Bingo. Your C-body "thinks". "
-""
-"However, the materialists and the reductionists want others to believe and think otherwise that their narrative is the only one.
+Bingo. Your C-body "thinks".
+
+However, the materialists and the reductionists want others to believe and think otherwise that their narrative is the only one.

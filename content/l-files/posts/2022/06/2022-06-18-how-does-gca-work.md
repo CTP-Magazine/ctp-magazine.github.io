@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-How does GCA work?"
-"What is its relationship to (anti)gravity?
+How does GCA work?
+
+What is its relationship to (anti)gravity?

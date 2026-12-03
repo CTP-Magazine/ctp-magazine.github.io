@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Try this one on:"
-"I have the science of the next century.
+Try this one on:
+
+I have the science of the next century.

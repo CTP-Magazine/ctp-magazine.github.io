@@ -7,13 +7,14 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-One of Håvard Lillebo's LinkedIn tips..."
-""
-""5) Provide public shoutouts to people you look up to""
-""
-"I would rather not look up to anyone. "
-"I would rather not look down on anyone."
-""
-""
-"I would much rather look out into the future, even if alone in my gaze. "
-"#people #linkedin #future
+One of Håvard Lillebo's LinkedIn tips...
+
+"5) Provide public shoutouts to people you look up to"
+
+I would rather not look up to anyone.
+
+I would rather not look down on anyone.
+
+I would much rather look out into the future, even if alone in my gaze.
+
+\#people #linkedin #future

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-The physical universe we observe is (de)created constantly by the governing interactions, forces, and processes of the CTP Energy Cycle™."
-""
-"Big Bang Cosmology to theories of dark matter to dark energy to wormholes - are now all inherently flawed, outdated, and fundamentally obsolete. #energy
+The physical universe we observe is (de)created constantly by the governing interactions, forces, and processes of the CTP Energy Cycle™.
+
+Big Bang Cosmology to theories of dark matter to dark energy to wormholes - are now all inherently flawed, outdated, and fundamentally obsolete. #energy

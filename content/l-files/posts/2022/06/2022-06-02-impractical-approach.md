@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Impractical approach. "
-""
-"Our asteroid mining projects would be the most common sense. Little to no launch costs. No fuel consumption. Faster delivery schedule.
+Impractical approach.
+
+Our asteroid mining projects would be the most common sense. Little to no launch costs. No fuel consumption. Faster delivery schedule.

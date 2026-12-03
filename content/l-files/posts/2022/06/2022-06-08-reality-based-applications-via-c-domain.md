@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Reality-based applications via C-domain.""
-""
-"Guess what that means?
+"Reality-based applications via C-domain."
+
+Guess what that means?

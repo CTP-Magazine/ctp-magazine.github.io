@@ -7,7 +7,8 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Eventually, we will become more efficient than SpaceX."
-""
-"Our proposed CTP space systems will burn no fuel. "
-"How does that sound for space launch efficiency?
+Eventually, we will become more efficient than SpaceX.
+
+Our proposed CTP space systems will burn no fuel.
+
+How does that sound for space launch efficiency?

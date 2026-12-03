@@ -7,14 +7,16 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-Non-physical C-energy has no mass."
-""
-"Wojtek Martyniak"
-"Author"
-"Msc Engineer at Self-Employed"
-""
-""What actually creates thoughts, what they are, and how the brain can be spontaneously stimulated by them is a scientific mystery.""
-""
-"The non-physical C-energy Units of the non-physical C-body are what generate thoughts and where our memories are ultimately stored. "
-""
-"#energy #thoughts #thought #consciousness #memories
+Non-physical C-energy has no mass.
+
+Wojtek Martyniak
+
+Author
+
+Msc Engineer at Self-Employed
+
+"What actually creates thoughts, what they are, and how the brain can be spontaneously stimulated by them is a scientific mystery."
+
+The non-physical C-energy Units of the non-physical C-body are what generate thoughts and where our memories are ultimately stored.
+
+\#energy #thoughts #thought #consciousness #memories

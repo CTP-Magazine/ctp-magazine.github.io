@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-How much gold is in the asteroid belt? Possibly other worlds?"
-""
-"What is the potential valuation of a company that could reach planets across the fabric of our very universe? Reach other galaxies? To include nth exoplanetary bodies across creation?
+How much gold is in the asteroid belt? Possibly other worlds?
+
+What is the potential valuation of a company that could reach planets across the fabric of our very universe? Reach other galaxies? To include nth exoplanetary bodies across creation?

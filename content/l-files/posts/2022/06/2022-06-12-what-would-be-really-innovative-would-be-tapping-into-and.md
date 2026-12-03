@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-What would be really innovative would be tapping into and utilizing the CTP Energy Cycle™ directly, and by-passing the solar panels, the electrical charging station, and the EV batteries altogether. "
-""
-"#energy #solar #electrical #batteries
+What would be really innovative would be tapping into and utilizing the CTP Energy Cycle™ directly, and by-passing the solar panels, the electrical charging station, and the EV batteries altogether.
+
+\#energy #solar #electrical #batteries

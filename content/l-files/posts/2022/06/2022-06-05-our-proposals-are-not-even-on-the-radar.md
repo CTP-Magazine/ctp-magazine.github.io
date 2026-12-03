@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Our proposals are not even on the radar "
-""
-"https://lnkd.in/gggJEe9t
+Our proposals are not even on the radar
+
+https://lnkd.in/gggJEe9t

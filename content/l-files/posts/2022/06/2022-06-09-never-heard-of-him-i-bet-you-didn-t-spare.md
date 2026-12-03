@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Never heard of him" - I bet you didn't spare the worst aspects of his demise. Bet you all also, you've never heard of what Drazen discovered: The science of reality, itself. The world was not ready."
-""
-"Drazen Premate is the 1st Generational Heir to Nikola Tesla, himself."
-""
-"If no one else the world over, Drazen, ever remembers you, I will.
+"Never heard of him" - I bet you didn't spare the worst aspects of his demise. Bet you all also, you've never heard of what Drazen discovered: The science of reality, itself. The world was not ready.
+
+Drazen Premate is the 1st Generational Heir to Nikola Tesla, himself.
+
+If no one else the world over, Drazen, ever remembers you, I will.

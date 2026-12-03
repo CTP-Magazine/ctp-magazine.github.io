@@ -7,7 +7,8 @@ c-domain-topics: ["UFOs"]
 lane: "disclosure"
 ---
 
-"UFOs? Seriously? Hey Reso, you're crazy!""
-"Definitely onto something. "
-""
-"Thank you. #thankyou
+"UFOs? Seriously? Hey Reso, you're crazy!"
+
+Definitely onto something.
+
+Thank you. #thankyou

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-CTP Energy Science is the science of the next century. What CTP can avail and offer the future of humanity is what I am committed to."
-""
-"#energy #science #future
+CTP Energy Science is the science of the next century. What CTP can avail and offer the future of humanity is what I am committed to.
+
+\#energy #science #future

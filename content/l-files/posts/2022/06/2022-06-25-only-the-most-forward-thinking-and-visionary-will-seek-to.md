@@ -7,17 +7,24 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Only the most forward-thinking and visionary will seek to understand our proposals. Thank you, Wendy!"
-""
-"Of special note..."
-"👍. Repels your wrong-fit people (this is a good thing!)"
-""
-"Kudos to..."
-"👍 Builds your audience"
-"👍 Lights up your perfect people."
-"👍. Repels your wrong-fit people (this is a good thing!)"
-"👍 Shows the world how smart you are on your subject."
-"👍 Builds creativity - the more you say, the more ideas you find."
-"👍 Attracts clients salivating for your next-level paid brilliance."
-""
-"#thankyou #kudos #people #creativity
+Only the most forward-thinking and visionary will seek to understand our proposals. Thank you, Wendy!
+
+Of special note...
+
+👍. Repels your wrong-fit people (this is a good thing!)
+
+Kudos to...
+
+👍 Builds your audience
+
+👍 Lights up your perfect people.
+
+👍. Repels your wrong-fit people (this is a good thing!)
+
+👍 Shows the world how smart you are on your subject.
+
+👍 Builds creativity - the more you say, the more ideas you find.
+
+👍 Attracts clients salivating for your next-level paid brilliance.
+
+\#thankyou #kudos #people #creativity

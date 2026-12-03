@@ -7,9 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Nikola Tesla foretold the discovery of Drazen's CTP Energy Science nearly over a century ago. #energy #science #tesla"
-""
-""
-""The day science begins to study non-physical phenomena, "
-"it will make more progress in one decade,"
-"than in all the previous centuries of its existence." - Nikola Tesla.
+Nikola Tesla foretold the discovery of Drazen's CTP Energy Science nearly over a century ago. #energy #science #tesla
+
+"The day science begins to study non-physical phenomena,
+
+it will make more progress in one decade,
+
+than in all the previous centuries of its existence." - Nikola Tesla.

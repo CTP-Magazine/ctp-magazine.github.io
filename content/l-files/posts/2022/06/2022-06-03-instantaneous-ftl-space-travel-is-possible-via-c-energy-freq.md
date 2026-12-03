@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Instantaneous FTL space travel is possible via C-energy Frequency Modulation™ means deep space hibernation and stasis chambers are not required. "
-""
-"I've said it time and time again: for advanced civilizations to reach Earth via C-energy Frequency Modulation used by CTP Energy-powered craft..."
-""
-"...for them traveling millions of light-years in an instant is as easy as us going to our local corner 7/11. #energy #travel
+Instantaneous FTL space travel is possible via C-energy Frequency Modulation™ means deep space hibernation and stasis chambers are not required.
+
+I've said it time and time again: for advanced civilizations to reach Earth via C-energy Frequency Modulation used by CTP Energy-powered craft...
+
+...for them traveling millions of light-years in an instant is as easy as us going to our local corner 7/11. #energy #travel

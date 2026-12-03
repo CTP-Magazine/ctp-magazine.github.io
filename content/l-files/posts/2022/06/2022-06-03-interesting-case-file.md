@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Interesting case file"
-""
-"https://lnkd.in/g8kzJx5m
+Interesting case file
+
+https://lnkd.in/g8kzJx5m

@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Why aren't we using self-cycling energy, yet?"
-"What's that Reso?
+Why aren't we using self-cycling energy, yet?
+
+What's that Reso?

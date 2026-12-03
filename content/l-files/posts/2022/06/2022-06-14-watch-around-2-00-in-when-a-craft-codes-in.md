@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Watch around 2:00 in when a craft "codes in" via T-energy near the center-left part of the screen. CeFM in action. "
-""
-"https://lnkd.in/geeUUqqq
+Watch around 2:00 in when a craft "codes in" via T-energy near the center-left part of the screen. CeFM in action.
+
+https://lnkd.in/geeUUqqq

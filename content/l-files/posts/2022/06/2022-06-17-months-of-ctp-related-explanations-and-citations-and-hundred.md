@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Months of CTP-related explanations and citations and hundreds of posts..."
-""
-"Just like hundreds of years ago when the church authorities viewed Jupiter's moons through Galileo's telescope, even with evidence for CTP Energy Science staring many of them in the face..."
-""
-""We don't see anything. There is no CTP". Such is the nature of new ideas and new vision - resistance goes hand in hand. "I don't see any moons."
+Months of CTP-related explanations and citations and hundreds of posts...
+
+Just like hundreds of years ago when the church authorities viewed Jupiter's moons through Galileo's telescope, even with evidence for CTP Energy Science staring many of them in the face...
+
+"We don't see anything. There is no CTP". Such is the nature of new ideas and new vision - resistance goes hand in hand. "I don't see any moons."

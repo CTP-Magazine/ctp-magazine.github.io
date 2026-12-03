@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Everything about CTP Energy Science ultimately comes down to a relatively few simple factors... "
-""
-"Researching the C-energy is one thing. After that, it all really just comes down to C-energy Amplification via CEMAS™ for various CTP-related applications. "
-""
-"#energy #science
+Everything about CTP Energy Science ultimately comes down to a relatively few simple factors...
+
+Researching the C-energy is one thing. After that, it all really just comes down to C-energy Amplification via CEMAS™ for various CTP-related applications.
+
+\#energy #science

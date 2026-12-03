@@ -7,6 +7,6 @@ c-domain-topics: ["UFOs"]
 lane: "disclosure"
 ---
 
-"Have the science used by UFOs." does that have the right ring to it? Or... "have the science of UFOs" "
-""
-"PLMK in comments. #science
+"Have the science used by UFOs." does that have the right ring to it? Or... "have the science of UFOs"
+
+PLMK in comments. #science

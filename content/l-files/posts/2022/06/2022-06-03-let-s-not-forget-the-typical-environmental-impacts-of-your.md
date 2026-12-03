@@ -7,8 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Let's not forget the typical "environmental impacts" of your typical space launch. "
-""
-"#sustainability #sustainable #environment #environmental "
-""
-"https://lnkd.in/gU8D7wrv
+Let's not forget the typical "environmental impacts" of your typical space launch.
+
+\#sustainability #sustainable #environment #environmental
+
+https://lnkd.in/gU8D7wrv

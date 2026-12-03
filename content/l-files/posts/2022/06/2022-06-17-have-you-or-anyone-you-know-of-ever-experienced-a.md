@@ -9,10 +9,10 @@ lane: "general"
 placeholder: "Product image: Amazon listing"
 ---
 
-Have you or anyone you know of ever experienced a "miraculous healing" of a physical ailment or condition "by God" or means that no conventional science or medicine can explain?"
-""
-"What we refer to as CePAT within the curriculum of CTP Energy Science is directly related to this phenomenon many cannot explain through conventional means."
-""
-"3rd party published book, citations, references, bibliography, etc. provided within."
-""
-"https://amzn.to/3ObJlpM
+Have you or anyone you know of ever experienced a "miraculous healing" of a physical ailment or condition "by God" or means that no conventional science or medicine can explain?
+
+What we refer to as CePAT within the curriculum of CTP Energy Science is directly related to this phenomenon many cannot explain through conventional means.
+
+3rd party published book, citations, references, bibliography, etc. provided within.
+
+https://amzn.to/3ObJlpM

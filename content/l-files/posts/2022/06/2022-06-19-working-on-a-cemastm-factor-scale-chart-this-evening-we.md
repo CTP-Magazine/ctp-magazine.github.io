@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Working on a CEMAS™ Factor Scale chart this evening. We will highlight and illustrate various CEMAS™ power tiers for many of the higher-end CEMAS™ requirements for the later CTP-based space propulsion systems. This part is easy."
-""
-"The biggest challenge figuring out "where" CEMAS™ tiers will graduate out under Tier 5 (0-4), for other bio and life sciences applications, environmental remediation, or C-domain Communication™ levels required. "
-""
-"#lifesciences #environmental #communication #power
+Working on a CEMAS™ Factor Scale chart this evening. We will highlight and illustrate various CEMAS™ power tiers for many of the higher-end CEMAS™ requirements for the later CTP-based space propulsion systems. This part is easy.
+
+The biggest challenge figuring out "where" CEMAS™ tiers will graduate out under Tier 5 (0-4), for other bio and life sciences applications, environmental remediation, or C-domain Communication™ levels required.
+
+\#lifesciences #environmental #communication #power

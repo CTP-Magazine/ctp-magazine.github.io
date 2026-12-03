@@ -7,8 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-I'll agree with her here about wasting money. Rocketry is a very inefficient means of travel and really not even possible, serviceable, or applicable for deep space travel such as reaching other star systems or other galaxies or even our system. "
-""
-"Would you rather send snail mail via the Pony Express? Or an instant email?"
-""
-"#travel #money #email
+I'll agree with her here about wasting money. Rocketry is a very inefficient means of travel and really not even possible, serviceable, or applicable for deep space travel such as reaching other star systems or other galaxies or even our system.
+
+Would you rather send snail mail via the Pony Express? Or an instant email?
+
+\#travel #money #email

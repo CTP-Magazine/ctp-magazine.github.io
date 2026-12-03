@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-When one is interfacing directly with the (sub)forces of physical reality - we are talking about an entirely different type of flight performance, possible. "
-""
-"One is no longer bound to the conventions of physics when non-physics and the non-physical CT forces of CTP Energy are engaged.
+When one is interfacing directly with the (sub)forces of physical reality - we are talking about an entirely different type of flight performance, possible.
+
+One is no longer bound to the conventions of physics when non-physics and the non-physical CT forces of CTP Energy are engaged.

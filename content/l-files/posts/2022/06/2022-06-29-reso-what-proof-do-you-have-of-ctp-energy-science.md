@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Reso, what proof do you have of CTP Energy Science?" they oft demand."
-""
-"Modulation of the CTP gravitic forces."
-""
-"Thank you Lee! Definitely NOT a military flare lol
+"Reso, what proof do you have of CTP Energy Science?" they oft demand.
+
+Modulation of the CTP gravitic forces.
+
+Thank you Lee! Definitely NOT a military flare lol

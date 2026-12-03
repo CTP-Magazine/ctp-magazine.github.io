@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-This is why Drazen's completion of the Unified Field Theory is represented by the entity we refer to as the CTP Energy Cycle and has no numbers, math, or formula. Rather Teslaian, the CTP Energy Cycle is an expression of grand unity & unification."
-""
-"#energy #unity #GUT #theoryofeverything
+This is why Drazen's completion of the Unified Field Theory is represented by the entity we refer to as the CTP Energy Cycle and has no numbers, math, or formula. Rather Teslaian, the CTP Energy Cycle is an expression of grand unity & unification.
+
+\#energy #unity #GUT #theoryofeverything

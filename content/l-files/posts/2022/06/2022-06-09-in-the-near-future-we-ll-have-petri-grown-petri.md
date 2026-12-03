@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-In the near future, we'll have petri-grown petri-milk and petri-meat. "
-""
-"When we get to GMO designer petri-babies, you'll know we'll be hitting PEAK petri-fication. lol
+In the near future, we'll have petri-grown petri-milk and petri-meat.
+
+When we get to GMO designer petri-babies, you'll know we'll be hitting PEAK petri-fication. lol

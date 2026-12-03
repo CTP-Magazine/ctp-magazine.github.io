@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-This meta-bs is nothing compared to the asteroid belt mining valuation and raw materials CTP Energy Science will lead us to the future. "
-""
-"#energy #science #mining #future
+This meta-bs is nothing compared to the asteroid belt mining valuation and raw materials CTP Energy Science will lead us to the future.
+
+\#energy #science #mining #future

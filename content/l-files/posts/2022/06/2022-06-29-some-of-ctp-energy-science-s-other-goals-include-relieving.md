@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Some of CTP Energy Science's other goals, include relieving the demands of a greatly overburdened system that cannot meet demands. New science and innovation will help humanity."
-""
-"#energy #innovation #science #help
+Some of CTP Energy Science's other goals, include relieving the demands of a greatly overburdened system that cannot meet demands. New science and innovation will help humanity.
+
+\#energy #innovation #science #help

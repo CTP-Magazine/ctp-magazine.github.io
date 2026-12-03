@@ -7,8 +7,10 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Three primary components are required to modulate the CTP gravitic forces for the propulsion of a spacecraft. They are..."
-""
-"CTP Gravity Control System™ "
-"CEMAS™ "
-"C-energy
+Three primary components are required to modulate the CTP gravitic forces for the propulsion of a spacecraft. They are...
+
+CTP Gravity Control System™
+
+CEMAS™
+
+C-energy

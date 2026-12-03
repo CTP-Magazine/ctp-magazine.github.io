@@ -9,9 +9,8 @@ lane: "space"
 placeholder: "Article image: SpaceX Vs. Blue Origin: Who Is Winning And Why? - SlashGear (SlashGear)"
 ---
 
-For a fraction of such, I foresee we can R&D and fabricate a working and fully functional CTP Energy-powered gravitic craft in a matter of years at most. Guess which spacecraft would win this race? Ante up and make a bet."
-""
-""
-""Blue Origin, along with their partners, were collectively awarded a $579 million contract in 2020 intended to help them build a human landing system for lunar missions. That contract was intended for preliminary study and not the actual construction of a craft.""
-""
-"Read More: https://lnkd.in/g4qrB9xp #construction #energy
+For a fraction of such, I foresee we can R&D and fabricate a working and fully functional CTP Energy-powered gravitic craft in a matter of years at most. Guess which spacecraft would win this race? Ante up and make a bet.
+
+"Blue Origin, along with their partners, were collectively awarded a $579 million contract in 2020 intended to help them build a human landing system for lunar missions. That contract was intended for preliminary study and not the actual construction of a craft."
+
+Read More: https://lnkd.in/g4qrB9xp #construction #energy

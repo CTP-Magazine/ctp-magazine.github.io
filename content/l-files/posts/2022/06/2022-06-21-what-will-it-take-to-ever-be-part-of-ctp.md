@@ -7,10 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-What will it take to ever be part of CTP in the new (re)foundational days for CTP Phase II after Drazen? A lot of courage, constitution, and tenacity."
-""
-"I have had to let go of several parties just between Jan-Feb that did not make the cut. Do-nothing-corporate types that just want to ride the gravy train or do not understand anything about our vision and mission at all. "
-""
-"Most of the time - they really just filter themselves out."
-""
-"Love this one case: someone I was counting on to come in as a cofounder tried telling me he would get back to me in a week. lol
+What will it take to ever be part of CTP in the new (re)foundational days for CTP Phase II after Drazen? A lot of courage, constitution, and tenacity.
+
+I have had to let go of several parties just between Jan-Feb that did not make the cut. Do-nothing-corporate types that just want to ride the gravy train or do not understand anything about our vision and mission at all.
+
+Most of the time - they really just filter themselves out.
+
+Love this one case: someone I was counting on to come in as a cofounder tried telling me he would get back to me in a week. lol

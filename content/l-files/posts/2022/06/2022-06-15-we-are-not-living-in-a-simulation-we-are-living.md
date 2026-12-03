@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-We are not living in a simulation. We are living in a "rendered" reality and we are essentially a second reality abstract layer underneath it."
-""
-"More of this will be covered when our new CTP site is published.
+We are not living in a simulation. We are living in a "rendered" reality and we are essentially a second reality abstract layer underneath it.
+
+More of this will be covered when our new CTP site is published.

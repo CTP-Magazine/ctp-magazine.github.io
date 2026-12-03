@@ -7,13 +7,16 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-Wojtek Martyniak"
-"Author"
-"Msc Engineer at Self-Employed"
-""
-"If Energy has no mass and no volume it means - we humans have endless ability/capacity to absorb INFORMATION."
-""
-"Reso Factor"
-"Very much so. After consciousness continues after physical death - the non-physical C-energy Units the C-body is made of continue on gathering more information and memories in the C-domain."
-""
-"#energy
+Wojtek Martyniak
+
+Author
+
+Msc Engineer at Self-Employed
+
+If Energy has no mass and no volume it means - we humans have endless ability/capacity to absorb INFORMATION.
+
+Reso Factor
+
+Very much so. After consciousness continues after physical death - the non-physical C-energy Units the C-body is made of continue on gathering more information and memories in the C-domain.
+
+\#energy

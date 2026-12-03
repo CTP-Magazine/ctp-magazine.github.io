@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Yes, I just dropped this one on NASA's Twitter. "
-""
-"https://lnkd.in/gjXybTqa
+Yes, I just dropped this one on NASA's Twitter.
+
+https://lnkd.in/gjXybTqa

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "UFOs"]
 lane: "disclosure"
 ---
 
-The coronal lights produced by most UFOs are a by-product of the CTP Energy forces interplay and due to T-energy interactions. "
-""
-"Much like some people can see "auras" however the T-energy interactions near a craft are immensely more stronger due to the CeAMP and CePOW radiated outwards by a CTP craft. Great post Lee. #energy #people #like
+The coronal lights produced by most UFOs are a by-product of the CTP Energy forces interplay and due to T-energy interactions.
+
+Much like some people can see "auras" however the T-energy interactions near a craft are immensely more stronger due to the CeAMP and CePOW radiated outwards by a CTP craft. Great post Lee. #energy #people #like

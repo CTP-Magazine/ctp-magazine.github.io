@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Non-physical C creates P via T. "
-""
-"All cosmological and celestial bodies begin with Group C-energy Attraction (GCA) via C-domain before being coded in via T-energy into the C-energy Frequency Range (CeFR) that defines our observable p-universe.
+Non-physical C creates P via T.
+
+All cosmological and celestial bodies begin with Group C-energy Attraction (GCA) via C-domain before being coded in via T-energy into the C-energy Frequency Range (CeFR) that defines our observable p-universe.

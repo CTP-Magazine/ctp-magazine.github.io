@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space", "Film"]
 lane: "space"
 ---
 
-CTP Energy Science is worth billions! I know I will eventually find stakeholders and backers to support our CTP Energy Science vision of the future! "
-""
-"Beyond Star Trek or science fiction or any other proposals across our planet known to date? Who wouldn't? Let's talk about mindset, LinkedIn."
-""
-"#energy #science #future #linkedin #mindset
+CTP Energy Science is worth billions! I know I will eventually find stakeholders and backers to support our CTP Energy Science vision of the future!
+
+Beyond Star Trek or science fiction or any other proposals across our planet known to date? Who wouldn't? Let's talk about mindset, LinkedIn.
+
+\#energy #science #future #linkedin #mindset

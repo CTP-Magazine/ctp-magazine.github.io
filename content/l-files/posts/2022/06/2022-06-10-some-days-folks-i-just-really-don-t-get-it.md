@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Some days, folks, I just really don't "get it". "
-"This is really something else.
+Some days, folks, I just really don't "get it".
+
+This is really something else.

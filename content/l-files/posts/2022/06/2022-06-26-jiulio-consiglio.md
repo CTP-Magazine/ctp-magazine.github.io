@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Jiulio Consiglio"
-"@JiulioConsiglio"
-""
-"There is no political solution to what is being experienced within the collective of humanity. A spiritual crisis requires a spiritual solution. #bestill #gowithin #ctpenergyscience
+Jiulio Consiglio
+
+@JiulioConsiglio
+
+There is no political solution to what is being experienced within the collective of humanity. A spiritual crisis requires a spiritual solution. #bestill #gowithin #ctpenergyscience

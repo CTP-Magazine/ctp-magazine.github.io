@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-One of the less hokey documentaries out there. "
-""
-"https://lnkd.in/gAxGuHsE
+One of the less hokey documentaries out there.
+
+https://lnkd.in/gAxGuHsE

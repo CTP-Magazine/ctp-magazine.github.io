@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Business"]
 lane: "general"
 ---
 
-Just imagine if we could use natural CTP Energy Science applications to stimulate botanical and crop growth instead frying our soil with chemical fertilizers and altering our soil's ph and composition? Some days I really think about it..."
-""
-"Maybe the best path and recourse for humanity is just to keep driving your way off of this cliff you have set in motion and CTP Energy Science never sees any support or consideration, ever?"
-""
-"#energy #science #growth #chemical
+Just imagine if we could use natural CTP Energy Science applications to stimulate botanical and crop growth instead frying our soil with chemical fertilizers and altering our soil's ph and composition? Some days I really think about it...
+
+Maybe the best path and recourse for humanity is just to keep driving your way off of this cliff you have set in motion and CTP Energy Science never sees any support or consideration, ever?
+
+\#energy #science #growth #chemical

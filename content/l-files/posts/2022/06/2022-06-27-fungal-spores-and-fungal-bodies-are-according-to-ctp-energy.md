@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Fungal spores and fungal bodies are according to CTP Energy Science, what? Non-physical C-patterns coded into physical reality (P) by? T-energy. "
-""
-"Deal with and address fungal spores and fungal bodies at the non-physical C-level at the source layer of reality and they won't be able to multiple.
+Fungal spores and fungal bodies are according to CTP Energy Science, what? Non-physical C-patterns coded into physical reality (P) by? T-energy.
+
+Deal with and address fungal spores and fungal bodies at the non-physical C-level at the source layer of reality and they won't be able to multiple.

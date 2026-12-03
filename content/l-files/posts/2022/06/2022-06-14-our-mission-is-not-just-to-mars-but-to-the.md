@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-"Our mission is not just to Mars, but to the stars!""
-""
-"How's that for a campaign slogan?
+"Our mission is not just to Mars, but to the stars!"
+
+How's that for a campaign slogan?

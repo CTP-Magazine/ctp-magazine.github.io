@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Imagine if this much energy were invested in the future of humankind achieving FTL travel via our science to explore other worlds. "
-""
-"#science #energy #future #travel #spacetravel
+Imagine if this much energy were invested in the future of humankind achieving FTL travel via our science to explore other worlds.
+
+\#science #energy #future #travel #spacetravel

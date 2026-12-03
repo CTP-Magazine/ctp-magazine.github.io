@@ -7,10 +7,10 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-If you gave your child a bicycle with training wheels, wouldn't you want to watch them learn how to ride it?"
-""
-"Perhaps the reason we are seeing so many increased sightings & and documenting more CE1 than ever - is because CTP Energy Science is here and awareness of CTP Energy Science's existence is slowly making it out there into the public mind?"
-""
-"Watching and noting our development and progress into the coming CTP Energy Age is a logical proposition to consider. The training wheels eventually come off. "
-""
-"#energy #science #training #development
+If you gave your child a bicycle with training wheels, wouldn't you want to watch them learn how to ride it?
+
+Perhaps the reason we are seeing so many increased sightings & and documenting more CE1 than ever - is because CTP Energy Science is here and awareness of CTP Energy Science's existence is slowly making it out there into the public mind?
+
+Watching and noting our development and progress into the coming CTP Energy Age is a logical proposition to consider. The training wheels eventually come off.
+
+\#energy #science #training #development

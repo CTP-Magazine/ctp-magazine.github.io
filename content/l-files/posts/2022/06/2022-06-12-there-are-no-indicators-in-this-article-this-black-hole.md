@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-There are no indicators in this article this black hole is surrounded by an accretion disk of stellar debris. Why is that? Why?"
-""
-"Non-physical C creates P via T.
+There are no indicators in this article this black hole is surrounded by an accretion disk of stellar debris. Why is that? Why?
+
+Non-physical C creates P via T.

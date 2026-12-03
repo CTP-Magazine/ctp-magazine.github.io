@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-LinkedIn seems to turn its back on me daily, or often enough. "
-""
-"I have the science of the next century. Thousands have already come to my profile, turn away, and followed by a dead silence.
+LinkedIn seems to turn its back on me daily, or often enough.
+
+I have the science of the next century. Thousands have already come to my profile, turn away, and followed by a dead silence.

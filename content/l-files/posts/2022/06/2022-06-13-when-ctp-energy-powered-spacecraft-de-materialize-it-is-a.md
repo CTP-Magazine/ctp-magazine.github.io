@@ -7,10 +7,10 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-When CTP Energy-powered spacecraft "(de)materialize" it is a process we refer to as C-energy Frequency Modulation™. "
-""
-"CeFM allows instantaneous space travel (light-years upon light-years at any distance via C-domain across our physical universe) via T-energy via another process we refer to as C-energy Physical Activation Trigger (CePAT). #energy "
-""
-"For smaller craft (discs/orbs/cubes, etc) - CeFM requires Tiers 6-7 on the CEMAS Factor Scale™ relative to the amount of C-energy Amplification required. "
-""
-"For larger passenger (cigar/other) craft - CeFM requires Tiers 9-10 on the CEMAS™ Factor Scale relative to the amount of C-energy Amplification required. #travel
+When CTP Energy-powered spacecraft "(de)materialize" it is a process we refer to as C-energy Frequency Modulation™.
+
+CeFM allows instantaneous space travel (light-years upon light-years at any distance via C-domain across our physical universe) via T-energy via another process we refer to as C-energy Physical Activation Trigger (CePAT). #energy
+
+For smaller craft (discs/orbs/cubes, etc) - CeFM requires Tiers 6-7 on the CEMAS Factor Scale™ relative to the amount of C-energy Amplification required.
+
+For larger passenger (cigar/other) craft - CeFM requires Tiers 9-10 on the CEMAS™ Factor Scale relative to the amount of C-energy Amplification required. #travel

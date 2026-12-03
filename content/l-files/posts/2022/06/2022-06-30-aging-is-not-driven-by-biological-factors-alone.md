@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Health"]
 lane: "general"
 ---
 
-Aging is not driven by biological factors alone. "
-""
-"CTP Energy Science will become the holy grail of anti-aging and life extension technologies in the coming decade.
+Aging is not driven by biological factors alone.
+
+CTP Energy Science will become the holy grail of anti-aging and life extension technologies in the coming decade.

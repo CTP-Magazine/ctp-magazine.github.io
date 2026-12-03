@@ -7,17 +7,24 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-No cryogenic tanks, coolants, combustibles, fuels, or service arms will be required for launching the proposed CTP Energy-powered craft. "
-""
-"Basic Steps (initial flight plan sequence summary):"
-""
-"Hanger"
-"Pre-flight checks"
-"Hanger doors open"
-"Launch (in hanger) hover"
-"Pass through hanger doors"
-"Out to tarmac - hover"
-"Clear"
-"Hover to orbit"
-""
-"Reverse sequence steps
+No cryogenic tanks, coolants, combustibles, fuels, or service arms will be required for launching the proposed CTP Energy-powered craft.
+
+Basic Steps (initial flight plan sequence summary):
+
+Hanger
+
+Pre-flight checks
+
+Hanger doors open
+
+Launch (in hanger) hover
+
+Pass through hanger doors
+
+Out to tarmac - hover
+
+Clear
+
+Hover to orbit
+
+Reverse sequence steps

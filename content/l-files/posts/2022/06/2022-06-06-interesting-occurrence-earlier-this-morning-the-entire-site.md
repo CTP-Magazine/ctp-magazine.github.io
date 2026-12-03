@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Interesting occurrence earlier this morning: the entire site I was working on somehow had a combination of a 503 error and the entire site crapped out as well. "
-""
-"Thankfully my host takes 'snapshots' daily for backups. Restored the last backup with no problem. Yay, technology.
+Interesting occurrence earlier this morning: the entire site I was working on somehow had a combination of a 503 error and the entire site crapped out as well.
+
+Thankfully my host takes 'snapshots' daily for backups. Restored the last backup with no problem. Yay, technology.

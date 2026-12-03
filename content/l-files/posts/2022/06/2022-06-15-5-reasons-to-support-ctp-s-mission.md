@@ -7,10 +7,14 @@ c-domain-topics: ["CTP", "Space", "Society"]
 lane: "space"
 ---
 
-5 Reasons to support CTP's Mission..."
-""
-"1) OMG - Climate Change! (All duh cretchurz and duh Erf iz dyingz!)"
-"2) OMG - Overpopulation! (We iz too many ov us!)"
-"3) OMG - There is no Planet B! (Actually more!)"
-"4) OMG - We iz awl gonna dieing! (Halp!)"
-"5) OMG - We explore our universe! (And have evac/boat options anyways!)
+5 Reasons to support CTP's Mission...
+
+1) OMG - Climate Change! (All duh cretchurz and duh Erf iz dyingz!)
+
+2) OMG - Overpopulation! (We iz too many ov us!)
+
+3) OMG - There is no Planet B! (Actually more!)
+
+4) OMG - We iz awl gonna dieing! (Halp!)
+
+5) OMG - We explore our universe! (And have evac/boat options anyways!)

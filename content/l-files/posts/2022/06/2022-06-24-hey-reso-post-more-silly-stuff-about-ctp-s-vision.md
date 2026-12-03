@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Hey Reso, post more silly stuff about CTP's vision of the future. That's some funny stuff right there. Oh and post more glurge!""
-""
-"It's ALL about the glurge! ;D
+"Hey Reso, post more silly stuff about CTP's vision of the future. That's some funny stuff right there. Oh and post more glurge!"
+
+It's ALL about the glurge! ;D

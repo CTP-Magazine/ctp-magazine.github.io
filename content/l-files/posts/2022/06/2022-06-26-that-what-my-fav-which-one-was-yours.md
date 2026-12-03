@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-That what my fav. Which one was yours?"
-""
-"7. When you love, you risk. When you risk, you live."
-"#love
+That what my fav. Which one was yours?
+
+7. When you love, you risk. When you risk, you live.
+
+\#love

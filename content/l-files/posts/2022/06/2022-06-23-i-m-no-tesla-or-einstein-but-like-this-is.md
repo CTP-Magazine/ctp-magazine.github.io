@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I'm no Tesla or Einstein, but like... this is ingenious folks. Clearly we have solved our energy demands. Truly "sustainable". "
-""
-"#sustainable #like #tesla #energy
+I'm no Tesla or Einstein, but like... this is ingenious folks. Clearly we have solved our energy demands. Truly "sustainable".
+
+\#sustainable #like #tesla #energy

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-C-domain Communication™: Instant communication with anyone via the C-energy Frequencies of C-domain, regardless of physical distance or C-energy Realities, involved. CTP Energy Science is the science of FTL inter-reality applications."
-""
-"#energy #science #communication #innovationecosystem #innovativedesign #paradigmshift #paradigminnovation
+C-domain Communication™: Instant communication with anyone via the C-energy Frequencies of C-domain, regardless of physical distance or C-energy Realities, involved. CTP Energy Science is the science of FTL inter-reality applications.
+
+\#energy #science #communication #innovationecosystem #innovativedesign #paradigmshift #paradigminnovation

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "UFOs"]
 lane: "disclosure"
 ---
 
-While CTP Energy Science can seem complex at times due to the CTP terminology and technical terms and definitions behind the processes, the overall CTP processes are rather simple. Modulation just means variable +/- values.  #energy #science"
-""
-"All UFOs/UAPs/CTP craft use the same CTP Energy Science principles. #UFOs
+While CTP Energy Science can seem complex at times due to the CTP terminology and technical terms and definitions behind the processes, the overall CTP processes are rather simple. Modulation just means variable +/- values.  #energy #science
+
+All UFOs/UAPs/CTP craft use the same CTP Energy Science principles. #UFOs

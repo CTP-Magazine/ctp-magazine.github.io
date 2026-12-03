@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-It really is quite amazing how much various CEMAS™ components can run. Just earlier I was looking on Ebay at a CEMAS™ center console piece that would have been great for part of the pilot interfaces for one of our planned craft. Just the center component costs $500. lol"
-""
-"Cannot even begin to imagine the costs for one of our planned CTP-related chambers or how much fabricating a working craft proto-type will cost.
+It really is quite amazing how much various CEMAS™ components can run. Just earlier I was looking on Ebay at a CEMAS™ center console piece that would have been great for part of the pilot interfaces for one of our planned craft. Just the center component costs $500. lol
+
+Cannot even begin to imagine the costs for one of our planned CTP-related chambers or how much fabricating a working craft proto-type will cost.

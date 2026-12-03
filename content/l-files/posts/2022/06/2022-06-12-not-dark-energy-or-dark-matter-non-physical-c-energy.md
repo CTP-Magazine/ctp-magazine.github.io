@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Not Dark Energy or Dark Matter: non-physical C-energy and T-energies reading in different C-energy Frequency Ranges "
-""
-"https://lnkd.in/g93bMFaJ"
-""
-"#energy
+Not Dark Energy or Dark Matter: non-physical C-energy and T-energies reading in different C-energy Frequency Ranges
+
+https://lnkd.in/g93bMFaJ
+
+\#energy

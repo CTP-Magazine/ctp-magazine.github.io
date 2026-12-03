@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-These days they just call it "Burning Man" ;)"
-""
-"https://lnkd.in/gjKdTPwH
+These days they just call it "Burning Man" ;)
+
+https://lnkd.in/gjKdTPwH

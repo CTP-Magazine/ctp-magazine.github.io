@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-I have spent hours upon hours these past few weeks looking through various websites and online vendors for various CEMAS™ components. "
-""
-"Most of the products on various "metaphysical" sites are completely inappropriate for CTP-related R&D. Many of the natural specimens I'm crossing and evaluating simply won't work for our various CTP-related industrial applications."
-""
-"There is a good chance I will have to find a wholesale mining supplier directly, and-or that we will have to manufacture CEMAS™ components, ourselves. #work #mining
+I have spent hours upon hours these past few weeks looking through various websites and online vendors for various CEMAS™ components.
+
+Most of the products on various "metaphysical" sites are completely inappropriate for CTP-related R&D. Many of the natural specimens I'm crossing and evaluating simply won't work for our various CTP-related industrial applications.
+
+There is a good chance I will have to find a wholesale mining supplier directly, and-or that we will have to manufacture CEMAS™ components, ourselves. #work #mining

@@ -7,10 +7,12 @@ c-domain-topics: ["UFOs"]
 lane: "disclosure"
 ---
 
-I have the science used by UFOs and it's worth billions."
-""
-"Have been repeating it on social media for several months now."
-"How about manifesting some backers, universe?"
-"Please. Thank you."
-""
-"Reso needs to do next Tesla level work. #tesla
+I have the science used by UFOs and it's worth billions.
+
+Have been repeating it on social media for several months now.
+
+How about manifesting some backers, universe?
+
+Please. Thank you.
+
+Reso needs to do next Tesla level work. #tesla

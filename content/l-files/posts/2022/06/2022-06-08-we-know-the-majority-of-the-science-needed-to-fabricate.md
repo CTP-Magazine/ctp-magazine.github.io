@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-We know the majority of the science needed to fabricate one. "
-""
-"https://lnkd.in/gj4rTWKv
+We know the majority of the science needed to fabricate one.
+
+https://lnkd.in/gj4rTWKv

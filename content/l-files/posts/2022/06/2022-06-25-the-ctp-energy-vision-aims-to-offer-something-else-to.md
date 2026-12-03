@@ -7,7 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-The CTP Energy vision aims to offer something else to humanity - galactic travel within 20 years or less."
-""
-""
-"This Hubble image shows the giant galaxy cluster Abell 3827. Image credit: NASA / ESA / Hubble / R. Massey. #energy #travel
+The CTP Energy vision aims to offer something else to humanity - galactic travel within 20 years or less.
+
+This Hubble image shows the giant galaxy cluster Abell 3827. Image credit: NASA / ESA / Hubble / R. Massey. #energy #travel

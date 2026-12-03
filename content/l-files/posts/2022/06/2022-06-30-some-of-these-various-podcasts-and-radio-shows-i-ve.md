@@ -7,9 +7,10 @@ c-domain-topics: ["Society"]
 lane: "general"
 ---
 
-Some of these various podcasts and radio shows I've been listening to for years were saying years ago that lockdowns, shortages, and more travel and energy restrictions were to come. Fast forward to today..."
-""
-"Is a future based on scarcity the future we desire as a people?"
-"Or a future of abundance?"
-""
-"#energy #people #future #travel
+Some of these various podcasts and radio shows I've been listening to for years were saying years ago that lockdowns, shortages, and more travel and energy restrictions were to come. Fast forward to today...
+
+Is a future based on scarcity the future we desire as a people?
+
+Or a future of abundance?
+
+\#energy #people #future #travel

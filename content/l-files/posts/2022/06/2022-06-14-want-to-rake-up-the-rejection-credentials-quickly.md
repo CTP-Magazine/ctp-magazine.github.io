@@ -7,6 +7,6 @@ c-domain-topics: ["UFOs"]
 lane: "disclosure"
 ---
 
-Want to rake up the rejection credentials quickly? "
-""
-"Let your professional network know one has the science used by UFOs and UAPs. lol
+Want to rake up the rejection credentials quickly?
+
+Let your professional network know one has the science used by UFOs and UAPs. lol

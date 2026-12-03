@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Health"]
 lane: "general"
 ---
 
-Global anti-aging industry is valued around $300 billion mostly compromised of lotions and topical creams, invasive and brutal cosmetic surgeries, etc."
-""
-"CTP Energy Science anti-aging applications will work directly below the subatomic and (sub)reality layers.
+Global anti-aging industry is valued around $300 billion mostly compromised of lotions and topical creams, invasive and brutal cosmetic surgeries, etc.
+
+CTP Energy Science anti-aging applications will work directly below the subatomic and (sub)reality layers.

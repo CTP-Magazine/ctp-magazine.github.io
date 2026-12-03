@@ -7,12 +7,10 @@ c-domain-topics: ["Space", "Business"]
 lane: "space"
 ---
 
-This is the mindset and worldview of many, including writers of the Verge. "
-""
-""After all, exploring the cosmos is very expensive, very dangerous, and defies every common-sense business model needed to make money." "
-""
-""
-"Truly sad and limited level of thinking. Our proposals would not only be more affordable, but more efficient in every other industry metric."
-""
-""
-"Read More: https://lnkd.in/gpdtMdRd
+This is the mindset and worldview of many, including writers of the Verge.
+
+"After all, exploring the cosmos is very expensive, very dangerous, and defies every common-sense business model needed to make money."
+
+Truly sad and limited level of thinking. Our proposals would not only be more affordable, but more efficient in every other industry metric.
+
+Read More: https://lnkd.in/gpdtMdRd

@@ -9,10 +9,10 @@ lane: "general"
 placeholder: "Image for the linked article \u2014 description to be filled in."
 ---
 
-The USA (the world even) needs a good kick in the ass and a strong infusion of a vision-of-the-future worth purpose and direction!"
-""
-"Do you want to travel the stars my dear humanity? Imagine the effort it will take..."
-""
-"https://lnkd.in/gYVYRH8G"
-""
-"#future #travel #vision #focus #redirection #newdirection
+The USA (the world even) needs a good kick in the ass and a strong infusion of a vision-of-the-future worth purpose and direction!
+
+Do you want to travel the stars my dear humanity? Imagine the effort it will take...
+
+https://lnkd.in/gYVYRH8G
+
+\#future #travel #vision #focus #redirection #newdirection

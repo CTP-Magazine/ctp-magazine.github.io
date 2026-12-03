@@ -7,5 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Mars has over 60% negative Earth's gravity. "
-"Definitely not a qualifying Earth 2.0 candidate.
+Mars has over 60% negative Earth's gravity.
+
+Definitely not a qualifying Earth 2.0 candidate.

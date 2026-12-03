@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Ages ago, humankind set sail across the seas to explore the New World. We are approaching a new era. "
-""
-"One where we will set sail across the stars to explore new worlds."
-""
-"Now we just need to build a new type of ship for the journey. Who's with?
+Ages ago, humankind set sail across the seas to explore the New World. We are approaching a new era.
+
+One where we will set sail across the stars to explore new worlds.
+
+Now we just need to build a new type of ship for the journey. Who's with?

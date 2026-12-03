@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Proposed CTP Energy-powered craft will produce no emissions and will require no fuel for deep space CTP excursions and exoplanetary research expeditions. "
-""
-"Considering CTP craft VTOL capabilities - terrestrial landing craft and any forms of rovers, buggies, etc. will also NOT be required to carry on as additional payload. "
-""
-"Such CTP craft will be able to land from orbit on station and pick up before setting out to the next mission profile landing zone or area of interest. #energy #research #economics #economically
+Proposed CTP Energy-powered craft will produce no emissions and will require no fuel for deep space CTP excursions and exoplanetary research expeditions.
+
+Considering CTP craft VTOL capabilities - terrestrial landing craft and any forms of rovers, buggies, etc. will also NOT be required to carry on as additional payload.
+
+Such CTP craft will be able to land from orbit on station and pick up before setting out to the next mission profile landing zone or area of interest. #energy #research #economics #economically
