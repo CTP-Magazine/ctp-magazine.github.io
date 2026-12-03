@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-What would the cusp of any of our emergent ideas mean?"
-""
-"Are you starting to see it?
+What would the cusp of any of our emergent ideas mean?
+
+Are you starting to see it?

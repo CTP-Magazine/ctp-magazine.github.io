@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Ever needed a miracle? I certainly do. "
-""
-"#miracleshappen
+Ever needed a miracle? I certainly do.
+
+\#miracleshappen

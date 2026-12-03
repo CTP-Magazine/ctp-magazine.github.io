@@ -7,7 +7,8 @@ c-domain-topics: ["CTP", "Food"]
 lane: "general"
 ---
 
-There are so many websites right now publishing articles and events that converging about Tesla via C-domain. "
-""
-"Why is that? lolz I'm freaking dying here. Time to go get a beer. "
-"Eff me I'm falling out of my freaking chair xD
+There are so many websites right now publishing articles and events that converging about Tesla via C-domain.
+
+Why is that? lolz I'm freaking dying here. Time to go get a beer.
+
+Eff me I'm falling out of my freaking chair xD

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-We need real-estate agents, financiers, investors, money managers, etc. you name, we'll likely need it!"
-""
-"Together - we bring in something previously unimagined in the domain of human experience!
+We need real-estate agents, financiers, investors, money managers, etc. you name, we'll likely need it!
+
+Together - we bring in something previously unimagined in the domain of human experience!

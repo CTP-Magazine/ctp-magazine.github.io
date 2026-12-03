@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"No Reso, we don't want to know about how you're the 3rd Tesla. We just want the systems." lol"
-""
-"#innovation #cusp #lightyears #infinity #leadership #daring #interstellarcommerce
+"No Reso, we don't want to know about how you're the 3rd Tesla. We just want the systems." lol
+
+\#innovation #cusp #lightyears #infinity #leadership #daring #interstellarcommerce

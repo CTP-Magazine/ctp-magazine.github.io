@@ -7,8 +7,10 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Decades worth of SETI research and thousands of hours scanning with radio telescopes barely a peep."
-""
-"The solution: "
-"a non-physical carrier not bound "
-"by limitation of speed of light.
+Decades worth of SETI research and thousands of hours scanning with radio telescopes barely a peep.
+
+The solution:
+
+a non-physical carrier not bound
+
+by limitation of speed of light.

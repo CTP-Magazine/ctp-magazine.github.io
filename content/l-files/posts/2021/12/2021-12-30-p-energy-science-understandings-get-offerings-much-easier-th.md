@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-P-energy science understandings get offerings much easier than where we're working from. "
-""
-"We're rolling out C-energy science right now into the V-point.
+P-energy science understandings get offerings much easier than where we're working from.
+
+We're rolling out C-energy science right now into the V-point.

@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-I am the world's leading non-physical scientist. I have a lot to share."
-""
-"This new science is a gift from another place; the C-domain."
-""
-"It is the domain from which we emerged and from where our C-bodies were originally created.
+I am the world's leading non-physical scientist. I have a lot to share.
+
+This new science is a gift from another place; the C-domain.
+
+It is the domain from which we emerged and from where our C-bodies were originally created.

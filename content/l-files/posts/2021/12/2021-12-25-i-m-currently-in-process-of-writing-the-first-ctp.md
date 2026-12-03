@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-I'm currently in process of writing the first CTP Energy Book as I post this. "
-""
-"The gravity well that's being created here will eventually lead to a star's collapse, and when it does LinkedIn?"
-""
-"Supernova!
+I'm currently in process of writing the first CTP Energy Book as I post this.
+
+The gravity well that's being created here will eventually lead to a star's collapse, and when it does LinkedIn?
+
+Supernova!

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Management consultants like Roderick are the type of characters we'd love to consider having involved one day with CTP Energy Operations."
-""
-"If you're looking for a sound consultant - this guy is a BIG Win to have in your supporting your organization.
+Management consultants like Roderick are the type of characters we'd love to consider having involved one day with CTP Energy Operations.
+
+If you're looking for a sound consultant - this guy is a BIG Win to have in your supporting your organization.

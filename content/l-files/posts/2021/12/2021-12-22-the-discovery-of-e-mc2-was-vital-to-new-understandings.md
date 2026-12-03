@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-The discovery of E=mc2 was vital to new understandings of the relationship between Energy and Matter."
-""
-"The discovery of the CTP Energy Cycle is vital to new understandings of the very nature of Existence.
+The discovery of E=mc2 was vital to new understandings of the relationship between Energy and Matter.
+
+The discovery of the CTP Energy Cycle is vital to new understandings of the very nature of Existence.

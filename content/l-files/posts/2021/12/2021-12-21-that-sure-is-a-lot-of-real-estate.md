@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-That sure is a lot of real-estate"
-""
-"#realestate #building #homes #civilization
+That sure is a lot of real-estate
+
+\#realestate #building #homes #civilization

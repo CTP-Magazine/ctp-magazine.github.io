@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I love this stuff. Reminds me of home :)"
-""
-"https://lnkd.in/gWfB8WD4
+I love this stuff. Reminds me of home :)
+
+https://lnkd.in/gWfB8WD4

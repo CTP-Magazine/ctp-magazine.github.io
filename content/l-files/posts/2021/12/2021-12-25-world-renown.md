@@ -7,10 +7,10 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-World renown?"
-""
-"To world renown influencer - it's not your brain that Thinks."
-""
-"It's the C-energy Units of your non-physical C-body that does the thinking.  "
-""
-"The stellar collapse continues...
+World renown?
+
+To world renown influencer - it's not your brain that Thinks.
+
+It's the C-energy Units of your non-physical C-body that does the thinking.
+
+The stellar collapse continues...

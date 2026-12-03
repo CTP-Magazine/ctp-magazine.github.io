@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Joomla.org homepage image"
 ---
 
-Similar traffic volumes or greater are expected via a number of our planned sites.  "
-""
-"www.Joomla.org is the official website of Joomla! and is also the most famous website in the Joomla community with an average monthly unique visitor number of 2.6 million and 61 million monthly page views*.Jul 1, 2012
+Similar traffic volumes or greater are expected via a number of our planned sites.
+
+www.Joomla.org is the official website of Joomla! and is also the most famous website in the Joomla community with an average monthly unique visitor number of 2.6 million and 61 million monthly page views*.Jul 1, 2012

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Many of the component parts we'll need for the CTP gravity control system, will need to be made with parts using MPIS"
-""
-"https://lnkd.in/gPvUcab9
+Many of the component parts we'll need for the CTP gravity control system, will need to be made with parts using MPIS
+
+https://lnkd.in/gPvUcab9

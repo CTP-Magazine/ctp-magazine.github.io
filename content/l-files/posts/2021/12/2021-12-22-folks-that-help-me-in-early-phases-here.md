@@ -7,10 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Folks that help me in early phases here..."
-""
-"If I and team that's going to be working together can eventually connect us to off-world civilizations, we may be fortunate enough to exchange technology or tidbits, or cultural exchanges with them. "
-""
-"That's what C-domain Communication can bring. "
-""
-"It's the protocol the "universal net" runs on.
+Folks that help me in early phases here...
+
+If I and team that's going to be working together can eventually connect us to off-world civilizations, we may be fortunate enough to exchange technology or tidbits, or cultural exchanges with them.
+
+That's what C-domain Communication can bring.
+
+It's the protocol the "universal net" runs on.

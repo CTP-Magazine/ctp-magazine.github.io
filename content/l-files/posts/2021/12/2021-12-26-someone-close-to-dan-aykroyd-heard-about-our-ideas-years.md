@@ -7,12 +7,12 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Someone close to Dan Aykroyd heard about our ideas years ago. Went about as far as lump of coal trying to make itself walk. "
-""
-"It's not like we have never interfaced with high profile, highly wealthy people and influencers that left things hanging. "
-""
-"Being an innovator outside of the system is an odd place to be. Especially when as much as they're interested in hearing, eventually just shut off, and go the other direction. "
-""
-"Bob Proctor and Michael Bernard Beckwith can get hour long spots on CNN discussing their subjects, but not us. We're just too far out. Wouldn't you agree?"
-""
-"https://lnkd.in/dU6E53Xi
+Someone close to Dan Aykroyd heard about our ideas years ago. Went about as far as lump of coal trying to make itself walk.
+
+It's not like we have never interfaced with high profile, highly wealthy people and influencers that left things hanging.
+
+Being an innovator outside of the system is an odd place to be. Especially when as much as they're interested in hearing, eventually just shut off, and go the other direction.
+
+Bob Proctor and Michael Bernard Beckwith can get hour long spots on CNN discussing their subjects, but not us. We're just too far out. Wouldn't you agree?
+
+https://lnkd.in/dU6E53Xi

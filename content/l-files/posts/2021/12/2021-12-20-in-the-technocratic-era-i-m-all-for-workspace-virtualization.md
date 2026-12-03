@@ -7,9 +7,10 @@ c-domain-topics: ["Technology"]
 lane: "general"
 ---
 
-In the technocratic era - I'm all for workspace virtualization. "
-"Reduce negative margins and lower TCO for onsite labor!"
-""
-"I don't want to "come in" - but I still want to work. "
-""
-"And this interstate commute and dealing with traffic? Please.
+In the technocratic era - I'm all for workspace virtualization.
+
+Reduce negative margins and lower TCO for onsite labor!
+
+I don't want to "come in" - but I still want to work.
+
+And this interstate commute and dealing with traffic? Please.

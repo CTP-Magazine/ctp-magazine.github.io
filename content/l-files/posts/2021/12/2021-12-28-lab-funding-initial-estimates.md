@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Lab funding initial estimates:"
-"Science and Laboratory Equipment: $340,000
+Lab funding initial estimates:
+
+Science and Laboratory Equipment: $340,000

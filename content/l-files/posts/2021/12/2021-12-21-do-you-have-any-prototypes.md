@@ -7,6 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Do you have any prototypes?""
-"No, I barely have any friends"
-"and you should see my Crocs lol
+"Do you have any prototypes?"
+
+No, I barely have any friends
+
+and you should see my Crocs lol

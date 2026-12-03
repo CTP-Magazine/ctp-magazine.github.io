@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Need a broker? I sure do."
-""
-"https://lnkd.in/dzgWEPVr
+Need a broker? I sure do.
+
+https://lnkd.in/dzgWEPVr

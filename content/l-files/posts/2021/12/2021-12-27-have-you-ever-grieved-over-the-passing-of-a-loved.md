@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Have you ever grieved over the passing of a loved one?"
-""
-"Planned CTP Energy applications will also one day allow anyone to communicate with loved ones now permanently residing in C-domain on a device easier to operate than a cell phone.
+Have you ever grieved over the passing of a loved one?
+
+Planned CTP Energy applications will also one day allow anyone to communicate with loved ones now permanently residing in C-domain on a device easier to operate than a cell phone.

@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Anyone has good stats on top Lenovo gaming laptop with highest CPU, RAM, HD space specs?"
-""
-"I need the DSP and CPU power and I think my old laptop is nearing its end.
+Anyone has good stats on top Lenovo gaming laptop with highest CPU, RAM, HD space specs?
+
+I need the DSP and CPU power and I think my old laptop is nearing its end.

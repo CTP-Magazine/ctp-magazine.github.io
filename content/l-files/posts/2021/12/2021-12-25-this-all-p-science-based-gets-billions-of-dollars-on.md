@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-This all P-science based. Gets billions of dollars on investment. Where C is under it all. "
-""
-"HOW FREAKING HARD TO I NEED TO TELL YOU ALL - that we're GOING IN THE WRONG DIRECTION. "
-""
-"You're damned right I'm livid.
+This all P-science based. Gets billions of dollars on investment. Where C is under it all.
+
+HOW FREAKING HARD TO I NEED TO TELL YOU ALL - that we're GOING IN THE WRONG DIRECTION.
+
+You're damned right I'm livid.

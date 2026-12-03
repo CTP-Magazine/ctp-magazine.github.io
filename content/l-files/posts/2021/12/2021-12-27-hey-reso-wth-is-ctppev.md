@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Hey Reso, wth is CTPPEV?""
-""
-"lulz
+"Hey Reso, wth is CTPPEV?"
+
+lulz

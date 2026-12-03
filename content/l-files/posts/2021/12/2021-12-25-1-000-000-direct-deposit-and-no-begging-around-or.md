@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-$1,000,000 Direct Deposit and no begging around or screwing around like Drazen did that led to his death. "
-""
-""Do you need any more Reso?""
-""
-"That person will ride that crest with me and others onboard all the freaking way from here to C-domain come.
+$1,000,000 Direct Deposit and no begging around or screwing around like Drazen did that led to his death.
+
+"Do you need any more Reso?"
+
+That person will ride that crest with me and others onboard all the freaking way from here to C-domain come.

@@ -7,6 +7,6 @@ c-domain-topics: ["Space", "Neuroscience"]
 lane: "space"
 ---
 
-Let's transform the our planet into an oasis of Thought"
-""
-"Who's with me?
+Let's transform the our planet into an oasis of Thought
+
+Who's with me?

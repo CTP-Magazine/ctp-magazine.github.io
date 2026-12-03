@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-I wonder how many C-energy Units I can get if I sell my Waldorf Microwave II. lol"
-""
-"https://lnkd.in/dA8PwmMT
+I wonder how many C-energy Units I can get if I sell my Waldorf Microwave II. lol
+
+https://lnkd.in/dA8PwmMT

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-We will also one day have our own online ezine"
-""
-"https://lnkd.in/d-ryEcRU
+We will also one day have our own online ezine
+
+https://lnkd.in/d-ryEcRU

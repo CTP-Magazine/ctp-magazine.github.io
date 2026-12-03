@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-This band is freaking amazing"
-""
-"https://lnkd.in/d8GSZAqz
+This band is freaking amazing
+
+https://lnkd.in/d8GSZAqz

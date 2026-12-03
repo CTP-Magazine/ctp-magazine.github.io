@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Have you ever wondered why things, buildings, industry, places, cities, etc. often just seem to "go to hell"? "
-""
-"Many will often cite claims of Entropy, and other P-science related terms. Via new understandings via CTP Energy  Science, is that Entropy is only part of the issue."
-""
-"More insight on these matters later.
+Have you ever wondered why things, buildings, industry, places, cities, etc. often just seem to "go to hell"?
+
+Many will often cite claims of Entropy, and other P-science related terms. Via new understandings via CTP Energy  Science, is that Entropy is only part of the issue.
+
+More insight on these matters later.

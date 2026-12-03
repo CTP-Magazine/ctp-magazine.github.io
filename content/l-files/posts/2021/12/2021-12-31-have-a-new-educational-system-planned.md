@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Have a new educational system planned. "
-"Any stakeholders care to support during preseed phase?
+Have a new educational system planned.
+
+Any stakeholders care to support during preseed phase?

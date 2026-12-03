@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Neuroscience", "Business"]
 lane: "general"
 ---
 
-There's a big difference between the C-energy Units that make up the C-mind of men or women. "
-""
-"When it comes to power, most men will only deal with other men when they're already there. While women typically believe in genesis, growth, and emergent qualities more than the latter."
-""
-"Both qualities are needed for any organization.
+There's a big difference between the C-energy Units that make up the C-mind of men or women.
+
+When it comes to power, most men will only deal with other men when they're already there. While women typically believe in genesis, growth, and emergent qualities more than the latter.
+
+Both qualities are needed for any organization.

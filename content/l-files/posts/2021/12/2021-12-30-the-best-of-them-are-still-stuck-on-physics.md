@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-The best of them are still stuck on Physics."
-""
-"We're non-physics.
+The best of them are still stuck on Physics.
+
+We're non-physics.

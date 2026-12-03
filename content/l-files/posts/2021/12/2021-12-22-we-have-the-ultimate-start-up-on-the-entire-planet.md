@@ -7,6 +7,6 @@ c-domain-topics: ["Space", "Business"]
 lane: "space"
 ---
 
-We have the ultimate start-up on the entire planet "
-""
-"#startup
+We have the ultimate start-up on the entire planet
+
+\#startup

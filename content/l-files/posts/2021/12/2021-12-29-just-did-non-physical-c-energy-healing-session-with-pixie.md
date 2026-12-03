@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Health"]
 lane: "general"
 ---
 
-Just did non-physical C-energy healing session with Pixie Xele. "
-""
-"This was from when we first started dating, and I still had my doubts. Took me a few years to really get her level of commitment through out "dating" phase.
+Just did non-physical C-energy healing session with Pixie Xele.
+
+This was from when we first started dating, and I still had my doubts. Took me a few years to really get her level of commitment through out "dating" phase.

@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-This is what we're doing to ourselves? Going into a new age of darkness? Over a disease?"
-""
-"This covid-era global panic all when CTP Energy Science can be used to treat and phase out ALL diseases."
-""
-"Are you beginning to see it?
+This is what we're doing to ourselves? Going into a new age of darkness? Over a disease?
+
+This covid-era global panic all when CTP Energy Science can be used to treat and phase out ALL diseases.
+
+Are you beginning to see it?

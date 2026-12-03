@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-Anyone care to wonder why all this mass hysteria is breaking out across the globe now? Would you like to know? "
-""
-"C-domain is here and Earth is getting its "upgrade" one way or another."
-""
-"#upgrade #consciousness #collapse #supernova
+Anyone care to wonder why all this mass hysteria is breaking out across the globe now? Would you like to know?
+
+C-domain is here and Earth is getting its "upgrade" one way or another.
+
+\#upgrade #consciousness #collapse #supernova

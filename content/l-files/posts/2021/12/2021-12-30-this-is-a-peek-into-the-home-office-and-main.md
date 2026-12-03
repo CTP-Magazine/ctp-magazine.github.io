@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-This is a peek into the home office and main console workspace."
-""
-"$35 dollars in monitor expenses.
+This is a peek into the home office and main console workspace.
+
+$35 dollars in monitor expenses.

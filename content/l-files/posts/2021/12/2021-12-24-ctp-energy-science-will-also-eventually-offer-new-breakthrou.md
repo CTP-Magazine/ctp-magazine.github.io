@@ -7,10 +7,10 @@ c-domain-topics: ["CTP", "Health"]
 lane: "general"
 ---
 
-CTP Energy Science will also eventually offer new breakthroughs for elderly care, including day-to-day general health at any age."
-""
-"Via CTP Energy R&D, various CTP Systems applications, and more... "
-""
-"CTP Energy Science will lead to radical new non-physical C-energy "bio-regenesis" treatments for healing, repairing, and restoring P-energy Units of the P-body."
-""
-"We will revolutionize the global healthcare industry for everyone.
+CTP Energy Science will also eventually offer new breakthroughs for elderly care, including day-to-day general health at any age.
+
+Via CTP Energy R&D, various CTP Systems applications, and more...
+
+CTP Energy Science will lead to radical new non-physical C-energy "bio-regenesis" treatments for healing, repairing, and restoring P-energy Units of the P-body.
+
+We will revolutionize the global healthcare industry for everyone.

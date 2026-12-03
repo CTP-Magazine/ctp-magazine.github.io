@@ -7,6 +7,6 @@ c-domain-topics: ["Technology"]
 lane: "eos"
 ---
 
-Linux is a helluva lot better than Windows. "
-""
-""Arch" based Linux distributions such as Manjaro, ArcoLinux, and others that feature the Pamac Package Manager literally make 60,000 + apps and programs immediately available to go through, via Searchable File Indexes.
+Linux is a helluva lot better than Windows.
+
+"Arch" based Linux distributions such as Manjaro, ArcoLinux, and others that feature the Pamac Package Manager literally make 60,000 + apps and programs immediately available to go through, via Searchable File Indexes.

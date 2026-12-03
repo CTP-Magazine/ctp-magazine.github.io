@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Kindness and pressure differentials can be a real bitch when you're looking for space angels and miracles in uncharted domains."
-""
-"In less than 10 years we'd make new breakthroughs unimaginable from our current way of doing things.
+Kindness and pressure differentials can be a real bitch when you're looking for space angels and miracles in uncharted domains.
+
+In less than 10 years we'd make new breakthroughs unimaginable from our current way of doing things.

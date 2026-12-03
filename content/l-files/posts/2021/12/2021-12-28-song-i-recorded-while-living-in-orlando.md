@@ -9,6 +9,8 @@ lane: "music"
 placeholder: "SoundCloud track artwork: Three Days Ago by Torsion Effect"
 ---
 
-Song I recorded while living in Orlando."
-"Enjoy ladies!"
-"Lots of the guys will get it. lol
+Song I recorded while living in Orlando.
+
+Enjoy ladies!
+
+Lots of the guys will get it. lol

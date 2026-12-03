@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-The controversy that will come from these projects..."
-""
-"Are you beginning to see it?
+The controversy that will come from these projects...
+
+Are you beginning to see it?

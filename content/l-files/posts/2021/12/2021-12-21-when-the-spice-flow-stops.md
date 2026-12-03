@@ -7,8 +7,10 @@ c-domain-topics: ["Food", "Film"]
 lane: "general"
 ---
 
-"When the spice-flow stops... "
-"ALL eyes will turn to Arrakis!""
-""
-"I'm almost out of coffee :/"
-"Halp!
+"When the spice-flow stops...
+
+ALL eyes will turn to Arrakis!"
+
+I'm almost out of coffee :/
+
+Halp!

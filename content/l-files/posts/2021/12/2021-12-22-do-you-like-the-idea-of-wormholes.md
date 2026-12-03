@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-Do you like the idea of "wormholes"?"
-""
-"A wormhole (or Einstein–Rosen bridge or Einstein–Rosen wormhole) is a speculative structure linking disparate points in spacetime."
-""
-"As we progress and move into the future, CTP Energy Science will make everything you've ever thought of about "wormholes" to be an OUTDATED theory.
+Do you like the idea of "wormholes"?
+
+A wormhole (or Einstein–Rosen bridge or Einstein–Rosen wormhole) is a speculative structure linking disparate points in spacetime.
+
+As we progress and move into the future, CTP Energy Science will make everything you've ever thought of about "wormholes" to be an OUTDATED theory.

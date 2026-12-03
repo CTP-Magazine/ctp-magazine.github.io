@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Other areas of CTP Energy Science will be to explore to greater understandings of matters regarding human sexuality."
-""
-"Drive impulses, relationships, intimacy, romance, nature of break-ups, successful life commitments, pair bonding, religious and spiritual implications, sexual dysfunctions, hang-ups, STDs, abuse, power motivations, unhappy marriages, and other social blights and social malaise that arise from many of these considerations.
+Other areas of CTP Energy Science will be to explore to greater understandings of matters regarding human sexuality.
+
+Drive impulses, relationships, intimacy, romance, nature of break-ups, successful life commitments, pair bonding, religious and spiritual implications, sexual dysfunctions, hang-ups, STDs, abuse, power motivations, unhappy marriages, and other social blights and social malaise that arise from many of these considerations.

@@ -7,6 +7,6 @@ c-domain-topics: ["Health"]
 lane: "general"
 ---
 
-Over 100 years ago - Royal Rife was using similar vibrational therapy treatments and big pharma of that day and the regulatory agencies hammered in, and completely black-balled and black listed him."
-""
-"Now "leading edge" experimental cancer R&D is catching up.
+Over 100 years ago - Royal Rife was using similar vibrational therapy treatments and big pharma of that day and the regulatory agencies hammered in, and completely black-balled and black listed him.
+
+Now "leading edge" experimental cancer R&D is catching up.

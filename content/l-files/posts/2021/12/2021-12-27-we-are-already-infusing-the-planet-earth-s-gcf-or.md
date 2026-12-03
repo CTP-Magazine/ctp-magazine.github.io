@@ -7,8 +7,10 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-We are already infusing the planet Earth's GCF or Group C-energy Frequency (GCF) - with non-physical C-energy Packets propagating from across all of C-domain into the very core of planet Earth, itself, and regularly and now on a consistent basis updating/upgrading/renewing the C-energy process. "
-""
-"Who else sounds like this?"
-"I understand exactly what this means."
-"For all of us.
+We are already infusing the planet Earth's GCF or Group C-energy Frequency (GCF) - with non-physical C-energy Packets propagating from across all of C-domain into the very core of planet Earth, itself, and regularly and now on a consistent basis updating/upgrading/renewing the C-energy process.
+
+Who else sounds like this?
+
+I understand exactly what this means.
+
+For all of us.

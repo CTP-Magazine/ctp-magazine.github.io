@@ -7,5 +7,6 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-Drazen was correct. "
-"Mind is often overlooked as collateral.
+Drazen was correct.
+
+Mind is often overlooked as collateral.

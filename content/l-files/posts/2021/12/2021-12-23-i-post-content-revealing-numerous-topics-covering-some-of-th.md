@@ -7,15 +7,20 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-I post content revealing numerous topics, covering some of the most mind blowing, enlightening, earth shattering, revealing secrets of the universe here... and this is what I wake up to."
-""
-"Ok let's invite more if none of you push to promote me at all."
-""
-"I'll say it again, I've very disappointed. "
-""
-"#invitations "
-"#innovationmanagement "
-"#innovationdesign"
-"#quantumcomputing "
-"#quantumtechnology "
-"#quantummechanics
+I post content revealing numerous topics, covering some of the most mind blowing, enlightening, earth shattering, revealing secrets of the universe here... and this is what I wake up to.
+
+Ok let's invite more if none of you push to promote me at all.
+
+I'll say it again, I've very disappointed.
+
+\#invitations
+
+\#innovationmanagement
+
+\#innovationdesign
+
+\#quantumcomputing
+
+\#quantumtechnology
+
+\#quantummechanics

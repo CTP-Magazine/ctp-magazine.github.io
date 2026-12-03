@@ -7,6 +7,6 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-Transformative language is something every workplace needs. "
-""
-"#possibility #unstuck #growth #emergence
+Transformative language is something every workplace needs.
+
+\#possibility #unstuck #growth #emergence

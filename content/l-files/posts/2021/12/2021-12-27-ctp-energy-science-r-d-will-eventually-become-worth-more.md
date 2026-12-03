@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Biology"]
 lane: "general"
 ---
 
-CTP Energy Science R&D will eventually become worth more value than the entire global stem cell industry. "
-""
-"Non-physical C-energy exists behind all cells, cellular structures, DNA, and atoms; reaching down into the very non-physical properties of C-domain, itself.
+CTP Energy Science R&D will eventually become worth more value than the entire global stem cell industry.
+
+Non-physical C-energy exists behind all cells, cellular structures, DNA, and atoms; reaching down into the very non-physical properties of C-domain, itself.

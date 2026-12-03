@@ -7,9 +7,12 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-What makes a smart investor? "
-"Many answer... "Real estate""
-"Consider this... "Off-world real estate!""
-"What would that be worth?"
-""
-"And the new science and new vision to make it happen!
+What makes a smart investor?
+
+Many answer... "Real estate"
+
+Consider this... "Off-world real estate!"
+
+What would that be worth?
+
+And the new science and new vision to make it happen!

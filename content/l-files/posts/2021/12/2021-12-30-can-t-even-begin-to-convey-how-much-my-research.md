@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Can't even begin to convey how much my research is being delayed and set back."
-""
-"Both lab computers are schizo-ing out.
+Can't even begin to convey how much my research is being delayed and set back.
+
+Both lab computers are schizo-ing out.

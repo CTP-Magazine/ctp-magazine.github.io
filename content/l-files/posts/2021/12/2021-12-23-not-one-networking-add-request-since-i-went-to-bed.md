@@ -7,12 +7,12 @@ c-domain-topics: ["CTP", "Business"]
 lane: "general"
 ---
 
-Not one networking + add request since I went to bed? I should have 1000s of requests by now. 10s of 1000s. "
-""
-"400,000."
-""
-"Wow. How extremely disappointed I am. Ok. "
-""
-"Now to push forward even harder. "
-""
-"#pushnotifications #motivation #c-domain #innovation #spiritualentrepreneur  #energysolutions  #revolutionarytechnology
+Not one networking + add request since I went to bed? I should have 1000s of requests by now. 10s of 1000s.
+
+400,000.
+
+Wow. How extremely disappointed I am. Ok.
+
+Now to push forward even harder.
+
+\#pushnotifications #motivation #c-domain #innovation #spiritualentrepreneur  #energysolutions  #revolutionarytechnology

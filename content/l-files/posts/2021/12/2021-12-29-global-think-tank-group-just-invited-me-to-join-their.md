@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Global think-tank group just invited me to join their org. "
-""
-"Role: Planetary Migration Specialist.
+Global think-tank group just invited me to join their org.
+
+Role: Planetary Migration Specialist.

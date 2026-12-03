@@ -7,11 +7,12 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Croatian born space scientist Drazen Premate, born 100 years after "The Father of Modern Electricity" - Nikola Tesla, has made a REALITY ALTERING discovery!"
-""
-"Drazen has discovered "The God Particle""
-"It called the non-physical C-energy Unit."
-""
-"It is the research focal point of a REVOLUTIONARY new field of science: the CTP Energy Science."
-""
-"It is the SINGLE most significant discovery spanning the ENTIRE HISTORY of humankind.
+Croatian born space scientist Drazen Premate, born 100 years after "The Father of Modern Electricity" - Nikola Tesla, has made a REALITY ALTERING discovery!
+
+Drazen has discovered "The God Particle"
+
+It called the non-physical C-energy Unit.
+
+It is the research focal point of a REVOLUTIONARY new field of science: the CTP Energy Science.
+
+It is the SINGLE most significant discovery spanning the ENTIRE HISTORY of humankind.

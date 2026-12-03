@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Wouldn't surprise me if this was Cyber Polygon related."
-""
-"Look how much things are escalating now.
+Wouldn't surprise me if this was Cyber Polygon related.
+
+Look how much things are escalating now.

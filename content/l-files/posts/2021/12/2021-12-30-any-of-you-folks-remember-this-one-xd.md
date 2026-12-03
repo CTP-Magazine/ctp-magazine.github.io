@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Any of you folks remember this one? xD"
-""
-"https://lnkd.in/dxZt9GJY
+Any of you folks remember this one? xD
+
+https://lnkd.in/dxZt9GJY

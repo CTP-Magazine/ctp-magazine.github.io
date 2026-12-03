@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-What is really the phenomenon behind the Kirlian Effect?"
-""
-"I would love to explain the process further, but alas...
+What is really the phenomenon behind the Kirlian Effect?
+
+I would love to explain the process further, but alas...

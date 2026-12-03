@@ -9,8 +9,8 @@ lane: "general"
 placeholder: "Article image: gene therapy for retinitis pigmentosa and eye conditions (Johnson & Johnson)"
 ---
 
-They're still trying to hit it only from the P-side."
-""
-"Are you beginning to set it?"
-""
-"https://lnkd.in/djyQapkr
+They're still trying to hit it only from the P-side.
+
+Are you beginning to set it?
+
+https://lnkd.in/djyQapkr

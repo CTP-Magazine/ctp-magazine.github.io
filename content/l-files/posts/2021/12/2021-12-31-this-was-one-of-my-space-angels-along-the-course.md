@@ -7,8 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-This was one of my space angels along the course..."
-""
-"Amazing artist."
-""
-"https://lnkd.in/dGJXEtkJ
+This was one of my space angels along the course...
+
+Amazing artist.
+
+https://lnkd.in/dGJXEtkJ

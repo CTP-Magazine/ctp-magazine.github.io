@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-CTP Energy Science will make it possible to one day fully re-rehabilitate violent offenders in ways current social programs usually always fail."
-""
-"We will soon be able to eliminate all diseases of both body and mind.
+CTP Energy Science will make it possible to one day fully re-rehabilitate violent offenders in ways current social programs usually always fail.
+
+We will soon be able to eliminate all diseases of both body and mind.

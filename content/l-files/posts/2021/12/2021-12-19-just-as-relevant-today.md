@@ -9,7 +9,8 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Just as relevant today: "
-"Aldous Huxley interviewed by Mike Wallace : 1958 (Full)"
-""
-"https://lnkd.in/eKajnbUa
+Just as relevant today:
+
+Aldous Huxley interviewed by Mike Wallace : 1958 (Full)
+
+https://lnkd.in/eKajnbUa

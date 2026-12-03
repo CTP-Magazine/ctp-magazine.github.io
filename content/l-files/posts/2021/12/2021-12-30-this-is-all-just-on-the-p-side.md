@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-This is all just on the P-side."
-"Why wait 33 days?
+This is all just on the P-side.
+
+Why wait 33 days?

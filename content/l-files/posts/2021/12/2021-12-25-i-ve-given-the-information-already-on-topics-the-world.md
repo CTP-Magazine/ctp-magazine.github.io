@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-I've given the information already on topics the world over have wondered about their entire lives for quite many days now."
-""
-"And the indifference and lack of action to support what I offer the world, shocks the very C-energy Units of my C-body, all the way back to C-domain.
+I've given the information already on topics the world over have wondered about their entire lives for quite many days now.
+
+And the indifference and lack of action to support what I offer the world, shocks the very C-energy Units of my C-body, all the way back to C-domain.

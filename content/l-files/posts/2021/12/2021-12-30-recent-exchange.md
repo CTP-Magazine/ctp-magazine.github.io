@@ -7,11 +7,16 @@ c-domain-topics: ["Technology"]
 lane: "general"
 ---
 
-Recent exchange..."
-""Nothing's free""
-""You should Google FOSS""
-""What FOSS?""
-""You should look it up""
-""Why don't you just tell me?""
-""
-"Not even two minutes worth of BnF - flees off radar.
+Recent exchange...
+
+"Nothing's free"
+
+"You should Google FOSS"
+
+"What FOSS?"
+
+"You should look it up"
+
+"Why don't you just tell me?"
+
+Not even two minutes worth of BnF - flees off radar.

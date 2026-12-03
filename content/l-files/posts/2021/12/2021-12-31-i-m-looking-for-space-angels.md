@@ -7,6 +7,6 @@ c-domain-topics: ["Space", "Society"]
 lane: "space"
 ---
 
-I'm looking for space angels."
-""
-"This glass prison is unbearable.
+I'm looking for space angels.
+
+This glass prison is unbearable.

@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Any of you like Psytrance?"
-""
-"Goa Dark is a great Channel, but this Tensor Field geometry is totally backwards when it comes to further understanding of space-time subject matter.
+Any of you like Psytrance?
+
+Goa Dark is a great Channel, but this Tensor Field geometry is totally backwards when it comes to further understanding of space-time subject matter.

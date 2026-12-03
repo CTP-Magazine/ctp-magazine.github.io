@@ -7,12 +7,12 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I've actually had many people inbox me, showing passionate interest in things I'm working on. Overwhelming interest, even."
-""
-"The funny this is everyone to date hasn't contributed a dime to help anything lol"
-""
-"I've been studying my field for over 16 years, and I'm supposed to feel guilty many still don't have a clue or won't take a step because of their own lack of exposure."
-""
-"Free college, but no stake in it.  "
-""
-"Innovation, progress, and breakthrough needs to happen from somewhere.
+I've actually had many people inbox me, showing passionate interest in things I'm working on. Overwhelming interest, even.
+
+The funny this is everyone to date hasn't contributed a dime to help anything lol
+
+I've been studying my field for over 16 years, and I'm supposed to feel guilty many still don't have a clue or won't take a step because of their own lack of exposure.
+
+Free college, but no stake in it.
+
+Innovation, progress, and breakthrough needs to happen from somewhere.

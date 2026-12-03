@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Many see Genius and character qualities on social media that relate to on-world success; current social standing, reputation, acceptance, peer support, wealth, social influence, and other. "
-""
-"What we are bringing in are New Genius and character qualities of off-world success.
+Many see Genius and character qualities on social media that relate to on-world success; current social standing, reputation, acceptance, peer support, wealth, social influence, and other.
+
+What we are bringing in are New Genius and character qualities of off-world success.

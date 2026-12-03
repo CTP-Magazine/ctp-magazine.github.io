@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-For some reason -"
-"this reminds me of an episode of "Black Mirror"
+For some reason -
+
+this reminds me of an episode of "Black Mirror"

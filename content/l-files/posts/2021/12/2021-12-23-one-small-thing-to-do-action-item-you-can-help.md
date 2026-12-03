@@ -7,17 +7,18 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-One small thing to do Action Item you can help me with?"
-""
-"hashtag #highermind <------ Point them all to me. "
-""
-"We have to get through this resistance folks."
-""
-"I'm sorry if any of you feel I've hurt any of your feelings along the way. I need a wider audience and no excuses."
-""
-"It's your choice if you choose to help me or not."
-""
-"Even if I have to bend reality to do, I have to do this."
-""
-"#hashtag #highavailability  #hiddenjobs "
-"#godsplan
+One small thing to do Action Item you can help me with?
+
+hashtag #highermind <------ Point them all to me.
+
+We have to get through this resistance folks.
+
+I'm sorry if any of you feel I've hurt any of your feelings along the way. I need a wider audience and no excuses.
+
+It's your choice if you choose to help me or not.
+
+Even if I have to bend reality to do, I have to do this.
+
+\#hashtag #highavailability  #hiddenjobs
+
+\#godsplan

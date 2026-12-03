@@ -7,8 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-A few immediate needs I have..."
-""
-"I need emergency funds and #seedcapital "
-"I need a corporate #attorney. "
-"I need a #Coldfusion developer (part-time).
+A few immediate needs I have...
+
+I need emergency funds and #seedcapital
+
+I need a corporate #attorney.
+
+I need a #Coldfusion developer (part-time).

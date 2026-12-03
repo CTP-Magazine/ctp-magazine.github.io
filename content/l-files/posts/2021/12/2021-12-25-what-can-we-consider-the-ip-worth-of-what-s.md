@@ -9,8 +9,8 @@ lane: "general"
 placeholder: "Movie summary page: What the Bleep Do We Know!?"
 ---
 
-What can we consider the IP worth of what's behind us and what we can bring to the table?"
-""
-"For one, have you ever seen the movie "What the Bleep"?"
-""
-"We're on top of at least $11 Million dollars and international box office. What's that worth to start the ante?
+What can we consider the IP worth of what's behind us and what we can bring to the table?
+
+For one, have you ever seen the movie "What the Bleep"?
+
+We're on top of at least $11 Million dollars and international box office. What's that worth to start the ante?

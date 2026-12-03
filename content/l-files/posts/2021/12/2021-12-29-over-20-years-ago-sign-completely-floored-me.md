@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Over 20 years ago "Sign" completely floored me"
-""
-"https://lnkd.in/dGdX8ctm
+Over 20 years ago "Sign" completely floored me
+
+https://lnkd.in/dGdX8ctm

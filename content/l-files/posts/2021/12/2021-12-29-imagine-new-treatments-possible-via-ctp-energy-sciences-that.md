@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Imagine new treatments possible via CTP Energy Sciences that are ahead of the curve?"
-""
-"https://lnkd.in/dVNRnhbT
+Imagine new treatments possible via CTP Energy Sciences that are ahead of the curve?
+
+https://lnkd.in/dVNRnhbT

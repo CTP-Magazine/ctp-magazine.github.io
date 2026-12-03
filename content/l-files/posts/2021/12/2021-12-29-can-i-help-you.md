@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Food"]
 lane: "general"
 ---
 
-"Can I help you?""
-""
-""Yes, I would love a C-energy Frequency Modulator with my coffee & donuts. Make it C-domain to go."
+"Can I help you?"
+
+"Yes, I would love a C-energy Frequency Modulator with my coffee & donuts. Make it C-domain to go."

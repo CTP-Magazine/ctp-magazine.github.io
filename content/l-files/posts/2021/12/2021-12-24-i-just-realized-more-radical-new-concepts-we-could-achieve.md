@@ -7,15 +7,18 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I just realized more radical new concepts we could achieve when we get the support we're looking for."
-""
-"Will you consider backing me? "
-"Are you ready?"
-""
-"Trans-reality visual systems!"
-""
-"Or truly UNIVERSAL TV. "
-"What's the price tag of something like that worth? "
-"Think about it!"
-""
-"#breakthrough #breakthrough2021
+I just realized more radical new concepts we could achieve when we get the support we're looking for.
+
+Will you consider backing me?
+
+Are you ready?
+
+Trans-reality visual systems!
+
+Or truly UNIVERSAL TV.
+
+What's the price tag of something like that worth?
+
+Think about it!
+
+\#breakthrough #breakthrough2021

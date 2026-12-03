@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-This guy is funny! "
-"You should add him."
-""
-"https://lnkd.in/dbYxWZCX
+This guy is funny!
+
+You should add him.
+
+https://lnkd.in/dbYxWZCX

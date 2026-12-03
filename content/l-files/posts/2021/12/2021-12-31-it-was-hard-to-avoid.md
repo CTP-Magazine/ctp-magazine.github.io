@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"It was hard to avoid...""
-""
-"https://lnkd.in/dkVEkQqf
+"It was hard to avoid..."
+
+https://lnkd.in/dkVEkQqf

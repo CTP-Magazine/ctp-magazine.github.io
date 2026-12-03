@@ -7,9 +7,10 @@ c-domain-topics: ["Music"]
 lane: "music"
 ---
 
-Love the Alan Turing dissolves in this one. "
-"Adi was/is an amazing visual artist. "
-""
-"Get your dance on."
-""
-"https://lnkd.in/dg4EQZf7
+Love the Alan Turing dissolves in this one.
+
+Adi was/is an amazing visual artist.
+
+Get your dance on.
+
+https://lnkd.in/dg4EQZf7

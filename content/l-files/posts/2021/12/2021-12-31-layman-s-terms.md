@@ -7,13 +7,16 @@ c-domain-topics: ["Film"]
 lane: "general"
 ---
 
-Layman's Terms:"
-""Reso, what do you have?""
-""
-"I assume many of you have seen the "
-"1984 David Lynch film adaptation of "DUNE", yes?"
-""
-"This new science is the "Spice"."
-"And new training and studies on how to use it."
-""
-"Are you beginning to see it?
+Layman's Terms:
+
+"Reso, what do you have?"
+
+I assume many of you have seen the
+
+1984 David Lynch film adaptation of "DUNE", yes?
+
+This new science is the "Spice".
+
+And new training and studies on how to use it.
+
+Are you beginning to see it?

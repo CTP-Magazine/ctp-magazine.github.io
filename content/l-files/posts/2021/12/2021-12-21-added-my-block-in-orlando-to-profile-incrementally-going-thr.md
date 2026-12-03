@@ -7,10 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Added my block in Orlando to profile. Incrementally going through my experience. "
-""
-"Feel free to have a look at the CTP Energy section. Additional resources and documentation included. "
-""
-"Following a fate similar to Tesla, in the end days - Drazen was left destitute and in poor condition. Upon recently finding out about Drazen's passing, I've decided to release what few records remain. "
-""
-"This is one of our planned later phase projects.
+Added my block in Orlando to profile. Incrementally going through my experience.
+
+Feel free to have a look at the CTP Energy section. Additional resources and documentation included.
+
+Following a fate similar to Tesla, in the end days - Drazen was left destitute and in poor condition. Upon recently finding out about Drazen's passing, I've decided to release what few records remain.
+
+This is one of our planned later phase projects.

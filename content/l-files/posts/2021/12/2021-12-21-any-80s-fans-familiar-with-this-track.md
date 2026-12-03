@@ -7,6 +7,6 @@ c-domain-topics: ["Music"]
 lane: "music"
 ---
 
-Any 80s fans familiar with this track?"
-""
-"https://lnkd.in/gBfYNgu6
+Any 80s fans familiar with this track?
+
+https://lnkd.in/gBfYNgu6

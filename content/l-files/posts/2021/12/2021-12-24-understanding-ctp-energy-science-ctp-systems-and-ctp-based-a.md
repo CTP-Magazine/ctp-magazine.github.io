@@ -7,4 +7,4 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Understanding CTP Energy Science, CTP Systems, and CTP based applications will one day allow us to use CTP Energy Science for non-invasive eye restoration for various degenerative eye conditions that affect visual perception, including cases of Macular Degeneration, Degenerative Retinal Diseases, and others.
+Understanding CTP Energy Science, CTP Systems, and CTP based applications will one day allow us to use CTP Energy Science for non-invasive eye restoration for various degenerative eye conditions that affect visual perception, including cases of Macular Degeneration, Degenerative Retinal Diseases, and others.

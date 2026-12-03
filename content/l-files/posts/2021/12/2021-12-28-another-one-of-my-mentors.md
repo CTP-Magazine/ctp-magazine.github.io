@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Another one of my mentors."
-"Striking resemblance would you agree? lol"
-""
-"#copernicus
+Another one of my mentors.
+
+Striking resemblance would you agree? lol
+
+\#copernicus

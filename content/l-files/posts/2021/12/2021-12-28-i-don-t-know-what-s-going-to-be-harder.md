@@ -7,7 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-I don't know what's going to be harder..."
-"pull $5,000 out of C-domain or this cracked molar!?"
-""
-"I'm frkxing xD
+I don't know what's going to be harder...
+
+pull $5,000 out of C-domain or this cracked molar!?
+
+I'm frkxing xD

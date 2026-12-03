@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Turning the New Year cusp, definitely."
-""
-"What about you?
+Turning the New Year cusp, definitely.
+
+What about you?

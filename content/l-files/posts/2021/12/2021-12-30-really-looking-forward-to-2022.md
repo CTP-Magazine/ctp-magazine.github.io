@@ -7,10 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Really looking forward to 2022. "
-""
-"A number of think-tanks, orgs, and strategic partners will want me onboard once they get what we're working on. "
-""
-"It's going to be an exciting year, forward. Wishing the same for yours as well. "
-""
-"#2022
+Really looking forward to 2022.
+
+A number of think-tanks, orgs, and strategic partners will want me onboard once they get what we're working on.
+
+It's going to be an exciting year, forward. Wishing the same for yours as well.
+
+\#2022

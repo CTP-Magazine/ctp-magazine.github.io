@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-C-domain Communication will make it possible to connect Earth civilization to the entire universe."
-""
-"Who wants to be a part of it?
+C-domain Communication will make it possible to connect Earth civilization to the entire universe.
+
+Who wants to be a part of it?

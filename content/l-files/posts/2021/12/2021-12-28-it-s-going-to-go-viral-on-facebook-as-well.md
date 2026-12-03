@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-It's going to go viral on Facebook as well. "
-""
-"https://lnkd.in/ddDchhjw
+It's going to go viral on Facebook as well.
+
+https://lnkd.in/ddDchhjw

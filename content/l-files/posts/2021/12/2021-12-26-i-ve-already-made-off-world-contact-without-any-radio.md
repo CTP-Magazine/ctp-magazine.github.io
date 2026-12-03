@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I've already made off-world contact without any radio or manufactured tele-communication device. "
-""
-"I have also already been shown some of the keys to understanding how a gravity modulation craft works."
-""
-"We are that close folks. Who's with?
+I've already made off-world contact without any radio or manufactured tele-communication device.
+
+I have also already been shown some of the keys to understanding how a gravity modulation craft works.
+
+We are that close folks. Who's with?

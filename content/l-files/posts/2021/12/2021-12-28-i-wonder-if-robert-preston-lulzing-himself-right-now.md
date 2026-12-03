@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I wonder if Robert Preston lulzing himself right now."
-""
-"At least one kid wanted to leave the trailer park lol
+I wonder if Robert Preston lulzing himself right now.
+
+At least one kid wanted to leave the trailer park lol

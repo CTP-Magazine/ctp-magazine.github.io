@@ -7,11 +7,12 @@ c-domain-topics: ["Technology", "Business"]
 lane: "general"
 ---
 
-HR rep asks..."
-""Where do you feel that you fit into our organization?""
-""
-"Well obviously nowhere. "
-""
-"BTW - in the technocratic era - candidates will be matched via AI and other contributing factors and match-making algorithms. "
-""
-"Human Resources, head-hunters, executive search, etc. will become yet another department or areas liquidated to automation processes and AI decision making.
+HR rep asks...
+
+"Where do you feel that you fit into our organization?"
+
+Well obviously nowhere.
+
+BTW - in the technocratic era - candidates will be matched via AI and other contributing factors and match-making algorithms.
+
+Human Resources, head-hunters, executive search, etc. will become yet another department or areas liquidated to automation processes and AI decision making.

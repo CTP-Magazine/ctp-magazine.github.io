@@ -7,6 +7,6 @@ c-domain-topics: ["Film"]
 lane: "general"
 ---
 
-It's essentially for a "Johnny Cab" like in "Total Recall". "
-""
-"Faces of the 4th Industrial Revolution. h+ #totalrecall #PKD
+It's essentially for a "Johnny Cab" like in "Total Recall".
+
+Faces of the 4th Industrial Revolution. h+ #totalrecall #PKD

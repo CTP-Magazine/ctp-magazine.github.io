@@ -7,8 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Would love to eventually introduce new synthesizer lines and C-domain based C-energy powered vibrational instruments. "
-""
-""
-""
-"https://lnkd.in/dscrRejs
+Would love to eventually introduce new synthesizer lines and C-domain based C-energy powered vibrational instruments.
+
+https://lnkd.in/dscrRejs

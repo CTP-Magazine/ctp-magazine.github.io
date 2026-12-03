@@ -7,8 +7,8 @@ c-domain-topics: ["Technology"]
 lane: "eos"
 ---
 
-ArcoLinux is one of my favorite Linux distributions. "
-""
-"The installer lets you select practically every major desktop or Tiling Window Manager environment there is, with each environment fully working and preconfigured."
-""
-"https://arcolinux.com/
+ArcoLinux is one of my favorite Linux distributions.
+
+The installer lets you select practically every major desktop or Tiling Window Manager environment there is, with each environment fully working and preconfigured.
+
+https://arcolinux.com/

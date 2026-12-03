@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Things are going incredibly well today folks!"
-"Wishing you the same!
+Things are going incredibly well today folks!
+
+Wishing you the same!

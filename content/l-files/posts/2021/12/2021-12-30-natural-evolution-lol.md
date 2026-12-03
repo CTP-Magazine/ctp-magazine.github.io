@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Natural evolution" lol "
-"Consider C-evolution.
+"Natural evolution" lol
+
+Consider C-evolution.

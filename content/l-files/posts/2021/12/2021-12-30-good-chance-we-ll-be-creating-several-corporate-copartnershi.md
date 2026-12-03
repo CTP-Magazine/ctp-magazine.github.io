@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Good chance we'll be creating several corporate copartnerships next year tying in what we're doing with their ventures. "
-""
-"Online ezines, cultural ramifications, new content creation, further discussions regarding exopolitics, and where we're heading."
-""
-"Lots of things to look forward to.
+Good chance we'll be creating several corporate copartnerships next year tying in what we're doing with their ventures.
+
+Online ezines, cultural ramifications, new content creation, further discussions regarding exopolitics, and where we're heading.
+
+Lots of things to look forward to.

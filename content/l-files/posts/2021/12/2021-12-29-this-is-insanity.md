@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "X/Twitter post embed image"
 ---
 
-This is insanity"
-""
-"https://lnkd.in/dzeqiZdk
+This is insanity
+
+https://lnkd.in/dzeqiZdk

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Every day and every exchange - I take a look around my list, and some of you out there truly have terrified me. "
-""
-"The power many of you emanate out there could well get us to the stars and into the core of C-domain, itself!
+Every day and every exchange - I take a look around my list, and some of you out there truly have terrified me.
+
+The power many of you emanate out there could well get us to the stars and into the core of C-domain, itself!

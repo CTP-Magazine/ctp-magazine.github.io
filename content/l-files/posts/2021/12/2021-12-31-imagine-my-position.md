@@ -7,6 +7,6 @@ c-domain-topics: ["Technology"]
 lane: "general"
 ---
 
-Imagine my position: "
-""
-"your former boss (now deceased) discovers the very keys to the universe itself, answers to the very nature of our existence, and many inbound inquires want a response that sounds like describing a cell phone or new web app.
+Imagine my position:
+
+your former boss (now deceased) discovers the very keys to the universe itself, answers to the very nature of our existence, and many inbound inquires want a response that sounds like describing a cell phone or new web app.

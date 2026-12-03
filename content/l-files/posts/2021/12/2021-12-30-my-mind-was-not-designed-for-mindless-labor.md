@@ -7,6 +7,6 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-"My mind was not designed for mindless labor...""
-""
-"https://lnkd.in/dAz_hrzh
+"My mind was not designed for mindless labor..."
+
+https://lnkd.in/dAz_hrzh

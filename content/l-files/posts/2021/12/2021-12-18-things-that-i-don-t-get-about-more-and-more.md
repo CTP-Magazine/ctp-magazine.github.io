@@ -7,8 +7,8 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-Things that I don't get about more and more permissiveness in the educational system..."
-""
-"As institutions lower the bar for admissions just to attract greater enrollment numbers and "look good" on paper, can we expect certification institutions such as CompTIA etc to just had out certifications? "
-""
-"Or lower their test standards? Or why have any tests at all?
+Things that I don't get about more and more permissiveness in the educational system...
+
+As institutions lower the bar for admissions just to attract greater enrollment numbers and "look good" on paper, can we expect certification institutions such as CompTIA etc to just had out certifications?
+
+Or lower their test standards? Or why have any tests at all?

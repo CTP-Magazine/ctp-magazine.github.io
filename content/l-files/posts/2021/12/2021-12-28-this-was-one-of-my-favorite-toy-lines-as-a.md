@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-This was one of my favorite toy lines as a kid. "
-"Always loved the artwork and the vibe.
+This was one of my favorite toy lines as a kid.
+
+Always loved the artwork and the vibe.

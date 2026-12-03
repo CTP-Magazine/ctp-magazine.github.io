@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Via study and application of CTP Energy Science, within the upcoming two decades or less; will have new insight on how to end all Depression. "
-""
-"The cusp of a new era is upon us.
+Via study and application of CTP Energy Science, within the upcoming two decades or less; will have new insight on how to end all Depression.
+
+The cusp of a new era is upon us.

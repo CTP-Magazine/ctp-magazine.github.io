@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Have you ever wondered how (not the hoaxes - the real ones) Crop Circles were formed? "
-""
-"We can finally explain it via understanding of new CTP Energy Science. "
-""
-"Details to come will be included in the CTP Energy Science book, as well as additional materials developed, all pending on the support we receive.
+Have you ever wondered how (not the hoaxes - the real ones) Crop Circles were formed?
+
+We can finally explain it via understanding of new CTP Energy Science.
+
+Details to come will be included in the CTP Energy Science book, as well as additional materials developed, all pending on the support we receive.

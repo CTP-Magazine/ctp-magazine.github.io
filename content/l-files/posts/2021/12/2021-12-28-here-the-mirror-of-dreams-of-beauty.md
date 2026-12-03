@@ -7,11 +7,12 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Here the mirror of dreams of beauty""
-""Here the looking glass of pride and ruined vanity""
-""
-"Clock DVA cover I did back in 2009"
-""
-"https://lnkd.in/dEYvsJkV"
-""
-" #soundmirror #refraction #glassembrace #echo
+"Here the mirror of dreams of beauty"
+
+"Here the looking glass of pride and ruined vanity"
+
+Clock DVA cover I did back in 2009
+
+https://lnkd.in/dEYvsJkV
+
+ #soundmirror #refraction #glassembrace #echo

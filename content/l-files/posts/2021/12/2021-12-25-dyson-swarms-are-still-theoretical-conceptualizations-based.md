@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Dyson Swarms are still theoretical conceptualizations based on P-sciences and P-energy, only."
-""
-"(https://lnkd.in/gVamENv3)
+Dyson Swarms are still theoretical conceptualizations based on P-sciences and P-energy, only.
+
+[link](https://lnkd.in/gVamENv3)

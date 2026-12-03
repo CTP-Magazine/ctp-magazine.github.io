@@ -9,5 +9,6 @@ lane: "music"
 placeholder: "SoundCloud track artwork: Bump N Grind by Torsion Effect"
 ---
 
-Music or scientific revolution of the century?"
-"Who knows...
+Music or scientific revolution of the century?
+
+Who knows...

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Gary Numan was only 21 for his first Wembley shows. "
-""
-"https://lnkd.in/duuBj-Cr
+Gary Numan was only 21 for his first Wembley shows.
+
+https://lnkd.in/duuBj-Cr

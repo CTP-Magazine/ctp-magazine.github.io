@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Neuroscience", "Food"]
 lane: "general"
 ---
 
-In later CTP Energy Science related disclosures, we'll explain exactly how drugs, psychedelics, etc. work. "
-""
-"It has NOTHING to do with neurotransmitters or neuropeptides. Well, we wouldn't say "nothing", but there's more to the process to cover."
-""
-"That being said, having a beer. Cheers!
+In later CTP Energy Science related disclosures, we'll explain exactly how drugs, psychedelics, etc. work.
+
+It has NOTHING to do with neurotransmitters or neuropeptides. Well, we wouldn't say "nothing", but there's more to the process to cover.
+
+That being said, having a beer. Cheers!

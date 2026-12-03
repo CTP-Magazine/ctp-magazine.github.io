@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Conceptualization looking from the P-side only. "
-"We're looking from the C-side.
+Conceptualization looking from the P-side only.
+
+We're looking from the C-side.

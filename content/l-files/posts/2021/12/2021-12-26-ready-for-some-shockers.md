@@ -7,10 +7,10 @@ c-domain-topics: ["CTP", "UFOs"]
 lane: "general"
 ---
 
-Ready for some shockers?"
-""
-"The very non-physical C-energy essence your human soul is made of... is extraterrestrial."
-""
-"Where we come from, where we go, the C-domain; is our natural timeless and eternal habit."
-""
-"Humankind will soon become of aware of this.
+Ready for some shockers?
+
+The very non-physical C-energy essence your human soul is made of... is extraterrestrial.
+
+Where we come from, where we go, the C-domain; is our natural timeless and eternal habit.
+
+Humankind will soon become of aware of this.

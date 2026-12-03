@@ -7,6 +7,6 @@ c-domain-topics: ["Business", "Society"]
 lane: "general"
 ---
 
-Certification vendors and higher education may as well just start giving out certifications and diplomas."
-""
-"#certification
+Certification vendors and higher education may as well just start giving out certifications and diplomas.
+
+\#certification

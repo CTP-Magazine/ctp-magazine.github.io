@@ -9,10 +9,6 @@ lane: "general"
 placeholder: "Book cover: The Fourth Industrial Revolution by Klaus Schwab"
 ---
 
-I'm sure there are related posts around LinkedIn regarding this topic, however, I'm quite surprised to see how few professionals across various industries are not discussing the coming 4th Industrial Revolution or even more so the lack of conversations and lack of active threads here on LinkedIn about its long-term implications to humanity. #4thindustrialrevolution "
-""
-""
-""
-" "
-""
-"https://lnkd.in/edVhQTEv
+I'm sure there are related posts around LinkedIn regarding this topic, however, I'm quite surprised to see how few professionals across various industries are not discussing the coming 4th Industrial Revolution or even more so the lack of conversations and lack of active threads here on LinkedIn about its long-term implications to humanity. #4thindustrialrevolution
+
+https://lnkd.in/edVhQTEv

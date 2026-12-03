@@ -7,6 +7,6 @@ c-domain-topics: ["Biology"]
 lane: "general"
 ---
 
-Is it really the corona causing the chaos or the cancelled flights? lol"
-""
-"What do you think?
+Is it really the corona causing the chaos or the cancelled flights? lol
+
+What do you think?

@@ -7,9 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Recent exchange was basically like "
-""I'm not interested in deep things. I'm off of here""
-""
-"It's like much of the people in our world today are nothing more than mass media programmed hedonist zombies that live only for pleasure and convenience. "
-""
-"Any of you deal with that type of attitude often?
+Recent exchange was basically like
+
+"I'm not interested in deep things. I'm off of here"
+
+It's like much of the people in our world today are nothing more than mass media programmed hedonist zombies that live only for pleasure and convenience.
+
+Any of you deal with that type of attitude often?

@@ -7,8 +7,8 @@ c-domain-topics: ["Food"]
 lane: "general"
 ---
 
-Up early on Christmas and for some reason at my desk, working. Wondering what kind of discoveries will be made today and new forms of commodity trading. "
-""
-"It's really fascinating work. Need coffee."
-""
-"Good morning all.
+Up early on Christmas and for some reason at my desk, working. Wondering what kind of discoveries will be made today and new forms of commodity trading.
+
+It's really fascinating work. Need coffee.
+
+Good morning all.

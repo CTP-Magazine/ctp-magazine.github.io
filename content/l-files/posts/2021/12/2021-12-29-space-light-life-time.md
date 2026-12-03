@@ -9,7 +9,8 @@ lane: "space"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Space! Light! Life! Time!"
-"Eternity!"
-""
-"https://lnkd.in/ddX8p-E6
+Space! Light! Life! Time!
+
+Eternity!
+
+https://lnkd.in/ddX8p-E6

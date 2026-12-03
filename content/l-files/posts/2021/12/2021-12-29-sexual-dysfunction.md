@@ -7,14 +7,14 @@ c-domain-topics: ["CTP", "Health"]
 lane: "general"
 ---
 
-Sexual Dysfunction:"
-""
-"It will happen to most people eventually during the course of their life time. At some time or another. Whether or not it's emotional or psychologically based issues you may have with your partner..."
-""
-"as we grow older and deeper into our marriages or diverge from our loved one due to events that unfold that affect physical life, things change! Change is constant. It's a fact of our physical existence. "
-""
-"Whether the surface issue is due to food additives, environmentally based chemical exposure, diet, body vitality, or fitness; aging brings new issues with bodily image,  as well as chemical changes involved with the hormones or just frailty related issues later in life. "
-""
-"Via new understandings possible with CTP Energy Science;"
-""
-"We will revolutionize the Sexual Dysfunction industry.
+Sexual Dysfunction:
+
+It will happen to most people eventually during the course of their life time. At some time or another. Whether or not it's emotional or psychologically based issues you may have with your partner...
+
+as we grow older and deeper into our marriages or diverge from our loved one due to events that unfold that affect physical life, things change! Change is constant. It's a fact of our physical existence.
+
+Whether the surface issue is due to food additives, environmentally based chemical exposure, diet, body vitality, or fitness; aging brings new issues with bodily image,  as well as chemical changes involved with the hormones or just frailty related issues later in life.
+
+Via new understandings possible with CTP Energy Science;
+
+We will revolutionize the Sexual Dysfunction industry.

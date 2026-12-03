@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Non-physics: The future belongs to us. "
-""
-"Are you beginning to see it?
+Non-physics: The future belongs to us.
+
+Are you beginning to see it?

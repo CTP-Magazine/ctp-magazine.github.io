@@ -8,15 +8,18 @@ lane: "space"
 placeholder: "Video referenced in the post (a craft phasing in via the C-energy Frequency Modulator, around the 1:18\u20131:20 mark) \u2014 the video file was not in the LinkedIn export; to be retrieved while logged in."
 ---
 
-Around the 1:18-1:20 mark in the mid upper half of the screen, "
-"you'll see a craft phase in via the C-energy Frequency Modulator. "
-""
-"Notice there wasn't any "wormhole"."
-"There's really no warp-drive or velocity. "
-"CTP goes outside of the boundaries of Newtonian physics."
-""
-"After the CeFM delivers the craft to low-earth orbit, the CTP gravity control system immediately and automatically kicks in to handle terrestrial based orbit and navigation. "
-""
-"Not long after you'll see the same craft change trajectory at a near 45* angle and haul ass. "
-""
-"There's a good chance the majority of the "experts" would say it's a just a chunk of ice.
+Around the 1:18-1:20 mark in the mid upper half of the screen,
+
+you'll see a craft phase in via the C-energy Frequency Modulator.
+
+Notice there wasn't any "wormhole".
+
+There's really no warp-drive or velocity.
+
+CTP goes outside of the boundaries of Newtonian physics.
+
+After the CeFM delivers the craft to low-earth orbit, the CTP gravity control system immediately and automatically kicks in to handle terrestrial based orbit and navigation.
+
+Not long after you'll see the same craft change trajectory at a near 45* angle and haul ass.
+
+There's a good chance the majority of the "experts" would say it's a just a chunk of ice.

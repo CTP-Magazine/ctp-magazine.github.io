@@ -7,10 +7,12 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-OMG - this is hilarious! "
-""
-"Someone thinking "
-""Can I use CTP Energy for my gas tank?""
-""
-"Oh yea, sure, just let me grab that non-physical C-energy Unit"
-"which isn't even part of our physical reality for you and pour it in! lol
+OMG - this is hilarious!
+
+Someone thinking
+
+"Can I use CTP Energy for my gas tank?"
+
+Oh yea, sure, just let me grab that non-physical C-energy Unit
+
+which isn't even part of our physical reality for you and pour it in! lol

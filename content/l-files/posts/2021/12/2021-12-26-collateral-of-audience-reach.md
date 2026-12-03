@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Collateral of Audience Reach"
-""
-"Coast to Coast AM - 10 million listeners per broadcast!
+Collateral of Audience Reach
+
+Coast to Coast AM - 10 million listeners per broadcast!

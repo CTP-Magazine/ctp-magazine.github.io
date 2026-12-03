@@ -7,5 +7,6 @@ c-domain-topics: ["Technology"]
 lane: "general"
 ---
 
-AI is machine based learning. "
-"We are C-based learning.
+AI is machine based learning.
+
+We are C-based learning.

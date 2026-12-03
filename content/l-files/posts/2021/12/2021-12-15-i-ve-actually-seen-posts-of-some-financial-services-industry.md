@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I've actually seen posts of some financial services industry professionals on LinkedIn comment... "
-""
-""What inflation, I'm not seeing it" "
-""
-"https://lnkd.in/eT225NDK
+I've actually seen posts of some financial services industry professionals on LinkedIn comment...
+
+"What inflation, I'm not seeing it"
+
+https://lnkd.in/eT225NDK

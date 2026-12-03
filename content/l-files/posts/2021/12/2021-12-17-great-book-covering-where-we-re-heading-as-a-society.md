@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Book cover: Between Two Ages \u2014 America's Role in the Technetronic Era by Zbigniew Brzezinski"
 ---
 
-Great book covering where we're heading as a society"
-""
-"https://lnkd.in/eNrnbZsP
+Great book covering where we're heading as a society
+
+https://lnkd.in/eNrnbZsP

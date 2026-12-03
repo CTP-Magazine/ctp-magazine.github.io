@@ -7,8 +7,10 @@ c-domain-topics: ["UFOs"]
 lane: "disclosure"
 ---
 
-Inventor meets with an investment board."
-"Addresses the board;"
-""Part of my proposal, includes funding research for UFO technology""
-""
-"Yes, that's exactly how you think they'd react.
+Inventor meets with an investment board.
+
+Addresses the board;
+
+"Part of my proposal, includes funding research for UFO technology"
+
+Yes, that's exactly how you think they'd react.

@@ -7,10 +7,10 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-3rd Party Case Evidence! "
-""
-"It's the non-physical C-body's Higher Mind!"
-""
-"It's not based on neurons though lol"
-""
-"https://lnkd.in/d3f7d5mN
+3rd Party Case Evidence!
+
+It's the non-physical C-body's Higher Mind!
+
+It's not based on neurons though lol
+
+https://lnkd.in/d3f7d5mN

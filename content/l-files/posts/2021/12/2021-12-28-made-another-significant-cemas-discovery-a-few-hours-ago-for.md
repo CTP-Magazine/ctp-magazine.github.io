@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Health"]
 lane: "general"
 ---
 
-Made another significant CEMAS #discovery a few hours ago for new healing applications."
-""
-"No I'm not going to explain now. Just entering these as public logs, when I eventually come back to these milestones.
+Made another significant CEMAS #discovery a few hours ago for new healing applications.
+
+No I'm not going to explain now. Just entering these as public logs, when I eventually come back to these milestones.

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"We search for dreams that which were never there, never to find anyone that cares...""
-""
-"https://lnkd.in/dB5aHKxj
+"We search for dreams that which were never there, never to find anyone that cares..."
+
+https://lnkd.in/dB5aHKxj

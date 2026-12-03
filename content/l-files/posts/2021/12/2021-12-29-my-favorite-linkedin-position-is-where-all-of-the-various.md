@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-My favorite LinkedIn position is where all of the various "success" and "motivational" coaches are always telling their Followers "
-""
-""You're obviously doing something wrong on LinkedIn" lol
+My favorite LinkedIn position is where all of the various "success" and "motivational" coaches are always telling their Followers
+
+"You're obviously doing something wrong on LinkedIn" lol

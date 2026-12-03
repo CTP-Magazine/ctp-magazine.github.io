@@ -7,9 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-In life, why sell yourself short? "
-""
-"If you know you were born to do something "
-"and you know your calling, go for."
-""
-"Wouldn't you agree?
+In life, why sell yourself short?
+
+If you know you were born to do something
+
+and you know your calling, go for.
+
+Wouldn't you agree?

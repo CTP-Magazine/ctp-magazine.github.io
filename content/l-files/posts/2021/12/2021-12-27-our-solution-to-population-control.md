@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Our solution to "Population Control" - "
-"off-world migration and resettlement. "
-""
-"Are you beginning to see it?
+Our solution to "Population Control" -
+
+off-world migration and resettlement.
+
+Are you beginning to see it?

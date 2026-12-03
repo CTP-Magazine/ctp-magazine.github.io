@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"In this mirror, time fades slowly..."
-"I see your face..."
+"In this mirror, time fades slowly...
+
+I see your face..."

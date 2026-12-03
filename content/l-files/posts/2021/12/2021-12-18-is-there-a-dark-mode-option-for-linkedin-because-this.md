@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Is there a "Dark Mode" option for LinkedIn? Because this default Light theme is horrible on the eyes when you're burning the midnight oil. "
-""
-"I've looked in Account settings and nothing. At least Facebook and YouTube have options.
+Is there a "Dark Mode" option for LinkedIn? Because this default Light theme is horrible on the eyes when you're burning the midnight oil.
+
+I've looked in Account settings and nothing. At least Facebook and YouTube have options.

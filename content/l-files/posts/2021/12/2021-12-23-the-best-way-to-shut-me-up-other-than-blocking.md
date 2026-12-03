@@ -7,14 +7,16 @@ c-domain-topics: ["CTP", "Business"]
 lane: "general"
 ---
 
-The best way to 'shut me' up other than blocking me, "
-"would be if some brave folks were to source some funds for a new website and that Coldfusion tech I need."
-""
-"A new social network I have planned around CTP Energy Science."
-""
-"Facebook isn't founded on any thing other than tracking you."
-"LinkedIn in valuable for business connections and moves and shakers. "
-""
-"But this CTP social network site will be for rolling out a new site around the CTP Energy Science and connecting us in different ways."
-""
-"One such topic that will be covered - will be regarding how C-bodies Merge in C-domain for non-physical rejuvenation.
+The best way to 'shut me' up other than blocking me,
+
+would be if some brave folks were to source some funds for a new website and that Coldfusion tech I need.
+
+A new social network I have planned around CTP Energy Science.
+
+Facebook isn't founded on any thing other than tracking you.
+
+LinkedIn in valuable for business connections and moves and shakers.
+
+But this CTP social network site will be for rolling out a new site around the CTP Energy Science and connecting us in different ways.
+
+One such topic that will be covered - will be regarding how C-bodies Merge in C-domain for non-physical rejuvenation.

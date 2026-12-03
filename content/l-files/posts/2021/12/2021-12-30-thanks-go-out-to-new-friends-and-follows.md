@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Thanks go out to new #Friends and #Follows!"
-""
-"It's been a read b turning this #gravitational tidal well from the other side in #C-domain ! lol
+Thanks go out to new #Friends and #Follows!
+
+It's been a read b turning this #gravitational tidal well from the other side in #C-domain ! lol

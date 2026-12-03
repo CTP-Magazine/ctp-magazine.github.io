@@ -7,8 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-There is no "Xenu" here at CTP Energy."
-"Is that a joke?"
-""
-"Should we be laughing? Whatever."
-"Your choice.
+There is no "Xenu" here at CTP Energy.
+
+Is that a joke?
+
+Should we be laughing? Whatever.
+
+Your choice.

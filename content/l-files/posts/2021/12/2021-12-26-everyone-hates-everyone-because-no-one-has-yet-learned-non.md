@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Everyone hates everyone because no one has yet learned non-physical sciences."
-""
-"What's an investment in the future worth if we could ever hope to truly end this?
+Everyone hates everyone because no one has yet learned non-physical sciences.
+
+What's an investment in the future worth if we could ever hope to truly end this?

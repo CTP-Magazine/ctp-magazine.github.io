@@ -7,9 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-On Facebook I've seen soooooooooo many times in various forums..."
-""
-""They suppressed Tesla's tech""
-""If only more people supported him""
-""
-"lulz
+On Facebook I've seen soooooooooo many times in various forums...
+
+"They suppressed Tesla's tech"
+
+"If only more people supported him"
+
+lulz

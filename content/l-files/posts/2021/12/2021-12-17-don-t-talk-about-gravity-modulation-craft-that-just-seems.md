@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Don't talk about gravity modulation craft. That just seems crazy. "
-""
-"Meanwhile, a tech site releases this article."
-""
-"https://lnkd.in/e3Ah62z8
+Don't talk about gravity modulation craft. That just seems crazy.
+
+Meanwhile, a tech site releases this article.
+
+https://lnkd.in/e3Ah62z8

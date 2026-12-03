@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Clock DVA and Adi Newton are big musical influences of mine. Ever heard of them?"
-""
-"https://lnkd.in/d7NhWeZZ
+Clock DVA and Adi Newton are big musical influences of mine. Ever heard of them?
+
+https://lnkd.in/d7NhWeZZ

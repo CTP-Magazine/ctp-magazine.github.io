@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-Neurons of the cortex blah blah blah blah blah"
-""
-"I think I just popped a C-energy Unit xD
+Neurons of the cortex blah blah blah blah blah
+
+I think I just popped a C-energy Unit xD

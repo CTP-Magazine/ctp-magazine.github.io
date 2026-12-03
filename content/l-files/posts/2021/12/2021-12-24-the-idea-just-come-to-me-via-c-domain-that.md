@@ -7,9 +7,10 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-The idea just come to me via C-domain, that we're going to have to create at least 4 (possibly 10) companies related to what we're what planning, as well set up these companies to implement as proxies for other businesses and partners, non-profits, etc."
-""
-"Many new positions will become available over the next 10 years."
-""
-"Thank you 2022. "
-"I thought CTP Energy Science research was hard enough.
+The idea just come to me via C-domain, that we're going to have to create at least 4 (possibly 10) companies related to what we're what planning, as well set up these companies to implement as proxies for other businesses and partners, non-profits, etc.
+
+Many new positions will become available over the next 10 years.
+
+Thank you 2022.
+
+I thought CTP Energy Science research was hard enough.

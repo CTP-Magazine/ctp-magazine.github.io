@@ -7,7 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Yes, how to support me to support you? "
-"Is sponsored training available? "
-"I'm remote!"
-"(This post needs more emoticon)
+Yes, how to support me to support you?
+
+Is sponsored training available?
+
+I'm remote!
+
+(This post needs more emoticon)

@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-I'm not looking for thanks on this, however it's something I should tell everyone. It's important to get across these matters as clearly as possible. "
-""
-"While I was working with Drazen, his entire position regarding me was essentially keeping me behind... every step of the way. "
-""
-"If here alive today and knew of some of the high level content I've already shared - freely, he would have had a meltdown.
+I'm not looking for thanks on this, however it's something I should tell everyone. It's important to get across these matters as clearly as possible.
+
+While I was working with Drazen, his entire position regarding me was essentially keeping me behind... every step of the way.
+
+If here alive today and knew of some of the high level content I've already shared - freely, he would have had a meltdown.

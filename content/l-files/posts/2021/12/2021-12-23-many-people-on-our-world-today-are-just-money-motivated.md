@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Many people on our world today are just money motivated."
-""
-"I am C-domain motivated. What a thing for that to ever become the shared motivations of others that would join me.
+Many people on our world today are just money motivated.
+
+I am C-domain motivated. What a thing for that to ever become the shared motivations of others that would join me.

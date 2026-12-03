@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"What is Group C-energy Attraction or GCA?""
-""
-"This and many other new terms will be explained pending further support.
+"What is Group C-energy Attraction or GCA?"
+
+This and many other new terms will be explained pending further support.

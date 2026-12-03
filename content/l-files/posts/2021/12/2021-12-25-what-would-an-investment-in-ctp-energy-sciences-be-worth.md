@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-What would an investment in CTP Energy Sciences be worth?"
-""
-"Maybe something like this? But IRL.
+What would an investment in CTP Energy Sciences be worth?
+
+Maybe something like this? But IRL.

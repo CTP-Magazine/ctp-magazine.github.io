@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Feel free to add my Instragram, thank you."
-""
-"https://lnkd.in/d26bsuct
+Feel free to add my Instragram, thank you.
+
+https://lnkd.in/d26bsuct

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-Too many abstraction layers."
-""
-"Via the Higher Mind - I would want a craft that directly interacts with my Thought/impulses for highest efficiency.
+Too many abstraction layers.
+
+Via the Higher Mind - I would want a craft that directly interacts with my Thought/impulses for highest efficiency.

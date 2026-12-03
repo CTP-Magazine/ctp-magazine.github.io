@@ -7,8 +7,8 @@ c-domain-topics: ["Film", "Society"]
 lane: "general"
 ---
 
-We plan to introduce a new form of learning to our world, which is even better than the limbic neural-jack interface alluded to in the Matrix."
-""
-"It will one day allow for instantaneously learning of any topic or subject matter, and will include giving anyone the ability to download information from off-world civilizations."
-""
-"#learning #education #realities #cdomain
+We plan to introduce a new form of learning to our world, which is even better than the limbic neural-jack interface alluded to in the Matrix.
+
+It will one day allow for instantaneously learning of any topic or subject matter, and will include giving anyone the ability to download information from off-world civilizations.
+
+\#learning #education #realities #cdomain

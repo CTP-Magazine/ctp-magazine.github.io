@@ -9,20 +9,20 @@ lane: "music"
 placeholder: "SoundCloud track artwork: Good Sex by Torsion Effect"
 ---
 
-If world revolutionary science can be too much to hang with that's ok. "
-""
-"Before I was into my current endeavors, I was working on music to romance up industrial/goth club girls in Orlando, when not at the day job doing CMS and IT office back-end management. Replaced 3 guys and had to deal with one jerk of a boss. lol"
-""
-"One Sunday night (slow night) the local DJ was cool enough to spin this track for the present club-goers. "
-""
-"If you've never released a song, I'll say it's really a cool feeling of accomplishment seeing others dance to your work. There's no feeling like it."
-""
-"When Anna stepped out on the dance floor, I'm pretty sure she knew this was my work. She made it a point I notice her."
-""
-"While history and long past, and I'm happily married now - some of those difficult days in Orlando I still appreciate for the experience. "
-""
-"Not really attached to what's coming. Next revolution in science is one thing, but if any chance of recording endeavors to go anywhere come up; I won't not consider opportunities there either. "
-""
-"I'll rather take on everything I can. "
-""
-"If this is "professionally unacceptable" to have a CEO/R&D/Innovator type share his music publicly, whatever.
+If world revolutionary science can be too much to hang with that's ok.
+
+Before I was into my current endeavors, I was working on music to romance up industrial/goth club girls in Orlando, when not at the day job doing CMS and IT office back-end management. Replaced 3 guys and had to deal with one jerk of a boss. lol
+
+One Sunday night (slow night) the local DJ was cool enough to spin this track for the present club-goers.
+
+If you've never released a song, I'll say it's really a cool feeling of accomplishment seeing others dance to your work. There's no feeling like it.
+
+When Anna stepped out on the dance floor, I'm pretty sure she knew this was my work. She made it a point I notice her.
+
+While history and long past, and I'm happily married now - some of those difficult days in Orlando I still appreciate for the experience.
+
+Not really attached to what's coming. Next revolution in science is one thing, but if any chance of recording endeavors to go anywhere come up; I won't not consider opportunities there either.
+
+I'll rather take on everything I can.
+
+If this is "professionally unacceptable" to have a CEO/R&D/Innovator type share his music publicly, whatever.

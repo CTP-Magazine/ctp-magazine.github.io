@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Our first media releases stand to make over $20,000,000 at the box office. Will need help in numerous industries. "
-""
-"Inbox for more info when you're able.
+Our first media releases stand to make over $20,000,000 at the box office. Will need help in numerous industries.
+
+Inbox for more info when you're able.

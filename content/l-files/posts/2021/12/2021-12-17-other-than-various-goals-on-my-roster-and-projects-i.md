@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Other than various goals on my roster and projects I'm working on or working towards, I know nothing. "
-""
-"For the rest of my other professional considerations, I believe I'm just going to "zen out" for awhile. "
-""
-"#zen
+Other than various goals on my roster and projects I'm working on or working towards, I know nothing.
+
+For the rest of my other professional considerations, I believe I'm just going to "zen out" for awhile.
+
+\#zen

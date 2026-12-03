@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-C-energy P-energy re-patterning via T-energy"
-""
-"Who else talks like this?"
-""
-"There is NOT ONE Oncologist alive in our world today that even fathoms it. Yet.
+C-energy P-energy re-patterning via T-energy
+
+Who else talks like this?
+
+There is NOT ONE Oncologist alive in our world today that even fathoms it. Yet.

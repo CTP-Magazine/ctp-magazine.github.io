@@ -7,5 +7,6 @@ c-domain-topics: ["Society"]
 lane: "general"
 ---
 
-My Higher Education Level:"
-"Post PhD's to the Nth lulz
+My Higher Education Level:
+
+Post PhD's to the Nth lulz

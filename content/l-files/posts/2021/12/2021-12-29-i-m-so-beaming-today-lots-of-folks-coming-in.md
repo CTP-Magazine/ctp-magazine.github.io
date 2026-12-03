@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I'm so beaming today. Lots of folks coming in to support many of our concepts and objectives."
-""
-"How are you guys making out?
+I'm so beaming today. Lots of folks coming in to support many of our concepts and objectives.
+
+How are you guys making out?

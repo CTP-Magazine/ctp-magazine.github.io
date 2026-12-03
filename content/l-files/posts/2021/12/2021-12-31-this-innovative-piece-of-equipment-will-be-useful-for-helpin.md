@@ -9,6 +9,6 @@ lane: "space"
 placeholder: "Article image: SpinLaunch hurls satellites into space using a giant spinning machine (Big Think)"
 ---
 
-This innovative piece of equipment will be useful for helping to get Materials Processing in Space (MPIS) factory platforms, crystal furnaces, other manufacturing platforms that will be vital in producing components for various CTP Energy Systems."
-""
-"https://lnkd.in/dAJYxBV5
+This innovative piece of equipment will be useful for helping to get Materials Processing in Space (MPIS) factory platforms, crystal furnaces, other manufacturing platforms that will be vital in producing components for various CTP Energy Systems.
+
+https://lnkd.in/dAJYxBV5

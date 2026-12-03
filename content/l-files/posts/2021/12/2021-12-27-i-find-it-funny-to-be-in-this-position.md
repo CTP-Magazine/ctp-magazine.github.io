@@ -7,12 +7,12 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-I find it funny to be in this position... "
-""
-"The growing interest in our planned systems and interested parties want me to "show them something" would be like asking the Wright Brothers to show the world the airplane, when they were just a bicycle shop and had not even thought of the airplane yet."
-""
-"Where did they get the idea of the airplane from? C-domain."
-""
-"New science, new systems, and R&D are all needed for product deployment. Resource materials have to come out before then and a lot needs to happen before that. "
-""
-"There's much to do before any systems we have planned are released.
+I find it funny to be in this position...
+
+The growing interest in our planned systems and interested parties want me to "show them something" would be like asking the Wright Brothers to show the world the airplane, when they were just a bicycle shop and had not even thought of the airplane yet.
+
+Where did they get the idea of the airplane from? C-domain.
+
+New science, new systems, and R&D are all needed for product deployment. Resource materials have to come out before then and a lot needs to happen before that.
+
+There's much to do before any systems we have planned are released.

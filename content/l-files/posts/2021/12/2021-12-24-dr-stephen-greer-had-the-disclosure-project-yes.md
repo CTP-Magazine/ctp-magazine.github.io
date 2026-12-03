@@ -7,6 +7,6 @@ c-domain-topics: ["UFOs"]
 lane: "disclosure"
 ---
 
-Dr. Stephen Greer had the "Disclosure Project" yes?"
-""
-"We are the Disclosure and we're not affiliated.
+Dr. Stephen Greer had the "Disclosure Project" yes?
+
+We are the Disclosure and we're not affiliated.

@@ -7,12 +7,12 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Hey folks, I could really use some help. "
-""
-"If you see a post that really knocks your socks of, and just Wows your sense of wow!; "
-""
-"if it resonates with you, or something you've always felt, or feels like something you can believe in; please do share it and help spread the word."
-""
-"Those that come in will be trailblazers like no others."
-""
-"New opportunities for leadership are available as we bring humankind up to a new level.
+Hey folks, I could really use some help.
+
+If you see a post that really knocks your socks of, and just Wows your sense of wow!;
+
+if it resonates with you, or something you've always felt, or feels like something you can believe in; please do share it and help spread the word.
+
+Those that come in will be trailblazers like no others.
+
+New opportunities for leadership are available as we bring humankind up to a new level.

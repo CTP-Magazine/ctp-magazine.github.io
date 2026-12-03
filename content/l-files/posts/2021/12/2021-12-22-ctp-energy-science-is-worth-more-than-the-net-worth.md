@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Business"]
 lane: "general"
 ---
 
-CTP Energy Science is worth more than the net worth of the global stock market, bitcoin, and crypto put together."
-""
-"What we stand to make possible is priceless!"
-""
-"A new era for humankind unlike anything previously imagined.
+CTP Energy Science is worth more than the net worth of the global stock market, bitcoin, and crypto put together.
+
+What we stand to make possible is priceless!
+
+A new era for humankind unlike anything previously imagined.

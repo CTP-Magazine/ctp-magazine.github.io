@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Didn't make the list this year. Damn!"
-""
-""Strides Needed for Humankind to Become an Interstellar Civilization"
+Didn't make the list this year. Damn!
+
+"Strides Needed for Humankind to Become an Interstellar Civilization"

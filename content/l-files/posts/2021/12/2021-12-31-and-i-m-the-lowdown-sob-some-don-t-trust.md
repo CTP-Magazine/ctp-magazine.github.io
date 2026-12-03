@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-And I'm the lowdown SOB some don't trust. "
-"The irony of this reality is deafening.
+And I'm the lowdown SOB some don't trust.
+
+The irony of this reality is deafening.

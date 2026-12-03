@@ -7,8 +7,12 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Do you want to share his profile?""
-""Uh, Roger that. Negative." "
-""We don't want to share anything.""
-""We don't want to share anything either""
-""Social control out"
+"Do you want to share his profile?"
+
+"Uh, Roger that. Negative."
+
+"We don't want to share anything."
+
+"We don't want to share anything either"
+
+"Social control out"

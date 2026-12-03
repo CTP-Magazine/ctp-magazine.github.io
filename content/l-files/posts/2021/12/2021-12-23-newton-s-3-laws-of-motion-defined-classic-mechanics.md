@@ -7,11 +7,12 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Newton's 3 Laws of Motion defined Classic Mechanics."
-""
-"non-physical CTP Energy Science has 10 non-physical laws."
-"These 10 non-physical laws define the nature of ALL Realities."
-""
-"Rule #1 of CTP Energy Science"
-""
-"1. The non-physical domain where C-energy and the C-energy Units exists is called the C-domain.
+Newton's 3 Laws of Motion defined Classic Mechanics.
+
+non-physical CTP Energy Science has 10 non-physical laws.
+
+These 10 non-physical laws define the nature of ALL Realities.
+
+Rule #1 of CTP Energy Science
+
+1. The non-physical domain where C-energy and the C-energy Units exists is called the C-domain.

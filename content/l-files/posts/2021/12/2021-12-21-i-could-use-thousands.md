@@ -7,16 +7,18 @@ c-domain-topics: ["Music"]
 lane: "music"
 ---
 
-I could use thousands. :)"
-""
-"The more support we get, "
-"the sooner we can get this all moving."
-""
-"Random Share here or there. "
-"Will return the favor."
-""
-"If you something I post you like, feel free."
-""
-"Articles and content will be coming, but I really don't want to make this all about me or just blah blah blah all the time."
-""
-"I also like electronic music! :D
+I could use thousands. :)
+
+The more support we get,
+
+the sooner we can get this all moving.
+
+Random Share here or there.
+
+Will return the favor.
+
+If you something I post you like, feel free.
+
+Articles and content will be coming, but I really don't want to make this all about me or just blah blah blah all the time.
+
+I also like electronic music! :D

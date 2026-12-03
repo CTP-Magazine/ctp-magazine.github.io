@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Guess I have to Meme in the mean time. "
-""
-"At least it's not a little green frog ;D
+Guess I have to Meme in the mean time.
+
+At least it's not a little green frog ;D

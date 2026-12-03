@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Universal Mental Models - wow. "
-""
-"Seriously."
-""
-"Can anyone that Follows me begin to appreciate any of the frustrations we often encounter when it comes to dominate P-science modalities?
+Universal Mental Models - wow.
+
+Seriously.
+
+Can anyone that Follows me begin to appreciate any of the frustrations we often encounter when it comes to dominate P-science modalities?

@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Food"]
 lane: "general"
 ---
 
-Made a discovery recently and coming to a better understanding of how C-energy amplification via CEMAS scales."
-""
-"Will have huge impacts on later phases, but now as Laws of Motion applies to Classical Mechanics, this discovery will apply to our new science from here on. "
-""
-"(sips coffee)
+Made a discovery recently and coming to a better understanding of how C-energy amplification via CEMAS scales.
+
+Will have huge impacts on later phases, but now as Laws of Motion applies to Classical Mechanics, this discovery will apply to our new science from here on.
+
+(sips coffee)

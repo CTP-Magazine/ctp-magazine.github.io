@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Technology"]
 lane: "eos"
 ---
 
-Since re-charting my course from a week or so ago from wanna-be Aspiring Linux Professional, to taking the helm and mantle of CTP Energy Science and claiming my birthright..."
-""
-"I've made at least 30 discoveries alone within the volume of CTP Energy Science just in past week without any capital infusion or test lab equipment of any sort."
-""
-"I am also making new discoveries daily.
+Since re-charting my course from a week or so ago from wanna-be Aspiring Linux Professional, to taking the helm and mantle of CTP Energy Science and claiming my birthright...
+
+I've made at least 30 discoveries alone within the volume of CTP Energy Science just in past week without any capital infusion or test lab equipment of any sort.
+
+I am also making new discoveries daily.

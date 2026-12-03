@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Have you ever wondered why hair color turns grey, white, or even falls out? Yet in the TNG era of the 24th Century, baldness is still an issue."
-""
-"We will revolutionize the global male-pattern baldness issue, the male-pattern baldness industry, and much more.
+Have you ever wondered why hair color turns grey, white, or even falls out? Yet in the TNG era of the 24th Century, baldness is still an issue.
+
+We will revolutionize the global male-pattern baldness issue, the male-pattern baldness industry, and much more.

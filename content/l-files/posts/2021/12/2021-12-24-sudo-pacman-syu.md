@@ -7,12 +7,14 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-sudo pacman -Syu"
-""
-"Update C-domain C-energy packages"
-""
-"Total Download Size:  Infinity"
-"Total Installed Size: Infinity"
-"Net Upgrade Size: Infinity"
-""
-":: Proceed with installation? [Y/n] y
+sudo pacman -Syu
+
+Update C-domain C-energy packages
+
+Total Download Size:  Infinity
+
+Total Installed Size: Infinity
+
+Net Upgrade Size: Infinity
+
+:: Proceed with installation? [Y/n] y

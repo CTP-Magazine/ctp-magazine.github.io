@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-What we're working on is essentially "Atlantian" concepts and other technologies planned to eventually bring online. More of this will be explained later. "
-""
-"What actions are required is support to help me bridge the gaps. Thank you.
+What we're working on is essentially "Atlantian" concepts and other technologies planned to eventually bring online. More of this will be explained later.
+
+What actions are required is support to help me bridge the gaps. Thank you.

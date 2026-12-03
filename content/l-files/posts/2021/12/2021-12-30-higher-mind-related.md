@@ -7,5 +7,6 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-Higher Mind related. "
-"Case claim example.
+Higher Mind related.
+
+Case claim example.

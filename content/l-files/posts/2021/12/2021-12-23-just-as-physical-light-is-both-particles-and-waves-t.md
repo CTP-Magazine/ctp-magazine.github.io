@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Just as physical light is both particles and waves; T-energy is rather similar. "
-""
-"It shares both physical and non-physical properties between P and C-domain and is the bridge between the two domains.
+Just as physical light is both particles and waves; T-energy is rather similar.
+
+It shares both physical and non-physical properties between P and C-domain and is the bridge between the two domains.

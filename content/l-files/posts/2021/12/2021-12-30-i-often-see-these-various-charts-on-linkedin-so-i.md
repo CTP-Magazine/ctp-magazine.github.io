@@ -8,6 +8,6 @@ lane: "general"
 placeholder: "Chart image he contributed (\"I often see these various charts on LinkedIn so I thought I'd contribute one of my own\") \u2014 the image was not in the LinkedIn export; to be retrieved while logged in."
 ---
 
-I often see these various charts on LinkedIn so I thought I'd contribute one of my own. lool"
-""
-"You're also welcome to flip/rotate where appropriate in your own image editor.
+I often see these various charts on LinkedIn so I thought I'd contribute one of my own. lool
+
+You're also welcome to flip/rotate where appropriate in your own image editor.

@@ -7,5 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-From C-domain Drazen says in his Croatian accent..."
-""I have deescovered ze C-energy" lol
+From C-domain Drazen says in his Croatian accent...
+
+"I have deescovered ze C-energy" lol

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Health"]
 lane: "general"
 ---
 
-Via CTP Energy Science, news tools, and new applications will one day used to address and resolve many areas of Mental Health issues that many current P-sciences still remain incomplete, unsuccessful, and incapable of solving at our current level of understanding. "
-""
-"We will revolutionize global mental health.
+Via CTP Energy Science, news tools, and new applications will one day used to address and resolve many areas of Mental Health issues that many current P-sciences still remain incomplete, unsuccessful, and incapable of solving at our current level of understanding.
+
+We will revolutionize global mental health.

@@ -7,9 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Hire me Reso!""
-""I want to work for your Reso!""
-""
-"Inbox is getting full of them."
-""
-"Maybe I should just drop all of this until just past New Years, and just write some songs about girls in tight vinyl outfits. SMH
+"Hire me Reso!"
+
+"I want to work for your Reso!"
+
+Inbox is getting full of them.
+
+Maybe I should just drop all of this until just past New Years, and just write some songs about girls in tight vinyl outfits. SMH

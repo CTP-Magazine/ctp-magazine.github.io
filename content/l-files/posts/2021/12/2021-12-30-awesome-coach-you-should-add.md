@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Awesome coach you should add."
-""
-"https://lnkd.in/daW-FWRR
+Awesome coach you should add.
+
+https://lnkd.in/daW-FWRR

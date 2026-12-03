@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I want to promote a Culture of Exo-Humanity lol"
-""
-"What about you?
+I want to promote a Culture of Exo-Humanity lol
+
+What about you?

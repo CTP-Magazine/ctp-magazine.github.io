@@ -7,6 +7,6 @@ c-domain-topics: ["Music"]
 lane: "music"
 ---
 
-This is some of my wife's music."
-""
-"https://lnkd.in/gUt4sAMS
+This is some of my wife's music.
+
+https://lnkd.in/gUt4sAMS

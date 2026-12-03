@@ -9,9 +9,10 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Jeremiah gets it."
-""
-"Just recently found out about his network. "
-"Great potential."
-""
-"https://lnkd.in/d2BgWfSR
+Jeremiah gets it.
+
+Just recently found out about his network.
+
+Great potential.
+
+https://lnkd.in/d2BgWfSR

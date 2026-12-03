@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Absolutely going into the CTP Energy Science book..."
-""
-""If Gene Roddenberry dropped a turd on your dinner table saying... this is the real science of warp drive, no one would eat it" lol
+Absolutely going into the CTP Energy Science book...
+
+"If Gene Roddenberry dropped a turd on your dinner table saying... this is the real science of warp drive, no one would eat it" lol

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Upon return from C-domain this morning, by my initial estimates I've made at least 500 new discoveries just spanning the course of approximately 24 hours, terrestrial time."
-""
-"#terrestrial #time #discovery #discoveries #discovering #research #breakthroughs
+Upon return from C-domain this morning, by my initial estimates I've made at least 500 new discoveries just spanning the course of approximately 24 hours, terrestrial time.
+
+\#terrestrial #time #discovery #discoveries #discovering #research #breakthroughs

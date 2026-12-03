@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-This is how it ended for Drazen. "
-""
-"https://lnkd.in/dMk5H-kC
+This is how it ended for Drazen.
+
+https://lnkd.in/dMk5H-kC

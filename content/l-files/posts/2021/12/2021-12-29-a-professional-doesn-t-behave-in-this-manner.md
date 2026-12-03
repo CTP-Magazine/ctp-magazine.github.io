@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"A professional doesn't behave in this manner""
-""
-"wtfever. No one else on earth has what was dropped on me.
+"A professional doesn't behave in this manner"
+
+wtfever. No one else on earth has what was dropped on me.

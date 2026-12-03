@@ -7,6 +7,6 @@ c-domain-topics: ["Technology"]
 lane: "general"
 ---
 
-I'd love to see "Quantum Internet" and other Q-based systems hacked if possible as they're rolled out. "
-""
-"Seems to me that security even at the process level would go way beyond just hashing and encryption.
+I'd love to see "Quantum Internet" and other Q-based systems hacked if possible as they're rolled out.
+
+Seems to me that security even at the process level would go way beyond just hashing and encryption.

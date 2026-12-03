@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-That's innovation babbeee!"
-""
-"https://lnkd.in/duDRAxS5
+That's innovation babbeee!
+
+https://lnkd.in/duDRAxS5
