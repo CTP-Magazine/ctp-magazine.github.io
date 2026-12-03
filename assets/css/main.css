@@ -1191,8 +1191,8 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
     --title-grad:linear-gradient(to bottom,#1e3a8a,#2563eb); --nav-bg:#1e3a8a; --strip-bg:#1e3a8a;
     --mark-bg:#ffffff; --mark-text:#1e3a8a; --hover-border:#2563eb;
   }
-/* ---------- L-Files themes (Magazine only) ---------- */
-/* L-Files Dark — black background, white text, white borders. */
+/* ---------- CTP L-Files themes (Magazine only) ---------- */
+/* CTP L-Files Dark — black background, white text, white borders. */
 [data-theme="l-files-dark"]{
     color-scheme:dark;
     --navy:#FFFFFF; --navy-dark:#FFFFFF; --blue:#FFFFFF; --blue-mid:#CCCCCC;
@@ -1204,7 +1204,7 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
     --title-grad:linear-gradient(to bottom,#222222,#000000); --nav-bg:#000000; --strip-bg:#000000;
     --mark-bg:#000000; --mark-text:#FFFFFF; --hover-border:#FFFFFF;
   }
-/* L-Files White — black-and-white newspaper: white backgrounds, softer white panels, black borders. */
+/* CTP L-Files White — black-and-white newspaper: white backgrounds, softer white panels, black borders. */
 [data-theme="l-files-white"]{
     color-scheme:light;
     --navy:#000000; --navy-dark:#000000; --blue:#000000; --blue-mid:#333333;
@@ -1216,10 +1216,10 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
     --title-grad:linear-gradient(to bottom,#F0F0F0,#E8E8E8); --nav-bg:#000000; --strip-bg:#000000;
     --mark-bg:#000000; --mark-text:#FFFFFF; --hover-border:#000000;
   }
-/* L-Files CTP Edition — palette of the CTP energy units spheres:
+/* CTP L-Files CTP Edition — palette of the CTP energy units spheres:
    deep navy-black #000010 / #102030 / #203040, glowing white #FFFFFF / #F0F0F0
    (warm white #E9E6DE), electric blue #2393D5 / #289EDB, steel blue #69A0C1. */
-/* L-Files CTP Light — the white end. */
+/* CTP L-Files CTP Light — the white end. */
 [data-theme="l-files-ctp-light"]{
     color-scheme:light;
     --navy:#102030; --navy-dark:#000010; --blue:#2393D5; --blue-mid:#289EDB;
@@ -1231,7 +1231,7 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
     --title-grad:linear-gradient(to bottom,#2393D5,#102030); --nav-bg:#000010; --strip-bg:#000010;
     --mark-bg:#000010; --mark-text:#FFFFFF; --hover-border:#2393D5;
   }
-/* L-Files CTP Medium — between light and dark. Masthead name/tag overridden
+/* CTP L-Files CTP Medium — between light and dark. Masthead name/tag overridden
    (as in ctp-phase-i / club-ctp): --heading is dark for the light strips, so
    the masthead wordmark needs light text on its dark --outer. */
 [data-theme="l-files-ctp-medium"]{
@@ -1247,7 +1247,7 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
   }
   [data-theme="l-files-ctp-medium"] .masthead .wordmark .name{color:#F0F0F0}
   [data-theme="l-files-ctp-medium"] .masthead .wordmark .tag{color:#69A0C1}
-/* L-Files CTP Medium Dark. */
+/* CTP L-Files CTP Medium Dark. */
 [data-theme="l-files-ctp-medium-dark"]{
     color-scheme:dark;
     --navy:#289EDB; --navy-dark:#69A0C1; --blue:#289EDB; --blue-mid:#2393D5;
@@ -1259,7 +1259,7 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
     --title-grad:linear-gradient(to bottom,#102030,#000010); --nav-bg:#000010; --strip-bg:#000010;
     --mark-bg:#000010; --mark-text:#69A0C1; --hover-border:#289EDB;
   }
-/* L-Files CTP Dark — the deep navy-black end. */
+/* CTP L-Files CTP Dark — the deep navy-black end. */
 [data-theme="l-files-ctp-dark"]{
     color-scheme:dark;
     --navy:#289EDB; --navy-dark:#69A0C1; --blue:#289EDB; --blue-mid:#2393D5;
