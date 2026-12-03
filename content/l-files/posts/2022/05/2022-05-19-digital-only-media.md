@@ -9,8 +9,8 @@ lane: "general"
 placeholder: "Image for the linked article \u2014 description to be filled in."
 ---
 
-Digital-only media... "
-""
-""You'll stream everything, watch everything, but own nothing." lol"
-""
-"https://lnkd.in/g7Vkk5qX #digital #media
+Digital-only media...
+
+"You'll stream everything, watch everything, but own nothing." lol
+
+https://lnkd.in/g7Vkk5qX #digital #media

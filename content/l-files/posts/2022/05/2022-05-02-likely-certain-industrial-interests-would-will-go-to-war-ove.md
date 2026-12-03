@@ -7,9 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Likely certain industrial interests would/will go to war over mining interests in Lithium deposits. We do not require lithium either. Our proposals do not require batteries for the most part. "
-""
-""
-""Oil has long been used as a geopolitical weapon. Could electrified transport change that?" https://lnkd.in/eu3bseBJ "
-""
-"#batteries #transport #mining #change #oil
+Likely certain industrial interests would/will go to war over mining interests in Lithium deposits. We do not require lithium either. Our proposals do not require batteries for the most part.
+
+"Oil has long been used as a geopolitical weapon. Could electrified transport change that?" https://lnkd.in/eu3bseBJ
+
+\#batteries #transport #mining #change #oil

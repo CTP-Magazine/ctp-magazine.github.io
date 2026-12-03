@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-The great things about CTP Energy Science: are efficiency and saving. "
-""
-"Our proposals and alternatives are more affordable than any of our would-be competitors' options. "
-""
-"#science #energy #aerospace #spacetravel #spaceindustry #spaceexploration #spaceinnovation
+The great things about CTP Energy Science: are efficiency and saving.
+
+Our proposals and alternatives are more affordable than any of our would-be competitors' options.
+
+\#science #energy #aerospace #spacetravel #spaceindustry #spaceexploration #spaceinnovation

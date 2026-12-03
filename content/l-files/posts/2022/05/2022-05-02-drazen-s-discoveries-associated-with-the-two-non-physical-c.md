@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Drazen's discoveries associated with the two non-physical C and T forces solved these matters over two decades ago. "
-""
-"https://lnkd.in/eER5JFam #physics #scienceandenvironment
+Drazen's discoveries associated with the two non-physical C and T forces solved these matters over two decades ago.
+
+https://lnkd.in/eER5JFam #physics #scienceandenvironment

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-What would be even better would be to R&D automobiles that utilize the CTP Energy Cycle™ for fuel instead of batteries. Would be interesting to see if CTP Energy Science can be applied to terrestrial forms of transit. "
-""
-"#science #energy #batteries
+What would be even better would be to R&D automobiles that utilize the CTP Energy Cycle™ for fuel instead of batteries. Would be interesting to see if CTP Energy Science can be applied to terrestrial forms of transit.
+
+\#science #energy #batteries

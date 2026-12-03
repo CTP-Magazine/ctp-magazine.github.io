@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Majority of people are not versed in ontology."
-""
-"If we understood our way of thinking or way of being, we would be able to relate to others sooooooooooo much better.
+Majority of people are not versed in ontology.
+
+If we understood our way of thinking or way of being, we would be able to relate to others sooooooooooo much better.

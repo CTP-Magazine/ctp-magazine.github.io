@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-They tell you in LinkedIn articles: Adapt, Improvise, Overcome. "
-""
-"It's not always friendly and it's not always pretty.
+They tell you in LinkedIn articles: Adapt, Improvise, Overcome.
+
+It's not always friendly and it's not always pretty.

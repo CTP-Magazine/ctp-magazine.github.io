@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Enron 2.0: Grid-based energy systems are slave collars."
-""
-"Decentralized power is freedom.
+Enron 2.0: Grid-based energy systems are slave collars.
+
+Decentralized power is freedom.

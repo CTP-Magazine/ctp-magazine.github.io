@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-We fight daily for something we hold in esteem or hope to value as something outside of ourselves or even be it, something within... "
-""
-"A core or shard of the soul that is lost or suffering or forgotten. And hope to validate through external means or a group of people or others or forces outside of ourselves.
+We fight daily for something we hold in esteem or hope to value as something outside of ourselves or even be it, something within...
+
+A core or shard of the soul that is lost or suffering or forgotten. And hope to validate through external means or a group of people or others or forces outside of ourselves.

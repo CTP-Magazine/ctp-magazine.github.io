@@ -7,10 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Don't flush your drugs" they are being excreted out anyways. "
-""
-""reality-based" applications via C-domain are absolutely required for new environmental cleanup and environmental remediation technologies. This science is worth billions. CTP Energy Science is the science of the "New Earth"."
-""
-"NONE of your physical sciences or physical solutions deal with and address physical reality at the source level. CTP Energy Science does."
-""
-"#environmental #remediation #energy #science
+"Don't flush your drugs" they are being excreted out anyways.
+
+"reality-based" applications via C-domain are absolutely required for new environmental cleanup and environmental remediation technologies. This science is worth billions. CTP Energy Science is the science of the "New Earth".
+
+NONE of your physical sciences or physical solutions deal with and address physical reality at the source level. CTP Energy Science does.
+
+\#environmental #remediation #energy #science

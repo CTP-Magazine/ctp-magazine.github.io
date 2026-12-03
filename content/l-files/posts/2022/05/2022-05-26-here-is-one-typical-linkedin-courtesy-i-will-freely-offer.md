@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Here is one typical "LinkedIn Courtesy" I will freely offer anyone. "
-""
-"If one visits a view on my profile, I will return the Like or Follow, inevitably for no reason, other than to help YOUR profile stats and numbers."
-""
-"#linkedin #help #like
+Here is one typical "LinkedIn Courtesy" I will freely offer anyone.
+
+If one visits a view on my profile, I will return the Like or Follow, inevitably for no reason, other than to help YOUR profile stats and numbers.
+
+\#linkedin #help #like

@@ -1,5 +1,5 @@
 ---
-title: "The Lights Produced by These Craft Are Not Lights at All in Most Cases. in Most Cases, the Lights Ar"
+title: "The Lights Produced by These Craft Are Not Lights at All in Most Cases. In Most Cases, the Lights Ar"
 date: 2022-05-28T15:35:02-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6936339059426418688"
 hashtags: ["energy"]

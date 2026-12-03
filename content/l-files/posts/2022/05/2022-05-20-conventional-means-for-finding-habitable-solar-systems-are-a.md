@@ -7,9 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Conventional means for finding habitable solar systems are a waste of time and over expenditure. We must utilize various CTP Energy Systems, C-domain excursions, and utilize our understandings of the GCF Locator™."
-""
-"These proposals will be easily 10 times more cost-effective and produce more results several times over in finding habitable worlds. "
-""
-""
-"#energy #solar #survey #surveys #surveying
+Conventional means for finding habitable solar systems are a waste of time and over expenditure. We must utilize various CTP Energy Systems, C-domain excursions, and utilize our understandings of the GCF Locator™.
+
+These proposals will be easily 10 times more cost-effective and produce more results several times over in finding habitable worlds.
+
+\#energy #solar #survey #surveys #surveying

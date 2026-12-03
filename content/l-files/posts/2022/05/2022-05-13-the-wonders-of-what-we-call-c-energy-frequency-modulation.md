@@ -9,8 +9,8 @@ lane: "general"
 placeholder: "Image for the linked article \u2014 description to be filled in."
 ---
 
-The wonders of what we call "C-energy Frequency Modulation (CeFM)™" and the "CTP Gravity Control System (CTPGCS)™""
-""
-"See this Instagram video by @ https://lnkd.in/euVjXwPQ"
-""
-"#energy #instagram #video #spacetravel
+The wonders of what we call "C-energy Frequency Modulation (CeFM)™" and the "CTP Gravity Control System (CTPGCS)™"
+
+See this Instagram video by @ https://lnkd.in/euVjXwPQ
+
+\#energy #instagram #video #spacetravel

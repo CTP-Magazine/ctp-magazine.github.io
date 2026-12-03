@@ -7,7 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-CTP Energy's non-physical propulsion "
-""
-""
-"https://lnkd.in/gUPuEUae
+CTP Energy's non-physical propulsion
+
+https://lnkd.in/gUPuEUae

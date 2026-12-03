@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-CEMAS™ Power Generation Technologies is a different type of concept altogether. "
-""
-"#powergeneration #energy #energyconservation #sustainable #sunstainability #sustainablefuture #sustainableleadership #sustainablevision
+CEMAS™ Power Generation Technologies is a different type of concept altogether.
+
+\#powergeneration #energy #energyconservation #sustainable #sunstainability #sustainablefuture #sustainableleadership #sustainablevision

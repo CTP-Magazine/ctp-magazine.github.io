@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-"Well--well look. I already told you: I deal with the god damn customers so the engineers don't have to! "
-""
-"I have people skills; I am good at dealing with people. Can't you understand that? What the hell is wrong with you people?!" - Tom Smykowski, Office Space #people #engineers
+"Well--well look. I already told you: I deal with the god damn customers so the engineers don't have to!
+
+I have people skills; I am good at dealing with people. Can't you understand that? What the hell is wrong with you people?!" - Tom Smykowski, Office Space #people #engineers

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Universal taxi service to any destination across our universe."
-""
-"Factor those figures in.
+Universal taxi service to any destination across our universe.
+
+Factor those figures in.

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Reso doesn't GAF about skeptics or any of your skepticism either across the domains of social media. "
-""
-"I have full confidence in Drazen's discoveries and their implications.
+Reso doesn't GAF about skeptics or any of your skepticism either across the domains of social media.
+
+I have full confidence in Drazen's discoveries and their implications.

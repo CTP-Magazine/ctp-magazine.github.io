@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Accumulation of mass does not begin on our side of physical reality. GCA drives this on the non-physical c-side via C-domain."
-""
-"More of these topics will be covered on our coming CTP site.
+Accumulation of mass does not begin on our side of physical reality. GCA drives this on the non-physical c-side via C-domain.
+
+More of these topics will be covered on our coming CTP site.

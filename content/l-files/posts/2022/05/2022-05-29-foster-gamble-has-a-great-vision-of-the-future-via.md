@@ -1,5 +1,5 @@
 ---
-title: "Foster Gamble Has a Great Vision of the Future Via THRIVE and the THRIVE Movement. Do Please Look Up"
+title: "Foster Gamble Has a Great Vision of the Future Via Thrive and the Thrive Movement. Do Please Look Up"
 date: 2022-05-29T16:53:02-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6936721075732983808"
 hashtags: []

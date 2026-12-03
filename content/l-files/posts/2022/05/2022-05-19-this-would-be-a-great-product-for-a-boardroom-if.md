@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-This would be a great product for a boardroom if we actually had physical offices and a physical boardroom set up. "
-""
-"Guess it's Zoom and other related online meeting apps for now. lol
+This would be a great product for a boardroom if we actually had physical offices and a physical boardroom set up.
+
+Guess it's Zoom and other related online meeting apps for now. lol

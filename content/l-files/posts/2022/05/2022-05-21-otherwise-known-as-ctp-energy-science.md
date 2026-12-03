@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Otherwise known as CTP Energy Science "
-""
-"#science #energy
+Otherwise known as CTP Energy Science
+
+\#science #energy

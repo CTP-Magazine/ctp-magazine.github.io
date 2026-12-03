@@ -7,6 +7,6 @@ c-domain-topics: ["UFOs"]
 lane: "disclosure"
 ---
 
-There is no such thing as UFOs. Their power source has been identified and thus are known technologies.  #power #energy "
-""
-"https://lnkd.in/gstfvWD7
+There is no such thing as UFOs. Their power source has been identified and thus are known technologies.  #power #energy
+
+https://lnkd.in/gstfvWD7

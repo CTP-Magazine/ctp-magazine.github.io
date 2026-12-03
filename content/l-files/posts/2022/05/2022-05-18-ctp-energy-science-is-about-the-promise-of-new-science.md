@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-CTP Energy Science is about the promise of new science and new innovation to carry humankind up to the next level. "
-""
-"#science #energy #innovation #future
+CTP Energy Science is about the promise of new science and new innovation to carry humankind up to the next level.
+
+\#science #energy #innovation #future

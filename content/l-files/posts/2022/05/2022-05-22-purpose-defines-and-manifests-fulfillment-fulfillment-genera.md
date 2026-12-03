@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Purpose defines and manifests fulfillment. Fulfillment generates happiness on its own merit. You/we do not need to pursue happiness for the sake of "being happy". "
-""
-"One can pursue happiness and still be miserable and depressed. "
-""
-"Pursue purpose, and even when you are not happy or not happy in the least, or are completely dismayed... one will still be living into their full sense of purpose, and being fulfilled. There is no equal. #happiness
+Purpose defines and manifests fulfillment. Fulfillment generates happiness on its own merit. You/we do not need to pursue happiness for the sake of "being happy".
+
+One can pursue happiness and still be miserable and depressed.
+
+Pursue purpose, and even when you are not happy or not happy in the least, or are completely dismayed... one will still be living into their full sense of purpose, and being fulfilled. There is no equal. #happiness

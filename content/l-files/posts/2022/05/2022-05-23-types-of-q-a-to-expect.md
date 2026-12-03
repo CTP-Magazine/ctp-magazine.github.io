@@ -7,12 +7,14 @@ c-domain-topics: ["CTP", "Technology"]
 lane: "general"
 ---
 
-Types of Q&A to expect..."
-""
-"Is metaphysics closer to quantum physics or to CTP Energy Science?"
-"Penng"
-""
-"Posted: 29 Jun 2006 20:56   Post subject: "
-"The very word metaphysics is "like physics" and thus closer to quantum physics because it tries to associate non-physical with physical directly. C-energy never affects physical or P-energy directly thus many aspects of metaphysics are scientifically wrong relative to the true rules of CTP Energy Science."
-""
-"CTP Reply Department
+Types of Q&A to expect...
+
+Is metaphysics closer to quantum physics or to CTP Energy Science?
+
+Penng
+
+Posted: 29 Jun 2006 20:56   Post subject:
+
+The very word metaphysics is "like physics" and thus closer to quantum physics because it tries to associate non-physical with physical directly. C-energy never affects physical or P-energy directly thus many aspects of metaphysics are scientifically wrong relative to the true rules of CTP Energy Science.
+
+CTP Reply Department

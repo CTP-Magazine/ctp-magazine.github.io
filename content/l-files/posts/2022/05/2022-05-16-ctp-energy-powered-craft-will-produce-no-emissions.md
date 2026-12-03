@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Society"]
 lane: "general"
 ---
 
-CTP Energy-powered craft will produce no emissions. "
-""
-"#energy #climate #sustainable #sustainability #sustainableaviation
+CTP Energy-powered craft will produce no emissions.
+
+\#energy #climate #sustainable #sustainability #sustainableaviation

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Love techno-psychedelia "
-""
-"https://lnkd.in/gWKvvC5S
+Love techno-psychedelia
+
+https://lnkd.in/gWKvvC5S

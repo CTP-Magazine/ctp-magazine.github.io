@@ -7,11 +7,12 @@ c-domain-topics: ["CTP", "Space", "Music"]
 lane: "music"
 ---
 
-One of the features we'll have on CTP site: "
-"is a music portal for electronic musicians and fans!"
-""
-"Spanning psytrance, psychill, ambient, industrial/EBM/, EDM, IDM, space music, spiritual/New Age music, and other contemporary electronic music genres. "
-""
-"SoundCloud, Bandcamp, and other sites that allow embeddable players will also have FREE banner placement offered on our site. "
-""
-"#music #musicians #electronicmusic
+One of the features we'll have on CTP site:
+
+is a music portal for electronic musicians and fans!
+
+Spanning psytrance, psychill, ambient, industrial/EBM/, EDM, IDM, space music, spiritual/New Age music, and other contemporary electronic music genres.
+
+SoundCloud, Bandcamp, and other sites that allow embeddable players will also have FREE banner placement offered on our site.
+
+\#music #musicians #electronicmusic

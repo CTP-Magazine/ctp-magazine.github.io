@@ -7,8 +7,8 @@ c-domain-topics: ["Space", "Neuroscience"]
 lane: "space"
 ---
 
-What's the difference between portions of humankind today and other advanced civilizations in the universe?"
-""
-"For one, advanced civilizations in our universe actively engage their mind in the use of their technologies from communication to other forms of travel. "
-""
-"Unlike many dullards of our world today, the planet over, whose minds engage in nothing.
+What's the difference between portions of humankind today and other advanced civilizations in the universe?
+
+For one, advanced civilizations in our universe actively engage their mind in the use of their technologies from communication to other forms of travel.
+
+Unlike many dullards of our world today, the planet over, whose minds engage in nothing.

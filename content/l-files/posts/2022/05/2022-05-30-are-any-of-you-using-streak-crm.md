@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Are any of you using Streak CRM?"
-"If so, thoughts or comments are welcome.
+Are any of you using Streak CRM?
+
+If so, thoughts or comments are welcome.

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-In the illustrious words of a dead-end future..."
-""
-""Apply Online Today!"
+In the illustrious words of a dead-end future...
+
+"Apply Online Today!"

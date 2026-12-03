@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"We have the science of the next century Nikola Tesla foretold would be discovered.""
-""
-""That's nice." "
-""
-"lol #science #tesla
+"We have the science of the next century Nikola Tesla foretold would be discovered."
+
+"That's nice."
+
+lol #science #tesla

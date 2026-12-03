@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-None of these videos on YouTube or any of your understandings about anything near these matters have anything to do with our research. "
-""
-"For the most part, nothing of your sciences or physics applies to CTP Energy Science at all. #science #research #energy "
-""
-"https://lnkd.in/gnxZsgVN
+None of these videos on YouTube or any of your understandings about anything near these matters have anything to do with our research.
+
+For the most part, nothing of your sciences or physics applies to CTP Energy Science at all. #science #research #energy
+
+https://lnkd.in/gnxZsgVN

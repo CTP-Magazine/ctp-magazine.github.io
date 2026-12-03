@@ -7,8 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Some twit says... "Actions speak louder than words.""
-""
-"I'm taking action daily and no one is picking up the response. I'd love to see any of you build a spacecraft with no backers. "
-""
-"Your SasS accounts you service would likely not back you either if you pressed forward our ideas we carry under this mantle.
+Some twit says... "Actions speak louder than words."
+
+I'm taking action daily and no one is picking up the response. I'd love to see any of you build a spacecraft with no backers.
+
+Your SasS accounts you service would likely not back you either if you pressed forward our ideas we carry under this mantle.

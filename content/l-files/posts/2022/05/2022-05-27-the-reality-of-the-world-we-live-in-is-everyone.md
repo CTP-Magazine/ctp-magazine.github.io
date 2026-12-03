@@ -1,5 +1,5 @@
 ---
-title: "The Reality of the World We Live in - Is EVERYONE in These Related Industries Is Only Pursuing the s"
+title: "The Reality of the World We Live in - Is Everyone in These Related Industries Is Only Pursuing the s"
 date: 2022-05-27T18:07:43-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6936015094413750272"
 hashtags: ["science", "energy", "future"]

@@ -9,8 +9,8 @@ lane: "music"
 placeholder: "SoundCloud track artwork: From Stone to Steel"
 ---
 
-One of the wife's favorite tracks she produced, recorded and performed on. "
-""
-"https://lnkd.in/gazBkQS4 "
-""
-"#music #recording #art #performing #vocals
+One of the wife's favorite tracks she produced, recorded and performed on.
+
+https://lnkd.in/gazBkQS4
+
+\#music #recording #art #performing #vocals

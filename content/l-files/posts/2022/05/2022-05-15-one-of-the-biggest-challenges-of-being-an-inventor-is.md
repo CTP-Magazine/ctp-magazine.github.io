@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-One of the biggest challenges of being an inventor is that usually, no one wants to talk to you until you already have a working prototype of something. "
-""
-"Like "oh sure... here's a working prototype CTP craft I built in my garage on a budget of 5 bucks" lol
+One of the biggest challenges of being an inventor is that usually, no one wants to talk to you until you already have a working prototype of something.
+
+Like "oh sure... here's a working prototype CTP craft I built in my garage on a budget of 5 bucks" lol

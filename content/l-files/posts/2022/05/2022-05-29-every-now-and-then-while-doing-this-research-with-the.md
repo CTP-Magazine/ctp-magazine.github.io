@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Music"]
 lane: "music"
 ---
 
-Every now and then while doing this research (with the current resources available) it's great to sometimes get these little to rather seemingly insignificant and inconsequential confirmations via C-domain that our research is on the right track. "
-""
-"Some interesting pieces fit together regarding materials sciences and physical properties we are looking up this evening for CEMAS™ properties and CEMAS™ applications. Have not even spent a dime yet and making progress this evening. #research #development #matsci
+Every now and then while doing this research (with the current resources available) it's great to sometimes get these little to rather seemingly insignificant and inconsequential confirmations via C-domain that our research is on the right track.
+
+Some interesting pieces fit together regarding materials sciences and physical properties we are looking up this evening for CEMAS™ properties and CEMAS™ applications. Have not even spent a dime yet and making progress this evening. #research #development #matsci

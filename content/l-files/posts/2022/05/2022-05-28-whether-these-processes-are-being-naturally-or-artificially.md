@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Whether these processes are being naturally or artificially engineered, maybe while we have time, humankind may consider funding our research as a possible lifeboat or evac option(s) just in case?"
-""
-"At the worst, we'll also be able to explore the cosmos?
+Whether these processes are being naturally or artificially engineered, maybe while we have time, humankind may consider funding our research as a possible lifeboat or evac option(s) just in case?
+
+At the worst, we'll also be able to explore the cosmos?

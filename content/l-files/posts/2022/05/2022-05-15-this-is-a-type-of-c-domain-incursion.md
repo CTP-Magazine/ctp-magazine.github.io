@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-This is a type of "C-domain Incursion". "
-""
-"More information on these phenomena is to come in the near future. #future
+This is a type of "C-domain Incursion".
+
+More information on these phenomena is to come in the near future. #future

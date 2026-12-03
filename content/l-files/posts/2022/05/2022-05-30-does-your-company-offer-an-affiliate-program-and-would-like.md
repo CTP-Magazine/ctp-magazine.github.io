@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Does your company offer an affiliate program and would like additional lead generation and support? Please feel to contact me via DM to let me know more! Thank you in advance. "
-""
-"Sincerely,"
-"Reso
+Does your company offer an affiliate program and would like additional lead generation and support? Please feel to contact me via DM to let me know more! Thank you in advance.
+
+Sincerely,
+
+Reso

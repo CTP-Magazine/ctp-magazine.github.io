@@ -1,5 +1,5 @@
 ---
-title: "Our CTP Energy Science, for the Most Part, Has NOTHING to Do with Quantum Physics Or Quantum Mechani"
+title: "Our CTP Energy Science, for the Most Part, Has Nothing to Do with Quantum Physics Or Quantum Mechani"
 date: 2022-05-02T21:10:54-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6927001498828615680"
 hashtags: ["innovation", "innovationleadership", "science", "energy"]

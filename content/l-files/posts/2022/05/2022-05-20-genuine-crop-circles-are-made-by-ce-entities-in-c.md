@@ -1,5 +1,5 @@
 ---
-title: "Genuine Crop Circles Are Made by CE Entities in C-domain. the Patterns Represent the Overall Thought"
+title: "Genuine Crop Circles Are Made by CE Entities in C-domain. The Patterns Represent the Overall Thought"
 date: 2022-05-20T23:19:32-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6933556849103319040"
 hashtags: []

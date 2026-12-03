@@ -1,5 +1,5 @@
 ---
-title: "Air Travel As It Is Managed on Planet Earth Today Is One of the Worst Forms of Travel I Could Ever i"
+title: "Air Travel As It Is Managed on Planet Earth Today Is One of the Worst Forms of Travel I Could Ever I"
 date: 2022-05-01T02:54:06-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6926363090313736192"
 hashtags: ["travel", "airtravel"]

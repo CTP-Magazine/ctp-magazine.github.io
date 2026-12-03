@@ -7,6 +7,6 @@ c-domain-topics: ["Technology"]
 lane: "general"
 ---
 
-Have the science of the next century. "
-""
-"Not really getting much traction or attention at all, but hey, some unicorns with some web 3 tech or a freaking cellphone app get funded. #science #tech
+Have the science of the next century.
+
+Not really getting much traction or attention at all, but hey, some unicorns with some web 3 tech or a freaking cellphone app get funded. #science #tech

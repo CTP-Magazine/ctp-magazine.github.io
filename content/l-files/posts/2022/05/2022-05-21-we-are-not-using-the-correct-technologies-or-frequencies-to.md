@@ -7,11 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-We are not using the correct technologies or frequencies to be able to elicit a reply. C-domain Communication™ is required."
-""
-""They don't try to communicate, and they don't respond when we try to communicate with them.""
-""
-""
-"https://lnkd.in/gfiyTkqX"
-""
-"#communication #contact
+We are not using the correct technologies or frequencies to be able to elicit a reply. C-domain Communication™ is required.
+
+"They don't try to communicate, and they don't respond when we try to communicate with them."
+
+https://lnkd.in/gfiyTkqX
+
+\#communication #contact

@@ -1,5 +1,5 @@
 ---
-title: "CTP Energy Science Answers EVERY Question Posed Within This Article. Whether Anyone Would Believe Th"
+title: "CTP Energy Science Answers Every Question Posed Within This Article. Whether Anyone Would Believe Th"
 date: 2022-05-02T16:25:47-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6926929746119290880"
 hashtags: ["science", "energy"]

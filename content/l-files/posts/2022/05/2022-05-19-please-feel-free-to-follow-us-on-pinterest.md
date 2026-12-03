@@ -9,8 +9,8 @@ lane: "general"
 placeholder: "Image for the linked article \u2014 description to be filled in."
 ---
 
-Please feel free to follow us on Pinterest. "
-""
-"https://lnkd.in/gyyEv68E"
-""
-"#pinterest #pinterestmarketing #pinterestforbusiness #pinteresting
+Please feel free to follow us on Pinterest.
+
+https://lnkd.in/gyyEv68E
+
+\#pinterest #pinterestmarketing #pinterestforbusiness #pinteresting

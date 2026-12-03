@@ -7,6 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Are you hiring?""
-""We're ALWAYS taking applications!""
-""Apply Online Today!"
+"Are you hiring?"
+
+"We're ALWAYS taking applications!"
+
+"Apply Online Today!"

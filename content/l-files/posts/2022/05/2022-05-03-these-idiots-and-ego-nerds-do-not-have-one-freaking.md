@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-These idiots and ego-nerds do not have one freaking clue about any of it. "
-""
-"https://lnkd.in/gaJaHF-g
+These idiots and ego-nerds do not have one freaking clue about any of it.
+
+https://lnkd.in/gaJaHF-g

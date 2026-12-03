@@ -7,9 +7,8 @@ c-domain-topics: ["CTP", "Space", "Business"]
 lane: "space"
 ---
 
-Various non-physical codes (namely the G-code) in non-physical C-energy Units that exist behind physical p-matter get "altered" when exposed to microgravity environments for protracted periods of time."
-""
-"CTP Energy Science has similar "space seeds" projects planned. We understand the CTP Energy Science of exactly what is going on with higher growth seed yields. "
-""
-""
-"#projects #science #energy
+Various non-physical codes (namely the G-code) in non-physical C-energy Units that exist behind physical p-matter get "altered" when exposed to microgravity environments for protracted periods of time.
+
+CTP Energy Science has similar "space seeds" projects planned. We understand the CTP Energy Science of exactly what is going on with higher growth seed yields.
+
+\#projects #science #energy

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I informed a nurse back in August 2021, that in the coming future, surgeries and many doctors would eventually be replaced by "autodocs". "
-""
-"She didn't believe me. Many healthcare workers are rather compartmentalized and know little of the implications of the coming 4th Industrial Revolution. #healthcare #future #nurse #doctors
+I informed a nurse back in August 2021, that in the coming future, surgeries and many doctors would eventually be replaced by "autodocs".
+
+She didn't believe me. Many healthcare workers are rather compartmentalized and know little of the implications of the coming 4th Industrial Revolution. #healthcare #future #nurse #doctors

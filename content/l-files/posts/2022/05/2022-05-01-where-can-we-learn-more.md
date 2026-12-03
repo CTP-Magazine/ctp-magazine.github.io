@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Where can we learn more?" "
-"Fund me and find out.
+"Where can we learn more?"
+
+Fund me and find out.

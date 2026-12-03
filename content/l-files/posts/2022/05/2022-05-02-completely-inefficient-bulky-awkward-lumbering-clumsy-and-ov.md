@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Completely inefficient, bulky, awkward, lumbering, clumsy, and over costly."
-""
-"https://lnkd.in/e2kNgEq7
+Completely inefficient, bulky, awkward, lumbering, clumsy, and over costly.
+
+https://lnkd.in/e2kNgEq7

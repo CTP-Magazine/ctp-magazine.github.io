@@ -7,9 +7,8 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-"Your space sciences of rocketry is much like that of the physics of school buses, campers, and Winnebago's. "
-""
-"CTP Energy Science craft for space-based to deep-space applications are more akin to high-performance sports cars." - Resofactor"
-""
-""
-"#science #energy #like #school #sports #spaceindustry #spacetechnology #spacetourism #spacecraft #cars #sports #sportscars
+"Your space sciences of rocketry is much like that of the physics of school buses, campers, and Winnebago's.
+
+CTP Energy Science craft for space-based to deep-space applications are more akin to high-performance sports cars." - Resofactor
+
+\#science #energy #like #school #sports #spaceindustry #spacetechnology #spacetourism #spacecraft #cars #sports #sportscars

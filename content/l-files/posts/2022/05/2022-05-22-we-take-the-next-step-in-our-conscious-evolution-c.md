@@ -7,5 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-*We take the next step in our conscious evolution: C-domain"
-"*We awaken and reenvision the nature of ourselves and of our place in the universe.
+*We take the next step in our conscious evolution: C-domain
+
+*We awaken and reenvision the nature of ourselves and of our place in the universe.

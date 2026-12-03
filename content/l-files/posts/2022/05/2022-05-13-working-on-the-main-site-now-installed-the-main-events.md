@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Working on the main site now. Installed the main Events section and Contact Form today. Slowly, however, steadily, it's all coming together. "
-""
-"Totally stoked and jazzed about everything. If you're into what we are proposing, the best is yet to come! I love this work! #work #love #events
+Working on the main site now. Installed the main Events section and Contact Form today. Slowly, however, steadily, it's all coming together.
+
+Totally stoked and jazzed about everything. If you're into what we are proposing, the best is yet to come! I love this work! #work #love #events

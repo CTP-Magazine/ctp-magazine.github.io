@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Rely on bureaucracy to get a bureaucratic response. Eureka!"
-""
-"https://lnkd.in/e9YQ8YWN
+Rely on bureaucracy to get a bureaucratic response. Eureka!
+
+https://lnkd.in/e9YQ8YWN

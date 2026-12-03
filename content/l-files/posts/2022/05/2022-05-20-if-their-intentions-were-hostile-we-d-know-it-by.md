@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-If their intentions were hostile we'd know it by now. "
-""
-"Shutting off nuclear missiles going into space sounds more like my idea of public service.
+If their intentions were hostile we'd know it by now.
+
+Shutting off nuclear missiles going into space sounds more like my idea of public service.

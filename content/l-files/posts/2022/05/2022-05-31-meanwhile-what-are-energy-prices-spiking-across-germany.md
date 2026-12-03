@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Meanwhile, what are energy prices spiking across Germany?"
-""
-"https://lnkd.in/gevzA-xS
+Meanwhile, what are energy prices spiking across Germany?
+
+https://lnkd.in/gevzA-xS

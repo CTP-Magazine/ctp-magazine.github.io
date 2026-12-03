@@ -7,10 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-I'm looking around for various geological specimens cut and fabricated for specific CTP Energy Science applications. "
-""
-"Offhand, does anyone know of good leads or resources? The geological specimens I/we require need to be of certain sizes, shapes, and dimensions. "
-""
-"Thank you in advance. "
-""
-"#science #custom #customization #order #orders #supplychains
+I'm looking around for various geological specimens cut and fabricated for specific CTP Energy Science applications.
+
+Offhand, does anyone know of good leads or resources? The geological specimens I/we require need to be of certain sizes, shapes, and dimensions.
+
+Thank you in advance.
+
+\#science #custom #customization #order #orders #supplychains

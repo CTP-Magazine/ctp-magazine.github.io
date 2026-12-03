@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space", "UFOs"]
 lane: "disclosure"
 ---
 
-I really wish people would stop asking me if I've gotten with or attempted to contact Elon Musk."
-""
-"From other world-leading (or better-known UFOlogists than myself, presently) to all of the "space billionaires" NO ONE will assist us whereas we would make others' ideas or projects obsolete. Musk, Bezos, Branson, Greer, or others; zip. Nada."
-""
-"For any of our CTP supporters, please stop asking. These are dead ends.
+I really wish people would stop asking me if I've gotten with or attempted to contact Elon Musk.
+
+From other world-leading (or better-known UFOlogists than myself, presently) to all of the "space billionaires" NO ONE will assist us whereas we would make others' ideas or projects obsolete. Musk, Bezos, Branson, Greer, or others; zip. Nada.
+
+For any of our CTP supporters, please stop asking. These are dead ends.

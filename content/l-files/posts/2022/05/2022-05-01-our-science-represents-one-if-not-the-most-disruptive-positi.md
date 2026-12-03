@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Our science represents one if not the most disruptive position ever."
-""
-"https://lnkd.in/eDFRirrN
+Our science represents one if not the most disruptive position ever.
+
+https://lnkd.in/eDFRirrN

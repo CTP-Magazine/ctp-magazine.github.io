@@ -7,9 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Different T-energies read and code different C-energy Frequency Ranges. Done. Solved."
-""
-""
-"Covered under Rule 7 of CTP Energy Science"
-""
-""help scientists answer myriad outstanding questions in astronomy—including questions about the nature of #DarkMatter."
+Different T-energies read and code different C-energy Frequency Ranges. Done. Solved.
+
+Covered under Rule 7 of CTP Energy Science
+
+"help scientists answer myriad outstanding questions in astronomy—including questions about the nature of #DarkMatter."

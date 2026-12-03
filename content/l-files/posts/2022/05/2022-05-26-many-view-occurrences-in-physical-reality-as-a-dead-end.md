@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Many view occurrences in physical reality as a dead end. "
-""
-"This is why the world the lot of you over is stuck in the mindset of a dead world.
+Many view occurrences in physical reality as a dead end.
+
+This is why the world the lot of you over is stuck in the mindset of a dead world.

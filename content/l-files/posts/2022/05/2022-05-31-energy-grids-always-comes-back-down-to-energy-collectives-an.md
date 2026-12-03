@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Energy grids". Always comes back down to energy collectives and downline subscription models. "
-""
-"Why aren't we empowering individuals with self-generating off-grid power sources? #energy #power
+"Energy grids". Always comes back down to energy collectives and downline subscription models.
+
+Why aren't we empowering individuals with self-generating off-grid power sources? #energy #power

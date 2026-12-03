@@ -7,11 +7,12 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Who will ultimately eventually land rolls within CTP R&D? "
-""
-"I will be rather meticulous when it comes to selecting that team when the conditions warrant it. "
-""
-"Upfront, I do not require any "physicists" for these proposed projects. "
-"CTP Energy Science is NOT based on physics! "
-""
-"#projects #team
+Who will ultimately eventually land rolls within CTP R&D?
+
+I will be rather meticulous when it comes to selecting that team when the conditions warrant it.
+
+Upfront, I do not require any "physicists" for these proposed projects.
+
+CTP Energy Science is NOT based on physics!
+
+\#projects #team

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Decent progress on the website this evening. Major hurdle figured out I was stuck on for hours (actually most of Tuesday and going into the early AM Wednesday). "
-""
-"Working with web publishing tech for over 10 years, you'd think I'd have it all figured out by now. lol #tech #publishing #cms #cmswebsite #cmsdevelopment
+Decent progress on the website this evening. Major hurdle figured out I was stuck on for hours (actually most of Tuesday and going into the early AM Wednesday).
+
+Working with web publishing tech for over 10 years, you'd think I'd have it all figured out by now. lol #tech #publishing #cms #cmswebsite #cmsdevelopment

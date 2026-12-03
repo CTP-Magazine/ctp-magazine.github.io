@@ -7,7 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Way over-designed. Dumb concept. "
-"Typical human ego limited understandings of deep space travel."
-""
-"Our proposals and alternatives are much better.
+Way over-designed. Dumb concept.
+
+Typical human ego limited understandings of deep space travel.
+
+Our proposals and alternatives are much better.

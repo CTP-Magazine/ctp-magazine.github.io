@@ -7,8 +7,8 @@ c-domain-topics: ["Film"]
 lane: "general"
 ---
 
-When you "Load the Jump Program" - you have two choices or outcomes... crash or rebound and take the summit of the highrise. "
-""
-"The hell with the lot of many of my detectors and skeptics, this time my dear reality, I know exactly, with certainty, where I land. I go..."
-""
-"#matrix
+When you "Load the Jump Program" - you have two choices or outcomes... crash or rebound and take the summit of the highrise.
+
+The hell with the lot of many of my detectors and skeptics, this time my dear reality, I know exactly, with certainty, where I land. I go...
+
+\#matrix

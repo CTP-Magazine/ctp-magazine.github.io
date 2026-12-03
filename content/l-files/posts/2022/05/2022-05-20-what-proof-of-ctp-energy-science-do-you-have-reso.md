@@ -7,15 +7,14 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"What proof of CTP Energy Science do you have Reso?" "
-""
-"Only the fact that congress is having hearings regarding the nature of these technologies, LinkedIn. "
-""
-"T-energy codes create and control the CTP gravitic forces. "
-""
-""
-"What other "proof" do you require, LinkedIn?"
-""
-"#science #energy #linkedin "
-""
-"https://lnkd.in/gaTdF-m9
+"What proof of CTP Energy Science do you have Reso?"
+
+Only the fact that congress is having hearings regarding the nature of these technologies, LinkedIn.
+
+T-energy codes create and control the CTP gravitic forces.
+
+What other "proof" do you require, LinkedIn?
+
+\#science #energy #linkedin
+
+https://lnkd.in/gaTdF-m9
