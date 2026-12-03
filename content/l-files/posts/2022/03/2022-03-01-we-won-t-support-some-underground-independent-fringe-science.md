@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"We won't support some underground independent fringe science no one else has ever heard of." Good! That's my soapbox for this Tuesday! Someone else will! "
-""
-"Some of you rich MFs on LinkedIn just standing by and watching, or messaging back not interested. Or not even messaging back at all. lol
+"We won't support some underground independent fringe science no one else has ever heard of." Good! That's my soapbox for this Tuesday! Someone else will!
+
+Some of you rich MFs on LinkedIn just standing by and watching, or messaging back not interested. Or not even messaging back at all. lol

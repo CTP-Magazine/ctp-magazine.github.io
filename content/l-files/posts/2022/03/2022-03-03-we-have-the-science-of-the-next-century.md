@@ -7,10 +7,12 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-We have the science of the next century. "
-"Many have no idea the ramifications our proposals entail."
-"To the skeptics, doubts in us are a reflection of your reality, not ours."
-""
-"That's the truth via C-domain!"
-""
-"Great reminder Pieter
+We have the science of the next century.
+
+Many have no idea the ramifications our proposals entail.
+
+To the skeptics, doubts in us are a reflection of your reality, not ours.
+
+That's the truth via C-domain!
+
+Great reminder Pieter

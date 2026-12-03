@@ -7,4 +7,4 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Energy independence, decentralization, deregulation, autonomy, sustainability, and ESG (Environmental, Social, and Governance) really should be the driving forces that shape our markets going forward.
+Energy independence, decentralization, deregulation, autonomy, sustainability, and ESG (Environmental, Social, and Governance) really should be the driving forces that shape our markets going forward.

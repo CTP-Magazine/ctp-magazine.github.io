@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Technology"]
 lane: "general"
 ---
 
-Our media is predominated and preoccupied with robotics, AI, meta, and other digital universe matters."
-""
-"However, wherein is the focus on the nature of the human soul that drives us, and the coming spiritual, yes, spiritual renaissance that is approaching via C-domain?
+Our media is predominated and preoccupied with robotics, AI, meta, and other digital universe matters.
+
+However, wherein is the focus on the nature of the human soul that drives us, and the coming spiritual, yes, spiritual renaissance that is approaching via C-domain?

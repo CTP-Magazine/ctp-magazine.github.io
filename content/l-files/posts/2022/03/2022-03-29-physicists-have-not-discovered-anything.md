@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Physicists have not discovered anything."
-""
-"There is not ONE iota here regarding how FTL travel actually works.
+Physicists have not discovered anything.
+
+There is not ONE iota here regarding how FTL travel actually works.

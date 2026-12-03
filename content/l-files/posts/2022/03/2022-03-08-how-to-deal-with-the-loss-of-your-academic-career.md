@@ -7,5 +7,6 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-How to deal with the loss of your academic career? "
-"We propose a new science for humanity.
+How to deal with the loss of your academic career?
+
+We propose a new science for humanity.

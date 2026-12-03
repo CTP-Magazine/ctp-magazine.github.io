@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-I really feel sorry for all of these male egos in the finance industry that ignored Drazen or myself and never gave us the time of day 🖕 "
-""
-"Wonder which firm will be the first to stand out and have the balls to come in and support our vision towards humankind going up the next level.
+I really feel sorry for all of these male egos in the finance industry that ignored Drazen or myself and never gave us the time of day 🖕
+
+Wonder which firm will be the first to stand out and have the balls to come in and support our vision towards humankind going up the next level.

@@ -7,6 +7,6 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-You say or claim to be you are spiritual or of spiritual mind?"
-""
-"Look at how clumsy and lumbering this form of travel truly is.
+You say or claim to be you are spiritual or of spiritual mind?
+
+Look at how clumsy and lumbering this form of travel truly is.

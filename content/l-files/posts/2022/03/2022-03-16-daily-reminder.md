@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Daily reminder..."
-""
-"I am 10 times the visionary beyond that of Elon Musk.
+Daily reminder...
+
+I am 10 times the visionary beyond that of Elon Musk.

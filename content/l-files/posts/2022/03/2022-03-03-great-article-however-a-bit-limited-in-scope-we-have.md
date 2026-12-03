@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Great article, however, a bit limited in scope. We have other proposals."
-""
-"Our concepts and ideas for employee-led and even including customer-led innovation and research opportunities are unlike any research programs in practice or in use today on the entire planet: "The previously unimagined via C-domain™"
+Great article, however, a bit limited in scope. We have other proposals.
+
+Our concepts and ideas for employee-led and even including customer-led innovation and research opportunities are unlike any research programs in practice or in use today on the entire planet: "The previously unimagined via C-domain™"

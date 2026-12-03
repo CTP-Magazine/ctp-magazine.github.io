@@ -7,9 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Do you run a podcast?"
-""
-"IF YOU WANT A MINDBLOWING podcast?"
-"DM anytime. Schedule me for your show!"
-""
-"We will floor your audience!
+Do you run a podcast?
+
+IF YOU WANT A MINDBLOWING podcast?
+
+DM anytime. Schedule me for your show!
+
+We will floor your audience!

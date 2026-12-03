@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-This video has over 2m views. They are sooooo far off it is not even funny."
-""
-"Relativity is mostly correct. One cannot "push" near/past the light threshold with physics. One must bypass Einstein's theories and physics altogether.
+This video has over 2m views. They are sooooo far off it is not even funny.
+
+Relativity is mostly correct. One cannot "push" near/past the light threshold with physics. One must bypass Einstein's theories and physics altogether.

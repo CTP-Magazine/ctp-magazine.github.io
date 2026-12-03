@@ -7,6 +7,6 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-Rocking the eff out tonight listening to some of my favorite tunes while visualizing and conceptualizing systems designs in my mind."
-""
-"Hope it's a pleasant eve for you folks with whatever you're doing. Cheers.
+Rocking the eff out tonight listening to some of my favorite tunes while visualizing and conceptualizing systems designs in my mind.
+
+Hope it's a pleasant eve for you folks with whatever you're doing. Cheers.

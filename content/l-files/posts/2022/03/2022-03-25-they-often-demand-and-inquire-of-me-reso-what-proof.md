@@ -7,10 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"They often demand and inquire of me, Reso, what "proof" do you have that CTP Energy Science "works"?""
-""
-"To that, I respond the obvious... "How much more "proof" do you need?" Are you all that blind and stubborn? Are we to conclude many of you are?"
-""
-"At least since the WWII era and into the atomic age from that of splitting the atom, the advanced civilizations of C-domain have started to come to observe us more and more. Tracking our progress. "
-""
-"Years and decades worth of 1000s upon 1000s of sightings of 1000s upon 1000s of craft observed. 1000s upon 1000s of casefiles." - Resofactor
+"They often demand and inquire of me, Reso, what "proof" do you have that CTP Energy Science "works"?"
+
+To that, I respond the obvious... "How much more "proof" do you need?" Are you all that blind and stubborn? Are we to conclude many of you are?
+
+At least since the WWII era and into the atomic age from that of splitting the atom, the advanced civilizations of C-domain have started to come to observe us more and more. Tracking our progress.
+
+Years and decades worth of 1000s upon 1000s of sightings of 1000s upon 1000s of craft observed. 1000s upon 1000s of casefiles." - Resofactor

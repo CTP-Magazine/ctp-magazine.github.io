@@ -9,8 +9,8 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Clearly, these are either floating pinatas, party balloons, or doves flying at 20,000 ft"
-""
-"Floating piñata also have the ability to alter their distance and trajectory against one another even via the same prevailing upper atmospheric winds. "
-""
-"Aerial honey badgers or floating piñata? Floating piñatas.
+Clearly, these are either floating pinatas, party balloons, or doves flying at 20,000 ft
+
+Floating piñata also have the ability to alter their distance and trajectory against one another even via the same prevailing upper atmospheric winds.
+
+Aerial honey badgers or floating piñata? Floating piñatas.

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Physics tend to be dictated by fad and fashion" - Micheal Duff"
-""
-"We are not of your fads, fashions, or trends. We are not of your institutions. We are not of your world, but ours, the C-domain. We are non-physics." - Resofactor
+"Physics tend to be dictated by fad and fashion" - Micheal Duff
+
+We are not of your fads, fashions, or trends. We are not of your institutions. We are not of your world, but ours, the C-domain. We are non-physics." - Resofactor

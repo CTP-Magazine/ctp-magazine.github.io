@@ -7,5 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Applying Rule 5 per CTP Energy Science "
-""Your thoughts are your own"
+Applying Rule 5 per CTP Energy Science
+
+"Your thoughts are your own"

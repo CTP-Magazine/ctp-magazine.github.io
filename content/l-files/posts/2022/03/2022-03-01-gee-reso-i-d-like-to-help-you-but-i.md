@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Gee Reso, I'd like to help you but I don't know what to do""
-""
-"Inbox me any time in order for us to discuss it.
+"Gee Reso, I'd like to help you but I don't know what to do"
+
+Inbox me any time in order for us to discuss it.

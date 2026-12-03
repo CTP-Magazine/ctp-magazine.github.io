@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-A good example of why chasing a good portion of institutional capital is a waste of time in our current phases. Cofounders must come in first."
-""
-""Available to US, Canada, and UK-based companies."
-"Must be generating at least $4 million in annual revenue."
+A good example of why chasing a good portion of institutional capital is a waste of time in our current phases. Cofounders must come in first.
+
+"Available to US, Canada, and UK-based companies.
+
+Must be generating at least $4 million in annual revenue."

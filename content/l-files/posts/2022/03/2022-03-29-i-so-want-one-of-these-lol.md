@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I so want one of these lol"
-""
-"https://lnkd.in/g4h-Ru56
+I so want one of these lol
+
+https://lnkd.in/g4h-Ru56

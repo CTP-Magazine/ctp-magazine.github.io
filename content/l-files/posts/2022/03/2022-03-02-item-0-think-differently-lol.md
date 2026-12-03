@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Item 0. Think differently! lol"
-""
-"I love Diego's work. Enjoy.
+Item 0. Think differently! lol
+
+I love Diego's work. Enjoy.

@@ -1,5 +1,5 @@
 ---
-title: "Listen Up, Students... from About 5:30-6:20 Into This Video Is Completely OFF. That Is All. the Rema"
+title: "Listen Up, Students... From About 5:30-6:20 Into This Video Is Completely Off. That Is All. The Rema"
 date: 2022-03-25T07:36:57-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6913025920010235904"
 hashtags: []

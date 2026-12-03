@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Some of these VCs and investors on LinkedIn should heed this advice. Many of these companies you are putting your stake in are ordinary AF!"
-""
-"And many likely to produce less than ordinary returns because they were seemingly "risk-free" lol
+Some of these VCs and investors on LinkedIn should heed this advice. Many of these companies you are putting your stake in are ordinary AF!
+
+And many likely to produce less than ordinary returns because they were seemingly "risk-free" lol

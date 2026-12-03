@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Everything begins with the origins and "codes" of the non-physical C-energy Units and the T-energy Units from C-domain, which are "rendered" into physical realities or P-domain via the governing interactions, forces, and processes of the CTP Energy Cycle™. "
-""
-"All physical matters and energies of our physical universe are created and exist in this manner. Constant interactions of C, T, and P-energies make up what we call the CTP Energy Cycle™. The CTP Energy Cycle™ is the "engine" of the universe. "
-""
-"(More here: https://lnkd.in/eWwDrevV)
+Everything begins with the origins and "codes" of the non-physical C-energy Units and the T-energy Units from C-domain, which are "rendered" into physical realities or P-domain via the governing interactions, forces, and processes of the CTP Energy Cycle™.
+
+All physical matters and energies of our physical universe are created and exist in this manner. Constant interactions of C, T, and P-energies make up what we call the CTP Energy Cycle™. The CTP Energy Cycle™ is the "engine" of the universe.
+
+(More here: [link](https://lnkd.in/eWwDrevV))

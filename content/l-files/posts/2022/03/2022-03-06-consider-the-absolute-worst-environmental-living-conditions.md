@@ -7,10 +7,10 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Consider the absolute worst environmental living conditions on Earth, then consider Mars. There you go."
-""
-"I really have no idea why so many are focused on colonizing Mars in the future when Kepler 22 (https://lnkd.in/eVi7Ty4h) makes much more practical sense if the exoplanetary assessment is correct for colonization and-or resettlement."
-""
-""But Reso, Keppler 22 is 600 light-years away!""
-""
-"So? What's with a few 100 lights-years or so?
+Consider the absolute worst environmental living conditions on Earth, then consider Mars. There you go.
+
+I really have no idea why so many are focused on colonizing Mars in the future when Kepler 22 [link](https://lnkd.in/eVi7Ty4h) makes much more practical sense if the exoplanetary assessment is correct for colonization and-or resettlement.
+
+"But Reso, Keppler 22 is 600 light-years away!"
+
+So? What's with a few 100 lights-years or so?

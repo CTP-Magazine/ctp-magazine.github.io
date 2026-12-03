@@ -7,4 +7,4 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"The unification of physics and science can only be unified with non-physics." - Resofactor
+"The unification of physics and science can only be unified with non-physics." - Resofactor

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-All ideas and thoughts come from and emerge from C-domain and via the non-physical C-body, we connect to them. This is what makes us spiritual beings. "
-""
-"We tune into these realities, possibilities, and thoughts and translate these concepts and forms into the physical domain.
+All ideas and thoughts come from and emerge from C-domain and via the non-physical C-body, we connect to them. This is what makes us spiritual beings.
+
+We tune into these realities, possibilities, and thoughts and translate these concepts and forms into the physical domain.

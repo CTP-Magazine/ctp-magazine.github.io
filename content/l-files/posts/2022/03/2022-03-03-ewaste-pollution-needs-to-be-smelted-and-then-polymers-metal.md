@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Ewaste pollution needs to be smelted and then polymers, metals, and other rare elements and precious minerals need to be separated by their specific gravity in reclamation centrifuges."
-""
-"Then the gases need to be reclaimed via distillation, cooling, and condensation.
+Ewaste pollution needs to be smelted and then polymers, metals, and other rare elements and precious minerals need to be separated by their specific gravity in reclamation centrifuges.
+
+Then the gases need to be reclaimed via distillation, cooling, and condensation.

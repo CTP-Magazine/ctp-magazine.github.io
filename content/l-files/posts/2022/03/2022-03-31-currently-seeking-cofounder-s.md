@@ -7,5 +7,6 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-Currently seeking Cofounder(s). "
-"Job description here.
+Currently seeking Cofounder(s).
+
+Job description here.

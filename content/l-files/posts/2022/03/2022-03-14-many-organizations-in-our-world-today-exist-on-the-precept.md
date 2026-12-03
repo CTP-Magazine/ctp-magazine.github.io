@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Many organizations in our world today exist on the precept, "Our world is dying!" These same global organizations get billions of funds each year for naught. "
-""
-"Advocates and fellows post daily on social media the same doomsday messages "The End is Nigh!". Yet, per all of these organizations worldwide, none have the solutions to CTP revitalize and to "bioregenesis" the Earth at all." - Resofactor
+"Many organizations in our world today exist on the precept, "Our world is dying!" These same global organizations get billions of funds each year for naught.
+
+Advocates and fellows post daily on social media the same doomsday messages "The End is Nigh!". Yet, per all of these organizations worldwide, none have the solutions to CTP revitalize and to "bioregenesis" the Earth at all." - Resofactor

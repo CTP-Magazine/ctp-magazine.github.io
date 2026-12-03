@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Product image: Amazon listing"
 ---
 
-Required device for assisting in layout for CTP related projects"
-""
-"https://lnkd.in/e_WJ4VFp
+Required device for assisting in layout for CTP related projects
+
+https://lnkd.in/e_WJ4VFp

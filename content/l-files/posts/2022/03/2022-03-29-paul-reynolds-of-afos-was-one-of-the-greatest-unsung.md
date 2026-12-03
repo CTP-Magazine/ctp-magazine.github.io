@@ -9,5 +9,6 @@ lane: "music"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Paul Reynolds of AFOS was one of the greatest unsung guitar players of the 80s."
-"(white shirt/black pants/glasses/Kramer guitar)
+Paul Reynolds of AFOS was one of the greatest unsung guitar players of the 80s.
+
+(white shirt/black pants/glasses/Kramer guitar)

@@ -1,5 +1,5 @@
 ---
-title: "Outside of the Frustrations That Often Go with the General Day-to-Day, a Number of Times Per Day - a"
+title: "Outside of the Frustrations That Often Go with the General Day-to-Day, a Number of Times Per Day - A"
 date: 2022-03-20T10:48:17-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6911262133892616192"
 hashtags: []

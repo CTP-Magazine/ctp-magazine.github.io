@@ -7,8 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-All that funding and these radio telescope arrays. They'll never get the signal they are looking for."
-""
-"I am all for radio astronomy, however, the notion radio waves are used by other advanced civilizations for interstellar to intergalactic communications is a rather absurd notion."
-""
-"Especially considering over 40-50 years of detecting essentially nothing, spare maybe the burst or pulse of a pulsar or some other rare odd curious cosmological anomaly with an interesting pattern here or there.
+All that funding and these radio telescope arrays. They'll never get the signal they are looking for.
+
+I am all for radio astronomy, however, the notion radio waves are used by other advanced civilizations for interstellar to intergalactic communications is a rather absurd notion.
+
+Especially considering over 40-50 years of detecting essentially nothing, spare maybe the burst or pulse of a pulsar or some other rare odd curious cosmological anomaly with an interesting pattern here or there.

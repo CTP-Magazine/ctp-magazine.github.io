@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Or counting already the next 26 as of this post..."
-""
-""The last 29 days of the month are the toughest!" - Nikola Tesla
+Or counting already the next 26 as of this post...
+
+"The last 29 days of the month are the toughest!" - Nikola Tesla

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Not created at the same time? Interesting. "
-""
-""Coded" in separately via the various governing interactions, forces, and processes of the CTP Energy Cycle™. Non-physical C creates P via T.
+Not created at the same time? Interesting.
+
+"Coded" in separately via the various governing interactions, forces, and processes of the CTP Energy Cycle™. Non-physical C creates P via T.

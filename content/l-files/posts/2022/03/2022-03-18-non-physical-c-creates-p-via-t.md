@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Article image: Elliptical galaxies not formed by merging (Space Daily)"
 ---
 
-Non-physical C creates P via T."
-""
-"https://lnkd.in/e9YhxpV4
+Non-physical C creates P via T.
+
+https://lnkd.in/e9YhxpV4

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-In many public schools these days, this is often referred to as "workforce development". "
-""
-"Development for many in lower-economic tiers to aim only as high as working in unskilled labor positions. Deliberate Dumbing Down (https://lnkd.in/eY_EHfaX)
+In many public schools these days, this is often referred to as "workforce development".
+
+Development for many in lower-economic tiers to aim only as high as working in unskilled labor positions. Deliberate Dumbing Down [link](https://lnkd.in/eY_EHfaX)

@@ -1,5 +1,5 @@
 ---
-title: "Is Anyone Here Familiar with Obi-Wan Kenobi from Star Wars? and How Obi-Wan Would Go Off About Blast"
+title: "Is Anyone Here Familiar with Obi-Wan Kenobi from Star Wars? And How Obi-Wan Would Go Off About Blast"
 date: 2022-03-03T23:21:58-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6905291211289055232"
 hashtags: []

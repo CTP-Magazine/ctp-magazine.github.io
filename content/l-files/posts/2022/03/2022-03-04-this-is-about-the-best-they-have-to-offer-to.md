@@ -7,6 +7,6 @@ c-domain-topics: ["Space", "Neuroscience"]
 lane: "space"
 ---
 
-This is about the best they have to offer to summarize things with."
-""
-""So, in summary, faster-than-light speed travel is theoretically possible if you drastically alter the fabric of space-time, but pretty much unattainable at this point because of the mind-boggling energy requirements." (https://lnkd.in/e7fxwND2)
+This is about the best they have to offer to summarize things with.
+
+"So, in summary, faster-than-light speed travel is theoretically possible if you drastically alter the fabric of space-time, but pretty much unattainable at this point because of the mind-boggling energy requirements." [link](https://lnkd.in/e7fxwND2)

@@ -7,7 +7,6 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-Always good to see new views to profile vectoring in."
-""
-""
-"Business Owner in the Entertainment industry from Los Angeles Metropolitan Area (and then nothing)
+Always good to see new views to profile vectoring in.
+
+Business Owner in the Entertainment industry from Los Angeles Metropolitan Area (and then nothing)

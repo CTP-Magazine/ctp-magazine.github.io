@@ -7,10 +7,10 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Many of my views are hostile. I admit. Hostile against mundanity. "
-""
-"Hostile against many of these backward directions we are now witnessing as a global society. We have two choices: Light or Dark. "
-""
-"Certain social engineers in dominant positions of our planet today have their own directions forward, which seem good on the surface, however, are not in the peoples' best interest at all, however, their own."
-""
-"We are witnessing these events play out before us now each day.
+Many of my views are hostile. I admit. Hostile against mundanity.
+
+Hostile against many of these backward directions we are now witnessing as a global society. We have two choices: Light or Dark.
+
+Certain social engineers in dominant positions of our planet today have their own directions forward, which seem good on the surface, however, are not in the peoples' best interest at all, however, their own.
+
+We are witnessing these events play out before us now each day.

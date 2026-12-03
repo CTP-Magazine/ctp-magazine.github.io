@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-"All of our world's suppositions (all of them) regarding faster than light space travel are based on the assumptions of physics and physical laws."
-""
-"Our applications regarding faster than light space travel are based on the principles of non-physics and non-physical laws." - Resofactor
+"All of our world's suppositions (all of them) regarding faster than light space travel are based on the assumptions of physics and physical laws.
+
+Our applications regarding faster than light space travel are based on the principles of non-physics and non-physical laws." - Resofactor

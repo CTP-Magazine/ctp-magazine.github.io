@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Assuming the helm and inheriting what my mentor left for me, has really given me much insight over the years regarding failure. "
-""
-"The sciences are wrought with failure. Very valuable lessons going forward. Including learning for years prior to now. "
-""
-"Our IP is worth billions easily. And to the do-nothing venture types where we are concerned, are the least of our-my concerns.
+Assuming the helm and inheriting what my mentor left for me, has really given me much insight over the years regarding failure.
+
+The sciences are wrought with failure. Very valuable lessons going forward. Including learning for years prior to now.
+
+Our IP is worth billions easily. And to the do-nothing venture types where we are concerned, are the least of our-my concerns.

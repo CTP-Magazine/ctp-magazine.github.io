@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Einstein's E=mc2 formula gave to us an understanding of the relationship between matter and energy. "
-""
-"Drazen's completion of the Unified Field Theory represented in the CTP Energy Cycle™ now gives to us the understanding of the nature of reality, itself." - Resofactor
+"Einstein's E=mc2 formula gave to us an understanding of the relationship between matter and energy.
+
+Drazen's completion of the Unified Field Theory represented in the CTP Energy Cycle™ now gives to us the understanding of the nature of reality, itself." - Resofactor

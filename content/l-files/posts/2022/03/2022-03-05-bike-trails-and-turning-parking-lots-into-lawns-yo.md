@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Bike trails and turning parking lots into lawns, yo."
-""
-"Eureka! Really forward solutions.
+Bike trails and turning parking lots into lawns, yo.
+
+Eureka! Really forward solutions.

@@ -7,9 +7,10 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-Contacts to be aware of if you're a new business owner, startup, whatever..."
-""
-"The "I'm connected/best friends with so and so in a high place...""
-"The "I have investors interested in your ideas, but I'll deal with them...""
-""
-"and neither party tie you in or make introductions where or when needed.
+Contacts to be aware of if you're a new business owner, startup, whatever...
+
+The "I'm connected/best friends with so and so in a high place..."
+
+The "I have investors interested in your ideas, but I'll deal with them..."
+
+and neither party tie you in or make introductions where or when needed.

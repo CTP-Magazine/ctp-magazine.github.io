@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Been getting many profile views as of late and a lot of fly overs."
-""
-"I'll say this, it's really going to take someone with a BIG sense of vision into the future and sense of magnanimity to take up our call like no other.
+Been getting many profile views as of late and a lot of fly overs.
+
+I'll say this, it's really going to take someone with a BIG sense of vision into the future and sense of magnanimity to take up our call like no other.

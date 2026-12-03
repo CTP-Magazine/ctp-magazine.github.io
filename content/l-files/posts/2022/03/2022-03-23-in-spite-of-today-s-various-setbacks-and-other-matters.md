@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-In spite of today's various setbacks and other matters, I at least found some coating materials to one day put into use on CTP Energy-powered craft. "
-""
-"*Placeholder: CTP Energy Systems
+In spite of today's various setbacks and other matters, I at least found some coating materials to one day put into use on CTP Energy-powered craft.
+
+*Placeholder: CTP Energy Systems

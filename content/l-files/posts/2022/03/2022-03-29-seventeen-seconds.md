@@ -9,20 +9,30 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-"Seventeen Seconds""
-""
-"Time slips away"
-"And the light begins to fade"
-"And everything is quiet now"
-"Feeling is gone"
-"And the picture disappears"
-"And everything is cold now"
-"The dream had to end"
-"The wish never came true"
-"And the girl"
-"Starts to sing"
-""
-"Seventeen seconds"
-"A measure of life"
-""
-"Seventeen seconds
+"Seventeen Seconds"
+
+Time slips away
+
+And the light begins to fade
+
+And everything is quiet now
+
+Feeling is gone
+
+And the picture disappears
+
+And everything is cold now
+
+The dream had to end
+
+The wish never came true
+
+And the girl
+
+Starts to sing
+
+Seventeen seconds
+
+A measure of life
+
+Seventeen seconds

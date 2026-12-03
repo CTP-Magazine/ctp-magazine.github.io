@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-These matters are some of the issues we are working towards, however, many currently held terrestrial proposals will not work in the long term via C-domain."
-""
-"New science and a new vision are needed.
+These matters are some of the issues we are working towards, however, many currently held terrestrial proposals will not work in the long term via C-domain.
+
+New science and a new vision are needed.

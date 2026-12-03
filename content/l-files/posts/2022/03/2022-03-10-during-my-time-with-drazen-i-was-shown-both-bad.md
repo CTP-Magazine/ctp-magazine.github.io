@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Business"]
 lane: "general"
 ---
 
-"During my time with Drazen, I was shown both bad and good aspects of both leadership and business. "
-""
-"If you are a new entrepreneur or running a new business, this is one of the most valuable lessons I've learned per ascertaining team value; it rests upon those who create conditions towards the vision."
-""
-"It is the sole metric we base value on those who would ever wish to work with us."  - Resofactor
+"During my time with Drazen, I was shown both bad and good aspects of both leadership and business.
+
+If you are a new entrepreneur or running a new business, this is one of the most valuable lessons I've learned per ascertaining team value; it rests upon those who create conditions towards the vision.
+
+It is the sole metric we base value on those who would ever wish to work with us."  - Resofactor

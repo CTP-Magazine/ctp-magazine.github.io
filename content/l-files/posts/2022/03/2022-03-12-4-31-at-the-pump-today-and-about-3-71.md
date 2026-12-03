@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-$4.31 at the pump today and about 3.71 gallons into the tank for $16."
-"Way to go Brandon! lol
+$4.31 at the pump today and about 3.71 gallons into the tank for $16.
+
+Way to go Brandon! lol

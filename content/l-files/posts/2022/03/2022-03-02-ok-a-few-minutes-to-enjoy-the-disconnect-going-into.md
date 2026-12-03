@@ -7,10 +7,10 @@ c-domain-topics: ["Film"]
 lane: "general"
 ---
 
-Ok, a few minutes to enjoy the disconnect...going into pop culture."
-""
-"The 2021 adaptation of "D U N C" was while ok enough for film effects and sound design, IMHO didn't really compare to David Lynch's adaptation or even the Sci-Fi (don't SyFy me at all) Network's adaptations."
-""
-"While I would love to see Villeneuve realize the scope of the entire main six books, as well as the appended works, I don't feel at the same time Villeneuve's "egregore" he's working from really connects to Herbert's vision at all. "
-""
-"Sorry no. Villeneuve does NOT control the spice in this case.
+Ok, a few minutes to enjoy the disconnect...going into pop culture.
+
+The 2021 adaptation of "D U N C" was while ok enough for film effects and sound design, IMHO didn't really compare to David Lynch's adaptation or even the Sci-Fi (don't SyFy me at all) Network's adaptations.
+
+While I would love to see Villeneuve realize the scope of the entire main six books, as well as the appended works, I don't feel at the same time Villeneuve's "egregore" he's working from really connects to Herbert's vision at all.
+
+Sorry no. Villeneuve does NOT control the spice in this case.

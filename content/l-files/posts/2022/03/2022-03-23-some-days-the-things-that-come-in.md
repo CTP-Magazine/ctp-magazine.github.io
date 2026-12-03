@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Some days the things that come in..."
-""
-""How to Raise Venture Capital as a Woman in Cleantech" lol
+Some days the things that come in...
+
+"How to Raise Venture Capital as a Woman in Cleantech" lol

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Ok folks enough of this bs for one night before I retire... I'd like to learn how to play Euchre. "
-""
-"Feel free to hit me up sometimes when we're not sciencing whatever. Have a great night folks, into your day or wherever you are. Hugs.
+Ok folks enough of this bs for one night before I retire... I'd like to learn how to play Euchre.
+
+Feel free to hit me up sometimes when we're not sciencing whatever. Have a great night folks, into your day or wherever you are. Hugs.

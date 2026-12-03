@@ -7,11 +7,14 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-"How long will it take you to build?""
-"Depends on the system and the application. R&D is required regardless. The demands of new science. Failure. Patience. Failure. Patience. Success."
-""
-""Do you have access to the right resources?""
-"The miracles of procurement and provisioning."
-""
-""Can you obtain the required raw materials?" "
-"Orbital manufacturing may be required for some components, otherwise, we can make attempts with terrestrially manufactured components first and see if they work.
+"How long will it take you to build?"
+
+Depends on the system and the application. R&D is required regardless. The demands of new science. Failure. Patience. Failure. Patience. Success.
+
+"Do you have access to the right resources?"
+
+The miracles of procurement and provisioning.
+
+"Can you obtain the required raw materials?"
+
+Orbital manufacturing may be required for some components, otherwise, we can make attempts with terrestrially manufactured components first and see if they work.

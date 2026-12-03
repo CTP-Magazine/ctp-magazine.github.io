@@ -9,6 +9,8 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-"Don't you have telepathy on Earth?""
-""OMG - this girl is really turning me on!" "
-"Busted! 😆😎😆
+"Don't you have telepathy on Earth?"
+
+"OMG - this girl is really turning me on!"
+
+Busted! 😆😎😆

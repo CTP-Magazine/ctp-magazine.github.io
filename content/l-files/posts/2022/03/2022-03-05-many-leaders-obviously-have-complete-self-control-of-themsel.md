@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Many leaders obviously have complete self-control of themselves. A poised, polished exterior that does well for LinkedIn retention and conversion rates. "
-""
-"Such leaders also have not a lick of innovation or carry the science for next century that will chariot humankind off-world, either. "
-""
-"Such labors are sometimes a bumpy ride. Retain and convert this fact, LinkedIn. If you can. Or just ignore completely either way. Our day will come.
+Many leaders obviously have complete self-control of themselves. A poised, polished exterior that does well for LinkedIn retention and conversion rates.
+
+Such leaders also have not a lick of innovation or carry the science for next century that will chariot humankind off-world, either.
+
+Such labors are sometimes a bumpy ride. Retain and convert this fact, LinkedIn. If you can. Or just ignore completely either way. Our day will come.

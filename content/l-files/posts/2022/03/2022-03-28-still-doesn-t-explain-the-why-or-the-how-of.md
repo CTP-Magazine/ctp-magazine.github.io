@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Still doesn't explain the "why" or the "how" of gravity and gravitational forces."
-""
-"CTP Energy Science does.
+Still doesn't explain the "why" or the "how" of gravity and gravitational forces.
+
+CTP Energy Science does.

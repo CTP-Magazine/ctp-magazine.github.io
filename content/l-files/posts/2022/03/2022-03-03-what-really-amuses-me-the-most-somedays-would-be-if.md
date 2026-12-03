@@ -7,10 +7,12 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-What really amuses me the most somedays, would be if I had a direct LinkedIn image branding coach on me about nit-picking everything I do..."
-""
-""OMG - Reso, not that!" "
-""OMG - Reso, not that!"  "
-"and most of all... "
-""
-""Reso,  you're doing something wrong on LinkedIn!" lol
+What really amuses me the most somedays, would be if I had a direct LinkedIn image branding coach on me about nit-picking everything I do...
+
+"OMG - Reso, not that!"
+
+"OMG - Reso, not that!"
+
+and most of all...
+
+"Reso,  you're doing something wrong on LinkedIn!" lol

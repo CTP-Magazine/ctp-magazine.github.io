@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Still based on thrust and physics. FTL space travel does not involve speed, inertia, or velocity. All of these are proposals are human-based understandings and suppositions. "
-""
-"Craft witnessed visiting Earth have never been seen using "rocketry". The visiting craft uses CTP Energy Science technologies."
-""
-"Via the governing interactions, forces, and processes of the CTP Energy Cycle™ and C-energy Frequency Modulation™ are the only way to achieve near-instantaneous travel via C-domain and C-manifolds.
+Still based on thrust and physics. FTL space travel does not involve speed, inertia, or velocity. All of these are proposals are human-based understandings and suppositions.
+
+Craft witnessed visiting Earth have never been seen using "rocketry". The visiting craft uses CTP Energy Science technologies.
+
+Via the governing interactions, forces, and processes of the CTP Energy Cycle™ and C-energy Frequency Modulation™ are the only way to achieve near-instantaneous travel via C-domain and C-manifolds.

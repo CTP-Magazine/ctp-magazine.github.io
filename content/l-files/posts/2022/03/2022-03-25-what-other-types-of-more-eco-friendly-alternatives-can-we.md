@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-What other types of more eco-friendly alternatives can we consider for logistics, supply chain management, and shipping? "
-""
-"All while providing faster shipping and a faster delivery schedule, decreased costs, decreased liabilities, and fewer emissions at the same time?"
-""
-"These considerations and more always at the forefront of CTP Energy Science!
+What other types of more eco-friendly alternatives can we consider for logistics, supply chain management, and shipping?
+
+All while providing faster shipping and a faster delivery schedule, decreased costs, decreased liabilities, and fewer emissions at the same time?
+
+These considerations and more always at the forefront of CTP Energy Science!

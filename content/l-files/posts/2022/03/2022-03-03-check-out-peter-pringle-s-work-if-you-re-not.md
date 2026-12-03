@@ -9,5 +9,6 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Check out Peter Pringle's work if you're not familiar. "
-"Love the scale on this one.
+Check out Peter Pringle's work if you're not familiar.
+
+Love the scale on this one.

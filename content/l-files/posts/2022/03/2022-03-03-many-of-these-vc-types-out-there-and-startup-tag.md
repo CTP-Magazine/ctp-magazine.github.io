@@ -7,10 +7,10 @@ c-domain-topics: ["CTP", "Business"]
 lane: "general"
 ---
 
-Many of these VC types out there and #startup tag believe we didn't meet or pass their standards. What a joke."
-""
-"To every one of you venture types that may be on this list, to date, you haven't passed or met ours. "
-""
-"Never too late to get in though. Many will want in on CTP deals."
-""
-"Inbox is always open.
+Many of these VC types out there and #startup tag believe we didn't meet or pass their standards. What a joke.
+
+To every one of you venture types that may be on this list, to date, you haven't passed or met ours.
+
+Never too late to get in though. Many will want in on CTP deals.
+
+Inbox is always open.

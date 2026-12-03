@@ -7,7 +7,10 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-Typical day..."
-""We buildup startups""
-""I have a startup unlike anything else""
-""We won't build you up"
+Typical day...
+
+"We buildup startups"
+
+"I have a startup unlike anything else"
+
+"We won't build you up"

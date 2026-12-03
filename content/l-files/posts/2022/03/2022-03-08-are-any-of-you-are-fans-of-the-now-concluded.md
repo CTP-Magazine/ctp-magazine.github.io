@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Are any of you are fans of the now concluded "The Expanse" series?"
-""
-"They really made great efforts to capture the scientific considerations of how such matters would work in the future."
-""
-"However, all of their suppositions on such space travel are based on such physics understandings alone and are still completely erroneous regarding system wide space travel as applies to a truly CTP Energy practical sense.
+Are any of you are fans of the now concluded "The Expanse" series?
+
+They really made great efforts to capture the scientific considerations of how such matters would work in the future.
+
+However, all of their suppositions on such space travel are based on such physics understandings alone and are still completely erroneous regarding system wide space travel as applies to a truly CTP Energy practical sense.

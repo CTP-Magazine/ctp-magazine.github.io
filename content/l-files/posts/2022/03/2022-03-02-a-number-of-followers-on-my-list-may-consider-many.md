@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-A number of followers on my list may consider many of our proposals "out of it", understandably. Do you know what I think is crazy in comparison?"
-""
-"Killing each other and wars being created over control and ownership of natural resources and energy resources, just for some electrons to go over some wires going into people's homes. That my friends is truly insane.
+A number of followers on my list may consider many of our proposals "out of it", understandably. Do you know what I think is crazy in comparison?
+
+Killing each other and wars being created over control and ownership of natural resources and energy resources, just for some electrons to go over some wires going into people's homes. That my friends is truly insane.

@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Understanding the CTP Energy Science is rather simple, yet however, quite complex and enigmatic at the same time. "
-""
-"Certain applications of CTP Energy Science require us, in a sense, to completely invert our perception of reality to work at a practical level."
-""
-"Within the coming tome of the CTP Energy Science, these understandings and views fall under the category of what we refer to as the CTP Energy Inversionary Principle.™" - Resofactor
+"Understanding the CTP Energy Science is rather simple, yet however, quite complex and enigmatic at the same time.
+
+Certain applications of CTP Energy Science require us, in a sense, to completely invert our perception of reality to work at a practical level.
+
+Within the coming tome of the CTP Energy Science, these understandings and views fall under the category of what we refer to as the CTP Energy Inversionary Principle.™" - Resofactor

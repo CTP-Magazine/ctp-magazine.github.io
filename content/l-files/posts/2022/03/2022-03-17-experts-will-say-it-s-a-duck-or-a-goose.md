@@ -9,5 +9,6 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Experts will say it's a duck or a goose. "
-"Trust the experts.
+Experts will say it's a duck or a goose.
+
+Trust the experts.

@@ -9,10 +9,10 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-"Reso, you could always apply for a public grant!" "
-""
-"Here is what being at the mercy of public grants eventually looks like. Uh-huh. How many staff members that were working here are now doing something else?"
-""
-"Lovely projection room, isn't it? Here are the remains of what used to be a public planetarium. "
-""
-"Support for CTP Energy Science must come from the private sector. There simply is no other way.
+"Reso, you could always apply for a public grant!"
+
+Here is what being at the mercy of public grants eventually looks like. Uh-huh. How many staff members that were working here are now doing something else?
+
+Lovely projection room, isn't it? Here are the remains of what used to be a public planetarium.
+
+Support for CTP Energy Science must come from the private sector. There simply is no other way.

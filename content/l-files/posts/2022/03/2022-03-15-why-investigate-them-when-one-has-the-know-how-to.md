@@ -7,5 +7,4 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Why investigate them when one has the know-how to build them?"
-"
+Why investigate them when one has the know-how to build them?

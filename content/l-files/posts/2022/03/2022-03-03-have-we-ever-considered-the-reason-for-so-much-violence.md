@@ -7,6 +7,6 @@ c-domain-topics: ["Neuroscience", "Society"]
 lane: "general"
 ---
 
-Have we ever considered the reason for so much violence, destruction, and greed in our world is due to the fact that in many ways, we are really essentially bored and uninspired by our current level of reality and existence?"
-""
-"With no other options in mind, what else is there to do? Destroy ourselves.
+Have we ever considered the reason for so much violence, destruction, and greed in our world is due to the fact that in many ways, we are really essentially bored and uninspired by our current level of reality and existence?
+
+With no other options in mind, what else is there to do? Destroy ourselves.

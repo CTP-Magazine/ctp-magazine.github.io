@@ -7,10 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Monday morning. New day. Going into new week."
-""
-"While I always look forward to the F5 Refresh aspects of a new week, I often still do have my reservations and effort to not have any expectations going forward."
-""
-"That is the nature of things. "
-""
-"I hope your week going forward is more fruitful than mine.
+Monday morning. New day. Going into new week.
+
+While I always look forward to the F5 Refresh aspects of a new week, I often still do have my reservations and effort to not have any expectations going forward.
+
+That is the nature of things.
+
+I hope your week going forward is more fruitful than mine.

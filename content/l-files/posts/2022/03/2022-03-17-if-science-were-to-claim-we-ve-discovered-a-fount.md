@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"If science were to claim "We've discovered a fount of youth and radical life extension know-how!", yet required testing and practice before it was able to be demonstrably shown, few would risk anything required to see the vision through. "
-""
-"Yet if such science and treatments were already available at the block corner and were available at the consumer level, through private sessions and consultation via exposure to new CTP technologies, the masses would be lined up waiting for it." - Resofactor
+"If science were to claim "We've discovered a fount of youth and radical life extension know-how!", yet required testing and practice before it was able to be demonstrably shown, few would risk anything required to see the vision through.
+
+Yet if such science and treatments were already available at the block corner and were available at the consumer level, through private sessions and consultation via exposure to new CTP technologies, the masses would be lined up waiting for it." - Resofactor

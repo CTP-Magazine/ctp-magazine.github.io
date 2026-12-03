@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Narrow-minded visions are expressed in this video. Truly cringe-worthy."
-""
-"Just found myself laughing through most of it. All of that clout and those are his best answers.
+Narrow-minded visions are expressed in this video. Truly cringe-worthy.
+
+Just found myself laughing through most of it. All of that clout and those are his best answers.

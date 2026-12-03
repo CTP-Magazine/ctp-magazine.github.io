@@ -7,8 +7,8 @@ c-domain-topics: ["Space", "Business"]
 lane: "space"
 ---
 
-I find it amusing the public consensus of SETI usually is and can be summed up along these generalizations..."
-""
-""There is no way more advanced civilizations could be visiting Earth because we don't understand how such distances could be traversed from other systems... "
-""
-"but our entire business model and funding we receive are based on the supposition that intelligent life (more intelligent than Earth civilization) and higher advanced civilizations are out there!"
+I find it amusing the public consensus of SETI usually is and can be summed up along these generalizations...
+
+"There is no way more advanced civilizations could be visiting Earth because we don't understand how such distances could be traversed from other systems...
+
+but our entire business model and funding we receive are based on the supposition that intelligent life (more intelligent than Earth civilization) and higher advanced civilizations are out there!"

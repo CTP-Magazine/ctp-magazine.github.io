@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I am 10 times the visionary Elon is!"
-""
-"I would love for Elon to explain to me what (ΔCeFM) means.
+I am 10 times the visionary Elon is!
+
+I would love for Elon to explain to me what (ΔCeFM) means.

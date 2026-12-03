@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-What about "inventors navigating this landscape"? "
-""
-"I sure wish there was a life manual for that.
+What about "inventors navigating this landscape"?
+
+I sure wish there was a life manual for that.

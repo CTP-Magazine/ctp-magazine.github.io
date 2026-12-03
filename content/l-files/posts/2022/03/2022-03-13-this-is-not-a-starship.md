@@ -7,6 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-This is not a starship."
-"If you want a real starship, talk to me."
-"We plan to make one.
+This is not a starship.
+
+If you want a real starship, talk to me.
+
+We plan to make one.

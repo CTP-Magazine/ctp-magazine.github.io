@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Where was Gondor when the Westfold fell?" -"
-"The Two Towers, King Théoden"
-""
-"lol
+"Where was Gondor when the Westfold fell?" -
+
+The Two Towers, King Théoden
+
+lol

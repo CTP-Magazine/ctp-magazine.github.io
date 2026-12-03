@@ -7,10 +7,10 @@ c-domain-topics: ["CTP", "Technology"]
 lane: "general"
 ---
 
-"Reso, why do you use that word so much?" (not posting it here on this post.) Honestly, it's second nature now. "
-""
-"Consider programmers that code and make audio software will often cite terms in their own field such as DSP? When applied to VSTs, plug-ins, and other audio software know-how."
-""
-"Same is true of our research and realizing the advances that come with it. "
-""
-"While unfamiliar, honestly folks, it's for a good thing. Consider this and contemplate it... new technologies never imagined before applied to regular day-to-day living. CTP Energy Science really is a gift from the universe.
+"Reso, why do you use that word so much?" (not posting it here on this post.) Honestly, it's second nature now.
+
+Consider programmers that code and make audio software will often cite terms in their own field such as DSP? When applied to VSTs, plug-ins, and other audio software know-how.
+
+Same is true of our research and realizing the advances that come with it.
+
+While unfamiliar, honestly folks, it's for a good thing. Consider this and contemplate it... new technologies never imagined before applied to regular day-to-day living. CTP Energy Science really is a gift from the universe.

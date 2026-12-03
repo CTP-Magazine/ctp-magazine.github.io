@@ -7,20 +7,34 @@ c-domain-topics: ["Technology"]
 lane: "general"
 ---
 
-A number of terms to be retired over the next decade:"
-""
-"Big Bang"
-"Big Bang Cosmology"
-"Big Bang Theory"
-"Darwinian evolution"
-"Darwinism"
-"Darwin's Theory of Evolution"
-"Einstein Rosen-bridge"
-"Einstein Rosen-bridge wormhole"
-"Graviton"
-"Loop Quantum Gravity"
-"M-theory"
-"Quantum Gravity"
-"String Theory"
-"Tachyon "
-"Wormhole(s)
+A number of terms to be retired over the next decade:
+
+Big Bang
+
+Big Bang Cosmology
+
+Big Bang Theory
+
+Darwinian evolution
+
+Darwinism
+
+Darwin's Theory of Evolution
+
+Einstein Rosen-bridge
+
+Einstein Rosen-bridge wormhole
+
+Graviton
+
+Loop Quantum Gravity
+
+M-theory
+
+Quantum Gravity
+
+String Theory
+
+Tachyon
+
+Wormhole(s)

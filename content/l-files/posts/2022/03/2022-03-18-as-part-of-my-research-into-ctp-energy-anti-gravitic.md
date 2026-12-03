@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"As part of my research into CTP Energy anti-gravitic propulsion, a few months ago I had a rather curious discovery and novel idea. "
-""
-"Today my theories were confirmed. Eureka! Not only can we throw out the pistons, we can also throw out the entire engine as well." - Resofactor
+"As part of my research into CTP Energy anti-gravitic propulsion, a few months ago I had a rather curious discovery and novel idea.
+
+Today my theories were confirmed. Eureka! Not only can we throw out the pistons, we can also throw out the entire engine as well." - Resofactor

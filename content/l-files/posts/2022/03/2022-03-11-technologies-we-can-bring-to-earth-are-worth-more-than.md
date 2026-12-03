@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Technologies we can bring to Earth are worth more than the GDP of the planet."
-""
-"Ignore me as you wish. One person in the world can pick up a phone, call someone. Tie us in and get this going today. I doubt any of you will.
+Technologies we can bring to Earth are worth more than the GDP of the planet.
+
+Ignore me as you wish. One person in the world can pick up a phone, call someone. Tie us in and get this going today. I doubt any of you will.

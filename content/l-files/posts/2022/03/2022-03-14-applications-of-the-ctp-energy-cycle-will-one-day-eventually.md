@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Applications of the CTP Energy Cycle will one day eventually apply to waste disposal and landfill applications as well via accumulations of physical matter disposal through our proposals."
-""
-"Consider many proposals we have forwarded... "Reality-based applications via C-domain" as part of new CTP Energy Sciences."
-""
-"We are unlike any known science or vision on our planet today.
+Applications of the CTP Energy Cycle will one day eventually apply to waste disposal and landfill applications as well via accumulations of physical matter disposal through our proposals.
+
+Consider many proposals we have forwarded... "Reality-based applications via C-domain" as part of new CTP Energy Sciences.
+
+We are unlike any known science or vision on our planet today.

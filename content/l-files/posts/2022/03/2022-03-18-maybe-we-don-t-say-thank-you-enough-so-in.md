@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Maybe we don't say "Thank you" enough. So in typical Resofashion..."
-"(Thank you)nth
+Maybe we don't say "Thank you" enough. So in typical Resofashion...
+
+(Thank you)nth

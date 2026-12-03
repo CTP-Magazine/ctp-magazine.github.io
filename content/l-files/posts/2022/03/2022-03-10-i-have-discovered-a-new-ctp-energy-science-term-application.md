@@ -7,10 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"I have discovered a new CTP Energy Science term, application, and process today. Currently, not a penny funds or backs my endeavors. "
-""
-"What have my critics and naysayers discovered today? Nothing. Spare the ineptness that fuels their doubts."
-""
-"I make progress with little to no support! Three wins for new science today! Ha! Eureka, indeed!" - Resofactor"
-""
-"*Placeholder: CTP Energy Science terms, codename: beacon
+"I have discovered a new CTP Energy Science term, application, and process today. Currently, not a penny funds or backs my endeavors.
+
+What have my critics and naysayers discovered today? Nothing. Spare the ineptness that fuels their doubts.
+
+I make progress with little to no support! Three wins for new science today! Ha! Eureka, indeed!" - Resofactor
+
+*Placeholder: CTP Energy Science terms, codename: beacon

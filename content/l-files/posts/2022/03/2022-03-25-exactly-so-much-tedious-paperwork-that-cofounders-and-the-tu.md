@@ -7,8 +7,8 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-Exactly! So much tedious paperwork that cofounders (and the turtles) can provide for us later! Better to just GTF going! "
-""
-""
-""Research from INSEAD reminds us, however, that simply having a good business plan is not sufficient to make a startup a success."
-"The business model canvas is a central part of the entrepreneurship process, with advocates arguing that it's a key visual guide to help you communicate your idea and flesh out your thoughts. Of course, critics, such as Steve Blank himself, argue that business plans are often a waste of time and largely demanded by investors, who in turn will largely ignore what you produce."
+Exactly! So much tedious paperwork that cofounders (and the turtles) can provide for us later! Better to just GTF going!
+
+"Research from INSEAD reminds us, however, that simply having a good business plan is not sufficient to make a startup a success.
+
+The business model canvas is a central part of the entrepreneurship process, with advocates arguing that it's a key visual guide to help you communicate your idea and flesh out your thoughts. Of course, critics, such as Steve Blank himself, argue that business plans are often a waste of time and largely demanded by investors, who in turn will largely ignore what you produce."

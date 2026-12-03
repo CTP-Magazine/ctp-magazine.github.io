@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-This is called the "Reso's Reality Theorum Model", in which we deduce that most corporate central planning in our world today and key decisions that decision-makers that hold influence over all of our lives from the macrolevel evaluate and guide human futures and human destiny from Microsoft Excel data tables."
-""
-"Closing out 1-3/2022: see you all next quarter.
+This is called the "Reso's Reality Theorum Model", in which we deduce that most corporate central planning in our world today and key decisions that decision-makers that hold influence over all of our lives from the macrolevel evaluate and guide human futures and human destiny from Microsoft Excel data tables.
+
+Closing out 1-3/2022: see you all next quarter.

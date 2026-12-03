@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Gravity cannot be quantified. "
-"Physics cannot resolve the unknown of physics." - Resofactor
+"Gravity cannot be quantified.
+
+Physics cannot resolve the unknown of physics." - Resofactor

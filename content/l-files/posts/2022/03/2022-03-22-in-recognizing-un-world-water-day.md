@@ -7,10 +7,12 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-In recognizing UN World Water Day, "
-"please Google and research"
-""atmospheric water generators". "
-""
-"Here are one company's examples of products. "
-""
-"https://lnkd.in/ezNSSgZD
+In recognizing UN World Water Day,
+
+please Google and research
+
+"atmospheric water generators".
+
+Here are one company's examples of products.
+
+https://lnkd.in/ezNSSgZD

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Ken's post here recently helped us progress towards more refinement and revisions per CTP Energy Science and has given us new inspiration towards other materials in the near future."
-""
-"Please do follow Ken as perhaps he may inspire your own works and ideas.
+Ken's post here recently helped us progress towards more refinement and revisions per CTP Energy Science and has given us new inspiration towards other materials in the near future.
+
+Please do follow Ken as perhaps he may inspire your own works and ideas.

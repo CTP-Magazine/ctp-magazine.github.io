@@ -7,6 +7,6 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-Up late doing some comparative market research. "
-""
-"A Bell 429 costs 4.9 million to $ 7.4 million for sale in the USA
+Up late doing some comparative market research.
+
+A Bell 429 costs 4.9 million to $ 7.4 million for sale in the USA

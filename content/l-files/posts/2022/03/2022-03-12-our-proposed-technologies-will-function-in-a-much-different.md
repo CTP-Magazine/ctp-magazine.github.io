@@ -7,9 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Our proposed technologies will function in a much different capacity."
-""
-""
-"Thanks to Franciscus van Bokhorst for the original share. "
-""
-"https://lnkd.in/eyXk9axQ
+Our proposed technologies will function in a much different capacity.
+
+Thanks to Franciscus van Bokhorst for the original share.
+
+https://lnkd.in/eyXk9axQ

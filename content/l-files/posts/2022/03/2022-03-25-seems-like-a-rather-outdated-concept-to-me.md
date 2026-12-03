@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Seems like a rather outdated concept to me."
-""
-"No alternatives?
+Seems like a rather outdated concept to me.
+
+No alternatives?

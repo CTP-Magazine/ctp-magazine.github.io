@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Last night I screwed up on one of my posts one of my quotes. I had to fix it, though I doubt anyone noticed. Bad Reso! Bad! "
-""
-"Personally, I blame the piñata. It's that kind of morning.
+Last night I screwed up on one of my posts one of my quotes. I had to fix it, though I doubt anyone noticed. Bad Reso! Bad!
+
+Personally, I blame the piñata. It's that kind of morning.

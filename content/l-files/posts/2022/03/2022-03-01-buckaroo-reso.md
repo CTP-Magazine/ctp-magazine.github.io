@@ -9,8 +9,10 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Buckaroo Reso! "
-"Now, this was crew! "
-"United in vision and purpose."
-""
-"Love the PPG Wave 2.3 on this one.
+Buckaroo Reso!
+
+Now, this was crew!
+
+United in vision and purpose.
+
+Love the PPG Wave 2.3 on this one.

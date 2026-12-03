@@ -9,22 +9,32 @@ lane: "space"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-I trust most of us are familiar with the 1st of the Matrix trilogy, and this scene..."
-""
-"Spoon boy:"
-""Do not try and bend the spoon. That's impossible. Instead... only try to realize the truth.""
-"Neo:"
-""What truth?""
-"Spoon boy:"
-""There is no spoon.""
-"Neo:"
-""There is no spoon?""
-"Spoon boy:"
-""Then you'll see, that it is not the spoon that bends, it is only yourself.""
-""
-""
-"Taken to the next level and a new level entirely, "
-"per space propulsion concepts and understandings:"
-""
-"The glorious genius of Drazen's CTP Energy Science..."
-""There is no thrust."
+I trust most of us are familiar with the 1st of the Matrix trilogy, and this scene...
+
+Spoon boy:
+
+"Do not try and bend the spoon. That's impossible. Instead... only try to realize the truth."
+
+Neo:
+
+"What truth?"
+
+Spoon boy:
+
+"There is no spoon."
+
+Neo:
+
+"There is no spoon?"
+
+Spoon boy:
+
+"Then you'll see, that it is not the spoon that bends, it is only yourself."
+
+Taken to the next level and a new level entirely,
+
+per space propulsion concepts and understandings:
+
+The glorious genius of Drazen's CTP Energy Science...
+
+"There is no thrust."

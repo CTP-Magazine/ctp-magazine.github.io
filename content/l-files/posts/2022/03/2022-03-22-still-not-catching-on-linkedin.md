@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Still not catching on LinkedIn..."
-""
-"I am 10 times the visionary beyond that of Elon Musk.
+Still not catching on LinkedIn...
+
+I am 10 times the visionary beyond that of Elon Musk.

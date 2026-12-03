@@ -9,6 +9,6 @@ lane: "music"
 placeholder: "SoundCloud track artwork: Pixie Xele"
 ---
 
-Wife's original music project"
-""
-"https://lnkd.in/emBbEjvK
+Wife's original music project
+
+https://lnkd.in/emBbEjvK

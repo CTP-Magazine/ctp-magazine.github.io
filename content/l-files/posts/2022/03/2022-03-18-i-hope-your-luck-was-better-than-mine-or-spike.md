@@ -7,10 +7,12 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I hope your luck was better than mine or Spike's! lol"
-""
-"Happy St Patricks Day."
-""
-"Droopy Leprechaun (1958) "
-"(https://lnkd.in/eMprcW3S)"
-"MGM
+I hope your luck was better than mine or Spike's! lol
+
+Happy St Patricks Day.
+
+Droopy Leprechaun (1958)
+
+[link](https://lnkd.in/eMprcW3S)
+
+MGM

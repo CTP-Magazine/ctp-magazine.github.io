@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-More physics speculations. "
-""
-"One of the main reasons no contacts are being made, if not the main reason, is that one needs the GCF of the contact one is attempting to reach via the C-energy Frequencies of C-domain. "
-""
-"No GCF? No point of contact. Basic rules of CTP Energy Science.
+More physics speculations.
+
+One of the main reasons no contacts are being made, if not the main reason, is that one needs the GCF of the contact one is attempting to reach via the C-energy Frequencies of C-domain.
+
+No GCF? No point of contact. Basic rules of CTP Energy Science.

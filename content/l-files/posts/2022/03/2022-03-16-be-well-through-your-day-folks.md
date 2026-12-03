@@ -7,6 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Be well through your day folks."
-"It's a real "b" out there sometimes."
-"Hugs.
+Be well through your day folks.
+
+It's a real "b" out there sometimes.
+
+Hugs.

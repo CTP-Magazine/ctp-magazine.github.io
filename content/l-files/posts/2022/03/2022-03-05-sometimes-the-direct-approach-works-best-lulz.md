@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Sometimes the direct approach works best" lulz"
-""
-"Cup o'tea and a 4 o'clock biscuit. Tah tah.
+"Sometimes the direct approach works best" lulz
+
+Cup o'tea and a 4 o'clock biscuit. Tah tah.

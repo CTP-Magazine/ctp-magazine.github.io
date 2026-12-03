@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"This war is about energy." Great sentiment and observations were expressed by Ryan. "
-""
-"I shared a similar post addressing this angle via my profile earlier yesterday.
+"This war is about energy." Great sentiment and observations were expressed by Ryan.
+
+I shared a similar post addressing this angle via my profile earlier yesterday.

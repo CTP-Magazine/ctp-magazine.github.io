@@ -7,18 +7,30 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-New CTP Energy Science applications we have started researching today in:"
-""
-"Architecture"
-"Architectural engineering"
-"Artificial gravity"
-"Asteroid belt mining"
-"Civil engineering"
-"Domestic engineering"
-"High-rise construction"
-"Materials sciences"
-"Metallurgy"
-"Residential design"
-"Urban planning"
-"Waste disposal"
-"Water reclamation
+New CTP Energy Science applications we have started researching today in:
+
+Architecture
+
+Architectural engineering
+
+Artificial gravity
+
+Asteroid belt mining
+
+Civil engineering
+
+Domestic engineering
+
+High-rise construction
+
+Materials sciences
+
+Metallurgy
+
+Residential design
+
+Urban planning
+
+Waste disposal
+
+Water reclamation

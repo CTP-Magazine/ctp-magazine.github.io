@@ -9,7 +9,8 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-What's really amazing is that damn near all of these production techniques can be done now via audio recording software and plug-ins. "
-""
-"That's another thing I'm really into other than CTP Energy Science:"
-"Synthesizers, recording, modular, plug-ins; you name it.
+What's really amazing is that damn near all of these production techniques can be done now via audio recording software and plug-ins.
+
+That's another thing I'm really into other than CTP Energy Science:
+
+Synthesizers, recording, modular, plug-ins; you name it.

@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-It's certainly a ride somedays, isn't it, my friends?"
-"Hope you are enjoying yours!
+It's certainly a ride somedays, isn't it, my friends?
+
+Hope you are enjoying yours!

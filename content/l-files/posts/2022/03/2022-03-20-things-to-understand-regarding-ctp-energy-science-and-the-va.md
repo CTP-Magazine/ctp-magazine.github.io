@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-"Things to understand regarding CTP Energy Science and the various proposed CTP Energy Systems are that we represent the views of entire CTP Energy Science related ecosystems, thus holistic view. "
-""
-"Various CTP Energy Systems will be able to be used "modularly" in a sense, with each other. Truly spiritual technologies powered in part by the human mind." - Resofactor
+"Things to understand regarding CTP Energy Science and the various proposed CTP Energy Systems are that we represent the views of entire CTP Energy Science related ecosystems, thus holistic view.
+
+Various CTP Energy Systems will be able to be used "modularly" in a sense, with each other. Truly spiritual technologies powered in part by the human mind." - Resofactor

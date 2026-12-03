@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Essentially looks like a hardware version of Ableton Live that connects to outboard gear. Nice. "
-""
-"https://lnkd.in/evHF465D
+Essentially looks like a hardware version of Ableton Live that connects to outboard gear. Nice.
+
+https://lnkd.in/evHF465D

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Anyone on list familiar with Old Japan?"
-""
-"It's really quite amazing how the feudal era Japanese built their structures. They mostly used a process called "joinery" without using nails or glue. Most fascinating. (https://lnkd.in/gkzvrcvc)
+Anyone on list familiar with Old Japan?
+
+It's really quite amazing how the feudal era Japanese built their structures. They mostly used a process called "joinery" without using nails or glue. Most fascinating. [link](https://lnkd.in/gkzvrcvc)

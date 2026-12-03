@@ -7,9 +7,10 @@ c-domain-topics: ["CTP", "UFOs"]
 lane: "disclosure"
 ---
 
-Check this out... duckduckgo Xiaoshan Airport (2010) UFO"
-""
-"YouTube footage (https://lnkd.in/eGD6K-8Q)"
-"Duckduckgo returns (https://lnkd.in/es78kC_9)"
-""
-"It is really NOT that big of a deal. It's a CTP Energy-powered spaceliner. It's a freaking intergalactic "Carnival Cruise" liner, however, note that the natives are primitive and restless (us here on Earth) and the cruise ship isn't interested in docking into port because the locals are rather savage and violent. Not welcome.
+Check this out... duckduckgo Xiaoshan Airport (2010) UFO
+
+YouTube footage [link](https://lnkd.in/eGD6K-8Q)
+
+Duckduckgo returns [link](https://lnkd.in/es78kC_9)
+
+It is really NOT that big of a deal. It's a CTP Energy-powered spaceliner. It's a freaking intergalactic "Carnival Cruise" liner, however, note that the natives are primitive and restless (us here on Earth) and the cruise ship isn't interested in docking into port because the locals are rather savage and violent. Not welcome.

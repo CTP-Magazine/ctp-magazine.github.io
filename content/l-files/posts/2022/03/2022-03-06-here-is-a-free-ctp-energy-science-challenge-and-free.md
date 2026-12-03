@@ -7,16 +7,20 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Here is a free CTP Energy Science challenge (and Free - CTP Energy Science Exercise) invited to those that would choose to elect or to participate... "
-""
-"Say you are into meditation, prayer, solace, or whatever before you go in; to bring these thoughts into your session, and think these thoughts into your session..."
-""
-""What do(es) reality-based applications via C-domain, mean?""
-""
-"Think these words to yourself as often as needed or required."
-"And then attenuate and listen for any possible answers..."
-""
-"You may get back more answers."
-"You may get back more insight."
-"The answers may indeed astound you. "
-"Good luck!
+Here is a free CTP Energy Science challenge (and Free - CTP Energy Science Exercise) invited to those that would choose to elect or to participate...
+
+Say you are into meditation, prayer, solace, or whatever before you go in; to bring these thoughts into your session, and think these thoughts into your session...
+
+"What do(es) reality-based applications via C-domain, mean?"
+
+Think these words to yourself as often as needed or required.
+
+And then attenuate and listen for any possible answers...
+
+You may get back more answers.
+
+You may get back more insight.
+
+The answers may indeed astound you.
+
+Good luck!

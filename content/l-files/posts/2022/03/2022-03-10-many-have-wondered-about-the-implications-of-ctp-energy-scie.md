@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Many have wondered about the implications of CTP Energy Science."
-""
-"CTP Energy Science is the vanguard and herald of the Nth Industrial Revolution: intergalactic space travel being one of the leaps forward.
+Many have wondered about the implications of CTP Energy Science.
+
+CTP Energy Science is the vanguard and herald of the Nth Industrial Revolution: intergalactic space travel being one of the leaps forward.

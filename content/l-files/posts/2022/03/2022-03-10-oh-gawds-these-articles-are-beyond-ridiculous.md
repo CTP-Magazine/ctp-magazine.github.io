@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Oh gawds, these articles are beyond ridiculous."
-"These proposals and their positions are laughable."
-""
-"https://lnkd.in/eGVQntQz
+Oh gawds, these articles are beyond ridiculous.
+
+These proposals and their positions are laughable.
+
+https://lnkd.in/eGVQntQz

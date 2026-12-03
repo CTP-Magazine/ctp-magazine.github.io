@@ -7,10 +7,10 @@ c-domain-topics: ["Society"]
 lane: "general"
 ---
 
-I get it. Many can say, "Reso you're just full of talk!""
-""
-"Do you know what's really full of talk? "
-""
-"About 90% or more of all of these same proposed climate solutions which dominate the social narratives around them. "
-""
-"All coming from the same human way of looking at things.
+I get it. Many can say, "Reso you're just full of talk!"
+
+Do you know what's really full of talk?
+
+About 90% or more of all of these same proposed climate solutions which dominate the social narratives around them.
+
+All coming from the same human way of looking at things.

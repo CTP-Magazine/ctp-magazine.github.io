@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-Rule 10 of CTP Energy Science is not only frustrating, limiting, and problematic at times..."
-""
-"Rule 10 is also wonderous, poetic, romantic, and expansive in ways other rules of other sciences are not. Ponder it. Let it envelop your mind. "
-""
-"There is a new way to consider possible in order to generate energy via C-domain.
+Rule 10 of CTP Energy Science is not only frustrating, limiting, and problematic at times...
+
+Rule 10 is also wonderous, poetic, romantic, and expansive in ways other rules of other sciences are not. Ponder it. Let it envelop your mind.
+
+There is a new way to consider possible in order to generate energy via C-domain.

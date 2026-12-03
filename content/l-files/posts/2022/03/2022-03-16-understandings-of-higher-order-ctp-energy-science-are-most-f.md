@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Understandings of higher-order CTP Energy Science are most fascinating. Through amplification of C-energy via CEMAS, one may begin to understand many additional considerations and the application of functional temporal mechanics, directly. "
-""
-"Applications of the CTP Energy Cycle™ can be used to accelerate processes of either positive or negative entropy on a given host or system one is interfacing and interacting with, from bio-organic to non-organic matter. For many industries." - Resofactor
+"Understandings of higher-order CTP Energy Science are most fascinating. Through amplification of C-energy via CEMAS, one may begin to understand many additional considerations and the application of functional temporal mechanics, directly.
+
+Applications of the CTP Energy Cycle™ can be used to accelerate processes of either positive or negative entropy on a given host or system one is interfacing and interacting with, from bio-organic to non-organic matter. For many industries." - Resofactor

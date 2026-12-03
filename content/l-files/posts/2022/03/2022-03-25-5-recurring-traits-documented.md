@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-5 recurring traits documented"
-""
-"https://lnkd.in/evy7sQa7
+5 recurring traits documented
+
+https://lnkd.in/evy7sQa7

@@ -7,11 +7,14 @@ c-domain-topics: ["Space", "Film"]
 lane: "space"
 ---
 
-"Why should I care?" "
-""
-"Do you want new advances in science?"
-"Do you want new forms of space travel?"
-"Do you want a Star Trek-like civilization?"
-""
-"I-we can pioneer it."
-"I-we can build it.
+"Why should I care?"
+
+Do you want new advances in science?
+
+Do you want new forms of space travel?
+
+Do you want a Star Trek-like civilization?
+
+I-we can pioneer it.
+
+I-we can build it.

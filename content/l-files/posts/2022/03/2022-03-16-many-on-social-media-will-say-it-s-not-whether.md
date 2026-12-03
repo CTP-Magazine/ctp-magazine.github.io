@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Many on social media will say, "It's not whether you're rich, or powerful, or famous, or successful... it's how you treat others." "
-""
-"The inverse is also true. If one is not rich, or powerful, or famous, or already successful in a worldly sense, it can definitely and often reflect on how others treat and regard you. As no one." - Resofactor
+"Many on social media will say, "It's not whether you're rich, or powerful, or famous, or successful... it's how you treat others."
+
+The inverse is also true. If one is not rich, or powerful, or famous, or already successful in a worldly sense, it can definitely and often reflect on how others treat and regard you. As no one." - Resofactor

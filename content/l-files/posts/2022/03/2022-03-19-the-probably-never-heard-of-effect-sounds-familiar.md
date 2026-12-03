@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"The probably never heard of effect" sounds familiar. "
-""
-"Great share Abdalla. "
-"Reminds me that it's almost dinner time here.
+"The probably never heard of effect" sounds familiar.
+
+Great share Abdalla.
+
+Reminds me that it's almost dinner time here.

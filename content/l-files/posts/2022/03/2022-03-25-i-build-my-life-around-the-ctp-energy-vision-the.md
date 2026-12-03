@@ -1,5 +1,5 @@
 ---
-title: "I Build My Life Around the CTP Energy Vision. the Business Comes After As a Means to Execute and Rea"
+title: "I Build My Life Around the CTP Energy Vision. The Business Comes After As a Means to Execute and Rea"
 date: 2022-03-25T09:47:45-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6913058839827247105"
 hashtags: []

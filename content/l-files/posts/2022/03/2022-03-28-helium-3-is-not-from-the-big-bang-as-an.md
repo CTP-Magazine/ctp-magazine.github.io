@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Helium 3 is not from the Big Bang. As an event, it never happened. "
-""
-"All energies and matter from elements to isotopes we see in our physical universe are individually "coded" into physical reality via the governing interactions, forces, and processes of the CTP Energy Cycle™.
+Helium 3 is not from the Big Bang. As an event, it never happened.
+
+All energies and matter from elements to isotopes we see in our physical universe are individually "coded" into physical reality via the governing interactions, forces, and processes of the CTP Energy Cycle™.

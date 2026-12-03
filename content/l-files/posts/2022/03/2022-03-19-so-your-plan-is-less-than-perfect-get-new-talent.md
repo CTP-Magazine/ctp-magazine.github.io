@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-So your plan is less than perfect? Get new talent in to augment and see the plan from a different angle. "
-""
-"Eureka! Your plan(s) become more refined.
+So your plan is less than perfect? Get new talent in to augment and see the plan from a different angle.
+
+Eureka! Your plan(s) become more refined.

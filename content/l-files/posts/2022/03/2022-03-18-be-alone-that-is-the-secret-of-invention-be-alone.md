@@ -7,4 +7,4 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-“Be alone, that is the secret of invention; be alone, that is when ideas are born.” - Nikola Tesla
+“Be alone, that is the secret of invention; be alone, that is when ideas are born.” - Nikola Tesla

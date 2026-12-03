@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"One can surround themselves by the worldly "successful" of today all one wishes to. There are many others in that circle. "
-""
-"However, to surround oneself with the truly innovative, one will find few others, if anyone else in that circle at all." - Resofactor
+"One can surround themselves by the worldly "successful" of today all one wishes to. There are many others in that circle.
+
+However, to surround oneself with the truly innovative, one will find few others, if anyone else in that circle at all." - Resofactor

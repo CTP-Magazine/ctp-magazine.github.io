@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-If one time doesn't carry it forward enough, daily reminder..."
-""
-"I am 10 times the visionary beyond that of Elon Musk.
+If one time doesn't carry it forward enough, daily reminder...
+
+I am 10 times the visionary beyond that of Elon Musk.

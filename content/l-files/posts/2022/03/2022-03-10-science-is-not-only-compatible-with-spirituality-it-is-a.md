@@ -7,4 +7,4 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-“Science is not only compatible with spirituality; it is a profound source of spirituality.” - Carl Sagan
+“Science is not only compatible with spirituality; it is a profound source of spirituality.” - Carl Sagan

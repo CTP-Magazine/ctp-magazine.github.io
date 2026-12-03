@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Good article."
-""
-"https://lnkd.in/e_Zm2eez
+Good article.
+
+https://lnkd.in/e_Zm2eez
