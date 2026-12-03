@@ -1,8 +1,10 @@
 
       /* Latest Articles — reads articles.json at runtime, renders cards newest
-         first, 40 at a time, with a title search over the loaded cards. */
+         first, 10 per page, with pagination and a title search over the
+         loaded cards. One page stops at the bottom of the right column
+         instead of running long. */
       (function () {
-        var PAGE = 40;
+        var PAGE = 10;
         var listEl = document.getElementById('articleList');
         var countEl = document.getElementById('statusArticleCount');
         /* Pages without the Latest Articles section (e.g. /legal.html) have
@@ -17,13 +19,15 @@
           }
           return;
         }
-        var moreBtn = document.getElementById('artMore');
+        var prevBtn = document.getElementById('artPrev');
+        var nextBtn = document.getElementById('artNext');
+        var pageEl = document.getElementById('artPage');
         var searchEl = document.getElementById('artSearch');
         var topicMenu = document.getElementById('topicMenu');
         var tagCloud = document.getElementById('tagCloud');
         var topicLine = document.getElementById('artTopicLine');
         var all = [];
-        var shown = 0;
+        var page = 1;
         /* Active topic filter ('' = all topics). Each article carries a
            `topic` from aggregate.py, so a topic returns exactly the
            stories from its own feeds — like MSN, each topic shows
@@ -70,7 +74,11 @@
         }
         function render() {
           var items = filtered();
-          var slice = items.slice(0, shown);
+          var pages = Math.max(1, Math.ceil(items.length / PAGE));
+          if (page > pages) page = pages;
+          if (page < 1) page = 1;
+          var start = (page - 1) * PAGE;
+          var slice = items.slice(start, start + PAGE);
           listEl.innerHTML = '';
           if (topicLine) {
             topicLine.textContent = activeTopic
@@ -150,10 +158,25 @@
             }
             listEl.appendChild(card);
           });
-          moreBtn.style.display = items.length > shown ? '' : 'none';
+          if (prevBtn && nextBtn && pageEl) {
+            var showPager = items.length > PAGE;
+            prevBtn.style.display = showPager ? '' : 'none';
+            nextBtn.style.display = showPager ? '' : 'none';
+            pageEl.style.display = showPager ? '' : 'none';
+            prevBtn.disabled = page <= 1;
+            nextBtn.disabled = page >= pages;
+            pageEl.textContent = 'Page ' + page + ' of ' + pages;
+          }
         }
-        moreBtn.addEventListener('click', function () { shown += PAGE; render(); });
-        searchEl.addEventListener('input', function () { clearSearchTagHighlight(); shown = PAGE; render(); });
+        function goToPage(n) {
+          page = n;
+          render();
+          var mod = document.getElementById('latest');
+          if (mod && mod.scrollIntoView) mod.scrollIntoView({ block: 'start' });
+        }
+        if (prevBtn) prevBtn.addEventListener('click', function () { if (page > 1) goToPage(page - 1); });
+        if (nextBtn) nextBtn.addEventListener('click', function () { goToPage(page + 1); });
+        searchEl.addEventListener('input', function () { clearSearchTagHighlight(); page = 1; render(); });
         /* Topic filter — clicking a topic shows only that topic's stories
            (from the already-loaded articles.json; no new fetch). The
            link's href="#latest" still scrolls to the list; the handler
@@ -184,7 +207,7 @@
             activeTopic = a.getAttribute('data-topic') || '';
             syncTopicHighlight();
             clearSearchTagHighlight();
-            shown = PAGE;
+            page = 1;
             render();
           });
         }
@@ -208,7 +231,7 @@
             } else {
               return;
             }
-            shown = PAGE;
+            page = 1;
             render();
           });
         }
@@ -222,7 +245,7 @@
               var db = new Date(field(b, ['date', 'published', 'pubDate', 'updated']) || 0).getTime() || 0;
               return db - da;
             });
-            shown = PAGE;
+            page = 1;
             if (countEl) countEl.textContent = all.length + ' articles in the current edition';
             render();
           })
