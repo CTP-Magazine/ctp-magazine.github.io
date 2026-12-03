@@ -1,10 +1,17 @@
-# CTP Magazine
+# ctp-magazine.github.io
+CTP Magazine site
 
 **Your Gateway into the C-domain.**
 
-CTP Magazine is a daily-updating magazine portal that curates articles from around the internet — space, astronomy, consciousness, near-death experiences, UFOs and UAPs, spirituality, and physics — in the format of a classic science magazine. Think OMNI: hard science and the speculative side by side, big visuals, features and short items, and a sense of wonder about the future. An MSN-style portal, but CTP's own.
+The public website of CTP Magazine, a daily-updating magazine portal that curates articles from around the internet in the format of a classic science magazine.
 
-Live at **https://ctp-magazine.github.io/**
+Live site: https://ctp-magazine.github.io/
+
+CTP Magazine is part of the CTPVerse, a network of sites built around Conscious Translational Physics (CTP). The site presents curated articles on space, astronomy, consciousness, near-death experiences, UFOs and UAPs, spirituality, and physics.
+
+Part of the CTPVerse: https://ctpverse.github.io/
+
+CTP Magazine is a daily-updating magazine portal that curates articles from around the internet — space, astronomy, consciousness, near-death experiences, UFOs and UAPs, spirituality, and physics — in the format of a classic science magazine. Think OMNI: hard science and the speculative side by side, big visuals, features and short items, and a sense of wonder about the future. An MSN-style portal, but CTP's own.
 
 ## What it covers
 
