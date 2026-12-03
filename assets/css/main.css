@@ -1192,7 +1192,7 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
     --mark-bg:#ffffff; --mark-text:#1e3a8a; --hover-border:#2563eb;
   }
 /* ---------- CTP L-Files themes (Magazine only) ---------- */
-/* CTP L-Files Black — black background, white text, white borders. */
+/* CTP L-Files News Dark — black background, white text, white borders. */
 [data-theme="l-files-dark"]{
     color-scheme:dark;
     --navy:#FFFFFF; --navy-dark:#FFFFFF; --blue:#FFFFFF; --blue-mid:#CCCCCC;
@@ -1204,7 +1204,7 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
     --title-grad:linear-gradient(to bottom,#222222,#000000); --nav-bg:#000000; --strip-bg:#000000;
     --mark-bg:#000000; --mark-text:#FFFFFF; --hover-border:#FFFFFF;
   }
-/* CTP L-Files White — black-and-white newspaper: white backgrounds, softer white panels, black borders. */
+/* CTP L-Files News Light — black-and-white newspaper: white backgrounds, softer white panels, black borders. */
 [data-theme="l-files-white"]{
     color-scheme:light;
     --navy:#000000; --navy-dark:#000000; --blue:#000000; --blue-mid:#333333;
