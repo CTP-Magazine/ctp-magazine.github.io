@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"How is matter generated and distributed across the universe?""
-""
-"Via GGA, first, on the non-physical side of the CTP Energy Cycle processes. Tah dah. "
-""
-"Now where's Drazen's Nobel Prize in Non-physics?
+"How is matter generated and distributed across the universe?"
+
+Via GGA, first, on the non-physical side of the CTP Energy Cycle processes. Tah dah.
+
+Now where's Drazen's Nobel Prize in Non-physics?

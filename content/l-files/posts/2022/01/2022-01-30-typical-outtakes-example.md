@@ -7,9 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Typical outtakes example..."
-""
-"The CTP Energy Cycle is essentially how physical reality and the universe are "rendered" as they were. Basically "God's engine" if it were."
-""
-"Or as Nikola Tesla would refer to the CTP Energy Cycle if alive today, "
-""the wheelwork of nature"
+Typical outtakes example...
+
+The CTP Energy Cycle is essentially how physical reality and the universe are "rendered" as they were. Basically "God's engine" if it were.
+
+Or as Nikola Tesla would refer to the CTP Energy Cycle if alive today,
+
+"the wheelwork of nature"

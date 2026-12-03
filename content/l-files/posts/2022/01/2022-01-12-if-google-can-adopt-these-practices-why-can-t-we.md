@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-If Google can adopt these practices, why can't we?"
-""
-"Future planned CTP Energy Systems, however, are a bit different in scope than your average typical sleeping pod.
+If Google can adopt these practices, why can't we?
+
+Future planned CTP Energy Systems, however, are a bit different in scope than your average typical sleeping pod.

@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-"Is it possible that space is not what we have been told? - Michael Tellinger, Researcher - Scientist - Author - Activist - Humanitarian"
-""
-"Yes, sir. That is indeed the case.
+"Is it possible that space is not what we have been told? - Michael Tellinger, Researcher - Scientist - Author - Activist - Humanitarian
+
+Yes, sir. That is indeed the case.

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"scientists still don't fully understand how they form""
-""
-"Emergent properties of the CTP Energy Cycle and GCA on the non-physical C-side.
+"scientists still don't fully understand how they form"
+
+Emergent properties of the CTP Energy Cycle and GCA on the non-physical C-side.

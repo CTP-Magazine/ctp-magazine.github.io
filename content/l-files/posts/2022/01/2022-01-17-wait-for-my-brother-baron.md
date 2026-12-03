@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Wait for my brother, Baron!""
-""He's coming, with many Fremen warriors" lol
+"Wait for my brother, Baron!"
+
+"He's coming, with many Fremen warriors" lol

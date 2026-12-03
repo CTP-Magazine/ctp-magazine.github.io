@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Amazing! Stupendous!"
-""
-"Won't connect P&C-domain, however.
+Amazing! Stupendous!
+
+Won't connect P&C-domain, however.

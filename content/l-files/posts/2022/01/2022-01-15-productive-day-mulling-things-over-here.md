@@ -7,6 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Productive day mulling things over here. "
-"Off to dinner, folks. "
-"Enjoy your evening! <3
+Productive day mulling things over here.
+
+Off to dinner, folks.
+
+Enjoy your evening! <3

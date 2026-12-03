@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Where is an equal vision or level of vision or innovation out there to meet our proposed CTP Energy Science applications?"
-""
-"In the West? I wonder."
-""
-"Really need to hand it to the UAE and for their transformation of Dubai these past 20 years.
+Where is an equal vision or level of vision or innovation out there to meet our proposed CTP Energy Science applications?
+
+In the West? I wonder.
+
+Really need to hand it to the UAE and for their transformation of Dubai these past 20 years.

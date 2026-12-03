@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-The Iced-T energy ;)"
-""
-"https://lnkd.in/e-ZdqKSz
+The Iced-T energy ;)
+
+https://lnkd.in/e-ZdqKSz

@@ -9,7 +9,8 @@ lane: "general"
 placeholder: "Article image: USS Omaha Swarmed By UFOs, According To Newly Leaked Radar Footage From Investigative Filmmaker, Jeremy Corbell (Daily Wire)"
 ---
 
-“138 knots. Holy s*** they’re going fast""
-""
-"158.8076l MPH, nautical"
-"That's nothing.
+“138 knots. Holy s*** they’re going fast"
+
+158.8076l MPH, nautical
+
+That's nothing.

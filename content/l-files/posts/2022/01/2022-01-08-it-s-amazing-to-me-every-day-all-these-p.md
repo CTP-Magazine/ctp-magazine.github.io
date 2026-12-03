@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-It's amazing to me every day. All these P-sciences research projects acquire all this funding and they're really no closer in some areas than they were 20 years ago or longer or any closer to explaining any of it. "
-""
-"https://lnkd.in/eawX3Reh
+It's amazing to me every day. All these P-sciences research projects acquire all this funding and they're really no closer in some areas than they were 20 years ago or longer or any closer to explaining any of it.
+
+https://lnkd.in/eawX3Reh

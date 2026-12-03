@@ -7,6 +7,6 @@ c-domain-topics: ["Film"]
 lane: "general"
 ---
 
-Really interesting movie."
-""
-"https://lnkd.in/eZDj9_we
+Really interesting movie.
+
+https://lnkd.in/eZDj9_we

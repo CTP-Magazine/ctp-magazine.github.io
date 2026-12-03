@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-The formation of galaxies is due to the processes involving the CTP Energy Cycle and higher-order non-physical properties."
-""
-"https://lnkd.in/efrsxW4H
+The formation of galaxies is due to the processes involving the CTP Energy Cycle and higher-order non-physical properties.
+
+https://lnkd.in/efrsxW4H

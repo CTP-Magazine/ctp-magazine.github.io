@@ -7,12 +7,14 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Some of the various topics in these fields are rather annoying at times."
-""
-"It's almost like a religion for some people. Every strange event = aleeunz. Every megalithic ancient site from antiquity = aliunz."
-""
-"Stonge Henmdge = alineuz. "
-"Machu Peechu wuz alinz."
-"Pomu Poonku waz aliebs."
-""
-"Yes, I'm making a point here.
+Some of the various topics in these fields are rather annoying at times.
+
+It's almost like a religion for some people. Every strange event = aleeunz. Every megalithic ancient site from antiquity = aliunz.
+
+Stonge Henmdge = alineuz.
+
+Machu Peechu wuz alinz.
+
+Pomu Poonku waz aliebs.
+
+Yes, I'm making a point here.

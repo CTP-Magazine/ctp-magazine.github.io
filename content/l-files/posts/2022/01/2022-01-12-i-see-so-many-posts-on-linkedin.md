@@ -7,14 +7,20 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I see so many posts on LinkedIn..."
-""
-"Be bold"
-"Be daring"
-"Be unique"
-"Be you"
-"Don't settle"
-"Lead"
-"Achieve"
-""
-"But oh no Reso, we didn't mean like that.
+I see so many posts on LinkedIn...
+
+Be bold
+
+Be daring
+
+Be unique
+
+Be you
+
+Don't settle
+
+Lead
+
+Achieve
+
+But oh no Reso, we didn't mean like that.

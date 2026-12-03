@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Mov'n n a shak'n from here to C-domain and back, baybeee! xD"
-""
-"Hope you are all having a productive or relaxing evening or with whatever it is you're up to.
+Mov'n n a shak'n from here to C-domain and back, baybeee! xD
+
+Hope you are all having a productive or relaxing evening or with whatever it is you're up to.

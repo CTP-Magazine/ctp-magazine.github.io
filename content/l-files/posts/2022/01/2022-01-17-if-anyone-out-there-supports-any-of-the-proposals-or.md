@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-If anyone out there supports any of the proposals or ideas I've put forward to date;"
-""
-"please message my Inbox with your email address, so I-we can start building an email list to put each of you in contact with one another to discuss with each other possible ways forward from here.
+If anyone out there supports any of the proposals or ideas I've put forward to date;
+
+please message my Inbox with your email address, so I-we can start building an email list to put each of you in contact with one another to discuss with each other possible ways forward from here.

@@ -7,6 +7,8 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-Job application? "
-"Job gauntlet is more like it."
-"Apply online today!
+Job application?
+
+Job gauntlet is more like it.
+
+Apply online today!

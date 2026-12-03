@@ -7,6 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Warning: (high flicker rate visuals)"
-""Melt in the axiom of life,"
-"this is technogeist"
+Warning: (high flicker rate visuals)
+
+"Melt in the axiom of life,
+
+this is technogeist"

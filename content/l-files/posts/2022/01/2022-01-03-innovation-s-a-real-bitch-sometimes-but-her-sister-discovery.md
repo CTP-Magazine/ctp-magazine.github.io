@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Innovation's a real bitch sometimes but her sister, Discovery, loves you!"
-""
-";D
+Innovation's a real bitch sometimes but her sister, Discovery, loves you!
+
+;D

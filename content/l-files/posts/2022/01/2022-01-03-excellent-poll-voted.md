@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Excellent poll, Voted"
-""
-"won't get us to colonize Mars or terraform it within the next 10 years, folks.
+Excellent poll, Voted
+
+won't get us to colonize Mars or terraform it within the next 10 years, folks.

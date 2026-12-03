@@ -7,5 +7,6 @@ c-domain-topics: ["Music"]
 lane: "music"
 ---
 
-"The beings explode! Supernovas ignite!" "
-"- "Mezmerized", by Torsion Effect
+"The beings explode! Supernovas ignite!"
+
+- "Mezmerized", by Torsion Effect

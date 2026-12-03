@@ -9,5 +9,6 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-2.5 Million Views: "
-"Likely placed in Tier 5 non-physical applications.
+2.5 Million Views:
+
+Likely placed in Tier 5 non-physical applications.

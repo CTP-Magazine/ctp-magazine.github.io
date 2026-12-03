@@ -7,9 +7,10 @@ c-domain-topics: ["CTP", "Technology"]
 lane: "general"
 ---
 
-"Hey Reso... have you seen this article!? "
-"Wow! Great! Amazing! Stupendous! What do you think?""
-""
-"Hey, this is really amazing. Quantum entanglement with atoms and outer electron shell properties and everything. Uh huh. "
-""
-"Doesn't apply to CTP Energy Sciences.
+"Hey Reso... have you seen this article!?
+
+Wow! Great! Amazing! Stupendous! What do you think?"
+
+Hey, this is really amazing. Quantum entanglement with atoms and outer electron shell properties and everything. Uh huh.
+
+Doesn't apply to CTP Energy Sciences.

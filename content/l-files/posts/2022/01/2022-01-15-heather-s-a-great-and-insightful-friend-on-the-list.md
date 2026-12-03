@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Heather's a great and insightful friend on the list. "
-""
-"I do recommend you each add her.
+Heather's a great and insightful friend on the list.
+
+I do recommend you each add her.

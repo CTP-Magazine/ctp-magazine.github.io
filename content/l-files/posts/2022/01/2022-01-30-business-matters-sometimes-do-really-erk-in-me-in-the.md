@@ -7,11 +7,12 @@ c-domain-topics: ["CTP", "Business"]
 lane: "general"
 ---
 
-Business matters sometimes do really erk in me in the physical world, I must admit."
-""
-"However, when I get a message or dialog in my Inbox, we get to the CTP Energy Science matter of things, and the dialog enters..."
-""
-"(In a European professor's voice")"
-" "Zeee non-physical C and T-energy" "
-""
-"feels like home and worth all the day-to-day maneuvers and filtering of Sequence of Events & Conditions via C-domain.
+Business matters sometimes do really erk in me in the physical world, I must admit.
+
+However, when I get a message or dialog in my Inbox, we get to the CTP Energy Science matter of things, and the dialog enters...
+
+(In a European professor's voice")
+
+ "Zeee non-physical C and T-energy"
+
+feels like home and worth all the day-to-day maneuvers and filtering of Sequence of Events & Conditions via C-domain.

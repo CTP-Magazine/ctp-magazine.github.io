@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Full understanding of the CTP Energy Cycle™ will one day lead to the development of various CTP Energy Systems."
-""
-"One CTP System will allow for control of the gravity field, thus revolutionizing space and other forms forms of travel.
+Full understanding of the CTP Energy Cycle™ will one day lead to the development of various CTP Energy Systems.
+
+One CTP System will allow for control of the gravity field, thus revolutionizing space and other forms forms of travel.

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I'm feeling golden this morning. "
-""
-"Hope you are as well.
+I'm feeling golden this morning.
+
+Hope you are as well.

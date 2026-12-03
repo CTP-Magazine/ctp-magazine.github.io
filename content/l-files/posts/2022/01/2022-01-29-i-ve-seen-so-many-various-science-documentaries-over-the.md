@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I've seen so many various science documentaries over the years effectively stating this conclusion; "
-""
-""They" must be using some type of science we don't understand."
+I've seen so many various science documentaries over the years effectively stating this conclusion;
+
+"They" must be using some type of science we don't understand."

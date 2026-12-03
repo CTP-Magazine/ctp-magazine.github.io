@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Mass exodus underway. "
-""
-"Zillo reported an over 8% appraisal rise at my current residence.
+Mass exodus underway.
+
+Zillo reported an over 8% appraisal rise at my current residence.

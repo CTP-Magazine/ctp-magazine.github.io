@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space", "Film"]
 lane: "space"
 ---
 
-Currently storyboarding initial boards for the C-domain movie long-term projects we're working on. "
-""
-"Looking for at least one or two of the "space angels" that Drazen encounters and gets some of the answers to for some of his first questions upon discovering the C-domain. "
-""
-"https://lnkd.in/eSucA2zT
+Currently storyboarding initial boards for the C-domain movie long-term projects we're working on.
+
+Looking for at least one or two of the "space angels" that Drazen encounters and gets some of the answers to for some of his first questions upon discovering the C-domain.
+
+https://lnkd.in/eSucA2zT

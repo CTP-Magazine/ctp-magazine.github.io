@@ -7,9 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"I have Bitcoin""
-""
-"I have the next science of the next 100 years."
-""
-"I will hammer this daily until one person says "
-""Reso, what do you need?"
+"I have Bitcoin"
+
+I have the next science of the next 100 years.
+
+I will hammer this daily until one person says
+
+"Reso, what do you need?"

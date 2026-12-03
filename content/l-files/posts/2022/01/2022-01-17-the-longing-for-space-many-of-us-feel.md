@@ -7,5 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-The longing for space many of us feel "
-"is the longing to simply return home.
+The longing for space many of us feel
+
+is the longing to simply return home.

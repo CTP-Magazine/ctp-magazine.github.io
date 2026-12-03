@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-That's right, omming in Lotus position won't get us to Mach 40."
-""
-"Almost considering using that for a temporary slogan for the time being.
+That's right, omming in Lotus position won't get us to Mach 40.
+
+Almost considering using that for a temporary slogan for the time being.

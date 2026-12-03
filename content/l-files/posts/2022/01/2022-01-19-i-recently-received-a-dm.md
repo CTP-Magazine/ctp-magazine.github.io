@@ -7,8 +7,10 @@ c-domain-topics: ["Music"]
 lane: "music"
 ---
 
-I recently received a DM "
-""What does resofactor mean? Can you make it more clear?""
-""
-"I'm also an electronic musician, and that's my stage name. "
-"Some of my music, if curious.
+I recently received a DM
+
+"What does resofactor mean? Can you make it more clear?"
+
+I'm also an electronic musician, and that's my stage name.
+
+Some of my music, if curious.

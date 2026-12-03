@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-XXX: Incorrect"
-""
-"These articles are laughable
+XXX: Incorrect
+
+These articles are laughable

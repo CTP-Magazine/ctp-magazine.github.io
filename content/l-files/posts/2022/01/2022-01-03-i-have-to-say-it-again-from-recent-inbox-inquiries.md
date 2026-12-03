@@ -7,9 +7,10 @@ c-domain-topics: ["Technology"]
 lane: "general"
 ---
 
-I have to say it again from recent Inbox inquiries..."
-""
-"We are NOT Quantum Physics."
-"We are not 'meta-physics'"
-""
-"We are non-physics.
+I have to say it again from recent Inbox inquiries...
+
+We are NOT Quantum Physics.
+
+We are not 'meta-physics'
+
+We are non-physics.

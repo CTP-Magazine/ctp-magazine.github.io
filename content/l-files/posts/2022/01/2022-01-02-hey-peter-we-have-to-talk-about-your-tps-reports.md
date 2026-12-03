@@ -7,11 +7,14 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Hey Peter, we have to talk about your TPS Reports""
-""Really I just wanted to sit here and talk about the universe" :/"
-"btw - my name's not Peter. lol"
-""
-"It's been a productive day."
-"New friends. New follows."
-""
-"And two new Terms going into the lexicon, added.
+"Hey Peter, we have to talk about your TPS Reports"
+
+"Really I just wanted to sit here and talk about the universe" :/
+
+btw - my name's not Peter. lol
+
+It's been a productive day.
+
+New friends. New follows.
+
+And two new Terms going into the lexicon, added.

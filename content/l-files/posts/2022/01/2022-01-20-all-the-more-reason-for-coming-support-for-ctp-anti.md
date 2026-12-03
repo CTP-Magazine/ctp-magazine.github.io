@@ -7,5 +7,4 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-All the more reason for coming support for CTP anti-gravitic propulsion systems envisioned before 2050."
-"
+All the more reason for coming support for CTP anti-gravitic propulsion systems envisioned before 2050.

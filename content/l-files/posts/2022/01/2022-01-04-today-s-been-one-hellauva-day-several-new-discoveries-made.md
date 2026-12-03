@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Today's been one hellauva day. Several new discoveries made over the past week or two alone. "
-""
-"These new discoveries have completely forked from where I was before. Can't even begin to imagine where things branch from here."
-""
-"Wherever you are in your day, cheers.
+Today's been one hellauva day. Several new discoveries made over the past week or two alone.
+
+These new discoveries have completely forked from where I was before. Can't even begin to imagine where things branch from here.
+
+Wherever you are in your day, cheers.

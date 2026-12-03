@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-The black hole isn't "igniting" star formation. "
-""
-"The entire process is governed via the CTP Energy Cycle as non-physical C is "coded" to P, via T in this particular C-energy Frequency Range (ΔCeFR) that defines our visible universe (ΔCeFR:0).
+The black hole isn't "igniting" star formation.
+
+The entire process is governed via the CTP Energy Cycle as non-physical C is "coded" to P, via T in this particular C-energy Frequency Range (ΔCeFR) that defines our visible universe (ΔCeFR:0).

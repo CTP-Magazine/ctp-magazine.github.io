@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Will need to be in talks soon with corporate logo graphics designers."
-""
-"#graphicdesignjobs  #logodesign
+Will need to be in talks soon with corporate logo graphics designers.
+
+\#graphicdesignjobs  #logodesign

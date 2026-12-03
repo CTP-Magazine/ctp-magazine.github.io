@@ -7,6 +7,6 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-Sounds like a great part of a business model to me. "
-""
-"Adopting!
+Sounds like a great part of a business model to me.
+
+Adopting!

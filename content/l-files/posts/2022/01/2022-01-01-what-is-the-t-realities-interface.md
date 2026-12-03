@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-What is the T-Realities Interface?"
-""
-"#discovery
+What is the T-Realities Interface?
+
+\#discovery

@@ -7,6 +7,6 @@ c-domain-topics: ["UFOs"]
 lane: "disclosure"
 ---
 
-I'm the world's leading authority on UFOs. "
-""
-"And yet to date, most people have never heard of me.
+I'm the world's leading authority on UFOs.
+
+And yet to date, most people have never heard of me.

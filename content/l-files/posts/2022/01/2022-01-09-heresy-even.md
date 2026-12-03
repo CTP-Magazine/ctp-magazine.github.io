@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Heresy, even."
-""
-"https://lnkd.in/eqNVNzrY
+Heresy, even.
+
+https://lnkd.in/eqNVNzrY

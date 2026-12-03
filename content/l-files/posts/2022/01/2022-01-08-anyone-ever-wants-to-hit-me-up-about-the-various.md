@@ -7,9 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Anyone ever wants to hit me up about the various science topics I cover, I also have some early phase tutorials to share. "
-""
-"Need to start building a case file library for research. "
-""
-"Everyone is welcome to participate and ask questions. "
-"It's all FREE.
+Anyone ever wants to hit me up about the various science topics I cover, I also have some early phase tutorials to share.
+
+Need to start building a case file library for research.
+
+Everyone is welcome to participate and ask questions.
+
+It's all FREE.

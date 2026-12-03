@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-We have the non-physical science that powers the universe."
-""
-"That's some pitch, eh?
+We have the non-physical science that powers the universe.
+
+That's some pitch, eh?

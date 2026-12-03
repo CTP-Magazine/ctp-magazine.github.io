@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Kicking up my feet atm and no fox-given."
-""
-"https://lnkd.in/ekAhpxh9
+Kicking up my feet atm and no fox-given.
+
+https://lnkd.in/ekAhpxh9

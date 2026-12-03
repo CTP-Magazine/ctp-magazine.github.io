@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"We went beyond your rules,"
-"made for us to break...""
-""
-"https://lnkd.in/ecQtBxu2
+"We went beyond your rules,
+
+made for us to break..."
+
+https://lnkd.in/ecQtBxu2

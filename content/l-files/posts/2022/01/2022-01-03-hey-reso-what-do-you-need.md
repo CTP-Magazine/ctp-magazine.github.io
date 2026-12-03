@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Hey Reso, what do you need?""
-""
-"Obviously, I need a Thneed.
+"Hey Reso, what do you need?"
+
+Obviously, I need a Thneed.

@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Disrespectful comments will be blocked."
-"Ad hominem attacks I do not have time for.
+Disrespectful comments will be blocked.
+
+Ad hominem attacks I do not have time for.

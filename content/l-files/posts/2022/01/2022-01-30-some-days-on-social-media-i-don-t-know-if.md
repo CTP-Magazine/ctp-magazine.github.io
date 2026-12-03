@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Some days on social media, I don't know if we're mostly dealing with human beings or human solipsists. "
-""
-"If you get the context of this Post, feel free to give it a Like. Thank you.
+Some days on social media, I don't know if we're mostly dealing with human beings or human solipsists.
+
+If you get the context of this Post, feel free to give it a Like. Thank you.

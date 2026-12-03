@@ -7,8 +7,8 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-Discuss the nature of Consciousness at a global-planetary level, or post My Little Pony memes?"
-""
-"Frankly, it astounds me what goes viral on Tik-tok and the mindlessness of most of it."
-""
-"Looks like a better day for pony memes than innovative concepts.
+Discuss the nature of Consciousness at a global-planetary level, or post My Little Pony memes?
+
+Frankly, it astounds me what goes viral on Tik-tok and the mindlessness of most of it.
+
+Looks like a better day for pony memes than innovative concepts.

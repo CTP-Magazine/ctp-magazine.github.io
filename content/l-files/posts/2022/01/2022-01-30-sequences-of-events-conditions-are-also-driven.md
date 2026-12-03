@@ -7,5 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Sequences of Events & Conditions are also driven"
-"by their own Sequence of Events & Conditions via C-domain.
+Sequences of Events & Conditions are also driven
+
+by their own Sequence of Events & Conditions via C-domain.

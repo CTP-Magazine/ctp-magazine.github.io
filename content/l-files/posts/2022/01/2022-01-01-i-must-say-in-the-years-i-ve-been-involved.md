@@ -7,8 +7,8 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-I must say, in the years I've been involved in these studies, within a period of a week or less; I'm making new discoveries often, and regularly without any monetary support. "
-""
-"This really is a fascinating field, unlike any other. "
-""
-"In closing, whatever it is you're putting your mind to and working on, or just taking it easy or messing around; I wish you success and happiness along the way.
+I must say, in the years I've been involved in these studies, within a period of a week or less; I'm making new discoveries often, and regularly without any monetary support.
+
+This really is a fascinating field, unlike any other.
+
+In closing, whatever it is you're putting your mind to and working on, or just taking it easy or messing around; I wish you success and happiness along the way.

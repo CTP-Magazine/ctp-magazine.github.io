@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Somewhere, indeed."
-""
-""It is well established that if a point charge accelerates it produces electromagnetic radiation. This radiation has both energy and momentum, which must come from somewhere."
+Somewhere, indeed.
+
+"It is well established that if a point charge accelerates it produces electromagnetic radiation. This radiation has both energy and momentum, which must come from somewhere."

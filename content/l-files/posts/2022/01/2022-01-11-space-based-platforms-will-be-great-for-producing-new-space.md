@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Space-based platforms will be great for producing new space materials."
-""
-"https://lnkd.in/ePTm4_53
+Space-based platforms will be great for producing new space materials.
+
+https://lnkd.in/ePTm4_53

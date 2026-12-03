@@ -7,5 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-How would/does a non-physical C-body drive a physical or P-body? "
-"Interesting, isn't it?
+How would/does a non-physical C-body drive a physical or P-body?
+
+Interesting, isn't it?

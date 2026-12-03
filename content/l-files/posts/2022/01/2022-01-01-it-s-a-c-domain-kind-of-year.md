@@ -7,5 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-It's a C-domain kind of year! "
-"Happy 2022!
+It's a C-domain kind of year!
+
+Happy 2022!

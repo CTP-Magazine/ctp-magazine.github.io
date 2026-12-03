@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Terraforming via networks of CEMAS Amplifiers and applications of the CTP Energy Cycle isn't so far off after all."
-""
-"https://lnkd.in/eA688bPJ
+Terraforming via networks of CEMAS Amplifiers and applications of the CTP Energy Cycle isn't so far off after all.
+
+https://lnkd.in/eA688bPJ

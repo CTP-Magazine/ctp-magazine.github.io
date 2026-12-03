@@ -7,6 +7,6 @@ c-domain-topics: ["Space", "Music"]
 lane: "music"
 ---
 
-My original life aspirations were just to make goth music or EDM music lol"
-""
-"From space-based to new agricultural concepts. Thrill-ride industry. There's no way in just a few sentences to convey how far-reaching our science applications can be applied.
+My original life aspirations were just to make goth music or EDM music lol
+
+From space-based to new agricultural concepts. Thrill-ride industry. There's no way in just a few sentences to convey how far-reaching our science applications can be applied.

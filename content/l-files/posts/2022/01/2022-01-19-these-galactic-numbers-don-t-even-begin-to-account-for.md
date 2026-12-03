@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-These galactic numbers don't even begin to account for the other various non-physical C-energy Groups or conglomerations or GCA applying to the non-physical side of the CTP Energy Cycle or other C-energy Frequency Ranges. "
-""
-"https://lnkd.in/exWyFsDV
+These galactic numbers don't even begin to account for the other various non-physical C-energy Groups or conglomerations or GCA applying to the non-physical side of the CTP Energy Cycle or other C-energy Frequency Ranges.
+
+https://lnkd.in/exWyFsDV

@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-This is great research already forwarding CTP Energy Science into the future."
-""
-"Via our understandings of CTP Energy Science, systems such as this, eventually, will be interfaced with our own CTP Energy Systems."
-""
-"We will eventually demonstrate that even at these scales of distances involved, that signal sent via C-energy travels instantaneously to its destination target via C-domain - Faster than the Speed of Light.
+This is great research already forwarding CTP Energy Science into the future.
+
+Via our understandings of CTP Energy Science, systems such as this, eventually, will be interfaced with our own CTP Energy Systems.
+
+We will eventually demonstrate that even at these scales of distances involved, that signal sent via C-energy travels instantaneously to its destination target via C-domain - Faster than the Speed of Light.

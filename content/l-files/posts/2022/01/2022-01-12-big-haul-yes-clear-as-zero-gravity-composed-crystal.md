@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Big haul yes, clear as zero-gravity composed crystal."
-""
-"Moment to moment some days, no freaking clue. Blaze on my friends.
+Big haul yes, clear as zero-gravity composed crystal.
+
+Moment to moment some days, no freaking clue. Blaze on my friends.

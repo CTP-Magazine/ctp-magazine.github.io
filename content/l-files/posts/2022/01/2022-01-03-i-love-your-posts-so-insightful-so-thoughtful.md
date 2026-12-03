@@ -7,7 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-"I love your posts! So insightful! So thoughtful!""
-""
-"Empower me and I will connect us to other galaxies. "
-"This is the level of disconnect I face.
+"I love your posts! So insightful! So thoughtful!"
+
+Empower me and I will connect us to other galaxies.
+
+This is the level of disconnect I face.

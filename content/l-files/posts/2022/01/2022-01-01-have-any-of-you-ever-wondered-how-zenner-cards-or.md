@@ -9,8 +9,8 @@ lane: "general"
 placeholder: "Article image: etsy.com (Etsy)"
 ---
 
-Have any of you ever wondered how Zenner Cards or ESP testing works?"
-""
-"We can explain the exact processes involved."
-""
-"https://lnkd.in/e-kfAz-P
+Have any of you ever wondered how Zenner Cards or ESP testing works?
+
+We can explain the exact processes involved.
+
+https://lnkd.in/e-kfAz-P

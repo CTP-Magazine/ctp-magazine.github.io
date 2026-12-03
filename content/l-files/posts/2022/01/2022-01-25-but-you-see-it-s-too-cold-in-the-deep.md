@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"But you see it's too cold in the deep sea to support life...""
-""
-"What other paradigms or current understandings of science are ready to give way to new insights? I wonder.
+"But you see it's too cold in the deep sea to support life..."
+
+What other paradigms or current understandings of science are ready to give way to new insights? I wonder.

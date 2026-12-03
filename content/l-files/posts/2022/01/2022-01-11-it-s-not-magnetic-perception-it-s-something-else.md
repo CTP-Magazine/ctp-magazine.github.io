@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-It's not "magnetic perception", it's something else. "
-""
-"We'll have to write an article about this later."
-"Logging in the Post stream for future reference.
+It's not "magnetic perception", it's something else.
+
+We'll have to write an article about this later.
+
+Logging in the Post stream for future reference.

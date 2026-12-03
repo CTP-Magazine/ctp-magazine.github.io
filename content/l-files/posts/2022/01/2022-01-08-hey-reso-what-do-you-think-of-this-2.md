@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Hey Reso, what do you think of this?""
-""
-"Then they reason out "radio bursts". Laughable."
-""
-"https://lnkd.in/eimN_3iD
+"Hey Reso, what do you think of this?"
+
+Then they reason out "radio bursts". Laughable.
+
+https://lnkd.in/eimN_3iD

@@ -7,9 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"A C-energy Unit is the smallest unit of Conscious, or C-energy that can "think" on its own.""
-""
-"The non-physical C-energy Unit is essentially the "God Particle" CERN has spent billions looking for."
-""
-"Good evening all. "
-"C-domain bound.
+"A C-energy Unit is the smallest unit of Conscious, or C-energy that can "think" on its own."
+
+The non-physical C-energy Unit is essentially the "God Particle" CERN has spent billions looking for.
+
+Good evening all.
+
+C-domain bound.

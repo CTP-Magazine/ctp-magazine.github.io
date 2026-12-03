@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Interesting materials use"
-""
-"https://lnkd.in/eDJEpvrX
+Interesting materials use
+
+https://lnkd.in/eDJEpvrX

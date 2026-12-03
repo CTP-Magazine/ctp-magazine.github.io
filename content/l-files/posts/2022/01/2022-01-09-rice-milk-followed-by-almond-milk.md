@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Rice milk followed by almond milk."
-"What are your favorites?
+Rice milk followed by almond milk.
+
+What are your favorites?

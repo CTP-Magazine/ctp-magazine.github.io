@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-We all have great days and some days are just rather mundane feelings.  You can want to push or pull to progress all you want."
-""
-"Sometimes the events and barriers just don't seem to break. And when they do, most often than not, these events and barriers take you in a completely new direction you had not contemplated before. "
-""
-"Interesting how that all works.
+We all have great days and some days are just rather mundane feelings.  You can want to push or pull to progress all you want.
+
+Sometimes the events and barriers just don't seem to break. And when they do, most often than not, these events and barriers take you in a completely new direction you had not contemplated before.
+
+Interesting how that all works.

@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Frank Baron is an interesting guy."
-"Feel free to add him to your network.
+Frank Baron is an interesting guy.
+
+Feel free to add him to your network.

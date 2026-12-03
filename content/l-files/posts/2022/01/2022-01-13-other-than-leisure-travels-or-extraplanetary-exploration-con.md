@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Other than leisure travels or extraplanetary exploration, consider applications at the local and global levels."
-""
-"CTP Energy Gravity Modulation Craft will one day be able to be used to answer, manage, and coordinate global crises response teams faster than any conventional airplanes, shipping, and nautical vessels, helicopters, or other VTOL emergency response craft of the present date."
-""
-"Allowing for faster movement of disaster relief personnel, goods, supplies, foods, and other resources as well as providing immediate evacuation of local populations requiring resettlement to anywhere on planet Earth or to other off-world settlements.
+Other than leisure travels or extraplanetary exploration, consider applications at the local and global levels.
+
+CTP Energy Gravity Modulation Craft will one day be able to be used to answer, manage, and coordinate global crises response teams faster than any conventional airplanes, shipping, and nautical vessels, helicopters, or other VTOL emergency response craft of the present date.
+
+Allowing for faster movement of disaster relief personnel, goods, supplies, foods, and other resources as well as providing immediate evacuation of local populations requiring resettlement to anywhere on planet Earth or to other off-world settlements.

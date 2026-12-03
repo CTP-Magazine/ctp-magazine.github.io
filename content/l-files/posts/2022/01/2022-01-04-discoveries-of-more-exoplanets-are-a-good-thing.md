@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Discoveries of more exoplanets are a good thing. "
-""
-"More real estate options in the future to consider.
+Discoveries of more exoplanets are a good thing.
+
+More real estate options in the future to consider.

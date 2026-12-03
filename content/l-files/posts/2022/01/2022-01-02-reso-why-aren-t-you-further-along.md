@@ -7,10 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Reso why aren't you further along?""
-""
-"Many experts have asked me this lately in various Comments, or via inbox messages. "
-""
-"At some point, ideas and concepts need stakeholders and early wave adopters. "
-""
-"At this stage, all I can do is keep putting that message out there until it sticks or lands somewhere.
+"Reso why aren't you further along?"
+
+Many experts have asked me this lately in various Comments, or via inbox messages.
+
+At some point, ideas and concepts need stakeholders and early wave adopters.
+
+At this stage, all I can do is keep putting that message out there until it sticks or lands somewhere.

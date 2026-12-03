@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-16 years of exposure to materials I've had to work with."
-"Can relate.
+16 years of exposure to materials I've had to work with.
+
+Can relate.

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Limitations of many sciences today only scratch the surface and explain physical processes. "
-""
-"CTP Energy Science dares to cross the T-threshold of reality, and our questions and answers delve deep into the epistemological domain(s) of "Why".
+Limitations of many sciences today only scratch the surface and explain physical processes.
+
+CTP Energy Science dares to cross the T-threshold of reality, and our questions and answers delve deep into the epistemological domain(s) of "Why".

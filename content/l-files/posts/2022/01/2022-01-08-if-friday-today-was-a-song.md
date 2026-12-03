@@ -7,6 +7,6 @@ c-domain-topics: ["Music"]
 lane: "music"
 ---
 
-If Friday/today was a song"
-""
-"https://lnkd.in/e_bAPBub
+If Friday/today was a song
+
+https://lnkd.in/e_bAPBub

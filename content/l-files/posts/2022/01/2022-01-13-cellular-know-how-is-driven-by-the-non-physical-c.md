@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Cellular "know-how" is driven by the non-physical C-energy Units on the C-side."
-""
-"Yet they ask for proof despite countless examples already covered.
+Cellular "know-how" is driven by the non-physical C-energy Units on the C-side.
+
+Yet they ask for proof despite countless examples already covered.

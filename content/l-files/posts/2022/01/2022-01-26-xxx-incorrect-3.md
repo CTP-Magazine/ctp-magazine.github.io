@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-XXX: Incorrect"
-""
-"No exoplanetary reach
+XXX: Incorrect
+
+No exoplanetary reach

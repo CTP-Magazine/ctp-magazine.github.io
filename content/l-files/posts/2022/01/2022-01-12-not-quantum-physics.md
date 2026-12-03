@@ -7,6 +7,8 @@ c-domain-topics: ["Technology"]
 lane: "general"
 ---
 
-Not quantum physics"
-"Not metaphysics"
-"Non-physics
+Not quantum physics
+
+Not metaphysics
+
+Non-physics

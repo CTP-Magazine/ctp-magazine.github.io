@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Health"]
 lane: "general"
 ---
 
-Made some progress today in understanding new CTP Energy Healing applications."
-""
-"Just wish I had better amplification and more power. Still, progress.
+Made some progress today in understanding new CTP Energy Healing applications.
+
+Just wish I had better amplification and more power. Still, progress.

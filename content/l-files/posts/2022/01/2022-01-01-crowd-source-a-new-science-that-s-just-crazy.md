@@ -7,9 +7,10 @@ c-domain-topics: ["CTP", "Food"]
 lane: "general"
 ---
 
-Crowd-source a new science? That's just crazy."
-""
-"And what the H is a C-energy Frequency what?"
-"A planetary what?"
-""
-"Oh well, good morning. Time for some coffee and start the day.
+Crowd-source a new science? That's just crazy.
+
+And what the H is a C-energy Frequency what?
+
+A planetary what?
+
+Oh well, good morning. Time for some coffee and start the day.

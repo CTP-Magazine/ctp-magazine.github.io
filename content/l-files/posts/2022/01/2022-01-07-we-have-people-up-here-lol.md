@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"We have people up here!" lol"
-""
-"https://lnkd.in/eqfbNBHH
+"We have people up here!" lol
+
+https://lnkd.in/eqfbNBHH

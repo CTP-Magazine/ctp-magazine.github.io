@@ -7,6 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Marijuana vending machines: Sure would be great."
-"I can only imagine the fiends swiping the entire unit. "
-"Some folks have tried it with ATMs, so. lol
+Marijuana vending machines: Sure would be great.
+
+I can only imagine the fiends swiping the entire unit.
+
+Some folks have tried it with ATMs, so. lol

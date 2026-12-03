@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Support for C-vs-P."
-""
-"Support us and one day find out ;)
+Support for C-vs-P.
+
+Support us and one day find out ;)

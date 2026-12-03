@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-From Earth to anywhere across the known universe, from your house to your local corner convenience store. "
-""
-"Those are some of the topics and concepts we're thinking about.
+From Earth to anywhere across the known universe, from your house to your local corner convenience store.
+
+Those are some of the topics and concepts we're thinking about.

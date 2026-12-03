@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Image for the linked article \u2014 description to be filled in."
 ---
 
-Free Open Source Modular "euro rack" format environment."
-""
-"https://www.vcvrack.com
+Free Open Source Modular "euro rack" format environment.
+
+https://www.vcvrack.com

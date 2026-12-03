@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Accretion disks? "
-""
-"https://lnkd.in/e3r-bBD2
+Accretion disks?
+
+https://lnkd.in/e3r-bBD2

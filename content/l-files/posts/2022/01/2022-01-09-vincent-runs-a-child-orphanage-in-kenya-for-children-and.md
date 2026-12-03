@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Vincent runs a child orphanage in Kenya for children and widows and needs your help."
-""
-"https://lnkd.in/eDEHGwCZ
+Vincent runs a child orphanage in Kenya for children and widows and needs your help.
+
+https://lnkd.in/eDEHGwCZ

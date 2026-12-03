@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Ok so the universe was about 46 billion light-years now it's 92 billion light-years. They'll just keep revising the expanse range. Our worldview will just keep growing as time continues.  "
-""
-"https://lnkd.in/exJ5bjZn
+Ok so the universe was about 46 billion light-years now it's 92 billion light-years. They'll just keep revising the expanse range. Our worldview will just keep growing as time continues.
+
+https://lnkd.in/exJ5bjZn

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-Dead buildings and recurring estate payments limited to regional areas on planet Earth aren't going to get human civilization off of this rock."
-""
-"Real estate booms and leases and collateral of the future will be based on entire planetary-based licensing and world property rights via C-domain.
+Dead buildings and recurring estate payments limited to regional areas on planet Earth aren't going to get human civilization off of this rock.
+
+Real estate booms and leases and collateral of the future will be based on entire planetary-based licensing and world property rights via C-domain.

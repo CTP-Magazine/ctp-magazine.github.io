@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Image for the linked article \u2014 description to be filled in."
 ---
 
-Within the terms of "Big Bang" cosmology, the "Cosmic Singularity" is non-physical C-domain."
-""
-"The non-physical energy domain where C-energy and C-energy Units exist is called the C-domain.
+Within the terms of "Big Bang" cosmology, the "Cosmic Singularity" is non-physical C-domain.
+
+The non-physical energy domain where C-energy and C-energy Units exist is called the C-domain.

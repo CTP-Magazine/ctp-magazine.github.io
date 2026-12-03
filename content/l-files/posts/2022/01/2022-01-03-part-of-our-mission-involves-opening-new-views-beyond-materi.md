@@ -7,10 +7,10 @@ c-domain-topics: ["Society"]
 lane: "general"
 ---
 
-Part of our mission involves opening new views beyond materialism and physical reductionism. "
-""
-"If you ever intend to reach the stars - that requires Star Level thinking, my dear humanity. "
-""
-"There's just no way around it."
-""
-"We must awake from the sleeping world.
+Part of our mission involves opening new views beyond materialism and physical reductionism.
+
+If you ever intend to reach the stars - that requires Star Level thinking, my dear humanity.
+
+There's just no way around it.
+
+We must awake from the sleeping world.

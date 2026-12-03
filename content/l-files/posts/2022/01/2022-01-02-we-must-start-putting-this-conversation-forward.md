@@ -7,5 +7,6 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-We must start putting this conversation forward;"
-"it's not the brain.
+We must start putting this conversation forward;
+
+it's not the brain.

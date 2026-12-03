@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Have you ever wondered if there was an exact spiritual-scientific process involved in Miraculous Healings?"
-""
-"Or have you ever wanted to better understand "Spontaneous Healings" case files that no modern science can explain?"
-""
-"The 10 Rules of CTP Energy Science can explain them all, as well as each of the processes involved.
+Have you ever wondered if there was an exact spiritual-scientific process involved in Miraculous Healings?
+
+Or have you ever wanted to better understand "Spontaneous Healings" case files that no modern science can explain?
+
+The 10 Rules of CTP Energy Science can explain them all, as well as each of the processes involved.

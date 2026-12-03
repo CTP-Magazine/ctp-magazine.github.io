@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-Including non-physical C-domain communication via their non-physical C-bodies with other oceanic Double-Layer Ce-Entities."
-""
-"These phenomena also explain how entire flocks of birds, schools of fish, or other massing bodies of aquatic species, avian species, or even bacteria in a petri dish all seem to act together at times as one mind, via C-domain.
+Including non-physical C-domain communication via their non-physical C-bodies with other oceanic Double-Layer Ce-Entities.
+
+These phenomena also explain how entire flocks of birds, schools of fish, or other massing bodies of aquatic species, avian species, or even bacteria in a petri dish all seem to act together at times as one mind, via C-domain.

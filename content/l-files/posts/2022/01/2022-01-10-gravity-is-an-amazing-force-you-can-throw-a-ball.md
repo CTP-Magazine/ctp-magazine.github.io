@@ -7,8 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Gravity is an amazing force. You can throw a ball across your backyard or from across a game court with no problem. "
-""
-"Yet the escape velocity from the Earth is about 11.3 kilometers (7 miles) per second to achieve orbit."
-""
-"#facts
+Gravity is an amazing force. You can throw a ball across your backyard or from across a game court with no problem.
+
+Yet the escape velocity from the Earth is about 11.3 kilometers (7 miles) per second to achieve orbit.
+
+\#facts

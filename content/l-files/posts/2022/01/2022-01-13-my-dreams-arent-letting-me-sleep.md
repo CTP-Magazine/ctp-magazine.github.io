@@ -7,8 +7,8 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-"My dreams aren’t letting me sleep""
-""
-"I've had different issues over different phases of my life, so I can well relate. Likely an Ego-mind translator issue."
-""
-"Dream therapies are also part of our research.
+"My dreams aren’t letting me sleep"
+
+I've had different issues over different phases of my life, so I can well relate. Likely an Ego-mind translator issue.
+
+Dream therapies are also part of our research.

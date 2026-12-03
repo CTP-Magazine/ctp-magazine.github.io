@@ -1,5 +1,5 @@
 ---
-title: "It's Like a BIG Flipper Doggie Wiff No Hair xD"
+title: "It's Like a Big Flipper Doggie Wiff No Hair xD"
 date: 2022-01-18T04:08:25-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6889055841832497152"
 hashtags: []

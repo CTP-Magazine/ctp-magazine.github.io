@@ -7,9 +7,10 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-Loving the negative numbers."
-""
-"1,100 profile viewers in the past 90 days"
-"-23% since last week"
-""
-"The gravity well collapse continues...
+Loving the negative numbers.
+
+1,100 profile viewers in the past 90 days
+
+-23% since last week
+
+The gravity well collapse continues...

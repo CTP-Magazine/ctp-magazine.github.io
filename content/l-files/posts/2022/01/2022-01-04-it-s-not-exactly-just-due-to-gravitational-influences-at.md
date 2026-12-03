@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-It's not exactly just due to gravitational influences at work in this article example; celestial bodies also have a non-physical property called the GCF."
-""
-"Understanding GCF principles are vital to one day realizing advances in new deep space based applications.
+It's not exactly just due to gravitational influences at work in this article example; celestial bodies also have a non-physical property called the GCF.
+
+Understanding GCF principles are vital to one day realizing advances in new deep space based applications.

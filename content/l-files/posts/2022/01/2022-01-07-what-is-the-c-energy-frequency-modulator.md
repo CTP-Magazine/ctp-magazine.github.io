@@ -7,7 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"What is the C-energy Frequency Modulator?""
-""What is the C-domain Compression Manifold?""
-""What is the T-Realities Phase Interchange?""
-""What is the C-energy Realities Exclusionary Principle?"
+"What is the C-energy Frequency Modulator?"
+
+"What is the C-domain Compression Manifold?"
+
+"What is the T-Realities Phase Interchange?"
+
+"What is the C-energy Realities Exclusionary Principle?"

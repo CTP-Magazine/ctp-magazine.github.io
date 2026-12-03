@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-In addition to various CTP Energy Science branded applications at the core of our studies and research, I love the physical science of hydroponics. "
-""
-"One day, we will contribute new cooperative areas of research and studies with other hydroponic specialists to produce greater crop yields. "
-""
-"https://lnkd.in/ecHXYzJR
+In addition to various CTP Energy Science branded applications at the core of our studies and research, I love the physical science of hydroponics.
+
+One day, we will contribute new cooperative areas of research and studies with other hydroponic specialists to produce greater crop yields.
+
+https://lnkd.in/ecHXYzJR

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Have you ever noticed that many of these fires that are reported are in the most populated areas, with the most people, with the most negative thoughts?"
-""
-"Do you ever really hear that much about wildfires ablaze all over Nevada, or Montana, or Wyoming for example? Or Tulsa?
+Have you ever noticed that many of these fires that are reported are in the most populated areas, with the most people, with the most negative thoughts?
+
+Do you ever really hear that much about wildfires ablaze all over Nevada, or Montana, or Wyoming for example? Or Tulsa?

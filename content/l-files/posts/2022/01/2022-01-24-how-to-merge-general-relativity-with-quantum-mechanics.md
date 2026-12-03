@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Technology"]
 lane: "general"
 ---
 
-"How to merge general relativity with quantum mechanics?""
-""
-"T-energy
+"How to merge general relativity with quantum mechanics?"
+
+T-energy

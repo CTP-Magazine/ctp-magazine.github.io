@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-CTP Energy supports Jeremiah Emanuel Josey and the community projects involved with the Thorium Network. "
-""
-"Thorium Network (https://lnkd.in/eXkf_xnR) for more information.
+CTP Energy supports Jeremiah Emanuel Josey and the community projects involved with the Thorium Network.
+
+Thorium Network [link](https://lnkd.in/eXkf_xnR) for more information.

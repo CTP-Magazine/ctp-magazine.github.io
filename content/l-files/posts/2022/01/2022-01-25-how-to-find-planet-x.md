@@ -9,5 +9,6 @@ lane: "space"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-How to find planet X?"
-"In response to the link below.
+How to find planet X?
+
+In response to the link below.

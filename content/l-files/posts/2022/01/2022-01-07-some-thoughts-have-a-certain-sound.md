@@ -9,5 +9,6 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-"Some thoughts have a certain sound. "
-"That sound being the equivalent to a given form"
+"Some thoughts have a certain sound.
+
+That sound being the equivalent to a given form"

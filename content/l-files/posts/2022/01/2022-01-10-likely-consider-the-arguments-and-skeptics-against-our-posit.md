@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Likely consider the arguments and skeptics against our positions."
-""
-"Could likely make an hour-long documentary just from the arguments alone. "
-""
-""New Age Pseudoscience Bullshit" sounds like a great documentary title line.
+Likely consider the arguments and skeptics against our positions.
+
+Could likely make an hour-long documentary just from the arguments alone.
+
+"New Age Pseudoscience Bullshit" sounds like a great documentary title line.

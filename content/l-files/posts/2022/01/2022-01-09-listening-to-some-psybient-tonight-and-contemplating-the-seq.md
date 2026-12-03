@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Listening to some Psybient tonight and contemplating the sequences via C-domain. Enjoy."
-""
-"https://lnkd.in/ewfFRACM
+Listening to some Psybient tonight and contemplating the sequences via C-domain. Enjoy.
+
+https://lnkd.in/ewfFRACM

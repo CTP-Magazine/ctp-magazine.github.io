@@ -7,6 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-According to CNN and recent studies, "
-"Mass Formation Psychosis 🐑 (Google)"
-"doesn't exist! lol
+According to CNN and recent studies,
+
+Mass Formation Psychosis 🐑 (Google)
+
+doesn't exist! lol

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Already looking at new places for the labs!"
-""
-"Happy 2022!
+Already looking at new places for the labs!
+
+Happy 2022!

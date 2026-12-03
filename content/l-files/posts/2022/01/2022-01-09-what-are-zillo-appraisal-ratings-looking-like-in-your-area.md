@@ -7,6 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-What are Zillo appraisal ratings looking like in your area?"
-"What jumps have you seen over the past few months?"
-"Curious.
+What are Zillo appraisal ratings looking like in your area?
+
+What jumps have you seen over the past few months?
+
+Curious.

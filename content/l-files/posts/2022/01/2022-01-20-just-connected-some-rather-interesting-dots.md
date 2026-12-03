@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Just connected some rather interesting dots. "
-""
-"I'm totally floored right now. The good thing is I'm visualizing the process and would be able to explain it in a science documentary with the correct CGI. "
-""
-"OMG - this one is huge. Sorry if this one sounds vague. Big milestone.
+Just connected some rather interesting dots.
+
+I'm totally floored right now. The good thing is I'm visualizing the process and would be able to explain it in a science documentary with the correct CGI.
+
+OMG - this one is huge. Sorry if this one sounds vague. Big milestone.

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Great pod/webcast I just tuned into."
-""
-"Thank you Billy Samoa Saleebey and Brenden for the show.
+Great pod/webcast I just tuned into.
+
+Thank you Billy Samoa Saleebey and Brenden for the show.

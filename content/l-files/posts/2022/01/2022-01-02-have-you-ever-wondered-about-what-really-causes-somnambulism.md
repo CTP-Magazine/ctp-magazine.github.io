@@ -7,8 +7,8 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-Have you ever wondered about what really causes Somnambulism, also known as "sleepwalking"?"
-""
-"Many neurophysicists, behavioral scientists, and others have their own theories of its exact cause, however still aren't entirely certain."
-""
-"We understand the exact cause.
+Have you ever wondered about what really causes Somnambulism, also known as "sleepwalking"?
+
+Many neurophysicists, behavioral scientists, and others have their own theories of its exact cause, however still aren't entirely certain.
+
+We understand the exact cause.

@@ -7,6 +7,6 @@ c-domain-topics: ["Technology"]
 lane: "eos"
 ---
 
-Really love the progress Linux desktop has made over the past 10 years "
-""
-"https://lnkd.in/eeJbjUyz
+Really love the progress Linux desktop has made over the past 10 years
+
+https://lnkd.in/eeJbjUyz

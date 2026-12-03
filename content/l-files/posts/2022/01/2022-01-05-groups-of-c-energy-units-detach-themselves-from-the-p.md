@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Groups of C-energy Units detach themselves from the P-domain V-point. "
-""
-"https://lnkd.in/emKvrQMe?
+Groups of C-energy Units detach themselves from the P-domain V-point.
+
+https://lnkd.in/emKvrQMe?

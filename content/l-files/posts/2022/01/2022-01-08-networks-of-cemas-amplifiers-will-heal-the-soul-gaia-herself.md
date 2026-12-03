@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space", "Health"]
 lane: "space"
 ---
 
-Networks of CEMAS Amplifiers will heal the soul Gaia, herself, and to our Mother Earth, which gestates us, as humanity, upon her bosom. "
-""
-"Food resources, energy, communication, healing, new medical applications, arts, and entertainment, engineering, to space travel;"
-""
-"all possibilities infused via the CTP Energy Cycle, connected to the very wheelwork of nature, just as Nikola Tesla foretold.
+Networks of CEMAS Amplifiers will heal the soul Gaia, herself, and to our Mother Earth, which gestates us, as humanity, upon her bosom.
+
+Food resources, energy, communication, healing, new medical applications, arts, and entertainment, engineering, to space travel;
+
+all possibilities infused via the CTP Energy Cycle, connected to the very wheelwork of nature, just as Nikola Tesla foretold.

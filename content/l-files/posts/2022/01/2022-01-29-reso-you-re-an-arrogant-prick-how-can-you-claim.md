@@ -9,14 +9,14 @@ lane: "disclosure"
 placeholder: "Image for the linked article \u2014 description to be filled in."
 ---
 
-"Reso, you're an arrogant prick! How can you claim that CTP Energy Science is the "Science of UFOs" and other fields arent?""
-""
-"Good question. Ok, if it was a matter of electromagnetism or electrogravitics... they would have ALREADY figured it out by now!"
-""
-"If it were a matter of Quantum Gravity or other Gravitational Tensor matters (https://lnkd.in/ewrnXfUa), they would have already figured it out too!"
-""
-"However, they haven't. NONE of your physical sciences or quantum sciences or any of your P-domain beliefs have even come close. "
-""
-"99% percent of you out there have 1 iota of what Gravity really is. "
-""
-"I could care less what they taught you in college. Drazen taught me. And Drazen figured it out, without any financial support.
+"Reso, you're an arrogant prick! How can you claim that CTP Energy Science is the "Science of UFOs" and other fields arent?"
+
+Good question. Ok, if it was a matter of electromagnetism or electrogravitics... they would have ALREADY figured it out by now!
+
+If it were a matter of Quantum Gravity or other Gravitational Tensor matters [link](https://lnkd.in/ewrnXfUa), they would have already figured it out too!
+
+However, they haven't. NONE of your physical sciences or quantum sciences or any of your P-domain beliefs have even come close.
+
+99% percent of you out there have 1 iota of what Gravity really is.
+
+I could care less what they taught you in college. Drazen taught me. And Drazen figured it out, without any financial support.

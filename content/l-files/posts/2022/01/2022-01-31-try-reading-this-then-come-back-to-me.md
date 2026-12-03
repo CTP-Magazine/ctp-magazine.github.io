@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Try reading this, then come back to me."
-""
-"https://lnkd.in/eS2pgG44
+Try reading this, then come back to me.
+
+https://lnkd.in/eS2pgG44

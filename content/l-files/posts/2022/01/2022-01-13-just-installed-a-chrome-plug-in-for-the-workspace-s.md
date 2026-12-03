@@ -7,10 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Just installed a Chrome plug-in for the workspace(s). "
-""
-"Dark Mode Night Reader. "
-""
-"Now, this site looks like it's supposed to! These late-night sessions with LinkedIn just blaring and glaring away are over!"
-""
-"https://lnkd.in/g75CQkuj
+Just installed a Chrome plug-in for the workspace(s).
+
+Dark Mode Night Reader.
+
+Now, this site looks like it's supposed to! These late-night sessions with LinkedIn just blaring and glaring away are over!
+
+https://lnkd.in/g75CQkuj

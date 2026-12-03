@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Non-physical C-energy permeates everything, even at the cores of cosmic particles and the inside(s) of the cores of all neutrinos, themselves. "
-""
-"https://lnkd.in/eKbt5Prb
+Non-physical C-energy permeates everything, even at the cores of cosmic particles and the inside(s) of the cores of all neutrinos, themselves.
+
+https://lnkd.in/eKbt5Prb

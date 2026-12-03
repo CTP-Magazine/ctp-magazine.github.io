@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"What do you need, Reso?""
-""
-"Some of our requirements also start here."
-""
-"Thank you Jeff for your suggestions.
+"What do you need, Reso?"
+
+Some of our requirements also start here.
+
+Thank you Jeff for your suggestions.

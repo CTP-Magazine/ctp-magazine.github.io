@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Guess what the "foo-fighters" reported during WWII era really were?"
-""
-"C-entity Groups.
+Guess what the "foo-fighters" reported during WWII era really were?
+
+C-entity Groups.

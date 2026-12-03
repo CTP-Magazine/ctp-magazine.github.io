@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Remember years ago when mainstream media was having a shit-storm about the "spider-goats conspiracy theory" or "chemicals in the water and frogs"? lol"
-""
-"https://lnkd.in/eu7h4nXr
+Remember years ago when mainstream media was having a shit-storm about the "spider-goats conspiracy theory" or "chemicals in the water and frogs"? lol
+
+https://lnkd.in/eu7h4nXr

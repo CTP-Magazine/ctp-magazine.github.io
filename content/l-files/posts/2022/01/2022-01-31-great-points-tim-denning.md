@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Great points Tim Denning"
-""
-""You don't need to keep work professional. "
-"Work is life. And life is *unprofessional.*
+Great points Tim Denning
+
+"You don't need to keep work professional.
+
+Work is life. And life is *unprofessional.*

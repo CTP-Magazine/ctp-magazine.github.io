@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Today, I would love to give a shout-out to Recchion & Associates."
-""
-"https://lnkd.in/edfhti_v
+Today, I would love to give a shout-out to Recchion & Associates.
+
+https://lnkd.in/edfhti_v

@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-According to a number of reports, $88 billion could end up ending world hunger. "
-""
-"Yet since the Biden Administration has come to the office, we're looking at $8-12 Trillion in new Debt in the United States alone. "
-""
-"What's the disconnect?
+According to a number of reports, $88 billion could end up ending world hunger.
+
+Yet since the Biden Administration has come to the office, we're looking at $8-12 Trillion in new Debt in the United States alone.
+
+What's the disconnect?

@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Hey Reso, show us more proof!""
-"<_<
+"Hey Reso, show us more proof!"
+
+<_<

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Groups of non-physical C-energy Units exhibit themselves in a physical reality, or T-reality via a separate group of C-energy Units called "Translational" or T-energy Units. "
-""
-"Via the CTP Energy Cycle, this is the process which creates our physical universe or P-domain; unique to this particular range of all other C-energy Frequencies of the C-domain.
+Groups of non-physical C-energy Units exhibit themselves in a physical reality, or T-reality via a separate group of C-energy Units called "Translational" or T-energy Units.
+
+Via the CTP Energy Cycle, this is the process which creates our physical universe or P-domain; unique to this particular range of all other C-energy Frequencies of the C-domain.

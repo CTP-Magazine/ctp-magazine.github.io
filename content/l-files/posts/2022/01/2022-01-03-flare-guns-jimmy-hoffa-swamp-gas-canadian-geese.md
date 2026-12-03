@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Flare guns, Jimmy Hoffa, swamp gas, Canadian geese."
-""
-"https://lnkd.in/eiGh6_z8
+Flare guns, Jimmy Hoffa, swamp gas, Canadian geese.
+
+https://lnkd.in/eiGh6_z8

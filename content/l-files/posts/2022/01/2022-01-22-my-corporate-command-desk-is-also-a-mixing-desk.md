@@ -9,8 +9,10 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-My corporate command desk is also a mixing desk "
-"and powered by Samson REsolv A8's "
-"flat frequency monitors with 8" flat response woofers."
-""
-"Love this band
+My corporate command desk is also a mixing desk
+
+and powered by Samson REsolv A8's
+
+flat frequency monitors with 8" flat response woofers.
+
+Love this band

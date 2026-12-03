@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-If you're involved in the energy industry or know of associates in the energy industry, please check this out."
-""
-"https://lnkd.in/eXM9VftP
+If you're involved in the energy industry or know of associates in the energy industry, please check this out.
+
+https://lnkd.in/eXM9VftP

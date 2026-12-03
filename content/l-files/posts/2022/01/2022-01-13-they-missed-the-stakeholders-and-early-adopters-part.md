@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-They missed the stakeholders and early adopters part."
-"C'mon Harvard.
+They missed the stakeholders and early adopters part.
+
+C'mon Harvard.

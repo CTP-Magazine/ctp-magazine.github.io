@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-If you're into deep space other related images, APOD is a great site."
-""
-"https://lnkd.in/eS7Y-uv9
+If you're into deep space other related images, APOD is a great site.
+
+https://lnkd.in/eS7Y-uv9

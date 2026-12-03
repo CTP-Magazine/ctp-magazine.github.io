@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-"New Age pseudo-science" I've heard it all over a decade ago. "
-""
-"Why in the H would I ever want to ever take innovative ideas to eventually merge/combine some of our ideas with deep space-based applications and technologies using a new science that will one day allow for FTL capable communication nodes?
+"New Age pseudo-science" I've heard it all over a decade ago.
+
+Why in the H would I ever want to ever take innovative ideas to eventually merge/combine some of our ideas with deep space-based applications and technologies using a new science that will one day allow for FTL capable communication nodes?

@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-The way I see it? Primitive. Unrefined. "
-""
-""Wow, that's REALLY innovative and wooooow!""
-""
-"These same ideas were being floated around over 30-40 years ago.
+The way I see it? Primitive. Unrefined.
+
+"Wow, that's REALLY innovative and wooooow!"
+
+These same ideas were being floated around over 30-40 years ago.

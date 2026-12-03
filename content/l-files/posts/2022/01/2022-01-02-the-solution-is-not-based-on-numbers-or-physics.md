@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-The solution is not based on numbers or physics."
-""
-"The Answer is non-physics."
-""
-"Greetings from C-domain.
+The solution is not based on numbers or physics.
+
+The Answer is non-physics.
+
+Greetings from C-domain.

@@ -7,10 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"What can you offer me right now?""
-""
-"Better dream-recall techniques via the "Conditions" document in my media attachments/Experience area. I offer it for Free.  "
-""
-"I'll revise to a more condensed version later."
-""
-"Additional steps and info as things move forward.
+"What can you offer me right now?"
+
+Better dream-recall techniques via the "Conditions" document in my media attachments/Experience area. I offer it for Free.
+
+I'll revise to a more condensed version later.
+
+Additional steps and info as things move forward.

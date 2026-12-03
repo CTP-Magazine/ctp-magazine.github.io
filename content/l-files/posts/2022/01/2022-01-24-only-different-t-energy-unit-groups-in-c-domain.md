@@ -7,7 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Only different T-energy Unit Groups in C-domain"
-"in different ranges of C-energy Frequencies. (ΔCeFR)"
-""
-""This is the largest and most detailed map of dark matter in the universe—with some unexpected findings that don’t yet neatly align with ideas in physics"
+Only different T-energy Unit Groups in C-domain
+
+in different ranges of C-energy Frequencies. (ΔCeFR)
+
+"This is the largest and most detailed map of dark matter in the universe—with some unexpected findings that don’t yet neatly align with ideas in physics"

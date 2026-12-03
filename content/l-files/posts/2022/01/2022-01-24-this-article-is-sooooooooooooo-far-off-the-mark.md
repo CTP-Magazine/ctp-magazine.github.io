@@ -7,8 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-This article is sooooooooooooo far off the mark."
-""
-"Space travel across the universe could be faster than the speed of light with Warp Drive"
-""
-"https://lnkd.in/eNqBWwUA
+This article is sooooooooooooo far off the mark.
+
+Space travel across the universe could be faster than the speed of light with Warp Drive
+
+https://lnkd.in/eNqBWwUA

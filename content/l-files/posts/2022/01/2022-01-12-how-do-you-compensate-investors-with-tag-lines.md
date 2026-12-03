@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-How do you compensate investors with tag lines..."
-""We have the science of the keys to the freaking universe""
-""
-"Yes, some days I am at a complete loss.
+How do you compensate investors with tag lines...
+
+"We have the science of the keys to the freaking universe"
+
+Yes, some days I am at a complete loss.

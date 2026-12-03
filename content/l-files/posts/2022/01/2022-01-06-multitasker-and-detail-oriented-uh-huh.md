@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Multitasker and Detail oriented" uh huh"
-""
-"C-domain capable and C-domain motivated!
+"Multitasker and Detail oriented" uh huh
+
+C-domain capable and C-domain motivated!

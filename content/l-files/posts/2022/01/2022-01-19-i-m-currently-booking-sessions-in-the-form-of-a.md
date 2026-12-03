@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-I'm currently booking sessions in the form of a number of Q&A Sessions with various Followers and friends here on LinkedIn. "
-""
-"These sessions will eventually be released in the various CTP Energy book lines.
+I'm currently booking sessions in the form of a number of Q&A Sessions with various Followers and friends here on LinkedIn.
+
+These sessions will eventually be released in the various CTP Energy book lines.

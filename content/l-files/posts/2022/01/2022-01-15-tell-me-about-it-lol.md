@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Tell me about it lol"
-""
-""I could post a ground-shaking dissertation about the theory of relativity and it would get a fraction of the attention of a sob story about my workplace." - Travis Chambers
+Tell me about it lol
+
+"I could post a ground-shaking dissertation about the theory of relativity and it would get a fraction of the attention of a sob story about my workplace." - Travis Chambers

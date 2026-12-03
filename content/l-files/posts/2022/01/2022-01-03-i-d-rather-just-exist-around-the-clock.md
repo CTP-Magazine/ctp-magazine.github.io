@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I'd rather just exist around the clock, "
-"doing whatever I want to at the moment."
-""
-"What would you do to change your schedule if you could?
+I'd rather just exist around the clock,
+
+doing whatever I want to at the moment.
+
+What would you do to change your schedule if you could?

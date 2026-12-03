@@ -7,9 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-In my Inbox I was recently asked "
-""What is C-domain Communication?""
-""
-"C-domain Communication in simplest terms is a trans-reality, trans-dimensional, non-localized FTL communication protocol. "
-""
-"And if you do not yet understand what I just posted here, you need to read and reread this post. Several times.
+In my Inbox I was recently asked
+
+"What is C-domain Communication?"
+
+C-domain Communication in simplest terms is a trans-reality, trans-dimensional, non-localized FTL communication protocol.
+
+And if you do not yet understand what I just posted here, you need to read and reread this post. Several times.

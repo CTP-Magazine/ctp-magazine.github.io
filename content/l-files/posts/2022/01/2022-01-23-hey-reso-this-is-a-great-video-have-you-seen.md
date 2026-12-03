@@ -7,7 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Hey Reso, this is a great video! Have you seen it?"
-"They really explain Gravity in simple terms everyone can understand!""
-""
-"They are also incorrect and lacking within the context of the overall complete CTP Energy Science picture and only account from P-side only principles.
+"Hey Reso, this is a great video! Have you seen it?
+
+They really explain Gravity in simple terms everyone can understand!"
+
+They are also incorrect and lacking within the context of the overall complete CTP Energy Science picture and only account from P-side only principles.

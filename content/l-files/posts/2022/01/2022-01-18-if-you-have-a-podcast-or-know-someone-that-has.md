@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-If you have a podcast or know someone that has a podcast? Plug me in! We'll shock the C-energy Units out of them! xD"
-""
-"Thanks.
+If you have a podcast or know someone that has a podcast? Plug me in! We'll shock the C-energy Units out of them! xD
+
+Thanks.

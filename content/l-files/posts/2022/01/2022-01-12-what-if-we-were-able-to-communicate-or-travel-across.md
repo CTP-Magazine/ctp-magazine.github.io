@@ -7,10 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-What if we were able to communicate or travel across the universe in an instant? "
-""
-"To do so would mean looking past the limitations of physical sciences and physical laws. It would be a great leap."
-""
-"To do so would mean adopting non-physical sciences and finding deeper understandings of non-physical laws. "
-""
-"That is what we offer.
+What if we were able to communicate or travel across the universe in an instant?
+
+To do so would mean looking past the limitations of physical sciences and physical laws. It would be a great leap.
+
+To do so would mean adopting non-physical sciences and finding deeper understandings of non-physical laws.
+
+That is what we offer.

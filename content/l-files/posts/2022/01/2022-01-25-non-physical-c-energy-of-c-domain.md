@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Technology"]
 lane: "general"
 ---
 
-Non-physical C-energy of C-domain."
-""
-"“The only way to do better is to start beating quantum mechanics.”
+Non-physical C-energy of C-domain.
+
+“The only way to do better is to start beating quantum mechanics.”

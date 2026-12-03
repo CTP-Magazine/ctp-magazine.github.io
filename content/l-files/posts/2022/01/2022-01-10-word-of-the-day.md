@@ -7,5 +7,6 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-Word of the Day:"
-"Metanoia - To change or renew one's mind.
+Word of the Day:
+
+Metanoia - To change or renew one's mind.

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Ok whatever, sometimes you also have to make a freaking point and declare a position or stance to aim your course and bearing. "
-""
-"Even the best of us sometimes grow weary and lose our sense of direction. Don't we?
+Ok whatever, sometimes you also have to make a freaking point and declare a position or stance to aim your course and bearing.
+
+Even the best of us sometimes grow weary and lose our sense of direction. Don't we?

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Fully support exoplanet research. "
-""
-"New real-estate investment opportunities at some point ;)
+Fully support exoplanet research.
+
+New real-estate investment opportunities at some point ;)

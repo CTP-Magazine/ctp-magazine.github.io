@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Article image: The Best UFO Sightings Videos & Encounters Of 2021 - UFO Insight (UFO Insight)"
 ---
 
-More footage from 2021"
-""
-"https://lnkd.in/e5jaDPWK
+More footage from 2021
+
+https://lnkd.in/e5jaDPWK

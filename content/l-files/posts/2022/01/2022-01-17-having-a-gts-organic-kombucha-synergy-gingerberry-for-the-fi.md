@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Product image: Amazon listing"
 ---
 
-Having a GTs Organic Kombucha Synergy Gingerberry for the first time today. "
-""
-"https://lnkd.in/eBeAAMEN
+Having a GTs Organic Kombucha Synergy Gingerberry for the first time today.
+
+https://lnkd.in/eBeAAMEN

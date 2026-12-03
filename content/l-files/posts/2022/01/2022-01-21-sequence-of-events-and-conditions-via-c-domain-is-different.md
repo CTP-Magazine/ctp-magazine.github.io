@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Sequence of Events and Conditions via C-domain is different for every C-body or C-entity Group in physical or P-domain."
-""
-"Various successive C-domain Compression Manifolds and successive P-domain V-points are being filtered by different C-bodies and different C-entity Groups creating and filtering disparate and separate events for different goals and different purposes of said C-entity Groups. "
-""
-"This understanding applies to individuals, organizations, workplace environments, corporations, others.
+Sequence of Events and Conditions via C-domain is different for every C-body or C-entity Group in physical or P-domain.
+
+Various successive C-domain Compression Manifolds and successive P-domain V-points are being filtered by different C-bodies and different C-entity Groups creating and filtering disparate and separate events for different goals and different purposes of said C-entity Groups.
+
+This understanding applies to individuals, organizations, workplace environments, corporations, others.

@@ -7,12 +7,12 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-It would be foolish to discount all P-side sciences. "
-""
-"Drazen was an arrogant prick sometimes (or even often enough), even more so than I may come across (I hope anyway). "
-""
-"Many of my favorite fields of science cover botany, herbology, life sciences, geology, materials sciences and materials processing, industrial chemistry, biochemistry, electrical engineering (though that's not my forte), lasers, and optics. "
-""
-"But plasma physics... whew, that's a field! "
-""
-"Too bad they're still sticking to that outdated Big Bang cosmology model, otherwise.
+It would be foolish to discount all P-side sciences.
+
+Drazen was an arrogant prick sometimes (or even often enough), even more so than I may come across (I hope anyway).
+
+Many of my favorite fields of science cover botany, herbology, life sciences, geology, materials sciences and materials processing, industrial chemistry, biochemistry, electrical engineering (though that's not my forte), lasers, and optics.
+
+But plasma physics... whew, that's a field!
+
+Too bad they're still sticking to that outdated Big Bang cosmology model, otherwise.

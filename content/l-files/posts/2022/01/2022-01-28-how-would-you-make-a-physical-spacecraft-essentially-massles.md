@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-"How would you make a physical spacecraft essentially "massless"?""
-""
-"By the T-Realities Phase Interchange via application of the CTP Energy Cycle.
+"How would you make a physical spacecraft essentially "massless"?"
+
+By the T-Realities Phase Interchange via application of the CTP Energy Cycle.

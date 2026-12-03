@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Useful figures to save for later..."
-""
-"https://lnkd.in/edmQadZn
+Useful figures to save for later...
+
+https://lnkd.in/edmQadZn

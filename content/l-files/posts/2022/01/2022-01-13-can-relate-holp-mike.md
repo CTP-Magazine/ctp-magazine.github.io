@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Can relate, Holp Mike"
-""
-"Congrats on your story.
+Can relate, Holp Mike
+
+Congrats on your story.

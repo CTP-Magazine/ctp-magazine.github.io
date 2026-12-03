@@ -7,12 +7,12 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-It doesn't matter what planet we're on."
-""
-"We as a species require ores and minerals for technology and other industrial applications. "
-""
-"The cellphone or computer monitor you're reading this on requires them for their various components. "
-""
-"Do any of you know that some mining techniques involve open cyanide pits? Crazy, right? Challenges we face these days include how to be more conscientious of their extraction and environmental impact. "
-""
-"If that means ore and mineral extraction becomes too pricey, then, maybe while we're at it we should consider rethinking our financial system as well.
+It doesn't matter what planet we're on.
+
+We as a species require ores and minerals for technology and other industrial applications.
+
+The cellphone or computer monitor you're reading this on requires them for their various components.
+
+Do any of you know that some mining techniques involve open cyanide pits? Crazy, right? Challenges we face these days include how to be more conscientious of their extraction and environmental impact.
+
+If that means ore and mineral extraction becomes too pricey, then, maybe while we're at it we should consider rethinking our financial system as well.

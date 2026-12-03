@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Break from science for a minute..."
-""
-"This is a Channel about an orphan rescue chihuahua named "Donatello" "
-""
-"https://lnkd.in/ecuFNshK
+Break from science for a minute...
+
+This is a Channel about an orphan rescue chihuahua named "Donatello"
+
+https://lnkd.in/ecuFNshK

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-This is an interesting story, to say the least. Also check this out... Las Vegas McCarran Airport has just been renamed Harry Reid Airport."
-""
-"Reid was a mayor of Vegas and a Nevada Senator, though it's still interesting that McCarran has become Reid Airport - the airport with a lot of daily Janet flights to Groom Lake.
+This is an interesting story, to say the least. Also check this out... Las Vegas McCarran Airport has just been renamed Harry Reid Airport.
+
+Reid was a mayor of Vegas and a Nevada Senator, though it's still interesting that McCarran has become Reid Airport - the airport with a lot of daily Janet flights to Groom Lake.

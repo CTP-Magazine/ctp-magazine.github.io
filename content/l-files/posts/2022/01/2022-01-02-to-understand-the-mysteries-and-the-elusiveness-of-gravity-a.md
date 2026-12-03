@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"To understand the mysteries and the elusiveness of Gravity as one of the 4 Fundamental Forces of nature, which is still greatly misunderstood; we must consider Gravity's non-physical properties which originate from the core of non-physical C-domain." -Resofactor"
-""
-"https://lnkd.in/eVHUF9VK
+"To understand the mysteries and the elusiveness of Gravity as one of the 4 Fundamental Forces of nature, which is still greatly misunderstood; we must consider Gravity's non-physical properties which originate from the core of non-physical C-domain." -Resofactor
+
+https://lnkd.in/eVHUF9VK

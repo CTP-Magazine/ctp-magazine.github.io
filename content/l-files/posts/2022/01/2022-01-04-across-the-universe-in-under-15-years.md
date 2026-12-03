@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Across the universe in under 15 years?"
-""
-"https://lnkd.in/e85Q6ZKM
+Across the universe in under 15 years?
+
+https://lnkd.in/e85Q6ZKM

@@ -7,15 +7,16 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-If we consider the HOTS system from 1 Minute Millionaire - I'm more of a Hare, with taking on more Owl tendencies as the years have worked on me. "
-""
-"Where do you find yourself in the HOTS System?"
-""
-"HARE"
-"OWL"
-"TURTLE"
-"or SQUIRREL?"
-""
-""
-""
-"https://lnkd.in/e23_QRVT
+If we consider the HOTS system from 1 Minute Millionaire - I'm more of a Hare, with taking on more Owl tendencies as the years have worked on me.
+
+Where do you find yourself in the HOTS System?
+
+HARE
+
+OWL
+
+TURTLE
+
+or SQUIRREL?
+
+https://lnkd.in/e23_QRVT

@@ -7,6 +7,8 @@ c-domain-topics: ["Music"]
 lane: "music"
 ---
 
-Wow! This guy raised $15 Million dollars "
-"and is off so bad "
-"and on the COMPLETELY WRONG TRACK! lol
+Wow! This guy raised $15 Million dollars
+
+and is off so bad
+
+and on the COMPLETELY WRONG TRACK! lol

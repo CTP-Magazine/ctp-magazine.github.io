@@ -9,20 +9,28 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Tests and experiments I'm working on,"
-"hope to show some of the latest results here over the next few days."
-"Dancing alone In the meantime..."
-""
-""Stranger""
-""
-""Now I am feeling me a stranger"
-"When I looked into your eyes"
-"When I look into your eyes"
-"Just walk, don't talk"
-""
-"So let's just walk"
-"From place to place"
-"As long as we don't talk"
-"Face to face""
-""
-"-Clan of Xymox
+Tests and experiments I'm working on,
+
+hope to show some of the latest results here over the next few days.
+
+Dancing alone In the meantime...
+
+"Stranger"
+
+"Now I am feeling me a stranger
+
+When I looked into your eyes
+
+When I look into your eyes
+
+Just walk, don't talk
+
+So let's just walk
+
+From place to place
+
+As long as we don't talk
+
+Face to face"
+
+-Clan of Xymox

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-The disconnect of current situational events and where things are going to be there will come a time..."
-""
-"Great friends I've made since getting on here and carrying this forward. Thank you all for being a part of it, wherever that is.
+The disconnect of current situational events and where things are going to be there will come a time...
+
+Great friends I've made since getting on here and carrying this forward. Thank you all for being a part of it, wherever that is.

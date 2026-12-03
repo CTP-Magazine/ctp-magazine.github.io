@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Reminds me of something else, "
-"but it's definitely not gravity modulation lol
+Reminds me of something else,
+
+but it's definitely not gravity modulation lol

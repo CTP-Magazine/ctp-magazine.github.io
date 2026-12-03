@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space", "UFOs"]
 lane: "disclosure"
 ---
 
-"Reso, you talk about eventual space-based applications, but what's with the UFOs and the spiritual stuff?""
-""
-"CTP Energy Science is the study of non-phenomena Nikola Tesla predicted would one day be discovered. "
-""
-"That understanding covers a very wide spectrum of subject matters.
+"Reso, you talk about eventual space-based applications, but what's with the UFOs and the spiritual stuff?"
+
+CTP Energy Science is the study of non-phenomena Nikola Tesla predicted would one day be discovered.
+
+That understanding covers a very wide spectrum of subject matters.

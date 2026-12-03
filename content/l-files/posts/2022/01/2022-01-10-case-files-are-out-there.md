@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Case files are out there."
-""
-"https://lnkd.in/eMP8vrq8
+Case files are out there.
+
+https://lnkd.in/eMP8vrq8

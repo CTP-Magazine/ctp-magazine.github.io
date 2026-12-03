@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-And not one of them proposed gigaparsecs possible worth of FTL C-domain Communication or historical off-world contact."
-""
-"Where does that place our supporters?
+And not one of them proposed gigaparsecs possible worth of FTL C-domain Communication or historical off-world contact.
+
+Where does that place our supporters?

@@ -7,9 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"What is the C-energy Realities Exclusionary Principle?""
-""
-"Go out on a dark night sky away from the city. There you will see it. "
-"There you are in the middle of it; the C-domain."
-""
-"C-energy creates millions of non-physical and physical realities, including ours; each defined by its own range of C-energy Frequencies, not visible from another range or reality.
+"What is the C-energy Realities Exclusionary Principle?"
+
+Go out on a dark night sky away from the city. There you will see it.
+
+There you are in the middle of it; the C-domain.
+
+C-energy creates millions of non-physical and physical realities, including ours; each defined by its own range of C-energy Frequencies, not visible from another range or reality.

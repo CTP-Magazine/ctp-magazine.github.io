@@ -7,8 +7,10 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-"Hey Reso, show us more proof!""
-"Oh sure, I was there, and I filmed it, too! lol"
-""
-""Aliens are actually using our Sun to travel around space...""
-"XXX - incorrect.
+"Hey Reso, show us more proof!"
+
+Oh sure, I was there, and I filmed it, too! lol
+
+"Aliens are actually using our Sun to travel around space..."
+
+XXX - incorrect.

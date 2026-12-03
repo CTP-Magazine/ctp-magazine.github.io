@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Other figures I've heard mentioned back and forth over the past few years place ending world hunger around $88 Billion. "
-""
-"Yet best guestimate is the USA has incurred between $8-12 Trillion in new debt since the onset of the Biden Administration.
+Other figures I've heard mentioned back and forth over the past few years place ending world hunger around $88 Billion.
+
+Yet best guestimate is the USA has incurred between $8-12 Trillion in new debt since the onset of the Biden Administration.

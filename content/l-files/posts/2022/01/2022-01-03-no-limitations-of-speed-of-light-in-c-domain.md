@@ -7,7 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-No limitations of Speed of Light, in C-domain. "
-""
-"Worth billions and I'm having a Mike's. "
-"Cheers.
+No limitations of Speed of Light, in C-domain.
+
+Worth billions and I'm having a Mike's.
+
+Cheers.

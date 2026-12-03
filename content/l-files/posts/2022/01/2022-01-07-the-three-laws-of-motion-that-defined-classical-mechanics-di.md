@@ -7,10 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-The Three Laws of Motion that defined Classical Mechanics didn't make Newton a cult leader, did they? "
-""
-"Or did Bernoullis' Principle of Lift make him a cult leader of aeronautics?"
-""
-"Or did E=mc2 make Einstein the High Priest of the Nuclear Age? lol"
-""
-"In time, self-evident expressions are just that.
+The Three Laws of Motion that defined Classical Mechanics didn't make Newton a cult leader, did they?
+
+Or did Bernoullis' Principle of Lift make him a cult leader of aeronautics?
+
+Or did E=mc2 make Einstein the High Priest of the Nuclear Age? lol
+
+In time, self-evident expressions are just that.

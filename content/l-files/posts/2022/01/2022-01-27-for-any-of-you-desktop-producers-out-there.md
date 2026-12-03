@@ -9,7 +9,8 @@ lane: "general"
 placeholder: "Article image: Surge (Surge Synthesizer)"
 ---
 
-For any of you desktop producers out there, "
-"Surge XT was released today."
-""
-"https://lnkd.in/ec-eJVJM
+For any of you desktop producers out there,
+
+Surge XT was released today.
+
+https://lnkd.in/ec-eJVJM

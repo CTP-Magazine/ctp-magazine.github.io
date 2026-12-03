@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-A really interesting guy you should add"
-""
-"https://lnkd.in/eReVRnbt
+A really interesting guy you should add
+
+https://lnkd.in/eReVRnbt

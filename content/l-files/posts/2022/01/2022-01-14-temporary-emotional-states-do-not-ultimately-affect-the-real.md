@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Temporary emotional states do not ultimately affect the reality we experience. They're always in a state of flux."
-""
-"Example... you can be in a great mood, and an event or occurrence can seriously screw up the rest of your day. Or you can hold onto to it or brush it off."
-""
-"Sequence of events do not depend on our opinions, or the opinions of others. Only the conditions via C-domain do.
+Temporary emotional states do not ultimately affect the reality we experience. They're always in a state of flux.
+
+Example... you can be in a great mood, and an event or occurrence can seriously screw up the rest of your day. Or you can hold onto to it or brush it off.
+
+Sequence of events do not depend on our opinions, or the opinions of others. Only the conditions via C-domain do.

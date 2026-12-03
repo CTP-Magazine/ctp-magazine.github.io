@@ -7,8 +7,8 @@ c-domain-topics: ["UFOs"]
 lane: "disclosure"
 ---
 
-There's a lot of fringes "woo woo stuff" about UFOs and other phenomena out there. "
-""
-"About Pleiadians, Ashtar, Galactic Federation of Light, blue avian chicken bird people, and Arcturians, and all kinds of bullshit. "
-""
-"How many of you, or your peers, or anyone else is capable ready to explain the actual non-physical sciences behind the processes to the world today, at large?
+There's a lot of fringes "woo woo stuff" about UFOs and other phenomena out there.
+
+About Pleiadians, Ashtar, Galactic Federation of Light, blue avian chicken bird people, and Arcturians, and all kinds of bullshit.
+
+How many of you, or your peers, or anyone else is capable ready to explain the actual non-physical sciences behind the processes to the world today, at large?

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I have things and equipment malfunctions breaking down all around me this morning."
-""
-""Don't worry, Reso, you got this!" I certainly do! FML lol
+I have things and equipment malfunctions breaking down all around me this morning.
+
+"Don't worry, Reso, you got this!" I certainly do! FML lol

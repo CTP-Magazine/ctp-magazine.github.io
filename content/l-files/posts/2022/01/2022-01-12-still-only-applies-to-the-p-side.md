@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Still only applies to the P-side. "
-""
-"Understanding the greatest mysteries of Gravity requires deeper understandings of the non-physical properties behind gravitational forces and addressing GCA and the C-energy Units."
-""
-"These are key components to eventually applying our science to a variety of planned CTP Energy Gravity Modulation Craft vehicle designs.
+Still only applies to the P-side.
+
+Understanding the greatest mysteries of Gravity requires deeper understandings of the non-physical properties behind gravitational forces and addressing GCA and the C-energy Units.
+
+These are key components to eventually applying our science to a variety of planned CTP Energy Gravity Modulation Craft vehicle designs.

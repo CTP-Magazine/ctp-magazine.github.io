@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-In other words "Life's a bitch!""
-""
-"But her sister Success loves you!
+In other words "Life's a bitch!"
+
+But her sister Success loves you!

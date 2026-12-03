@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-1m in real dollars "
-""
-"https://lnkd.in/eB-BUkNt
+1m in real dollars
+
+https://lnkd.in/eB-BUkNt

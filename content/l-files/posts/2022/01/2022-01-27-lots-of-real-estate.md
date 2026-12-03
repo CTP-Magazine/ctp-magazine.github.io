@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Lots of real estate"
-""
-"https://lnkd.in/eyneixHK
+Lots of real estate
+
+https://lnkd.in/eyneixHK

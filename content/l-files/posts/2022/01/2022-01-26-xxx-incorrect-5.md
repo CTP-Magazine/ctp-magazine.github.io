@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-XXX: Incorrect"
-""
-"Awkward. Clumsy. Inefficient.
+XXX: Incorrect
+
+Awkward. Clumsy. Inefficient.

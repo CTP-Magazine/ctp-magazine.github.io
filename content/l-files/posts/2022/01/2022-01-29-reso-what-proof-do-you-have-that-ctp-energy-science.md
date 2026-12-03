@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-"Reso, what proof do you have that CTP Energy Science works?""
-""
-"Hit up various YouTube videos of various STS missions in low orbit. These crafts are visiting us. CTP Energy Science is part of the processes involved in their operations.
+"Reso, what proof do you have that CTP Energy Science works?"
+
+Hit up various YouTube videos of various STS missions in low orbit. These crafts are visiting us. CTP Energy Science is part of the processes involved in their operations.

@@ -7,13 +7,14 @@ c-domain-topics: ["Neuroscience", "Technology"]
 lane: "general"
 ---
 
-"A second brain for you, forever""
-""
-"https://obsidian.md/"
-""
-"Have any of you ever used Obsidian mark-down?"
-""
-"It's a really fascinating app. "
-"Numerous tutorials on YouTube."
-""
-"#obsidian #obsidianmd #markdown
+"A second brain for you, forever"
+
+https://obsidian.md/
+
+Have any of you ever used Obsidian mark-down?
+
+It's a really fascinating app.
+
+Numerous tutorials on YouTube.
+
+\#obsidian #obsidianmd #markdown

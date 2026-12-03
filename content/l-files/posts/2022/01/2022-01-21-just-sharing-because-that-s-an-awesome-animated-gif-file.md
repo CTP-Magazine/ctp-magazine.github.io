@@ -7,8 +7,8 @@ c-domain-topics: ["Health"]
 lane: "general"
 ---
 
-Just sharing because that's an awesome animated .gif file."
-""
-"Love sharing brilliant images and content such as this. "
-""
-"Illuminating. Uplifting. Healing. Theraputic.
+Just sharing because that's an awesome animated .gif file.
+
+Love sharing brilliant images and content such as this.
+
+Illuminating. Uplifting. Healing. Theraputic.

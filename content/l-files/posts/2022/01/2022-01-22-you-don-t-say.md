@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-You don't say?"
-""
-""Disagreement between the ways we measure the expansion of the universe may have reached a tipping point, which would mean our standard model of the universe is wrong"
+You don't say?
+
+"Disagreement between the ways we measure the expansion of the universe may have reached a tipping point, which would mean our standard model of the universe is wrong"

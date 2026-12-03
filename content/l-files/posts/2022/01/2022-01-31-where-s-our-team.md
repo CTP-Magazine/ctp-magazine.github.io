@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Where's our Team?"
-"Where are our cofounders?
+Where's our Team?
+
+Where are our cofounders?

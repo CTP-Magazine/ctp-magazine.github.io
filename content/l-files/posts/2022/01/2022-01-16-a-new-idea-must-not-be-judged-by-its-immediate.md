@@ -7,4 +7,4 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-“A new idea must not be judged by its immediate results.” - Nikola Tesla, My Inventions
+“A new idea must not be judged by its immediate results.” - Nikola Tesla, My Inventions

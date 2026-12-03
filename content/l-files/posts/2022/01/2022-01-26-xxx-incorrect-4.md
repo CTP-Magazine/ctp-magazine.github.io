@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-XXX: Incorrect"
-""
-"It's not an equation, it's an expression.
+XXX: Incorrect
+
+It's not an equation, it's an expression.

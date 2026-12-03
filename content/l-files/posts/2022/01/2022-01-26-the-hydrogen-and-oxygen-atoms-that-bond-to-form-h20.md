@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-The hydrogen and oxygen atoms that bond to form H20 come from the same place all original physical matter in the universe does; the C-domain. "
-""
-""The origin of water on our planet is a hot question"
+The hydrogen and oxygen atoms that bond to form H20 come from the same place all original physical matter in the universe does; the C-domain.
+
+"The origin of water on our planet is a hot question"

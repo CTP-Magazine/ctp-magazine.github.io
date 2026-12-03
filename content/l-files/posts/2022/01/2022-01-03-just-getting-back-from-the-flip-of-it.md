@@ -7,10 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Just getting back from the flip of it."
-""
-"Sooooo not going to worry or stress about anything if I can help it."
-""
-"May just screw off for awhile a do _nothing_, except contemplate the deeper meanings of a club soda. "
-""
-"Good morning all. Cheers.
+Just getting back from the flip of it.
+
+Sooooo not going to worry or stress about anything if I can help it.
+
+May just screw off for awhile a do _nothing_, except contemplate the deeper meanings of a club soda.
+
+Good morning all. Cheers.

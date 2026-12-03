@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Grade A class. "
-""
-"Thank you Isabel the sharing.
+Grade A class.
+
+Thank you Isabel the sharing.

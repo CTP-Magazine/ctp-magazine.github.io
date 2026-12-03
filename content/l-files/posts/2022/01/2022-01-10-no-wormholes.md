@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-No wormholes."
-""
-"https://lnkd.in/eYgDQ3Mi
+No wormholes.
+
+https://lnkd.in/eYgDQ3Mi

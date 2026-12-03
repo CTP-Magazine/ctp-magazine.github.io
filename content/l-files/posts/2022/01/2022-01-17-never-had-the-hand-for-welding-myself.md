@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Never had the hand for welding, myself. "
-""
-"I was always fascinated most with gas tungsten arc welding with the plasma torch, and the combination with the tungsten rod."
-""
-"Among the cleanest welds, there are. Cleaner than SMAW (Shielded Metal Arc Welding). No flux byproducts to clean up after.
+Never had the hand for welding, myself.
+
+I was always fascinated most with gas tungsten arc welding with the plasma torch, and the combination with the tungsten rod.
+
+Among the cleanest welds, there are. Cleaner than SMAW (Shielded Metal Arc Welding). No flux byproducts to clean up after.

@@ -7,14 +7,14 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-LinkedIn in some ways is an interesting social experiment, itself. "
-""
-"You can post a Post, with divisive intentions, intentionally troll disparate demographics, bleed the same said Posts for emotional reactions, more squabble, and instigate more squabble over partisan or other demographic lines. "
-""
-"I've witnessed it already. One post I've made some time back regarding California wildfires received over 10,000 views and got back all kinds of static on the wire."
-""
-"Post something regarding higher thought or higher-order CTP Energy Science concepts; average 30-100 views in comparison."
-""
-"Claim presented as case file evidence regarding the nature of consciousness. "
-""
-"I wonder how My Little Pony memes would perform in similar testing?
+LinkedIn in some ways is an interesting social experiment, itself.
+
+You can post a Post, with divisive intentions, intentionally troll disparate demographics, bleed the same said Posts for emotional reactions, more squabble, and instigate more squabble over partisan or other demographic lines.
+
+I've witnessed it already. One post I've made some time back regarding California wildfires received over 10,000 views and got back all kinds of static on the wire.
+
+Post something regarding higher thought or higher-order CTP Energy Science concepts; average 30-100 views in comparison.
+
+Claim presented as case file evidence regarding the nature of consciousness.
+
+I wonder how My Little Pony memes would perform in similar testing?

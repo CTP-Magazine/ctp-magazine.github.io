@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I'm in good mood this morning. "
-""
-"Whatever you're doing, blessings and such.
+I'm in good mood this morning.
+
+Whatever you're doing, blessings and such.

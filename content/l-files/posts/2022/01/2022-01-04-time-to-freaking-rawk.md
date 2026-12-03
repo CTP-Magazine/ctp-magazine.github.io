@@ -9,8 +9,8 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Time to freaking rAWK"
-""
-"Progress going forward. Love Rotersand."
-""
-""Above us, the lightning, the fire!"
+Time to freaking rAWK
+
+Progress going forward. Love Rotersand.
+
+"Above us, the lightning, the fire!"

@@ -7,16 +7,16 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Current physical sciences understandings of limitations of Speed of Light. "
-""
-""Faster-than-light"
-""
-"Faster-than-light travel and communication are the conjectural propagation of matter or information faster than the speed of light. "
-""
-"The special theory of relativity implies that only particles with zero rest mass may travel at the speed of light, and that nothing may travel faster.""
-""
-"(https://lnkd.in/eGHpDQga)"
-""
-"CTP Energy Science:"
-""
-""There are no limitations of Speed of Light, in C-domain, as it applies to Einstein's Theory of Special Relativity"
+Current physical sciences understandings of limitations of Speed of Light.
+
+"Faster-than-light
+
+Faster-than-light travel and communication are the conjectural propagation of matter or information faster than the speed of light.
+
+The special theory of relativity implies that only particles with zero rest mass may travel at the speed of light, and that nothing may travel faster."
+
+[link](https://lnkd.in/eGHpDQga)
+
+CTP Energy Science:
+
+"There are no limitations of Speed of Light, in C-domain, as it applies to Einstein's Theory of Special Relativity"

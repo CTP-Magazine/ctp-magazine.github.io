@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Modal Electronics team design mind-warping, soul breaking, vibing electronic musical instruments. "
-""
-"Video by Venus Theory
+Modal Electronics team design mind-warping, soul breaking, vibing electronic musical instruments.
+
+Video by Venus Theory

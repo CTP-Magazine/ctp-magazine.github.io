@@ -7,4 +7,4 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"If your hate could be turned into electricity, it would light up the whole world." - Nikola Tesla
+"If your hate could be turned into electricity, it would light up the whole world." - Nikola Tesla

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"In the City of Light, where angels play...""
-""
-"https://lnkd.in/eGWz5ZzV
+"In the City of Light, where angels play..."
+
+https://lnkd.in/eGWz5ZzV

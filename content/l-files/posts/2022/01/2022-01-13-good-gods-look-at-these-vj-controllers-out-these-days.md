@@ -9,8 +9,8 @@ lane: "general"
 placeholder: "Article image: Yaeltex \u2013 Custom MIDI Controllers, Built for How You Play (Yaeltex)"
 ---
 
-Good gods, look at these VJ controllers out these days."
-""
-"https://yaeltex.com/ "
-""
-"#vj #club #dancemusic #dancing #events #concerts
+Good gods, look at these VJ controllers out these days.
+
+https://yaeltex.com/
+
+\#vj #club #dancemusic #dancing #events #concerts

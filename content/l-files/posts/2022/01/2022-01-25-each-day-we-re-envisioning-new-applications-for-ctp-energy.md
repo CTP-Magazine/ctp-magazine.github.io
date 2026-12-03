@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Business"]
 lane: "general"
 ---
 
-Each day we're  envisioning new applications for CTP Energy Science and new innovations for the service of humanity."
-""
-"I would gladly suggest networking with Alfredo if you're in need of similar coaching or peer support.
+Each day we're  envisioning new applications for CTP Energy Science and new innovations for the service of humanity.
+
+I would gladly suggest networking with Alfredo if you're in need of similar coaching or peer support.

@@ -7,6 +7,6 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-Everyone is responsible for their own Thought."
-""
-"#thinking #thinkingahead
+Everyone is responsible for their own Thought.
+
+\#thinking #thinkingahead

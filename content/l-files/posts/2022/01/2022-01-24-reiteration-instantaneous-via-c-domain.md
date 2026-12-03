@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Reiteration: instantaneous via C-domain. "
-""
-"https://lnkd.in/eMrHrPbA
+Reiteration: instantaneous via C-domain.
+
+https://lnkd.in/eMrHrPbA

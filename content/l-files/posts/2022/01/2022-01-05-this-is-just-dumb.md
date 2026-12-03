@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-This is just dumb. "
-"I can't even begin to convey it. "
-""
-"https://lnkd.in/eW6i9jDm
+This is just dumb.
+
+I can't even begin to convey it.
+
+https://lnkd.in/eW6i9jDm

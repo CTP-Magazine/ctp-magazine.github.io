@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Sometimes you just need one breakthrough."
-""
-"Hope you get yours.
+Sometimes you just need one breakthrough.
+
+Hope you get yours.

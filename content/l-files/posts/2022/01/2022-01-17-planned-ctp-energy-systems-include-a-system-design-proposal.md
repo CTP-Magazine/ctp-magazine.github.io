@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Planned CTP Energy Systems include a system design proposal called the C-Domain Communicator™. A number of various models and designs are planned."
-""
-"Such a system would utilize C-energy to communicate with anyone via C-domain, regardless of physical distance or reality involved.
+Planned CTP Energy Systems include a system design proposal called the C-Domain Communicator™. A number of various models and designs are planned.
+
+Such a system would utilize C-energy to communicate with anyone via C-domain, regardless of physical distance or reality involved.

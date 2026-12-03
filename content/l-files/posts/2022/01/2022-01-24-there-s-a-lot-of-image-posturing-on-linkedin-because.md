@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-There's a lot of image posturing on LinkedIn because we're all "selling something" and we want everyone to want what we have to sell and offer. "
-""
-"We're "personal brands" and "personal branding". And some of us look better and sound better doing it than others."
-""
-"A world of human widgets. lol
+There's a lot of image posturing on LinkedIn because we're all "selling something" and we want everyone to want what we have to sell and offer.
+
+We're "personal brands" and "personal branding". And some of us look better and sound better doing it than others.
+
+A world of human widgets. lol

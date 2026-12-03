@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Reso, you're doing something wrong on LinkedIn!" - image consultant says. "
-""
-"Proudly, every freaking day."
-""
-"And these sunglasses give me a headache.
+"Reso, you're doing something wrong on LinkedIn!" - image consultant says.
+
+Proudly, every freaking day.
+
+And these sunglasses give me a headache.

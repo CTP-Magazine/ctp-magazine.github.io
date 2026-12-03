@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-My focus, in addition to studies and breakthroughs, towards practical real-world applications that everyone will one day be able to use one day; is bridging the gaps between physical and non-physical worlds of  C-domain and bridging the gaps between space-time, itself."
-""
-"Who talks like this? <_<
+My focus, in addition to studies and breakthroughs, towards practical real-world applications that everyone will one day be able to use one day; is bridging the gaps between physical and non-physical worlds of  C-domain and bridging the gaps between space-time, itself.
+
+Who talks like this? <_<

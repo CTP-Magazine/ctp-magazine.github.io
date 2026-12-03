@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-It's definitely an interesting process."
-""
-"Failed one of my experiments just the other day, however, also proved Rule 10 of CTP Energy Science was correct."
-""
-"Thus, failure can actually be a success of its own!
+It's definitely an interesting process.
+
+Failed one of my experiments just the other day, however, also proved Rule 10 of CTP Energy Science was correct.
+
+Thus, failure can actually be a success of its own!

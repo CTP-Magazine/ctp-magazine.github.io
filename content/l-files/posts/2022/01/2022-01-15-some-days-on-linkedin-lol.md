@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Some days on LinkedIn lol"
-""
-"https://lnkd.in/edD7whSW
+Some days on LinkedIn lol
+
+https://lnkd.in/edD7whSW

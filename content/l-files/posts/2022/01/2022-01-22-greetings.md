@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Greetings. "
-"Pleased to meet you. :)
+Greetings.
+
+Pleased to meet you. :)

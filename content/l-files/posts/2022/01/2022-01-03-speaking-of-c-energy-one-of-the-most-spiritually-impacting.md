@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Food"]
 lane: "general"
 ---
 
-Speaking of C-energy... one of the most spiritually impacting moments that set off 2022, was a late-night beer run to my local corner convenience store."
-""
-"I hope that guy makes out ok in the grand scheme of things. It's moments like that where the real blessings are."
-""
-"My heart to all of humanity, from C-domain.
+Speaking of C-energy... one of the most spiritually impacting moments that set off 2022, was a late-night beer run to my local corner convenience store.
+
+I hope that guy makes out ok in the grand scheme of things. It's moments like that where the real blessings are.
+
+My heart to all of humanity, from C-domain.

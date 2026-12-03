@@ -7,10 +7,14 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Some of these TED talks at times really seem to me to try to pigeonhole character archetypes into "Good" or "Bad" zones. "
-""
-"Btw - you suck. No, you really do. You suck."
-"You're doing something wrong on LinkedIn."
-"Feel deficient. "
-"Btw - my consulting services can help you feel less deficient."
-"<_<
+Some of these TED talks at times really seem to me to try to pigeonhole character archetypes into "Good" or "Bad" zones.
+
+Btw - you suck. No, you really do. You suck.
+
+You're doing something wrong on LinkedIn.
+
+Feel deficient.
+
+Btw - my consulting services can help you feel less deficient.
+
+<_<

@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Yes, failing each day."
-""
-"Oh, and I can't wait for the days when we're stuck not getting the expected C-energy Amplification Levels we were expecting in cold tests. "
-""
-""But if you're working with non-physical C-energy, how can you get to it?" Very good question. I'll have to think about it.
+Yes, failing each day.
+
+Oh, and I can't wait for the days when we're stuck not getting the expected C-energy Amplification Levels we were expecting in cold tests.
+
+"But if you're working with non-physical C-energy, how can you get to it?" Very good question. I'll have to think about it.

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Yes, great! Applaud!"
-""
-"They have their own discoveries to make, and so do we!
+Yes, great! Applaud!
+
+They have their own discoveries to make, and so do we!

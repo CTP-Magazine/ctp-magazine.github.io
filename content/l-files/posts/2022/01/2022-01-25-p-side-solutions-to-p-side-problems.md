@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-P-side solutions to P-side problems. "
-"C-side solutions to C-side problems.
+P-side solutions to P-side problems.
+
+C-side solutions to C-side problems.

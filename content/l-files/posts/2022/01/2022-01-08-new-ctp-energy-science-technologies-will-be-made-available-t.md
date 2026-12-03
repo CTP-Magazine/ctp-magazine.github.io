@@ -7,8 +7,8 @@ c-domain-topics: ["CTP", "Space", "Neuroscience"]
 lane: "space"
 ---
 
-New CTP Energy Science technologies will be made available to all developing regions. "
-""
-"If we are to be "Custodians of the Earth", we must also become "Custodians of our Thought" and caregivers. "
-""
-"New CTP Energy Sciences working with the GCF of the planet Earth at its core, will spearhead new advances into even localized farming activities. Revitalized.
+New CTP Energy Science technologies will be made available to all developing regions.
+
+If we are to be "Custodians of the Earth", we must also become "Custodians of our Thought" and caregivers.
+
+New CTP Energy Sciences working with the GCF of the planet Earth at its core, will spearhead new advances into even localized farming activities. Revitalized.

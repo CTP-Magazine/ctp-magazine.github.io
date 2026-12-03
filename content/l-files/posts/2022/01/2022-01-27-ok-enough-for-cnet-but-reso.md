@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Ok enough for CNET, but Reso..."
-""You're doing something wrong on LinkedIn""
-""
-"https://lnkd.in/esE-d6vK
+Ok enough for CNET, but Reso...
+
+"You're doing something wrong on LinkedIn"
+
+https://lnkd.in/esE-d6vK

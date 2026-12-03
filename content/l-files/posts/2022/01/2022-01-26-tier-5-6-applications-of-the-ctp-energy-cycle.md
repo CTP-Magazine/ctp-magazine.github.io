@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Article image: 45 Years Ago, a UFO Sighting In Costa Rica Impressed The World (Q Costa Rica)"
 ---
 
-Tier 5-6 applications of the CTP Energy Cycle"
-""
-"https://lnkd.in/ezF3kQk7
+Tier 5-6 applications of the CTP Energy Cycle
+
+https://lnkd.in/ezF3kQk7

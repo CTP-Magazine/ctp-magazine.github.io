@@ -7,11 +7,12 @@ c-domain-topics: ["Health"]
 lane: "general"
 ---
 
-I can talk to a wall for days about cynicism. "
-""
-"So many "We want proof, Reso!""
-""
-"Duckduckgo spontaneous healing. "
-"We understand the process exactly."
-""
-"https://lnkd.in/ebW7up7j
+I can talk to a wall for days about cynicism.
+
+So many "We want proof, Reso!"
+
+Duckduckgo spontaneous healing.
+
+We understand the process exactly.
+
+https://lnkd.in/ebW7up7j

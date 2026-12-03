@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Thinking about a new marketing slogan..."
-""
-""You could travel the universe by 20% or less by switching to CTP"
+Thinking about a new marketing slogan...
+
+"You could travel the universe by 20% or less by switching to CTP"

@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Reso, what the H are you talking about sometimes?""
-""
-"Beats me, I wish someone could explain it to me."
-"<_<
+"Reso, what the H are you talking about sometimes?"
+
+Beats me, I wish someone could explain it to me.
+
+<_<

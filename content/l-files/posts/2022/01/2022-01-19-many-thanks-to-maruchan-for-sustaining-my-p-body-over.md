@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Many thanks to Maruchan for sustaining my P-body over these years."
-""
-"https://www.maruchan.com/
+Many thanks to Maruchan for sustaining my P-body over these years.
+
+https://www.maruchan.com/

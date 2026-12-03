@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-This popped up on my YouTube playlists threads so, whatever n stuff"
-""
-"https://lnkd.in/e3rK3P7B
+This popped up on my YouTube playlists threads so, whatever n stuff
+
+https://lnkd.in/e3rK3P7B

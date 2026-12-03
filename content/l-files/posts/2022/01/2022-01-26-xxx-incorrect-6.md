@@ -9,9 +9,10 @@ lane: "general"
 placeholder: "Article image: We\u2019re Fired Up! Gateway\u2019s Propulsion System Passes First Test - NASA (NASA)"
 ---
 
-XXX: Incorrect"
-""
-""Reso, you say these things are always "going in the wrong direction" Why is that?""
-""
-"Yes, my loves, why is that, indeed? "
-"Wouldn't you like to know?
+XXX: Incorrect
+
+"Reso, you say these things are always "going in the wrong direction" Why is that?"
+
+Yes, my loves, why is that, indeed?
+
+Wouldn't you like to know?

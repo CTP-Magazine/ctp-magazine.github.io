@@ -9,14 +9,16 @@ lane: "general"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-"Read the book" lol "
-"I loved this series as a kid. "
-""
-"Some of our research involves crossing over into these areas "
-"and explaining or considering what's actually going on from a different perspective."
-""
-"We pretty much understand what's going on in all of the case files presented here."
-""
-"What we're working on isn't just about technologies and systems."
-""
-"Most of our research is about the study of and delving into the very nature of reality.
+"Read the book" lol
+
+I loved this series as a kid.
+
+Some of our research involves crossing over into these areas
+
+and explaining or considering what's actually going on from a different perspective.
+
+We pretty much understand what's going on in all of the case files presented here.
+
+What we're working on isn't just about technologies and systems.
+
+Most of our research is about the study of and delving into the very nature of reality.

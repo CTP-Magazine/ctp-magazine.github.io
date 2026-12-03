@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-You don't say?"
-""
-"https://lnkd.in/emkPedM6
+You don't say?
+
+https://lnkd.in/emkPedM6

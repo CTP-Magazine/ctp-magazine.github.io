@@ -7,6 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-In the days that come... collapse or expand."
-"Darkness or Light. "
-"It's really not that complex the position we have to choose.
+In the days that come... collapse or expand.
+
+Darkness or Light.
+
+It's really not that complex the position we have to choose.

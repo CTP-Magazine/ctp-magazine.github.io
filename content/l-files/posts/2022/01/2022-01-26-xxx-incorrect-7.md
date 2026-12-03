@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Image for the linked article \u2014 description to be filled in."
 ---
 
-XXX: Incorrect"
-""
-"Non-physical C-energy and C-energy Frequencies of C-domain.
+XXX: Incorrect
+
+Non-physical C-energy and C-energy Frequencies of C-domain.

@@ -7,5 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Question: "But how did those stars form?""
-"Answer: "Via the conversion process of the CTP Energy Cycle"
+Question: "But how did those stars form?"
+
+Answer: "Via the conversion process of the CTP Energy Cycle"

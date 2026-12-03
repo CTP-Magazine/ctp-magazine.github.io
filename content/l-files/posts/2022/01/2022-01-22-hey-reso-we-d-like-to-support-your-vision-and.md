@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Hey Reso, we'd like to support your vision and empower your company, and research! How can we assist!?""
-""
-"I don't know, you're the freaking experts and professionals in your fields. You tell me.
+"Hey Reso, we'd like to support your vision and empower your company, and research! How can we assist!?"
+
+I don't know, you're the freaking experts and professionals in your fields. You tell me.

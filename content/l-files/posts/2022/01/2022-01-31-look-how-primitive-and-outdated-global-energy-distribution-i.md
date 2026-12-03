@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Look how primitive and outdated global energy distribution is. "
-""
-"Physical wire-based conductance.
+Look how primitive and outdated global energy distribution is.
+
+Physical wire-based conductance.

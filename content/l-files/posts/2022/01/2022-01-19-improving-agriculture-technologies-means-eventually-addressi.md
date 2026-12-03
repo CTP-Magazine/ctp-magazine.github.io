@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Improving agriculture technologies means eventually addressing spiritual technologies that apply to the non-physical C-side of physical reality. "
-""
-"At present-day no other companies or planned innovations out there are addressing this issue.
+Improving agriculture technologies means eventually addressing spiritual technologies that apply to the non-physical C-side of physical reality.
+
+At present-day no other companies or planned innovations out there are addressing this issue.

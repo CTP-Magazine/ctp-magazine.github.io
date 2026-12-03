@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-If there's anyone from the mid-east I'd love to work with, in the future, is this gentleman. "
-""
-"https://lnkd.in/ecPibRZq
+If there's anyone from the mid-east I'd love to work with, in the future, is this gentleman.
+
+https://lnkd.in/ecPibRZq

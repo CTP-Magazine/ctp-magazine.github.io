@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-This is one that's going to stump many..."
-""
-""How would you design a reactionless propulsion system?"
+This is one that's going to stump many...
+
+"How would you design a reactionless propulsion system?"

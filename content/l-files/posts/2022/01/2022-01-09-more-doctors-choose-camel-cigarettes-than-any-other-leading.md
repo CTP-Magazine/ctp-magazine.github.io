@@ -1,5 +1,5 @@
 ---
-title: "More Doctors Choose CAMEL Cigarettes Than Any Other Leading Cigarette Brand Lol"
+title: "More Doctors Choose Camel Cigarettes Than Any Other Leading Cigarette Brand Lol"
 date: 2022-01-09T22:17:29-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6886068425421074432"
 hashtags: []

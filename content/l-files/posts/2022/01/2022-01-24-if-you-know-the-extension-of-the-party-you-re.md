@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"If you know the extension of the party you're trying to reach, please press the pound sign, now followed by the numbers of the extension."
-""
-"If you require additional support, please press 1."
+"If you know the extension of the party you're trying to reach, please press the pound sign, now followed by the numbers of the extension.
+
+If you require additional support, please press 1."

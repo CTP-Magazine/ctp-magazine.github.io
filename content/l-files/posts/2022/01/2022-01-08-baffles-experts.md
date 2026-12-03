@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Baffles experts""
-""
-"https://lnkd.in/e-GiQgD8
+"Baffles experts"
+
+https://lnkd.in/e-GiQgD8

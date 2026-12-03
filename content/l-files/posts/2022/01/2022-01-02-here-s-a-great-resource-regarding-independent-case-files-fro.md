@@ -9,8 +9,8 @@ lane: "general"
 placeholder: "Article image: UFO EVIDENCE - Scientific Study of the UFO Phenomenon (UFO Evidence)"
 ---
 
-Here's a great resource regarding independent case files from numerous third parties that have interacted with various phenomena."
-""
-"Of all tiers along with the Hynek Scale - CE2 is the one that interests me the most, in that it leaves physical traces that can be studied and confirmed, empirically. "
-""
-"https://lnkd.in/eyhqavTY
+Here's a great resource regarding independent case files from numerous third parties that have interacted with various phenomena.
+
+Of all tiers along with the Hynek Scale - CE2 is the one that interests me the most, in that it leaves physical traces that can be studied and confirmed, empirically.
+
+https://lnkd.in/eyhqavTY

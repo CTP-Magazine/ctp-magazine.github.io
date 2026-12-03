@@ -9,6 +9,6 @@ lane: "general"
 placeholder: "Article image: TooCoolToBeeTrue (TooCoolToBeTrue)"
 ---
 
-Stretch marks, wrinkles, and skin elasticity issues can also one day be "rephased" and "recoded" by - you guessed it, non-physical C-side applications."
-""
-"Some days I feel like I speaking into an air fan set on High.
+Stretch marks, wrinkles, and skin elasticity issues can also one day be "rephased" and "recoded" by - you guessed it, non-physical C-side applications.
+
+Some days I feel like I speaking into an air fan set on High.

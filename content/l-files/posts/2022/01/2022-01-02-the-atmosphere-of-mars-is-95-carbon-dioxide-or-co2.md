@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Space"]
 lane: "space"
 ---
 
-The atmosphere of Mars is 95% Carbon Dioxide or CO2. That means there's oxygen already there to work with."
-""
-"Via understandings of CTP Energy Science, we will one day be able to break the chemical bonds from the non-physical C-side, and terraform Mars' atmosphere into breathable air with a network of CEMAS Amplifiers.
+The atmosphere of Mars is 95% Carbon Dioxide or CO2. That means there's oxygen already there to work with.
+
+Via understandings of CTP Energy Science, we will one day be able to break the chemical bonds from the non-physical C-side, and terraform Mars' atmosphere into breathable air with a network of CEMAS Amplifiers.

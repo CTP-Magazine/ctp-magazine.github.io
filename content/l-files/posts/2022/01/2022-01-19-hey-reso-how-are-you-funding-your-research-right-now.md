@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Food"]
 lane: "general"
 ---
 
-"Hey Reso, how are you funding your research right now?""
-""
-"With sticks of chewing gum and cups of coffee. Sounds like a good name of a chapter for one of the various CTP Energy books.
+"Hey Reso, how are you funding your research right now?"
+
+With sticks of chewing gum and cups of coffee. Sounds like a good name of a chapter for one of the various CTP Energy books.

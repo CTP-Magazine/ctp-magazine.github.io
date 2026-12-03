@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-That Reso is a real jerk sometimes while filtering events via C-domain and bridging across the various Compression Manifolds."
-""
-"lol
+That Reso is a real jerk sometimes while filtering events via C-domain and bridging across the various Compression Manifolds.
+
+lol

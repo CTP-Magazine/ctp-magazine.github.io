@@ -7,14 +7,18 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Here's a good example of pseudo-science:"
-""
-"Many of your sciences and present-day understandings,"
-"regarding the elusive properties of gravitational forces."
-""
-"Current limitations and understandings of physical sciences;"
-"the idea that anti-gravitic propulsion "
-"will be achieved just by manipulation of physical forces alone."
-""
-"Gravity modulation propulsion among other considerations"
-"involves +/- GCA modulation of non-physical forces.
+Here's a good example of pseudo-science:
+
+Many of your sciences and present-day understandings,
+
+regarding the elusive properties of gravitational forces.
+
+Current limitations and understandings of physical sciences;
+
+the idea that anti-gravitic propulsion
+
+will be achieved just by manipulation of physical forces alone.
+
+Gravity modulation propulsion among other considerations
+
+involves +/- GCA modulation of non-physical forces.

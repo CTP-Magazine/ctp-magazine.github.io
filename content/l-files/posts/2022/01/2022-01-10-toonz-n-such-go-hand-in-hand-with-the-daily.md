@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Toonz n such go hand in hand with the daily and nightly"
-""
-"https://lnkd.in/e-BCxACe
+Toonz n such go hand in hand with the daily and nightly
+
+https://lnkd.in/e-BCxACe

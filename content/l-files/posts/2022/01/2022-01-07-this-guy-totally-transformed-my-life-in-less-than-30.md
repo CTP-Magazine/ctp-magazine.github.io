@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-This guy totally transformed my life in less than 30 seconds, all way from C-domain."
-""
-"https://lnkd.in/e4B3RZB3
+This guy totally transformed my life in less than 30 seconds, all way from C-domain.
+
+https://lnkd.in/e4B3RZB3

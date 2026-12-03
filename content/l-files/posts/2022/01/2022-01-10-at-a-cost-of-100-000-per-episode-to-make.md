@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-At a cost of $100,000 per episode to make, too. lol"
-""
-"https://lnkd.in/eQq27-SU
+At a cost of $100,000 per episode to make, too. lol
+
+https://lnkd.in/eQq27-SU

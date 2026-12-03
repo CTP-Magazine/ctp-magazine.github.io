@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-They'll never be able "Newtonian" their way across the Light Barrier Threshold. "
-""
-"https://lnkd.in/eU8cncA3
+They'll never be able "Newtonian" their way across the Light Barrier Threshold.
+
+https://lnkd.in/eU8cncA3

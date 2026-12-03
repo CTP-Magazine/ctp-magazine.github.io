@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I soooooo don't want to work today."
-"What about you?
+I soooooo don't want to work today.
+
+What about you?

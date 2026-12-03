@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-The Unified Field Theory isn't an equation."
-""
-"It's one simple elegant expression: CTP.
+The Unified Field Theory isn't an equation.
+
+It's one simple elegant expression: CTP.

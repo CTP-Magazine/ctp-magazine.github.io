@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Hey Reso, when are you going to take us up in that excursion vehicle?""
-""
-"We haven't even broken through first wave crowd-sourcing yet lol
+"Hey Reso, when are you going to take us up in that excursion vehicle?"
+
+We haven't even broken through first wave crowd-sourcing yet lol

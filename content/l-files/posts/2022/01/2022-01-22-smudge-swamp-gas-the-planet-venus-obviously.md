@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-"smudge" "swamp gas" "the planet Venus" obviously."
-""
-"To me, it seems that the skeptics and the gaslighters are the freaking ones out of touch with reality.
+"smudge" "swamp gas" "the planet Venus" obviously.
+
+To me, it seems that the skeptics and the gaslighters are the freaking ones out of touch with reality.

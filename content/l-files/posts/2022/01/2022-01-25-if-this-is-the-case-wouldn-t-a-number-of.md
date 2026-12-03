@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-If this is the case, wouldn't a number of emissions free CTP Energy Systems qualify for "something"?"
-""
-"We have to test and do a lot of R&D to get there.
+If this is the case, wouldn't a number of emissions free CTP Energy Systems qualify for "something"?
+
+We have to test and do a lot of R&D to get there.

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Rather amazing coincidence, isn't it? "
-""
-"Just as we're on the verge of crossing the threshold to a new era, and a new Renaissance of spiritual potential, a global pandemic hits in an effort to only drive us further into the darkness and fears of our own minds?
+Rather amazing coincidence, isn't it?
+
+Just as we're on the verge of crossing the threshold to a new era, and a new Renaissance of spiritual potential, a global pandemic hits in an effort to only drive us further into the darkness and fears of our own minds?

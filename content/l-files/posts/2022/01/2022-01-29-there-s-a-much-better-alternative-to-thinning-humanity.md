@@ -7,5 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-There's a much better alternative to "thinning" humanity, "
-"and that is expansion via C-domain.
+There's a much better alternative to "thinning" humanity,
+
+and that is expansion via C-domain.

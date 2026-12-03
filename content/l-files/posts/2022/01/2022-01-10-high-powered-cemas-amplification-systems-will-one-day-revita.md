@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-High-powered CEMAS Amplification systems will one day revitalize the C & P-body, both. "
-""
-"New non-invasive advances in joint-pain relief, physical mitigation, and revitalization will be realized.
+High-powered CEMAS Amplification systems will one day revitalize the C & P-body, both.
+
+New non-invasive advances in joint-pain relief, physical mitigation, and revitalization will be realized.

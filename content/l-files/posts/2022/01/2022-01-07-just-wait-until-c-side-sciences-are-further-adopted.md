@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Just wait until C-side sciences are further adopted. "
-"We will create miracles out of nothing.
+Just wait until C-side sciences are further adopted.
+
+We will create miracles out of nothing.

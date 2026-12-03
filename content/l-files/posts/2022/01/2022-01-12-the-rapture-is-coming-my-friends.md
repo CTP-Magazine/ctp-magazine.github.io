@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-The Rapture is coming my friends."
-"The Science of God is here.
+The Rapture is coming my friends.
+
+The Science of God is here.

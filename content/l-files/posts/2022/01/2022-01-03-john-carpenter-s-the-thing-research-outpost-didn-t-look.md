@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-John Carpenter's "The Thing" research outpost didn't look this freaking cool! OMG! xD"
-""
-"I just burst a C-energy Unit! :P
+John Carpenter's "The Thing" research outpost didn't look this freaking cool! OMG! xD
+
+I just burst a C-energy Unit! :P

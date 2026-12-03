@@ -7,10 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-How many electrical socket wall outlets do you have in your home, in all of the various rooms of your home? They're all for something and have a purpose. "
-""
-"The same could be said for the numerous areas of our fields of research. "
-" "
-""
-""
-"https://lnkd.in/eDKr7BxJ
+How many electrical socket wall outlets do you have in your home, in all of the various rooms of your home? They're all for something and have a purpose.
+
+The same could be said for the numerous areas of our fields of research.
+
+https://lnkd.in/eDKr7BxJ

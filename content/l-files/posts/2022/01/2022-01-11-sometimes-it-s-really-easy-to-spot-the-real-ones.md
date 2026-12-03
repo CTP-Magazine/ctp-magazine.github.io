@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Sometimes it's really easy to spot the real ones from the fake ones lol"
-""
-"https://lnkd.in/eTHVwBxR
+Sometimes it's really easy to spot the real ones from the fake ones lol
+
+https://lnkd.in/eTHVwBxR

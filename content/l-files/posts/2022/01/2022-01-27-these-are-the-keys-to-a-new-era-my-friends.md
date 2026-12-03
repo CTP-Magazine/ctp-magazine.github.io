@@ -1,5 +1,5 @@
 ---
-title: "These Are the Keys to a New Era, My Friends. the Keys to the Universe, Itself: The CTP Energy. the v"
+title: "These Are the Keys to a New Era, My Friends. The Keys to the Universe, Itself: The CTP Energy. The v"
 date: 2022-01-27T07:56:47-05:00
 permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A6892374805811646465"
 hashtags: []

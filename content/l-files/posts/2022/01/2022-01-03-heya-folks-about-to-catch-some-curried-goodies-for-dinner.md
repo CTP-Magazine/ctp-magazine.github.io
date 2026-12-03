@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Heya folks, about to catch some curried goodies for dinner."
-""
-"Before I go, just wanted to give you all a heads-up;"
-""
-"If any of you folks liked "The X-files" what we plan to roll out will be even more amazing. More to come.
+Heya folks, about to catch some curried goodies for dinner.
+
+Before I go, just wanted to give you all a heads-up;
+
+If any of you folks liked "The X-files" what we plan to roll out will be even more amazing. More to come.

@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-10 years of exponential discovery await. "
-""
-"I am getting dicked around by "
-""Sorry, thank you. See you later."
+10 years of exponential discovery await.
+
+I am getting dicked around by
+
+"Sorry, thank you. See you later."

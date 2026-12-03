@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I'm neither an optimist nor a pessimist. "
-""
-"The nature of our thoughts fluctuates all the time."
-""
-"Just be with it all is my attitude, all ontology-like.
+I'm neither an optimist nor a pessimist.
+
+The nature of our thoughts fluctuates all the time.
+
+Just be with it all is my attitude, all ontology-like.

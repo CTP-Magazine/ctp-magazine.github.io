@@ -7,8 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Post this elsewhere on June 5, 2021"
-""
-""With coming Inflation,"
-"Dollar Tree will likely have to rename itself"
-""Dollar-and-a-Half Tree"
+Post this elsewhere on June 5, 2021
+
+"With coming Inflation,
+
+Dollar Tree will likely have to rename itself
+
+"Dollar-and-a-Half Tree"

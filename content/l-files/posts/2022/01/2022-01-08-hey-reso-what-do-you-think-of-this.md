@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Hey Reso, what do you think of this?""
-""
-"Not the best approach at all. Completely wrong direction honestly."
-""
-"https://lnkd.in/ejj5JgAd"
+"Hey Reso, what do you think of this?"
+
+Not the best approach at all. Completely wrong direction honestly.
+
+https://lnkd.in/ejj5JgAd"

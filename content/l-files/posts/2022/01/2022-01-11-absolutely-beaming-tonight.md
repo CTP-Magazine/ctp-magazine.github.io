@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Absolutely beaming tonight!"
-""
-"Shout out to Shaun Holt for invaluable assistance!
+Absolutely beaming tonight!
+
+Shout out to Shaun Holt for invaluable assistance!

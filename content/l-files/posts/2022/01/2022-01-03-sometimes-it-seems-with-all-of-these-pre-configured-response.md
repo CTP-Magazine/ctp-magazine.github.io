@@ -7,11 +7,16 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Sometimes it seems with all of these pre-configured response options LinkedIn gives us, I feel that we're just chat-botting with each other."
-""
-"Love it."
-"That's great."
-"I see your point."
-"Wonderful."
-"Sharing this."
-"Interesting, please.
+Sometimes it seems with all of these pre-configured response options LinkedIn gives us, I feel that we're just chat-botting with each other.
+
+Love it.
+
+That's great.
+
+I see your point.
+
+Wonderful.
+
+Sharing this.
+
+Interesting, please.

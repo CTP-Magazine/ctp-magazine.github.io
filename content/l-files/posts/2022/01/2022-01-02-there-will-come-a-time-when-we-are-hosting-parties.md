@@ -7,8 +7,8 @@ c-domain-topics: ["Music"]
 lane: "music"
 ---
 
-There will come a time when we are hosting parties and other events. "
-""
-"I'll be giving TED level lectures and long-term vision before we all party and the music kicks in."
-""
-"Hope to see some of you there when the points connect.
+There will come a time when we are hosting parties and other events.
+
+I'll be giving TED level lectures and long-term vision before we all party and the music kicks in.
+
+Hope to see some of you there when the points connect.

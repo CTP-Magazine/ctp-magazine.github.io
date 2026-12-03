@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Still not exactly propulsion ideas we're contemplating "
-""
-"https://lnkd.in/etgcQBaM
+Still not exactly propulsion ideas we're contemplating
+
+https://lnkd.in/etgcQBaM

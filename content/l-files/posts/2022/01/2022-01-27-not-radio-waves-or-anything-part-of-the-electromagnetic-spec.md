@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Not radio waves or anything part of the electromagnetic spectrum at all; C-domain Communication. "
-""
-"https://lnkd.in/ecmmbzK6
+Not radio waves or anything part of the electromagnetic spectrum at all; C-domain Communication.
+
+https://lnkd.in/ecmmbzK6

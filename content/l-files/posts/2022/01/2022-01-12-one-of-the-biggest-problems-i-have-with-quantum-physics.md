@@ -7,6 +7,6 @@ c-domain-topics: ["Technology"]
 lane: "general"
 ---
 
-One of the biggest problems I have with Quantum Physics and its ilk is the presumption that an FTL particle called a "tachyon" behaves inside the limitations and realms of physical known P-science properties. "
-""
-"https://lnkd.in/g3UK4R62
+One of the biggest problems I have with Quantum Physics and its ilk is the presumption that an FTL particle called a "tachyon" behaves inside the limitations and realms of physical known P-science properties.
+
+https://lnkd.in/g3UK4R62

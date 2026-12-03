@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Overcoming gravitational forces has nothing to do with throwing soda cup lids across a room demonstrating lift principles or aerodynamics, or understanding of physical air pressure differentials. "
-""
-"This video is great and entertaining, but that's really about it."
-""
-"Considering physical forces alone for anti-gravitic propulsion is pointless.
+Overcoming gravitational forces has nothing to do with throwing soda cup lids across a room demonstrating lift principles or aerodynamics, or understanding of physical air pressure differentials.
+
+This video is great and entertaining, but that's really about it.
+
+Considering physical forces alone for anti-gravitic propulsion is pointless.

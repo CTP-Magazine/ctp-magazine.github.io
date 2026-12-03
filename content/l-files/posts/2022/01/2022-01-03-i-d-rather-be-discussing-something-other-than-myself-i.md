@@ -7,8 +7,8 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-I'd rather be discussing something other than myself, I'm just curious about getting feedback and observation thus far."
-""
-"Before you Vote and make your selection, remember, we're each responsible for (y)our own Thought. About anything or anyone. "
-""
-"Thank you.
+I'd rather be discussing something other than myself, I'm just curious about getting feedback and observation thus far.
+
+Before you Vote and make your selection, remember, we're each responsible for (y)our own Thought. About anything or anyone.
+
+Thank you.

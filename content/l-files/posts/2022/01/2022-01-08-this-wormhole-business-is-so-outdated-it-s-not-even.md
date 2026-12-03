@@ -7,6 +7,6 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-This wormhole business is so outdated it's not even funny"
-""
-"https://lnkd.in/eJNmMG_6
+This wormhole business is so outdated it's not even funny
+
+https://lnkd.in/eJNmMG_6

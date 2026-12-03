@@ -7,8 +7,8 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-If we can enter into a new world, and a new era; where we are only responsible for our own thoughts, what does it matter what anyone believes about anything?"
-""
-"As the Science of Heaven would have it..."
-""
-""Where you are in C-domain, only depends on the range of C-energy Frequencies you find yourself in"
+If we can enter into a new world, and a new era; where we are only responsible for our own thoughts, what does it matter what anyone believes about anything?
+
+As the Science of Heaven would have it...
+
+"Where you are in C-domain, only depends on the range of C-energy Frequencies you find yourself in"

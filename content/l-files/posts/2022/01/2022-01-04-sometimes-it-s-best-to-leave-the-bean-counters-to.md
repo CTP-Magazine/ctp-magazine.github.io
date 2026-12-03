@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Sometimes it's best to leave the bean counters to count  the beans, the paper pushers to push the paper, the healers to heal, the researchers to discover, and allow the innovators to innovate. "
-""
-"We don't need to fully understand each others roles.
+Sometimes it's best to leave the bean counters to count  the beans, the paper pushers to push the paper, the healers to heal, the researchers to discover, and allow the innovators to innovate.
+
+We don't need to fully understand each others roles.

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP", "Neuroscience"]
 lane: "general"
 ---
 
-Universal downloads from thought-pockets in C-domain, instantaneously across all realities. World's therein with knowledge, ripe for humankind at our present age to start contemplating. "
-""
-"Yes, sir Mr. Tesla, I understand exactly where your research has led us to. Thank you, sir.
+Universal downloads from thought-pockets in C-domain, instantaneously across all realities. World's therein with knowledge, ripe for humankind at our present age to start contemplating.
+
+Yes, sir Mr. Tesla, I understand exactly where your research has led us to. Thank you, sir.

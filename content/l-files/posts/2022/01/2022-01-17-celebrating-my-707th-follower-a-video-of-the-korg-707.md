@@ -9,8 +9,8 @@ lane: "music"
 placeholder: "Video thumbnail \u2014 YouTube video (title could not be fetched)"
 ---
 
-Celebrating my 707th Follower a video of the Korg 707 synthesizer from the late 80s."
-""
-"I had the 707's bigger brother the Korg DS-8 many years ago that I had to part with due to unforeseen circumstances. "
-""
-"KORG 707 Digital Synthesizer 1987 | HD DEMO via Analog Audio
+Celebrating my 707th Follower a video of the Korg 707 synthesizer from the late 80s.
+
+I had the 707's bigger brother the Korg DS-8 many years ago that I had to part with due to unforeseen circumstances.
+
+KORG 707 Digital Synthesizer 1987 | HD DEMO via Analog Audio

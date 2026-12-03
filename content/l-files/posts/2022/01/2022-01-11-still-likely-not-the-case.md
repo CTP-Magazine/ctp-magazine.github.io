@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Still likely not the case"
-""
-"https://lnkd.in/ev43JbzP
+Still likely not the case
+
+https://lnkd.in/ev43JbzP

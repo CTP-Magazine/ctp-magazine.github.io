@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Hares, Owls, Turtles, and Squirrels have radically different world views. "
-""
-"Face it. Find partnerships. Work with one another to your strengths.
+Hares, Owls, Turtles, and Squirrels have radically different world views.
+
+Face it. Find partnerships. Work with one another to your strengths.

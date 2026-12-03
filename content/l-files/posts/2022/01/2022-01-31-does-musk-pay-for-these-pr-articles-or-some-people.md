@@ -7,9 +7,10 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Does Musk pay for these PR articles or some people are just so enamored with the worldly success they just love to bleat on about some things?"
-""
-"Just imagine if posts and topics covered on various Posts via this profile to date were so well received and critically acclaimed? Or had as many views."
-""
-"Paying attention to who's Sharing and engaging. "
-"You bet your ass I am in this early phase.
+Does Musk pay for these PR articles or some people are just so enamored with the worldly success they just love to bleat on about some things?
+
+Just imagine if posts and topics covered on various Posts via this profile to date were so well received and critically acclaimed? Or had as many views.
+
+Paying attention to who's Sharing and engaging.
+
+You bet your ass I am in this early phase.

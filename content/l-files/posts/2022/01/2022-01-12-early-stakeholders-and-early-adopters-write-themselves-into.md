@@ -7,10 +7,10 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Early stakeholders and early adopters write themselves into CTP Energy Science book and at least one of our planned video segments to be featured in media releases in the future. "
-""
-"I really need support to start working on the new websites and tend to do a number of things on other fronts. 100% transparency where funds go towards."
-""
-"I've stated again that the sites required could take anywhere from 2-6 months. You will see updates as they are released. "
-""
-"Your missed opportunities or your chance to support our mission this early in.
+Early stakeholders and early adopters write themselves into CTP Energy Science book and at least one of our planned video segments to be featured in media releases in the future.
+
+I really need support to start working on the new websites and tend to do a number of things on other fronts. 100% transparency where funds go towards.
+
+I've stated again that the sites required could take anywhere from 2-6 months. You will see updates as they are released.
+
+Your missed opportunities or your chance to support our mission this early in.

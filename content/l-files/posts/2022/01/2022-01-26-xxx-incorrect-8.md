@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-XXX: Incorrect "
-""
-"Even leading fringe scientists can't account for it."
-""
-"https://lnkd.in/eqBPsMdd
+XXX: Incorrect
+
+Even leading fringe scientists can't account for it.
+
+https://lnkd.in/eqBPsMdd

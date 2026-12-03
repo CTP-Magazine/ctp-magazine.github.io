@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Glory and bask in creation"
-""
-"https://lnkd.in/e4K8SYWa
+Glory and bask in creation
+
+https://lnkd.in/e4K8SYWa

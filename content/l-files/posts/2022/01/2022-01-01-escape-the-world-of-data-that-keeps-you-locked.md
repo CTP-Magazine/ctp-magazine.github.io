@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"Escape the world of data that keeps you locked!""
-""
-"https://lnkd.in/e7XDe3bV
+"Escape the world of data that keeps you locked!"
+
+https://lnkd.in/e7XDe3bV

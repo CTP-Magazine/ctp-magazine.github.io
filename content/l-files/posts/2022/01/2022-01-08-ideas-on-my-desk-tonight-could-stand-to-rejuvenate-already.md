@@ -7,6 +7,6 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Ideas on my desk tonight could stand to rejuvenate already overtaxed under-allocated, and under-resourced agricultural-based production areas to produce new yields unimagined to feed the planet and growing population, all while revitalizing the planet in the process. Without harm."
-""
-"New jobs and CTPAG specialists positions will become realized.
+Ideas on my desk tonight could stand to rejuvenate already overtaxed under-allocated, and under-resourced agricultural-based production areas to produce new yields unimagined to feed the planet and growing population, all while revitalizing the planet in the process. Without harm.
+
+New jobs and CTPAG specialists positions will become realized.

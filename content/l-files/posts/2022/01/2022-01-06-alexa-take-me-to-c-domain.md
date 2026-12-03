@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"Alexa, take me to C-domain""
-""
-"*Alexa crashes*
+"Alexa, take me to C-domain"
+
+*Alexa crashes*

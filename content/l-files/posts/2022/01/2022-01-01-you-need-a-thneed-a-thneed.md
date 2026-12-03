@@ -7,7 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-"You need a Thneed! A  Thneed! "
-"For you see a  Thneed is a very wonderful thing, indeed!""
-""
-"<_<
+"You need a Thneed! A  Thneed!
+
+For you see a  Thneed is a very wonderful thing, indeed!"
+
+<_<

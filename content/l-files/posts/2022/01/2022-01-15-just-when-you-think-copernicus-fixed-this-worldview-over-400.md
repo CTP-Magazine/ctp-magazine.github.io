@@ -7,8 +7,8 @@ c-domain-topics: ["Space"]
 lane: "space"
 ---
 
-Just when you think Copernicus fixed this worldview over 400 years ago"
-""
-"1 in 4 Americans Apparently Unaware the Earth Orbits the Sun"
-""
-"https://lnkd.in/eTNkJFRB
+Just when you think Copernicus fixed this worldview over 400 years ago
+
+1 in 4 Americans Apparently Unaware the Earth Orbits the Sun
+
+https://lnkd.in/eTNkJFRB

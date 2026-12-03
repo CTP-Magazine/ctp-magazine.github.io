@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-If these facts are indeed the case and consider via C-domain that 120,000 is a very small number of actual incoming messages via C-energy Frequencies of C-domain; why haven't they decoded any of these messages?"
-""
-"https://lnkd.in/ehQ3Jbq2
+If these facts are indeed the case and consider via C-domain that 120,000 is a very small number of actual incoming messages via C-energy Frequencies of C-domain; why haven't they decoded any of these messages?
+
+https://lnkd.in/ehQ3Jbq2

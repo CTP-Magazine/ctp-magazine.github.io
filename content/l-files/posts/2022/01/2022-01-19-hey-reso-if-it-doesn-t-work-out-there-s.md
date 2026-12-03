@@ -7,6 +7,6 @@ c-domain-topics: ["Music"]
 lane: "music"
 ---
 
-"Hey Reso, if it doesn't work out, there's always music!" lol"
-""
-"https://lnkd.in/ePmNNQ7q
+"Hey Reso, if it doesn't work out, there's always music!" lol
+
+https://lnkd.in/ePmNNQ7q

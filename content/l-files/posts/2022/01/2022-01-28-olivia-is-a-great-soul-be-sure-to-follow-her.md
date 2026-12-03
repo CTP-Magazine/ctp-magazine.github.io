@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Olivia is a great soul. Be sure to follow her. "
-"She'll brighten your day if you do.
+Olivia is a great soul. Be sure to follow her.
+
+She'll brighten your day if you do.

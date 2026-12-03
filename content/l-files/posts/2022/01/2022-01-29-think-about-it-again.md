@@ -7,9 +7,12 @@ c-domain-topics: ["Technology"]
 lane: "general"
 ---
 
-Think about it again! "
-"To yourselves and in your thoughts..."
-""
-"Not quantum physics."
-"Not metaphysics."
-"Non-physics.
+Think about it again!
+
+To yourselves and in your thoughts...
+
+Not quantum physics.
+
+Not metaphysics.
+
+Non-physics.

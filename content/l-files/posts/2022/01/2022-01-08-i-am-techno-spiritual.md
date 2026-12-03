@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-I am techno-spiritual. "
-"I am a spiritual technologist.
+I am techno-spiritual.
+
+I am a spiritual technologist.

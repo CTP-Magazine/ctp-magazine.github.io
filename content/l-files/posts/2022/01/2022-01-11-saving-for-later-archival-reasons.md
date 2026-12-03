@@ -7,8 +7,8 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Saving for later archival reasons. "
-""
-"Wait until we get to the C-side discussions in these areas."
-""
-"#logs
+Saving for later archival reasons.
+
+Wait until we get to the C-side discussions in these areas.
+
+\#logs

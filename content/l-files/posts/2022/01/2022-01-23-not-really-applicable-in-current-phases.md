@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Not really applicable in current phases"
-""
-"https://lnkd.in/eyrAWPsS
+Not really applicable in current phases
+
+https://lnkd.in/eyrAWPsS

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-"If we are spiritual beings, which we are, then just as our physical or P-body is made of atoms or molecules, our spiritual or C-body must be made of something... and it is. "
-""
-"It is made of units of Conscious Energy or C-energy Units."
+"If we are spiritual beings, which we are, then just as our physical or P-body is made of atoms or molecules, our spiritual or C-body must be made of something... and it is.
+
+It is made of units of Conscious Energy or C-energy Units."

@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Imagine the reaction to new astrophysical, astronomical, or cosmological discoveries that are being made today, if the same information was published 10, 20, 30, 40, or even 50 years ago. "
-""
-"https://lnkd.in/e3D7eJa5
+Imagine the reaction to new astrophysical, astronomical, or cosmological discoveries that are being made today, if the same information was published 10, 20, 30, 40, or even 50 years ago.
+
+https://lnkd.in/e3D7eJa5

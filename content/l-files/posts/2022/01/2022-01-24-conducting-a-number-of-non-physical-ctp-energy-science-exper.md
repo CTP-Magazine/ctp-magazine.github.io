@@ -7,10 +7,10 @@ c-domain-topics: ["CTP", "Film"]
 lane: "general"
 ---
 
-Conducting a number of non-physical CTP Energy Science experiments today and moving forward working with a number of famous celebrities, movie stars, world-famous electronic musicians, and others via CTP Energy Science GCF principles and C-energy Signal Propagation. "
-""
-"Will be interesting to see how these filter out. These experiments are rather difficult. Will be very interesting when we report the findings at a later date."
-""
-"*Placeholder: R&D, C-energy Frequencies, C-domain"
-""
-"#broadcasting
+Conducting a number of non-physical CTP Energy Science experiments today and moving forward working with a number of famous celebrities, movie stars, world-famous electronic musicians, and others via CTP Energy Science GCF principles and C-energy Signal Propagation.
+
+Will be interesting to see how these filter out. These experiments are rather difficult. Will be very interesting when we report the findings at a later date.
+
+*Placeholder: R&D, C-energy Frequencies, C-domain
+
+\#broadcasting

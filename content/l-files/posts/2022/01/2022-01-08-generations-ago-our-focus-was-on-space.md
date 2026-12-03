@@ -7,6 +7,6 @@ c-domain-topics: ["Space", "Society"]
 lane: "space"
 ---
 
-Generations ago our focus was on space. "
-""
-"Now we're divided on public policy, administration, and identity politics.
+Generations ago our focus was on space.
+
+Now we're divided on public policy, administration, and identity politics.

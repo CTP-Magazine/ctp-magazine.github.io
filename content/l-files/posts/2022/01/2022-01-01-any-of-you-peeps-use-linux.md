@@ -7,5 +7,6 @@ c-domain-topics: ["Technology"]
 lane: "eos"
 ---
 
-Any of you peeps use Linux?"
-"What's your favorite distro?
+Any of you peeps use Linux?
+
+What's your favorite distro?

@@ -7,6 +7,6 @@ c-domain-topics: ["CTP"]
 lane: "general"
 ---
 
-Group C-energy Attraction (GCA) principles guide everything below the T-threshold that physical sciences alone, cannot directly observe, from the P-side. "
-""
-"Most of our sciences today focus on the ripples at the surface of the pond and do not see past the waters into the bed of the pond, or into the bedrock or limestone even below that; past the T-threshold into C-domain.
+Group C-energy Attraction (GCA) principles guide everything below the T-threshold that physical sciences alone, cannot directly observe, from the P-side.
+
+Most of our sciences today focus on the ripples at the surface of the pond and do not see past the waters into the bed of the pond, or into the bedrock or limestone even below that; past the T-threshold into C-domain.

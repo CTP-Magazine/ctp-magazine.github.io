@@ -7,12 +7,12 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-Before I retire this evening, I must share a few things..."
-""
-"I can rest each night, knowing that in the grand scheme of things, I've achieved in the context of my entire life what I've already set out to do, since my inception."
-""
-"I've seen the universe as it is. As one simple formula and statement. "
-""
-"Most of all of the questions in physical life I could've ever asked have already been answered. "
-""
-"It is to the mind of God my soul belongs. And I am happy in His realm. Amen.
+Before I retire this evening, I must share a few things...
+
+I can rest each night, knowing that in the grand scheme of things, I've achieved in the context of my entire life what I've already set out to do, since my inception.
+
+I've seen the universe as it is. As one simple formula and statement.
+
+Most of all of the questions in physical life I could've ever asked have already been answered.
+
+It is to the mind of God my soul belongs. And I am happy in His realm. Amen.

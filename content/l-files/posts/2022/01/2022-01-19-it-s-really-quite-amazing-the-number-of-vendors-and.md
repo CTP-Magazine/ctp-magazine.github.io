@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-It's really quite amazing the number of vendors and sales reps, SaaS, and others hitting me up right now. Even to my personal email. "
-""
-"Gaaaawww. I can't wait for things to move further along so I don't have to deal with all of the "turtle" work.
+It's really quite amazing the number of vendors and sales reps, SaaS, and others hitting me up right now. Even to my personal email.
+
+Gaaaawww. I can't wait for things to move further along so I don't have to deal with all of the "turtle" work.

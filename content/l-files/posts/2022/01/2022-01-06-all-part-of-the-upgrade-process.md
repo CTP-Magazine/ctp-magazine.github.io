@@ -7,5 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-All part of the "upgrade" process. "
-"More yet to come.
+All part of the "upgrade" process.
+
+More yet to come.

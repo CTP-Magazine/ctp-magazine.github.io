@@ -7,6 +7,6 @@ c-domain-topics: ["General"]
 lane: "general"
 ---
 
-Every time News Years comes around I can't help but think..."
-""
-""Do you want some Jerky Beef?" Uh huh.
+Every time News Years comes around I can't help but think...
+
+"Do you want some Jerky Beef?" Uh huh.

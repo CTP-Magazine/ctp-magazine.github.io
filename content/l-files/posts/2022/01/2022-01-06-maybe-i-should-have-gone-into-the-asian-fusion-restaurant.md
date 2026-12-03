@@ -7,6 +7,6 @@ c-domain-topics: ["Business"]
 lane: "general"
 ---
 
-Maybe I should have gone into the Asian Fusion restaurant business."
-""
-"I'm just an electronic musician!
+Maybe I should have gone into the Asian Fusion restaurant business.
+
+I'm just an electronic musician!

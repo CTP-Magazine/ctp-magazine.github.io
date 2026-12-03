@@ -7,59 +7,96 @@ c-domain-topics: ["Neuroscience"]
 lane: "general"
 ---
 
-Time consciousness"
-"A light dark pain"
-"Two of us wandering about"
-"Within subsequent insignificance"
-"In order to achieve their will"
-"New parallel universe"
-"Bio-mechanical loops"
-"Of existence and non–existence"
-"It's up to you"
-"To be or not to be"
-""
-"Continous extension"
-"Externalize existence"
-"Silent messengers remain"
-"When worlds collide"
-""
-"Continuum of time"
-"Lightyears"
-"Future turns into the past"
-"Created disembodied existence"
-"Artificial organic abyss"
-"Poor ignorant existence"
-"Committing electrolytic ecocide"
-"Inefficient creature"
-"Extinguished by natural selection"
-""
-"Continous extension"
-"Externalize existence"
-"Silent messengers remain"
-"When worlds collide"
-""
-"Continous extension"
-"Externalize existence"
-"Silent messengers remain"
-"When worlds collide"
-""
-"Continous extension"
-"Externalize existence"
-"Silent messengers remain"
-"When worlds collide"
-""
-"Continous extension"
-"Externalize existence"
-"Silent messengers remain"
-"When worlds collide"
-""
-"(heavily vocoded)"
-"Continous extension"
-"Externalize existence"
-"Silent messengers remain"
-"When worlds collide"
-""
-"Evil's Toy - Co-Existence, "
-"from Illusion by Evils Toy, released 18 May 1996 "
-""
-"https://lnkd.in/eMCSkp9r
+Time consciousness
+
+A light dark pain
+
+Two of us wandering about
+
+Within subsequent insignificance
+
+In order to achieve their will
+
+New parallel universe
+
+Bio-mechanical loops
+
+Of existence and non–existence
+
+It's up to you
+
+To be or not to be
+
+Continous extension
+
+Externalize existence
+
+Silent messengers remain
+
+When worlds collide
+
+Continuum of time
+
+Lightyears
+
+Future turns into the past
+
+Created disembodied existence
+
+Artificial organic abyss
+
+Poor ignorant existence
+
+Committing electrolytic ecocide
+
+Inefficient creature
+
+Extinguished by natural selection
+
+Continous extension
+
+Externalize existence
+
+Silent messengers remain
+
+When worlds collide
+
+Continous extension
+
+Externalize existence
+
+Silent messengers remain
+
+When worlds collide
+
+Continous extension
+
+Externalize existence
+
+Silent messengers remain
+
+When worlds collide
+
+Continous extension
+
+Externalize existence
+
+Silent messengers remain
+
+When worlds collide
+
+(heavily vocoded)
+
+Continous extension
+
+Externalize existence
+
+Silent messengers remain
+
+When worlds collide
+
+Evil's Toy - Co-Existence,
+
+from Illusion by Evils Toy, released 18 May 1996
+
+https://lnkd.in/eMCSkp9r
