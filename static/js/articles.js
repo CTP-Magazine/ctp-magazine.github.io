@@ -1,10 +1,12 @@
 
       /* Latest Articles — reads articles.json at runtime, renders cards newest
-         first, 10 per page, with pagination and a title search over the
-         loaded cards. One page stops at the bottom of the right column
-         instead of running long. */
+         first, with pagination and a title search over the loaded cards.
+         The page size is not fixed: it fills the vertical space below the
+         list, so the articles fill the site and the count scales
+         dynamically with the viewport. */
       (function () {
         var PAGE = 10;
+        var PAGE_MIN = 4, PAGE_MAX = 40, PAGER_RESERVE = 90;
         var listEl = document.getElementById('articleList');
         var countEl = document.getElementById('statusArticleCount');
         /* Pages without the Latest Articles section (e.g. /legal.html) have
@@ -36,7 +38,47 @@
           if (listEl) listEl.classList.toggle('grid-view', grid);
           if (listViewBtn) listViewBtn.classList.toggle('is-active', !grid);
           if (gridViewBtn) gridViewBtn.classList.toggle('is-active', grid);
+          scheduleFit();
         }
+        /* Auto-fit page size — the list fills the vertical space below it.
+           Measure one rendered item, work out how many rows fit from the
+           list's top to the bottom of the viewport, and set PAGE to that
+           count (clamped). Recomputed on resize and on view change, so
+           the list always fills the space instead of a fixed count. */
+        function itemsPerRow() {
+          var kids = listEl.children;
+          if (!kids || kids.length < 2) return 1;
+          return kids[0].offsetTop === kids[1].offsetTop ? 2 : 1;
+        }
+        function computePageSize() {
+          var kids = listEl.children;
+          if (!kids || !kids.length) return PAGE;
+          var h = kids[0].offsetHeight;
+          if (!h) return PAGE;
+          var perRow = itemsPerRow();
+          var top = listEl.getBoundingClientRect().top;
+          if (top < 0) top = 0;
+          var avail = window.innerHeight - top - PAGER_RESERVE;
+          if (avail < h) avail = h;
+          var rows = Math.max(1, Math.floor(avail / h));
+          var size = rows * perRow;
+          if (size < PAGE_MIN) size = PAGE_MIN;
+          if (size > PAGE_MAX) size = PAGE_MAX;
+          return size;
+        }
+        var fitTimer = null;
+        function fitAndRender() {
+          var size = computePageSize();
+          if (size !== PAGE) {
+            PAGE = size;
+            render();
+          }
+        }
+        function scheduleFit() {
+          if (fitTimer) clearTimeout(fitTimer);
+          fitTimer = setTimeout(fitAndRender, 200);
+        }
+        window.addEventListener('resize', scheduleFit);
         if (listViewBtn) listViewBtn.addEventListener('click', function () { setView(false); });
         if (gridViewBtn) gridViewBtn.addEventListener('click', function () { setView(true); });
         setView(true);
@@ -260,6 +302,11 @@
             page = 1;
             if (countEl) countEl.textContent = all.length + ' articles in the current edition';
             render();
+            if (window.requestAnimationFrame) {
+              window.requestAnimationFrame(function () { fitAndRender(); });
+            } else {
+              fitAndRender();
+            }
           })
           .catch(function () {
             listEl.innerHTML = '';
