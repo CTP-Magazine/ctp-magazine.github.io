@@ -1,0 +1,17 @@
+---
+title: "The Danny Sheehan MegaBlog – “We Need To Participate With All Other Sentient Life In The Universe.”"
+date: 2024-03-12T16:03:03+00:00
+publisher: "UFO Joe"
+feed: "UFO Joe"
+topic: ufo
+class: "EXCERPT + LINK"
+original_url: "https://www.ufojoe.net/sheehan-mega/?utm_source=rss&utm_medium=rss&utm_campaign=the-danny-sheehan-megablog-we-need-to-participate-with-all-other-sentient-life-in-the-universe"
+site: "https://www.ufojoe.net/"
+teaser: "I've seen the pictures of, \"a big huge, like, natural gas tank. It was a big, long Tic Tac with rounded edges and stuff like that. And it was like fifty feet away and you can tell he just turned because you can see the interior of the cockpit.\" ~Daniel Sheehan at UFO MegaCon ~~~ After several years …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.ufojoe.net/">UFO Joe</a> &middot; March 12, 2024 &middot; via UFO Joe</p>
+
+<p>I&#x27;ve seen the pictures of, &quot;a big huge, like, natural gas tank. It was a big, long Tic Tac with rounded edges and stuff like that. And it was like fifty feet away and you can tell he just turned because you can see the interior of the cockpit.&quot; ~Daniel Sheehan at UFO MegaCon ~~~ After several years of working on this, I&#x27;m finally sharing it. There&#x27;s plenty Sheehan has said that I don&#x27;t agree with but I wanted to make sure I put this out because, in my opinion, some of this is important, and I know many will enjoy it. This couldn&#x27;t have happened without help from that one anonymous person who spent hours checking for typos and fixing broken links. At 74,000 words, that was no small task. So, thank you! If you like what you see on my blog, Twitter and YouTube Channel and appreciate the time and effort, here are links to my Patreon , Pay Pal and Venmo . I appreciate any and all support. Without that support, I would struggle to do this as much as I do. ~~~ Patreon = https://www.patreon.com/ufojoe Pay Pal – ufojoe11@aol.com Venmo – www.venmo.com/u/ufojoe ~~~ Read Daniel Sheehan&#x27;s …</p>
+
+<p class="synd-source">Originally published by <a href="https://www.ufojoe.net/">UFO Joe</a>. Read the full story at <a href="https://www.ufojoe.net/sheehan-mega/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=the-danny-sheehan-megablog-we-need-to-participate-with-all-other-sentient-life-in-the-universe">UFO Joe</a>.</p>
