@@ -196,7 +196,7 @@ draft: false
 										<span>Article</span>
 									</span>
 									<span class="">
-										24 hours ago									</span>
+										1 day ago									</span>
 								</div>
 							</div>
 						</a>

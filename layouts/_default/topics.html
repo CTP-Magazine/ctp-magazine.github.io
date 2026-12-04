@@ -2,11 +2,12 @@
 <div class="layout">
 {{ partial "sidebar-left.html" . }}
 <main class="col col-center">
+{{ partial "topic-hero-rotator.html" (dict "site" .Site "random_start" true) }}
 <div class="topics-dir" id="topics-dir">
   {{ .Content }}
-  {{ $topics := sort (where .Site.RegularPages "Params.topic_page" true) "Weight" }}
+  {{ $topics := sort (where .Site.RegularPages "Params.topic_page" true) "Title" }}
   {{ range $topics }}
-    {{ $items := partial "topic-items.html" (dict "site" $.Site "topic" .Params.topic "feeds" .Params.feeds "exclude_feeds" .Params.exclude_feeds) }}
+    {{ $items := partial "topic-items.html" (dict "site" $.Site "topic" .Params.topic "topics" .Params.topics "feeds" .Params.feeds "exclude_feeds" .Params.exclude_feeds) }}
     <section class="module" aria-label="{{ .Title }}">
       <div class="module-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a> — {{ len $items }} stories</div>
       <div class="module-body">
@@ -17,7 +18,8 @@
   {{ end }}
 </div>
 <style>
-  /* Topics directory: links to the six topic pages with counts. No story lists here. */
+  /* Topics directory: links to the twenty topic pages with counts, ALL Topics
+     leads, then alphabetical by title. No story lists here. */
   .topics-dir .module { margin-bottom: 14px; }
   .topics-dir .module-title a { color: inherit; }
 </style>

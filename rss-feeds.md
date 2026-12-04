@@ -4,11 +4,12 @@
 
 ## Summary
 
-- **Total verified feeds: 114** (53 original + 43 added 2026-11-19 + 18 C-Domain topic feeds added 2026-11-19)
-- **Full text allowed: 14** — NASA (7 feeds, public domain), ESO (CC BY 4.0 press releases), The Conversation (CC BY-ND 4.0), Frontiers in Science (CC-BY), Frontiers Astronomy & Space Sciences (CC-BY), Frontiers in Psychology — Consciousness Research (CC-BY), Frontiers in Human Neuroscience (CC-BY), PLOS ONE (CC-BY).
-- **Abstract + link: 7** — arXiv (title + abstract are CC0; full paper text only where that individual paper is CC-licensed, which is a minority).
-- **Excerpt + link only: 93** — all commercial news publishers and all aggregator feeds. Title + short excerpt + prominent link back to the source.
+- **Total verified feeds: 129** (53 original + 43 added 2026-11-19 + 18 C-Domain topic feeds added 2026-11-19 + 15 added 2026-12-04)
+- **Full text allowed: 22** — NASA (8 feeds, public domain), ESO (CC BY 4.0 press releases), The Conversation (CC BY-ND 4.0), Frontiers (7: Science, Astronomy & Space Sciences, Psychology — Consciousness Research, Human Neuroscience, Ecology and Evolution, Environmental Science, Marine Science — all CC-BY), PLOS ONE (CC-BY), CDC Online Newsroom (public domain), NOAA (public domain), US Department of Energy (public domain), National Nanotechnology Initiative (public domain).
+- **Abstract + link: 8** — arXiv (title + abstract are CC0; full paper text only where that individual paper is CC-licensed, which is a minority).
+- **Excerpt + link only: 99** — all commercial news publishers and all aggregator feeds. Title + short excerpt + prominent link back to the source.
 - **Topic breakdown:** Space / Astronomy 27 · UFO / UAP 15 · Consciousness / NDE / Mind / Spirituality 41 · Physics / Preprints 11 · General Science / Futurism / Deep Tech 20.
+- **New sections (added 2026-12-04):** Health & Wellness 2 · Mindfulness 1 · Nature & Wildlife 1 · Environment & Climate 3 · Technology & AI 2 · Archaeology & Ancient History 1 · Energy & Sustainability 2 · Oceans & Marine 1 · Philosophy & Ethics 1 · Arts & Culture 1 · NBIC 2 · Contemporary Spirituality, Paranormal & Psychic and Futurism & Transhumanism have no dedicated new feed — they draw on existing feeds by topic filter.
 
 ## Clearance policy — every feed on this list is cleared
 
@@ -268,8 +269,141 @@ Google News was too noisy for these two topics, so the Bing News equivalent is u
 
 | # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
 |---|------|-----------|---------|-------|-------------|---|
-| 113 | Bing News — yoga | Bing News | https://www.bing.com/news/search?q=yoga&format=rss | **EXCERPT + LINK** (see #90); Google "yoga" was dominated by the Lenovo Yoga laptop brand — Bing is the clean feed | Link to the original article; credit the original publisher | 2026-11-19 |
-| 114 | Bing News — meditation | Bing News | https://www.bing.com/news/search?q=meditation&format=rss | **EXCERPT + LINK** (see #90); Google "meditation" was heavily metaphorical ("a meditation on…") — Bing is the clean feed | Link to the original article; credit the original publisher | 2026-11-19 |
+Bing News — yoga (#113) and Bing News — meditation (#114) moved to §11 and §12 on 2026-12-04 — they now feed Health & Wellness and Mindfulness directly.
+
+---
+
+## 11. Health & Wellness (added 2026-12-04)
+
+Physical health, fitness, nutrition, sleep and exercise — the body. The CDC Online Newsroom is the full-text government wire; Bing News — yoga (moved from §10 #113) is the aggregator top-up.
+
+| # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
+|---|------|-----------|---------|-------|-------------|---|
+| 115 | CDC Online Newsroom | CDC / US Department of Health and Human Services | https://tools.cdc.gov/podcasts/feed.asp?feedid=183 | **FULL TEXT** — US government work, public domain | Credit CDC | 2026-12-04 |
+| 116 | Bing News — yoga | Bing News | https://www.bing.com/news/search?q=yoga&format=rss | **EXCERPT + LINK** (see #90); moved from §10 #113 — Google "yoga" was dominated by the Lenovo Yoga laptop brand, Bing is the clean feed | Link to the original article; credit the original publisher | 2026-11-19 |
+
+---
+
+## 12. Mindfulness (added 2026-12-04)
+
+Meditation, awareness, stress, resilience and the psychology of well-being — the mind. Bing News — meditation (moved from §10 #114) is the section's own feed; the section also draws on the consciousness/mind feeds of §3 and §8 (Frontiers in Psychology — Consciousness Research, Frontiers in Human Neuroscience, ScienceDaily — Mind & Brain, PsyPost) by topic filter.
+
+| # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
+|---|------|-----------|---------|-------|-------------|---|
+| 117 | Bing News — meditation | Bing News | https://www.bing.com/news/search?q=meditation&format=rss | **EXCERPT + LINK** (see #90); moved from §10 #114 — Google "meditation" was heavily metaphorical ("a meditation on…"), Bing is the clean feed | Link to the original article; credit the original publisher | 2026-11-19 |
+
+---
+
+## 13. Contemporary Spirituality (added 2026-12-04)
+
+Spirituality and consciousness in the present day — practice, belief and the science beyond materialism. No dedicated new feed: the section draws on §3 and §8 (Institute of Noetic Sciences, Lion's Roar, Tricycle, Waking Times, In5D, Ram Dass, Essentia Foundation, Galileo Commission, Windbridge Research Center, Frontiers in Psychology — Consciousness Research) and the §10 aggregators (Google News — spirituality #83, Google News — spiritual healing #109, Bing News — spirituality #96) by topic filter. Greater Good Science Center's spirituality topic feed was checked 2026-12-04: valid RSS but 0 items (an empty stub) — not added.
+
+---
+
+## 14. Nature & Wildlife (added 2026-12-04)
+
+The living world — wildlife, ecosystems, animals and plants.
+
+| # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
+|---|------|-----------|---------|-------|-------------|---|
+| 118 | Frontiers in Ecology and Evolution | Frontiers Media | https://www.frontiersin.org/journals/ecology-and-evolution/rss | **FULL TEXT** — CC-BY 4.0 (see #29) | Attribute the authors and cite Frontiers as the original publisher | 2026-12-04 |
+
+---
+
+## 15. Environment & Climate (added 2026-12-04)
+
+The planet's climate and environment — Earth science, weather and the changing climate. NASA Earth and NOAA are the full-text government wires; Frontiers in Environmental Science is the CC-BY journal. The section also draws on the Google News — extreme weather aggregator (#112) by topic filter.
+
+| # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
+|---|------|-----------|---------|-------|-------------|---|
+| 119 | NASA Earth | NASA | https://www.nasa.gov/earth/feed/ | **FULL TEXT** — public domain (see #1) | Credit NASA | 2026-12-04 |
+| 120 | NOAA — main news | NOAA | https://www.noaa.gov/feed | **FULL TEXT** — US government work, public domain | Credit NOAA | 2026-12-04 |
+| 121 | Frontiers in Environmental Science | Frontiers Media | https://www.frontiersin.org/journals/environmental-science/rss | **FULL TEXT** — CC-BY 4.0 (see #29) | Attribute the authors and cite Frontiers as the original publisher | 2026-12-04 |
+
+---
+
+## 16. Technology & AI (added 2026-12-04)
+
+Technology and artificial intelligence — computing, AI research and the machines we build. arXiv cs.AI is the abstract wire; ScienceDaily Computers & Math is the excerpt wire. The section also draws on the §5 technology feeds (MIT Technology Review, Ars Technica — Science, IEEE Spectrum, Wired — Science) by topic filter.
+
+| # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
+|---|------|-----------|---------|-------|-------------|---|
+| 122 | arXiv — Computer Science, Artificial Intelligence (cs.AI) | arXiv / Cornell | https://arxiv.org/rss/cs.AI | **ABSTRACT + LINK** (see #31) | Credit arXiv + authors; link to abstract page | 2026-12-04 |
+| 123 | ScienceDaily — Computers & Math | ScienceDaily LLC | https://www.sciencedaily.com/rss/computers_math.xml | **EXCERPT + LINK** — headlines + summaries only, no more than the RSS feed provides, with link (see ScienceDaily rule above) | Link to ScienceDaily article; mention ScienceDaily as source | 2026-12-04 |
+
+---
+
+## 17. Archaeology & Ancient History (added 2026-12-04)
+
+Archaeology and ancient history — digs, discoveries and the deep human past. The section also draws on the §10 aggregators (Google News — ancient civilizations #111, Google News — pyramids #99) by topic filter.
+
+| # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
+|---|------|-----------|---------|-------|-------------|---|
+| 124 | Archaeology Magazine | Archaeological Institute of America | https://www.archaeology.org/feed | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Archaeology Magazine | 2026-12-04 |
+
+---
+
+## 18. Paranormal & Psychic (added 2026-12-04)
+
+The paranormal and the psychic — clairvoyance, telepathy, out-of-body experience and the unexplained, as reported. No dedicated new feed: The Paracast and the Scientific and Medical Network both return 403 to automated checks (re-checked 2026-12-04) — not added. The section draws on the Institute of Noetic Sciences (#24) and the §10 aggregators (Google News — clairvoyance #101, premonition #102, telepathy #105, extrasensory perception #106, out of body experience #107, telekinesis #110, crop circles #100, healing crystals #98) by topic filter.
+
+---
+
+## 19. Energy & Sustainability (added 2026-12-04)
+
+Energy and sustainability — power, renewables and building a world that lasts. The DOE is the full-text government wire; ScienceDaily Matter & Energy is the excerpt wire.
+
+| # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
+|---|------|-----------|---------|-------|-------------|---|
+| 125 | US Department of Energy — main news | US Department of Energy | https://www.energy.gov/feed | **FULL TEXT** — US government work, public domain | Credit DOE | 2026-12-04 |
+| 126 | ScienceDaily — Matter & Energy | ScienceDaily LLC | https://www.sciencedaily.com/rss/matter_energy.xml | **EXCERPT + LINK** — headlines + summaries only, no more than the RSS feed provides, with link (see ScienceDaily rule above) | Link to ScienceDaily article; mention ScienceDaily as source | 2026-12-04 |
+
+---
+
+## 20. Oceans & Marine (added 2026-12-04)
+
+Oceans and marine life — the seas, their creatures and the science of the deep. Frontiers in Marine Science is the CC-BY journal; the section also draws on NOAA (#120) by topic filter.
+
+| # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
+|---|------|-----------|---------|-------|-------------|---|
+| 127 | Frontiers in Marine Science | Frontiers Media | https://www.frontiersin.org/journals/marine-science/rss | **FULL TEXT** — CC-BY 4.0 (see #29) | Attribute the authors and cite Frontiers as the original publisher | 2026-12-04 |
+
+---
+
+## 21. Futurism & Transhumanism (added 2026-12-04)
+
+Futurism and transhumanism — the shape of what's coming and the future of the human. No dedicated new feed: the section draws on Futurism (#45), Singularity Hub (#46) and Google News — interstellar travel (#88) by topic filter.
+
+---
+
+## 22. Philosophy & Ethics (added 2026-12-04)
+
+Philosophy and ethics — the big questions, argued in the open. The section also draws on Aeon (#26) by topic filter.
+
+| # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
+|---|------|-----------|---------|-------|-------------|---|
+| 128 | Philosophy Now | Philosophy Now | https://philosophynow.org/rss | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Philosophy Now | 2026-12-04 |
+
+---
+
+## 23. Arts & Culture (added 2026-12-04)
+
+Arts and culture — art, music, books, film and the life of the imagination.
+
+| # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
+|---|------|-----------|---------|-------|-------------|---|
+| 129 | Open Culture | Open Culture | https://www.openculture.com/feed | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Open Culture | 2026-12-04 |
+
+---
+
+## 24. NBIC (added 2026-12-04)
+
+NBIC — Nano, Bio, Information and Cognitive: the converging technologies. **NBIC feeds are dedicated to NBIC only** — no feed here also feeds another section, and the shared PLOS / Frontiers / The Conversation feeds are not used for NBIC. The National Nanotechnology Initiative is the full-text government wire; Nanowerk is the excerpt wire. ScienceDaily's nanotechnology / biotechnology / cognitive science topic feeds and Phys.org's nanotechnology / biotechnology topic feeds all return 404 (checked 2026-12-04) — not added.
+
+| # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
+|---|------|-----------|---------|-------|-------------|---|
+| 130 | National Nanotechnology Initiative (NNI) | National Nanotechnology Initiative / US government | https://www.nano.gov/feed | **FULL TEXT** — US government work, public domain | Credit NNI | 2026-12-04 |
+| 131 | Nanowerk | Nanowerk | https://www.nanowerk.com/rss.xml | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Nanowerk | 2026-12-04 |
 
 ---
 
@@ -330,6 +464,29 @@ Google News was too noisy for these two topics, so the Bing News equivalent is u
 | Bing News — "telepathy" | All Neuralink product news, too narrow. Covered by Google News "telepathy" (#105). |
 | Bing News — "telekinesis" | 5 items, all on-topic, but duplicative of Google News "telekinesis" (#110). One feed per niche topic. |
 
+### Checked 2026-12-04 but NOT included (and why)
+
+| Feed | Reason |
+|------|--------|
+| NIH News Releases (nih.gov/news-releases/feed.xml) | 403 — server blocks automated checks on every path tried (/news-releases/feed.xml, /feed/, /news/feed/). The feed likely exists but could not be verified; public domain (US gov) but unreachable from here. Retry in a reader before adding. |
+| NREL (nrel.gov/news/feed) | Connection refused on repeated checks — feed unreachable at check time. Covered by DOE #125. Retry later. |
+| BBC Earth (bbc.com/earth/feed) | Returns HTML, not a feed. BBC Science & Environment feed 404. Not included. |
+| Woods Hole Oceanographic Institution (whoi.edu/news/feed/) | 403 — server blocks automated checks. Not included. |
+| Smithsonian Magazine (smithsonianmag.com/feed/, /rss/) | 403 — re-checked 2026-12-04, still blocked. Not included. |
+| The Paracast (theparacast.com/feed) | 403 — re-checked 2026-12-04, still blocked. Not included. |
+| Scientific and Medical Network | 403 — re-checked 2026-12-04, still blocked. Not included. |
+| Greater Good Science Center (greatergood.berkeley.edu — mindfulness / spirituality topic feeds) | Valid RSS but 0 items — the feeds are empty stubs. Not included. |
+| CDC Vital Signs (cdc.gov/vitalsigns/feeds/rss-vitalsigns-all.html) | HTML page, not a feed. Covered by CDC Online Newsroom #115. |
+| CDC Health Alert Network (emergency.cdc.gov/han/rss.asp) | HTML page, not a feed. Not included. |
+| NOAA Climate.gov (climate.gov/feed) | 404. Covered by NOAA #120. |
+| NOAA Ocean Service (oceanservice.noaa.gov/feed/) | HTML page, not a feed. Covered by NOAA #120 + Frontiers in Marine Science #127. |
+| ScienceDaily — Energy / Nanotechnology / Biotechnology / Cognitive Science (sciencedaily.com/rss/energy.xml etc.) | 404 — those topic files do not exist. ScienceDaily Computers & Math #123 and Matter & Energy #126 verified OK and added. |
+| Phys.org — Nanotechnology / Biotechnology (phys.org/rss-feed/nanotechnology/ etc.) | 404. Not included. |
+| Philosophy Now (philosophynow.org/feed) | 404 — but philosophynow.org/rss verified OK and added as #128. |
+| Nanowerk (nanowerk.com/rss/, /feed) | 403 — but nanowerk.com/rss.xml verified OK and added as #131. |
+| NASA Earth (science.nasa.gov/earth/feed/) | 404 — but nasa.gov/earth/feed/ verified OK and added as #119. |
+| MedlinePlus (NLM) | Personal use only per NLM terms; may contain licensed content. Never add for website use. |
+
 ## Topics with NO dedicated feed — stated, not forced
 
 These C-domain topics from the CTPVerse dashboard have **no external RSS feed** and no feed was forced in to cover them. The magazine covers them through the feeds above (consciousness science, quantum consciousness, UAP disclosure, NDE) and through CTP's own original content — not by pretending an unrelated feed is a match:
@@ -349,10 +506,10 @@ These C-domain topics from the CTPVerse dashboard have **no external RSS feed** 
 
 ## How to use this list
 
-1. **Build the aggregator around the 14 full-text feeds first** — NASA (7), ESO, The Conversation, Frontiers (x4: Science, Astronomy and Space Sciences, Psychology — Consciousness Research, Human Neuroscience), PLOS ONE. Those are the only ones where the magazine can carry the whole article.
+1. **Build the aggregator around the 22 full-text feeds first** — NASA (8), ESO, The Conversation, Frontiers (x7: Science, Astronomy and Space Sciences, Psychology — Consciousness Research, Human Neuroscience, Ecology and Evolution, Environmental Science, Marine Science), PLOS ONE, CDC, NOAA, DOE, NNI. Those are the only ones where the magazine can carry the whole article.
 2. **arXiv is your research wire** — title + abstract + link. It is the deepest source on the list and it costs nothing.
 3. **Everything else is a headline + short excerpt + link card.** Keep excerpts to what the RSS feed supplies, and under 200 words as a hard ceiling (that is Phys.org's own stated limit, and the safest general rule).
-4. **Aggregator feeds (Section 10) are the daily top-up.** Google News and Bing News topic feeds catch same-day stories the publisher feeds miss. They are excerpt + link only, and their links go through the aggregator to the original article — always link onward to the original publisher. Google News "spirituality" and "afterlife" and Bing News "spirituality" are broad topics: filter their items for relevance before they go on the page. The same applies to the C-Domain topic feeds (#97–114): astrology, pyramids, clairvoyance, telepathy and telekinesis are the noisiest — filter their items for relevance before they go on the page.
+4. **Aggregator feeds (Section 10) are the daily top-up.** Google News and Bing News topic feeds catch same-day stories the publisher feeds miss. They are excerpt + link only, and their links go through the aggregator to the original article — always link onward to the original publisher. Google News "spirituality" and "afterlife" and Bing News "spirituality" are broad topics: filter their items for relevance before they go on the page. The same applies to the C-Domain topic feeds (#97–112): astrology, pyramids, clairvoyance, telepathy and telekinesis are the noisiest — filter their items for relevance before they go on the page.
 5. **Attribute on every item, every time** — publisher name + link back to the original article. That is what the licences and the publishers' terms require, and it is what keeps the magazine on the right side of all of them.
 6. **Do not re-host images from commercial sources.** The Conversation's CC licence explicitly excludes images; the same caution applies everywhere else. Use the source's own image only where the licence covers it (NASA, ESO, CC-BY journals), otherwise use no image or a CTP-original one.
 7. **Clearance is a precondition, not a courtesy.** No feed goes on this list uncleared. If a new feed is proposed, verify it live and establish its republication rule first; if no rule can be established, it goes in as excerpt + link only or not at all. The Cleared column is the record.

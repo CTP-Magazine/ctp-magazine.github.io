@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """CTP Magazine syndicated-news fetcher.
 
-Reads the cleared feed list from rss-feeds.md (sections 1-10), fetches
+Reads the cleared feed list from rss-feeds.md (sections 1-24), fetches
 each RSS/Atom feed, and generates one Hugo content page per syndicated
 item under content/syndicated/<slug>.md. Each page is rendered by the
 magazine's own single template, so the reader reads the story ON the
@@ -90,8 +90,27 @@ SECTION_GROUP = {
     9: ('physics', 'Physics / Preprints'),
     5: ('general', 'General Science / Futurism / Deep Tech'),
     10: ('aggregator', 'Aggregator & Topic-Search Feeds'),
+    11: ('health-wellness', 'Health & Wellness'),
+    12: ('mindfulness', 'Mindfulness'),
+    13: ('contemporary-spirituality', 'Contemporary Spirituality'),
+    14: ('nature-wildlife', 'Nature & Wildlife'),
+    15: ('environment-climate', 'Environment & Climate'),
+    16: ('technology-ai', 'Technology & AI'),
+    17: ('archaeology-ancient-history', 'Archaeology & Ancient History'),
+    18: ('paranormal-psychic', 'Paranormal & Psychic'),
+    19: ('energy-sustainability', 'Energy & Sustainability'),
+    20: ('oceans-marine', 'Oceans & Marine'),
+    21: ('futurism-transhumanism', 'Futurism & Transhumanism'),
+    22: ('philosophy-ethics', 'Philosophy & Ethics'),
+    23: ('arts-culture', 'Arts & Culture'),
+    24: ('nbic', 'NBIC'),
 }
-GROUP_ORDER = ['space', 'ufo', 'consciousness', 'physics', 'general', 'aggregator']
+GROUP_ORDER = ['space', 'ufo', 'consciousness', 'physics', 'general', 'aggregator',
+               'health-wellness', 'mindfulness', 'contemporary-spirituality',
+               'nature-wildlife', 'environment-climate', 'technology-ai',
+               'archaeology-ancient-history', 'paranormal-psychic',
+               'energy-sustainability', 'oceans-marine', 'futurism-transhumanism',
+               'philosophy-ethics', 'arts-culture', 'nbic']
 GROUP_TITLES = {
     'space': 'Space / Astronomy',
     'ufo': 'UFO / UAP',
@@ -99,6 +118,20 @@ GROUP_TITLES = {
     'physics': 'Physics / Preprints',
     'general': 'General Science / Futurism / Deep Tech',
     'aggregator': 'Aggregator & Topic-Search Feeds',
+    'health-wellness': 'Health & Wellness',
+    'mindfulness': 'Mindfulness',
+    'contemporary-spirituality': 'Contemporary Spirituality',
+    'nature-wildlife': 'Nature & Wildlife',
+    'environment-climate': 'Environment & Climate',
+    'technology-ai': 'Technology & AI',
+    'archaeology-ancient-history': 'Archaeology & Ancient History',
+    'paranormal-psychic': 'Paranormal & Psychic',
+    'energy-sustainability': 'Energy & Sustainability',
+    'oceans-marine': 'Oceans & Marine',
+    'futurism-transhumanism': 'Futurism & Transhumanism',
+    'philosophy-ethics': 'Philosophy & Ethics',
+    'arts-culture': 'Arts & Culture',
+    'nbic': 'NBIC',
 }
 SUB10 = {
     'Google News topic feeds': 'Google News',

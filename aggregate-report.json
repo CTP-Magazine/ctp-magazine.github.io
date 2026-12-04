@@ -1,15 +1,9 @@
 {
-  "generated": "2026-12-04T20:12:18.941833+00:00",
+  "generated": "2026-12-04T20:11:32.956599+00:00",
   "date_checked": "2026-12-04",
-  "feeds_total": 114,
-  "feeds_succeeded": 105,
+  "feeds_total": 129,
+  "feeds_succeeded": 118,
   "feeds_failed": [
-    {
-      "num": 17,
-      "feed": "Space Daily",
-      "url": "https://www.spacedaily.com/rss/",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
     {
       "num": 31,
       "feed": "arXiv — Astrophysics (all)",
@@ -57,11 +51,29 @@
       "feed": "arXiv — General Physics (physics.gen-ph)",
       "url": "https://arxiv.org/rss/physics.gen-ph",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 89,
+      "feed": "Google News — afterlife",
+      "url": "https://news.google.com/rss/search?q=afterlife&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 97,
+      "feed": "Google News — astrology",
+      "url": "https://news.google.com/rss/search?q=astrology&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 103,
+      "feed": "Google News — lucid dreaming",
+      "url": "https://news.google.com/rss/search?q=lucid%20dreaming&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     }
   ],
-  "items_fetched": 1874,
-  "duplicates_removed": 54,
-  "near_duplicates_removed": 36,
+  "items_fetched": 2079,
+  "duplicates_removed": 70,
+  "near_duplicates_removed": 22,
   "near_duplicate_groups": [
     {
       "kept_title": "Archive treasure hunt finds black holes aren't depleting their galaxies' cores of star-forming gas",
@@ -82,30 +94,12 @@
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Afterlife with Archie Casts Moose, Reggie, Cheryl Blossom & Many More - Bleeding Cool News",
-      "kept_feed": "Google News — afterlife",
-      "kept_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOamFIRl9HUmhJUVRLTjZwWkxHMGdhZDBPbER4Vm9uQTF1dTFsRmJZRGstcmZ5bnl3aUU0dXkxaTdYamZva0RKUW1NdTNNVzJvQ1U1eWxiRFh2RFFYZlpuRHNCa055elA2TFVrSVhyMkRaXzFDQ1Q2ckgwMURGWE1KeE1DbEFfSHVMRTNXRmFVQndFal8zSWwxdXhB?oc=5",
-      "dropped_title": "Roberto Aguirre-Sacasa’s ‘Afterlife With Archie’ Adds 12 To Recurring Cast - IMDb",
-      "dropped_feed": "Google News — afterlife",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EUEI5SGdKYTFhcl9IOVVhR1MzWWdUbjRTOGs1c3pkOFRBOXlkR0lDLWVJR3h1bkF6Y2Z4ZXdJMjcyVDhiYW5wRFIwNG1UQTZwSmU5UVR2VkxDaGVuNjdMWDRB?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Afterlife with Archie Casts Moose, Reggie, Cheryl Blossom & Many More - Bleeding Cool News",
-      "kept_feed": "Google News — afterlife",
-      "kept_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOamFIRl9HUmhJUVRLTjZwWkxHMGdhZDBPbER4Vm9uQTF1dTFsRmJZRGstcmZ5bnl3aUU0dXkxaTdYamZva0RKUW1NdTNNVzJvQ1U1eWxiRFh2RFFYZlpuRHNCa055elA2TFVrSVhyMkRaXzFDQ1Q2ckgwMURGWE1KeE1DbEFfSHVMRTNXRmFVQndFal8zSWwxdXhB?oc=5",
-      "dropped_title": "'Afterlife With Archie' Adds 12 To Recurring Cast - Deadline",
-      "dropped_feed": "Google News — afterlife",
-      "dropped_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYlJyMUJYX2l1REkxV3dyWlhxRU0xejdNNFVKVl9OLU5Lc1BKTG5jMmdHSUxhU18tN2JWQk9wLUpQeElvU1VRT2x1ZTZ0c3JJUm94dnoyeXF5Skk4SW1DeHgwdzloUm5hNjQ5djdUYzRKZGRvbXZJUVlnVE9jeDZXRm9IdGhsdFU?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
       "kept_title": "Sandra Bullock’s Forgotten Mystery-Thriller Is Officially Changing Formats 19 Years Later - ScreenRant",
       "kept_feed": "Google News — premonition",
       "kept_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLUdYaU9iTDZ6dUtHalNGekRqaHZRUHc1cFZkWFQtWTU5NWRkYnNNNlVMSFBvQlYxNVM1Q0w1QWNza28xb3RaN01OUDZ3Smx2WWMzMDRoanZQM1ZmOGZiTFVnRGdlUG4yb2k5c1RjN2VzN19aYzlSekRGMUlob21zRQ?oc=5",
       "dropped_title": "EXCLUSIVE: ABC is developing ‘Premonition,’ a series based on Sony’s 2007 supernatural thriller starring Sandra Bullock, from writer/executive producer Elizabeth Klaviter\n\nRead more details here: https://deadline.com/2026/12/premonition-tv-series-abc-elizabeth-klaviter-1237240739/ (Photo: Everett) - Facebook",
       "dropped_feed": "Google News — premonition",
-      "dropped_link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdW9MRFp6OFFoc0JnRFJQM3QyTEw3NUZEYlRPR0tpMEtJUEVPRzRENGRmcEJZX1ByODlqRm02S1BRQzVJX2R4OFN0dHF4YWZmclFYeFdFMUJiQlNQYWh6VmJFdGwwbnVpV0MxSElSeUd2MGc0LXdJUDQyaWVXREVYcmpUaFROdFlBWmNIdlFwalRJTzlydGJBSXRBX0Z5cTdXb0VmLWlWa1RNbzNva0huUkx6Y3ZScUpJODJFMkVsanBpaGUxZFRObTc3b1BLa2JSS1NBZQ?oc=5",
+      "dropped_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa0VhNzBQcS1SejBWUzV1QWVZSnlpc1M3b3ptMFNqUUlHSUZuLWVNalhFSTBETWxuTEpidXNMTVpWVU1xNll5MFRSbWI0Wm9ISFloZWVidGwyMHo1cTh3VW95TV93OWFWaHRqX1NRb0hEU0puYWFTTGhna0xHMU9JemRxcWg3cXRMU0tydGYyc216LXdWblpYZHZJLWgxNmFmdUxkNmtZU0VYRjl0N0dNRGh5QWo1b1hTd2Z3WEJ4b0NuVUlGYkJnNXFkazhpZFZqcFhGb2hn?oc=5",
       "signal": "aggregator-event"
     },
     {
@@ -163,15 +157,6 @@
       "signal": "aggregator-event"
     },
     {
-      "kept_title": "In photos: Climate change in photos: extreme weather events of 2026 - All Photos - UPI.com",
-      "kept_feed": "Google News — extreme weather",
-      "kept_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPczFsSk5uQXRNV1ZWTEdUeHJncENSekFRV2ZnOVF0TzFTdnR0YXI2R2NoRHl6amlzdVJ0eWRPaVlPd25mTE1HTTU1UXk5M2stSDh4eFg3X3FvVTdLQkVMa0ZWOUU2MTR6bEgzcXRBMGE3clNCWWhDMW9KQWhIMS02Z2V2dkp4alFPUndUYkxOVnFjYTZGVUp5cUFpTXkwalgxRjdCQW9ZRQ?oc=5",
-      "dropped_title": "Extreme weather causes EUR 112 bln in economic losses across the EU in 2026 - УкрАгроКонсалт",
-      "dropped_feed": "Google News — extreme weather",
-      "dropped_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRngwLTFRNjdXc3g4bE1xb0NxMF9tVlpzUkEwZklpOXdoUVdZQXl2OThHakxDcWtfS0hRVXV3YjRJNHdmUXp1bEFvVU9la1BiMTlEaTNvSjVMWTFOekw2WHUxLUxhWDBST2NnZTM3THkzU2F3NHpkYXR1cjVrT3RINkdwcFVzSGpnU2NGaXZGYXZTcDRGU1VBYmlWLXJWWFVLX2pBczdpV1ZVRUhnRzVheg?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
       "kept_title": "How researchers are making self-driving vehicles safer in severe weather - Tech Xplore",
       "kept_feed": "Google News — extreme weather",
       "kept_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14OHUzalJndFU4Um5tQzFNNlVYWktjeEtOQ2tDZm80S3hHVkw1emNEME1CNjhWMkZKWFc1ODZ1QlpPQTRMX3FwcERVSFVZa0JRSjhuZC04N09xalg1ZGlGM1JpckhTbXNrMU1heGlsLUdkOWNkaEdpdml3?oc=5",
@@ -199,15 +184,6 @@
       "signal": "aggregator-event"
     },
     {
-      "kept_title": "Guild Wars Afterlife: first expansion in nearly 20 years - MMOs.com",
-      "kept_feed": "Google News — afterlife",
-      "kept_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZGU4V2VHVXdwM3p6dklEVGpfVGVyMDZaMkhfcVFtNS1JRElHRTFsdE4wbmFqNVlqMHVlNkUzT3NqX1FIUjRTTFJkb2ZhajNyZG1NcDluODE2MDdfMU9TRDI4elhkVGhzTGVNSldqclFDVEhJY1MyUHM3WmczTTJlZUZtbw?oc=5",
-      "dropped_title": "Original Guild Wars gets first expansion in nearly 20 years: Afterlife, due January 2027 - Gamereactor UK",
-      "dropped_feed": "Google News — afterlife",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdW13MnRwM2VGM1dDdnlpakFWZDlGRjRaUWFjUDdfTUM4TkFHNFA5NDlPVHAtSzdpWXhXNWZjSzB3RWtEMnJrTVFwc1MwOV83OU5IXzllazdXWVJfT1JreTBwNGcyeFJIemZ2Um1ZZVdDSzltdzZWQWVBUllxZVplRVlyQXQxLTdF?oc=5",
-      "signal": "title-similarity"
-    },
-    {
       "kept_title": "Dec. 4, 1998: The Unity Module launches - Astronomy Magazine",
       "kept_feed": "Google News — astronomy",
       "kept_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTTQyTl9PVVdhZ1JxdjJtYUxKMUJzaXNOZUVsYU83UlNtdENUMm4zVjlmTWNSQ3N6Z1pKTVBVRWdMWDhuZXBiMzhGRFJvSEN4ZktJci1zdkN1WTJFaEpIU0w3Ml9GOGtPemRoaVhhRmE4QVBYbGVqLTV6RlV3MlBmczJTNGZrUDI4cGYxampSQk5OM3BhLVFXV05YN2xOUQ?oc=5",
@@ -222,7 +198,7 @@
       "kept_link": "https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole",
       "dropped_title": "Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole",
       "dropped_feed": "Bing News — space",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131e96b4064664b0400113a3cc5eac&url=https%3a%2f%2fwww.space.com%2fspace-exploration%2fprivate-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole&c=14100135907436020122&mkt=en-us",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131e6337d1414e80cfd45bb2a08607&url=https%3a%2f%2fwww.space.com%2fspace-exploration%2fprivate-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole&c=14100135907436020122&mkt=en-us",
       "signal": "title-similarity"
     },
     {
@@ -231,7 +207,7 @@
       "kept_link": "https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5",
       "dropped_title": "The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5",
       "dropped_feed": "Bing News — space",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131e96b4064664b0400113a3cc5eac&url=https%3a%2f%2fwww.space.com%2fstargazing%2fthe-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5&c=17801597151205981303&mkt=en-us",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131e6337d1414e80cfd45bb2a08607&url=https%3a%2f%2fwww.space.com%2fstargazing%2fthe-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5&c=17801597151205981303&mkt=en-us",
       "signal": "title-similarity"
     },
     {
@@ -240,7 +216,7 @@
       "kept_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY25vNlBFd05EcVFkak5lUnJHWGR3ME1fNnRBMGVyeUpabHNHUDZMV09ZV096YTZ3VW1NZUdKaVk4WkF5VUJadEg5Zjd2dXgza1E5M1ZranlYNVU3TGxKODVEejE5ZEhDV2J6VUxKcVYzLXRJUWhqLUQ1T3dQTUI2bk5Zb2pGNmJNMURNeDFqYUF3UVROZ3IwRmt4TjZ0WWVjajhn?oc=5",
       "dropped_title": "Quantum Consciousness Is Not What You Think | Roger Penrose",
       "dropped_feed": "Bing News — consciousness",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131e96b1624d328a125789c3b88af6&url=https%3a%2f%2fwww.newscientist.com%2fvideo%2f2602761-quantum-consciousness-is-not-what-you-think-roger-penrose%2f&c=6347151787647623177&mkt=en-us",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131e61d38b407f8e7732d6cff2a5f7&url=https%3a%2f%2fwww.newscientist.com%2fvideo%2f2602761-quantum-consciousness-is-not-what-you-think-roger-penrose%2f&c=6347151787647623177&mkt=en-us",
       "signal": "title-similarity"
     },
     {
@@ -253,39 +229,12 @@
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Your Daily Horoscope by Madame Clairevoyant: December 4, 2026 - The Cut",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVlFCbURLV0ZZYnBnLUgxRUZGMHFwdXF1ZGJoZnlkZUViMGtRN2xSckdQUm1lREtTTVlsa0NBcE1VN01xdjN5Y3dXRy1ESDZjcDhPaWFUZ0NIV3pZQlpiSm5kQzVzbVFKLWhHd3hYVWd1ZHQyMFh3MDNRVWxaaV9MSTFlVUFCbzAtU1h0YTVFVlpGS01p?oc=5",
-      "dropped_title": "Aquarius Horoscope for December 2026 - Page 5 of 6 - Susan Miller Astrology Zone",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOVJWSlhGX3NVNnhEYmhXbk5HU1V0SEJYVkxYenF4bF9ZUEhNLXdFU2xFVTBfQi1mNnJhTG1QeW16MV9VZ2pkZUhwNWZfZzdwM3NBYzdhVnhUTGVBc0F3STN6LXZidnd4TjJVdXhXaUdoUGFMbGZtOFo5blR4amRoMWdhX2FjUQ?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Your Daily Horoscope by Madame Clairevoyant: December 4, 2026 - The Cut",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVlFCbURLV0ZZYnBnLUgxRUZGMHFwdXF1ZGJoZnlkZUViMGtRN2xSckdQUm1lREtTTVlsa0NBcE1VN01xdjN5Y3dXRy1ESDZjcDhPaWFUZ0NIV3pZQlpiSm5kQzVzbVFKLWhHd3hYVWd1ZHQyMFh3MDNRVWxaaV9MSTFlVUFCbzAtU1h0YTVFVlpGS01p?oc=5",
-      "dropped_title": "Scorpio Horoscope for December 2026 - Page 5 of 6 - Susan Miller Astrology Zone",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOUxtYlhlb0tXc3pDaFdrcVo3OFlkLVJFbzFPY3hvdHU3M1RZSDlMcGFxU1VUUjVDNTJBcUoxeUNiaDFGcmdac3ZQUkZsNlFLX2g1Q1UwRTFlRjhOQkFzdUZxdHFMdXcwcFJwczV6SjA0V2dWdDAxeFAxR2JrX19LZmRaczE?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Your Daily Horoscope by Madame Clairevoyant: December 4, 2026 - The Cut",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVlFCbURLV0ZZYnBnLUgxRUZGMHFwdXF1ZGJoZnlkZUViMGtRN2xSckdQUm1lREtTTVlsa0NBcE1VN01xdjN5Y3dXRy1ESDZjcDhPaWFUZ0NIV3pZQlpiSm5kQzVzbVFKLWhHd3hYVWd1ZHQyMFh3MDNRVWxaaV9MSTFlVUFCbzAtU1h0YTVFVlpGS01p?oc=5",
-      "dropped_title": "Virgo Horoscope for December 2026 - Susan Miller Astrology Zone",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaFp0UGszRHBKWW9xdWdOek00Z1JIVnZqdTlUYm04V2ktNnFnOW9KWm84QS1seGFJdFBsYk4yZWhBajFsYi1aRkRsSHN1dFNhakxxOVRwdTVBcTJlb0psNHlPSG0tSERXMlZob21NcXFra2E1cm1SQ2ktZXRZc2lEdURB?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
       "kept_title": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
       "kept_feed": "Space.com",
       "kept_link": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs",
       "dropped_title": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
       "dropped_feed": "Bing News — space",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131e96b4064664b0400113a3cc5eac&url=https%3a%2f%2fwww.space.com%2fspace-exploration%2fa-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs&c=15003250258691214392&mkt=en-us",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131e6337d1414e80cfd45bb2a08607&url=https%3a%2f%2fwww.space.com%2fspace-exploration%2fa-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs&c=15003250258691214392&mkt=en-us",
       "signal": "title-similarity"
     },
     {
@@ -303,17 +252,8 @@
       "kept_link": "https://www.space.com/entertainment/space-games/alien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci-fi-shooter-to-modern-consoles-and-pc-in-2027",
       "dropped_title": "'Alien Trilogy: Definitive Edition' is bringing the classic 90s sci-fi shooter to modern consoles and PC in 2027",
       "dropped_feed": "Bing News — space",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131e96b4064664b0400113a3cc5eac&url=https%3a%2f%2fwww.space.com%2fentertainment%2fspace-games%2falien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci-fi-shooter-to-modern-consoles-and-pc-in-2027&c=7314003257802368315&mkt=en-us",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131e6337d1414e80cfd45bb2a08607&url=https%3a%2f%2fwww.space.com%2fentertainment%2fspace-games%2falien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci-fi-shooter-to-modern-consoles-and-pc-in-2027&c=7314003257802368315&mkt=en-us",
       "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Leo Horoscope for December 2026 - Page 4 of 6 - Susan Miller Astrology Zone",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXaHhRVWR2SFkzRl8wOFJqb2ctQnh4UG5LR0VjWFBrdmNqdWFWdW9KbmxpWkc1YVpkdDJIcTEzalBVMWYtcE94LTRyekZ6TmZNcjdPajFnVno1WGxiYUZvWTFON193ZllJdGgxbF9ZLU4xZDF2dUM3VEt3S25yVXc?oc=5",
-      "dropped_title": "Virgo Horoscope for December 2026 - Page 3 of 7 - Susan Miller Astrology Zone",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeUVEaW4yeWFtd1Myd3VzYzRIMDQzYUp6OUI2ZGdCVXBuUnlxLXFQVW9LQk5kamR0Qmtza19ucUJiZjdUTm80bDdsTEt2dmhWQXF2ZzY3ZzExb1Q5b1lpdkxubG9iRTJFTXZnWkU4eXJMLVdhSHdhVzlpWi12OUN1Zzdn?oc=5",
-      "signal": "aggregator-event"
     },
     {
       "kept_title": "Major Storm Soaks Southern California",
@@ -325,86 +265,46 @@
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Leo Horoscope for December 2026 - Page 4 of 6 - Susan Miller Astrology Zone",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXaHhRVWR2SFkzRl8wOFJqb2ctQnh4UG5LR0VjWFBrdmNqdWFWdW9KbmxpWkc1YVpkdDJIcTEzalBVMWYtcE94LTRyekZ6TmZNcjdPajFnVno1WGxiYUZvWTFON193ZllJdGgxbF9ZLU4xZDF2dUM3VEt3S25yVXc?oc=5",
-      "dropped_title": "Scorpio Horoscope for December 2026 - Susan Miller Astrology Zone",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNemt2elpwRERYRFp0UzBBZHRuN1dHdFVVRVoxMkZKYWxoZTNOWGYxV2R1QU5McTNwZ3c4QzZXQ1QxYi1RVmtTejA2U0hUY0NxUXdtYmgtZjhHVDNNSGpocGlRWkJKcGlRY19LVnZVN3BHSGFfaVpGUC0xYUpNeGpLRW5B?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Leo Horoscope for December 2026 - Page 4 of 6 - Susan Miller Astrology Zone",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXaHhRVWR2SFkzRl8wOFJqb2ctQnh4UG5LR0VjWFBrdmNqdWFWdW9KbmxpWkc1YVpkdDJIcTEzalBVMWYtcE94LTRyekZ6TmZNcjdPajFnVno1WGxiYUZvWTFON193ZllJdGgxbF9ZLU4xZDF2dUM3VEt3S25yVXc?oc=5",
-      "dropped_title": "Sagittarius Horoscope for December 2026 - Susan Miller Astrology Zone",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeUk0VktzOElCbzEzWlVWUWxON3oyZllSVlBKUWd1RWlVenotVDlWU1ZHbllHa2FBbzlNUGk2Z0RLYWJ3TWlhTkpaZ0poQTJod0VzVDlQT1hXWHl2WGZ4Rkg2bl80ajZvQ2t4SEc0QzF5OVpNN3hzWlZzdkFVTVBDMU9WYlVENFE?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Leo Horoscope for December 2026 - Page 4 of 6 - Susan Miller Astrology Zone",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXaHhRVWR2SFkzRl8wOFJqb2ctQnh4UG5LR0VjWFBrdmNqdWFWdW9KbmxpWkc1YVpkdDJIcTEzalBVMWYtcE94LTRyekZ6TmZNcjdPajFnVno1WGxiYUZvWTFON193ZllJdGgxbF9ZLU4xZDF2dUM3VEt3S25yVXc?oc=5",
-      "dropped_title": "Pisces Horoscope for December 2026 - Susan Miller Astrology Zone",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeERDSlBibkdWV0J3ZFRoZS0wRl9kTzJGaS1LOWUxbzNhaUtrU2VUdDZSRlNMUzRpUHFIWkpMV21vMlB3a0xVZFZ5eFM2R2kxS1BQaGRiVm53WUhWdWE5UXcwaWUtZ3VpUnVYeDhHOFRnc1A0V2l3SmFfbC1iV1RNQg?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Leo Horoscope for December 2026 - Page 4 of 6 - Susan Miller Astrology Zone",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXaHhRVWR2SFkzRl8wOFJqb2ctQnh4UG5LR0VjWFBrdmNqdWFWdW9KbmxpWkc1YVpkdDJIcTEzalBVMWYtcE94LTRyekZ6TmZNcjdPajFnVno1WGxiYUZvWTFON193ZllJdGgxbF9ZLU4xZDF2dUM3VEt3S25yVXc?oc=5",
-      "dropped_title": "Leo Horoscope for December 2026 - Susan Miller Astrology Zone",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYODNDbEtjYWp2TXAzRWxSUVpYdzlTTTZZNHVrcHlKQUpDVHZTMzZJbGEydk5WN1VaSGsxT1BVZkJqRWJpRU5lYW42cXlGUXlKVVpvLUJEbEFaWURjU3lVZzVqQ0s1ZDVyQ2xYalJIMjRjOFltdmVBWTlDNzY?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Leo Horoscope for December 2026 - Page 4 of 6 - Susan Miller Astrology Zone",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXaHhRVWR2SFkzRl8wOFJqb2ctQnh4UG5LR0VjWFBrdmNqdWFWdW9KbmxpWkc1YVpkdDJIcTEzalBVMWYtcE94LTRyekZ6TmZNcjdPajFnVno1WGxiYUZvWTFON193ZllJdGgxbF9ZLU4xZDF2dUM3VEt3S25yVXc?oc=5",
-      "dropped_title": "Taurus Horoscope for December 2026 - Susan Miller Astrology Zone",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZS1UVUZyUHc5UXdDM2c5ZWVfWUFkeEU3Y1M2SXZNUC1ENXFBQjhZRUFtNHhHSkloaG9uNmhPUVR2WDhnclFQaUVjQmFzTkZ4R3FjQ1ByN1pzd0VRckRCeHJYRmI4M3p1MlRKbG05Um9JT3VfS3FkUkNQSTlhM3owcQ?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Leo Horoscope for December 2026 - Page 4 of 6 - Susan Miller Astrology Zone",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXaHhRVWR2SFkzRl8wOFJqb2ctQnh4UG5LR0VjWFBrdmNqdWFWdW9KbmxpWkc1YVpkdDJIcTEzalBVMWYtcE94LTRyekZ6TmZNcjdPajFnVno1WGxiYUZvWTFON193ZllJdGgxbF9ZLU4xZDF2dUM3VEt3S25yVXc?oc=5",
-      "dropped_title": "Libra Horoscope for December 2026 - Susan Miller Astrology Zone",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nS1B0MlRTV18wN2ZJbVRBaVZIQzVBMkxBLXZaM3V1ZU0yN2FxQldwdENhbzZTZjExa3ozMG9saEdsT0pONjJObkJzWVJqT3IyTUFJdjE2Nkg4TzNKUUU5eHBIT3p1THRJMkc5MENEcEhIUmIzU3ktZ3RkbW1kenM?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
       "kept_title": "The Geminid meteor shower has begun! What to expect from one of the best shooting star displays of 2026",
       "kept_feed": "Space.com",
       "kept_link": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026",
       "dropped_title": "The Geminid meteor shower has begun! What to expect from one of the best shooting star displays of 2026",
       "dropped_feed": "Bing News — space",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131e96b4064664b0400113a3cc5eac&url=https%3a%2f%2fwww.space.com%2fstargazing%2fmeteor-showers%2fthe-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026&c=6188192369442323886&mkt=en-us",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131e6337d1414e80cfd45bb2a08607&url=https%3a%2f%2fwww.space.com%2fstargazing%2fmeteor-showers%2fthe-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026&c=6188192369442323886&mkt=en-us",
       "signal": "title-similarity"
     }
   ],
-  "articles_written": 264,
+  "articles_written": 278,
   "excerpt_over_limit": 0,
-  "images_logged": 137,
+  "images_logged": 143,
   "images_usable": 5,
   "images_hero_eligible": 3,
   "terms_breakdown": {
-    "full_text": 38,
-    "abstract": 0,
-    "excerpt": 226
+    "full_text": 40,
+    "abstract": 25,
+    "excerpt": 213
   },
   "topic_breakdown": {
-    "Space & Astronomy": 63,
-    "UFOs & UAPs": 10,
-    "Consciousness": 77,
-    "Near-Death Experiences": 6,
-    "Physics & Preprints": 7,
-    "Science & the Future": 101
+    "Archaeology & Ancient History": 5,
+    "Arts & Culture": 1,
+    "Consciousness": 53,
+    "Contemporary Spirituality": 10,
+    "Energy & Sustainability": 0,
+    "Environment & Climate": 11,
+    "Futurism & Transhumanism": 0,
+    "Health & Wellness": 1,
+    "Mindfulness": 0,
+    "Nature & Wildlife": 0,
+    "NBIC": 4,
+    "Near-Death Experiences": 0,
+    "Oceans & Marine": 0,
+    "Paranormal & Psychic": 4,
+    "Philosophy & Ethics": 0,
+    "Physics & Preprints": 3,
+    "Science & the Future": 90,
+    "Space & Astronomy": 61,
+    "Technology & AI": 25,
+    "UFOs & UAPs": 10
   },
   "articles_without_topic": 0
 }

@@ -2,6 +2,7 @@
 <div class="layout">
 {{ partial "sidebar-left.html" . }}
 <main class="col col-center">
+{{ partial "topic-hero-rotator.html" (dict "site" .Site "anchor" .RelPermalink) }}
 <div class="topic-page" id="topic-page">
   <p class="topic-back"><a href="/topics/">&larr; All Topics</a></p>
   <div class="topic-toolbar" role="group" aria-label="Story view">
@@ -11,7 +12,7 @@
     <span class="topic-toolbar-note">Every story below is published here on CTP Magazine — read it here, with full credit to the original publisher.</span>
   </div>
   {{ .Content }}
-  {{ $items := partial "topic-items.html" (dict "site" .Site "topic" .Params.topic "feeds" .Params.feeds "exclude_feeds" .Params.exclude_feeds) }}
+  {{ $items := partial "topic-items.html" (dict "site" .Site "topic" .Params.topic "topics" .Params.topics "feeds" .Params.feeds "exclude_feeds" .Params.exclude_feeds) }}
   <section class="module" aria-label="{{ .Title }}">
     <div class="module-title">{{ .Title }} — {{ len $items }} stories</div>
     <div class="module-body">

@@ -8,12 +8,13 @@ title (same story from different feeds), applies the per-feed
 republication rules from the clearance list, and writes articles.json.
 
 Republication rules (from rss-feeds.md — the clearance is the rule):
-  * FULL TEXT  (14 feeds: NASA x7 public domain, ESO CC BY 4.0,
-    The Conversation CC BY-ND 4.0, Frontiers x4 CC-BY, PLOS ONE CC-BY)
+  * FULL TEXT  (22 feeds: NASA x8 public domain, ESO CC BY 4.0,
+    The Conversation CC BY-ND 4.0, Frontiers x7 CC-BY, PLOS ONE CC-BY,
+    CDC + NOAA + DOE + NNI US gov public domain)
     -> carry the feed's full description / content.
-  * ABSTRACT + LINK (7 arXiv feeds: title + abstract are CC0)
+  * ABSTRACT + LINK (8 arXiv feeds: title + abstract are CC0)
     -> carry title + abstract + link. No 200-word cap (CC0).
-  * EXCERPT + LINK (all 93 others)
+  * EXCERPT + LINK (all 99 others)
     -> title + the short excerpt the RSS feed supplies, HARD ceiling
        200 words, + prominent link back. Never more.
 
@@ -109,22 +110,44 @@ AGENCY_CREDITS = ("getty", "reuters", "associated press", "ap ", "afp",
 
 
 # ---------------------------------------------------------------------------
-# Topic tagging (2026-11-19): every article carries a `topic` so the
-# Topics module can filter the list like MSN — each topic returns the
-# stories from its own feeds. One clear dict, keyed by feed number
-# (rss-feeds.md sections). NDE is checked first because IANDS (#23) and
-# Windbridge (#69) sit inside the Consciousness sections (3 and 8).
-# Unmapped feeds fall through to "Science & the Future" — topic is
-# never left blank. All 114 feed numbers are covered exactly once.
+# Topic tagging (2026-11-19, expanded to 20 topics 2026-12-04): every
+# article carries a `topic` so the Topics module can filter the list
+# like MSN — each topic returns the stories from its own feeds. One
+# clear dict, keyed by feed number (rss-feeds.md sections). NDE is
+# checked first because IANDS (#23) and Windbridge (#69) sit inside
+# the Consciousness sections (3 and 8). Unmapped feeds fall through
+# to "Science & the Future" — topic is never left blank. All 129 feed
+# numbers are covered exactly once (1-112 + 115-131; 113-114 were
+# retired when the Bing yoga/meditation feeds moved to §11/§12 as
+# #116/#117). Publisher feeds tag by their own section; aggregator
+# feeds tag by best-fit topic (the topic page that cross-lists them).
 # ---------------------------------------------------------------------------
+TOPIC_ARCHAEOLOGY = "Archaeology & Ancient History"
+TOPIC_ARTS = "Arts & Culture"
 TOPIC_SPACE = "Space & Astronomy"
 TOPIC_UFO = "UFOs & UAPs"
 TOPIC_CONSCIOUSNESS = "Consciousness"
+TOPIC_SPIRITUALITY = "Contemporary Spirituality"
+TOPIC_ENERGY = "Energy & Sustainability"
+TOPIC_ENVIRONMENT = "Environment & Climate"
+TOPIC_FUTURISM = "Futurism & Transhumanism"
+TOPIC_HEALTH = "Health & Wellness"
+TOPIC_MINDFULNESS = "Mindfulness"
+TOPIC_NATURE = "Nature & Wildlife"
+TOPIC_NBIC = "NBIC"
 TOPIC_NDE = "Near-Death Experiences"
+TOPIC_OCEANS = "Oceans & Marine"
+TOPIC_PARANORMAL = "Paranormal & Psychic"
+TOPIC_PHILOSOPHY = "Philosophy & Ethics"
 TOPIC_PHYSICS = "Physics & Preprints"
 TOPIC_FUTURE = "Science & the Future"
-TOPICS = (TOPIC_SPACE, TOPIC_UFO, TOPIC_CONSCIOUSNESS, TOPIC_NDE,
-          TOPIC_PHYSICS, TOPIC_FUTURE)
+TOPIC_TECH = "Technology & AI"
+TOPICS = (TOPIC_ARCHAEOLOGY, TOPIC_ARTS, TOPIC_CONSCIOUSNESS,
+          TOPIC_SPIRITUALITY, TOPIC_ENERGY, TOPIC_ENVIRONMENT,
+          TOPIC_FUTURISM, TOPIC_HEALTH, TOPIC_MINDFULNESS, TOPIC_NATURE,
+          TOPIC_NBIC, TOPIC_NDE, TOPIC_OCEANS, TOPIC_PARANORMAL,
+          TOPIC_PHILOSOPHY, TOPIC_PHYSICS, TOPIC_FUTURE, TOPIC_SPACE,
+          TOPIC_TECH, TOPIC_UFO)
 
 TOPIC_FEEDS = {
     # NDE first: #23 and #69 sit inside the Consciousness sections.
@@ -133,32 +156,82 @@ TOPIC_FEEDS = {
     # Bing News near-death experience #91. IONS #24 stays Consciousness.
     TOPIC_NDE: {23, 69, 78, 89, 91},
     # Space & Astronomy: sections 1 (#1-17) + 6 (#54-58) + space/astro
-    # aggregator feeds (#81 space, #82 astronomy, #88 interstellar
-    # travel, #94 space, #95 astronomy).
-    TOPIC_SPACE: set(range(1, 18)) | {54, 55, 56, 57, 58, 81, 82, 88, 94, 95},
+    # aggregator feeds (#81 space, #82 astronomy, #94 space, #95 astronomy).
+    # #88 (interstellar travel) is Futurism, not Space.
+    TOPIC_SPACE: set(range(1, 18)) | {54, 55, 56, 57, 58, 81, 82, 94, 95},
     # UFOs & UAPs: sections 2 (#18-22) + 7 (#59-61) + UAP/disclosure
     # aggregator feeds (#79 UAP, #80 unidentified flying object,
     # #84 UFO disclosure, #85 UAP disclosure, #92 UFO, #93 UAP).
     TOPIC_UFO: {18, 19, 20, 21, 22, 59, 60, 61, 79, 80, 84, 85, 92, 93},
     # Consciousness: sections 3 (#24-30; #23 is NDE) + 8 (#62-68, #70-71;
-    # #69 is NDE) + consciousness/spirituality aggregator feeds.
+    # #69 is NDE) + consciousness aggregator feeds (#77 consciousness,
+    # #86 quantum consciousness, #87 consciousness science, #90
+    # consciousness, #97 astrology, #103 lucid dreaming, #104 dream
+    # science, #108 REM sleep). The spirituality/paranormal aggregator
+    # feeds went to their own topics (see below).
     TOPIC_CONSCIOUSNESS: (set(range(24, 31)) | set(range(62, 69)) | {70, 71}
-                          | {77, 83, 86, 87, 90, 96, 97, 98, 99, 100, 101,
-                             102, 103, 104, 105, 106, 107, 108, 109, 110,
-                             113, 114}),
+                          | {77, 86, 87, 90, 97, 103, 104, 108}),
+    # Contemporary Spirituality: the spirituality aggregator feeds
+    # (#83 Google spirituality, #96 Bing spirituality, #109 Google
+    # spiritual healing). The §8 spirituality publisher feeds stay
+    # Consciousness (their section).
+    TOPIC_SPIRITUALITY: {83, 96, 109},
+    # Health & Wellness: section 11 (#115 CDC Online Newsroom,
+    # #116 Bing News yoga).
+    TOPIC_HEALTH: {115, 116},
+    # Mindfulness: section 12 (#117 Bing News meditation).
+    TOPIC_MINDFULNESS: {117},
+    # Nature & Wildlife: section 14 (#118 Frontiers in Ecology and
+    # Evolution).
+    TOPIC_NATURE: {118},
+    # Environment & Climate: section 15 (#119 NASA Earth, #120 NOAA,
+    # #121 Frontiers in Environmental Science) + #112 Google News
+    # extreme weather.
+    TOPIC_ENVIRONMENT: {112, 119, 120, 121},
+    # Technology & AI: section 16 (#122 arXiv cs.AI, #123 ScienceDaily
+    # Computers & Math).
+    TOPIC_TECH: {122, 123},
+    # Archaeology & Ancient History: section 17 (#124 Archaeology
+    # Magazine) + #111 Google News ancient civilizations.
+    TOPIC_ARCHAEOLOGY: {111, 124},
+    # Paranormal & Psychic: the paranormal aggregator feeds (#98 healing
+    # crystals, #99 pyramids, #100 crop circles, #101 clairvoyance,
+    # #102 premonition, #105 telepathy, #106 extrasensory perception,
+    # #107 out of body experience, #110 telekinesis). IONS #24 stays
+    # Consciousness (its section).
+    TOPIC_PARANORMAL: {98, 99, 100, 101, 102, 105, 106, 107, 110},
+    # Energy & Sustainability: section 19 (#125 DOE, #126 ScienceDaily
+    # Matter & Energy).
+    TOPIC_ENERGY: {125, 126},
+    # Oceans & Marine: section 20 (#127 Frontiers in Marine Science).
+    TOPIC_OCEANS: {127},
+    # Futurism & Transhumanism: #88 Google News interstellar travel.
+    TOPIC_FUTURISM: {88},
+    # Philosophy & Ethics: section 22 (#128 Philosophy Now).
+    TOPIC_PHILOSOPHY: {128},
+    # Arts & Culture: section 23 (#129 Open Culture).
+    TOPIC_ARTS: {129},
+    # NBIC: section 24 (#130 NNI, #131 Nanowerk). NBIC feeds are
+    # dedicated to NBIC only — no cross-feeds.
+    TOPIC_NBIC: {130, 131},
     # Physics & Preprints: sections 4 (#31-36) + 9 (#72-76).
     TOPIC_PHYSICS: set(range(31, 37)) | set(range(72, 77)),
-    # Science & the Future: section 5 (#37-53) + the two unclaimed
-    # aggregator feeds (#111 ancient civilizations, #112 extreme weather).
-    TOPIC_FUTURE: set(range(37, 54)) | {111, 112},
+    # Science & the Future: section 5 (#37-53). The two unclaimed
+    # aggregator feeds (#111, #112) moved to Archaeology and
+    # Environment.
+    TOPIC_FUTURE: set(range(37, 54)),
 }
 
 
 def topic_for_feed(num: int) -> str:
     """Topic for a feed number (rss-feeds.md). NDE is checked first;
     anything unmapped is the catch-all, never blank."""
-    for topic in (TOPIC_NDE, TOPIC_SPACE, TOPIC_UFO, TOPIC_CONSCIOUSNESS,
-                  TOPIC_PHYSICS, TOPIC_FUTURE):
+    for topic in (TOPIC_NDE, TOPIC_ARCHAEOLOGY, TOPIC_ARTS, TOPIC_SPACE,
+                  TOPIC_UFO, TOPIC_CONSCIOUSNESS, TOPIC_SPIRITUALITY,
+                  TOPIC_ENERGY, TOPIC_ENVIRONMENT, TOPIC_FUTURISM,
+                  TOPIC_HEALTH, TOPIC_MINDFULNESS, TOPIC_NATURE, TOPIC_NBIC,
+                  TOPIC_OCEANS, TOPIC_PARANORMAL, TOPIC_PHILOSOPHY,
+                  TOPIC_PHYSICS, TOPIC_FUTURE, TOPIC_TECH):
         if num in TOPIC_FEEDS[topic]:
             return topic
     return TOPIC_FUTURE

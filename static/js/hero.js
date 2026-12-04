@@ -1,13 +1,36 @@
 
     /* Hero dissolve — true dissolve, as on the CTP-EOS site: the incoming slide
        is placed fully opaque UNDERNEATH the outgoing one, and the outgoing slide
-       melts away on top of it over 2.8s. Random order, 11-second interval. */
+       melts away on top of it over 2.8s. Random order, 11-second interval.
+       Topic pages anchor the rotator on their own hero (the slide marked
+       is-active in the markup); the /topics/ directory starts on a random
+       hero (data-random-start). "< >" arrows step one hero at a time. */
     (function(){
       var viewport = document.querySelector('.hero-viewport');
       if(!viewport) return;
       var slides = [].slice.call(viewport.querySelectorAll('.hero-slide'));
       if(slides.length < 2) return;
       var heroIdx = 0, timer = null;
+      /* Start on the slide marked is-active (a topic page anchors its own
+         hero first), or on a random slide when data-random-start is set
+         (the /topics/ directory page). */
+      slides.forEach(function(s, i){ if(s.classList.contains('is-active')) heroIdx = i; });
+      if(viewport.getAttribute('data-random-start') === 'true'){
+        heroIdx = Math.floor(Math.random() * slides.length);
+        slides.forEach(function(s, i){
+          var link = s.querySelector('a');
+          if(i === heroIdx){
+            s.classList.add('is-active');
+            s.removeAttribute('aria-hidden');
+            if(link) link.removeAttribute('tabindex');
+          } else {
+            s.classList.remove('is-active');
+            s.classList.remove('is-leaving');
+            s.setAttribute('aria-hidden', 'true');
+            if(link) link.setAttribute('tabindex', '-1');
+          }
+        });
+      }
       var reduceMotion = false;
       try{ reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){}
       function showHero(idx){
@@ -58,6 +81,12 @@
         timer = setInterval(nextHero, 11000);
       }
       document.addEventListener('visibilitychange', function(){ if(document.hidden){ stop(); } else { start(); } });
+      /* "< >" arrows (topic rotator only — the homepage hero has none):
+         step one hero at a time in order and restart the 11s timer. */
+      var prevBtn = viewport.querySelector('.hero-prev');
+      var nextBtn = viewport.querySelector('.hero-next');
+      if(prevBtn){ prevBtn.addEventListener('click', function(){ showHero(heroIdx - 1); start(); }); }
+      if(nextBtn){ nextBtn.addEventListener('click', function(){ showHero(heroIdx + 1); start(); }); }
       start();
     })();
     
