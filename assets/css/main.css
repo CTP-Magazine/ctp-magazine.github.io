@@ -1486,7 +1486,7 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
 .module-body a { overflow-wrap: anywhere; }
 
 /* ---------- CTPCEA: CTP Conscious Energy Activator ---------- */
-/* Narrow eye-slit strip above the masthead, site-wide. It lives INSIDE
+/* Narrow eye-slit strip between the masthead and the top nav, site-wide. It lives INSIDE
    .site-shell (the site's width container), so its left/right edges align
    exactly with the masthead, the top nav, and the content columns — it
    follows the current site-mode width (Nuke 1180px / Full 100%) and never
