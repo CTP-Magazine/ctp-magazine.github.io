@@ -1,0 +1,621 @@
+#!/usr/bin/env python3
+"""CTP Magazine syndicated-news fetcher.
+
+Reads the cleared feed list from rss-feeds.md (sections 1-10), fetches
+each RSS/Atom feed, and generates one Hugo content page per syndicated
+item under content/syndicated/<slug>.md. Each page is rendered by the
+magazine's own single template, so the reader reads the story ON the
+magazine site — never a list of links out to external pages.
+
+Clearance classes (from rss-feeds.md — the clearance is the law) control
+how much text a page carries:
+- FULL TEXT: the whole article may be carried (content:encoded where
+  present, else description), HTML sanitised, images kept only where
+  the licence covers them (NASA public domain, ESO CC-BY, Frontiers /
+  PLOS CC-BY; The Conversation's licence excludes images, so its
+  images are stripped).
+- ABSTRACT + LINK: title + abstract only, with a prominent link to the
+  original. Never full text, even if the fetch returns it.
+- EXCERPT + LINK: a short excerpt only (description, capped at 200
+  words), with a prominent link back to the original.
+
+Every page carries publisher attribution and a link to the original
+article. No RSS/XML feed URL is ever rendered on the site — the RSS
+URLs live only in rss-feeds.md, as fetch source.
+
+Fetching is robust: a descriptive User-Agent first, then browser-like
+headers on 403/406/415, https fallback for http URLs, gzip, backoff.
+Feeds that still error (403, 404, timeout, bad XML, HTML instead of a
+feed) are failed-but-not-fatal: skipped, logged, and their existing
+pages are left in place. One bad feed never stops the run.
+
+arXiv note: export.arxiv.org returns 403 Forbidden even with a full
+browser User-Agent, and arxiv.org/rss/* redirects to export.arxiv.org
+(which then 403s). The arXiv feeds are genuinely unreachable from this
+environment; they are flagged as failed, not silently dropped.
+
+Usage:  python3 tools/fetch-feeds.py
+Writes: content/syndicated/*.md, data/fetch-report.json
+Run manually or from the scheduled workflow (.github/workflows/fetch-feeds.yml).
+"""
+import gzip
+import hashlib
+import json
+import os
+import re
+import sys
+import time
+import html as _html
+import urllib.request
+import urllib.error
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from urllib.parse import urlparse, urlunparse, parse_qs, urlencode
+
+# Repo root is the parent of tools/
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC = os.path.join(REPO_ROOT, 'rss-feeds.md')
+OUT_DIR = os.path.join(REPO_ROOT, 'content', 'syndicated')
+REPORT = os.path.join(REPO_ROOT, 'data', 'fetch-report.json')
+
+MAX_ITEMS = 3
+FETCH_TIMEOUT = 20
+POLITE_SLEEP = 0.2
+
+DESCRIPTIVE_UA = ('CTPMagazineAggregator/1.0 '
+                  '(+https://ctp-magazine.github.io/)')
+BROWSER_UA = ('Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 '
+              '(KHTML, like Gecko) Chrome/120.0 Safari/537.36')
+FEED_HEADERS = {
+    'User-Agent': DESCRIPTIVE_UA,
+    'Accept': ('application/rss+xml, application/atom+xml, '
+               'application/xml, text/xml, */*;q=0.8'),
+    'Accept-Encoding': 'gzip',
+}
+BROWSER_HEADERS = {
+    'User-Agent': BROWSER_UA,
+    'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+    'Accept-Encoding': 'gzip',
+}
+
+SECTION_GROUP = {
+    1: ('space', 'Space / Astronomy'),
+    6: ('space', 'Space / Astronomy'),
+    2: ('ufo', 'UFO / UAP'),
+    7: ('ufo', 'UFO / UAP'),
+    3: ('consciousness', 'Consciousness / NDE / Mind / Spirituality'),
+    8: ('consciousness', 'Consciousness / NDE / Mind / Spirituality'),
+    4: ('physics', 'Physics / Preprints'),
+    9: ('physics', 'Physics / Preprints'),
+    5: ('general', 'General Science / Futurism / Deep Tech'),
+    10: ('aggregator', 'Aggregator & Topic-Search Feeds'),
+}
+GROUP_ORDER = ['space', 'ufo', 'consciousness', 'physics', 'general', 'aggregator']
+GROUP_TITLES = {
+    'space': 'Space / Astronomy',
+    'ufo': 'UFO / UAP',
+    'consciousness': 'Consciousness / NDE / Mind / Spirituality',
+    'physics': 'Physics / Preprints',
+    'general': 'General Science / Futurism / Deep Tech',
+    'aggregator': 'Aggregator & Topic-Search Feeds',
+}
+SUB10 = {
+    'Google News topic feeds': 'Google News',
+    'Bing News topic feeds': 'Bing News',
+    'Google News — C-Domain topic feeds': 'Google News — C-Domain Topics',
+    'Bing News — C-Domain topic feeds': 'Bing News — C-Domain Topics',
+}
+# Publishers whose licence covers images in FULL TEXT content.
+IMAGE_OK_PUBLISHERS = ('NASA', 'European Southern Observatory', 'ESO',
+                       'Frontiers', 'PLOS')
+CLASS_RANK = {'FULL TEXT': 0, 'ABSTRACT + LINK': 1, 'EXCERPT + LINK': 2}
+
+
+def classify(terms):
+    t = terms.strip().lstrip('*').upper()
+    if t.startswith('FULL TEXT'):
+        return 'FULL TEXT'
+    if t.startswith('ABSTRACT + LINK'):
+        return 'ABSTRACT + LINK'
+    return 'EXCERPT + LINK'
+
+
+def split_row(line):
+    line = line.strip()
+    if line.startswith('|'):
+        line = line[1:]
+    if line.endswith('|'):
+        line = line[:-1]
+    return [c.strip() for c in line.split('|')]
+
+
+def parse_feed_list():
+    """Parse rss-feeds.md sections 1-10 into a list of feed dicts."""
+    text = open(SRC, encoding='utf-8').read()
+    lines = text.split('\n')
+    feeds = []
+    current_section = None
+    current_sub = None
+    in_table = False
+    header_seen = False
+    for line in lines:
+        m = re.match(r'^## (\d+)\.\s', line)
+        if m:
+            current_section = int(m.group(1))
+            current_sub = None
+            in_table = False
+            header_seen = False
+            continue
+        if line.startswith('## Feeds checked but NOT included'):
+            break
+        if current_section is None or current_section not in SECTION_GROUP:
+            continue
+        m3 = re.match(r'^###\s+(.*)', line)
+        if m3 and current_section == 10:
+            title = re.sub(r'\s*\(added[^)]*\)\s*$', '', m3.group(1).strip())
+            current_sub = SUB10.get(title, title)
+            in_table = False
+            header_seen = False
+            continue
+        if line.strip().startswith('|'):
+            cells = split_row(line)
+            if all(re.match(r'^:?-{2,}:?$', c) for c in cells if c):
+                in_table = True
+                header_seen = True
+                continue
+            if not header_seen:
+                if not any(c.lower().startswith('terms') for c in cells):
+                    in_table = False
+                    continue
+                in_table = True
+                header_seen = True
+                continue
+            if not in_table or len(cells) < 5:
+                continue
+            if not re.match(r'^\d+$', cells[0]):
+                continue
+            name, publisher, rss, terms = (cells[1].strip(), cells[2].strip(),
+                                           cells[3].strip(), cells[4].strip())
+            if not name or not rss:
+                continue
+            gkey, _ = SECTION_GROUP[current_section]
+            feeds.append({
+                'name': name, 'publisher': publisher, 'rss': rss,
+                'class': classify(terms), 'group': gkey, 'sub': current_sub,
+            })
+        else:
+            if line.strip() == '':
+                continue
+            in_table = False
+            header_seen = False
+    return feeds
+
+
+def site_link(rss_url):
+    """Derive a human-readable site/section link from an RSS URL."""
+    p = urlparse(rss_url)
+    scheme = 'https'
+    host = p.netloc
+    path = p.path or '/'
+    query = p.query
+    if host == 'news.google.com' and path.rstrip('/') == '/rss/search':
+        return urlunparse((scheme, host, '/search', '', query, ''))
+    if host == 'www.bing.com' and path.rstrip('/') == '/news/search':
+        qs = parse_qs(query)
+        qs.pop('format', None)
+        return urlunparse((scheme, host, path, '', urlencode(qs, doseq=True), ''))
+    feed_tails = {'feed', 'rss', 'atom', 'rss.xml', 'atom.xml', 'feed.xml'}
+    generic = {'home', 'index', 'index.html', 'index.php'}
+
+    def is_feed_tail(seg):
+        low = seg.lower()
+        return low in feed_tails or low.endswith(('.rss', '.xml', '.atom'))
+
+    segs = [s for s in path.split('/') if s != '']
+    while segs and is_feed_tail(segs[-1]):
+        segs.pop()
+    if segs and segs[0].lower() == 'rss-feed':
+        segs = segs[1:]
+    if not segs:
+        return f'{scheme}://{host}/'
+    if segs[0].lower() in ('rss', 'feeds', 'feed'):
+        return f'{scheme}://{host}/'
+    if len(segs) == 1 and segs[0].lower() in generic:
+        return f'{scheme}://{host}/'
+    return f'{scheme}://{host}/' + '/'.join(segs) + '/'
+
+
+def local(tag):
+    """Tag name without its namespace, lowercased."""
+    return tag.rsplit('}', 1)[-1].lower() if '}' in tag else tag.lower()
+
+
+def find_child(elem, name):
+    name = name.lower()
+    for child in elem:
+        if local(child.tag) == name:
+            return child
+    return None
+
+
+def find_children(elem, name):
+    name = name.lower()
+    return [c for c in elem if local(c.tag) == name]
+
+
+def strip_html(text):
+    """Remove HTML tags and unescape entities; collapse whitespace."""
+    if not text:
+        return ''
+    text = re.sub(r'<[^>]+>', ' ', text)
+    text = _html.unescape(text)
+    return re.sub(r'\s+', ' ', text).strip()
+
+
+def truncate_words(text, max_words):
+    words = text.split()
+    if len(words) <= max_words:
+        return text
+    return ' '.join(words[:max_words]) + ' …'
+
+
+def truncate_chars(text, max_chars):
+    if len(text) <= max_chars:
+        return text
+    return text[:max_chars].rsplit(' ', 1)[0] + ' …'
+
+
+def parse_date(raw):
+    """Parse an RSS (RFC 2822) or Atom (ISO 8601) date to ISO string."""
+    if not raw:
+        return None
+    raw = raw.strip()
+    try:
+        dt = parsedate_to_datetime(raw)
+        if dt is not None:
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            return dt.astimezone(timezone.utc).isoformat()
+    except (ValueError, TypeError):
+        pass
+    try:
+        s = raw.replace('Z', '+00:00')
+        dt = datetime.fromisoformat(s)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc).isoformat()
+    except ValueError:
+        return None
+
+
+def parse_feed_xml(data):
+    """Parse RSS / Atom / RDF XML bytes into a list of item dicts."""
+    try:
+        root = ET.fromstring(data)
+    except ET.ParseError:
+        return []
+    items = []
+    tag = local(root.tag)
+    entries = []
+    if tag == 'rss':
+        channel = find_child(root, 'channel')
+        entries = find_children(channel, 'item') if channel is not None else []
+    elif tag == 'rdf':
+        # RSS 1.0 / RDF: items are direct children of the root, NOT
+        # inside <channel> (which only holds the feed's own metadata).
+        entries = find_children(root, 'item')
+    elif tag == 'feed':
+        entries = find_children(root, 'entry')
+    for e in entries:
+        if tag == 'feed':
+            title = strip_html((find_child(e, 'title').text or '')
+                               if find_child(e, 'title') is not None else '')
+            link = ''
+            for l in find_children(e, 'link'):
+                if l.get('rel', 'alternate') == 'alternate':
+                    link = l.get('href', '')
+                    break
+            if not link:
+                l0 = find_child(e, 'link')
+                link = l0.get('href', '') if l0 is not None else ''
+            date_el = find_child(e, 'published')
+            if date_el is None:
+                date_el = find_child(e, 'updated')
+            date = parse_date(date_el.text if date_el is not None else None)
+            content_el = find_child(e, 'content')
+            content = content_el.text or '' if content_el is not None else ''
+            sum_el = find_child(e, 'summary')
+            desc = sum_el.text or '' if sum_el is not None else ''
+        else:
+            title = strip_html((find_child(e, 'title').text or '')
+                               if find_child(e, 'title') is not None else '')
+            link_el = find_child(e, 'link')
+            link = (link_el.text or '').strip() if link_el is not None else ''
+            date_el = find_child(e, 'pubDate')
+            if date_el is None:
+                date_el = find_child(e, 'date')
+            date = parse_date(date_el.text if date_el is not None else None)
+            content = ''
+            for c in e:
+                if local(c.tag) == 'encoded':
+                    content = c.text or ''
+                    break
+            desc_el = find_child(e, 'description')
+            desc = desc_el.text or '' if desc_el is not None else ''
+        items.append({'title': title, 'link': link, 'date': date,
+                      'content': content, 'desc': desc})
+    return items
+
+
+def is_feed_url(link):
+    """True if an item link is itself a feed URL (not an article page).
+
+    Google News article redirects live under /rss/articles/ — those ARE
+    article links, not feed URLs, so they are allowed.
+    """
+    try:
+        p = urlparse(link)
+    except ValueError:
+        return True
+    path = (p.path or '').rstrip('/').lower()
+    if '/rss/articles/' in path:
+        return False
+    if path.endswith(('.rss', '.xml', '.atom')):
+        return True
+    if path == '/feed' or path.endswith('/feed'):
+        return True
+    if path == '/rss' or path == '/feeds':
+        return True
+    return False
+
+
+def sanitize_html(raw, keep_images):
+    """Strip dangerous markup from FULL TEXT feed HTML.
+
+    Removes script/style/iframe/object/embed/form/noscript blocks,
+    event-handler attributes, javascript: links, and (unless the
+    feed's licence covers images) <img> tags. Keeps ordinary
+    article markup (p, a, strong, em, lists, headings, blockquote).
+    """
+    if not raw:
+        return ''
+    s = raw
+    for tag in ('script', 'style', 'iframe', 'object', 'embed', 'form',
+                'noscript', 'svg', 'canvas', 'video', 'audio'):
+        s = re.sub(r'<%s\b[^>]*>.*?</%s\s*>' % (tag, tag), ' ', s,
+                   flags=re.I | re.S)
+        s = re.sub(r'<%s\b[^>]*/?>' % tag, ' ', s, flags=re.I)
+    # event handlers and javascript: links
+    s = re.sub(r'\son\w+\s*=\s*("[^"]*"|\'[^\']*\'|[^\s>]+)', ' ', s, flags=re.I)
+    s = re.sub(r'href\s*=\s*["\']\s*javascript:[^"\']*["\']', 'href="#"', s,
+               flags=re.I)
+    if not keep_images:
+        s = re.sub(r'<img\b[^>]*>', ' ', s, flags=re.I)
+    return s.strip()
+
+
+def item_body_and_teaser(item, feed):
+    """Content for one syndicated page, per its clearance class.
+
+    Returns (body_html, teaser_text). The body is the full page content
+    (byline + article text + source link). The teaser is plain text
+    for the /topics/ listing.
+    """
+    cls = feed['class']
+    publisher = feed['publisher']
+    site = site_link(feed['rss'])
+    original = item['link']
+    date_iso = item['date']
+    date_str = ''
+    if date_iso:
+        try:
+            dt = datetime.fromisoformat(date_iso)
+            date_str = dt.strftime('%B %-d, %Y')
+        except ValueError:
+            date_str = ''
+    keep_images = any(p.lower() in publisher.lower()
+                      for p in IMAGE_OK_PUBLISHERS)
+    full_html = item.get('content') or ''
+    desc_html = item.get('desc') or ''
+    if cls == 'FULL TEXT':
+        body_text = sanitize_html(full_html or desc_html, keep_images)
+        if not strip_html(body_text):
+            body_text = '<p>' + _html.escape(strip_html(desc_html)) + '</p>'
+        teaser = truncate_chars(strip_html(body_text), 300)
+        read_line = (f'Read the original at '
+                     f'<a href="{_html.escape(original)}">{_html.escape(publisher)}</a>.')
+    elif cls == 'ABSTRACT + LINK':
+        abstract = strip_html(desc_html or full_html)
+        abstract = abstract[:2000]
+        body_text = '<p>' + _html.escape(abstract) + '</p>' if abstract else ''
+        teaser = truncate_chars(abstract, 300)
+        read_line = (f'This is the abstract only. Read the full paper at '
+                     f'<a href="{_html.escape(original)}">{_html.escape(publisher)}</a>.')
+    else:  # EXCERPT + LINK — short excerpt only, never full text.
+        excerpt = truncate_words(strip_html(desc_html or full_html), 200)
+        body_text = '<p>' + _html.escape(excerpt) + '</p>' if excerpt else ''
+        teaser = truncate_chars(excerpt, 300)
+        read_line = (f'Read the full story at '
+                     f'<a href="{_html.escape(original)}">{_html.escape(publisher)}</a>.')
+    byline = (f'<p class="synd-byline">From '
+              f'<a href="{_html.escape(site)}">{_html.escape(publisher)}</a>'
+              + (f' &middot; {date_str}' if date_str else '')
+              + f' &middot; via {_html.escape(feed["name"])}</p>')
+    source = (f'<p class="synd-source">Originally published by '
+              f'<a href="{_html.escape(site)}">{_html.escape(publisher)}</a>. '
+              f'{read_line}</p>')
+    return byline + '\n\n' + body_text + '\n\n' + source, teaser
+
+
+def slugify(title, link):
+    """Stable, readable slug: title words + short hash of the article URL."""
+    base = re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-')
+    base = re.sub(r'-+', '-', base)[:60].strip('-')
+    if not base:
+        base = 'story'
+    h = hashlib.md5(link.encode('utf-8')).hexdigest()[:8]
+    return f'{base}-{h}'
+
+
+def norm_title(title):
+    return re.sub(r'[^a-z0-9]+', ' ', title.lower()).strip()
+
+
+def fetch_url(url):
+    """Fetch with retries: descriptive UA, then browser headers on
+    403/406/415, https fallback for http URLs, gzip, backoff."""
+    last_exc = None
+    candidates = [url]
+    if url.startswith('http://'):
+        candidates.append('https://' + url[len('http://'):])
+    for candidate in candidates:
+        for attempt, headers in enumerate((FEED_HEADERS, BROWSER_HEADERS,
+                                           BROWSER_HEADERS)):
+            try:
+                req = urllib.request.Request(candidate, headers=headers)
+                with urllib.request.urlopen(req,
+                                           timeout=FETCH_TIMEOUT) as resp:
+                    ctype = resp.headers.get('Content-Type', '')
+                    raw = resp.read(2_000_000)
+                if raw[:2] == b'\x1f\x8b':  # gzip magic bytes
+                    raw = gzip.decompress(raw)
+                # A feed URL that returns an HTML page is not a feed.
+                if 'text/html' in ctype and b'<html' in raw[:2000].lower():
+                    raise ValueError('returned an HTML page, not a feed')
+                return raw
+            except urllib.error.HTTPError as exc:
+                last_exc = exc
+                if exc.code not in (403, 406, 415) or attempt == 2:
+                    break
+            except Exception as exc:  # timeouts, disconnects, bad XML
+                last_exc = exc
+                if attempt == 2:
+                    break
+            time.sleep(2 * (attempt + 1))
+    raise last_exc
+
+
+def existing_pages():
+    """Map of slug -> feed name for pages already in content/syndicated/."""
+    pages = {}
+    if not os.path.isdir(OUT_DIR):
+        return pages
+    for fn in os.listdir(OUT_DIR):
+        if not fn.endswith('.md'):
+            continue
+        slug = fn[:-3]
+        try:
+            text = open(os.path.join(OUT_DIR, fn), encoding='utf-8').read()
+        except OSError:
+            continue
+        m = re.search(r'^feed:\s*"(.*)"\s*$', text, re.M)
+        pages[slug] = m.group(1) if m else ''
+    return pages
+
+
+def fm_escape(s):
+    return '"' + s.replace('\\', '\\\\').replace('"', '\\"') + '"'
+
+
+def main():
+    feeds = parse_feed_list()
+    print(f'{len(feeds)} feeds in the cleared list')
+    # Process most-permissive class first so dedup keeps the fullest
+    # version of a story that appears in more than one feed.
+    feeds_sorted = sorted(feeds, key=lambda f: CLASS_RANK[f['class']])
+    ok = 0
+    failed = []
+    succeeded_feeds = set()
+    seen_titles = set()
+    current_slugs = set()
+    written = 0
+    os.makedirs(OUT_DIR, exist_ok=True)
+    for i, f in enumerate(feeds_sorted, 1):
+        try:
+            data = fetch_url(f['rss'])
+            items = parse_feed_xml(data)
+            if not items:
+                raise ValueError('no items parsed')
+            kept = 0
+            for it in items:
+                if kept >= MAX_ITEMS:
+                    break
+                if not it['title'] or not it['link']:
+                    continue
+                if is_feed_url(it['link']):
+                    continue
+                key = norm_title(it['title'])
+                if not key or key in seen_titles:
+                    continue
+                seen_titles.add(key)
+                slug = slugify(it['title'], it['link'])
+                body, teaser = item_body_and_teaser(it, f)
+                date_iso = it['date'] or datetime.now(timezone.utc).isoformat()
+                fm = [
+                    '---',
+                    f'title: {fm_escape(it["title"])}',
+                    f'date: {date_iso}',
+                    f'publisher: {fm_escape(f["publisher"])}',
+                    f'feed: {fm_escape(f["name"])}',
+                    f'topic: {f["group"]}',
+                    f'class: {fm_escape(f["class"])}',
+                    f'original_url: {fm_escape(it["link"])}',
+                    f'site: {fm_escape(site_link(f["rss"]))}',
+                    f'teaser: {fm_escape(teaser)}',
+                    'draft: false',
+                    '---',
+                    '',
+                ]
+                path = os.path.join(OUT_DIR, slug + '.md')
+                with open(path, 'w', encoding='utf-8') as fh:
+                    fh.write('\n'.join(fm) + body + '\n')
+                current_slugs.add(slug)
+                kept += 1
+            if kept == 0:
+                raise ValueError('no usable items')
+            succeeded_feeds.add(f['name'])
+            ok += 1
+        except Exception as e:
+            failed.append({'name': f['name'], 'url': f['rss'],
+                           'error': str(e)[:160]})
+        if (i % 20) == 0:
+            print(f'  ... {i}/{len(feeds_sorted)} ({ok} ok, '
+                  f'{len(failed)} failed)')
+        time.sleep(POLITE_SLEEP)
+
+    # Stale cleanup: for feeds that succeeded this run, drop pages that
+    # are no longer among their latest items. Pages from feeds that
+    # FAILED are left in place (a bad fetch must not wipe the news).
+    removed = 0
+    for slug, feed_name in existing_pages().items():
+        if feed_name in succeeded_feeds and slug not in current_slugs:
+            try:
+                os.remove(os.path.join(OUT_DIR, slug + '.md'))
+                removed += 1
+            except OSError:
+                pass
+    written = len(current_slugs)
+
+    report = {
+        'generated_at': datetime.now(timezone.utc).isoformat(),
+        'feeds_total': len(feeds),
+        'feeds_succeeded': ok,
+        'feeds_failed': len(failed),
+        'pages_written': written,
+        'pages_removed_stale': removed,
+        'failed': failed,
+    }
+    os.makedirs(os.path.dirname(REPORT), exist_ok=True)
+    with open(REPORT, 'w', encoding='utf-8') as fh:
+        json.dump(report, fh, ensure_ascii=False, indent=1)
+    print(f'Wrote {len(current_slugs)} syndicated pages to {OUT_DIR}')
+    print(f'Removed {removed} stale pages')
+    print(f'OK: {ok} feeds, FAILED: {len(failed)} feeds')
+    for fb in failed:
+        print(f'  FAILED: {fb["name"]} ({fb["url"]}) — {fb["error"]}')
+    return 0 if ok else 1
+
+
+if __name__ == '__main__':
+    sys.exit(main())

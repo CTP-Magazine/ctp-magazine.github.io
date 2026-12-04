@@ -1,0 +1,72 @@
+{{ define "main" }}
+<div class="layout">
+{{ partial "sidebar-left.html" . }}
+<main class="col col-center">
+<div class="latest-page" id="latest-page">
+  <div class="latest-toolbar" role="group" aria-label="Story view">
+    <span class="latest-toolbar-label">View:</span>
+    <button type="button" class="latest-view-btn is-active" data-view="list">List</button>
+    <button type="button" class="latest-view-btn" data-view="grid">Grid</button>
+    <span class="latest-toolbar-note">Every story below is published here on CTP Magazine — read it here, with full credit to the original publisher.</span>
+  </div>
+  {{ .Content }}
+  {{ $all := sort (where .Site.RegularPages "Section" "syndicated") "Date" "desc" }}
+  {{ $titles := dict "space" "Space / Astronomy" "ufo" "UFO / UAP" "consciousness" "Consciousness / NDE / Mind / Spirituality" "physics" "Physics / Preprints" "general" "General Science / Futurism / Deep Tech" "aggregator" "Aggregator & Topic-Search Feeds" }}
+  <section class="module" aria-label="Latest stories">
+    <div class="module-title">Latest Stories — {{ len $all }} stories</div>
+    <div class="module-body">
+      {{ if $all }}
+      <ul class="latest-items">
+        {{ range $all }}
+        <li class="latest-item">
+          <a class="latest-item-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+          <span class="latest-item-meta">{{ .Date.Format "Jan 2, 2006" }} &middot; {{ .Params.publisher }} &middot; {{ index $titles .Params.topic }} &middot; <strong>{{ .Params.class }}</strong></span>
+          {{ with .Params.teaser }}<span class="latest-item-teaser">{{ . }}</span>{{ end }}
+        </li>
+        {{ end }}
+      </ul>
+      {{ else }}
+      <p>No stories yet — the next fetch is coming.</p>
+      {{ end }}
+    </div>
+  </section>
+</div>
+<style>
+  /* Latest page: flat news stream, newest first, list/grid toggle. */
+  .latest-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; padding: 10px 12px; border: 1px solid var(--border-soft); background: var(--surface); font-size: 14px; color: var(--text-2); }
+  .latest-toolbar-label { font-weight: 700; color: var(--text-1); }
+  .latest-toolbar .latest-view-btn { padding: 6px 14px; border: 1px solid var(--border-soft); background: var(--surface); color: var(--text-2); cursor: pointer; font: inherit; font-weight: 700; }
+  .latest-toolbar .latest-view-btn.is-active { background: var(--blue-wash); color: var(--link-hover); border-color: var(--link-hover); }
+  .latest-toolbar-note { font-size: 13px; color: var(--text-2); }
+  .latest-page .module { margin-bottom: 14px; }
+  .latest-page .latest-items { list-style: none; margin: 0; padding: 0; }
+  .latest-page .latest-item { padding: 10px 0; border-bottom: 1px solid var(--border-faint); }
+  .latest-page .latest-item:last-child { border-bottom: none; }
+  .latest-page .latest-item-title { display: block; font-weight: 700; font-size: 15px; line-height: 1.35; }
+  .latest-page .latest-item-meta { display: block; font-size: 12px; color: var(--text-2); margin-top: 2px; }
+  .latest-page .latest-item-teaser { display: block; font-size: 13px; color: var(--text-2); margin-top: 4px; line-height: 1.45; }
+  .latest-page.grid-view .latest-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+  .latest-page.grid-view .latest-item { border: 1px solid var(--border-soft); background: var(--surface); padding: 12px; }
+</style>
+<script>
+(function () {
+  var page = document.getElementById('latest-page');
+  if (!page) return;
+  var btns = page.querySelectorAll('.latest-view-btn');
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      btns.forEach(function (x) { x.classList.remove('is-active'); });
+      b.classList.add('is-active');
+      if (b.getAttribute('data-view') === 'grid') {
+        page.classList.add('grid-view');
+      } else {
+        page.classList.remove('grid-view');
+      }
+    });
+  });
+})();
+</script>
+</main>
+{{ partial "sidebar-right.html" . }}
+</div>
+{{ end }}

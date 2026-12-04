@@ -254,7 +254,7 @@
         function goToPage(n) {
           page = n;
           render();
-          var mod = document.getElementById('latest');
+          var mod = document.getElementById('articles');
           if (mod && mod.scrollIntoView) mod.scrollIntoView({ block: 'start' });
         }
         if (prevBtn) prevBtn.addEventListener('click', function () { if (page > 1) goToPage(page - 1); });
@@ -262,7 +262,7 @@
         searchEl.addEventListener('input', function () { clearSearchTagHighlight(); page = 1; render(); });
         /* Topic filter — clicking a topic shows only that topic's stories
            (from the already-loaded articles.json; no new fetch). The
-           link's href="#latest" still scrolls to the list; the handler
+           link's href="#articles" still scrolls to the list; the handler
            only sets the filter and highlights the active topic. */
         /* Keep the Topics menu and the Tags cloud in step: whichever one
            the reader clicks, both show the same active topic. */
@@ -296,7 +296,7 @@
         }
         /* Tags cloud — a topic tag works exactly like the Topics menu; a
            keyword tag puts that word in the title search box and filters
-           by it. Either way the link's href="#latest" scrolls to the list. */
+           by it. Either way the link's href="#articles" scrolls to the list. */
         if (tagCloud) {
           tagCloud.addEventListener('click', function (ev) {
             var a = ev.target.closest ? ev.target.closest('a') : null;

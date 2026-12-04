@@ -1,0 +1,60 @@
+{
+ "generated_at": "2026-12-04T18:03:23.002645+00:00",
+ "feeds_total": 114,
+ "feeds_succeeded": 104,
+ "feeds_failed": 10,
+ "pages_written": 312,
+ "pages_removed_stale": 45,
+ "failed": [
+  {
+   "name": "NASA Science — Photojournal",
+   "url": "https://science.nasa.gov/feed/photojournal/latest-content/",
+   "error": "no items parsed"
+  },
+  {
+   "name": "arXiv — Astrophysics (all)",
+   "url": "http://arxiv.org/rss/astro-ph",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "name": "arXiv — Cosmology & Extragalactic (astro-ph.CO)",
+   "url": "http://arxiv.org/rss/astro-ph.CO",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "name": "arXiv — Earth & Planetary (astro-ph.EP)",
+   "url": "http://arxiv.org/rss/astro-ph.EP",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "name": "arXiv — Physics (all)",
+   "url": "https://arxiv.org/rss/physics",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "name": "arXiv — Quantum Physics (quant-ph)",
+   "url": "http://arxiv.org/rss/quant-ph",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "name": "arXiv — High Energy Physics, Theory (hep-th)",
+   "url": "http://arxiv.org/rss/hep-th",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "name": "arXiv — General Physics (physics.gen-ph)",
+   "url": "https://arxiv.org/rss/physics.gen-ph",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "name": "AmericaSpace",
+   "url": "https://www.americaspace.com/feed",
+   "error": "no items parsed"
+  },
+  {
+   "name": "Everyday Astronaut",
+   "url": "https://www.everydayastronaut.com/feed/",
+   "error": "returned an HTML page, not a feed"
+  }
+ ]
+}
