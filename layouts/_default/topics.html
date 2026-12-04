@@ -2,78 +2,25 @@
 <div class="layout">
 {{ partial "sidebar-left.html" . }}
 <main class="col col-center">
-<div class="topics-page" id="topics-page">
-  <div class="topics-toolbar" role="group" aria-label="Story view">
-    <span class="topics-toolbar-label">View:</span>
-    <button type="button" class="topics-view-btn is-active" data-view="list">List</button>
-    <button type="button" class="topics-view-btn" data-view="grid">Grid</button>
-    <span class="topics-toolbar-note">Every story below is published here on CTP Magazine — read it here, with full credit to the original publisher.</span>
-  </div>
+<div class="topics-dir" id="topics-dir">
   {{ .Content }}
-  {{ $all := where .Site.RegularPages "Section" "syndicated" }}
-  {{ $groups := slice "space" "ufo" "consciousness" "physics" "general" "aggregator" }}
-  {{ $titles := dict "space" "Space / Astronomy" "ufo" "UFO / UAP" "consciousness" "Consciousness / NDE / Mind / Spirituality" "physics" "Physics / Preprints" "general" "General Science / Futurism / Deep Tech" "aggregator" "Aggregator & Topic-Search Feeds" }}
-  {{ $ids := dict "space" "space-astronomy" "ufo" "ufo-uap" "consciousness" "consciousness-nde-mind" "physics" "physics-preprints" "general" "science-future" "aggregator" "aggregator-feeds" }}
-  {{ range $g := $groups }}
-    {{ $items := sort (where $all "Params.topic" $g) "Date" "desc" }}
-    <section class="module" id="{{ index $ids $g }}" aria-label="{{ index $titles $g }}">
-      <div class="module-title">{{ index $titles $g }} — {{ len $items }} stories</div>
+  {{ $topics := sort (where .Site.RegularPages "Params.topic_page" true) "Weight" }}
+  {{ range $topics }}
+    {{ $items := partial "topic-items.html" (dict "site" $.Site "topic" .Params.topic "feeds" .Params.feeds "exclude_feeds" .Params.exclude_feeds) }}
+    <section class="module" aria-label="{{ .Title }}">
+      <div class="module-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a> — {{ len $items }} stories</div>
       <div class="module-body">
-        {{ if $items }}
-        <ul class="topics-items">
-          {{ range $items }}
-          <li class="topics-item">
-            <a class="topics-item-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
-            <span class="topics-item-meta">{{ .Date.Format "Jan 2, 2006" }} &middot; {{ .Params.publisher }} &middot; <strong>{{ .Params.class }}</strong></span>
-            {{ with .Params.teaser }}<span class="topics-item-teaser">{{ . }}</span>{{ end }}
-          </li>
-          {{ end }}
-        </ul>
-        {{ else }}
-        <p>No stories in this group yet.</p>
-        {{ end }}
+        <p>{{ .Params.description }}</p>
+        <p><a href="{{ .RelPermalink }}">Browse {{ .Title }} &rarr;</a></p>
       </div>
     </section>
   {{ end }}
 </div>
 <style>
-  /* Topics page: news aggregate, grouped by topic, list/grid toggle. */
-  .topics-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; padding: 10px 12px; border: 1px solid var(--border-soft); background: var(--surface); font-size: 14px; color: var(--text-2); }
-  .topics-toolbar-label { font-weight: 700; color: var(--text-1); }
-  .topics-toolbar .topics-view-btn { padding: 6px 14px; border: 1px solid var(--border-soft); background: var(--surface); color: var(--text-2); cursor: pointer; font: inherit; font-weight: 700; }
-  .topics-toolbar .topics-view-btn.is-active { background: var(--blue-wash); color: var(--link-hover); border-color: var(--link-hover); }
-  .topics-toolbar-note { font-size: 13px; color: var(--text-2); }
-  .topics-page .module { margin-bottom: 14px; }
-  .topics-page .topics-items { list-style: none; margin: 0; padding: 0; }
-  .topics-page .topics-item { padding: 10px 0; border-bottom: 1px solid var(--border-faint); }
-  .topics-page .topics-item:last-child { border-bottom: none; }
-  .topics-page .topics-item-title { display: block; font-weight: 700; font-size: 15px; line-height: 1.35; }
-  .topics-page .topics-item-meta { display: block; font-size: 12px; color: var(--text-2); margin-top: 2px; }
-  .topics-page .topics-item-teaser { display: block; font-size: 13px; color: var(--text-2); margin-top: 4px; line-height: 1.45; }
-  .topics-page.grid-view .topics-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
-  .topics-page.grid-view .topics-item { border: 1px solid var(--border-soft); background: var(--surface); padding: 12px; }
-  /* Syndicated article pages: byline and source lines. */
-  .synd-byline { font-size: 13px; color: var(--text-2); border-bottom: 1px solid var(--border-faint); padding-bottom: 8px; margin-bottom: 12px; }
-  .synd-source { font-size: 13px; color: var(--text-2); border-top: 1px solid var(--border-faint); padding-top: 10px; margin-top: 16px; }
+  /* Topics directory: links to the six topic pages with counts. No story lists here. */
+  .topics-dir .module { margin-bottom: 14px; }
+  .topics-dir .module-title a { color: inherit; }
 </style>
-<script>
-(function () {
-  var page = document.getElementById('topics-page');
-  if (!page) return;
-  var btns = page.querySelectorAll('.topics-view-btn');
-  btns.forEach(function (b) {
-    b.addEventListener('click', function () {
-      btns.forEach(function (x) { x.classList.remove('is-active'); });
-      b.classList.add('is-active');
-      if (b.getAttribute('data-view') === 'grid') {
-        page.classList.add('grid-view');
-      } else {
-        page.classList.remove('grid-view');
-      }
-    });
-  });
-})();
-</script>
 </main>
 {{ partial "sidebar-right.html" . }}
 </div>

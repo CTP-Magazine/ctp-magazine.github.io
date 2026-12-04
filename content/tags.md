@@ -5,12 +5,12 @@ url: /tags/
 
 ## Topics
 
-- [Space & Astronomy](/topics/#space-astronomy)
-- [UFOs & UAPs](/topics/#ufo-uap)
-- [Consciousness](/topics/#consciousness-nde-mind)
-- [Near-Death Experiences](/topics/#consciousness-nde-mind)
-- [Physics & Preprints](/topics/#physics-preprints)
-- [Science & the Future](/topics/#science-future)
+- [Space & Astronomy](/topics/space-astronomy/)
+- [UFOs & UAPs](/topics/ufos-uaps/)
+- [Consciousness](/topics/consciousness/)
+- [Near-Death Experiences](/topics/near-death-experiences/)
+- [Physics & Preprints](/topics/physics-preprints/)
+- [Science & the Future](/topics/science-future/)
 
 ## Search tags
 

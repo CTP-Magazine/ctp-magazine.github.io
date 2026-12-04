@@ -1,0 +1,15 @@
+{{/* topic-items.html — returns the syndicated pages for one topic, newest first.
+     Expects a dict: site, topic (the Params.topic value),
+     feeds (optional slice: only stories from these feeds),
+     exclude_feeds (optional slice: exclude stories from these feeds).
+     The Near-Death Experiences split is by feed: IANDS + Institute of
+     Noetic Sciences are the only NDE-organisation feeds (rss-feeds.md §3). */}}
+{{ $all := where .site.RegularPages "Section" "syndicated" }}
+{{ $items := where $all "Params.topic" .topic }}
+{{ with .feeds }}
+  {{ $items = where $items "Params.feed" "in" . }}
+{{ end }}
+{{ with .exclude_feeds }}
+  {{ $items = where $items "Params.feed" "not in" . }}
+{{ end }}
+{{ return sort $items "Date" "desc" }}

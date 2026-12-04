@@ -1,0 +1,73 @@
+{{ define "main" }}
+<div class="layout">
+{{ partial "sidebar-left.html" . }}
+<main class="col col-center">
+<div class="topic-page" id="topic-page">
+  <p class="topic-back"><a href="/topics/">&larr; All Topics</a></p>
+  <div class="topic-toolbar" role="group" aria-label="Story view">
+    <span class="topic-toolbar-label">View:</span>
+    <button type="button" class="topic-view-btn is-active" data-view="list">List</button>
+    <button type="button" class="topic-view-btn" data-view="grid">Grid</button>
+    <span class="topic-toolbar-note">Every story below is published here on CTP Magazine — read it here, with full credit to the original publisher.</span>
+  </div>
+  {{ .Content }}
+  {{ $items := partial "topic-items.html" (dict "site" .Site "topic" .Params.topic "feeds" .Params.feeds "exclude_feeds" .Params.exclude_feeds) }}
+  <section class="module" aria-label="{{ .Title }}">
+    <div class="module-title">{{ .Title }} — {{ len $items }} stories</div>
+    <div class="module-body">
+      {{ if $items }}
+      <ul class="topic-items">
+        {{ range $items }}
+        <li class="topic-item">
+          <a class="topic-item-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+          <span class="topic-item-meta">{{ .Date.Format "Jan 2, 2006" }} &middot; {{ .Params.publisher }} &middot; <strong>{{ .Params.class }}</strong></span>
+          {{ with .Params.teaser }}<span class="topic-item-teaser">{{ . }}</span>{{ end }}
+        </li>
+        {{ end }}
+      </ul>
+      {{ else }}
+      <p>No stories in this topic yet.</p>
+      {{ end }}
+    </div>
+  </section>
+</div>
+<style>
+  /* Single topic page: that topic's stories only, newest first, list/grid toggle. */
+  .topic-back { margin: 0 0 10px; font-size: 14px; }
+  .topic-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; padding: 10px 12px; border: 1px solid var(--border-soft); background: var(--surface); font-size: 14px; color: var(--text-2); }
+  .topic-toolbar-label { font-weight: 700; color: var(--text-1); }
+  .topic-toolbar .topic-view-btn { padding: 6px 14px; border: 1px solid var(--border-soft); background: var(--surface); color: var(--text-2); cursor: pointer; font: inherit; font-weight: 700; }
+  .topic-toolbar .topic-view-btn.is-active { background: var(--blue-wash); color: var(--link-hover); border-color: var(--link-hover); }
+  .topic-toolbar-note { font-size: 13px; color: var(--text-2); }
+  .topic-page .module { margin-bottom: 14px; }
+  .topic-page .topic-items { list-style: none; margin: 0; padding: 0; }
+  .topic-page .topic-item { padding: 10px 0; border-bottom: 1px solid var(--border-faint); }
+  .topic-page .topic-item:last-child { border-bottom: none; }
+  .topic-page .topic-item-title { display: block; font-weight: 700; font-size: 15px; line-height: 1.35; }
+  .topic-page .topic-item-meta { display: block; font-size: 12px; color: var(--text-2); margin-top: 2px; }
+  .topic-page .topic-item-teaser { display: block; font-size: 13px; color: var(--text-2); margin-top: 4px; line-height: 1.45; }
+  .topic-page.grid-view .topic-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+  .topic-page.grid-view .topic-item { border: 1px solid var(--border-soft); background: var(--surface); padding: 12px; }
+</style>
+<script>
+(function () {
+  var page = document.getElementById('topic-page');
+  if (!page) return;
+  var btns = page.querySelectorAll('.topic-view-btn');
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      btns.forEach(function (x) { x.classList.remove('is-active'); });
+      b.classList.add('is-active');
+      if (b.getAttribute('data-view') === 'grid') {
+        page.classList.add('grid-view');
+      } else {
+        page.classList.remove('grid-view');
+      }
+    });
+  });
+})();
+</script>
+</main>
+{{ partial "sidebar-right.html" . }}
+</div>
+{{ end }}
