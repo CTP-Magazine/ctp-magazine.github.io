@@ -1,17 +1,24 @@
-{{/* topic-hero-rotator.html — the 20-topic hero rotator.
-     Renders every topic hero (sorted by title). Expects a dict:
+{{/* topic-hero-rotator.html — the topic hero rotator.
+     Renders the topic heroes. Expects a dict:
        site         — .Site
        anchor       — (optional) the RelPermalink of the topic page this
-                      rotator sits on; that page's hero is placed first
-                      and starts active. Omit for the /topics/ directory.
+                      rotator sits on; ONLY that page's hero is rendered
+                      (one slide, no arrows — a topic page shows its own
+                      topic only, never other topics' heroes). Omit for
+                      the /topics/ directory, which renders all 20.
        random_start — (optional) true: the rotator starts on a random
                       hero (used by the /topics/ directory page).
-     Each slide links to its topic page. Prev/next arrows step through
-     the heroes in order; the auto-advance (hero.js) dissolves to a
-     random other hero every 11s. Same markup/CSS/JS as the homepage
-     hero, so the pointer-events fix applies here too: only the active
-     slide's link is clickable (non-active links carry tabindex="-1",
-     leaving slides carry pointer-events: none).
+     Each slide links to its topic page. Prev/next arrows (directory
+     rotator only) step through the heroes in order; the auto-advance
+     (hero.js) dissolves to a random other hero every 11s. Same
+     markup/CSS/JS as the homepage hero, so the pointer-events fix
+     applies here too: only the active slide's link is clickable
+     (non-active links carry tabindex="-1", leaving slides carry
+     pointer-events: none).
+     Each hero lives in its OWN folder — static/assets/topics/<slug>/hero.jpg
+     (+ hero-800.jpg) — one folder per topic, so no mistake calls can happen:
+     a topic page can only ever reference its own folder's hero, and the
+     /topics/ directory pulls one hero from each of the 20 folders. */}}
      NO TEXT on the slides (user rule Dec 4 14:43): no credit/caption
      overlay here, and the hero images themselves carry no baked-in
      words, letters or symbols — pure graphics only. */}}
@@ -20,7 +27,6 @@
 {{ $ordered := slice }}
 {{ if $anchor }}
   {{ range $topics }}{{ if eq .RelPermalink $anchor }}{{ $ordered = $ordered | append . }}{{ end }}{{ end }}
-  {{ range $topics }}{{ if ne .RelPermalink $anchor }}{{ $ordered = $ordered | append . }}{{ end }}{{ end }}
 {{ else }}
   {{ $ordered = $topics }}
 {{ end }}
@@ -29,11 +35,13 @@
     {{ range $i, $t := $ordered }}
     <figure class="hero-slide{{ if eq $i 0 }} is-active{{ end }}"{{ if ne $i 0 }} aria-hidden="true"{{ end }}>
       <a class="hero-link" href="{{ $t.RelPermalink }}"{{ if ne $i 0 }} tabindex="-1"{{ end }}>
-        <img src="/assets/topics/{{ $t.File.BaseFileName }}-hero.jpg" srcset="/assets/topics/{{ $t.File.BaseFileName }}-hero-800.jpg 800w, /assets/topics/{{ $t.File.BaseFileName }}-hero.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="{{ $t.Title }} — CTP Magazine topic" width="1920" height="1080" />
+        <img src="/assets/topics/{{ $t.File.BaseFileName }}/hero.jpg" srcset="/assets/topics/{{ $t.File.BaseFileName }}/hero-800.jpg 800w, /assets/topics/{{ $t.File.BaseFileName }}/hero.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="{{ $t.Title }} — CTP Magazine topic" width="1920" height="1080" />
       </a>
     </figure>
     {{ end }}
+    {{ if gt (len $ordered) 1 }}
     <button type="button" class="hero-arrow hero-prev" aria-label="Previous topic">&#8249;</button>
     <button type="button" class="hero-arrow hero-next" aria-label="Next topic">&#8250;</button>
+    {{ end }}
   </div>
 </figure>
