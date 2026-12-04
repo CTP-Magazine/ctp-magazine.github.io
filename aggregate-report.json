@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-04T11:58:00.926132+00:00",
+  "generated": "2026-12-04T20:12:18.941833+00:00",
   "date_checked": "2026-12-04",
   "feeds_total": 114,
-  "feeds_succeeded": 102,
+  "feeds_succeeded": 105,
   "feeds_failed": [
     {
       "num": 17,
@@ -47,12 +47,6 @@
       "error": "ValueError: returned an HTML page, not a feed"
     },
     {
-      "num": 73,
-      "feed": "Fermilab News",
-      "url": "https://news.fnal.gov/feed/",
-      "error": "TimeoutError: The read operation timed out"
-    },
-    {
       "num": 75,
       "feed": "arXiv — High Energy Physics, Theory (hep-th)",
       "url": "http://arxiv.org/rss/hep-th",
@@ -63,58 +57,217 @@
       "feed": "arXiv — General Physics (physics.gen-ph)",
       "url": "https://arxiv.org/rss/physics.gen-ph",
       "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "num": 91,
-      "feed": "Bing News — near-death experience",
-      "url": "https://www.bing.com/news/search?q=near-death%20experience&format=rss",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 114,
-      "feed": "Bing News — meditation",
-      "url": "https://www.bing.com/news/search?q=meditation&format=rss",
-      "error": "ValueError: returned an HTML page, not a feed"
     }
   ],
-  "items_fetched": 1841,
-  "duplicates_removed": 48,
-  "near_duplicates_removed": 27,
+  "items_fetched": 1874,
+  "duplicates_removed": 54,
+  "near_duplicates_removed": 36,
   "near_duplicate_groups": [
     {
-      "kept_title": "Your Daily Horoscope by Madame Clairevoyant: December 4, 2026 - The Cut",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVlFCbURLV0ZZYnBnLUgxRUZGMHFwdXF1ZGJoZnlkZUViMGtRN2xSckdQUm1lREtTTVlsa0NBcE1VN01xdjN5Y3dXRy1ESDZjcDhPaWFUZ0NIV3pZQlpiSm5kQzVzbVFKLWhHd3hYVWd1ZHQyMFh3MDNRVWxaaV9MSTFlVUFCbzAtU1h0YTVFVlpGS01p?oc=5",
-      "dropped_title": "Horoscopes Today, December 4, 2026 - USA Today",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdHlnUUdnSWNGM1ZzTWVMM0pHZjVtYmZPZ2hHUVdJWXp2cDFTandHYzdPNVJBV0l0QVV2Qm5qc0l2Wkd5ZExmRUlqQnlJbk9IeWtEaWw3LS1Fc2liZndNT3FEalc3LXFGZVpnMU5KZGhtczlQZTEzY3ladUhkb2N5dEZfcUVKOHllb2tZYXI2RUM?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Your Daily Horoscope by Madame Clairevoyant: December 4, 2026 - The Cut",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVlFCbURLV0ZZYnBnLUgxRUZGMHFwdXF1ZGJoZnlkZUViMGtRN2xSckdQUm1lREtTTVlsa0NBcE1VN01xdjN5Y3dXRy1ESDZjcDhPaWFUZ0NIV3pZQlpiSm5kQzVzbVFKLWhHd3hYVWd1ZHQyMFh3MDNRVWxaaV9MSTFlVUFCbzAtU1h0YTVFVlpGS01p?oc=5",
-      "dropped_title": "Daily Astrology News Alert, 4 December 2026: Utpanna Ekadashi Under Hasta Moon in Virgo, a Good Day to Cl - The Times of India",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOa25tUkVGVjRCQVdUVk9FRHlxMm5HM2JXZzFDVmxyLWpnQWU2QXI5Ym92UWQwMGhBNktzRjFId1ZnSWhhZFZ5YzZtNTBhSUdyVnkzakJQZFdMTWs4elJhcS1EVkxpWXpKRXhWQXJyeGNZcDIydUM5Sy1jdHZUMUM4LUs4d3lXeU5PMnpOMU5LNjRNZEM3b3V5ckUtR1FnVW41Q3IyeUhKRWVUalFxQVNsSWgydGRwdEFGaTVpaE1tV2xnQUpmRTY5V2g3TmpUWlE3YmJxdDh5QVJMNTh5bHFSMnlQYWtvYVV6UDVjcHh3NGVrVmxaRzdXNmRWalN5SkF6ZnBidnRMQjNvTmctek1MWGsyRXM4aEpyd05RX1U5X2Y4dnN3bzFmUFFYVGZEY010ckJoTTdpcGFzeDAtMlo4VdIBxgJBVV95cUxNaG5lWEJNa2dCczdHSVhudXNzcTMzN1plWlBoU0lkSGJ4QXBkX1pReU5FZV9LZWowYXZ4R3VmWVE3ZVFSa3VFUUhsWDB0N3JYYUFOSnNic3JVaUF1ZkVqSDU4SENHRU5nUEM1djJNdXFWLW9UOHBhVVhGVFFZTU5IdGstMExPbU9wVE4zTHluNWtMem1PUDJlOENQcW10TWozSFQtZ1ltdmJnbllZVWphLWY4MlE2Ny0xLWswNlp4Z25UaXdsREYxUmFjQnNVemJuY0FyTkh2MkpFLUZEbnUwaWVGUE4wVXZ0WXR2d2lPSXlFRnRGU2lOUEEtTWRVU3IxZWNUa3ByM1duclNrV1RPXzd6QkU0cFNkbEFXRXRxQWZFdVo2RkVQaWZfYUVma242by1RaXNHSUFISHFnZk1nZ1g5dm1KQQ?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "The Sky Today on Friday, December 4: Elliptical galaxy NGC 7426 - Astronomy Magazine",
-      "kept_feed": "Google News — astronomy",
-      "kept_link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FaUNnQmlscGxJUF9HZTlmZlcwRVhJMWNaZzFla2pGdXlZS214ekFlTG9hR0RITzJEU09aWG1YT2U0T01qdktSU0p3VDhJcXVEc2x4U1pfaktOQ3NnNUR3UE1QWWo0U20xNFRWV3RLVmdBckcyaWJJd01WSXNTUQ?oc=5",
-      "dropped_title": "The Sky Today on Friday, December 4: Elliptical galaxy NGC 7426",
-      "dropped_feed": "Astronomy Magazine",
-      "dropped_link": "https://www.astronomy.com/observing/the-sky-today-friday-december-4-2026/",
+      "kept_title": "Archive treasure hunt finds black holes aren't depleting their galaxies' cores of star-forming gas",
+      "kept_feed": "Phys.org — Space News",
+      "kept_link": "https://phys.org/news/2026-12-archive-treasure-black-holes-depleting.html",
+      "dropped_title": "Archive treasure hunt finds black holes aren't depleting their galaxies' cores of star-forming gas - Phys.org",
+      "dropped_feed": "Google News — astronomy",
+      "dropped_link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUVWxnSGZ5WlZXcXlGamZ6Y3FXbk9YRzZaVEZ4VUpwVlNyOHJLQ295X2lvbk1ub3BvY0JMLWR6NTBXa2ZkY0FNd2JTMGxGUWNCRWxldVJua1E1dUN4cDRoN25OUmt0TTk1Ql9oSWhRbkN4VnBxcldjaHRQM1ZfQQ?oc=5",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Major El Niño Update: UN Confirms ‘Extreme’ Weather Coming This Winter - Men's Journal",
+      "kept_title": "Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole",
+      "dropped_title": "Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole - Space",
+      "dropped_feed": "Google News — space",
+      "dropped_link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMWFkcDVYMnNxTEpoTEU2WTR5VFB6LTYya3BMNVJpWGFSeTFYbzN4bENBeVRTSW1mRVpUMlpHb1BtdXVjWGQ4ZFYwNVkwUnhmVnJaQVVDdVF4UnVrUGw3cWlxZnV4cmRLWGN3MHVCQnhqTTlETkp2cUhPM0dOa2NvcTU1VWw1NEUyUFJpQmpCR1RnSTFMVTN2elNnQTI4VVA5NDJhZXNPaGVPVUlYQnlwMFFDeGdkd3pSVmxFQTU5dHFIdGlrdHZINC1XRTNnOUdHUVF3Nw?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Afterlife with Archie Casts Moose, Reggie, Cheryl Blossom & Many More - Bleeding Cool News",
+      "kept_feed": "Google News — afterlife",
+      "kept_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOamFIRl9HUmhJUVRLTjZwWkxHMGdhZDBPbER4Vm9uQTF1dTFsRmJZRGstcmZ5bnl3aUU0dXkxaTdYamZva0RKUW1NdTNNVzJvQ1U1eWxiRFh2RFFYZlpuRHNCa055elA2TFVrSVhyMkRaXzFDQ1Q2ckgwMURGWE1KeE1DbEFfSHVMRTNXRmFVQndFal8zSWwxdXhB?oc=5",
+      "dropped_title": "Roberto Aguirre-Sacasa’s ‘Afterlife With Archie’ Adds 12 To Recurring Cast - IMDb",
+      "dropped_feed": "Google News — afterlife",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EUEI5SGdKYTFhcl9IOVVhR1MzWWdUbjRTOGs1c3pkOFRBOXlkR0lDLWVJR3h1bkF6Y2Z4ZXdJMjcyVDhiYW5wRFIwNG1UQTZwSmU5UVR2VkxDaGVuNjdMWDRB?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Afterlife with Archie Casts Moose, Reggie, Cheryl Blossom & Many More - Bleeding Cool News",
+      "kept_feed": "Google News — afterlife",
+      "kept_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOamFIRl9HUmhJUVRLTjZwWkxHMGdhZDBPbER4Vm9uQTF1dTFsRmJZRGstcmZ5bnl3aUU0dXkxaTdYamZva0RKUW1NdTNNVzJvQ1U1eWxiRFh2RFFYZlpuRHNCa055elA2TFVrSVhyMkRaXzFDQ1Q2ckgwMURGWE1KeE1DbEFfSHVMRTNXRmFVQndFal8zSWwxdXhB?oc=5",
+      "dropped_title": "'Afterlife With Archie' Adds 12 To Recurring Cast - Deadline",
+      "dropped_feed": "Google News — afterlife",
+      "dropped_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYlJyMUJYX2l1REkxV3dyWlhxRU0xejdNNFVKVl9OLU5Lc1BKTG5jMmdHSUxhU18tN2JWQk9wLUpQeElvU1VRT2x1ZTZ0c3JJUm94dnoyeXF5Skk4SW1DeHgwdzloUm5hNjQ5djdUYzRKZGRvbXZJUVlnVE9jeDZXRm9IdGhsdFU?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Sandra Bullock’s Forgotten Mystery-Thriller Is Officially Changing Formats 19 Years Later - ScreenRant",
+      "kept_feed": "Google News — premonition",
+      "kept_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLUdYaU9iTDZ6dUtHalNGekRqaHZRUHc1cFZkWFQtWTU5NWRkYnNNNlVMSFBvQlYxNVM1Q0w1QWNza28xb3RaN01OUDZ3Smx2WWMzMDRoanZQM1ZmOGZiTFVnRGdlUG4yb2k5c1RjN2VzN19aYzlSekRGMUlob21zRQ?oc=5",
+      "dropped_title": "EXCLUSIVE: ABC is developing ‘Premonition,’ a series based on Sony’s 2007 supernatural thriller starring Sandra Bullock, from writer/executive producer Elizabeth Klaviter\n\nRead more details here: https://deadline.com/2026/12/premonition-tv-series-abc-elizabeth-klaviter-1237240739/ (Photo: Everett) - Facebook",
+      "dropped_feed": "Google News — premonition",
+      "dropped_link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdW9MRFp6OFFoc0JnRFJQM3QyTEw3NUZEYlRPR0tpMEtJUEVPRzRENGRmcEJZX1ByODlqRm02S1BRQzVJX2R4OFN0dHF4YWZmclFYeFdFMUJiQlNQYWh6VmJFdGwwbnVpV0MxSElSeUd2MGc0LXdJUDQyaWVXREVYcmpUaFROdFlBWmNIdlFwalRJTzlydGJBSXRBX0Z5cTdXb0VmLWlWa1RNbzNva0huUkx6Y3ZScUpJODJFMkVsanBpaGUxZFRObTc3b1BLa2JSS1NBZQ?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Sandra Bullock’s Forgotten Mystery-Thriller Is Officially Changing Formats 19 Years Later - ScreenRant",
+      "kept_feed": "Google News — premonition",
+      "kept_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLUdYaU9iTDZ6dUtHalNGekRqaHZRUHc1cFZkWFQtWTU5NWRkYnNNNlVMSFBvQlYxNVM1Q0w1QWNza28xb3RaN01OUDZ3Smx2WWMzMDRoanZQM1ZmOGZiTFVnRGdlUG4yb2k5c1RjN2VzN19aYzlSekRGMUlob21zRQ?oc=5",
+      "dropped_title": "‘Premonition’ Series Based on Sandra Bullock Movie In Development at ABC - Dread Central",
+      "dropped_feed": "Google News — premonition",
+      "dropped_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNem96eDU4SVdFc1F4bUVVSFZzOTZ4TVlaeEFEczdwLWdOQUVGaHhxSEEyQlJ4YlhTTGdUNERrdXllVkJXNWJuYmgwcVAtRFBMbXh1aTF2R2RObWg3M0h3UzRCY2hvS0lpMmZ0U2luV2xtY1g0cUxMVi0wU1paaHVXY2hELUlrSDg3UjY2MHJ1bnZfd3ZEd0hoRlkzU0NINkp3c0lFTm1vd1ZQVFNHbDZ3U3ZR?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Sandra Bullock’s Forgotten Mystery-Thriller Is Officially Changing Formats 19 Years Later - ScreenRant",
+      "kept_feed": "Google News — premonition",
+      "kept_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLUdYaU9iTDZ6dUtHalNGekRqaHZRUHc1cFZkWFQtWTU5NWRkYnNNNlVMSFBvQlYxNVM1Q0w1QWNza28xb3RaN01OUDZ3Smx2WWMzMDRoanZQM1ZmOGZiTFVnRGdlUG4yb2k5c1RjN2VzN19aYzlSekRGMUlob21zRQ?oc=5",
+      "dropped_title": "‘Premonition’ TV Series Based On Sandra Bullock Film In Works At ABC From ‘Clarice’ Showrunner Elizabeth Klaviter - IMDb",
+      "dropped_feed": "Google News — premonition",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WWkFrOHgyUTFwR2FQUFUtdnNUZ2lFZU0tOEMzMkQ0N0pLV1JWbmt0OV9JZG1zbDhiQXpkTjlRZmpuZzFmOUp2Y0dudXA5VzBPdldiSnp0Uk80akhaU0sxaFhGQnNtc1E?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Sandra Bullock’s Forgotten Mystery-Thriller Is Officially Changing Formats 19 Years Later - ScreenRant",
+      "kept_feed": "Google News — premonition",
+      "kept_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLUdYaU9iTDZ6dUtHalNGekRqaHZRUHc1cFZkWFQtWTU5NWRkYnNNNlVMSFBvQlYxNVM1Q0w1QWNza28xb3RaN01OUDZ3Smx2WWMzMDRoanZQM1ZmOGZiTFVnRGdlUG4yb2k5c1RjN2VzN19aYzlSekRGMUlob21zRQ?oc=5",
+      "dropped_title": "‘Premonition’ TV Series Based On Sandra Bullock Film In Works At ABC From ‘Clarice’ Showrunner Elizabeth Klaviter - Deadline",
+      "dropped_feed": "Google News — premonition",
+      "dropped_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOalg1M1MtOFhDRjBZSmNHUkczOE9tOV9WZ2RpeDhYSmJwVW82cFgyNHpFV1pNanpFdnpIQ0tBZ2ZhOFduOExqZFFrTjJBWmpaWGlaTkZfMUVEQzgxVnV4MFVfcks2VUp4cUZXbm9uZDAyemdVTWZBYTRwZWhlM3FUZE5HZi1zWUp6M002TXJB?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Artemis III Crew Inspects Orion",
+      "kept_feed": "NASA Image of the Day",
+      "kept_link": "https://www.nasa.gov/image-detail/afs-8-101-1331/",
+      "dropped_title": "Artemis III Crew Inspects Orion",
+      "dropped_feed": "NASA Breaking News",
+      "dropped_link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "In photos: Climate change in photos: extreme weather events of 2026 - All Photos - UPI.com",
       "kept_feed": "Google News — extreme weather",
-      "kept_link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ3Q0NlRRcW5uSlJIVUJQRllwaHpMbkM1WVZYTndIdWl2Vk5GUVVpTjVGRXZqdlhScnRfUktfejZlY0hWQl9DQVBuZFhEOEwwNjhWTDc3SGFPZlZxcDRFeU5WQ0lyVGt3U1A3RndnYXN0RlhIUnNfd2Z6RjJvd0Y0TWpqTWp5R3lJNjR6aVcxNmp0bV8wWTRwbXBCY181dkJaZGc?oc=5",
-      "dropped_title": "Extreme weather to cost Europe €112 billion in 2026, study finds - سانا",
+      "kept_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPczFsSk5uQXRNV1ZWTEdUeHJncENSekFRV2ZnOVF0TzFTdnR0YXI2R2NoRHl6amlzdVJ0eWRPaVlPd25mTE1HTTU1UXk5M2stSDh4eFg3X3FvVTdLQkVMa0ZWOUU2MTR6bEgzcXRBMGE3clNCWWhDMW9KQWhIMS02Z2V2dkp4alFPUndUYkxOVnFjYTZGVUp5cUFpTXkwalgxRjdCQW9ZRQ?oc=5",
+      "dropped_title": "Strongest El Niño in 2027: Global flood and extreme weather risks for insurance - Beinsure",
       "dropped_feed": "Google News — extreme weather",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmQVFaVHVtVXF0bEFDcTB6TU5VOGVSb1N2akcxM2FGV1dGZHZkc2tvdjhTWHl2b3BfMER1bTRBcHFpSHliY21IWnBHTjY?oc=5",
+      "dropped_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSE5jSko4MkxKN0xwdVppemVfYzFBaW43WnZDUWlMSHlrcThWaGZuNnlrMjZfS0djclhBX3Z1eVBXWXhsdE5zakRRaV9BQnRZdjA0ZlJZRmxSN0xGY2dDQzdjSWFJVFRraW1hX3VvX09TaU9MNFVDNXpoMHNJWjhHOTlaVWNNc2txUEtPV253?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "In photos: Climate change in photos: extreme weather events of 2026 - All Photos - UPI.com",
+      "kept_feed": "Google News — extreme weather",
+      "kept_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPczFsSk5uQXRNV1ZWTEdUeHJncENSekFRV2ZnOVF0TzFTdnR0YXI2R2NoRHl6amlzdVJ0eWRPaVlPd25mTE1HTTU1UXk5M2stSDh4eFg3X3FvVTdLQkVMa0ZWOUU2MTR6bEgzcXRBMGE3clNCWWhDMW9KQWhIMS02Z2V2dkp4alFPUndUYkxOVnFjYTZGVUp5cUFpTXkwalgxRjdCQW9ZRQ?oc=5",
+      "dropped_title": "5 Drought Mitigation Strategies for Extreme Weather - Drovers Magazine",
+      "dropped_feed": "Google News — extreme weather",
+      "dropped_link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa0lfZEJhQ0VGTmFzMktmbnlCOTFhazhSUzMwekJFNTZPOHo5SkpaUUpkOXpqejc4d1oxU2NGa0FJel9jZFpNR3B4N3gwVi1RZXhtai1GMUgxeFVsY21VdEt4WTF6REVvVjhwVTZMLXhaVVZNZDdnWGNpUkZham9PY1o4a3lialpuUWxtM0JvNA?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "In photos: Climate change in photos: extreme weather events of 2026 - All Photos - UPI.com",
+      "kept_feed": "Google News — extreme weather",
+      "kept_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPczFsSk5uQXRNV1ZWTEdUeHJncENSekFRV2ZnOVF0TzFTdnR0YXI2R2NoRHl6amlzdVJ0eWRPaVlPd25mTE1HTTU1UXk5M2stSDh4eFg3X3FvVTdLQkVMa0ZWOUU2MTR6bEgzcXRBMGE3clNCWWhDMW9KQWhIMS02Z2V2dkp4alFPUndUYkxOVnFjYTZGVUp5cUFpTXkwalgxRjdCQW9ZRQ?oc=5",
+      "dropped_title": "Extreme weather causes EUR 112 bln in economic losses across the EU in 2026 - УкрАгроКонсалт",
+      "dropped_feed": "Google News — extreme weather",
+      "dropped_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRngwLTFRNjdXc3g4bE1xb0NxMF9tVlpzUkEwZklpOXdoUVdZQXl2OThHakxDcWtfS0hRVXV3YjRJNHdmUXp1bEFvVU9la1BiMTlEaTNvSjVMWTFOekw2WHUxLUxhWDBST2NnZTM3THkzU2F3NHpkYXR1cjVrT3RINkdwcFVzSGpnU2NGaXZGYXZTcDRGU1VBYmlWLXJWWFVLX2pBczdpV1ZVRUhnRzVheg?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "How researchers are making self-driving vehicles safer in severe weather - Tech Xplore",
+      "kept_feed": "Google News — extreme weather",
+      "kept_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14OHUzalJndFU4Um5tQzFNNlVYWktjeEtOQ2tDZm80S3hHVkw1emNEME1CNjhWMkZKWFc1ODZ1QlpPQTRMX3FwcERVSFVZa0JRSjhuZC04N09xalg1ZGlGM1JpckhTbXNrMU1heGlsLUdkOWNkaEdpdml3?oc=5",
+      "dropped_title": "Several Clinton homes damaged as severe weather hits - WAPT",
+      "dropped_feed": "Google News — extreme weather",
+      "dropped_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQejdpZUtna0ZWSERnVkZMWHZjRW1oYlFRMlByTFhWZ3N6MWdTck4zV3pTX0JocERjdGRTekQwWTlacEJvQmE4eXZ4eXc0WTNKSXhlRnl2WVVaUmY3OGw2YVpiMWU3bXR5bGFnbWJQcWlua0lJTnpsOWN1MUtBbnlCTmcwQXpBVFVhSVdvLUMxemFfelhN?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "NASA volunteers tracked Artemis II, could help future missions",
+      "kept_feed": "Phys.org — Space News",
+      "kept_link": "https://phys.org/news/2026-12-nasa-volunteers-tracked-artemis-ii.html",
+      "dropped_title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "dropped_feed": "NASA Breaking News",
+      "dropped_link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "NASA's Roman space telescope is about to reveal its first cosmic images - USA Today",
+      "kept_feed": "Google News — space",
+      "kept_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLVNVd0ZENTlrdGdyYXBTN3RzZ1BWYWotejF4Y2lSVWpvQnlBM2hJZEJld1dYY2lXU0MxQjhpTmpSdmpfVkhHakNxbFdlY1ZWT2ctRjZnMVVRcjE3TWwta01aTzBib3FKY1NmYVkxbWMzeTVoTmd2ejhNQ0Q4dzFDUnZBYVdqczNteGYzNm1qRm5FckRYYXRRbWhKd280b1hadmlFa3VPWTM?oc=5",
+      "dropped_title": "What is the Nancy Gracy Roman Space Telescope? - Saint Louis Science Center",
+      "dropped_feed": "Google News — space",
+      "dropped_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HcVRBM2hxNS15YWhUaGhCUk8zZ20yZ3F1blR6T2xWbEswTXZBOVl0NktZLTdveXlSUlJUYXVkeF9Wc2RCSnpvYkYtTzlkUjR2VnpubGtQYmw1REtXU2pjdDVVU01TSkhzd1M2R2dxV0pGeXRvbGc?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Guild Wars Afterlife: first expansion in nearly 20 years - MMOs.com",
+      "kept_feed": "Google News — afterlife",
+      "kept_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZGU4V2VHVXdwM3p6dklEVGpfVGVyMDZaMkhfcVFtNS1JRElHRTFsdE4wbmFqNVlqMHVlNkUzT3NqX1FIUjRTTFJkb2ZhajNyZG1NcDluODE2MDdfMU9TRDI4elhkVGhzTGVNSldqclFDVEhJY1MyUHM3WmczTTJlZUZtbw?oc=5",
+      "dropped_title": "Original Guild Wars gets first expansion in nearly 20 years: Afterlife, due January 2027 - Gamereactor UK",
+      "dropped_feed": "Google News — afterlife",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdW13MnRwM2VGM1dDdnlpakFWZDlGRjRaUWFjUDdfTUM4TkFHNFA5NDlPVHAtSzdpWXhXNWZjSzB3RWtEMnJrTVFwc1MwOV83OU5IXzllazdXWVJfT1JreTBwNGcyeFJIemZ2Um1ZZVdDSzltdzZWQWVBUllxZVplRVlyQXQxLTdF?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Dec. 4, 1998: The Unity Module launches - Astronomy Magazine",
+      "kept_feed": "Google News — astronomy",
+      "kept_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTTQyTl9PVVdhZ1JxdjJtYUxKMUJzaXNOZUVsYU83UlNtdENUMm4zVjlmTWNSQ3N6Z1pKTVBVRWdMWDhuZXBiMzhGRFJvSEN4ZktJci1zdkN1WTJFaEpIU0w3Ml9GOGtPemRoaVhhRmE4QVBYbGVqLTV6RlV3MlBmczJTNGZrUDI4cGYxampSQk5OM3BhLVFXV05YN2xOUQ?oc=5",
+      "dropped_title": "Dec. 4, 1998: The Unity Module launches",
+      "dropped_feed": "Astronomy Magazine",
+      "dropped_link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-4-1998-the-unity-module-launches/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole",
+      "dropped_title": "Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole",
+      "dropped_feed": "Bing News — space",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131e96b4064664b0400113a3cc5eac&url=https%3a%2f%2fwww.space.com%2fspace-exploration%2fprivate-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole&c=14100135907436020122&mkt=en-us",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5",
+      "dropped_title": "The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5",
+      "dropped_feed": "Bing News — space",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131e96b4064664b0400113a3cc5eac&url=https%3a%2f%2fwww.space.com%2fstargazing%2fthe-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5&c=17801597151205981303&mkt=en-us",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Quantum Consciousness Is Not What You Think | Roger Penrose - New Scientist",
+      "kept_feed": "Google News — consciousness",
+      "kept_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY25vNlBFd05EcVFkak5lUnJHWGR3ME1fNnRBMGVyeUpabHNHUDZMV09ZV096YTZ3VW1NZUdKaVk4WkF5VUJadEg5Zjd2dXgza1E5M1ZranlYNVU3TGxKODVEejE5ZEhDV2J6VUxKcVYzLXRJUWhqLUQ1T3dQTUI2bk5Zb2pGNmJNMURNeDFqYUF3UVROZ3IwRmt4TjZ0WWVjajhn?oc=5",
+      "dropped_title": "Quantum Consciousness Is Not What You Think | Roger Penrose",
+      "dropped_feed": "Bing News — consciousness",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131e96b1624d328a125789c3b88af6&url=https%3a%2f%2fwww.newscientist.com%2fvideo%2f2602761-quantum-consciousness-is-not-what-you-think-roger-penrose%2f&c=6347151787647623177&mkt=en-us",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "NASA's Europa Clipper slingshots around Earth on its way to the Jupiter system - Space",
+      "kept_feed": "Google News — space",
+      "kept_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRFhINF9OTHRTckV1VmJoaHBmbkdpZzgxNkxqNUxRZlBZWWtoeFNHRFY3c09MVUxfSWxXZ1VFMGtsVm9aZlRoRjJLdW9TTzNJOXc1QlhkMGFyTzZ2a045QUZSclFweUJaVGdMOHlvbWRsVW5DQnVoZkZGLTJrNjlmT0hOUXVHV0lQaFNjSllBZGZFdlRDZXl4c1NxQ2VnSk9FQ3JjZnJ4bS1BX0hHRXJuTVhvcWt1SzY0Sm9rbE5MT0lnY3d6cGFSa3JEbkE3RjBjRmpvb0wtTHhoeTQ?oc=5",
+      "dropped_title": "NASA's Europa Clipper buzzes Earth on its way to Jupiter and its icy moon",
+      "dropped_feed": "Phys.org — Space News",
+      "dropped_link": "https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Your Daily Horoscope by Madame Clairevoyant: December 4, 2026 - The Cut",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVlFCbURLV0ZZYnBnLUgxRUZGMHFwdXF1ZGJoZnlkZUViMGtRN2xSckdQUm1lREtTTVlsa0NBcE1VN01xdjN5Y3dXRy1ESDZjcDhPaWFUZ0NIV3pZQlpiSm5kQzVzbVFKLWhHd3hYVWd1ZHQyMFh3MDNRVWxaaV9MSTFlVUFCbzAtU1h0YTVFVlpGS01p?oc=5",
+      "dropped_title": "Aquarius Horoscope for December 2026 - Page 5 of 6 - Susan Miller Astrology Zone",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOVJWSlhGX3NVNnhEYmhXbk5HU1V0SEJYVkxYenF4bF9ZUEhNLXdFU2xFVTBfQi1mNnJhTG1QeW16MV9VZ2pkZUhwNWZfZzdwM3NBYzdhVnhUTGVBc0F3STN6LXZidnd4TjJVdXhXaUdoUGFMbGZtOFo5blR4amRoMWdhX2FjUQ?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Your Daily Horoscope by Madame Clairevoyant: December 4, 2026 - The Cut",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVlFCbURLV0ZZYnBnLUgxRUZGMHFwdXF1ZGJoZnlkZUViMGtRN2xSckdQUm1lREtTTVlsa0NBcE1VN01xdjN5Y3dXRy1ESDZjcDhPaWFUZ0NIV3pZQlpiSm5kQzVzbVFKLWhHd3hYVWd1ZHQyMFh3MDNRVWxaaV9MSTFlVUFCbzAtU1h0YTVFVlpGS01p?oc=5",
+      "dropped_title": "Scorpio Horoscope for December 2026 - Page 5 of 6 - Susan Miller Astrology Zone",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOUxtYlhlb0tXc3pDaFdrcVo3OFlkLVJFbzFPY3hvdHU3M1RZSDlMcGFxU1VUUjVDNTJBcUoxeUNiaDFGcmdac3ZQUkZsNlFLX2g1Q1UwRTFlRjhOQkFzdUZxdHFMdXcwcFJwczV6SjA0V2dWdDAxeFAxR2JrX19LZmRaczE?oc=5",
       "signal": "aggregator-event"
     },
     {
@@ -127,6 +280,15 @@
       "signal": "aggregator-event"
     },
     {
+      "kept_title": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs",
+      "dropped_title": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
+      "dropped_feed": "Bing News — space",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131e96b4064664b0400113a3cc5eac&url=https%3a%2f%2fwww.space.com%2fspace-exploration%2fa-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs&c=15003250258691214392&mkt=en-us",
+      "signal": "title-similarity"
+    },
+    {
       "kept_title": "The Sky This Week from December 4 to 11: Catch Mercury and the Moon - Astronomy Magazine",
       "kept_feed": "Google News — astronomy",
       "kept_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ1RWOFlJODlWZUpDUTNBTzlpc3VMQzZNcmNPRGVCQ1JNbWFJT2JGRmNXcFh6TUVsYVA5clZUSXNyR0hZcW41dzhLSU9DcUdKREVZajdUN25IWThYMXJhX0ZoLXl2RXFqTzBsM2FOeUNIbGQ4LXhvTWVHemp2dlI5SjRNRW8wUmN0Qzk1QjRud3l6WFU?oc=5",
@@ -134,6 +296,24 @@
       "dropped_feed": "Astronomy Magazine",
       "dropped_link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-4-to-11-2026/",
       "signal": "title-similarity"
+    },
+    {
+      "kept_title": "'Alien Trilogy: Definitive Edition' is bringing the classic 90s sci-fi shooter to modern consoles and PC in 2027",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/entertainment/space-games/alien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci-fi-shooter-to-modern-consoles-and-pc-in-2027",
+      "dropped_title": "'Alien Trilogy: Definitive Edition' is bringing the classic 90s sci-fi shooter to modern consoles and PC in 2027",
+      "dropped_feed": "Bing News — space",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131e96b4064664b0400113a3cc5eac&url=https%3a%2f%2fwww.space.com%2fentertainment%2fspace-games%2falien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci-fi-shooter-to-modern-consoles-and-pc-in-2027&c=7314003257802368315&mkt=en-us",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Leo Horoscope for December 2026 - Page 4 of 6 - Susan Miller Astrology Zone",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXaHhRVWR2SFkzRl8wOFJqb2ctQnh4UG5LR0VjWFBrdmNqdWFWdW9KbmxpWkc1YVpkdDJIcTEzalBVMWYtcE94LTRyekZ6TmZNcjdPajFnVno1WGxiYUZvWTFON193ZllJdGgxbF9ZLU4xZDF2dUM3VEt3S25yVXc?oc=5",
+      "dropped_title": "Virgo Horoscope for December 2026 - Page 3 of 7 - Susan Miller Astrology Zone",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeUVEaW4yeWFtd1Myd3VzYzRIMDQzYUp6OUI2ZGdCVXBuUnlxLXFQVW9LQk5kamR0Qmtza19ucUJiZjdUTm80bDdsTEt2dmhWQXF2ZzY3ZzExb1Q5b1lpdkxubG9iRTJFTXZnWkU4eXJMLVdhSHdhVzlpWi12OUN1Zzdn?oc=5",
+      "signal": "aggregator-event"
     },
     {
       "kept_title": "Major Storm Soaks Southern California",
@@ -151,6 +331,15 @@
       "dropped_title": "Scorpio Horoscope for December 2026 - Susan Miller Astrology Zone",
       "dropped_feed": "Google News — astrology",
       "dropped_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNemt2elpwRERYRFp0UzBBZHRuN1dHdFVVRVoxMkZKYWxoZTNOWGYxV2R1QU5McTNwZ3c4QzZXQ1QxYi1RVmtTejA2U0hUY0NxUXdtYmgtZjhHVDNNSGpocGlRWkJKcGlRY19LVnZVN3BHSGFfaVpGUC0xYUpNeGpLRW5B?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Leo Horoscope for December 2026 - Page 4 of 6 - Susan Miller Astrology Zone",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXaHhRVWR2SFkzRl8wOFJqb2ctQnh4UG5LR0VjWFBrdmNqdWFWdW9KbmxpWkc1YVpkdDJIcTEzalBVMWYtcE94LTRyekZ6TmZNcjdPajFnVno1WGxiYUZvWTFON193ZllJdGgxbF9ZLU4xZDF2dUM3VEt3S25yVXc?oc=5",
+      "dropped_title": "Sagittarius Horoscope for December 2026 - Susan Miller Astrology Zone",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeUk0VktzOElCbzEzWlVWUWxON3oyZllSVlBKUWd1RWlVenotVDlWU1ZHbllHa2FBbzlNUGk2Z0RLYWJ3TWlhTkpaZ0poQTJod0VzVDlQT1hXWHl2WGZ4Rkg2bl80ajZvQ2t4SEc0QzF5OVpNN3hzWlZzdkFVTVBDMU9WYlVENFE?oc=5",
       "signal": "aggregator-event"
     },
     {
@@ -190,158 +379,32 @@
       "signal": "aggregator-event"
     },
     {
-      "kept_title": "Leo Horoscope for December 2026 - Page 4 of 6 - Susan Miller Astrology Zone",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXaHhRVWR2SFkzRl8wOFJqb2ctQnh4UG5LR0VjWFBrdmNqdWFWdW9KbmxpWkc1YVpkdDJIcTEzalBVMWYtcE94LTRyekZ6TmZNcjdPajFnVno1WGxiYUZvWTFON193ZllJdGgxbF9ZLU4xZDF2dUM3VEt3S25yVXc?oc=5",
-      "dropped_title": "Aries Horoscope for December 2026 - Susan Miller Astrology Zone",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nRkdFWXRmMWtNVXk0QTd4M2M1UmZ2VXItY29vbk5EYXhHYk96NkxXU2owSjBLaU9BQUFfMTFyRDVNeTRzcWp6MElidXE1d1JVNklIaFRXQ3Jnd2ZVWWJ0Qjg3UzVhN2QyT3JKbGVwTDFkVGpCRk5pMDJ4czdzQWc?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Leo Horoscope for December 2026 - Page 4 of 6 - Susan Miller Astrology Zone",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXaHhRVWR2SFkzRl8wOFJqb2ctQnh4UG5LR0VjWFBrdmNqdWFWdW9KbmxpWkc1YVpkdDJIcTEzalBVMWYtcE94LTRyekZ6TmZNcjdPajFnVno1WGxiYUZvWTFON193ZllJdGgxbF9ZLU4xZDF2dUM3VEt3S25yVXc?oc=5",
-      "dropped_title": "Cancer Horoscope for December 2026 - Susan Miller Astrology Zone",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVXhIYkp5SEhjVDR1Nk54aTRJV1k0Wk5vdzhBc09qWndLNGZSVkJ4cWFyems0T2Iwc1ZTY0ZLMjVOclJNRHFXTWdwaWlQVEJXRnJQcFZkdlJSb0VNdk82QlM5OWhqRzJLckptakYwTVkzaWdlN2xLX3NUUjdVMzJoNQ?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
       "kept_title": "The Geminid meteor shower has begun! What to expect from one of the best shooting star displays of 2026",
       "kept_feed": "Space.com",
       "kept_link": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026",
       "dropped_title": "The Geminid meteor shower has begun! What to expect from one of the best shooting star displays of 2026",
       "dropped_feed": "Bing News — space",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12aa79048e4b39a0494325cfdd0b98&url=https%3a%2f%2fwww.space.com%2fstargazing%2fmeteor-showers%2fthe-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026&c=6188192369442323886&mkt=en-us",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131e96b4064664b0400113a3cc5eac&url=https%3a%2f%2fwww.space.com%2fstargazing%2fmeteor-showers%2fthe-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026&c=6188192369442323886&mkt=en-us",
       "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Reality Is Not Observed — It Is Co-Created - The Detroit News",
-      "kept_feed": "Google News — consciousness",
-      "kept_link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR2xiMVRPdl9uNFdCNVdCaF9nRThiUnJBRUtBTGgyT0dZTjUzeW44eldRcm9JSzRlcHA0R3JyZ2NDY2pONkZDV1VEUTNFWmhOLTRUSkVKZzBBTEJPdGxHRUlTeFR2dTRFRWdRWldEVnhHTnZzZUFTSXVkMjlVNHlYdTJoc1FNYUdkT25ya1NkVEFVNWxSUkxvZWdFYjU?oc=5",
-      "dropped_title": "Reality Is Not Observed — It Is Co-Created - IndyStar",
-      "dropped_feed": "Google News — consciousness science",
-      "dropped_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYmlhdmlaVHpEaVVhWnNEUUJyMFY0NDhLSnowWGk1SVVMM0Z3NGtNcjZzZFcxQlg1MmU2em9OdjRabjkwMmYwY0JVSGVTcVRJdHB4b1VTWmZEM19hRFpFZlFjenpJenJqWXJ0RnZyNDJBeU9qaDhwd3UtY0FCV1drMXV6NGJWN0hrS2N1VWJ1Yk5jaWFPRGhmaQ?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
-      "kept_feed": "Space.com",
-      "kept_link": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say",
-      "dropped_title": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say - Space",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcFVPRERWUm5oMnUyUUtOWjY0TjQyMEpNVHBrUmJTTzd4MnVxSUJaNS16aWU4anpCUWlVREh1amdBZE1BdlJ3RTdla1NMcGtfTmZLOU5JYjFWSHc2N2ZSLVMtQ1RiMXd5RExpd0EyVUxJTU03dVdBX1ZtdlNIZ1JZQ2F0Q19BTWEzNHF1QVhWdWNWRGpPaDYxZnVhV1lNRlhhMGk4azRwZ0loUQ?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "The Sky This Week from December 4 to 11: Catch Mercury and the Moon - Astronomy Magazine",
-      "kept_feed": "Google News — astronomy",
-      "kept_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ1RWOFlJODlWZUpDUTNBTzlpc3VMQzZNcmNPRGVCQ1JNbWFJT2JGRmNXcFh6TUVsYVA5clZUSXNyR0hZcW41dzhLSU9DcUdKREVZajdUN25IWThYMXJhX0ZoLXl2RXFqTzBsM2FOeUNIbGQ4LXhvTWVHemp2dlI5SjRNRW8wUmN0Qzk1QjRud3l6WFU?oc=5",
-      "dropped_title": "The Sky This Week from December 4 to 11: Catch Mercury and the Moon",
-      "dropped_feed": "Bing News — astronomy",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12aa79ad5e44e087a9e64d2af3d083&url=https%3a%2f%2fwww.astronomy.com%2fthe-sky-this-week%2fthe-sky-this-week-from-december-4-to-11-2026%2f&c=17096759615474003195&mkt=en-us",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
-      "kept_feed": "Space.com",
-      "kept_link": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
-      "dropped_title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth - Space",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSUVySFIxUVNXZTVBZWZBNi1BeWVMdXBrRUg5RFpCcTBmWENDRTcyWTFPX19oYlUxTExTcmxqd2NpVWctekhCUFZFdmJkQkVMWmJYQWFVV2YyaFc1di12ZHlnUjV2Z0drVHlJUDZ3Ujl3Q1puODg2TUhpbjJaa21oNzd3?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Extreme weather this summer cost EU €112bn, double last year’s total, experts say - The Guardian",
-      "kept_feed": "Google News — extreme weather",
-      "kept_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOXEzRzkxakZ2MEJIZDZDWWYwOFR2NmNyUGl6ZEswYXNUTThrb1BFYS1oWllPdkFWN2pGMXkzNjBUbUlEUktPVDJwNExaWHFud0w4RDNDZFFici1FVldXaERBekt5dFRqbkNkN3A0aDdWS1hfMG9EZHNiYjdMd2staDdwWmZ2Y3p4MkZSem83M3BQWVlKaXFxNE5ZLXhPMm5oN282bQ?oc=5",
-      "dropped_title": "Hippo’s 2026 extreme weather report - Mecklenburg Times",
-      "dropped_feed": "Google News — extreme weather",
-      "dropped_link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBack5EN0ticE14VmtzRndXU0lBWVdMbF9wWWM1Rl92cm1CczIyOUdVcEFqUmYxazFBMkw0SHFBNUlnZXlBQ0I2cDA0UG1fcUYzZkc0OW1ncmZ2b2hlNF8zZnozU0NoNjVYMEZPd3N5dnplOWZ3M1h0Qjg3SGJVZw?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Animals Are Conscious, and Anthropomorphism Works. Let's Go Wild - Psychology Today",
-      "kept_feed": "Google News — consciousness",
-      "kept_link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMDVyZ2cxYTdMTmE5czRsQWNQd0VJN1lsb0ljRE52TnotRXhzdFdaUVFPNmpIUF8tQ3V1NHRUelhPcTNLUGk1WDBERnBfYU1qbHppVEVTTFctVGY4OHNZSy1KU01UTThDOHBkbzgwZzdQNHQ2TUF4YW9kWWFUTzJfcFZob1Q0SXplcWpKTDJuaTl0eFBid1MycDN6ZGh2UGFBTWdOeC1jYmYybU1MM0dVUkNjTExaTVowQkt1UQ?oc=5",
-      "dropped_title": "Animals Are Conscious, and Anthropomorphism Works. Let's Go Wild - Psychology Today",
-      "dropped_feed": "Google News — consciousness science",
-      "dropped_link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMVMwODlaSzBYUmNuTVFrdkF5Tmx1aGN2Um14dzctc20tQlUweHZSUkdmZGZEVXJYclJyVW1feU1wb2g4SThudGdKeGtpdjZSdGFiT05CM0FpcVRKajAxamRaQU1admFNNVF6bnNFTjRFdThlVnBTejFUb1Fvd3lDdWNjVkI5b1dIaEstU2VraXAzelJDX0RtdmtkajEta0JzNEZrSlBQSkxUVk1QVnVPM2NCV2Z0dVotVTZjYw?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Extreme weather to rack up $122B in losses across Europe this year - TRT World",
-      "kept_feed": "Google News — extreme weather",
-      "kept_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52cEVIZ3lfT3NDTHhlVXhKV3hMWE5RWkE4cUNTTjVvRHRqSEI4RmZCcmJvZUJYc3dLb3RkaWkzYWhRTmFTN1NVSWw3ZGYxRmpLRnZVa28zLXo?oc=5",
-      "dropped_title": "EU Losses From 2026’s Extreme Summer Weather Top $120 Billion, Study Says - WSJ",
-      "dropped_feed": "Google News — extreme weather",
-      "dropped_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLTRqbWhQTUxRazZiVHJmWjEtOFFTWmFFdTZaa1FFT2R3V1VFaGdTeGoxaDBWcHQ1S0hZSjJ2cFRHcU9MTjg4MXZwUHMyOVVKQ0gxck5YWmpEcjBnQUYydXl6UE8ycXZ0TzhNUTZMV0NyTzA2X3Ztd2JrU3F0VG5Ea2RpZG13S1NldzBWUlNSSGZLd2w5bmtENm00Q1M1VFluVWlIcUlFaVJOVjhaRDR2am13?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "The threats to space and the space industry in 2027",
-      "kept_feed": "SpaceNews",
-      "kept_link": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
-      "dropped_title": "The threats to space and the space industry in 2027 - SpaceNews",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SblAwMDBSNmk3Z251ckZmU09BUGJhUmh0UnBDTmVoZW5ETmxYOV85aEw5a1dUYk1xNU9vbmZoeFB1Z0NZaGNISjM2eklOVXRFVjN1WkRmTlFSMVhfY0tvdXhZdkdNSS1UeVRHeDc0RVBqc2RZS1VQbFBWa3pIQ00?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Europe’s summer of extreme weather may cost the EU €112bn - Green Central Banking",
-      "kept_feed": "Google News — extreme weather",
-      "kept_link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRHprQWZOYTFHengySXpZc2F5WW04YVFBQUNvN3N4TWxPUGgwel83VU1peGN5OW5RUDJpT28tbDhVRkFFLWN1a3ptY2daZ05tMXhpZExPd3RHR2l0cmE2azJDQnZlUnJuU2FKMDBIMXJLZ3A0QUYyY3V0X2VrbTFzQVpORkYybl82bW90WUhLTmExZ1NCREJEZWlMZnA3ZWd4NVE?oc=5",
-      "dropped_title": "European summer weather extremes lowered economic output and raised food prices - Nature",
-      "dropped_feed": "Google News — extreme weather",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MekhTLUtrYWl4QzVuRUNicGpoTjhyUGk1U005M0RfeG1hSVYtc3ZFQmtWY1doa3NfdzBrcDZ5VWctNXA2ZHE3TjJwS1BZMlNrUG1DaEc5M0pwNWJ0VTdn?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Europe’s summer of extreme weather may cost the EU €112bn - Green Central Banking",
-      "kept_feed": "Google News — extreme weather",
-      "kept_link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRHprQWZOYTFHengySXpZc2F5WW04YVFBQUNvN3N4TWxPUGgwel83VU1peGN5OW5RUDJpT28tbDhVRkFFLWN1a3ptY2daZ05tMXhpZExPd3RHR2l0cmE2azJDQnZlUnJuU2FKMDBIMXJLZ3A0QUYyY3V0X2VrbTFzQVpORkYybl82bW90WUhLTmExZ1NCREJEZWlMZnA3ZWd4NVE?oc=5",
-      "dropped_title": "Extreme Weather Seen Driving Up EU Food Prices in Coming Months - Bloomberg.com",
-      "dropped_feed": "Google News — extreme weather",
-      "dropped_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHFxNkt1ZTRQZlhOLXdySWExdlJkTWFOUVBtekxnaDJWVHBkalB5U0MwRUh6Nlk0WThGcWhrX1hxRXFZSXNlS29mYmZOQmk4Y1BLZzhJejV2SURHZTJubmZXRjFJY3hmTFBHdmtNcmRkZVhJNVA2a253aEJHcnhyNFJNWDdIUy1BNUhGQm83V1VCWG9leEtPV2p1TDJEeGtUdkpwMDI0c0JFRXVVXzZ3bzFZSHg?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Astronaut Installs IROSA",
-      "kept_feed": "NASA Image of the Day",
-      "kept_link": "https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/",
-      "dropped_title": "Astronaut Installs IROSA",
-      "dropped_feed": "NASA Breaking News",
-      "dropped_link": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Europe’s summer of extreme weather may cost the EU €112bn - Green Central Banking",
-      "kept_feed": "Google News — extreme weather",
-      "kept_link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRHprQWZOYTFHengySXpZc2F5WW04YVFBQUNvN3N4TWxPUGgwel83VU1peGN5OW5RUDJpT28tbDhVRkFFLWN1a3ptY2daZ05tMXhpZExPd3RHR2l0cmE2azJDQnZlUnJuU2FKMDBIMXJLZ3A0QUYyY3V0X2VrbTFzQVpORkYybl82bW90WUhLTmExZ1NCREJEZWlMZnA3ZWd4NVE?oc=5",
-      "dropped_title": "Businesses say they understand extreme weather risk. Their shutdowns tell a different story - Insurance Business",
-      "dropped_feed": "Google News — extreme weather",
-      "dropped_link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUmV2M01wbW1iaXhfSER6NkN1clAxeWR1THpsNjB3aDBURUhsNUN4T1luSkw4eEcwM2NRYkpGMWdKTGJEODd3bGtwd1c1ckVZQnNYTHVhQTBMUnVJQmUzbWdtQzFfVmRrV0c2U0RGTkZyTEpkV053VDlITmxZb1ZGTElqaHpTa205MjE4WFFWczgtVXRmODFaX1N3c0ktR29oWFI0NkdidG9Qc3N6dGQ5SnRaUDMxbXZpUnl4QU9fWHVVNnMxT2dfczV6c1ZKMEhHYnNtZWVYTDh0bVBQakJIUnZSWnMtTnpCU21URkdUdG1aZw?oc=5",
-      "signal": "aggregator-event"
     }
   ],
-  "articles_written": 273,
+  "articles_written": 264,
   "excerpt_over_limit": 0,
-  "images_logged": 138,
-  "images_usable": 6,
-  "images_hero_eligible": 6,
+  "images_logged": 137,
+  "images_usable": 5,
+  "images_hero_eligible": 3,
   "terms_breakdown": {
-    "full_text": 30,
+    "full_text": 38,
     "abstract": 0,
-    "excerpt": 243
+    "excerpt": 226
   },
   "topic_breakdown": {
-    "Space & Astronomy": 60,
-    "UFOs & UAPs": 14,
-    "Consciousness": 81,
+    "Space & Astronomy": 63,
+    "UFOs & UAPs": 10,
+    "Consciousness": 77,
     "Near-Death Experiences": 6,
-    "Physics & Preprints": 5,
-    "Science & the Future": 107
+    "Physics & Preprints": 7,
+    "Science & the Future": 101
   },
   "articles_without_topic": 0
 }
