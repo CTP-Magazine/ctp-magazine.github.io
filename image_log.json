@@ -1,17 +1,629 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "images": [
     {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/spoon-medicine.jpg",
-      "article_link": "https://phys.org/news/2026-12-bitter-truth-medicines-bad.html",
-      "article_title": "The bitter truth: Why medicines often taste so bad",
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/happy-person-online.jpg",
+      "article_link": "https://phys.org/news/2026-12-online-sexual-positive-effects-overlooked.html",
+      "article_title": "Online sexual activities' positive effects are often overlooked, survey suggests",
       "source": "Science X",
       "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
       "credit": "Science X",
       "usable": false,
       "usable_reason": "licence does not cover images (Science X)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieufeCkat31JLfPZ7AeXSQyMYBLE3-9-RedOv92n_A2-9dCrjz9_gMBROyj0uOgOSczf7LvEEfPspF3of5i8WcxI_UQtTqOl_4MK3z6IhLDSqQ4QlX8vPhU9W1FSFxJXrF2zQ5zlwQ5pyYEJTs83ZJwN42_GVogtH5y_1BM8ASsL5QDavkRR-MEH1gcF4/s72-w640-h426-c/UFO_disclosure.png",
+      "article_link": "https://www.ufosightingsdaily.com/feeds/5279857332100310648/comments/default",
+      "article_title": "Dr. Phil Asks: Will China Or Russia Disclose Aliens Before America? Dec 4, 2026, UAP Sighting News. VIDEO!!!",
+      "source": "UFO Sightings Daily",
+      "licence": "EXCERPT + LINK — all rights reserved",
+      "credit": "UFO Sightings Daily",
+      "usable": false,
+      "usable_reason": "licence does not cover images (UFO Sightings Daily)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/uqs-cyborg-insects-sel.jpg",
+      "article_link": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
+      "article_title": "Cyborg insects selected for earthquake rescue field trials",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://spacepolicyonline.com/wp-content/uploads/2026/12/goddard-rpt-slide-300x151.jpg",
+      "article_link": "https://spacepolicyonline.com/news/national-academies-nasa-goddard-needs-a-vision-trust-restored/",
+      "article_title": "National Academies: NASA Goddard Needs A Vision, Trust Restored",
+      "source": "Space Policy Online",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved (safe default)",
+      "credit": "Space Policy Online",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Space Policy Online)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://www.sciencealert.com/images/2026/12/feet-on-dirt-1200x675.jpg",
+      "article_link": "https://www.sciencealert.com/the-dirt-beneath-your-feet-is-worth-us325-trillion-scientists-say",
+      "article_title": "The Dirt Beneath Your Feet Is Worth US$325 Trillion, Scientists Say",
+      "source": "ScienceAlert",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved",
+      "credit": "ScienceAlert",
+      "usable": false,
+      "usable_reason": "licence does not cover images (ScienceAlert)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiaUMIhN1rVEyFlfw6KVL__uwZDalPNoz4uqUqQQjdlEw57gn7H_2yQ5RdK21_xmEoxlODqPYJCOzZ2M0n-rSifcKkdeMtfvoyb8JxMRAiBsE33ldm_7iT1KMrvB4zeag1erKGdpyYEus2n_JsNd0jMRVQhs3iepS9xg96OxmceG8K1Z8yhA4UDh0xxGHc/s72-w640-h350-c/UFO%20Chases%20car.jpg",
+      "article_link": "https://www.ufosightingsdaily.com/feeds/7848730245581397734/comments/default",
+      "article_title": "Orange Orb Chases Aviation Expert Car For 28 Minutes Near Buckeye, Arizona, Nov 3, 2026, UAP Sighting News.",
+      "source": "UFO Sightings Daily",
+      "licence": "EXCERPT + LINK — all rights reserved",
+      "credit": "UFO Sightings Daily",
+      "usable": false,
+      "usable_reason": "licence does not cover images (UFO Sightings Daily)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6GP7M-UP3IKlYjsQjnzY6xZkZtvx7iR79THXLrce_hEFBNwla6loTva7wQMbxh6l2GREJkA3fCjLE-Bhnbp6VFzbyRGQs6UmWZ7_t6WXDtmk2A48BQz0WrPUnC0bhi4xLMTaLsRo9Txmd5pkhCuf2ATjm8V3-hgjR2OLoMwTJU-N6baH7ii3FGoUISIo/s72-w640-h350-c/UFO_California.jpg",
+      "article_link": "https://www.ufosightingsdaily.com/feeds/4686591552777377054/comments/default",
+      "article_title": "Enormous Rectangle UFO, 1 To 2 Football Fields Long, Passes Over Twentynine Palms, California, Nov 3, 2026, UAP Sighting News.",
+      "source": "UFO Sightings Daily",
+      "licence": "EXCERPT + LINK — all rights reserved",
+      "credit": "UFO Sightings Daily",
+      "usable": false,
+      "usable_reason": "licence does not cover images (UFO Sightings Daily)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2024/dairy-cattle.jpg",
+      "article_link": "https://phys.org/news/2026-12-bird-flu-infects-dairy-workers.html",
+      "article_title": "Bird flu infects five dairy workers in Oregon and Washington",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://www.sciencealert.com/images/2026/12/trefoil-1200x675.png",
+      "article_link": "https://www.sciencealert.com/physicists-have-used-holograms-to-tie-glowing-knots-in-light",
+      "article_title": "Physicists Have Used Holograms to Tie Glowing Knots in Light",
+      "source": "ScienceAlert",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved",
+      "credit": "ScienceAlert",
+      "usable": false,
+      "usable_reason": "licence does not cover images (ScienceAlert)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://www.psypost.org/wp-content/uploads/2026/03/eye.jpg",
+      "article_link": "https://www.psypost.org/strong-working-memory-helps-readers-skim-texts-more-efficiently/",
+      "article_title": "What eye movements show about reading and memory limits",
+      "source": "PsyPost",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved",
+      "credit": "PsyPost",
+      "usable": false,
+      "usable_reason": "licence does not cover images (PsyPost)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/great-white.jpg",
+      "article_link": "https://phys.org/news/2026-12-shark-myths-hollywood.html",
+      "article_title": "4 shark myths Hollywood keeps swimming back to",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg?w=1648&#038;h=1200&#038;fit=clip",
+      "article_link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+      "article_title": "Sols 5091-5096: The Little Camera That Could",
+      "source": "NASA",
+      "licence": "FULL TEXT — public domain (see #1)",
+      "credit": "NASA",
+      "usable": true,
+      "usable_reason": "licence covers images",
+      "hero_eligible": true,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/colosseum-laser-scans.jpg",
+      "article_link": "https://phys.org/news/2026-12-colosseum-laser-scans-lost-inscription.html",
+      "article_title": "Colosseum laser scans suggest lost inscription may have honored an emperor the Senate tried to erase",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://www.psypost.org/wp-content/uploads/2026/12/img2.jpg",
+      "article_link": "https://www.psypost.org/your-daily-matcha-isnt-a-shortcut-to-sharper-thinking-but-scientists-found-it-may-actually-change-how-well-you-sleep-and-read-faces/",
+      "article_title": "Your daily matcha isn’t a shortcut to sharper thinking — but scientists found it may actually change how well you sleep and read faces",
+      "source": "PsyPost",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved",
+      "credit": "PsyPost",
+      "usable": false,
+      "usable_reason": "licence does not cover images (PsyPost)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/november-2026-cover-of.jpg",
+      "article_link": "https://phys.org/news/2026-12-portable-phosphate-pollution.html",
+      "article_title": "Portable test strip can detect phosphate pollution in water",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/digging-into-plants-sa.jpg",
+      "article_link": "https://phys.org/news/2026-12-key-protein-cells-salt-recycling.html",
+      "article_title": "Key protein helps plant cells seal off salt-damaged parts for recycling",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/why-dairy-farmers-choo.jpg",
+      "article_link": "https://phys.org/news/2026-12-dairy-farmers-cows-early.html",
+      "article_title": "Why dairy farmers choose to replace cows early, and what can be done about it",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scitechdaily.com/images/Carbon-Dioxide-Clouds-Sky-777x518.jpg",
+      "article_link": "https://scitechdaily.com/scientists-turn-waste-carbon-dioxide-into-protein-rich-food-in-just-7-days/",
+      "article_title": "Scientists Turn Waste Carbon Dioxide Into Protein-Rich Food in Just 7 Days",
+      "source": "SciTechDaily",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved",
+      "credit": "SciTechDaily",
+      "usable": false,
+      "usable_reason": "licence does not cover images (SciTechDaily)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://www.nanowerk.com/nanotechnology-news3/id70733.jpg",
+      "article_link": "https://www.nanowerk.com/nanotechnology-news3/newsid=70733.php?utm_source=rss&utm_medium=rss",
+      "article_title": "Room-temperature 'spooky action' may lead to more efficient quantum sensors",
+      "source": "Nanowerk",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved",
+      "credit": "Nanowerk",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Nanowerk)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://www.nanowerk.com/nanotechnology-news3/id70732.jpg",
+      "article_link": "https://www.nanowerk.com/nanotechnology-news3/newsid=70732.php?utm_source=rss&utm_medium=rss",
+      "article_title": "Magnetic dopants enable long-range hot electron transport in quantum dot solids",
+      "source": "Nanowerk",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved",
+      "credit": "Nanowerk",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Nanowerk)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/traffic-is-heating-you.jpg",
+      "article_link": "https://phys.org/news/2026-12-traffic-city.html",
+      "article_title": "Traffic is heating up your city, new maps show",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://www.nanowerk.com/nanotechnology-news3/id70731.jpg",
+      "article_link": "https://www.nanowerk.com/nanotechnology-news3/newsid=70731.php?utm_source=rss&utm_medium=rss",
+      "article_title": "Record-length nanopores for improved molecular detection",
+      "source": "Nanowerk",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved",
+      "credit": "Nanowerk",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Nanowerk)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://www.psypost.org/wp-content/uploads/2026/12/img1.jpg",
+      "article_link": "https://www.psypost.org/psychology-says-feeling-cut-off-doesnt-hit-outgoing-people-hardest-its-tied-to-a-rougher-toll-on-the-people-youd-assume-are-fine-alone/",
+      "article_title": "Psychology says feeling cut off doesn’t hit outgoing people hardest — it’s tied to a rougher toll on the people you’d assume are fine alone",
+      "source": "PsyPost",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved",
+      "credit": "PsyPost",
+      "usable": false,
+      "usable_reason": "licence does not cover images (PsyPost)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-tool-reveals-what.jpg",
+      "article_link": "https://phys.org/news/2026-12-tool-reveals-ribosomes-protein.html",
+      "article_title": "New tool reveals what happens when ribosomes lose one protein at a time",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-group-of-chimpanzees.jpg",
+      "article_link": "https://phys.org/news/2026-12-wild-chimpanzee-adolescence-evolved-primates.html",
+      "article_title": "Wild chimpanzee study suggests adolescence may have evolved to help primates learn social skills",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://www.twz.com/wp-content/uploads/2026/12/3021277-copy.jpg?quality=85",
+      "article_link": "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-218",
+      "article_title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
+      "source": "The War Zone (Recurrent)",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved; UAP is one of its beats, not its whole feed",
+      "credit": "The War Zone (Recurrent)",
+      "usable": false,
+      "usable_reason": "licence does not cover images (The War Zone (Recurrent))",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scitechdaily.com/images/Reconstruction-of-the-Pottsville-Formation-Scorpion-777x550.jpg",
+      "article_link": "https://scitechdaily.com/tiny-310-million-year-old-fossil-reveals-the-ancient-origins-of-modern-scorpions/",
+      "article_title": "Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
+      "source": "SciTechDaily",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved",
+      "credit": "SciTechDaily",
+      "usable": false,
+      "usable_reason": "licence does not cover images (SciTechDaily)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/high-speed-atomic-forc.jpg",
+      "article_link": "https://phys.org/news/2026-12-high-atomic-microscopy-reveals-proteins.html",
+      "article_title": "High-speed atomic force microscopy reveals how proteins reshape DNA for healthy cell division",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-proteins-fold-smoo.jpg",
+      "article_link": "https://phys.org/news/2026-12-higher-chaperone-proteins-cells.html",
+      "article_title": "Higher chaperone levels help more proteins fold correctly in living cells",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://www.twz.com/wp-content/uploads/2026/12/china-Shiyan-33-space-launched-interceptor-test.jpg?quality=85",
+      "article_link": "https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report",
+      "article_title": "This Chinese Satellite Just Fired A Space-Based Anti-Missile Interceptor: Report",
+      "source": "The War Zone (Recurrent)",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved; UAP is one of its beats, not its whole feed",
+      "credit": "The War Zone (Recurrent)",
+      "usable": false,
+      "usable_reason": "licence does not cover images (The War Zone (Recurrent))",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://www.psypost.org/wp-content/uploads/2022/04/anti-vaccine-1.jpg",
+      "article_link": "https://www.psypost.org/a-five-year-study-uncovers-two-very-different-kinds-of-vaccine-conspiracy-beliefs/",
+      "article_title": "A five-year study uncovers two very different kinds of vaccine conspiracy beliefs",
+      "source": "PsyPost",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved",
+      "credit": "PsyPost",
+      "usable": false,
+      "usable_reason": "licence does not cover images (PsyPost)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/microcraters-created-b.jpg",
+      "article_link": "https://phys.org/news/2026-12-microcraters-extreme-ultraviolet-laser-pulses.html",
+      "article_title": "Microcraters created by extreme-ultraviolet laser pulses offer a fast and precise way to process materials",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/people-work-together-o.jpg",
+      "article_link": "https://phys.org/news/2026-12-ocean-fishing-communities-cultural-differences.html",
+      "article_title": "What ocean fishing communities can teach us about cultural differences",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://cdn.mos.cms.futurecdn.net/nDtDMd8qpzp2rHytHdPu4m-1920-80.png",
+      "article_link": "https://www.space.com/entertainment/space-movies-shows/how-brad-birds-ray-gunn-blends-art-deco-film-noir-jet-packs-and-laser-guns-to-build-the-sci-fi-megacity-of-metropia-interview",
+      "article_title": "How Brad Bird's 'Ray Gunn' blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia (interview)",
+      "source": "Future plc",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved",
+      "credit": "Skydance Animation",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Future plc)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261204_MDA_Chorus_launch_JP-1.jpeg",
+      "article_link": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
+      "article_title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
+      "source": "Spaceflight Now",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved (safe default; no full-text licence established)",
+      "credit": "Spaceflight Now",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Spaceflight Now)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://cdn.mos.cms.futurecdn.net/yNtzTadoZyvBmqZNAduP3h-1920-80.jpg",
+      "article_link": "https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026",
+      "article_title": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
+      "source": "Future plc",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved",
+      "credit": "NASA",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Future plc)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/novel-covalent-organic.jpg",
+      "article_link": "https://phys.org/news/2026-12-covalent-framework-membranes-ions.html",
+      "article_title": "Novel covalent organic framework membranes separate three ions in one step",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/textile-cambodia.jpg",
+      "article_link": "https://phys.org/news/2026-12-garment-workers-cambodia-climate-fashion.html",
+      "article_title": "Garment workers in Cambodia are feeling the heat from climate change—fashion brands soon will too",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/bluebottle-jellyfish.jpg",
+      "article_link": "https://phys.org/news/2026-12-bluebottle-ocean-ai-tool-bluebottles.html",
+      "article_title": "A bluebottle sting can ruin an ocean swim. This new AI tool can forecast where bluebottles will be",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-purple-image-of-the.jpg",
+      "article_link": "https://phys.org/news/2026-12-solar-gusts-disrupt-gps-power.html",
+      "article_title": "Solar gusts can disrupt GPS and power grids. A new model estimates their likely speeds four days ahead",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — publisher allows up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://www.psypost.org/wp-content/uploads/2026/12/img4.jpg",
+      "article_link": "https://www.psypost.org/psychology-says-getting-a-dog-for-your-mental-health-misses-what-actually-helps-mood-benefits-only-showed-up-alongside-exercise/",
+      "article_title": "Psychology says getting a dog for your mental health misses what actually helps — mood benefits only showed up alongside exercise",
+      "source": "PsyPost",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved",
+      "credit": "PsyPost",
+      "usable": false,
+      "usable_reason": "licence does not cover images (PsyPost)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/review-finds-ai-models.jpg",
+      "article_link": "https://phys.org/news/2026-12-ai-crop-validated.html",
+      "article_title": "Review finds AI models for crop breeding are promising but not yet validated in breeding programs",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://cdn.mos.cms.futurecdn.net/jF9G2Ha2DhykTmfnxqnPN8-1920-80.png",
+      "article_link": "https://www.space.com/entertainment/space-movies-shows/we-chat-to-fraggles-gobo-and-wembley-about-rockets-outer-space-and-spreading-holiday-cheer-in-apple-tvs-fraggle-rock-a-holiday-gift-video",
+      "article_title": "We chat to Fraggles Gobo and Wembley about rockets, 'outer space', and spreading holiday cheer in Apple TV's 'Fraggle Rock: A Holiday Gift' (video)",
+      "source": "Future plc",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved",
+      "credit": "Apple TV",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Future plc)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://www.sciencealert.com/images/2026/12/TwoSkulls-1200x675.jpg",
+      "article_link": "https://www.sciencealert.com/the-evolution-of-the-human-skull-may-have-been-very-different-to-what-you-heard",
+      "article_title": "The Evolution of The Human Skull May Have Been Very Different to What You Heard",
+      "source": "ScienceAlert",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved",
+      "credit": "ScienceAlert",
+      "usable": false,
+      "usable_reason": "licence does not cover images (ScienceAlert)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/PM_Zooplankton_Polarnacht_6.jpg?w=564",
+      "article_link": "https://nautil.us/scientists-freeze-a-ship-into-an-ice-floe-to-find-out-how-life-survives-the-polar-night-1287371/",
+      "article_title": "Scientists Freeze a Ship into an Ice Floe to Find Out How Life Survives the Polar Night",
+      "source": "Nautilus",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved",
+      "credit": "Nautilus",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Nautilus)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://futurism.com/wp-content/uploads/2026/12/openai-revenue-flattening-needs-growth.jpg?quality=85&w=2048",
+      "article_link": "https://futurism.com/artificial-intelligence/openai-revenue-desperate-growth",
+      "article_title": "OpenAI’s Revenue Is Flattening Out Right When It Desperately Needs Growth",
+      "source": "Futurism (Recurrent)",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved",
+      "credit": "Futurism (Recurrent)",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Futurism (Recurrent))",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-harness-ma.jpg",
+      "article_link": "https://phys.org/news/2026-12-nanocrystal-vibrations-infrared-visible-efficiency.html",
+      "article_title": "Nanocrystal vibrations help turn near-infrared light into visible light at record efficiency",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/flexible-motion-of-bac.jpg",
+      "article_link": "https://phys.org/news/2026-12-flexible-motion-bacteriophage-tail-fibers.html",
+      "article_title": "Flexible motion of bacteriophage tail fibers modulates infection",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://www.essentiafoundation.org/wp-content/uploads/avatar_user_141_1737134307-32x32.jpg",
+      "article_link": "https://www.essentiafoundation.org/are-the-telepathy-tapes-real-a-neuroscientist-investigates/seeing/",
+      "article_title": "Are the telepathy tapes real? A neuroscientist investigates",
+      "source": "Essentia Foundation",
+      "licence": "EXCERPT + LINK — all rights reserved (safe default); idealism / consciousness science",
+      "credit": "Essentia Foundation",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Essentia Foundation)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://www.twz.com/wp-content/uploads/2026/12/NORTH-KOREAN-NUCLEAR-SUB.jpg?quality=85",
+      "article_link": "https://www.twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel",
+      "article_title": "North Korea’s First Nuclear Submarine In Final Stage Of Construction: South Korean Intel",
+      "source": "The War Zone (Recurrent)",
+      "licence": "EXCERPT + LINK — commercial, all rights reserved; UAP is one of its beats, not its whole feed",
+      "credit": "The War Zone (Recurrent)",
+      "usable": false,
+      "usable_reason": "licence does not cover images (The War Zone (Recurrent))",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/doana-national-parks-i.jpg",
+      "article_link": "https://phys.org/news/2026-12-doana-national-iconic-yellow-rockrose.html",
+      "article_title": "Doñana National Park's iconic yellow rockrose loses ground to rosemary",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
+    },
+    {
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/your-gut-not-so-compli.jpg",
+      "article_link": "https://phys.org/news/2026-12-human-gut-microbiomes-simpler-thought.html",
+      "article_title": "Human gut microbiomes may be simpler than we thought",
+      "source": "Science X",
+      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
+      "credit": "Science X",
+      "usable": false,
+      "usable_reason": "licence does not cover images (Science X)",
+      "hero_eligible": false,
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/archive-treasure-hunt.jpg",
@@ -23,7 +635,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Science X)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://cdn.mos.cms.futurecdn.net/qsNd5bwC9LycqPx6UcgZU3-1920-80.webp",
@@ -35,7 +647,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Future plc)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Screenshot-2026-12-04-at-1.08.53-PM.png?w=564",
@@ -47,31 +659,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Nautilus)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/hidden-ocean-influence.jpg",
-      "article_link": "https://phys.org/news/2026-12-hidden-ocean-atmospheric-linked-deadly.html",
-      "article_title": "Hidden ocean influence on atmospheric waves linked to deadly winter cold snaps",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/ground-based-lidar-ide.jpg",
-      "article_link": "https://phys.org/news/2026-12-ground-based-lidar-ice-crystal.html",
-      "article_title": "Ground-based lidar identifies ice crystal types in clouds",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://futurism.com/wp-content/uploads/2026/12/fearsome-ai-hacker-hack-itself.jpg?quality=85&w=2048",
@@ -83,31 +671,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Futurism (Recurrent))",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/pfas-may-remain-in-nc.jpg",
-      "article_link": "https://phys.org/news/2026-12-pfas-nc-decades.html",
-      "article_title": "PFAS may remain in N.C. drinking water for decades",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/zmt-scientists-shed-ne.jpg",
-      "article_link": "https://phys.org/news/2026-12-carbon-nitrogen-ocean-algae-sunlight.html",
-      "article_title": "A carbon-for-nitrogen trade helps ocean algae get by where sunlight and nutrients are scarce",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://scitechdaily.com/images/Cold-Therapy-Ice-Bath-Inflatable-Tub-777x518.jpg",
@@ -119,7 +683,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (SciTechDaily)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.psypost.org/wp-content/uploads/2025/08/conspiracy-theorist.jpg",
@@ -131,31 +695,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (PsyPost)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-overcome-k.jpg",
-      "article_link": "https://phys.org/news/2026-12-midpoint-amplifier-key-barrier-distance.html",
-      "article_title": "Midpoint amplifier could overcome a key barrier to long-distance quantum communication",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/rewriting-the-rules-on.jpg",
-      "article_link": "https://phys.org/news/2026-12-rewriting-glass.html",
-      "article_title": "Rewriting the rules on how a spin glass can form",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/nasa-volunteers-tracke.jpg",
@@ -167,19 +707,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Science X)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/australias-largest-rar.jpg",
-      "article_link": "https://phys.org/news/2026-12-australia-largest-rare-earth-deposit.html",
-      "article_title": "Australia's largest rare earth deposit tied to ancient continental breakup",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://cdn.mos.cms.futurecdn.net/5aRa8qhLUyyMBm3XwBkQUT-1920-80.jpg",
@@ -191,7 +719,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Future plc)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2810902803.jpg?w=564",
@@ -203,7 +731,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Nautilus)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://archaeology.org/wp-content/uploads/2026/12/News-20261204-Israel-Magic-Bowl-1024x868.jpg",
@@ -215,31 +743,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Archaeological Institute of America)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/magnetic-dopants-help-1.jpg",
-      "article_link": "https://phys.org/news/2026-12-magnetic-dopants-hot-electrons-distance.html",
-      "article_title": "Magnetic dopants help hot electrons go the distance in quantum dot solids",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/growing-tourism-and-sh.jpg",
-      "article_link": "https://phys.org/news/2026-12-tourism-shorter-winters-sled-dogs.html",
-      "article_title": "Growing tourism and shorter winters are increasing risks for sled dogs in Finnish Lapland—recommendations issued",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://futurism.com/wp-content/uploads/2026/12/jensen-nuclear-level-security-clearance-affair.jpg?quality=85&w=2048",
@@ -251,7 +755,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Futurism (Recurrent))",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://i0.wp.com/nasawatch.com/wp-content/uploads/2026/12/NAS-release.png?fit=1024%2C514&amp;ssl=1",
@@ -263,43 +767,7 @@
       "usable": true,
       "usable_reason": "licence covers images",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/first-known-recording.jpg",
-      "article_link": "https://phys.org/news/2026-12-deep-sea-anglerfish-reveals-devours.html",
-      "article_title": "First known recording of a deep-sea anglerfish feeding reveals how it devours its prey",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-ai-tool-can-reveal.jpg",
-      "article_link": "https://phys.org/news/2026-12-ai-tool-reveal-functions-unknown.html",
-      "article_title": "New AI tool can reveal the functions of unknown bacterial proteins",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-help-member.jpg",
-      "article_link": "https://phys.org/news/2026-12-scientists-member-million-year-group.html",
-      "article_title": "Scientists help member of 500-million-year-old group join the IUCN Red List",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://cdn.mos.cms.futurecdn.net/pTimwkXRjWvJmf7r63ffuA-1920-80.jpg",
@@ -311,7 +779,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Future plc)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://i0.wp.com/nasawatch.com/wp-content/uploads/2026/12/GSFC-Report-1.png?fit=1024%2C576&amp;ssl=1",
@@ -323,7 +791,7 @@
       "usable": true,
       "usable_reason": "licence covers images",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://cdn.mos.cms.futurecdn.net/B3zd5XQZHwfkk9YrdZMD8N-1920-80.jpg",
@@ -335,19 +803,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Future plc)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-melting-of-sea-ice.jpg",
-      "article_link": "https://phys.org/news/2026-12-rare-polar-triplets-born-danish.html",
-      "article_title": "Rare polar bear triplets born in Danish zoo",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://scitechdaily.com/images/Dementia-Alzheimers-Disease-Artistic-Concept-777x518.jpg",
@@ -359,31 +815,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (SciTechDaily)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/work-place-1.jpg",
-      "article_link": "https://phys.org/news/2026-12-ai-literacy-uk-workers-job.html",
-      "article_title": "AI literacy alone may not prepare UK workers for coming job market shifts",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/chandra-team-uses-mach.jpg",
-      "article_link": "https://phys.org/news/2026-12-chandra-team-machine-cosmic-images.html",
-      "article_title": "Chandra team uses machine learning to describe cosmic images faster",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.sciencealert.com/images/2026/11/Peat-Stack_in_Ness_Outer_Hebrides_Scotland-2560x1440-1-1200x675.jpg",
@@ -395,7 +827,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (ScienceAlert)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://futurism.com/wp-content/uploads/2026/12/california-sues-kalshi-gambling.jpg?quality=85&w=2048",
@@ -407,31 +839,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Futurism (Recurrent))",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-find-frost.jpg",
-      "article_link": "https://phys.org/news/2026-12-frost-reshapes-reproduction-modest.html",
-      "article_title": "Frost damage to leaves and flowers reshapes plant reproduction, with modest carry-over, researchers find",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/ntu-singapore-scientis-5.jpg",
-      "article_link": "https://phys.org/news/2026-12-scientists-reveal-seagrasses-bouncers-microscopic.html",
-      "article_title": "Scientists reveal how seagrasses act as 'bouncers' for microscopic communities",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.twz.com/wp-content/uploads/2026/12/TLAM-BLACK.jpg?quality=85",
@@ -443,7 +851,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (The War Zone (Recurrent))",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
@@ -455,23 +863,11 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Condé Nast)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-observe-the.jpg",
-      "article_link": "https://phys.org/news/2026-12-physicists-optical-lab.html",
-      "article_title": "Physicists observe the 'time reflection' of optical light for the first time in the lab",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
-      "article_link": "https://www.nasa.gov/image-detail/afs-8-101-1331/",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg?w=2048",
+      "article_link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
       "article_title": "Artemis III Crew Inspects Orion",
       "source": "NASA",
       "licence": "FULL TEXT — public domain (see #1)",
@@ -479,31 +875,7 @@
       "usable": true,
       "usable_reason": "licence covers images",
       "hero_eligible": true,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/microplastics-discover.jpg",
-      "article_link": "https://phys.org/news/2026-12-microplastics-remote-himalayan-lake.html",
-      "article_title": "Microplastics discovered in remote Himalayan lake",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/chonnam-national-unive-9.jpg",
-      "article_link": "https://phys.org/news/2026-12-enzyme-discovery-pretreat-hard-recycle.html",
-      "article_title": "Enzyme discovery points to a new way to pretreat hard-to-recycle plastic",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://futurism.com/wp-content/uploads/2026/12/explosion-reported-russian-nuclear-weapons-facility.jpg?quality=85&w=2048",
@@ -515,19 +887,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Futurism (Recurrent))",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/wallabies-the-first-an.jpg",
-      "article_link": "https://phys.org/news/2026-12-wallabies-animals-humans-sea-years.html",
-      "article_title": "Wallabies may be among the first animals humans carried across the sea 42,000 years ago",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1e8-1f1f3.png",
@@ -539,7 +899,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Teslarati)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/xylophone-1152x648.jpg",
@@ -551,7 +911,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Condé Nast)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.twz.com/wp-content/uploads/2026/12/J-20A-AT-ZHUHAI-2026.jpg?quality=85",
@@ -563,7 +923,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (The War Zone (Recurrent))",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.psypost.org/wp-content/uploads/2026/05/holding-money.jpg",
@@ -575,19 +935,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (PsyPost)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/teens-love-to-give-one.jpg",
-      "article_link": "https://phys.org/news/2026-12-teens-word.html",
-      "article_title": "Teens love to give one-word answers. Here's how to help them open up",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/webb-STScI-01JKREFYNJE7MT5SG2H0FBYG75-2K.png?w=564",
@@ -599,7 +947,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Nautilus)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/zapping-moon-dirt-with.jpg",
@@ -611,7 +959,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Science X)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://futurism.com/wp-content/uploads/2026/12/bernie-sanders-stop-ai-data-centers-recession.jpg?quality=85&w=2048",
@@ -623,7 +971,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Futurism (Recurrent))",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://scitechdaily.com/images/Mars-Dust-Storm-Astronaut-777x518.jpg",
@@ -635,7 +983,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (SciTechDaily)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.newscientist.com/wp-content/uploads/2026/12/Royal-Parks.jpg",
@@ -647,7 +995,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (New Scientist Ltd)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.noaa.gov/sites/default/files/styles/landscape_width_1275/public/2026-12/moon-GOES-NOAA-CIRA.png?h=3ba9c846&amp;itok=T3aHZXEf",
@@ -659,7 +1007,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (NOAA)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.universetoday.com/article_images/lr-gaia-infographic-2026_20261204_155732.jpg",
@@ -671,7 +1019,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Universe Today)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/designing-the-eyes-of.jpg",
@@ -683,7 +1031,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Science X)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://futurism.com/wp-content/uploads/2026/12/nvidia-stock-slaughtered-jensen-huang-disastrous-testimony.jpg?quality=85&w=2048",
@@ -695,7 +1043,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Futurism (Recurrent))",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-changing-habitabil.jpg",
@@ -707,7 +1055,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Science X)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.noaa.gov/sites/default/files/styles/landscape_width_1275/public/2026-12/2025-sea-lions.jpeg?h=0eb0f531&amp;itok=SpsloSWQ",
@@ -719,7 +1067,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (NOAA)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://bigthink.com/wp-content/uploads/2026/11/battle-of-the-bulge_excerpt.jpg?quality=85&w=640",
@@ -731,7 +1079,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Big Think)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://cdn.mos.cms.futurecdn.net/DzbjAMWzqP8Q7N2QaR497W-1920-80.jpg",
@@ -743,19 +1091,19 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Future plc)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
       "article_link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
       "article_title": "NASA, Italy to Provide Update on Moon Base Plans",
       "source": "NASA",
-      "licence": "FULL TEXT — US government work, generally not copyrighted (public domain)",
+      "licence": "FULL TEXT — public domain (see #1)",
       "credit": "NASA",
       "usable": true,
       "usable_reason": "licence covers images",
       "hero_eligible": true,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://scitechdaily.com/images/Hubble-Space-Telescope-Image-of-Dense-Star-Field-777x542.jpg",
@@ -767,7 +1115,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (SciTechDaily)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Default.webp",
@@ -779,7 +1127,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Simons Foundation)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://futurism.com/wp-content/uploads/2026/12/trump-nvidia-scandal-watergate-fox-news.jpg?quality=85&w=2048",
@@ -791,7 +1139,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Futurism (Recurrent))",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://physicsworld.com/wp-content/uploads/2026/10/2026-october-researchgroup-boon.png",
@@ -803,7 +1151,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (IOP Publishing)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.psypost.org/wp-content/uploads/2024/06/woman-smoking-marijuana-cannabis-joint-in-bed.jpg",
@@ -815,7 +1163,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (PsyPost)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.sciencealert.com/images/2026/12/GettyImages-1479459945-2560x1440-1-1200x675.jpg",
@@ -827,7 +1175,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (ScienceAlert)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://singularityhub.com/uploads/2026/12/Varda_W3_Capsule.jpeg?auto=webp",
@@ -839,7 +1187,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Singularity University)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Pathfinder_header.jpeg?w=564",
@@ -851,7 +1199,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Nautilus)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322941689.jpg",
@@ -863,7 +1211,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (New Scientist Ltd)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/12308593123_9123082aa1_k-1152x648.jpg",
@@ -875,7 +1223,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Condé Nast)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://futurism.com/wp-content/uploads/2026/12/meta-gagged-employee-dark-secrets.jpg?quality=85&w=2048",
@@ -887,7 +1235,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Futurism (Recurrent))",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.psypost.org/wp-content/uploads/2026/12/img3.jpg",
@@ -899,19 +1247,19 @@
       "usable": false,
       "usable_reason": "licence does not cover images (PsyPost)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://spectrum.ieee.org/media-library/photo-of-giant-ads-for-anthropic-loom-over-people-sitting-on-steps-outside-in-times-square.jpg?id=68770548&width=980",
       "article_link": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "article_title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+      "article_title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
       "source": "IEEE",
       "licence": "EXCERPT + LINK — commercial, all rights reserved",
       "credit": "IEEE",
       "usable": false,
       "usable_reason": "licence does not cover images (IEEE)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://cdn.mos.cms.futurecdn.net/7zifCvqonMag6rRn5agmXo-1920-80.png",
@@ -923,7 +1271,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Future plc)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI323012042.jpg",
@@ -935,7 +1283,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (New Scientist Ltd)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322939128.jpg",
@@ -947,7 +1295,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (New Scientist Ltd)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://futurism.com/wp-content/uploads/2026/12/elon-musk-epic-tantrum-usaid.jpg?quality=85&w=2048",
@@ -959,7 +1307,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Futurism (Recurrent))",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://cdn.mos.cms.futurecdn.net/zfxtVidCDKCrpbtXLVBnoj-1920-80.png",
@@ -971,7 +1319,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Future plc)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://images.theconversation.com/files/775364/original/file-20261201-62-yqnxn2.jpg?ixlib=rb-4.1.1&amp;rect=579%2C0%2C676%2C451&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
@@ -983,7 +1331,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (The Conversation)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://images.theconversation.com/files/775722/original/file-20261202-76-9l1t6i.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C1024%2C682&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
@@ -995,7 +1343,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (The Conversation)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://images.theconversation.com/files/775744/original/file-20261202-62-95swtb.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C4800%2C3200&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
@@ -1007,7 +1355,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (The Conversation)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://images.theconversation.com/files/776066/original/file-20261203-62-xnozng.jpg?ixlib=rb-4.1.1&amp;rect=468%2C0%2C5062%2C3375&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
@@ -1019,7 +1367,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (The Conversation)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://images.theconversation.com/files/776022/original/file-20261203-76-h7n06o.jpg?ixlib=rb-4.1.1&amp;rect=44%2C186%2C743%2C495&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
@@ -1031,7 +1379,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (The Conversation)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://images.theconversation.com/files/775766/original/file-20261202-76-x6bzuc.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C2121%2C1414&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
@@ -1043,7 +1391,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (The Conversation)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://images.theconversation.com/files/775761/original/file-20261202-76-pxy6c8.jpg?ixlib=rb-4.1.1&amp;rect=316%2C0%2C4595%2C3063&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
@@ -1055,7 +1403,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (The Conversation)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://images.theconversation.com/files/775984/original/file-20261203-62-pqq0i5.jpg?ixlib=rb-4.1.1&amp;rect=322%2C0%2C2255%2C1503&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
@@ -1067,7 +1415,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (The Conversation)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://images.theconversation.com/files/772515/original/file-20261117-64-funpd3.jpg?ixlib=rb-4.1.1&amp;rect=0%2C1%2C6720%2C4480&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
@@ -1079,7 +1427,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (The Conversation)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/04/FD3C0ADB-581A-4E96-8A81-E339F9F312B5.jpg?w=840",
@@ -1091,7 +1439,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (MIT)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.psypost.org/wp-content/uploads/2025/05/neurons-3.jpg",
@@ -1103,7 +1451,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (PsyPost)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/book-hero.jpg?w=564",
@@ -1115,7 +1463,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Nautilus)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.newscientist.com/wp-content/uploads/2026/12/Kingfisher-in-the-park.jpg",
@@ -1127,7 +1475,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (New Scientist Ltd)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.newscientist.com/wp-content/uploads/2026/12/National-Forest-Albert-Village-Lake.jpg",
@@ -1139,7 +1487,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (New Scientist Ltd)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://earthsky.org/upl/2026/12/wooden-satellite-samples-ETH-Zurich-800x400.jpg",
@@ -1151,7 +1499,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (EarthSky)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://scitechdaily.com/images/Farmer-Spraying-Herbicides-Pesticides-Insecticides-777x518.jpg",
@@ -1163,7 +1511,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (SciTechDaily)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.psypost.org/wp-content/uploads/2026/03/chatgpt.jpg",
@@ -1175,7 +1523,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (PsyPost)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.sciencealert.com/images/2026/12/StonehengeSunset-1200x675.jpg",
@@ -1187,7 +1535,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (ScienceAlert)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322781210.jpg",
@@ -1199,19 +1547,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (New Scientist Ltd)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://www.nanowerk.com/nanotechnology-news3/id70730.jpg",
-      "article_link": "https://www.nanowerk.com/news2/biotech/newsid=70730.php?utm_source=rss&utm_medium=rss",
-      "article_title": "High-speed atomic force microscopy reveals how proteins reshape DNA for healthy cell division",
-      "source": "Nanowerk",
-      "licence": "EXCERPT + LINK — commercial, all rights reserved",
-      "credit": "Nanowerk",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Nanowerk)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://earthsky.org/upl/2026/12/aurora-forecast-2026-12-04-eastern-800x874.png",
@@ -1223,7 +1559,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (EarthSky)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://cdn.mos.cms.futurecdn.net/zZNGcQTHCVNqtXDNyePpuS-1920-80.jpg",
@@ -1235,7 +1571,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Future plc)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://scitechdaily.com/images/Microscopic-Biomedical-Bacteria-Structure-777x518.jpg",
@@ -1247,7 +1583,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (SciTechDaily)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://tricycle.org/wp-content/uploads/2026/12/261128_Tricycle_Magid-0297_FINAL_medium-625x417.jpg",
@@ -1259,7 +1595,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Tricycle (The Tricycle Foundation))",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.psypost.org/wp-content/uploads/2026/12/taylor-swift-scaled.jpg",
@@ -1271,7 +1607,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (PsyPost)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://cdn.mos.cms.futurecdn.net/WwDSW4YqoighVhZRECYQuA-1920-80.jpg",
@@ -1283,7 +1619,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Future plc)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://images.aeonmedia.co/images/cd03847d-2315-482e-878e-94207b1e5bf7/essay-nn11525145.jpg?width=1200&quality=75&format=auto",
@@ -1295,7 +1631,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Aeon Media)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.sciencealert.com/images/2026/12/GettyImages-1175262680-2560x1440-1-1200x675.jpg",
@@ -1307,7 +1643,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (ScienceAlert)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8JxtE52RfRskyIuV7yjDb3LBYi9YUxwdBe2SM1IauohZM_Pt7CDpk4B_DaBY-Je2lNUVKh_5RVd8w6d1qUavnIXBJ6dFlRljVGDFwugqCuc50W8lDHHDdMcofUiurvuJhe8ZjwjocsBR-Uw-ulBmJzK92wNbQIWDkzqhiBP4fFqR4Go4hME9nHNRa44w/s72-w640-h398-c/tiktok-orb-closeup.jpg",
@@ -1319,7 +1655,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (UFO Sightings Daily)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.nanowerk.com/nanotechnology-news3/id70729.jpg",
@@ -1331,7 +1667,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Nanowerk)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/master/pass/112326-AI%20Math%20Error.jpg",
@@ -1343,7 +1679,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Condé Nast)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.nanowerk.com/nanotechnology-news3/id70728.jpg",
@@ -1355,7 +1691,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Nanowerk)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://earthsky.org/upl/2022/02/Taurus-the-Bull-1-e1643896354499.jpg",
@@ -1367,7 +1703,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (EarthSky)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.nanowerk.com/nanotechnology-news3/id70727.jpg",
@@ -1379,7 +1715,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Nanowerk)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://earthsky.org/upl/2026/12/DSC_6313-annas-hummingbird.21oct2026-bb-es-800x604.jpg",
@@ -1391,19 +1727,19 @@
       "usable": false,
       "usable_reason": "licence does not cover images (EarthSky)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.sciencealert.com/images/2026/11/GettyImages-2266959908-2560x1440-1-1200x675.jpg",
       "article_link": "https://www.sciencealert.com/type-2-diabetes-linked-to-53-higher-alzheimers-risk-major-review-finds",
-      "article_title": "Type 2 Diabetes Linked to 53% Higher Alzheimer's Risk, Major Review Finds",
+      "article_title": "Review of 40 Studies Reveals a Troubling Link Between Type 2 Diabetes And Alzheimer's Disease",
       "source": "ScienceAlert",
       "licence": "EXCERPT + LINK — commercial, all rights reserved",
       "credit": "ScienceAlert",
       "usable": false,
       "usable_reason": "licence does not cover images (ScienceAlert)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://media.wired.com/photos/6b1069fc1d11b12ad5ea627b/master/pass/1902962146",
@@ -1415,7 +1751,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Condé Nast)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322208689.jpg",
@@ -1427,7 +1763,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (New Scientist Ltd)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI322649488.jpg",
@@ -1439,7 +1775,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (New Scientist Ltd)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_318625091_fa9065.jpg",
@@ -1451,7 +1787,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (New Scientist Ltd)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://earthsky.org/upl/2026/12/waterspout-Deerfield-Beach-Florida-Christine-Cowell-Nov-21-2026-feature-crop-800x800.jpeg",
@@ -1463,7 +1799,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (EarthSky)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://earthsky.org/upl/2026/11/2026-Dec-4-5-Moon-B.jpeg",
@@ -1475,7 +1811,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (EarthSky)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://i.ytimg.com/vi/NIXrIH9i-qQ/maxresdefault.jpg",
@@ -1487,7 +1823,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (Open Culture)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     },
     {
       "image_url": "https://www.sciencealert.com/images/2026/12/pill-in-hand-1200x675.jpg",
@@ -1499,223 +1835,7 @@
       "usable": false,
       "usable_reason": "licence does not cover images (ScienceAlert)",
       "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://bigthink.com/wp-content/uploads/2023/11/The-Universe-Tentpole-What-was-it-like-at-the-beginning-of-the-Big-Bang.jpg?quality=85&w=640",
-      "article_link": "https://bigthink.com/starts-with-a-bang/universe-begin-inflation-big-bang/",
-      "article_title": "Ask Ethan: Did the Universe begin with inflation or the Big Bang?",
-      "source": "Big Think",
-      "licence": "EXCERPT + LINK — commercial, all rights reserved",
-      "credit": "Big Think",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Big Think)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png",
-      "article_link": "https://www.teslarati.com/elon-musk-fsd-hw3-upgrade/",
-      "article_title": "Tesla FSD HW3 owners got the Elon Musk answer they’ve waited for",
-      "source": "Teslarati",
-      "licence": "EXCERPT + LINK — commercial, all rights reserved (safe default); SpaceX / deep-tech coverage",
-      "credit": "Teslarati",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Teslarati)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg?w=1280&#038;h=1280&#038;fit=clip",
-      "article_link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
-      "article_title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-      "source": "NASA",
-      "licence": "FULL TEXT — US government work, generally not copyrighted (public domain)",
-      "credit": "NASA",
-      "usable": false,
-      "usable_reason": "APOD image — credit is on the article page, often a named photographer; not verifiable from the feed",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurricane-polo/hurricanepolo_amo_20260923_th.jpg?fit=clip&#038;w=300&#038;h=200",
-      "article_link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
-      "article_title": "Major Storm Soaks Southern California",
-      "source": "NASA",
-      "licence": "FULL TEXT — US government work, generally not copyrighted (public domain)",
-      "credit": "NASA",
-      "usable": true,
-      "usable_reason": "licence covers images",
-      "hero_eligible": true,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://www.sciencealert.com/images/2026/12/dolphins-3-2560x1440-1-1200x675.jpg",
-      "article_link": "https://www.sciencealert.com/a-40-year-study-of-dolphins-reveals-a-possible-secret-to-a-longer-life",
-      "article_title": "A 40-Year Study of Dolphins Reveals a Possible Secret to a Longer Life",
-      "source": "ScienceAlert",
-      "licence": "EXCERPT + LINK — commercial, all rights reserved",
-      "credit": "ScienceAlert",
-      "usable": false,
-      "usable_reason": "licence does not cover images (ScienceAlert)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdstWHMosi2fBZuubv8NAOhZEe1apcFgiNNipW1kX53Ory612APOlOK0pjob8uKWntp6eB1ojqjUQtP45EOpC9NlWsod-upx8u9beJzrPrtAR_cmH0WQ4hyTyYRGFtz60y1ETCN-0QvfivrM2tcXIww0o0k-HgpLCt98t3Tdz7czgdDShSuDmeRNvrZMw/s72-w640-h402-c/UFO_fleet.png",
-      "article_link": "https://www.ufosightingsdaily.com/feeds/1829032108357930542/comments/default",
-      "article_title": "Nine Lights In A Triangle Hover For Hours Over Trelew Airport, Argentina, Nov 25, 2026, UAP Sighting News.",
-      "source": "UFO Sightings Daily",
-      "licence": "EXCERPT + LINK — all rights reserved",
-      "credit": "UFO Sightings Daily",
-      "usable": false,
-      "usable_reason": "licence does not cover images (UFO Sightings Daily)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjoJVkZUzG0Uv9TL9ozU7WYN0TD7vsIIoz-my20wNlQysIfRmunrTdG96zU-QnjoqdH0iWHox9MxbcgYoF1_oEAApKwrSFW-oDObah8sw2vCDnpnKjaRcXtw6FDki4gqKhxdGUFyOBCMQF7U9M-SoZA4qML3n6znIz6CGmUY6tsizp8rb7UXS-Hw3f3wxM/s72-w640-h360-c/Family%20Witnesses%20a%20Blue-lit%20UFO%20Formation.png",
-      "article_link": "https://www.ufosightingsdaily.com/feeds/2812824450763621887/comments/default",
-      "article_title": "14 To 16 Fast Blue Lights Streak Across The Sky Over Kansas City, Missouri, Nov 19, 2026, UAP Sighting News.",
-      "source": "UFO Sightings Daily",
-      "licence": "EXCERPT + LINK — all rights reserved",
-      "credit": "UFO Sightings Daily",
-      "usable": false,
-      "usable_reason": "licence does not cover images (UFO Sightings Daily)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scitechdaily.com/images/Trio-Chirality-Illustrative-Graphic-777x420.jpg",
-      "article_link": "https://scitechdaily.com/quantum-discovery-could-transform-how-we-manipulate-light/",
-      "article_title": "Quantum Discovery Could Transform How We Manipulate Light",
-      "source": "SciTechDaily",
-      "licence": "EXCERPT + LINK — commercial, all rights reserved",
-      "credit": "SciTechDaily",
-      "usable": false,
-      "usable_reason": "licence does not cover images (SciTechDaily)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261203-Chorus.jpg",
-      "article_link": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
-      "article_title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
-      "source": "Spaceflight Now",
-      "licence": "EXCERPT + LINK — commercial, all rights reserved (safe default; no full-text licence established)",
-      "credit": "Spaceflight Now",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Spaceflight Now)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://www.universetoday.com/article_images/800px-CL002417-e1458502754804_20261202_172130.jpg",
-      "article_link": "https://www.universetoday.com/articles/searching-for-the-fingerprints-of-dark-matter-in-the-universe",
-      "article_title": "Searching for the \"Fingerprints\" of Dark Matter in the Universe",
-      "source": "Universe Today",
-      "licence": "EXCERPT + LINK — commercial, all rights reserved",
-      "credit": "Universe Today",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Universe Today)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://www.psypost.org/wp-content/uploads/2024/11/psychedelic-psilocybin-mushrooms-1.jpg",
-      "article_link": "https://www.psypost.org/psilocybin-s-antidepressant-effects-might-not-require-a-psychedelic-trip/",
-      "article_title": "Psilocybin’s antidepressant effects might not require a psychedelic trip",
-      "source": "PsyPost",
-      "licence": "EXCERPT + LINK — commercial, all rights reserved",
-      "credit": "PsyPost",
-      "usable": false,
-      "usable_reason": "licence does not cover images (PsyPost)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-an-ancient-asteroi.jpg",
-      "article_link": "https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html",
-      "article_title": "How an ancient asteroid cooked interstellar chemicals before crashing onto a UK driveway",
-      "source": "Science X",
-      "licence": "EXCERPT + LINK — publisher allows up to 200 words + hyperlink, no permission needed inside that limit",
-      "credit": "Science X",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Science X)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://www.universetoday.com/article_images/tardigrade_4x3_20261204_005153.jpg",
-      "article_link": "https://www.universetoday.com/articles/long-live-the-water-bears-maybe",
-      "article_title": "Long Live the Water Bears, Maybe!",
-      "source": "Universe Today",
-      "licence": "EXCERPT + LINK — commercial, all rights reserved",
-      "credit": "Universe Today",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Universe Today)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://www.twz.com/wp-content/uploads/2026/12/TWZ-Aircraft-Carrier-Fleet-Tracker-as-of-December-3-2026.png?quality=85",
-      "article_link": "https://www.twz.com/sea/uss-george-washington-heading-home-after-combat-deployment-to-the-middle-east",
-      "article_title": "USS George Washington Heading Home After Combat Deployment To The Middle East",
-      "source": "The War Zone (Recurrent)",
-      "licence": "EXCERPT + LINK — commercial, all rights reserved; UAP is one of its beats, not its whole feed",
-      "credit": "The War Zone (Recurrent)",
-      "usable": false,
-      "usable_reason": "licence does not cover images (The War Zone (Recurrent))",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://scitechdaily.com/images/The-James-Webb-Space-Telescope-1-777x583.jpg",
-      "article_link": "https://scitechdaily.com/james-webb-discovers-the-most-distant-little-red-dot-ever-seen/",
-      "article_title": "James Webb Discovers the Most Distant “Little Red Dot” Ever Seen",
-      "source": "SciTechDaily",
-      "licence": "EXCERPT + LINK — commercial, all rights reserved",
-      "credit": "SciTechDaily",
-      "usable": false,
-      "usable_reason": "licence does not cover images (SciTechDaily)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://www.twz.com/wp-content/uploads/2026/12/new-low-cost-jassm-ace-cruise-missile-unveiled.jpg?quality=85",
-      "article_link": "https://www.twz.com/air/half-price-jassm-cruise-missile-that-can-be-ground-launched-unveiled",
-      "article_title": "Half-Price JASSM Cruise Missile That Can Be Ground-Launched Unveiled",
-      "source": "The War Zone (Recurrent)",
-      "licence": "EXCERPT + LINK — commercial, all rights reserved; UAP is one of its beats, not its whole feed",
-      "credit": "The War Zone (Recurrent)",
-      "usable": false,
-      "usable_reason": "licence does not cover images (The War Zone (Recurrent))",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Alexander_Mosaic_detail_of_Alexander_the_Great_3x4_cropped.jpg?w=564",
-      "article_link": "https://nautil.us/mathematicians-take-on-the-siege-warfare-strategies-of-alexander-the-great-1287320/",
-      "article_title": "Mathematicians Take on the Siege Warfare Strategies of Alexander the Great",
-      "source": "Nautilus",
-      "licence": "EXCERPT + LINK — commercial, all rights reserved",
-      "credit": "Nautilus",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Nautilus)",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
-    },
-    {
-      "image_url": "https://futurism.com/wp-content/uploads/2026/12/tech-ceos-buffoons-in-trouble.jpg?quality=85&w=2048",
-      "article_link": "https://futurism.com/future-society/tech-ceos-buffoons-in-trouble",
-      "article_title": "Tech Companies Say Their CEOs Are Irreplaceable Geniuses Until They Get in Trouble, When the Story Shifts That They’re Buffoons Who Know Nothing",
-      "source": "Futurism (Recurrent)",
-      "licence": "EXCERPT + LINK — commercial, all rights reserved",
-      "credit": "Futurism (Recurrent)",
-      "usable": false,
-      "usable_reason": "licence does not cover images (Futurism (Recurrent))",
-      "hero_eligible": false,
-      "date_checked": "2026-12-04"
+      "date_checked": "2026-12-05"
     }
   ]
 }
