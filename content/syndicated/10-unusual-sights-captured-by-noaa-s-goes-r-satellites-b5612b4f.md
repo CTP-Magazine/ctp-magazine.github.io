@@ -27,10 +27,7 @@ draft: false
 
 
 <div class="c-field c-field--name-field-media-image c-field--type-image c-field--label-hidden">
-  <div class="c-field__content"><div class="c-field__item">     
-
-
-</div></div></div>
+  <div class="c-field__content"><div class="c-field__item"><img src="https://ctp-magazine.github.io/ctp-magazine-images/images/10-unusual-sights-captured-by-noaa-s-goes-r-satellites-b5612b4f/goes-17-moon.png" alt="A satellite view of a half-illuminated Moon appearing just above Earth's curved, cloud-covered horizon against the blackness of space, with NOAA and CIRA logos in the bottom right corner." /></div></div></div>
 
     
     

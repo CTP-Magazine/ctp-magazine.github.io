@@ -141,7 +141,9 @@ SUB10 = {
 }
 # Publishers whose licence covers images in FULL TEXT content.
 IMAGE_OK_PUBLISHERS = ('NASA', 'European Southern Observatory', 'ESO',
-                       'Frontiers', 'PLOS')
+                       'Frontiers', 'PLOS', 'NOAA', 'CDC',
+                       'Department of Energy',
+                       'National Nanotechnology Initiative', 'NNI')
 CLASS_RANK = {'FULL TEXT': 0, 'ABSTRACT + LINK': 1, 'EXCERPT + LINK': 2}
 
 
