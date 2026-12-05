@@ -1,0 +1,45 @@
+# CTP Magazine — syndicated-news fetcher
+# Runs every 12 hours (and on demand): fetches all cleared feeds in
+# rss-feeds.md, generates one Hugo content page per syndicated item
+# under content/syndicated/, and commits them back to main if anything
+# changed. The commit triggers the Hugo deploy workflow, so the
+# /topics/ aggregate and the syndicated article pages stay fresh.
+# Runs offset from the aggregate.yml schedule (00:00/12:00 UTC) so the
+# two jobs never push at the same time. Stdlib-only Python.
+name: Fetch feeds and publish syndicated pages
+
+on:
+  schedule:
+    # Every 12 hours, at 03:00 and 15:00 UTC.
+    - cron: "0 3,15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run feed fetcher
+        run: python3 tools/fetch-feeds.py
+
+      - name: Commit syndicated pages if changed
+        run: |
+          git config user.name "CTP Magazine feed fetcher"
+          git config user.email "actions@github.com"
+          git add -A content/syndicated/ data/fetch-report.json
+          if git diff --cached --quiet; then
+            echo "No changes to syndicated pages — nothing to commit."
+          else
+            git commit -m "Update syndicated pages ($(date -u +%Y-%m-%d\ %H:%M\ UTC))"
+            git push
+          fi
