@@ -35,7 +35,17 @@
     {{ range $i, $t := $ordered }}
     <figure class="hero-slide{{ if eq $i 0 }} is-active{{ end }}"{{ if ne $i 0 }} aria-hidden="true"{{ end }}>
       <a class="hero-link" href="{{ $t.RelPermalink }}"{{ if ne $i 0 }} tabindex="-1"{{ end }}>
-        <img src="/assets/topics/{{ $t.File.BaseFileName }}/hero.jpg" srcset="/assets/topics/{{ $t.File.BaseFileName }}/hero-800.jpg 800w, /assets/topics/{{ $t.File.BaseFileName }}/hero.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="{{ $t.Title }} — CTP Magazine topic" width="1920" height="1080" />
+        {{ if eq $i 0 }}
+        <picture>
+          <source media="(max-width: 800px)" srcset="/assets/topics/{{ $t.File.BaseFileName }}/hero-800.jpg">
+          <img src="/assets/topics/{{ $t.File.BaseFileName }}/hero.jpg" srcset="/assets/topics/{{ $t.File.BaseFileName }}/hero-800.jpg 800w, /assets/topics/{{ $t.File.BaseFileName }}/hero.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="{{ $t.Title }} — CTP Magazine topic" width="1920" height="1080" />
+        </picture>
+        {{ else }}
+        <picture>
+          <source media="(max-width: 800px)" data-srcset="/assets/topics/{{ $t.File.BaseFileName }}/hero-800.jpg">
+          <img data-src="/assets/topics/{{ $t.File.BaseFileName }}/hero.jpg" data-srcset="/assets/topics/{{ $t.File.BaseFileName }}/hero-800.jpg 800w, /assets/topics/{{ $t.File.BaseFileName }}/hero.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="{{ $t.Title }} — CTP Magazine topic" width="1920" height="1080" />
+        </picture>
+        {{ end }}
       </a>
     </figure>
     {{ end }}

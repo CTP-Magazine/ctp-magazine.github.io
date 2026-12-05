@@ -11,6 +11,28 @@
       var slides = [].slice.call(viewport.querySelectorAll('.hero-slide'));
       if(slides.length < 2) return;
       var heroIdx = 0, timer = null;
+      /* Mobile delivery (Dec 4 2026 policy): non-active slides carry no
+         src/srcset in the markup — only data-src/data-srcset — so the
+         browser downloads nothing for them on page load. loadSlide
+         promotes the data attributes to real ones just before a slide
+         is shown, so the phone fetches only the slide it is about to see. */
+      function loadSlide(s){
+        var pic = s.querySelector('picture');
+        var source = pic ? pic.querySelector('source') : null;
+        var img = s.querySelector('img');
+        if(source && source.getAttribute('data-srcset')){
+          source.setAttribute('srcset', source.getAttribute('data-srcset'));
+          source.removeAttribute('data-srcset');
+        }
+        if(img && img.getAttribute('data-src')){
+          if(img.getAttribute('data-srcset')){
+            img.setAttribute('srcset', img.getAttribute('data-srcset'));
+            img.removeAttribute('data-srcset');
+          }
+          img.setAttribute('src', img.getAttribute('data-src'));
+          img.removeAttribute('data-src');
+        }
+      }
       /* Start on the slide marked is-active (a topic page anchors its own
          hero first), or on a random slide when data-random-start is set
          (the /topics/ directory page). */
@@ -20,6 +42,7 @@
         slides.forEach(function(s, i){
           var link = s.querySelector('a');
           if(i === heroIdx){
+            loadSlide(s);
             s.classList.add('is-active');
             s.removeAttribute('aria-hidden');
             if(link) link.removeAttribute('tabindex');
@@ -37,6 +60,7 @@
         var prevSlide = slides[heroIdx];
         heroIdx = (idx + slides.length) % slides.length;
         var nextSlide = slides[heroIdx];
+        loadSlide(nextSlide);
         slides.forEach(function(s){
           var link = s.querySelector('a');
           if(s === nextSlide){
@@ -65,6 +89,7 @@
       }
       function nextHero(){
         var target = randomHero();
+        loadSlide(slides[target]);
         var img = slides[target].querySelector('img');
         var done = false;
         function go(){ if(!done){ done=true; showHero(target); } }
