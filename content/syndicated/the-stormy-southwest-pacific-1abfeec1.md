@@ -101,7 +101,7 @@ draft: false
 </p></div>
 <div class="grid-col-12 desktop:grid-col-6">
 <div class="desktop:grid-col display-flex flex-align-center desktop:flex-justify-end">
-									</div>
+</div>
 </p></div>
 </p></div>
 <div class="hds-list-row hds-file-list-row">
@@ -123,10 +123,10 @@ draft: false
 </p></div>
 </p></div>
 <div class="hds-list-cta hds-file-list-download">
-					<a aria-label="Download November 17, 2026 (02:53 Universal Time)" href="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/the-stormy-southwest-pacific--/cyclonexavier_amo_20261116_lrg.jpg" target="_blank" download rel="noopener"><br />
-						 <br />
-					</a>
-				</div>
+<a aria-label="Download November 17, 2026 (02:53 Universal Time)" href="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/the-stormy-southwest-pacific--/cyclonexavier_amo_20261116_lrg.jpg" target="_blank" download rel="noopener"><br />
+<br />
+</a>
+</div>
 </p></div>
 </p></div>
 </p></div>
@@ -161,11 +161,11 @@ draft: false
 </div>
 <div id="post-list-container" class="hds-content-items hds-content-items-grid margin-top-2" aria-live="polite" data-rest-url="https://science.nasa.gov/wp-json/smd/v1/content-list">
 <div class="hds-content-item content-list-item-post">
-                    <a href="https://science.nasa.gov/earth/earth-observatory/explosive-intensification-for-hurricane-polo/" class="hds-content-item-thumbnail" rel="noopener"></p>
+<a href="https://science.nasa.gov/earth/earth-observatory/explosive-intensification-for-hurricane-polo/" class="hds-content-item-thumbnail" rel="noopener"></p>
 <figure class="hds-media-background  content-list-thumbnail"><img decoding="async" loading="lazy" srcset="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurricane-polo/hurricanepolo_amo_20260923_th.jpg?fit=clip&#038;w=50&#038;h=33 50w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurricane-polo/hurricanepolo_amo_20260923_th.jpg?fit=clip&#038;w=100&#038;h=67 100w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurricane-polo/hurricanepolo_amo_20260923_th.jpg?fit=clip&#038;w=150&#038;h=100 150w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurricane-polo/hurricanepolo_amo_20260923_th.jpg?fit=clip&#038;w=200&#038;h=133 200w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurricane-polo/hurricanepolo_amo_20260923_th.jpg?fit=clip&#038;w=300&#038;h=200 300w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurricane-polo/hurricanepolo_amo_20260923_th.jpg?fit=clip&#038;w=400&#038;h=267 400w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurricane-polo/hurricanepolo_amo_20260923_th.jpg?fit=clip&#038;w=600&#038;h=400 600w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurricane-polo/hurricanepolo_amo_20260923_th.jpg?fit=clip&#038;w=720&#038;h=480 720w" sizes="auto, (max-width: 300px) 100vw, 300px" width="300" height="200" data-no-id="true" alt="" style="transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;" src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurricane-polo/hurricanepolo_amo_20260923_th.jpg?fit=clip&#038;w=300&#038;h=200" ></figure>
 <p>            </a></p>
 <div class="hds-content-item-inner">
-            <a href="https://science.nasa.gov/earth/earth-observatory/explosive-intensification-for-hurricane-polo/" class="hds-content-item-heading" rel="noopener"></p>
+<a href="https://science.nasa.gov/earth/earth-observatory/explosive-intensification-for-hurricane-polo/" class="hds-content-item-heading" rel="noopener"></p>
 <div class="hds-a11y-heading-22">Explosive Intensification for Hurricane Polo</div>
 <p>            </a></p>
 <div class="hds-content-item-readtime label margin-bottom-1">
@@ -175,11 +175,11 @@ draft: false
 </p></div>
 </p></div>
 <div class="hds-content-item content-list-item-post">
-                    <a href="https://science.nasa.gov/earth/earth-observatory/lala-batters-hawaii/" class="hds-content-item-thumbnail" rel="noopener"></p>
+<a href="https://science.nasa.gov/earth/earth-observatory/lala-batters-hawaii/" class="hds-content-item-thumbnail" rel="noopener"></p>
 <figure class="hds-media-background  content-list-thumbnail"><img decoding="async" loading="lazy" srcset="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/lala-batters-hawaii/hurricanelala_virs2_20260816_th.jpg?fit=clip&#038;w=50&#038;h=33 50w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/lala-batters-hawaii/hurricanelala_virs2_20260816_th.jpg?fit=clip&#038;w=100&#038;h=67 100w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/lala-batters-hawaii/hurricanelala_virs2_20260816_th.jpg?fit=clip&#038;w=150&#038;h=100 150w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/lala-batters-hawaii/hurricanelala_virs2_20260816_th.jpg?fit=clip&#038;w=200&#038;h=133 200w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/lala-batters-hawaii/hurricanelala_virs2_20260816_th.jpg?fit=clip&#038;w=300&#038;h=200 300w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/lala-batters-hawaii/hurricanelala_virs2_20260816_th.jpg?fit=clip&#038;w=400&#038;h=267 400w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/lala-batters-hawaii/hurricanelala_virs2_20260816_th.jpg?fit=clip&#038;w=600&#038;h=400 600w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/lala-batters-hawaii/hurricanelala_virs2_20260816_th.jpg?fit=clip&#038;w=768&#038;h=512 768w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/lala-batters-hawaii/hurricanelala_virs2_20260816_th.jpg?fit=clip&#038;w=900&#038;h=600 900w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/lala-batters-hawaii/hurricanelala_virs2_20260816_th.jpg?fit=clip&#038;w=1024&#038;h=683 1024w" sizes="auto, (max-width: 300px) 100vw, 300px" width="300" height="200" data-no-id="true" alt="" style="transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;" src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/lala-batters-hawaii/hurricanelala_virs2_20260816_th.jpg?fit=clip&#038;w=300&#038;h=200" ></figure>
 <p>            </a></p>
 <div class="hds-content-item-inner">
-            <a href="https://science.nasa.gov/earth/earth-observatory/lala-batters-hawaii/" class="hds-content-item-heading" rel="noopener"></p>
+<a href="https://science.nasa.gov/earth/earth-observatory/lala-batters-hawaii/" class="hds-content-item-heading" rel="noopener"></p>
 <div class="hds-a11y-heading-22">Lala Batters Hawaii</div>
 <p>            </a></p>
 <div class="hds-content-item-readtime label margin-bottom-1">
@@ -189,11 +189,11 @@ draft: false
 </p></div>
 </p></div>
 <div class="hds-content-item content-list-item-post">
-                    <a href="https://science.nasa.gov/earth/earth-observatory/the-pacifics-busy-storm-season/" class="hds-content-item-thumbnail" rel="noopener"></p>
+<a href="https://science.nasa.gov/earth/earth-observatory/the-pacifics-busy-storm-season/" class="hds-content-item-thumbnail" rel="noopener"></p>
 <figure class="hds-media-background  content-list-thumbnail"><img decoding="async" loading="lazy" srcset="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/the-pacific's-busy-storm-season/storminfa_epic_20261029_th.jpg?fit=clip&#038;w=50&#038;h=33 50w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/the-pacific's-busy-storm-season/storminfa_epic_20261029_th.jpg?fit=clip&#038;w=100&#038;h=67 100w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/the-pacific's-busy-storm-season/storminfa_epic_20261029_th.jpg?fit=clip&#038;w=150&#038;h=100 150w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/the-pacific's-busy-storm-season/storminfa_epic_20261029_th.jpg?fit=clip&#038;w=200&#038;h=133 200w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/the-pacific's-busy-storm-season/storminfa_epic_20261029_th.jpg?fit=clip&#038;w=300&#038;h=200 300w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/the-pacific's-busy-storm-season/storminfa_epic_20261029_th.jpg?fit=clip&#038;w=400&#038;h=267 400w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/the-pacific's-busy-storm-season/storminfa_epic_20261029_th.jpg?fit=clip&#038;w=600&#038;h=400 600w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/the-pacific's-busy-storm-season/storminfa_epic_20261029_th.jpg?fit=clip&#038;w=720&#038;h=480 720w" sizes="auto, (max-width: 300px) 100vw, 300px" width="300" height="200" data-no-id="true" alt="" style="transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;" src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/the-pacific's-busy-storm-season/storminfa_epic_20261029_th.jpg?fit=clip&#038;w=300&#038;h=200" ></figure>
 <p>            </a></p>
 <div class="hds-content-item-inner">
-            <a href="https://science.nasa.gov/earth/earth-observatory/the-pacifics-busy-storm-season/" class="hds-content-item-heading" rel="noopener"></p>
+<a href="https://science.nasa.gov/earth/earth-observatory/the-pacifics-busy-storm-season/" class="hds-content-item-heading" rel="noopener"></p>
 <div class="hds-a11y-heading-22">The Pacific’s Busy Storm Season</div>
 <p>            </a></p>
 <div class="hds-content-item-readtime label margin-bottom-1">
@@ -229,62 +229,62 @@ draft: false
 </p></div>
 </p></div>
 <div class="grid-row grid-gap-2 hds-topic-cards-wrapper">
-					<a href="https://science.nasa.gov/earth/earth-observatory/subscribe/" class="mobile:grid-col-12 tablet:grid-col-6 desktop:grid-col-3 topic-card margin-bottom-4 desktop:margin-bottom-0" rel="noopener"></p>
+<a href="https://science.nasa.gov/earth/earth-observatory/subscribe/" class="mobile:grid-col-12 tablet:grid-col-6 desktop:grid-col-3 topic-card margin-bottom-4 desktop:margin-bottom-0" rel="noopener"></p>
 <div class="hds-topic-card hds-cover-wrapper cover-hover-zoom bg-carbon-black">
 <div class="skrim-overlay skrim-overlay-dark skrim-left mobile-skrim-top padding-3 display-flex flex-align-end flex-justify-start z-200">
 <div>
 <h3 class="hds-topic-card-heading heading-29 color-spacesuit-white line-height-sm margin-top-0 margin-bottom-1">
-								<span>Subscribe to Earth Observatory Newsletters</span><br />
-								 <br />
-							</h3>
+<span>Subscribe to Earth Observatory Newsletters</span><br />
+<br />
+</h3>
 <p class="margin-bottom-0 margin-top-2 color-carbon-20-important">Subscribe to the Earth Observatory and get the Earth in your inbox.</p>
 </p></div>
 </p></div>
 <figure class="hds-media-background  "><img decoding="async" width="584" height="329" src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/about/NASA-EO-Logo-mediumBlue2016-stacked-mark.png?w=585&#038;h=329&#038;fit=clip" class="attachment-1536x1536 size-1536x1536" alt="" style="transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;" block_context="nasa-block" loading="lazy" srcset="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/about/NASA-EO-Logo-mediumBlue2016-stacked-mark.png?w=585&#038;h=329&#038;fit=clip 584w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/about/NASA-EO-Logo-mediumBlue2016-stacked-mark.png?w=150&#038;h=150&#038;fit=clip 150w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/about/NASA-EO-Logo-mediumBlue2016-stacked-mark.png?w=300&#038;h=300&#038;fit=clip 300w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/about/NASA-EO-Logo-mediumBlue2016-stacked-mark.png?w=50&#038;h=50&#038;fit=clip 50w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/about/NASA-EO-Logo-mediumBlue2016-stacked-mark.png?w=100&#038;h=100&#038;fit=clip 100w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/about/NASA-EO-Logo-mediumBlue2016-stacked-mark.png?w=200&#038;h=200&#038;fit=clip 200w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/about/NASA-EO-Logo-mediumBlue2016-stacked-mark.png?w=400&#038;h=329&#038;fit=clip 400w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/about/NASA-EO-Logo-mediumBlue2016-stacked-mark.png?w=585&#038;h=425&#038;fit=clip 585w" sizes="auto, (max-width: 584px) 100vw, 584px" /></figure>
 </p></div>
 <p>			</a><br />
-					<a href="https://science.nasa.gov/earth/earth-observatory/image-of-the-day/" class="mobile:grid-col-12 tablet:grid-col-6 desktop:grid-col-3 topic-card margin-bottom-4 desktop:margin-bottom-0" rel="noopener"></p>
+<a href="https://science.nasa.gov/earth/earth-observatory/image-of-the-day/" class="mobile:grid-col-12 tablet:grid-col-6 desktop:grid-col-3 topic-card margin-bottom-4 desktop:margin-bottom-0" rel="noopener"></p>
 <div class="hds-topic-card hds-cover-wrapper cover-hover-zoom bg-carbon-black">
 <div class="skrim-overlay skrim-overlay-dark skrim-left mobile-skrim-top padding-3 display-flex flex-align-end flex-justify-start z-200">
 <div>
 <h3 class="hds-topic-card-heading heading-29 color-spacesuit-white line-height-sm margin-top-0 margin-bottom-1">
-								<span>Earth Observatory Image of the Day</span><br />
-								 <br />
-							</h3>
+<span>Earth Observatory Image of the Day</span><br />
+<br />
+</h3>
 <p class="margin-bottom-0 margin-top-2 color-carbon-20-important">NASA&#8217;s Earth Observatory brings you the Earth, every day, with in-depth stories and stunning imagery.</p>
 </p></div>
 </p></div>
 <figure class="hds-media-background  "><img decoding="async" width="1536" height="864" src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=1536&#038;h=1406&#038;fit=clip" class="attachment-1536x1536 size-1536x1536" alt="" style="transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;" block_context="nasa-block" loading="lazy" srcset="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=1536&#038;h=1406&#038;fit=clip 1536w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=150&#038;h=150&#038;fit=clip 150w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=300&#038;h=300&#038;fit=clip 300w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=768&#038;h=1406&#038;fit=clip 768w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=1024&#038;h=1024&#038;fit=clip 1024w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=2048&#038;h=1406&#038;fit=clip 2048w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=50&#038;h=50&#038;fit=clip 50w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=100&#038;h=100&#038;fit=clip 100w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=200&#038;h=200&#038;fit=clip 200w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=400&#038;h=400&#038;fit=clip 400w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=600&#038;h=600&#038;fit=clip 600w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=900&#038;h=900&#038;fit=clip 900w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=1200&#038;h=1200&#038;fit=clip 1200w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=2000&#038;h=1406&#038;fit=clip 2000w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=1568&#038;h=1406&#038;fit=clip 1568w" sizes="auto, (max-width: 1536px) 100vw, 1536px" /></figure>
 </p></div>
 <p>			</a><br />
-					<a href="https://science.nasa.gov/earth/explore/" class="mobile:grid-col-12 tablet:grid-col-6 desktop:grid-col-3 topic-card margin-bottom-4 desktop:margin-bottom-0" rel="noopener"></p>
+<a href="https://science.nasa.gov/earth/explore/" class="mobile:grid-col-12 tablet:grid-col-6 desktop:grid-col-3 topic-card margin-bottom-4 desktop:margin-bottom-0" rel="noopener"></p>
 <div class="hds-topic-card hds-cover-wrapper cover-hover-zoom bg-carbon-black">
 <div class="skrim-overlay skrim-overlay-dark skrim-left mobile-skrim-top padding-3 display-flex flex-align-end flex-justify-start z-200">
 <div>
 <p class="hds-topic-card-heading heading-29 color-spacesuit-white line-height-sm margin-top-0 margin-bottom-1">
-								<span>Explore Earth Science</span><br />
+<span>Explore Earth Science</span><br />
 								 
-							</p>
+</p>
 </p></div>
 </p></div>
 <figure class="hds-media-background  "><img decoding="async" width="1920" height="1920" src="https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=1920&#038;h=1920&#038;fit=clip&#038;crop=faces%2Cfocalpoint" class="attachment-1536x1536 size-1536x1536" alt="" style="transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;" block_context="nasa-block" loading="lazy" srcset="https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=1920&#038;h=1920&#038;fit=crop&#038;crop=faces%2Cfocalpoint 1920w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=150&#038;h=150&#038;fit=crop&#038;crop=faces%2Cfocalpoint 150w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=300&#038;h=300&#038;fit=crop&#038;crop=faces%2Cfocalpoint 300w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=768&#038;h=768&#038;fit=crop&#038;crop=faces%2Cfocalpoint 768w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=1024&#038;h=1024&#038;fit=crop&#038;crop=faces%2Cfocalpoint 1024w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=1536&#038;h=1536&#038;fit=crop&#038;crop=faces%2Cfocalpoint 1536w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=50&#038;h=50&#038;fit=crop&#038;crop=faces%2Cfocalpoint 50w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=100&#038;h=100&#038;fit=crop&#038;crop=faces%2Cfocalpoint 100w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=200&#038;h=200&#038;fit=crop&#038;crop=faces%2Cfocalpoint 200w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=400&#038;h=400&#038;fit=crop&#038;crop=faces%2Cfocalpoint 400w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=600&#038;h=600&#038;fit=crop&#038;crop=faces%2Cfocalpoint 600w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=900&#038;h=900&#038;fit=crop&#038;crop=faces%2Cfocalpoint 900w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=1200&#038;h=1200&#038;fit=crop&#038;crop=faces%2Cfocalpoint 1200w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /></figure>
 </p></div>
 <p>			</a><br />
-					<a href="https://science.nasa.gov/earth/data/" class="mobile:grid-col-12 tablet:grid-col-6 desktop:grid-col-3 topic-card margin-bottom-4 desktop:margin-bottom-0" rel="noopener"></p>
+<a href="https://science.nasa.gov/earth/data/" class="mobile:grid-col-12 tablet:grid-col-6 desktop:grid-col-3 topic-card margin-bottom-4 desktop:margin-bottom-0" rel="noopener"></p>
 <div class="hds-topic-card hds-cover-wrapper cover-hover-zoom bg-carbon-black">
 <div class="skrim-overlay skrim-overlay-dark skrim-left mobile-skrim-top padding-3 display-flex flex-align-end flex-justify-start z-200">
 <div>
 <h3 class="hds-topic-card-heading heading-29 color-spacesuit-white line-height-sm margin-top-0 margin-bottom-1">
-								<span>Earth Science Data</span><br />
-								 <br />
-							</h3>
+<span>Earth Science Data</span><br />
+<br />
+</h3>
 <p class="margin-bottom-0 margin-top-2 color-carbon-20-important">Open access to NASA’s archive of Earth science data</p>
 </p></div>
 </p></div>
 <figure class="hds-media-background  "><img decoding="async" width="1536" height="768" src="https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?w=1536" class="attachment-1536x1536 size-1536x1536" alt="" style="transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;" block_context="nasa-block" loading="lazy" srcset="https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png 3600w, https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?resize=300,150 300w, https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?resize=768,384 768w, https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?resize=1024,512 1024w, https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?resize=1536,768 1536w, https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?resize=2048,1024 2048w, https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?resize=400,200 400w, https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?resize=600,300 600w, https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?resize=900,450 900w, https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?resize=1200,600 1200w, https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?resize=2000,1000 2000w" sizes="auto, (max-width: 1536px) 100vw, 1536px" /></figure>
 </p></div>
 <p>			</a>
-				</div>
+</div>
 </p></div>
 </p></div>
 

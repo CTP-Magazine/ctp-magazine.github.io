@@ -68,54 +68,54 @@ draft: false
 
 <div id="" class="nasa-gb-align-full width-full maxw-full padding-x-3 padding-y-0 article_a hds-module hds-module-full alignfull wp-block-nasa-blocks-credits-and-details">
 <section class="padding-x-0 padding-top-5 padding-bottom-2 desktop:padding-top-7 desktop:padding-bottom-9">
-	<div class="grid-row grid-container maxw-widescreen padding-0">
-		<div class="grid-col-12 desktop:grid-col-2 padding-right-4 margin-bottom-5 desktop:margin-bottom-0">
-			<div class="padding-top-3 border-top-1px border-color-carbon-black">
-				<div class="margin-bottom-2">
-					<h2 class="heading-14">Share</h2>
-				</div>
-				<div class="padding-bottom-2">
-					<ul class="social-icons social-icons-round">
-						<li class="social-icon social-icon-x">
-							<a href="https://x.com/intent/tweet?via=NASA&#038;text=NASA%20Head%20of%20Human%20Spaceflight%20Lori%20Glaze%20to%20Retire%20After%2019%20Years&#038;url=https%3A%2F%2Fwww.nasa.gov%2Fnews-release%2Fnasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years%2F" aria-label="Share on X.">
+<div class="grid-row grid-container maxw-widescreen padding-0">
+<div class="grid-col-12 desktop:grid-col-2 padding-right-4 margin-bottom-5 desktop:margin-bottom-0">
+<div class="padding-top-3 border-top-1px border-color-carbon-black">
+<div class="margin-bottom-2">
+<h2 class="heading-14">Share</h2>
+</div>
+<div class="padding-bottom-2">
+<ul class="social-icons social-icons-round">
+<li class="social-icon social-icon-x">
+<a href="https://x.com/intent/tweet?via=NASA&#038;text=NASA%20Head%20of%20Human%20Spaceflight%20Lori%20Glaze%20to%20Retire%20After%2019%20Years&#038;url=https%3A%2F%2Fwww.nasa.gov%2Fnews-release%2Fnasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years%2F" aria-label="Share on X.">
 								 
-							</a>
-						</li>
-						<li class="social-icon social-icon-facebook">
-							<a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.nasa.gov%2Fnews-release%2Fnasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years%2F" aria-label="Share on Facebook.">
+</a>
+</li>
+<li class="social-icon social-icon-facebook">
+<a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.nasa.gov%2Fnews-release%2Fnasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years%2F" aria-label="Share on Facebook.">
 								 
-							</a>
-						</li>
-						<li class="social-icon social-icon-linkedin">
-							<a href="https://www.linkedin.com/shareArticle?mini=true&#038;url=https%3A%2F%2Fwww.nasa.gov%2Fnews-release%2Fnasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years%2F" aria-label="Share on LinkedIn.">
+</a>
+</li>
+<li class="social-icon social-icon-linkedin">
+<a href="https://www.linkedin.com/shareArticle?mini=true&#038;url=https%3A%2F%2Fwww.nasa.gov%2Fnews-release%2Fnasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years%2F" aria-label="Share on LinkedIn.">
 								 
-							</a>
-						</li>
-						<li class="social-icon social-icon-rss">
-							<a href="/feed/" aria-label="Subscribe to RSS feed.">
+</a>
+</li>
+<li class="social-icon social-icon-rss">
+<a href="/feed/" aria-label="Subscribe to RSS feed.">
 								 
-							</a>
-						</li>
-					</ul>
-				</div>
-			</div>
-		</div>
-		<div class="grid-col-12 desktop:grid-col-5 padding-right-4 margin-bottom-5 desktop:margin-bottom-0">
-			<div class="padding-top-3 border-top-1px border-color-carbon-black">
-				<div class="margin-bottom-2">
-					<h2 class="heading-14">Details</h2>
-				</div>
-				<div class="grid-row margin-bottom-3">
-					<div class="grid-col-4">
-						<div class="subheading">Last Updated</div>
-					</div>
-					<div class="grid-col-8">Dec 03, 2026</div>
-				</div>
-			<div class="grid-row"><div class="grid-col-4"><div class="subheading">Location</div></div><div class="grid-col-8"><a class="hds-location-tag-name" href="https://www.nasa.gov/nasa-headquarters/"><span class="hds-meta-heading">NASA Headquarters</span></a></div></div>			</div>
-		</div>
-	<div class="grid-col-12 desktop:grid-col-5 padding-right-4 margin-bottom-5 desktop:margin-bottom-0"><div class="padding-top-3 border-top-1px border-color-carbon-black "><div class="margin-bottom-2"><h2 class="heading-14">Related Terms</h2></div><ul class="article-tags"><li class="article-tag"><a href="https://www.nasa.gov/nasa-directorates/">NASA Directorates</a></li><li class="article-tag"><a href="https://www.nasa.gov/nasa-leadership/">Leadership</a></li><li class="article-tag"><a href="https://www.nasa.gov/people-of-nasa/">People of NASA</a></li></ul></div></div>
-	</div>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="grid-col-12 desktop:grid-col-5 padding-right-4 margin-bottom-5 desktop:margin-bottom-0">
+<div class="padding-top-3 border-top-1px border-color-carbon-black">
+<div class="margin-bottom-2">
+<h2 class="heading-14">Details</h2>
+</div>
+<div class="grid-row margin-bottom-3">
+<div class="grid-col-4">
+<div class="subheading">Last Updated</div>
+</div>
+<div class="grid-col-8">Dec 03, 2026</div>
+</div>
+<div class="grid-row"><div class="grid-col-4"><div class="subheading">Location</div></div><div class="grid-col-8"><a class="hds-location-tag-name" href="https://www.nasa.gov/nasa-headquarters/"><span class="hds-meta-heading">NASA Headquarters</span></a></div></div>			</div>
+</div>
+<div class="grid-col-12 desktop:grid-col-5 padding-right-4 margin-bottom-5 desktop:margin-bottom-0"><div class="padding-top-3 border-top-1px border-color-carbon-black "><div class="margin-bottom-2"><h2 class="heading-14">Related Terms</h2></div><ul class="article-tags"><li class="article-tag"><a href="https://www.nasa.gov/nasa-directorates/">NASA Directorates</a></li><li class="article-tag"><a href="https://www.nasa.gov/nasa-leadership/">Leadership</a></li><li class="article-tag"><a href="https://www.nasa.gov/people-of-nasa/">People of NASA</a></li></ul></div></div>
+</div>
 </section>
-	</div>
+</div>
 
 <p class="synd-source">Originally published by <a href="https://www.nasa.gov/">NASA</a>. Read the original at <a href="https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/">NASA</a>.</p>

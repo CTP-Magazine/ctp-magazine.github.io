@@ -427,6 +427,13 @@ def sanitize_html(raw, keep_images):
                flags=re.I)
     if not keep_images:
         s = re.sub(r'<img\b[^>]*>', ' ', s, flags=re.I)
+    # Dedent tag lines: feed HTML (notably NOAA Drupal field markup)
+    # arrives indented, and a tag line indented 4+ spaces in a .md file
+    # is read by Goldmark as a code block, so the literal tags render as
+    # visible text on the page. Strip leading whitespace from lines
+    # that open a tag; text lines are left alone.
+    s = '\n'.join(line.lstrip() if line.lstrip().startswith('<') else line
+                   for line in s.split('\n'))
     return s.strip()
 
 

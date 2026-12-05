@@ -32,8 +32,8 @@ draft: false
 
 <figure>
              
-            <figcaption><span class="caption">Nearly one-fifth of Colorado’s 2025 homicides were related to domestic violence, according to a report from 9News.</span></figcaption>
-          </figure>
+<figcaption><span class="caption">Nearly one-fifth of Colorado’s 2025 homicides were related to domestic violence, according to a report from 9News.</span></figcaption>
+</figure>
 
 <p>While <a href="https://doi.org/10.1016/j.ssmph.2022.101079">murder-suicide is rare</a> among overall suicide rates, <a href="https://injuryprevention.bmj.com/content/27/2/137">it accounts for more than 10%</a> of total intimate partner violence-involved suicides. In 30% of all fatality incidents in Colorado, the perpetrator killed the domestic violence victim before dying by suicide. </p>
 
@@ -51,8 +51,8 @@ draft: false
 
 <figure>
              
-            <figcaption><span class="caption">Colorado expanded the list of people and institutions that can petition a court to temporarily take someone’s guns, according to a 9News report.</span></figcaption>
-          </figure>
+<figcaption><span class="caption">Colorado expanded the list of people and institutions that can petition a court to temporarily take someone’s guns, according to a 9News report.</span></figcaption>
+</figure>
 
 <p>These resolutions can affect those who may seek a restraining order by fracturing their trust in law enforcement. One study found that petitions for extreme risk protection orders were <a href="https://doi.org/10.1186/s40621-021-00353-7">half as common in 2nd Amendment Sanctuary counties</a> compared to the rest of the state, and nearly <a href="https://link.springer.com/article/10.1186/s40621-021-00353-7">two-thirds of petitions</a> statewide come from nonsanctuary counties.</p>
 

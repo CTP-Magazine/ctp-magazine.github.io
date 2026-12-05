@@ -13,7 +13,7 @@ draft: false
 <p class="synd-byline">From <a href="https://www.nano.gov/">National Nanotechnology Initiative / US government</a> &middot; April 18, 2026 &middot; via National Nanotechnology Initiative (NNI)</p>
 
 <section class="tv" id="tvTimeline" tabindex="0" aria-label="Timeline">
-   </p>
+</p>
 <div class="tv__bgvidOverlay" aria-hidden="true"></div>
 <div class="tv__main">
 <div class="tv__side" aria-hidden="true">
@@ -44,7 +44,7 @@ draft: false
 </p></div>
 </p></div>
 <div class="tv__scrubberWrap">
-        <input
+<input
           class="tv__scrubber"
           type="range"
           min="0"
@@ -54,14 +54,14 @@ draft: false
           data-scrubber
           aria-label="Scroll through timeline"
         >
-      </div>
+</div>
 <div class="tv__nav">
-        <button class="tv__circle" type="button" data-prev aria-label="Previous">&#8249;</button><br />
-        <button class="tv__circle" type="button" data-next aria-label="Next">&#8250;</button>
-      </div>
+<button class="tv__circle" type="button" data-prev aria-label="Previous">&#8249;</button><br />
+<button class="tv__circle" type="button" data-next aria-label="Next">&#8250;</button>
+</div>
 <div class="disclaimer" style="font-size:0.6em; padding-left:10%; padding-right:10%;">
         Disclaimer: Reference to any product, service, enterprise, or individual, including any written works (i.e., books, articles, papers) is not an endorsement and does not imply official U.S. government sanction or endorsement of those entities or their views. Links to non-U.S. government websites do not constitute or imply official U.S. government or NNCO endorsement of or responsibility for the opinions, ideas, data, or products presented at those locations, or guarantee the validity of the information provided.
-      </div>
+</div>
 </p></div>
 </p></div>
 </section>

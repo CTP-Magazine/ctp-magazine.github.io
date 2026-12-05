@@ -22,8 +22,8 @@ draft: false
 
 <figure>
              
-            <figcaption><span class="caption">Greta Gerwig’s film will be released in theaters in February 2027.</span></figcaption>
-          </figure>
+<figcaption><span class="caption">Greta Gerwig’s film will be released in theaters in February 2027.</span></figcaption>
+</figure>
 
 <h2>Exploring side by side</h2>
 
@@ -34,12 +34,12 @@ draft: false
 <p>Portal fantasies raise the possibility that a wardrobe, a pool or a door could double as the entrance into a fantasy world. As a child, I tapped the backs of closets, hoping that, like Lucy Pevensie in “<a href="https://www.harpercollins.com/products/the-lion-the-witch-and-the-wardrobe-c-s-lewis?variant=46389867053090">The Lion, the Witch, and the Wardrobe</a>,” the most famous book in Lewis’ series, I could push aside the coats and find myself in a magical world of talking animals and eternal winter. </p>
 
 <figure class="align-right zoomable">
-            <a aria-label="Zoomable image" href="https://images.theconversation.com/files/775422/original/file-20261201-62-a5sf2t.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=1000&amp;fit=clip"> </a>
-            <figcaption>
-              <span class="caption">The cover of the first edition of ‘The Magician’s Nephew’ by C.S. Lewis, published by The Bodley Head in 1955.</span>
-              <span class="attribution"><a class="source" href="https://en.wikipedia.org/wiki/File:TheMagiciansNephew(1stEd).jpg">Wikimedia Commons</a></span>
-            </figcaption>
-          </figure>
+<a aria-label="Zoomable image" href="https://images.theconversation.com/files/775422/original/file-20261201-62-a5sf2t.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=1000&amp;fit=clip"> </a>
+<figcaption>
+<span class="caption">The cover of the first edition of ‘The Magician’s Nephew’ by C.S. Lewis, published by The Bodley Head in 1955.</span>
+<span class="attribution"><a class="source" href="https://en.wikipedia.org/wiki/File:TheMagiciansNephew(1stEd).jpg">Wikimedia Commons</a></span>
+</figcaption>
+</figure>
 
 <p>Gerwig seems to have had a similar experience. She has said that after reading the Narnia books as a child, she believed “that <a href="https://www.netflix.com/tudum/articles/narnia-release-date">wonder and awe</a> [were] available to everyone, even ordinary people like me.”</p>
 
@@ -68,12 +68,12 @@ draft: false
 <p>When readers meet Digory in “The Magician’s Nephew,” he is a little boy in London whose mother is dying. He is mostly asked to stay out of the way. In Narnia, he inadvertently brings evil into the newborn, seemingly perfect world – but then is able to repair his mistake when he is sent on a quest to save it.</p>
 
 <figure class="align-center zoomable">
-            <a aria-label="Zoomable image" href="https://images.theconversation.com/files/775431/original/file-20261201-62-m8pg5v.jpeg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=1000&amp;fit=clip"> </a>
-            <figcaption>
-              <span class="caption">Carey Mulligan plays Digory’s mother in Greta Gerwig’s adaptation of ‘The Magician’s Nephew,’ while David McKenna plays Digory.</span>
-              <span class="attribution"><a class="source" href="https://www.netflix.com/tudum/galleries/narnia-the-magicians-nephew-first-look-photo-gallery?mediaIndex=2">Peter Mountain/Netflix</a></span>
-            </figcaption>
-          </figure>
+<a aria-label="Zoomable image" href="https://images.theconversation.com/files/775431/original/file-20261201-62-m8pg5v.jpeg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=1000&amp;fit=clip"> </a>
+<figcaption>
+<span class="caption">Carey Mulligan plays Digory’s mother in Greta Gerwig’s adaptation of ‘The Magician’s Nephew,’ while David McKenna plays Digory.</span>
+<span class="attribution"><a class="source" href="https://www.netflix.com/tudum/galleries/narnia-the-magicians-nephew-first-look-photo-gallery?mediaIndex=2">Peter Mountain/Netflix</a></span>
+</figcaption>
+</figure>
 
 <p>Sometimes the power that portal worlds grant to their child protagonists may itself become onerous. Max, in Maurice Sendak’s “<a href="https://www.harpercollins.com/products/where-the-wild-things-are-maurice-sendakmaurice-sendakmaurice-sendak?variant=41143716511778">Where the Wild Things Are</a>,” and Alice, in “<a href="https://www.simonandschuster.com/books/Through-the-Looking-Glass/Lewis-Carroll/Alices-Adventures-in-Wonderland/9781665925815">Through the Looking-Glass</a>,” both enter worlds where they’re treated as royalty, but they give up their crowns and return to their child-worlds with relief. </p>
 

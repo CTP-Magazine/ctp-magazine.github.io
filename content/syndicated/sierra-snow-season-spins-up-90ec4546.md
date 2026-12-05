@@ -81,20 +81,20 @@ draft: false
 <div class="padding-x-0 grid-col-12">
 <p>			<!-- curtain view --></p>
 <div class="img-comparison-slider-parent comparison-view-active">
-				<img-comparison-slider><br />
-					<img decoding="async" slot="first" src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261112.jpg" alt=""><br />
-					<img decoding="async" slot="second" src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261114.jpg" alt=""><br />
-				</img-comparison-slider></p>
+<img-comparison-slider><br />
+<img decoding="async" slot="first" src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261112.jpg" alt=""><br />
+<img decoding="async" slot="second" src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261114.jpg" alt=""><br />
+</img-comparison-slider></p>
 <div class="curtain-view-label-wrapper curtain-view-before">
-					<span class="curtain-view-label">November 12</span>
-				</div>
+<span class="curtain-view-label">November 12</span>
+</div>
 <div class="curtain-view-label-wrapper curtain-view-after">
-					<span class="curtain-view-label">November 14</span>
-				</div>
+<span class="curtain-view-label">November 14</span>
+</div>
 </p></div>
 <p>			<!-- toggle view --></p>
 <div class="toggle-comparison-parent">
-				<!-- if image_1 is active the show image_1 --></p>
+<!-- if image_1 is active the show image_1 --></p>
 <div class="hds-media-wrapper margin-left-auto margin-right-auto">
 <figure class="hds-media-inner hds-cover-wrapper hds-media-ratio-cover toggle-view-image toggle-view-before-image toggle-view-active"><img fetchpriority="high" decoding="async" width="768" height="818" src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261112.jpg?w=768&#038;h=2300&#038;fit=clip" class="attachment-medium_large size-medium_large" alt="White snow covers the highest ridges of the Sierra Nevada southeast of Lake Tahoe." style="transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;" block_context="nasa-block" loading="eager" srcset="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261112.jpg?w=768&#038;h=2300&#038;fit=clip 768w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261112.jpg?w=150&#038;h=150&#038;fit=clip 141w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261112.jpg?w=300&#038;h=300&#038;fit=clip 282w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261112.jpg?w=1024&#038;h=1024&#038;fit=clip 962w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261112.jpg?w=1536&#038;h=1536&#038;fit=clip 1442w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261112.jpg?w=2048&#038;h=2048&#038;fit=clip 1923w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261112.jpg?w=50&#038;h=50&#038;fit=clip 47w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261112.jpg?w=100&#038;h=100&#038;fit=clip 94w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261112.jpg?w=200&#038;h=200&#038;fit=clip 188w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261112.jpg?w=400&#038;h=400&#038;fit=clip 376w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261112.jpg?w=600&#038;h=600&#038;fit=clip 563w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261112.jpg?w=900&#038;h=900&#038;fit=clip 845w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261112.jpg?w=1200&#038;h=1200&#038;fit=clip 1127w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261112.jpg?w=2000&#038;h=2000&#038;fit=clip 1878w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261112.jpg?w=1568&#038;h=2300&#038;fit=clip 1568w" sizes="auto, (max-width: 768px) 100vw, 768px" /></figure><figcaption class="hds-caption padding-y-2">
 <div class="hds-credits">NASA Earth Observatory/Michala Garrison</div>
@@ -105,8 +105,8 @@ draft: false
 <div class="hds-credits">NASA Earth Observatory/Michala Garrison</div>
 </figcaption></div>
 <div class="toggle-button-container padding-1">
-					<button class="toggle-view-before-button toggle-comparison-view-active margin-right-1px"><span class="toggle-view-before-label">November 12</span></button><button class="toggle-view-after-button margin-left-1px"><span class="toggle-view-after-label">November 14</span></button>
-				</div>
+<button class="toggle-view-before-button toggle-comparison-view-active margin-right-1px"><span class="toggle-view-before-label">November 12</span></button><button class="toggle-view-after-button margin-left-1px"><span class="toggle-view-after-label">November 14</span></button>
+</div>
 </p></div>
 <p>			<!-- 2-up view --></p>
 <div class="two-up-view position-relative bg-carbon-10">
@@ -125,21 +125,21 @@ draft: false
 </figcaption></div>
 </p></div>
 <div class="curtain-view-label-wrapper curtain-view-before">
-						<span class="curtain-view-label"><br />
+<span class="curtain-view-label"><br />
 							November 12						</span>
-					</div>
+</div>
 <div class="curtain-view-label-wrapper curtain-view-after">
-						<span class="curtain-view-label"><br />
+<span class="curtain-view-label"><br />
 							November 14						</span>
-					</div>
+</div>
 </p></div>
 </p></div>
 <p>			<!-- Under image content --></p>
 <div class="grid-row flex-row title-row padding-x-2 desktop:padding-x-0 padding-top-2">
 <div class="grid-col-12 tablet:grid-col-6"></div>
 <div class="grid-col-12 tablet:grid-col-6 button-row margin-bottom-3 tablet:margin-bottom-0">
-					<!-- Update onClick handlers --><br />
-					<button
+<!-- Update onClick handlers --><br />
+<button
 						aria-label="Curtain view"
 						class="comparison-view curtain-view-button comparison-view-active padding-bottom-1 margin-left-1"
 					>Curtain</button><button
@@ -152,7 +152,7 @@ draft: false
 </p></div>
 </p></div>
 <p>		<!-- Image detail area -->
-					</div>
+</div>
 </p></div>
 <p class="wp-block-paragraph">California’s Sierra Nevada got an early taste of wintry weather when one of the first major snowfalls of the <a href="https://water.usgs.gov/nwc/explain_data.html" rel="noopener">water year</a> arrived on November 13, 2026. A moisture-laden storm delivered <a href="https://www.capradio.org/articles/2026/11/13/first-major-rain-and-snowstorms-of-the-season-hit-northern-california/" rel="noopener">heavy rains</a> to lower elevations in the Sacramento area and snow accumulations of around a foot to some mountainous areas. The recent bout of wet weather was the first in a <a href="https://weather.com/2026/11/16/forecast/regional/storms-50-foot-waves-mountain-snow-heavy-rain-west" rel="noopener">quick succession</a> of Pacific storms bringing rain, snow, and wind to the U.S. West in mid-November.</p>
 <p class="wp-block-paragraph">The <a href="https://www.earthdata.nasa.gov/data/instruments/modis" rel="noopener">MODIS</a> (Moderate Resolution Imaging Spectroradiometer) on NASA’s <a href="http://terra.nasa.gov/" rel="noopener">Terra</a> satellite captured this image (right) of fresh snow in the Sierra Nevada on the morning of November 14, during a lull between weather systems. Two days earlier (left), the mountains were mostly bare, with snow appearing only at the highest elevations.</p>
@@ -169,7 +169,7 @@ draft: false
 </p></div>
 <div class="grid-col-12 desktop:grid-col-6">
 <div class="desktop:grid-col display-flex flex-align-center desktop:flex-justify-end">
-									</div>
+</div>
 </p></div>
 </p></div>
 <div class="hds-list-row hds-file-list-row">
@@ -191,10 +191,10 @@ draft: false
 </p></div>
 </p></div>
 <div class="hds-list-cta hds-file-list-download">
-					<a aria-label="Download November 12, 2026" href="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261112_lrg.jpg" target="_blank" download rel="noopener"><br />
-						 <br />
-					</a>
-				</div>
+<a aria-label="Download November 12, 2026" href="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261112_lrg.jpg" target="_blank" download rel="noopener"><br />
+<br />
+</a>
+</div>
 </p></div>
 <div class="hds-list-row hds-file-list-row">
 <div class="hds-list-thumbnail hds-file-list-thumbnail">
@@ -215,10 +215,10 @@ draft: false
 </p></div>
 </p></div>
 <div class="hds-list-cta hds-file-list-download">
-					<a aria-label="Download November 14, 2026" href="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261114_lrg.jpg" target="_blank" download rel="noopener"><br />
-						 <br />
-					</a>
-				</div>
+<a aria-label="Download November 14, 2026" href="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/sierra-snow-season-spins-up/sierranevada_tmo_20261114_lrg.jpg" target="_blank" download rel="noopener"><br />
+<br />
+</a>
+</div>
 </p></div>
 </p></div>
 </p></div>
@@ -248,11 +248,11 @@ draft: false
 </div>
 <div id="post-list-container" class="hds-content-items hds-content-items-grid margin-top-2" aria-live="polite" data-rest-url="https://science.nasa.gov/wp-json/smd/v1/content-list">
 <div class="hds-content-item content-list-item-post">
-                    <a href="https://science.nasa.gov/earth/earth-observatory/rare-widespread-snow-in-the-atacama-desert/" class="hds-content-item-thumbnail" rel="noopener"></p>
+<a href="https://science.nasa.gov/earth/earth-observatory/rare-widespread-snow-in-the-atacama-desert/" class="hds-content-item-thumbnail" rel="noopener"></p>
 <figure class="hds-media-background  content-list-thumbnail"><img decoding="async" loading="lazy" srcset="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/rare,-widespread-snow-in-the-atacama-desert/atacamasnowzm_oli2_20260814_th.jpg?fit=clip&#038;w=50&#038;h=33 50w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/rare,-widespread-snow-in-the-atacama-desert/atacamasnowzm_oli2_20260814_th.jpg?fit=clip&#038;w=100&#038;h=67 100w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/rare,-widespread-snow-in-the-atacama-desert/atacamasnowzm_oli2_20260814_th.jpg?fit=clip&#038;w=150&#038;h=100 150w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/rare,-widespread-snow-in-the-atacama-desert/atacamasnowzm_oli2_20260814_th.jpg?fit=clip&#038;w=200&#038;h=133 200w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/rare,-widespread-snow-in-the-atacama-desert/atacamasnowzm_oli2_20260814_th.jpg?fit=clip&#038;w=300&#038;h=200 300w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/rare,-widespread-snow-in-the-atacama-desert/atacamasnowzm_oli2_20260814_th.jpg?fit=clip&#038;w=400&#038;h=267 400w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/rare,-widespread-snow-in-the-atacama-desert/atacamasnowzm_oli2_20260814_th.jpg?fit=clip&#038;w=600&#038;h=400 600w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/rare,-widespread-snow-in-the-atacama-desert/atacamasnowzm_oli2_20260814_th.jpg?fit=clip&#038;w=768&#038;h=512 768w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/rare,-widespread-snow-in-the-atacama-desert/atacamasnowzm_oli2_20260814_th.jpg?fit=clip&#038;w=900&#038;h=600 900w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/rare,-widespread-snow-in-the-atacama-desert/atacamasnowzm_oli2_20260814_th.jpg?fit=clip&#038;w=1024&#038;h=683 1024w" sizes="auto, (max-width: 300px) 100vw, 300px" width="300" height="200" data-no-id="true" alt="" style="transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;" src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/rare,-widespread-snow-in-the-atacama-desert/atacamasnowzm_oli2_20260814_th.jpg?fit=clip&#038;w=300&#038;h=200" ></figure>
 <p>            </a></p>
 <div class="hds-content-item-inner">
-            <a href="https://science.nasa.gov/earth/earth-observatory/rare-widespread-snow-in-the-atacama-desert/" class="hds-content-item-heading" rel="noopener"></p>
+<a href="https://science.nasa.gov/earth/earth-observatory/rare-widespread-snow-in-the-atacama-desert/" class="hds-content-item-heading" rel="noopener"></p>
 <div class="hds-a11y-heading-22">Rare, Widespread Snow in the Atacama Desert</div>
 <p>            </a></p>
 <div class="hds-content-item-readtime label margin-bottom-1">
@@ -262,11 +262,11 @@ draft: false
 </p></div>
 </p></div>
 <div class="hds-content-item content-list-item-post">
-                    <a href="https://science.nasa.gov/earth/earth-observatory/water-surges-into-navajo-reservoir/" class="hds-content-item-thumbnail" rel="noopener"></p>
+<a href="https://science.nasa.gov/earth/earth-observatory/water-surges-into-navajo-reservoir/" class="hds-content-item-thumbnail" rel="noopener"></p>
 <figure class="hds-media-background  content-list-thumbnail"><img decoding="async" loading="lazy" data-no-id="true" alt="" style="transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;" src="https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/water-surges-into-navajo-reservoir/navajoreservoir_oli2_20261107_th.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" ></figure>
 <p>            </a></p>
 <div class="hds-content-item-inner">
-            <a href="https://science.nasa.gov/earth/earth-observatory/water-surges-into-navajo-reservoir/" class="hds-content-item-heading" rel="noopener"></p>
+<a href="https://science.nasa.gov/earth/earth-observatory/water-surges-into-navajo-reservoir/" class="hds-content-item-heading" rel="noopener"></p>
 <div class="hds-a11y-heading-22">Water Surges Into Navajo Reservoir</div>
 <p>            </a></p>
 <div class="hds-content-item-readtime label margin-bottom-1">
@@ -276,11 +276,11 @@ draft: false
 </p></div>
 </p></div>
 <div class="hds-content-item content-list-item-post">
-                    <a href="https://science.nasa.gov/earth/earth-observatory/extratropical-cyclone-whips-past-iceland/" class="hds-content-item-thumbnail" rel="noopener"></p>
+<a href="https://science.nasa.gov/earth/earth-observatory/extratropical-cyclone-whips-past-iceland/" class="hds-content-item-thumbnail" rel="noopener"></p>
 <figure class="hds-media-background  content-list-thumbnail"><img decoding="async" loading="lazy" srcset="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/extratropical-cyclone-whips-past-iceland/icelandstorm_vir2_20261014_th.jpg?fit=clip&#038;w=50&#038;h=33 50w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/extratropical-cyclone-whips-past-iceland/icelandstorm_vir2_20261014_th.jpg?fit=clip&#038;w=100&#038;h=67 100w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/extratropical-cyclone-whips-past-iceland/icelandstorm_vir2_20261014_th.jpg?fit=clip&#038;w=150&#038;h=100 150w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/extratropical-cyclone-whips-past-iceland/icelandstorm_vir2_20261014_th.jpg?fit=clip&#038;w=200&#038;h=133 200w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/extratropical-cyclone-whips-past-iceland/icelandstorm_vir2_20261014_th.jpg?fit=clip&#038;w=300&#038;h=200 300w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/extratropical-cyclone-whips-past-iceland/icelandstorm_vir2_20261014_th.jpg?fit=clip&#038;w=400&#038;h=267 400w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/extratropical-cyclone-whips-past-iceland/icelandstorm_vir2_20261014_th.jpg?fit=clip&#038;w=600&#038;h=400 600w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/extratropical-cyclone-whips-past-iceland/icelandstorm_vir2_20261014_th.jpg?fit=clip&#038;w=720&#038;h=480 720w" sizes="auto, (max-width: 300px) 100vw, 300px" width="300" height="200" data-no-id="true" alt="" style="transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;" src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/extratropical-cyclone-whips-past-iceland/icelandstorm_vir2_20261014_th.jpg?fit=clip&#038;w=300&#038;h=200" ></figure>
 <p>            </a></p>
 <div class="hds-content-item-inner">
-            <a href="https://science.nasa.gov/earth/earth-observatory/extratropical-cyclone-whips-past-iceland/" class="hds-content-item-heading" rel="noopener"></p>
+<a href="https://science.nasa.gov/earth/earth-observatory/extratropical-cyclone-whips-past-iceland/" class="hds-content-item-heading" rel="noopener"></p>
 <div class="hds-a11y-heading-22">Extratropical Cyclone Whips Past Iceland</div>
 <p>            </a></p>
 <div class="hds-content-item-readtime label margin-bottom-1">
@@ -316,62 +316,62 @@ draft: false
 </p></div>
 </p></div>
 <div class="grid-row grid-gap-2 hds-topic-cards-wrapper">
-					<a href="https://science.nasa.gov/earth/earth-observatory/subscribe/" class="mobile:grid-col-12 tablet:grid-col-6 desktop:grid-col-3 topic-card margin-bottom-4 desktop:margin-bottom-0" rel="noopener"></p>
+<a href="https://science.nasa.gov/earth/earth-observatory/subscribe/" class="mobile:grid-col-12 tablet:grid-col-6 desktop:grid-col-3 topic-card margin-bottom-4 desktop:margin-bottom-0" rel="noopener"></p>
 <div class="hds-topic-card hds-cover-wrapper cover-hover-zoom bg-carbon-black">
 <div class="skrim-overlay skrim-overlay-dark skrim-left mobile-skrim-top padding-3 display-flex flex-align-end flex-justify-start z-200">
 <div>
 <h3 class="hds-topic-card-heading heading-29 color-spacesuit-white line-height-sm margin-top-0 margin-bottom-1">
-								<span>Subscribe to Earth Observatory Newsletters</span><br />
-								 <br />
-							</h3>
+<span>Subscribe to Earth Observatory Newsletters</span><br />
+<br />
+</h3>
 <p class="margin-bottom-0 margin-top-2 color-carbon-20-important">Subscribe to the Earth Observatory and get the Earth in your inbox.</p>
 </p></div>
 </p></div>
 <figure class="hds-media-background  "><img decoding="async" width="584" height="329" src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/about/NASA-EO-Logo-mediumBlue2016-stacked-mark.png?w=585&#038;h=329&#038;fit=clip" class="attachment-1536x1536 size-1536x1536" alt="" style="transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;" block_context="nasa-block" loading="lazy" srcset="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/about/NASA-EO-Logo-mediumBlue2016-stacked-mark.png?w=585&#038;h=329&#038;fit=clip 584w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/about/NASA-EO-Logo-mediumBlue2016-stacked-mark.png?w=150&#038;h=150&#038;fit=clip 150w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/about/NASA-EO-Logo-mediumBlue2016-stacked-mark.png?w=300&#038;h=300&#038;fit=clip 300w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/about/NASA-EO-Logo-mediumBlue2016-stacked-mark.png?w=50&#038;h=50&#038;fit=clip 50w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/about/NASA-EO-Logo-mediumBlue2016-stacked-mark.png?w=100&#038;h=100&#038;fit=clip 100w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/about/NASA-EO-Logo-mediumBlue2016-stacked-mark.png?w=200&#038;h=200&#038;fit=clip 200w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/about/NASA-EO-Logo-mediumBlue2016-stacked-mark.png?w=400&#038;h=329&#038;fit=clip 400w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/about/NASA-EO-Logo-mediumBlue2016-stacked-mark.png?w=585&#038;h=425&#038;fit=clip 585w" sizes="auto, (max-width: 584px) 100vw, 584px" /></figure>
 </p></div>
 <p>			</a><br />
-					<a href="https://science.nasa.gov/earth/earth-observatory/image-of-the-day/" class="mobile:grid-col-12 tablet:grid-col-6 desktop:grid-col-3 topic-card margin-bottom-4 desktop:margin-bottom-0" rel="noopener"></p>
+<a href="https://science.nasa.gov/earth/earth-observatory/image-of-the-day/" class="mobile:grid-col-12 tablet:grid-col-6 desktop:grid-col-3 topic-card margin-bottom-4 desktop:margin-bottom-0" rel="noopener"></p>
 <div class="hds-topic-card hds-cover-wrapper cover-hover-zoom bg-carbon-black">
 <div class="skrim-overlay skrim-overlay-dark skrim-left mobile-skrim-top padding-3 display-flex flex-align-end flex-justify-start z-200">
 <div>
 <h3 class="hds-topic-card-heading heading-29 color-spacesuit-white line-height-sm margin-top-0 margin-bottom-1">
-								<span>Earth Observatory Image of the Day</span><br />
-								 <br />
-							</h3>
+<span>Earth Observatory Image of the Day</span><br />
+<br />
+</h3>
 <p class="margin-bottom-0 margin-top-2 color-carbon-20-important">NASA&#8217;s Earth Observatory brings you the Earth, every day, with in-depth stories and stunning imagery.</p>
 </p></div>
 </p></div>
 <figure class="hds-media-background  "><img decoding="async" width="1536" height="864" src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=1536&#038;h=1406&#038;fit=clip" class="attachment-1536x1536 size-1536x1536" alt="" style="transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;" block_context="nasa-block" loading="lazy" srcset="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=1536&#038;h=1406&#038;fit=clip 1536w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=150&#038;h=150&#038;fit=clip 150w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=300&#038;h=300&#038;fit=clip 300w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=768&#038;h=1406&#038;fit=clip 768w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=1024&#038;h=1024&#038;fit=clip 1024w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=2048&#038;h=1406&#038;fit=clip 2048w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=50&#038;h=50&#038;fit=clip 50w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=100&#038;h=100&#038;fit=clip 100w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=200&#038;h=200&#038;fit=clip 200w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=400&#038;h=400&#038;fit=clip 400w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=600&#038;h=600&#038;fit=clip 600w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=900&#038;h=900&#038;fit=clip 900w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=1200&#038;h=1200&#038;fit=clip 1200w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=2000&#038;h=1406&#038;fit=clip 2000w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=1568&#038;h=1406&#038;fit=clip 1568w" sizes="auto, (max-width: 1536px) 100vw, 1536px" /></figure>
 </p></div>
 <p>			</a><br />
-					<a href="https://science.nasa.gov/earth/explore/" class="mobile:grid-col-12 tablet:grid-col-6 desktop:grid-col-3 topic-card margin-bottom-4 desktop:margin-bottom-0" rel="noopener"></p>
+<a href="https://science.nasa.gov/earth/explore/" class="mobile:grid-col-12 tablet:grid-col-6 desktop:grid-col-3 topic-card margin-bottom-4 desktop:margin-bottom-0" rel="noopener"></p>
 <div class="hds-topic-card hds-cover-wrapper cover-hover-zoom bg-carbon-black">
 <div class="skrim-overlay skrim-overlay-dark skrim-left mobile-skrim-top padding-3 display-flex flex-align-end flex-justify-start z-200">
 <div>
 <p class="hds-topic-card-heading heading-29 color-spacesuit-white line-height-sm margin-top-0 margin-bottom-1">
-								<span>Explore Earth Science</span><br />
+<span>Explore Earth Science</span><br />
 								 
-							</p>
+</p>
 </p></div>
 </p></div>
 <figure class="hds-media-background  "><img decoding="async" width="1920" height="1920" src="https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=1920&#038;h=1920&#038;fit=clip&#038;crop=faces%2Cfocalpoint" class="attachment-1536x1536 size-1536x1536" alt="" style="transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;" block_context="nasa-block" loading="lazy" srcset="https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=1920&#038;h=1920&#038;fit=crop&#038;crop=faces%2Cfocalpoint 1920w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=150&#038;h=150&#038;fit=crop&#038;crop=faces%2Cfocalpoint 150w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=300&#038;h=300&#038;fit=crop&#038;crop=faces%2Cfocalpoint 300w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=768&#038;h=768&#038;fit=crop&#038;crop=faces%2Cfocalpoint 768w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=1024&#038;h=1024&#038;fit=crop&#038;crop=faces%2Cfocalpoint 1024w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=1536&#038;h=1536&#038;fit=crop&#038;crop=faces%2Cfocalpoint 1536w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=50&#038;h=50&#038;fit=crop&#038;crop=faces%2Cfocalpoint 50w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=100&#038;h=100&#038;fit=crop&#038;crop=faces%2Cfocalpoint 100w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=200&#038;h=200&#038;fit=crop&#038;crop=faces%2Cfocalpoint 200w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=400&#038;h=400&#038;fit=crop&#038;crop=faces%2Cfocalpoint 400w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=600&#038;h=600&#038;fit=crop&#038;crop=faces%2Cfocalpoint 600w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=900&#038;h=900&#038;fit=crop&#038;crop=faces%2Cfocalpoint 900w, https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=1200&#038;h=1200&#038;fit=crop&#038;crop=faces%2Cfocalpoint 1200w" sizes="auto, (max-width: 1920px) 100vw, 1920px" /></figure>
 </p></div>
 <p>			</a><br />
-					<a href="https://science.nasa.gov/earth/data/" class="mobile:grid-col-12 tablet:grid-col-6 desktop:grid-col-3 topic-card margin-bottom-4 desktop:margin-bottom-0" rel="noopener"></p>
+<a href="https://science.nasa.gov/earth/data/" class="mobile:grid-col-12 tablet:grid-col-6 desktop:grid-col-3 topic-card margin-bottom-4 desktop:margin-bottom-0" rel="noopener"></p>
 <div class="hds-topic-card hds-cover-wrapper cover-hover-zoom bg-carbon-black">
 <div class="skrim-overlay skrim-overlay-dark skrim-left mobile-skrim-top padding-3 display-flex flex-align-end flex-justify-start z-200">
 <div>
 <h3 class="hds-topic-card-heading heading-29 color-spacesuit-white line-height-sm margin-top-0 margin-bottom-1">
-								<span>Earth Science Data</span><br />
-								 <br />
-							</h3>
+<span>Earth Science Data</span><br />
+<br />
+</h3>
 <p class="margin-bottom-0 margin-top-2 color-carbon-20-important">Open access to NASA’s archive of Earth science data</p>
 </p></div>
 </p></div>
 <figure class="hds-media-background  "><img decoding="async" width="1536" height="768" src="https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?w=1536" class="attachment-1536x1536 size-1536x1536" alt="" style="transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;" block_context="nasa-block" loading="lazy" srcset="https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png 3600w, https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?resize=300,150 300w, https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?resize=768,384 768w, https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?resize=1024,512 1024w, https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?resize=1536,768 1536w, https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?resize=2048,1024 2048w, https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?resize=400,200 400w, https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?resize=600,300 600w, https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?resize=900,450 900w, https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?resize=1200,600 1200w, https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?resize=2000,1000 2000w" sizes="auto, (max-width: 1536px) 100vw, 1536px" /></figure>
 </p></div>
 <p>			</a>
-				</div>
+</div>
 </p></div>
 </p></div>
 

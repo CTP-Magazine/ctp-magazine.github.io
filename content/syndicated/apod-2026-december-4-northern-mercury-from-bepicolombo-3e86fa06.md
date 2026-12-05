@@ -51,7 +51,7 @@ draft: false
 <p class="label margin-bottom-1">APOD</p>
 <p class="heading-22 margin-top-0 margin-bottom-2">Astronomy Picture of the Day</p>
 <p class="p-md margin-top-0 margin-bottom-3 media-detail-hero__subtext">
-				<a href="/apod/archive/">Discover the cosmos!</a> Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.			</p>
+<a href="/apod/archive/">Discover the cosmos!</a> Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.			</p>
 <div class="media-detail-hero__media margin-bottom-6">
 <div id="" class="hds-media hds-module wp-block-image">
 <div class="margin-left-auto margin-right-auto nasa-block-align-full">
@@ -64,7 +64,7 @@ draft: false
 <div class="grid-row media-detail-hero__content-row">
 <div class="grid-col-12 desktop:grid-col-6">
 <p class="p-md margin-0 media-detail-hero__description">
-							<strong>Explanation:</strong> <a href="https://www.esa.int/media/mercury-s-shadowy-north-pole-revealed-by-m-cam-1" rel="noopener">Mercury’s shadowy north polar region</a> is captured in this spacecraft selfie. The image was taken by BepiColombo’s Monitoring Camera 1 on 8 January 2025, during <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/top-three-images-from-bepicolombo-s-sixth-mercury-flyby" rel="noopener">its sixth flyby</a> of the Solar System’s innermost planet. Seen left of one of the spacecraft solar arrays are large craters along Mercury’s terminator, the shadow boundary between planetary night and day. Located very near <a href="https://science.nasa.gov/image-article/apod-2012-december-1-northern-mercury/" rel="noopener">Mercury’s north pole itself</a>, the crater rim walls can cast permanent shadows on the crater floors. That creates some of the coldest places in the Solar System on the planet <a href="https://science.nasa.gov/mercury/" rel="noopener">closest to the Sun</a>! On November 21, after an 8 year journey through the inner Solar System, <a href="https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge" rel="noopener">the BepiColombo spacecraft</a> achieved orbit around Mercury. That makes it only the second <a href="https://science.nasa.gov/image-article/apod-2026-june-13-interplanetary-earth/" rel="noopener">spacecraft from Earth</a> to do so, following the <a href="https://science.nasa.gov/mission/messenger/" rel="noopener">MESSENGER mission</a> that reached Mercury orbit in 2011. This December, BepiColombo will release two separate Mercury orbiters to explore the <a href="https://www.smithsonianmag.com/science-nature/the-seven-most-amazing-discoveries-weve-made-by-exploring-mercury-180984109/" rel="noopener">still enigmatic</a> world, ESA’s <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/mercury-planetary-orbiter" rel="noopener">Mercury Planetary Orbiter</a> and JAXA’s <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/mercury-magnetospheric-orbiter-mio" rel="noopener">Mercury Magnetospheric Orbiter</a>.</p>
+<strong>Explanation:</strong> <a href="https://www.esa.int/media/mercury-s-shadowy-north-pole-revealed-by-m-cam-1" rel="noopener">Mercury’s shadowy north polar region</a> is captured in this spacecraft selfie. The image was taken by BepiColombo’s Monitoring Camera 1 on 8 January 2025, during <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/top-three-images-from-bepicolombo-s-sixth-mercury-flyby" rel="noopener">its sixth flyby</a> of the Solar System’s innermost planet. Seen left of one of the spacecraft solar arrays are large craters along Mercury’s terminator, the shadow boundary between planetary night and day. Located very near <a href="https://science.nasa.gov/image-article/apod-2012-december-1-northern-mercury/" rel="noopener">Mercury’s north pole itself</a>, the crater rim walls can cast permanent shadows on the crater floors. That creates some of the coldest places in the Solar System on the planet <a href="https://science.nasa.gov/mercury/" rel="noopener">closest to the Sun</a>! On November 21, after an 8 year journey through the inner Solar System, <a href="https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge" rel="noopener">the BepiColombo spacecraft</a> achieved orbit around Mercury. That makes it only the second <a href="https://science.nasa.gov/image-article/apod-2026-june-13-interplanetary-earth/" rel="noopener">spacecraft from Earth</a> to do so, following the <a href="https://science.nasa.gov/mission/messenger/" rel="noopener">MESSENGER mission</a> that reached Mercury orbit in 2011. This December, BepiColombo will release two separate Mercury orbiters to explore the <a href="https://www.smithsonianmag.com/science-nature/the-seven-most-amazing-discoveries-weve-made-by-exploring-mercury-180984109/" rel="noopener">still enigmatic</a> world, ESA’s <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/mercury-planetary-orbiter" rel="noopener">Mercury Planetary Orbiter</a> and JAXA’s <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/mercury-magnetospheric-orbiter-mio" rel="noopener">Mercury Magnetospheric Orbiter</a>.</p>
 <p><strong>Tomorrow’s picture:</strong> MESSENGER’s First Day						</p>
 </p></div>
 <div class="display-none desktop:display-block desktop:grid-col-1" aria-hidden="true"></div>
@@ -79,7 +79,7 @@ draft: false
 <tr class="media-detail-hero__meta-row">
 <th scope="row" class="label padding-y-1">Credit:</th>
 <td class="p-sm padding-y-1">
-												<a href="https://www.esa.int/missions/about-us/directorates/science/bepicolombo" rel="noopener">ESA/BepiColombo/MTM</a><br />License: <a href="https://creativecommons.org/licenses/by-sa/3.0/igo/" rel="noopener">CC BY-SA 3.0 IGO</a>											</td>
+<a href="https://www.esa.int/missions/about-us/directorates/science/bepicolombo" rel="noopener">ESA/BepiColombo/MTM</a><br />License: <a href="https://creativecommons.org/licenses/by-sa/3.0/igo/" rel="noopener">CC BY-SA 3.0 IGO</a>											</td>
 </tr>
 <tr class="media-detail-hero__meta-row">
 <th scope="row" class="label padding-y-1">Authors &#038; editors:</th>
@@ -89,7 +89,7 @@ draft: false
 <tr class="media-detail-hero__meta-row">
 <th scope="row" class="label padding-y-1">A service of:</th>
 <td class="p-sm padding-y-1">
-												<a href="https://science.gsfc.nasa.gov/astrophysics/" target="_blank" rel="noopener">ASD</a> at <a href="https://www.nasa.gov/" target="_blank" rel="noopener">NASA</a> / <a href="https://www.nasa.gov/centers/goddard/" target="_blank" rel="noopener">GSFC</a>,<br /><a href="https://science.nasa.gov/learn/about-science-activation/" target="_blank" rel="noopener">NASA Science Activation</a> &#038; <a href="https://www.mtu.edu/" target="_blank" rel="noopener">Michigan Tech. U.</a>											</td>
+<a href="https://science.gsfc.nasa.gov/astrophysics/" target="_blank" rel="noopener">ASD</a> at <a href="https://www.nasa.gov/" target="_blank" rel="noopener">NASA</a> / <a href="https://www.nasa.gov/centers/goddard/" target="_blank" rel="noopener">GSFC</a>,<br /><a href="https://science.nasa.gov/learn/about-science-activation/" target="_blank" rel="noopener">NASA Science Activation</a> &#038; <a href="https://www.mtu.edu/" target="_blank" rel="noopener">Michigan Tech. U.</a>											</td>
 </tr>
 </tbody>
 </table></div>
@@ -97,17 +97,17 @@ draft: false
 </p></div>
 </p></div>
 <div id="" class="nasa-gb-align-wide nasa-button-link padding-y-1 padding-x-0 hds-module alignwide wp-block-nasa-blocks-related-link">
-			<a href="https://science.nasa.gov/apod/random-apod/" target="_self" class="button-primary button-primary-md link-external-false" aria-label="Random APOD Generator" rel="noopener"><br />
-			<span class="line-height-alt-1">Random APOD Generator</span><br />
-			 <br />
-		</a></p></div>
+<a href="https://science.nasa.gov/apod/random-apod/" target="_self" class="button-primary button-primary-md link-external-false" aria-label="Random APOD Generator" rel="noopener"><br />
+<span class="line-height-alt-1">Random APOD Generator</span><br />
+<br />
+</a></p></div>
 <div style="height:1px" aria-hidden="true" class="wp-block-spacer"></div>
 <div id="" class="hds-module alignwide wp-block-smd-block-next-prev">
 <div class="smd-next-prev-buttons-titles">
-            <a class="smd-next-prev__prev" href="https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/" rel="noopener"></p>
+<a class="smd-next-prev__prev" href="https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/" rel="noopener"></p>
 <div class="hds-next-prev-nav-arrow hds-next-prev-arrow-prev">
                      
-                </div>
+</div>
 <div class="smd-next-prev-buttons-titles__content">
 <div class="smd-next-prev-buttons-titles__prev-label">
                         Yesterday&#8217;s Image                    </div>
@@ -115,18 +115,18 @@ draft: false
                         APOD: 2026 December 3 – The Dragon’s Egg                    </div>
 </p></div>
 <p>            </a><br />
-            <a class="smd-next-prev__next smd-next-prev__disabled" href="#"></p>
+<a class="smd-next-prev__next smd-next-prev__disabled" href="#"></p>
 <div class="smd-next-prev-buttons-titles__content">
 <div class="smd-next-prev-buttons-titles__next-label">
                         Tomorrow&#8217;s Image                    </div>
 <div class="smd-next-prev-buttons-titles__next">
-                                            </div>
+</div>
 </p></div>
 <div class="hds-next-prev-nav-arrow hds-next-prev-arrow-next">
                      
-                </div>
+</div>
 <p>            </a>
-        </div>
+</div>
 </p></div>
 
 <p class="synd-source">Originally published by <a href="https://www.nasa.gov/">NASA</a>. Read the original at <a href="https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/">NASA</a>.</p>

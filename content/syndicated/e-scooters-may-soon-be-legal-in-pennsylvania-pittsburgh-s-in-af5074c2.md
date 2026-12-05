@@ -31,12 +31,12 @@ draft: false
 <p>Part of the concern is safety. The head of pediatric emergency medicine at UPMC Children’s Hospital of Pittsburgh <a href="https://www.jems.com/ems-operations/as-e-bikes-become-more-popular-injuries-to-kids-skyrocket/">says e-bike injuries have surged</a> over the past couple of years. At Penn State Health Children’s Hospital in Hershey, doctors <a href="https://www.psu.edu/news/hershey/story/medical-minute-e-bike-and-e-scooter-injuries-are-rise-children">treated more children injured on e-scooters and e-bikes in 2025</a> than in the previous three years combined.</p>
 
 <figure class="align-center zoomable">
-            <a aria-label="Zoomable image" href="https://images.theconversation.com/files/775724/original/file-20261202-62-eslqqb.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=1000&amp;fit=clip"> </a>
-            <figcaption>
-              <span class="caption">E-bikes help riders keep up higher speeds, which can make it harder for drivers to judge how fast they’re approaching.</span>
-              <span class="attribution"><a class="source" href="https://www.gettyimages.com/detail/news-photo/delivery-person-rides-an-e-bike-on-october-01-2026-in-new-news-photo/2298094393?phrase=e-bike%20city%20traffic&amp;adppopup=true">Michael M. Santiago via Getty Images News</a></span>
-            </figcaption>
-          </figure>
+<a aria-label="Zoomable image" href="https://images.theconversation.com/files/775724/original/file-20261202-62-eslqqb.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=1000&amp;fit=clip"> </a>
+<figcaption>
+<span class="caption">E-bikes help riders keep up higher speeds, which can make it harder for drivers to judge how fast they’re approaching.</span>
+<span class="attribution"><a class="source" href="https://www.gettyimages.com/detail/news-photo/delivery-person-rides-an-e-bike-on-october-01-2026-in-new-news-photo/2298094393?phrase=e-bike%20city%20traffic&amp;adppopup=true">Michael M. Santiago via Getty Images News</a></span>
+</figcaption>
+</figure>
 
 <p>Pennsylvania isn’t alone in trying to catch up. <a href="https://www.nytimes.com/2026/12/03/nyregion/nyc-e-bikes-safety-streets-regulations.html">New York City banned class 3 e-bikes</a> on Dec. 3, 2026. <a href="https://penncapital-star.com/2026/10/22/repub/e-bikes-now-rival-motorcycles-for-speed-state-and-city-laws-havent-caught-up">Illinois and California have passed new age limits and other restrictions</a>.</p>
 
@@ -49,12 +49,12 @@ draft: false
 <p>Each had its own space — cars on the road and pedestrians on the sidewalk. Bicyclists occupied a narrow, blurry zone in between, but there were few enough of them that they didn’t rock the boat. </p>
 
 <figure class="align-center zoomable">
-            <a aria-label="Zoomable image" href="https://images.theconversation.com/files/775727/original/file-20261202-62-86lcgl.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=1000&amp;fit=clip"> </a>
-            <figcaption>
-              <span class="caption">More than half of the bikes in Pittsburgh’s POGOH bike-share fleet are electric-assist, and ridership is climbing.</span>
-              <span class="attribution"><a class="source" href="https://www.gettyimages.com/detail/news-photo/electric-assist-bikes-are-docked-at-a-pogoh-charging-news-photo/2153924921?phrase=Pittsburgh%20bike%20lane%20&amp;adppopup=true">SOPA Images/Light Rocket Collection via Getty Images</a></span>
-            </figcaption>
-          </figure>
+<a aria-label="Zoomable image" href="https://images.theconversation.com/files/775727/original/file-20261202-62-86lcgl.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=1000&amp;fit=clip"> </a>
+<figcaption>
+<span class="caption">More than half of the bikes in Pittsburgh’s POGOH bike-share fleet are electric-assist, and ridership is climbing.</span>
+<span class="attribution"><a class="source" href="https://www.gettyimages.com/detail/news-photo/electric-assist-bikes-are-docked-at-a-pogoh-charging-news-photo/2153924921?phrase=Pittsburgh%20bike%20lane%20&amp;adppopup=true">SOPA Images/Light Rocket Collection via Getty Images</a></span>
+</figcaption>
+</figure>
 
 <p>However, electric scooters and bikes have widened that blurry zone considerably and created conflicts that did not exist before. In Pittsburgh, <a href="https://pogoh.com/how-it-works/">more than half of the POGOH bike-share fleet is electric-assist</a>, and <a href="https://www.bts.gov/newsroom/docked-bikeshare-trips-september-2025">ridership grew 31%</a> from September 2024 to September 2025. </p>
 
@@ -85,12 +85,12 @@ draft: false
 <p>City planners can also rethink how intersections work. <a href="https://doi.org/10.1016/j.aap.2021.106295">Protected intersections</a> use small corner islands, clearer sight lines and bike crossings set back from car lanes. These features lead drivers to turn more slowly and give them more time to see and yield to people biking or walking.</p>
 
 <figure class="align-center zoomable">
-            <a aria-label="Zoomable image" href="https://images.theconversation.com/files/775731/original/file-20261202-62-js2xg5.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=1000&amp;fit=clip"> </a>
-            <figcaption>
-              <span class="caption">Over four years, about 63% of the pedestrian and bicyclist deaths on Pittsburgh’s non-interstate roads involved SUVs, trucks or vans, according to city data.</span>
-              <span class="attribution"><a class="source" href="https://www.gettyimages.com/detail/news-photo/cars-drive-along-a-bike-lane-on-july-24-2026-in-the-news-photo/2287515501?phrase=car%20bike%20lane&amp;adppopup=true">Spencer Platt via Getty Images News</a></span>
-            </figcaption>
-          </figure>
+<a aria-label="Zoomable image" href="https://images.theconversation.com/files/775731/original/file-20261202-62-js2xg5.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=1000&amp;fit=clip"> </a>
+<figcaption>
+<span class="caption">Over four years, about 63% of the pedestrian and bicyclist deaths on Pittsburgh’s non-interstate roads involved SUVs, trucks or vans, according to city data.</span>
+<span class="attribution"><a class="source" href="https://www.gettyimages.com/detail/news-photo/cars-drive-along-a-bike-lane-on-july-24-2026-in-the-news-photo/2287515501?phrase=car%20bike%20lane&amp;adppopup=true">Spencer Platt via Getty Images News</a></span>
+</figcaption>
+</figure>
 
 <p>At busy intersections, traffic signals can give bikes and turning cars each their own times to move. Cities can also <a href="https://theconversation.com/heres-a-way-to-save-lives-curb-traffic-jams-and-make-commutes-faster-and-easier-ban-left-turns-at-intersections-257877">restrict particularly hazardous turns</a>, shorten pedestrian crossings and keep parked cars away from corners so that people can see one another.</p>
 
