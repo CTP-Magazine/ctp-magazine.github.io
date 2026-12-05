@@ -4,7 +4,13 @@
 <main class="col col-center">
 <section class="module" aria-label="{{ .Title }}">
 <div class="module-title">{{ .Title }}</div>
-<div class="module-body">{{ .Content }}</div>
+{{ if and (eq .Section "syndicated") .Params.image .Params.image_credit .Params.image_license .Params.image_source_url }}
+<figure class="article-image">
+<img src="{{ .Params.image }}" alt="{{ .Title }}" loading="lazy">
+<figcaption class="image-credit">Image: {{ .Params.image_credit }} — {{ .Params.image_license }}, via <a href="{{ .Params.image_source_url }}">{{ .Params.image_source_label | default "Wikimedia Commons" }}</a></figcaption>
+</figure>
+{{ end }}
+<div class="module-body article-body">{{ .Content }}</div>
 {{ if eq .Section "syndicated" }}
 <div class="share-row"><span class="share-label">Share this:</span><div class="sharethis-inline-share-buttons"></div></div>
 {{ end }}
