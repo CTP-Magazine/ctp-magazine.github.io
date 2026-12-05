@@ -1,0 +1,17 @@
+---
+title: "Does Meditation Really Calm the Mind?"
+date: 2026-12-04T01:07:00+00:00
+publisher: "Bing News"
+feed: "Bing News — meditation"
+topic: mindfulness
+class: "EXCERPT + LINK"
+original_url: "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14620083304214b84d981a2dc6060c&url=https%3a%2f%2fnote.com%2fsapientia_note%2fn%2fna52702ebcfac%3fhl%3den&c=6526529038979080678&mkt=en-us"
+site: "https://www.bing.com/news/search?q=meditation"
+teaser: "Meditation calms the mind. It reduces anxiety. It improves concentration. Recently, these effects have been talked about frequently. How much do we actually know from research? The answer is, \"It is ..."
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.bing.com/news/search?q=meditation">Bing News</a> &middot; December 4, 2026 &middot; via Bing News — meditation</p>
+
+<p>Meditation calms the mind. It reduces anxiety. It improves concentration. Recently, these effects have been talked about frequently. How much do we actually know from research? The answer is, &quot;It is ...</p>
+
+<p class="synd-source">Originally published by <a href="https://www.bing.com/news/search?q=meditation">Bing News</a>. Read the full story at <a href="http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b14620083304214b84d981a2dc6060c&amp;url=https%3a%2f%2fnote.com%2fsapientia_note%2fn%2fna52702ebcfac%3fhl%3den&amp;c=6526529038979080678&amp;mkt=en-us">Bing News</a>.</p>

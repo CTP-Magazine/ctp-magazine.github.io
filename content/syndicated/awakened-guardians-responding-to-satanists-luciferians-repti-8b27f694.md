@@ -1,0 +1,17 @@
+---
+title: "Awakened Guardians Responding to Satanists, Luciferians, Reptilians, and the Galactic Federation"
+date: 2026-12-04T11:45:51+00:00
+publisher: "Exopolitics"
+feed: "Exopolitics"
+topic: ufo
+class: "EXCERPT + LINK"
+original_url: "https://exopolitics.org/awakened-guardians-responding-to-satanists-luciferians-reptilians-and-the-galactic-federation/"
+site: "https://exopolitics.org/"
+teaser: "What did an aerospace employee known only as “Mr. X” say he found inside a guarded vault? Kerry Cassidy joins Dr. Michael Salla on Exopolitics Today to revisit one of Project Camelot’s earliest interviews. She recalls how Mr. X described cataloging boxes of UFO photographs, documents, and …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://exopolitics.org/">Exopolitics</a> &middot; December 4, 2026 &middot; via Exopolitics</p>
+
+<p>What did an aerospace employee known only as “Mr. X” say he found inside a guarded vault? Kerry Cassidy joins Dr. Michael Salla on Exopolitics Today to revisit one of Project Camelot’s earliest interviews. She recalls how Mr. X described cataloging boxes of UFO photographs, documents, and videotapes, and why that story still matters to […]</p>
+
+<p class="synd-source">Originally published by <a href="https://exopolitics.org/">Exopolitics</a>. Read the full story at <a href="https://exopolitics.org/awakened-guardians-responding-to-satanists-luciferians-reptilians-and-the-galactic-federation/">Exopolitics</a>.</p>

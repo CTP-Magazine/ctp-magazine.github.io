@@ -1,6 +1,6 @@
 ---
 title: "Ancient islanders ferried wallabies across the open sea"
-date: 2026-12-05T18:54:41.258275+00:00
+date: 2026-12-05T19:10:37.745421+00:00
 publisher: "AAAS / Science"
 feed: "Science Magazine — News"
 topic: general

@@ -1,0 +1,17 @@
+---
+title: "UC San Diego Is Tracking El Niño From Above"
+date: 2026-12-04T18:11:09+00:00
+publisher: "Scripps Institution of Oceanography / UC San Diego"
+feed: "Scripps Institution of Oceanography"
+topic: oceans-marine
+class: "EXCERPT + LINK"
+original_url: "https://scripps.ucsd.edu/news/uc-san-diego-tracking-el-nino-above"
+site: "https://scripps.ucsd.edu/news/"
+teaser: "California’s coastline is dynamic and ever-changing. Waves and other natural forces reshape its beaches and erode its cliffs all the time. These changes impact millions of people, as California’s coastlines are home to critical infrastructure such as highways, railways, homes, parklands, public …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://scripps.ucsd.edu/news/">Scripps Institution of Oceanography / UC San Diego</a> &middot; December 4, 2026 &middot; via Scripps Institution of Oceanography</p>
+
+<p>California’s coastline is dynamic and ever-changing. Waves and other natural forces reshape its beaches and erode its cliffs all the time. These changes impact millions of people, as California’s coastlines are home to critical infrastructure such as highways, railways, homes, parklands, public access points, and more. Therefore, it is important to monitor and track changes occurring along the coast, especially in the midst of a very strong El Niño. That’s why scientists with UC San Diego’s Scripps Institution of Oceanography are currently tracking the impacts of this year’s potentially historic El Niño on California’s cliffs and beaches. Their state-funded study will use a combination of aerial lidar surveys and photos to measure cliff retreat, shoreline retreat, and changes in beach volume. The results of this study will help scientists and the public better understand how the coastline responds to supercharged El Niño events. “A very strong El Niño event is underway, and it’s critical that we track how the coastline changes in response to this event,” said Adam Young, a coastal geomorphologist at Scripps and Principal Investigator of the project. The Partenavia P.68 twin-engine aircraft used for Scripps’ surveys. Photo credit: Nick Statom The data is collected from a Partenavia …</p>
+
+<p class="synd-source">Originally published by <a href="https://scripps.ucsd.edu/news/">Scripps Institution of Oceanography / UC San Diego</a>. Read the full story at <a href="https://scripps.ucsd.edu/news/uc-san-diego-tracking-el-nino-above">Scripps Institution of Oceanography / UC San Diego</a>.</p>

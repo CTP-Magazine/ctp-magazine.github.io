@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-05T18:55:43.334410+00:00",
- "feeds_total": 129,
- "feeds_succeeded": 117,
- "feeds_failed": 12,
- "pages_written": 351,
- "pages_removed_stale": 208,
+ "generated_at": "2026-12-05T19:12:58.045068+00:00",
+ "feeds_total": 220,
+ "feeds_succeeded": 207,
+ "feeds_failed": 13,
+ "pages_written": 621,
+ "pages_removed_stale": 0,
  "failed": [
   {
    "name": "NASA Science — Photojournal",
@@ -59,6 +59,11 @@
   {
    "name": "Space Daily",
    "url": "https://www.spacedaily.com/rss/",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "name": "Undark Magazine",
+   "url": "https://undark.org/feed",
    "error": "HTTP Error 403: Forbidden"
   },
   {

@@ -1,0 +1,17 @@
+---
+title: "Frozen dreams: Walt Disney, pop culture and the science of cryonics - DW.com"
+date: 2026-12-04T13:07:19+00:00
+publisher: "Google News"
+feed: "Google News — cryonics"
+topic: aggregator
+class: "EXCERPT + LINK"
+original_url: "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcHktUmZkNERicTJrd3hveFNxeHI1X1RKaFNTN0Y1eFY4LXEyR3VCYmtOTGpHTHlHVWwtX2RrSk9WX3pxTXhPWTZSWWR5X0tyRkNjQVctSTZMam1RY2Z4Wld3VGZGNkhfanVVNkFhRmp0Ynh2T3dYak5kNUNoRGF5VkhOdUc1WEpGZHJ1Z2gxeWIwM2o4V3pJ0gGXAUFVX3lxTE5weS1SZmQ0RGJxMmt3eG94U3F4cjVfVEpoU1M3RjV4VjgtcTJHdUJia05MakdMeUdVbC1fZGtKT1ZfenFNeE9ZNlJZZHlfS3JGQ2NBVy1JNkxqbVFjZnhaV3dUZkY2SF9qdVU2QWFGanRieHZPd1hqTmQ1Q2hEYXlWSE51RzVYSkZkcnVnaDF5YjAzajhXekk?oc=5"
+site: "https://news.google.com/search?q=cryonics&hl=en-US&gl=US&ceid=US:en"
+teaser: "Frozen dreams: Walt Disney, pop culture and the science of cryonics DW.com"
+draft: false
+---
+<p class="synd-byline">From <a href="https://news.google.com/search?q=cryonics&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — cryonics</p>
+
+<p>Frozen dreams: Walt Disney, pop culture and the science of cryonics DW.com</p>
+
+<p class="synd-source">Originally published by <a href="https://news.google.com/search?q=cryonics&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a>. Read the full story at <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxOcHktUmZkNERicTJrd3hveFNxeHI1X1RKaFNTN0Y1eFY4LXEyR3VCYmtOTGpHTHlHVWwtX2RrSk9WX3pxTXhPWTZSWWR5X0tyRkNjQVctSTZMam1RY2Z4Wld3VGZGNkhfanVVNkFhRmp0Ynh2T3dYak5kNUNoRGF5VkhOdUc1WEpGZHJ1Z2gxeWIwM2o4V3pJ0gGXAUFVX3lxTE5weS1SZmQ0RGJxMmt3eG94U3F4cjVfVEpoU1M3RjV4VjgtcTJHdUJia05MakdMeUdVbC1fZGtKT1ZfenFNeE9ZNlJZZHlfS3JGQ2NBVy1JNkxqbVFjZnhaV3dUZkY2SF9qdVU2QWFGanRieHZPd1hqTmQ1Q2hEYXlWSE51RzVYSkZkcnVnaDF5YjAzajhXekk?oc=5">Google News</a>.</p>
