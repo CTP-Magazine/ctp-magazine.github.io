@@ -57,7 +57,7 @@ The disclosure movement and the investor front door. CTPIDM carries the Disclosu
 
 ### Great Pyramid Project
 
-The Pyramid Campus — the Great Pyramid Project, a campus built around the project and its research. It is the long-form, physical-site arm of the work, the place the science meets ground. [ctp-tgp.github.io](https://ctp-tgp.github.io/)
+CTP The Great Pyramid Project — the world's tallest modern pyramid, a civilization-scale corporate campus. A next-generation mixed-use corporate megacampus centered around the world's tallest modern pyramid: CTPHQ integrates corporate HQ, AI/R&D ecosystems, luxury residential, hospitality, retail, and destination tourism into a unified live-work innovation environment — a civilization-scale landmark designed for the next era of AI, advanced technology, and integrated urban development. 700–800 ft, a $12B–$15B+ development. [ctp-tgp.github.io](https://ctp-tgp.github.io/)
 
 ### CTPENN
 
