@@ -11,25 +11,59 @@
   </div>
   {{ .Content }}
   {{ $all := sort (where .Site.RegularPages "Section" "syndicated") "Date" "desc" }}
-  {{ $titles := dict "space" "Space / Astronomy" "ufo" "UFO / UAP" "consciousness" "Consciousness / NDE / Mind / Spirituality" "physics" "Physics / Preprints" "general" "General Science / Futurism / Deep Tech" "aggregator" "Aggregator & Topic-Search Feeds" }}
-  <section class="module" aria-label="Latest stories">
-    <div class="module-title">Latest Stories — {{ len $all }} stories</div>
+  {{ $titles := dict "aggregator" "Aggregator & Topic-Search Feeds" "archaeology-ancient-history" "Archaeology & Ancient History" "arts-culture" "Arts & Culture" "consciousness" "Consciousness / NDE / Mind / Spirituality" "energy-sustainability" "Energy & Sustainability" "environment-climate" "Environment & Climate" "general" "General Science / Futurism / Deep Tech" "health-wellness" "Health & Wellness" "mindfulness" "Mindfulness" "nature-wildlife" "Nature & Wildlife" "nbic" "NBIC" "oceans-marine" "Oceans & Marine" "philosophy-ethics" "Philosophy & Ethics" "physics" "Physics / Preprints" "space" "Space / Astronomy" "technology-ai" "Technology & AI" "ufo" "UFO / UAP" }}
+  {{/* Groups in label-alphabetical order (same order as the Topics menu). */}}
+  {{ $order := slice "aggregator" "archaeology-ancient-history" "arts-culture" "consciousness" "energy-sustainability" "environment-climate" "general" "health-wellness" "mindfulness" "nature-wildlife" "nbic" "oceans-marine" "philosophy-ethics" "physics" "space" "technology-ai" "ufo" }}
+  <section class="module" aria-label="Latest articles">
+    <div class="module-title">Latest Articles — {{ len $all }} stories</div>
     <div class="module-body">
-      {{ if $all }}
+      <p class="latest-master-note">Master list — every topic group below, newest first within each group.</p>
+    </div>
+  </section>
+  {{ range $key := $order }}
+    {{ $group := where $all "Params.topic" $key }}
+    {{ if $group }}
+    <section class="module" aria-label="{{ index $titles $key }}">
+      <div class="module-title">{{ index $titles $key }} — {{ len $group }} {{ if eq (len $group) 1 }}story{{ else }}stories{{ end }}</div>
+      <div class="module-body">
+        <ul class="latest-items">
+          {{ range $group }}
+          <li class="latest-item">
+            <a class="latest-item-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+            <span class="latest-item-meta">{{ .Date.Format "Jan 2, 2006" }} &middot; {{ .Params.publisher }} &middot; <strong>{{ .Params.class }}</strong></span>
+            {{ with .Params.teaser }}<span class="latest-item-teaser">{{ . }}</span>{{ end }}
+          </li>
+          {{ end }}
+        </ul>
+      </div>
+    </section>
+    {{ end }}
+  {{ end }}
+  {{/* Any topic key not in the order list yet (new topics) lands here, grouped by key. */}}
+  {{ $pages := where .Site.RegularPages "Section" "syndicated" }}
+  {{ range $g := $pages.GroupByParam "topic" }}
+  {{ if not (in $order $g.Key) }}
+  <section class="module" aria-label="{{ $g.Key }}">
+    <div class="module-title">{{ $g.Key }} — {{ len $g.Pages }} {{ if eq (len $g.Pages) 1 }}story{{ else }}stories{{ end }}</div>
+    <div class="module-body">
       <ul class="latest-items">
-        {{ range $all }}
+        {{ range sort $g.Pages "Date" "desc" }}
         <li class="latest-item">
           <a class="latest-item-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
-          <span class="latest-item-meta">{{ .Date.Format "Jan 2, 2006" }} &middot; {{ .Params.publisher }} &middot; {{ index $titles .Params.topic }} &middot; <strong>{{ .Params.class }}</strong></span>
+          <span class="latest-item-meta">{{ .Date.Format "Jan 2, 2006" }} &middot; {{ .Params.publisher }} &middot; <strong>{{ .Params.class }}</strong></span>
           {{ with .Params.teaser }}<span class="latest-item-teaser">{{ . }}</span>{{ end }}
         </li>
         {{ end }}
       </ul>
-      {{ else }}
-      <p>No stories yet — the next fetch is coming.</p>
-      {{ end }}
     </div>
   </section>
+  {{ end }}
+  {{ end }}
+  {{ if not $all }}
+  <section class="module" aria-label="Latest articles">
+    <div class="module-body"><p>No stories yet — the next fetch is coming.</p></div>
+  </section>
+  {{ end }}
 </div>
 <style>
   /* Latest page: flat news stream, newest first, list/grid toggle. */
