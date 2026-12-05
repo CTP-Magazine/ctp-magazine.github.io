@@ -1,6 +1,6 @@
 ---
 title: "Europe’s long-awaited rules for a ‘single market for research’ get lukewarm welcome"
-date: 2026-12-04T19:35:12.019371+00:00
+date: 2026-12-05T18:54:41.257979+00:00
 publisher: "AAAS / Science"
 feed: "Science Magazine — News"
 topic: general

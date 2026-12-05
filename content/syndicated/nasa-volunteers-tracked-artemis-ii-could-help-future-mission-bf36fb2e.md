@@ -2,7 +2,7 @@
 title: "NASA Volunteers Tracked Artemis II, Could Help Future Missions"
 date: 2026-12-04T15:01:22+00:00
 publisher: "NASA"
-feed: "NASA Breaking News"
+feed: "NASA — main news feed"
 topic: space
 class: "FULL TEXT"
 original_url: "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
@@ -10,7 +10,7 @@ site: "https://www.nasa.gov/"
 teaser: "4 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) NASA’s Orion spacecraft captures the Moon and the Earth in one frame during the Artemis II crew’s deep space journey on the sixth day of the mission. Credit: NASA As NASA prepares for future Artemis missions and a …"
 draft: false
 ---
-<p class="synd-byline">From <a href="https://www.nasa.gov/">NASA</a> &middot; December 4, 2026 &middot; via NASA Breaking News</p>
+<p class="synd-byline">From <a href="https://www.nasa.gov/">NASA</a> &middot; December 4, 2026 &middot; via NASA — main news feed</p>
 
 <div id="" class="padding-top-5 padding-bottom-3 width-full maxw-full hds-module hds-module-full alignfull wp-block-nasa-blocks-article-intro"><div class="width-full maxw-full article-header"><div class="margin-bottom-2 width-full maxw-full"><p class="label carbon-60 margin-0 margin-bottom-3 padding-0">4 min read</p><h1 class="display-48 margin-bottom-2">Preparations for Next Moonwalk Simulations Underway (and Underwater)</h1></div></div></div>
 
@@ -153,7 +153,7 @@ draft: false
 </div>
 <div class="grid-col-8">Dec 04, 2026</div>
 </div>
-<div class="grid-row margin-bottom-3"><div class="grid-col-4"><div class="subheading">Editor</div></div><div class="grid-col-8">Robert Margetta</div></div><div class="grid-row margin-bottom-3"><div class="grid-col-4"><div class="subheading">Contact</div></div><div class="grid-col-8"><div class="margin-bottom-3"><div>Katherine Schauer</div><div><a href="mailto:ka&#116;h&#101;&#114;&#105;&#110;e&#46;s.s&#99;h&#97;&#117;e&#114;&#64;&#110;&#97;&#115;&#97;.&#103;o&#118;">&#107;a&#116;&#104;&#101;&#114;ine.&#115;&#46;schau&#101;&#114;&#64;na&#115;&#97;&#46;go&#118;</a></div></div></div></div><div class="grid-row"><div class="grid-col-4"><div class="subheading">Location</div></div><div class="grid-col-8">Goddard Space Flight Center</div></div>			</div>
+<div class="grid-row margin-bottom-3"><div class="grid-col-4"><div class="subheading">Editor</div></div><div class="grid-col-8">Robert Margetta</div></div><div class="grid-row margin-bottom-3"><div class="grid-col-4"><div class="subheading">Contact</div></div><div class="grid-col-8"><div class="margin-bottom-3"><div>Katherine Schauer</div><div><a href="mailto:ka&#116;h&#101;rin&#101;&#46;s.&#115;&#99;&#104;a&#117;er&#64;&#110;a&#115;a&#46;&#103;o&#118;">&#107;at&#104;&#101;&#114;&#105;&#110;e&#46;s&#46;&#115;&#99;&#104;&#97;&#117;e&#114;&#64;&#110;a&#115;a.g&#111;v</a></div></div></div></div><div class="grid-row"><div class="grid-col-4"><div class="subheading">Location</div></div><div class="grid-col-8">Goddard Space Flight Center</div></div>			</div>
 </div>
 <div class="grid-col-12 desktop:grid-col-5 padding-right-4 margin-bottom-5 desktop:margin-bottom-0"><div class="padding-top-3 border-top-1px border-color-carbon-black "><div class="margin-bottom-2"><h2 class="heading-14">Related Terms</h2></div><ul class="article-tags"><li class="article-tag"><a href="https://www.nasa.gov/communicating-with-missions/">Communicating and Navigating with Missions</a></li><li class="article-tag"><a href="https://www.nasa.gov/humans-in-space/artemis/">Artemis</a></li><li class="article-tag"><a href="https://www.nasa.gov/mission/artemis-ii/">Artemis 2</a></li><li class="article-tag"><a href="https://www.nasa.gov/goddard/">Goddard Space Flight Center</a></li><li class="article-tag"><a href="https://www.nasa.gov/directorates/rtmd/">Research and Technology Mission Directorate</a></li><li class="article-tag"><a href="https://www.nasa.gov/communicating-with-missions/">Space Communications Technology</a></li></ul></div></div>
 </div>
@@ -180,7 +180,7 @@ draft: false
 <span>Article</span>
 </span>
 <span class="">
-										10 months ago									</span>
+										11 months ago									</span>
 </div>
 </div>
 </a>

@@ -2,7 +2,7 @@
 title: "NASA, Italy to Provide Update on Moon Base Plans"
 date: 2026-12-04T15:22:27+00:00
 publisher: "NASA"
-feed: "NASA Breaking News"
+feed: "NASA — main news feed"
 topic: space
 class: "FULL TEXT"
 original_url: "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
@@ -10,7 +10,7 @@ site: "https://www.nasa.gov/"
 teaser: "Credit: NASA NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, …"
 draft: false
 ---
-<p class="synd-byline">From <a href="https://www.nasa.gov/">NASA</a> &middot; December 4, 2026 &middot; via NASA Breaking News</p>
+<p class="synd-byline">From <a href="https://www.nasa.gov/">NASA</a> &middot; December 4, 2026 &middot; via NASA — main news feed</p>
 
 <div id="" class="hds-media hds-module wp-block-image"><div class="margin-left-auto margin-right-auto nasa-block-align-inline"><div class="hds-media-wrapper margin-left-auto margin-right-auto"><figure class="hds-media-inner hds-cover-wrapper hds-media-ratio-cover "><a href="https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg"><img decoding="async" width="1080" height="1079" src="https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080" class="attachment-2048x2048 size-2048x2048" alt="" style="transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;" block_context="nasa-block" loading="lazy" parallax_attr="" parallax_off="1" srcset="https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg 1080w, https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?resize=150,150 150w, https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?resize=300,300 300w, https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?resize=768,767 768w, https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?resize=1024,1024 1024w, https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?resize=50,50 50w, https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?resize=100,100 100w, https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?resize=200,200 200w, https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?resize=400,400 400w, https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?resize=600,600 600w, https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?resize=900,900 900w" sizes="auto, (max-width: 1080px) 100vw, 1080px" /></a></figure><figcaption class="hds-caption padding-y-2"><div class="hds-credits">Credit: NASA</div></figcaption></div></div></div>
 

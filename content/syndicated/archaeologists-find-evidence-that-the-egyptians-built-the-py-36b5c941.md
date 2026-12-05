@@ -1,6 +1,6 @@
 ---
 title: "Archaeologists find evidence that the Egyptians built the pyramids using a highly advanced high-tech machine for its time - MARCA"
-date: 2026-12-03T14:31:24+00:00
+date: 2026-12-03T14:39:06+00:00
 publisher: "Google News"
 feed: "Google News — pyramids"
 topic: aggregator

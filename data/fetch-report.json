@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-04T19:37:12.042835+00:00",
+ "generated_at": "2026-12-05T18:55:43.334410+00:00",
  "feeds_total": 129,
- "feeds_succeeded": 119,
- "feeds_failed": 10,
- "pages_written": 357,
- "pages_removed_stale": 74,
+ "feeds_succeeded": 117,
+ "feeds_failed": 12,
+ "pages_written": 351,
+ "pages_removed_stale": 208,
  "failed": [
   {
    "name": "NASA Science — Photojournal",
@@ -39,7 +39,7 @@
   {
    "name": "arXiv — High Energy Physics, Theory (hep-th)",
    "url": "http://arxiv.org/rss/hep-th",
-   "error": "HTTP Error 403: Forbidden"
+   "error": "no items parsed"
   },
   {
    "name": "arXiv — General Physics (physics.gen-ph)",
@@ -47,9 +47,19 @@
    "error": "HTTP Error 403: Forbidden"
   },
   {
+   "name": "arXiv — Computer Science, Artificial Intelligence (cs.AI)",
+   "url": "https://arxiv.org/rss/cs.AI",
+   "error": "no items parsed"
+  },
+  {
    "name": "AmericaSpace",
    "url": "https://www.americaspace.com/feed",
    "error": "no items parsed"
+  },
+  {
+   "name": "Space Daily",
+   "url": "https://www.spacedaily.com/rss/",
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "name": "Everyday Astronaut",

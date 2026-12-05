@@ -196,7 +196,7 @@ draft: false
 <span>Article</span>
 </span>
 <span class="">
-										1 day ago									</span>
+										2 days ago									</span>
 </div>
 </div>
 </a>
@@ -216,7 +216,7 @@ draft: false
 <span>Article</span>
 </span>
 <span class="">
-										1 day ago									</span>
+										2 days ago									</span>
 </div>
 </div>
 </a>
@@ -237,7 +237,7 @@ draft: false
 <span>Article</span>
 </span>
 <span class="">
-										5 days ago									</span>
+										6 days ago									</span>
 </div>
 </div>
 </a>

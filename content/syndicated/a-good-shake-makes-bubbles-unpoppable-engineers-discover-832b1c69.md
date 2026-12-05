@@ -1,6 +1,6 @@
 ---
 title: "A good shake makes bubbles unpoppable, engineers discover"
-date: 2026-12-04T19:35:12.016613+00:00
+date: 2026-12-05T18:54:41.257625+00:00
 publisher: "AAAS / Science"
 feed: "Science Magazine — News"
 topic: general

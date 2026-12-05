@@ -2,15 +2,15 @@
 title: "Major Storm Soaks Southern California"
 date: 2026-12-04T05:01:00+00:00
 publisher: "NASA"
-feed: "NASA — main news feed"
-topic: space
+feed: "NASA Earth"
+topic: environment-climate
 class: "FULL TEXT"
 original_url: "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/"
-site: "https://www.nasa.gov/"
+site: "https://www.nasa.gov/earth/"
 teaser: "Earth Observatory Science Earth Observatory Major Storm Soaks Southern… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections …"
 draft: false
 ---
-<p class="synd-byline">From <a href="https://www.nasa.gov/">NASA</a> &middot; December 4, 2026 &middot; via NASA — main news feed</p>
+<p class="synd-byline">From <a href="https://www.nasa.gov/earth/">NASA</a> &middot; December 4, 2026 &middot; via NASA Earth</p>
 
 <div id="" class="hds-module hds-module-full alignfull wp-block-nasa-blocks-secondary-navigation">
 <div class="hds-secondary-navigation-wrapper z-top width-100 padding-0">
@@ -252,4 +252,4 @@ draft: false
 </p></div>
 </p></div>
 
-<p class="synd-source">Originally published by <a href="https://www.nasa.gov/">NASA</a>. Read the original at <a href="https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/">NASA</a>.</p>
+<p class="synd-source">Originally published by <a href="https://www.nasa.gov/earth/">NASA</a>. Read the original at <a href="https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/">NASA</a>.</p>

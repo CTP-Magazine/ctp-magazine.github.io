@@ -43,7 +43,7 @@ draft: false
 
 
 <div class="c-field c-field--name-field-media-image c-field--type-image c-field--label-hidden">
-<div class="c-field__content"><div class="c-field__item">     
+<div class="c-field__content"><div class="c-field__item">    <img srcset="https://www.noaa.gov/sites/default/files/styles/landscape_width_325px_webp/public/2026-12/GettyImages-2300574561.jpg.webp?h=f98da562&amp;itok=o1EZIsoU 325w, https://www.noaa.gov/sites/default/files/styles/landscape_width_428px_webp/public/2026-12/GettyImages-2300574561.jpg.webp?h=f98da562&amp;itok=J0y1Aayh 428w, https://www.noaa.gov/sites/default/files/styles/landscape_width_650px_webp/public/2026-12/GettyImages-2300574561.jpg.webp?h=f98da562&amp;itok=kq-CyClS 650w, https://www.noaa.gov/sites/default/files/styles/landscape_width_856px_webp/public/2026-12/GettyImages-2300574561.jpg.webp?h=f98da562&amp;itok=YXIbymsj 856w, https://www.noaa.gov/sites/default/files/styles/landscape_width_actual_webp/public/2026-12/GettyImages-2300574561.jpg.webp?h=f98da562&amp;itok=PNa3I8Up 1024w, https://www.noaa.gov/sites/default/files/styles/landscape_width_1275px_webp/public/2026-12/GettyImages-2300574561.jpg.webp?h=f98da562&amp;itok=a0IJh56i 1275w" sizes="(max-width: 1275px) 100vw, 1275px" width="1275" height="717" src="https://www.noaa.gov/sites/default/files/styles/landscape_width_1275/public/2026-12/GettyImages-2300574561.jpg?h=f98da562&amp;itok=sAxrhItY" alt="A firefighter sprays water on a burning home in San Juan Capistrano, California. Thick clouds of smoke rise over homes in the background." title="A firefighter sprays water on a burning home in San Juan Capistrano, California. Thick clouds of smoke rise over homes in the background. (Image credit: Justin Sullivan/Getty Images)" loading="lazy">
 
 
 </div></div></div>
@@ -95,7 +95,7 @@ draft: false
 
 
 <div class="c-field c-field--name-field-media-image c-field--type-image c-field--label-hidden">
-<div class="c-field__content"><div class="c-field__item">   
+<div class="c-field__content"><div class="c-field__item">  <img title="A screenshot of an online map showing satellite-detected fire locations in red and orange. A pop-up box describes the location and extent of one selected fire. (Image credit: NOAA NESDIS/CIMSS)" src="https://www.noaa.gov/sites/default/files/2026-12/NGFS-031425-outbreak.png" width="1374" height="886" alt="A screenshot of an online map showing satellite-detected fire locations in red and orange. A pop-up box describes the location and extent of one selected fire." loading="lazy">
 
 </div></div></div>
 
