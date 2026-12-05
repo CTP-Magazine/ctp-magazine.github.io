@@ -1,15 +1,16 @@
 # CTP Magazine — RSS Feed List
 
-**Compiled:** 2026-11-19. Every URL below was verified live by fetching it and confirming it returns valid RSS/Atom with items. Nothing here costs money, needs a sign-up, or needs a royalty payment to *read*. The syndication column is about what you may *republish* — that is a separate question, and it is where the rules bite.
+**Compiled:** 2026-11-19; updated 2026-12-05 (91 feeds added). Every URL below was verified live by fetching it and confirming it returns valid RSS/Atom with items. Nothing here costs money, needs a sign-up, or needs a royalty payment to *read*. The syndication column is about what you may *republish* — that is a separate question, and it is where the rules bite.
 
 ## Summary
 
-- **Total verified feeds: 129** (53 original + 43 added 2026-11-19 + 18 C-Domain topic feeds added 2026-11-19 + 15 added 2026-12-04)
-- **Full text allowed: 22** — NASA (8 feeds, public domain), ESO (CC BY 4.0 press releases), The Conversation (CC BY-ND 4.0), Frontiers (7: Science, Astronomy & Space Sciences, Psychology — Consciousness Research, Human Neuroscience, Ecology and Evolution, Environmental Science, Marine Science — all CC-BY), PLOS ONE (CC-BY), CDC Online Newsroom (public domain), NOAA (public domain), US Department of Energy (public domain), National Nanotechnology Initiative (public domain).
+- **Total verified feeds: 220** (129 + 91 added 2026-12-05)
+- **Full text allowed: 30** — NASA (8 feeds, public domain), ESO (CC BY 4.0 press releases), The Conversation (CC BY-ND 4.0), Frontiers (13: Science, Astronomy & Space Sciences, Psychology — Consciousness Research, Human Neuroscience, Ecology and Evolution, Environmental Science, Marine Science, Neuroscience, Robotics and AI, Computer Science, Computational Neuroscience, Bioengineering and Biotechnology, Nanotechnology — all CC-BY), PLOS (3: ONE, Computational Biology, Biology — all CC-BY), CDC Online Newsroom (public domain), NOAA (public domain), US Department of Energy (public domain), National Nanotechnology Initiative (public domain).
 - **Abstract + link: 8** — arXiv (title + abstract are CC0; full paper text only where that individual paper is CC-licensed, which is a minority).
-- **Excerpt + link only: 99** — all commercial news publishers and all aggregator feeds. Title + short excerpt + prominent link back to the source.
-- **Topic breakdown:** Space / Astronomy 27 · UFO / UAP 15 · Consciousness / NDE / Mind / Spirituality 41 · Physics / Preprints 11 · General Science / Futurism / Deep Tech 20.
+- **Excerpt + link only: 182** — all commercial news publishers and all aggregator feeds. Title + short excerpt + prominent link back to the source.
+- **Topic breakdown (by fetcher group):** Space / Astronomy 23 · UFO / UAP 9 · Consciousness / NDE / Mind / Spirituality 21 · Physics / Preprints 11 · General Science / Futurism / Deep Tech 25 · Aggregator & Topic-Search 56 · Health & Wellness 3 · Mindfulness 6 · Contemporary Spirituality 3 · Nature & Wildlife 2 · Environment & Climate 9 · Technology & AI 12 · Archaeology & Ancient History 5 · Paranormal & Psychic 0 dedicated (draws on §10 aggregators) · Energy & Sustainability 6 · Oceans & Marine 6 · Futurism & Transhumanism 4 · Philosophy & Ethics 6 · Arts & Culture 6 · NBIC 7.
 - **New sections (added 2026-12-04):** Health & Wellness 2 · Mindfulness 1 · Nature & Wildlife 1 · Environment & Climate 3 · Technology & AI 2 · Archaeology & Ancient History 1 · Energy & Sustainability 2 · Oceans & Marine 1 · Philosophy & Ethics 1 · Arts & Culture 1 · NBIC 2 · Contemporary Spirituality, Paranormal & Psychic and Futurism & Transhumanism have no dedicated new feed — they draw on existing feeds by topic filter.
+- **Added 2026-12-05:** 91 feeds — every section grew; Contemporary Spirituality and Futurism & Transhumanism got their first dedicated feeds (3 and 4). Paranormal & Psychic still has no dedicated publisher feed — it draws on the two new §10 aggregators (Google News — paranormal #163, Google News — psychic #164) by topic filter.
 
 ## Clearance policy — every feed on this list is cleared
 
@@ -36,9 +37,9 @@ There is no word-count safe harbor in copyright law. Republishing the first 500�
 - **arXiv**: the title and abstract are CC0 (free to use), but the full paper text is under the author's license. The vast majority of papers use arXiv's non-exclusive distribution license, which does **not** grant you reuse rights. Only the small subset of papers submitted under a CC license may be republished in full, and you must check the license on each paper's abstract page.
 
 **So the working model for the magazine is:**
-- **Full-text sources (14 feeds):** republish the whole article, with the attribution line the license requires.
-- **arXiv (7 feeds):** title + abstract + link to the paper.
-- **Everything else (93 feeds):** title + the short excerpt the RSS feed supplies (usually 1–3 sentences, roughly 50–200 words — stay under 200 to be safe) + a prominent link back to the original article. Never more.
+- **Full-text sources (30 feeds):** republish the whole article, with the attribution line the license requires.
+- **arXiv (8 feeds):** title + abstract + link to the paper.
+- **Everything else (182 feeds):** title + the short excerpt the RSS feed supplies (usually 1–3 sentences, roughly 50–200 words — stay under 200 to be safe) + a prominent link back to the original article. Never more.
 
 This is not legal advice. If a publisher ever asks for a takedown, take the item down. But this model is exactly what aggregators do, and it is the model the publishers' own terms describe.
 
@@ -148,6 +149,14 @@ All excerpt + link only. No full-text source in this section.
 | 51 | Big Think | Big Think | https://bigthink.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Big Think | 2026-11-19 |
 | 52 | New Scientist | New Scientist Ltd | https://www.newscientist.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved; much of the site is paywalled, the feed itself is free | Link back; credit New Scientist | 2026-11-19 |
 | 53 | Quanta Magazine | Simons Foundation | https://www.quantamagazine.org/feed/ | **EXCERPT + LINK** — conventional copyright, NOT Creative Commons; full-text reprints are done "with permission" from Quanta | Link back; credit Quanta Magazine | 2026-11-19 |
+| 132 | BBC Science & Environment | BBC | https://feeds.bbci.co.uk/news/science_and_environment/rss.xml | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit BBC | 2026-12-05 |
+| 133 | The Guardian — Science | The Guardian | https://www.theguardian.com/science/rss | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit The Guardian | 2026-12-05 |
+| 134 | Nature Communications | Nature Portfolio | https://www.nature.com/ncomms.rss | **EXCERPT + LINK** — mixed licence: articles are CC BY or CC BY-NC-ND at the author's choice, so no blanket full-text licence for the feed | Link back; credit Nature Communications | 2026-12-05 |
+| 135 | Scientific Reports | Nature Portfolio | https://www.nature.com/srep.rss | **EXCERPT + LINK** — mixed licence (see #134): articles are CC BY or CC BY-NC-ND at the author's choice, so no blanket full-text licence for the feed | Link back; credit Scientific Reports | 2026-12-05 |
+| 136 | PNAS | National Academy of Sciences | https://www.pnas.org/rss/current.xml | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit PNAS | 2026-12-05 |
+| 137 | Popular Science | Popular Science | https://www.popsci.com/feed | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Popular Science | 2026-12-05 |
+| 138 | Science News | Society for Science | https://www.sciencenews.org/feed | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Science News | 2026-12-05 |
+| 139 | Undark Magazine | Undark Magazine | https://undark.org/feed | **EXCERPT + LINK** — commercial, all rights reserved (safe default) | Link back; credit Undark Magazine | 2026-12-05 |
 
 ---
 
@@ -160,6 +169,7 @@ All excerpt + link only. No full-text source in this section.
 | 56 | Teslarati | Teslarati | https://www.teslarati.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved (safe default); SpaceX / deep-tech coverage | Link back; credit Teslarati | 2026-11-19 |
 | 57 | Everyday Astronaut | Everyday Astronaut | https://www.everydayastronaut.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved (safe default) | Link back; credit Everyday Astronaut | 2026-11-19 |
 | 58 | Space Policy Online | Space Policy Online | https://www.spacepolicyonline.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved (safe default) | Link back; credit Space Policy Online | 2026-11-19 |
+| 140 | Astronomy Now | Astronomy Now | https://astronomynow.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved (safe default) | Link back; credit Astronomy Now | 2026-12-05 |
 
 ---
 
@@ -170,6 +180,7 @@ All excerpt + link only. No full-text source in this section.
 | 59 | Open Minds | Open Minds | https://www.openminds.tv/feed/ | **EXCERPT + LINK** — commercial, all rights reserved (safe default) | Link back; credit Open Minds | 2026-11-19 |
 | 60 | UFO Joe | UFO Joe | https://www.ufojoe.net/feed/ | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit UFO Joe | 2026-11-19 |
 | 61 | The Sol Foundation | The Sol Foundation | https://thesolfoundation.org/feed/ | **EXCERPT + LINK** — all rights reserved (safe default); UAP research nonprofit | Link back; credit The Sol Foundation | 2026-11-19 |
+| 141 | Exopolitics | Exopolitics | https://exopolitics.org/feed | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit Exopolitics | 2026-12-05 |
 
 ---
 
@@ -187,6 +198,9 @@ All excerpt + link only. No full-text source in this section.
 | 69 | Windbridge Research Center | Windbridge Research Center | https://www.windbridge.org/feed/ | **EXCERPT + LINK** — all rights reserved (safe default); afterlife / survival research | Link back; credit Windbridge Research Center | 2026-11-19 |
 | 70 | Frontiers in Psychology — Consciousness Research | Frontiers Media | https://www.frontiersin.org/journals/psychology/sections/consciousness-research/rss | **FULL TEXT** — CC-BY 4.0 (see #29) | Attribute the authors and cite Frontiers as the original publisher | 2026-11-19 |
 | 71 | Frontiers in Human Neuroscience | Frontiers Media | https://www.frontiersin.org/journals/human-neuroscience/rss | **FULL TEXT** — CC-BY 4.0 (see #29) | Attribute the authors and cite Frontiers as the original publisher | 2026-11-19 |
+| 142 | Frontiers in Neuroscience | Frontiers Media | https://www.frontiersin.org/journals/neuroscience/rss | **FULL TEXT** — CC-BY 4.0 (see #29) | Attribute the authors and cite Frontiers as the original publisher | 2026-12-05 |
+| 143 | Neuroscience News | Neuroscience News | https://neurosciencenews.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved (safe default); re-checked 2026-12-05 — was 520 on 2026-11-19, live now | Link back; credit Neuroscience News | 2026-12-05 |
+| 144 | On Being | On Being | https://onbeing.org/feed | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit On Being | 2026-12-05 |
 
 ---
 
@@ -225,6 +239,24 @@ Format: `https://news.google.com/rss/search?q=<topic>&hl=en-US&gl=US&ceid=US:en`
 | 87 | Google News — consciousness science | Google News | https://news.google.com/rss/search?q=consciousness%20science&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-11-19 |
 | 88 | Google News — interstellar travel | Google News | https://news.google.com/rss/search?q=interstellar%20travel&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-11-19 |
 | 89 | Google News — afterlife | Google News | https://news.google.com/rss/search?q=afterlife&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77); topic is broad (entertainment mixed in) — items need relevance filtering | Link to the original article; credit the original publisher | 2026-11-19 |
+| 145 | Google News — wildlife | Google News | https://news.google.com/rss/search?q=wildlife&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-12-05 |
+| 146 | Google News — endangered species | Google News | https://news.google.com/rss/search?q=endangered%20species&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-12-05 |
+| 147 | Google News — marine biology | Google News | https://news.google.com/rss/search?q=marine%20biology&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77); mixed — course ads and event notices alongside research items — items need relevance filtering | Link to the original article; credit the original publisher | 2026-12-05 |
+| 148 | Google News — ocean | Google News | https://news.google.com/rss/search?q=ocean&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-12-05 |
+| 149 | Google News — climate change | Google News | https://news.google.com/rss/search?q=climate%20change&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-12-05 |
+| 150 | Google News — renewable energy | Google News | https://news.google.com/rss/search?q=renewable%20energy&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-12-05 |
+| 151 | Google News — fusion energy | Google News | https://news.google.com/rss/search?q=fusion%20energy&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-12-05 |
+| 152 | Google News — archaeology | Google News | https://news.google.com/rss/search?q=archaeology&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-12-05 |
+| 153 | Google News — ancient history | Google News | https://news.google.com/rss/search?q=ancient%20history&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77); mixed — travel-guide noise alongside archaeology items — items need relevance filtering | Link to the original article; credit the original publisher | 2026-12-05 |
+| 154 | Google News — philosophy | Google News | https://news.google.com/rss/search?q=philosophy&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-12-05 |
+| 155 | Google News — neuroscience | Google News | https://news.google.com/rss/search?q=neuroscience&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-12-05 |
+| 156 | Google News — artificial general intelligence | Google News | https://news.google.com/rss/search?q=artificial%20general%20intelligence&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-12-05 |
+| 157 | Google News — quantum computing | Google News | https://news.google.com/rss/search?q=quantum%20computing&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77); finance and market news mixed in with the research items | Link to the original article; credit the original publisher | 2026-12-05 |
+| 158 | Google News — transhumanism | Google News | https://news.google.com/rss/search?q=transhumanism&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-12-05 |
+| 159 | Google News — longevity | Google News | https://news.google.com/rss/search?q=longevity&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-12-05 |
+| 160 | Google News — cryonics | Google News | https://news.google.com/rss/search?q=cryonics&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-12-05 |
+| 161 | Google News — Mars colonization | Google News | https://news.google.com/rss/search?q=Mars%20colonization&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-12-05 |
+| 162 | Google News — space colonization | Google News | https://news.google.com/rss/search?q=space%20colonization&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-12-05 |
 
 ### Bing News topic feeds
 
@@ -262,6 +294,8 @@ These close the gaps for the C-Domain Topics (CTP Phase I, 2005) from the CTPVer
 | 110 | Google News — telekinesis | Google News | https://news.google.com/rss/search?q=telekinesis&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77); mixed — a song-lawsuit item and a game item alongside genuine "is telekinesis real" items — items need relevance filtering | Link to the original article; credit the original publisher | 2026-11-19 |
 | 111 | Google News — ancient civilizations | Google News | https://news.google.com/rss/search?q=ancient%20civilizations&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-11-19 |
 | 112 | Google News — extreme weather | Google News | https://news.google.com/rss/search?q=extreme%20weather&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-11-19 |
+| 163 | Google News — paranormal | Google News | https://news.google.com/rss/search?q=paranormal&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77); noisy — entertainment dominates (Paranormal Activity franchise, TV) — items need relevance filtering | Link to the original article; credit the original publisher | 2026-12-05 |
+| 164 | Google News — psychic | Google News | https://news.google.com/rss/search?q=psychic&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77); mixed — psychics-as-entertainment alongside genuine items — items need relevance filtering | Link to the original article; credit the original publisher | 2026-12-05 |
 
 ### Bing News — C-Domain topic feeds (added 2026-11-19)
 
@@ -275,135 +309,199 @@ Bing News — yoga (#113) and Bing News — meditation (#114) moved to §11 and 
 
 ## 11. Health & Wellness (added 2026-12-04)
 
-Physical health, fitness, nutrition, sleep and exercise — the body. The CDC Online Newsroom is the full-text government wire; Bing News — yoga (moved from §10 #113) is the aggregator top-up.
+Physical health, fitness, nutrition, sleep and exercise — the body. The CDC Online Newsroom is the full-text government wire; STAT News (added 2026-12-05) is the health-news excerpt wire; Bing News — yoga (moved from §10 #113) is the aggregator top-up.
 
 | # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
 |---|------|-----------|---------|-------|-------------|---|
 | 115 | CDC Online Newsroom | CDC / US Department of Health and Human Services | https://tools.cdc.gov/podcasts/feed.asp?feedid=183 | **FULL TEXT** — US government work, public domain | Credit CDC | 2026-12-04 |
 | 116 | Bing News — yoga | Bing News | https://www.bing.com/news/search?q=yoga&format=rss | **EXCERPT + LINK** (see #90); moved from §10 #113 — Google "yoga" was dominated by the Lenovo Yoga laptop brand, Bing is the clean feed | Link to the original article; credit the original publisher | 2026-11-19 |
+| 165 | STAT News | STAT News | https://www.statnews.com/feed | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit STAT News | 2026-12-05 |
 
 ---
 
 ## 12. Mindfulness (added 2026-12-04)
 
-Meditation, awareness, stress, resilience and the psychology of well-being — the mind. Bing News — meditation (moved from §10 #114) is the section's own feed; the section also draws on the consciousness/mind feeds of §3 and §8 (Frontiers in Psychology — Consciousness Research, Frontiers in Human Neuroscience, ScienceDaily — Mind & Brain, PsyPost) by topic filter.
+Meditation, awareness, stress, resilience and the psychology of well-being — the mind. Bing News — meditation (moved from §10 #114) is the section's own feed; Mindful.org, Calm Blog, Insight Timer Blog, Yoga Journal and the Greater Good Science Center main feed were added 2026-12-05; the section also draws on the consciousness/mind feeds of §3 and §8 (Frontiers in Psychology — Consciousness Research, Frontiers in Human Neuroscience, ScienceDaily — Mind & Brain, PsyPost) by topic filter.
 
 | # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
 |---|------|-----------|---------|-------|-------------|---|
 | 117 | Bing News — meditation | Bing News | https://www.bing.com/news/search?q=meditation&format=rss | **EXCERPT + LINK** (see #90); moved from §10 #114 — Google "meditation" was heavily metaphorical ("a meditation on…"), Bing is the clean feed | Link to the original article; credit the original publisher | 2026-11-19 |
+| 166 | Mindful.org | Mindful.org | https://www.mindful.org/feed | **EXCERPT + LINK** — commercial, all rights reserved (safe default) | Link back; credit Mindful.org | 2026-12-05 |
+| 167 | Calm Blog | Calm | https://www.calm.com/blog/feed | **EXCERPT + LINK** — commercial, all rights reserved (safe default) | Link back; credit Calm | 2026-12-05 |
+| 168 | Insight Timer Blog | Insight Timer | https://insighttimer.com/blog/feed | **EXCERPT + LINK** — commercial, all rights reserved (safe default); recent items lean to therapist wellbeing | Link back; credit Insight Timer | 2026-12-05 |
+| 169 | Yoga Journal | Yoga Journal | https://www.yogajournal.com/feed | **EXCERPT + LINK** — commercial, all rights reserved; includes a weekly horoscope alongside practice content | Link back; credit Yoga Journal | 2026-12-05 |
+| 170 | Greater Good Science Center | Greater Good Science Center / UC Berkeley | https://greatergood.berkeley.edu/rss | **EXCERPT + LINK** — all rights reserved (safe default); main feed — the spirituality topic feed is an empty stub (checked 2026-12-04) | Link back; credit Greater Good Science Center | 2026-12-05 |
 
 ---
 
 ## 13. Contemporary Spirituality (added 2026-12-04)
 
-Spirituality and consciousness in the present day — practice, belief and the science beyond materialism. No dedicated new feed: the section draws on §3 and §8 (Institute of Noetic Sciences, Lion's Roar, Tricycle, Waking Times, In5D, Ram Dass, Essentia Foundation, Galileo Commission, Windbridge Research Center, Frontiers in Psychology — Consciousness Research) and the §10 aggregators (Google News — spirituality #83, Google News — spiritual healing #109, Bing News — spirituality #96) by topic filter. Greater Good Science Center's spirituality topic feed was checked 2026-12-04: valid RSS but 0 items (an empty stub) — not added.
+Spirituality and consciousness in the present day — practice, belief and the science beyond materialism. Three dedicated feeds added 2026-12-05 (Spirituality and Practice, Eckhart Tolle, Uplift Connect). The section also draws on §3 and §8 (Institute of Noetic Sciences, Lion's Roar, Tricycle, Waking Times, In5D, Ram Dass, Essentia Foundation, Galileo Commission, Windbridge Research Center, Frontiers in Psychology — Consciousness Research) and the §10 aggregators (Google News — spirituality #83, Google News — spiritual healing #109, Bing News — spirituality #96) by topic filter. Greater Good Science Center's spirituality topic feed was checked 2026-12-04: valid RSS but 0 items (an empty stub) — not added; its main feed was added to §12 on 2026-12-05.
+
+| # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
+|---|------|-----------|---------|-------|-------------|---|
+| 171 | Spirituality and Practice | Spirituality and Practice | https://www.spiritualityandpractice.com/rss | **EXCERPT + LINK** — all rights reserved (safe default); working path is /rss — /feed returns 403 | Link back; credit Spirituality and Practice | 2026-12-05 |
+| 172 | Eckhart Tolle | Eckhart Tolle | https://eckharttolle.com/feed | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit Eckhart Tolle | 2026-12-05 |
+| 173 | Uplift Connect | Uplift Connect | https://upliftconnect.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); daily devotional series | Link back; credit Uplift Connect | 2026-12-05 |
 
 ---
 
 ## 14. Nature & Wildlife (added 2026-12-04)
 
-The living world — wildlife, ecosystems, animals and plants.
+The living world — wildlife, ecosystems, animals and plants. ScienceDaily — Plants & Animals (added 2026-12-05) is the excerpt wire.
 
 | # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
 |---|------|-----------|---------|-------|-------------|---|
 | 118 | Frontiers in Ecology and Evolution | Frontiers Media | https://www.frontiersin.org/journals/ecology-and-evolution/rss | **FULL TEXT** — CC-BY 4.0 (see #29) | Attribute the authors and cite Frontiers as the original publisher | 2026-12-04 |
+| 174 | ScienceDaily — Plants & Animals | ScienceDaily LLC | https://www.sciencedaily.com/rss/plants_animals.xml | **EXCERPT + LINK** — headlines + summaries only, no more than the RSS feed provides, with link (see ScienceDaily rule above) | Link to ScienceDaily article; mention ScienceDaily as source | 2026-12-05 |
 
 ---
 
 ## 15. Environment & Climate (added 2026-12-04)
 
-The planet's climate and environment — Earth science, weather and the changing climate. NASA Earth and NOAA are the full-text government wires; Frontiers in Environmental Science is the CC-BY journal. The section also draws on the Google News — extreme weather aggregator (#112) by topic filter.
+The planet's climate and environment — Earth science, weather and the changing climate. NASA Earth and NOAA are the full-text government wires; Frontiers in Environmental Science is the CC-BY journal. Added 2026-12-05: ScienceDaily — Earth & Climate, The Guardian — Environment, Mongabay, Carbon Brief, Grist and Phys.org — Earth News. The section also draws on the Google News — extreme weather aggregator (#112) by topic filter.
 
 | # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
 |---|------|-----------|---------|-------|-------------|---|
 | 119 | NASA Earth | NASA | https://www.nasa.gov/earth/feed/ | **FULL TEXT** — public domain (see #1) | Credit NASA | 2026-12-04 |
 | 120 | NOAA — main news | NOAA | https://www.noaa.gov/feed | **FULL TEXT** — US government work, public domain | Credit NOAA | 2026-12-04 |
 | 121 | Frontiers in Environmental Science | Frontiers Media | https://www.frontiersin.org/journals/environmental-science/rss | **FULL TEXT** — CC-BY 4.0 (see #29) | Attribute the authors and cite Frontiers as the original publisher | 2026-12-04 |
+| 175 | ScienceDaily — Earth & Climate | ScienceDaily LLC | https://www.sciencedaily.com/rss/earth_climate.xml | **EXCERPT + LINK** — headlines + summaries only, no more than the RSS feed provides, with link (see ScienceDaily rule above) | Link to ScienceDaily article; mention ScienceDaily as source | 2026-12-05 |
+| 176 | The Guardian — Environment | The Guardian | https://www.theguardian.com/environment/rss | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit The Guardian | 2026-12-05 |
+| 177 | Mongabay | Mongabay | https://news.mongabay.com/feed | **EXCERPT + LINK** — commercial, all rights reserved (safe default) | Link back; credit Mongabay | 2026-12-05 |
+| 178 | Carbon Brief | Carbon Brief | https://www.carbonbrief.org/feed | **EXCERPT + LINK** — commercial, all rights reserved (safe default) | Link back; credit Carbon Brief | 2026-12-05 |
+| 179 | Grist | Grist | https://grist.org/feed | **EXCERPT + LINK** — commercial, all rights reserved (safe default) | Link back; credit Grist | 2026-12-05 |
+| 180 | Phys.org — Earth News | Science X | https://phys.org/rss-feed/earth-news/ | **EXCERPT + LINK** — publisher allows up to **200 words** + hyperlink, no permission needed inside that limit | Credit Science X / Phys.org + link | 2026-12-05 |
 
 ---
 
 ## 16. Technology & AI (added 2026-12-04)
 
-Technology and artificial intelligence — computing, AI research and the machines we build. arXiv cs.AI is the abstract wire; ScienceDaily Computers & Math is the excerpt wire. The section also draws on the §5 technology feeds (MIT Technology Review, Ars Technica — Science, IEEE Spectrum, Wired — Science) by topic filter.
+Technology and artificial intelligence — computing, AI research and the machines we build. arXiv cs.AI is the abstract wire; ScienceDaily Computers & Math is the excerpt wire. Added 2026-12-05: The Verge, TechCrunch, The Register, ZDNet, OpenAI Blog, Google DeepMind Blog, The Decoder, The Gradient, and the CC-BY full-text journals Frontiers in Robotics and AI and Frontiers in Computer Science. The section also draws on the §5 technology feeds (MIT Technology Review, Ars Technica — Science, IEEE Spectrum, Wired — Science) by topic filter.
 
 | # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
 |---|------|-----------|---------|-------|-------------|---|
 | 122 | arXiv — Computer Science, Artificial Intelligence (cs.AI) | arXiv / Cornell | https://arxiv.org/rss/cs.AI | **ABSTRACT + LINK** (see #31) | Credit arXiv + authors; link to abstract page | 2026-12-04 |
 | 123 | ScienceDaily — Computers & Math | ScienceDaily LLC | https://www.sciencedaily.com/rss/computers_math.xml | **EXCERPT + LINK** — headlines + summaries only, no more than the RSS feed provides, with link (see ScienceDaily rule above) | Link to ScienceDaily article; mention ScienceDaily as source | 2026-12-04 |
+| 181 | The Verge | The Verge (Vox Media) | https://www.theverge.com/rss/index.xml | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit The Verge | 2026-12-05 |
+| 182 | TechCrunch | TechCrunch | https://techcrunch.com/feed | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit TechCrunch | 2026-12-05 |
+| 183 | The Register | The Register | https://www.theregister.com/headlines.atom | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit The Register | 2026-12-05 |
+| 184 | ZDNet | ZDNet | https://www.zdnet.com/news/rss.xml | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit ZDNet | 2026-12-05 |
+| 185 | OpenAI Blog | OpenAI | https://openai.com/blog/rss.xml | **EXCERPT + LINK** — commercial, all rights reserved (safe default); full-archive feed (~1,400 items, ~880 KB — under the fetcher's 2 MB cap; the fetcher takes the 3 latest) | Link back; credit OpenAI | 2026-12-05 |
+| 186 | Google DeepMind Blog | Google DeepMind | https://deepmind.google/blog/rss.xml | **EXCERPT + LINK** — commercial, all rights reserved (safe default) | Link back; credit Google DeepMind | 2026-12-05 |
+| 187 | The Decoder | The Decoder | https://the-decoder.com/feed | **EXCERPT + LINK** — commercial, all rights reserved (safe default) | Link back; credit The Decoder | 2026-12-05 |
+| 188 | The Gradient | The Gradient | https://thegradient.pub/rss | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit The Gradient | 2026-12-05 |
+| 189 | Frontiers in Robotics and AI | Frontiers Media | https://www.frontiersin.org/journals/robotics-and-ai/rss | **FULL TEXT** — CC-BY 4.0 (see #29) | Attribute the authors and cite Frontiers as the original publisher | 2026-12-05 |
+| 190 | Frontiers in Computer Science | Frontiers Media | https://www.frontiersin.org/journals/computer-science/rss | **FULL TEXT** — CC-BY 4.0 (see #29) | Attribute the authors and cite Frontiers as the original publisher | 2026-12-05 |
 
 ---
 
 ## 17. Archaeology & Ancient History (added 2026-12-04)
 
-Archaeology and ancient history — digs, discoveries and the deep human past. The section also draws on the §10 aggregators (Google News — ancient civilizations #111, Google News — pyramids #99) by topic filter.
+Archaeology and ancient history — digs, discoveries and the deep human past. Added 2026-12-05: ScienceDaily — Fossils & Ruins, World History Encyclopedia, The Past and the Biblical Archaeology Society. The section also draws on the §10 aggregators (Google News — ancient civilizations #111, Google News — pyramids #99, Google News — archaeology #152, Google News — ancient history #153) by topic filter.
 
 | # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
 |---|------|-----------|---------|-------|-------------|---|
 | 124 | Archaeology Magazine | Archaeological Institute of America | https://www.archaeology.org/feed | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Archaeology Magazine | 2026-12-04 |
+| 191 | ScienceDaily — Fossils & Ruins | ScienceDaily LLC | https://www.sciencedaily.com/rss/fossils_ruins.xml | **EXCERPT + LINK** — headlines + summaries only, no more than the RSS feed provides, with link (see ScienceDaily rule above) | Link to ScienceDaily article; mention ScienceDaily as source | 2026-12-05 |
+| 192 | World History Encyclopedia | World History Encyclopedia | https://www.worldhistory.org/rss | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit World History Encyclopedia | 2026-12-05 |
+| 193 | The Past | The Past | https://www.the-past.com/feed | **EXCERPT + LINK** — commercial, all rights reserved (safe default) | Link back; credit The Past | 2026-12-05 |
+| 194 | Biblical Archaeology Society | Biblical Archaeology Society | https://www.biblicalarchaeology.org/feed | **EXCERPT + LINK** — commercial, all rights reserved (safe default) | Link back; credit Biblical Archaeology Society | 2026-12-05 |
 
 ---
 
 ## 18. Paranormal & Psychic (added 2026-12-04)
 
-The paranormal and the psychic — clairvoyance, telepathy, out-of-body experience and the unexplained, as reported. No dedicated new feed: The Paracast and the Scientific and Medical Network both return 403 to automated checks (re-checked 2026-12-04) — not added. The section draws on the Institute of Noetic Sciences (#24) and the §10 aggregators (Google News — clairvoyance #101, premonition #102, telepathy #105, extrasensory perception #106, out of body experience #107, telekinesis #110, crop circles #100, healing crystals #98) by topic filter.
+The paranormal and the psychic — clairvoyance, telepathy, out-of-body experience and the unexplained, as reported. Still no dedicated publisher feed: The Paracast still returns 403 to automated checks (re-checked 2026-12-05) and the Scientific and Medical Network feed path returns an HTML page, not a feed — not added. The section draws on the Institute of Noetic Sciences (#24) and the §10 aggregators (Google News — clairvoyance #101, premonition #102, telepathy #105, extrasensory perception #106, out of body experience #107, telekinesis #110, crop circles #100, healing crystals #98, paranormal #163, psychic #164) by topic filter.
 
 ---
 
 ## 19. Energy & Sustainability (added 2026-12-04)
 
-Energy and sustainability — power, renewables and building a world that lasts. The DOE is the full-text government wire; ScienceDaily Matter & Energy is the excerpt wire.
+Energy and sustainability — power, renewables and building a world that lasts. The DOE is the full-text government wire; ScienceDaily Matter & Energy is the excerpt wire. Added 2026-12-05: CleanTechnica, Electrek, Renewable Energy World and PV Magazine.
 
 | # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
 |---|------|-----------|---------|-------|-------------|---|
 | 125 | US Department of Energy — main news | US Department of Energy | https://www.energy.gov/feed | **FULL TEXT** — US government work, public domain | Credit DOE | 2026-12-04 |
 | 126 | ScienceDaily — Matter & Energy | ScienceDaily LLC | https://www.sciencedaily.com/rss/matter_energy.xml | **EXCERPT + LINK** — headlines + summaries only, no more than the RSS feed provides, with link (see ScienceDaily rule above) | Link to ScienceDaily article; mention ScienceDaily as source | 2026-12-04 |
+| 195 | CleanTechnica | CleanTechnica | https://cleantechnica.com/feed | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit CleanTechnica | 2026-12-05 |
+| 196 | Electrek | Electrek | https://electrek.co/feed | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Electrek | 2026-12-05 |
+| 197 | Renewable Energy World | Renewable Energy World | https://www.renewableenergyworld.com/feed | **EXCERPT + LINK** — commercial, all rights reserved (safe default) | Link back; credit Renewable Energy World | 2026-12-05 |
+| 198 | PV Magazine | PV Magazine | https://www.pv-magazine.com/feed | **EXCERPT + LINK** — commercial, all rights reserved (safe default) | Link back; credit PV Magazine | 2026-12-05 |
 
 ---
 
 ## 20. Oceans & Marine (added 2026-12-04)
 
-Oceans and marine life — the seas, their creatures and the science of the deep. Frontiers in Marine Science is the CC-BY journal; the section also draws on NOAA (#120) by topic filter.
+Oceans and marine life — the seas, their creatures and the science of the deep. Frontiers in Marine Science is the CC-BY journal; added 2026-12-05: Scripps Institution of Oceanography, MBARI, Hakai Magazine, Schmidt Ocean Institute and Deep Sea News. The section also draws on NOAA (#120) by topic filter.
 
 | # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
 |---|------|-----------|---------|-------|-------------|---|
 | 127 | Frontiers in Marine Science | Frontiers Media | https://www.frontiersin.org/journals/marine-science/rss | **FULL TEXT** — CC-BY 4.0 (see #29) | Attribute the authors and cite Frontiers as the original publisher | 2026-12-04 |
+| 199 | Scripps Institution of Oceanography | Scripps Institution of Oceanography / UC San Diego | https://scripps.ucsd.edu/news/feed | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit Scripps | 2026-12-05 |
+| 200 | MBARI | Monterey Bay Aquarium Research Institute | https://www.mbari.org/feed | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit MBARI | 2026-12-05 |
+| 201 | Hakai Magazine | Hakai Institute | https://hakaimagazine.com/feed | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit Hakai Magazine | 2026-12-05 |
+| 202 | Schmidt Ocean Institute | Schmidt Ocean Institute | https://schmidtocean.org/feed | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit Schmidt Ocean Institute | 2026-12-05 |
+| 203 | Deep Sea News | Deep Sea News | https://www.deepseanews.com/feed | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit Deep Sea News | 2026-12-05 |
 
 ---
 
 ## 21. Futurism & Transhumanism (added 2026-12-04)
 
-Futurism and transhumanism — the shape of what's coming and the future of the human. No dedicated new feed: the section draws on Futurism (#45), Singularity Hub (#46) and Google News — interstellar travel (#88) by topic filter.
+Futurism and transhumanism — the shape of what's coming and the future of the human. Four dedicated feeds added 2026-12-05 (IEET, Future of Life Institute, Wait But Why, Next Big Future). The section also draws on Futurism (#45), Singularity Hub (#46) and the §10 aggregators (Google News — interstellar travel #88, transhumanism #158, longevity #159, cryonics #160, Mars colonization #161, space colonization #162) by topic filter.
+
+| # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
+|---|------|-----------|---------|-------|-------------|---|
+| 204 | IEET | Institute for Ethics and Emerging Technologies | https://ieet.org/feed | **EXCERPT + LINK** — all rights reserved (safe default); publishes infrequently | Link back; credit IEET | 2026-12-05 |
+| 205 | Future of Life Institute | Future of Life Institute | https://futureoflife.org/feed | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit Future of Life Institute | 2026-12-05 |
+| 206 | Wait But Why | Wait But Why | https://waitbutwhy.com/feed | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit Wait But Why | 2026-12-05 |
+| 207 | Next Big Future | Next Big Future | https://www.nextbigfuture.com/feed | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit Next Big Future | 2026-12-05 |
 
 ---
 
 ## 22. Philosophy & Ethics (added 2026-12-04)
 
-Philosophy and ethics — the big questions, argued in the open. The section also draws on Aeon (#26) by topic filter.
+Philosophy and ethics — the big questions, argued in the open. Added 2026-12-05: Daily Nous, 3 Quarks Daily, Stanford Encyclopedia of Philosophy, Internet Encyclopedia of Philosophy and Practical Ethics (Oxford). The section also draws on Aeon (#26) by topic filter.
 
 | # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
 |---|------|-----------|---------|-------|-------------|---|
 | 128 | Philosophy Now | Philosophy Now | https://philosophynow.org/rss | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Philosophy Now | 2026-12-04 |
+| 208 | Daily Nous | Daily Nous | https://dailynous.com/feed | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit Daily Nous | 2026-12-05 |
+| 209 | 3 Quarks Daily | 3 Quarks Daily | https://www.3quarksdaily.com/feed | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit 3 Quarks Daily | 2026-12-05 |
+| 210 | Stanford Encyclopedia of Philosophy | Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/rss/sep.xml | **EXCERPT + LINK** — all rights reserved (safe default); feed lists new and revised encyclopedia entries, not news articles | Link back; credit Stanford Encyclopedia of Philosophy | 2026-12-05 |
+| 211 | Internet Encyclopedia of Philosophy | Internet Encyclopedia of Philosophy | https://iep.utm.edu/feed | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit Internet Encyclopedia of Philosophy | 2026-12-05 |
+| 212 | Practical Ethics (Oxford) | University of Oxford | https://blog.practicalethics.ox.ac.uk/feed | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit Practical Ethics (Oxford) | 2026-12-05 |
 
 ---
 
 ## 23. Arts & Culture (added 2026-12-04)
 
-Arts and culture — art, music, books, film and the life of the imagination.
+Arts and culture — art, music, books, film and the life of the imagination. Added 2026-12-05: The Marginalian, Colossal, Atlas Obscura, Public Domain Review and Boing Boing.
 
 | # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
 |---|------|-----------|---------|-------|-------------|---|
 | 129 | Open Culture | Open Culture | https://www.openculture.com/feed | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Open Culture | 2026-12-04 |
+| 213 | The Marginalian | The Marginalian | https://www.themarginalian.org/feed | **EXCERPT + LINK** — commercial, all rights reserved (safe default) | Link back; credit The Marginalian | 2026-12-05 |
+| 214 | Colossal | Colossal | https://www.thisiscolossal.com/feed | **EXCERPT + LINK** — commercial, all rights reserved (safe default) | Link back; credit Colossal | 2026-12-05 |
+| 215 | Atlas Obscura | Atlas Obscura | https://www.atlasobscura.com/feeds/latest | **EXCERPT + LINK** — commercial, all rights reserved (safe default) | Link back; credit Atlas Obscura | 2026-12-05 |
+| 216 | Public Domain Review | Public Domain Review | https://publicdomainreview.org/feed | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit Public Domain Review | 2026-12-05 |
+| 217 | Boing Boing | Boing Boing | https://boingboing.net/feed | **EXCERPT + LINK** — commercial, all rights reserved; feed leads with sponsored shopping posts | Link back; credit Boing Boing | 2026-12-05 |
 
 ---
 
 ## 24. NBIC (added 2026-12-04)
 
-NBIC — Nano, Bio, Information and Cognitive: the converging technologies. **NBIC feeds are dedicated to NBIC only** — no feed here also feeds another section, and the shared PLOS / Frontiers / The Conversation feeds are not used for NBIC. The National Nanotechnology Initiative is the full-text government wire; Nanowerk is the excerpt wire. ScienceDaily's nanotechnology / biotechnology / cognitive science topic feeds and Phys.org's nanotechnology / biotechnology topic feeds all return 404 (checked 2026-12-04) — not added.
+NBIC — Nano, Bio, Information and Cognitive: the converging technologies. **NBIC feeds are dedicated to NBIC only** — no feed here also feeds another section, and the shared PLOS / Frontiers / The Conversation feeds are not used for NBIC. The National Nanotechnology Initiative is the full-text government wire; Nanowerk is the excerpt wire. Added 2026-12-05, all CC-BY full text: PLOS Computational Biology, PLOS Biology, Frontiers in Computational Neuroscience, Frontiers in Bioengineering and Biotechnology and Frontiers in Nanotechnology. ScienceDaily's nanotechnology / biotechnology / cognitive science topic feeds and Phys.org's nanotechnology / biotechnology topic feeds all return 404 (checked 2026-12-04) — not added.
 
 | # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
 |---|------|-----------|---------|-------|-------------|---|
 | 130 | National Nanotechnology Initiative (NNI) | National Nanotechnology Initiative / US government | https://www.nano.gov/feed | **FULL TEXT** — US government work, public domain | Credit NNI | 2026-12-04 |
 | 131 | Nanowerk | Nanowerk | https://www.nanowerk.com/rss.xml | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Nanowerk | 2026-12-04 |
+| 218 | PLOS Computational Biology | PLOS | https://journals.plos.org/ploscompbiol/feed/atom | **FULL TEXT** — CC-BY 4.0 (see #30) | Cite the authors and PLOS Computational Biology as the original source | 2026-12-05 |
+| 219 | PLOS Biology | PLOS | https://journals.plos.org/plosbiology/feed/atom | **FULL TEXT** — CC-BY 4.0 (see #30) | Cite the authors and PLOS Biology as the original source | 2026-12-05 |
+| 220 | Frontiers in Computational Neuroscience | Frontiers Media | https://www.frontiersin.org/journals/computational-neuroscience/rss | **FULL TEXT** — CC-BY 4.0 (see #29) | Attribute the authors and cite Frontiers as the original publisher | 2026-12-05 |
+| 221 | Frontiers in Bioengineering and Biotechnology | Frontiers Media | https://www.frontiersin.org/journals/bioengineering-and-biotechnology/rss | **FULL TEXT** — CC-BY 4.0 (see #29) | Attribute the authors and cite Frontiers as the original publisher | 2026-12-05 |
+| 222 | Frontiers in Nanotechnology | Frontiers Media | https://www.frontiersin.org/journals/nanotechnology/rss | **FULL TEXT** — CC-BY 4.0 (see #29) | Attribute the authors and cite Frontiers as the original publisher | 2026-12-05 |
 
 ---
 
@@ -487,6 +585,41 @@ NBIC — Nano, Bio, Information and Cognitive: the converging technologies. **NB
 | NASA Earth (science.nasa.gov/earth/feed/) | 404 — but nasa.gov/earth/feed/ verified OK and added as #119. |
 | MedlinePlus (NLM) | Personal use only per NLM terms; may contain licensed content. Never add for website use. |
 
+### Checked 2026-12-05 but NOT included (and why)
+
+| Feed | Reason |
+|------|--------|
+| Sky & Telescope (skyandtelescope.org/feed/) | 403, then connection dropped — still blocked to automated checks (re-checked 2026-12-05). The feed likely exists but cannot be verified from here; check in a reader before adding. |
+| NASA SpaceFlight (nasaspaceflight.com/feed/) | 403 — still blocked (re-checked 2026-12-05). |
+| IFLScience (iflscience.com/feed) | 403 — still blocked (re-checked 2026-12-05). |
+| Smithsonian Magazine (smithsonianmag.com/feed/) | 403 — still blocked (re-checked 2026-12-05). |
+| NIH News Releases (nih.gov/news-releases/feed.xml) | 403 — still blocked (re-checked 2026-12-05). Public domain (US gov) but unreachable from here. Retry in a reader before adding. |
+| The Paracast (theparacast.com/feed) | 403 — still blocked (re-checked 2026-12-05). |
+| Symmetry Magazine, Starts With a Bang (Big Think), APS Physics, Physical Review Letters | 403 — server blocks automated checks. |
+| Mayo Clinic News Network, Inside Climate News, Knowable Magazine, Beliefnet, Religion News Service, Center for Action and Contemplation | 403 — server blocks automated checks. |
+| EIA — Today in Energy (eia.gov/todayinenergy/rss.php) | 403 — server blocks automated checks. Public domain (US gov) but unreachable from here. |
+| Science Advances (advances.sciencemag.org/rss/current.xml) | 403 on the old path; 404 on the science.org feed action. No working RSS URL found. |
+| The Debrief (thedebrief.org/feed/) | 410 Gone — the feed path is dead. A major UAP source, but no working RSS. |
+| SETI Institute, The Planetary Society, CERN News (home.cern/rss/news), Perimeter Institute, SLAC News, Brookhaven Lab News, WHO News, Harvard Health Blog, Healthline, WebMD, National Geographic, National Park Service, USGS News, Philosophy Break, Hyperallergic, Kottke.org, The Art Newspaper, FATE Magazine, Mysterious Universe, Coast to Coast AM, The Anomalist, Eternea, Shared Crossing Project, UVA Division of Perceptual Studies, UFO Insight, UAP Check, Society for Psychical Research, Headspace Blog, Anthropic News, UNEP News, Climate Central, Humanity+, Long Now Foundation, Spirituality & Health, Unity, Sounds True, Patheos, Scientific American (rss.sciam.com) | 404 on the feed path tried (the site may have a feed at another path, or none). |
+| ScienceDaily — Health (sciencedaily.com/rss/health.xml) | 404 — that topic file does not exist, though Plants & Animals, Earth & Climate and Fossils & Ruins verified OK. |
+| The Space Review, Yale Environment 360, IEA, Treehugger, Verywell Health, Medical News Today | 404 on the feed path tried (Treehugger and Verywell Health return 402). |
+| UFO Casebook, American Scientist, The Mind Unleashed | 503 service unavailable. |
+| VentureBeat | 429 rate-limited. Retry later. |
+| NASA Earth Observatory (earthobservatory.nasa.gov/feeds/earth-observatory.rss) | Returns RSS but the XML is malformed (not well-formed, line 8) — the fetcher's parser rejects it. US gov public domain, but unusable as a feed until NASA fixes the XML. |
+| EPA News (epa.gov/newsreleases/search/rss) | Returns an empty 202 response — bot-gated. The other path 404s. |
+| Woods Hole Oceanographic Institution (whoi.edu/feed/) | Returns RSS but the XML is malformed (declaration not at start of entity) — the fetcher's parser rejects it. |
+| Ancient Origins, EurekAlert, The Partially Examined Life | Feed URL returns malformed XML (EurekAlert returns an empty 202; Ancient Origins returns an empty 200 HTML page; Partially Examined Life does not connect). |
+| NREL, Rhine Research Center, Parapsychological Association, arXiv gr-qc / physics.hist-ph / physics.pop-ph / math-ph, The Disclosure Project / Sirius Disclosure | Connection dropped or timed out on repeated checks — feed unreachable at check time. arXiv is flaky from this environment (other arXiv feeds verified fine before); retry later. |
+| Gaia, The Scientist, Discover Magazine, Mind & Life Institute, Reality Sandwich, Center for Consciousness Studies (Arizona), Heritage Daily, US Fish & Wildlife Service News, Scientific and Medical Network, AI News, Fortean Times, Physics Today | Returns an HTML page, not a feed, on the path tried. |
+| Mystery Wire | Valid RSS but 0 items — still an empty feed (re-checked 2026-12-05). |
+| Journal of Consciousness Studies (imprint.co.uk/jcs/feed) | Valid RSS but 0 items — empty feed. |
+| Google News — "life extension" | Wrong sense: dominated by the Life Extension® supplement brand, industrial "asset life extension" and satellite life extension — not human life extension. |
+| Google News — "contemporary art" | Dominated by art-sale listings (Artsy "For Sale" pages) at the top of the results. |
+| Science of Mind Magazine (scienceofmind.com/feed) | Valid RSS, but the items are site pages ("Our AI Guidelines", "The Latest Issue") rather than articles — not a news feed. |
+| Kurzweil AI (kurzweilai.net/feed) | Valid RSS, but the items are stale site pages ("welcome", "the Kurzweil Library") — the site appears dormant; not a live news feed. |
+| eLife (elifesciences.org/rss.xml) | /rss.xml 404s; /rss/articles.xml returns an HTML page, not a feed. Articles are CC-BY 4.0 (verified), so the licence is clear — only the feed URL is missing. Retry later; a working eLife feed would be FULL TEXT. |
+| Nature Communications, Scientific Reports | Verified live, but NOT full text: articles are CC BY or CC BY-NC-ND at the author's choice, so there is no blanket full-text licence for the feed. Added as EXCERPT + LINK (#134, #135). |
+
 ## Topics with NO dedicated feed — stated, not forced
 
 These C-domain topics from the CTPVerse dashboard have **no external RSS feed** and no feed was forced in to cover them. The magazine covers them through the feeds above (consciousness science, quantum consciousness, UAP disclosure, NDE) and through CTP's own original content — not by pretending an unrelated feed is a match:
@@ -506,7 +639,7 @@ These C-domain topics from the CTPVerse dashboard have **no external RSS feed** 
 
 ## How to use this list
 
-1. **Build the aggregator around the 22 full-text feeds first** — NASA (8), ESO, The Conversation, Frontiers (x7: Science, Astronomy and Space Sciences, Psychology — Consciousness Research, Human Neuroscience, Ecology and Evolution, Environmental Science, Marine Science), PLOS ONE, CDC, NOAA, DOE, NNI. Those are the only ones where the magazine can carry the whole article.
+1. **Build the aggregator around the 30 full-text feeds first** — NASA (8), ESO, The Conversation, Frontiers (x13: Science, Astronomy and Space Sciences, Psychology — Consciousness Research, Human Neuroscience, Ecology and Evolution, Environmental Science, Marine Science, Neuroscience, Robotics and AI, Computer Science, Computational Neuroscience, Bioengineering and Biotechnology, Nanotechnology), PLOS (x3: ONE, Computational Biology, Biology), CDC, NOAA, DOE, NNI. Those are the only ones where the magazine can carry the whole article.
 2. **arXiv is your research wire** — title + abstract + link. It is the deepest source on the list and it costs nothing.
 3. **Everything else is a headline + short excerpt + link card.** Keep excerpts to what the RSS feed supplies, and under 200 words as a hard ceiling (that is Phys.org's own stated limit, and the safest general rule).
 4. **Aggregator feeds (Section 10) are the daily top-up.** Google News and Bing News topic feeds catch same-day stories the publisher feeds miss. They are excerpt + link only, and their links go through the aggregator to the original article — always link onward to the original publisher. Google News "spirituality" and "afterlife" and Bing News "spirituality" are broad topics: filter their items for relevance before they go on the page. The same applies to the C-Domain topic feeds (#97–112): astrology, pyramids, clairvoyance, telepathy and telekinesis are the noisiest — filter their items for relevance before they go on the page.

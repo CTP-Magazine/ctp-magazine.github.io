@@ -20,15 +20,29 @@
       <p class="latest-master-note">Master list — every topic group below, newest first within each group.</p>
     </div>
   </section>
+  {{/* Groups sorted by story count, largest first — every group in the same sort, including new topic keys not in the order list. */}}
+  {{ $groups := slice }}
   {{ range $key := $order }}
-    {{ $group := where $all "Params.topic" $key }}
-    {{ if $group }}
-    <section class="module" aria-label="{{ index $titles $key }}">
-      <div class="module-title">{{ index $titles $key }} — {{ len $group }} {{ if eq (len $group) 1 }}story{{ else }}stories{{ end }}</div>
+    {{ $g := where $all "Params.topic" $key }}
+    {{ if $g }}
+      {{ $groups = $groups | append (dict "key" $key "label" (index $titles $key) "pages" $g "count" (len $g)) }}
+    {{ end }}
+  {{ end }}
+  {{ $pages := where .Site.RegularPages "Section" "syndicated" }}
+  {{ range $g := $pages.GroupByParam "topic" }}
+    {{ if not (in $order $g.Key) }}
+      {{ $groups = $groups | append (dict "key" $g.Key "label" ($g.Key | humanize | title) "pages" (sort $g.Pages "Date" "desc") "count" (len $g.Pages)) }}
+    {{ end }}
+  {{ end }}
+  {{ $groups = sort $groups "count" "desc" }}
+  {{ range $grp := $groups }}
+    <section class="module" aria-label="{{ $grp.label }}">
+      <div class="module-title">{{ $grp.label }} — {{ $grp.count }} {{ if eq $grp.count 1 }}story{{ else }}stories{{ end }}</div>
       <div class="module-body">
         <ul class="latest-items">
-          {{ range $group }}
+          {{ range $grp.pages }}
           <li class="latest-item">
+            {{ with .Params.image }}<img class="latest-item-thumb" src="{{ . }}" alt="" loading="lazy">{{ end }}
             <a class="latest-item-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
             <span class="latest-item-meta">{{ .Date.Format "Jan 2, 2006" }} &middot; {{ .Params.publisher }} &middot; <strong>{{ .Params.class }}</strong></span>
             {{ with .Params.teaser }}<span class="latest-item-teaser">{{ . }}</span>{{ end }}
@@ -37,27 +51,6 @@
         </ul>
       </div>
     </section>
-    {{ end }}
-  {{ end }}
-  {{/* Any topic key not in the order list yet (new topics) lands here, grouped by key. */}}
-  {{ $pages := where .Site.RegularPages "Section" "syndicated" }}
-  {{ range $g := $pages.GroupByParam "topic" }}
-  {{ if not (in $order $g.Key) }}
-  <section class="module" aria-label="{{ $g.Key }}">
-    <div class="module-title">{{ $g.Key }} — {{ len $g.Pages }} {{ if eq (len $g.Pages) 1 }}story{{ else }}stories{{ end }}</div>
-    <div class="module-body">
-      <ul class="latest-items">
-        {{ range sort $g.Pages "Date" "desc" }}
-        <li class="latest-item">
-          <a class="latest-item-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
-          <span class="latest-item-meta">{{ .Date.Format "Jan 2, 2006" }} &middot; {{ .Params.publisher }} &middot; <strong>{{ .Params.class }}</strong></span>
-          {{ with .Params.teaser }}<span class="latest-item-teaser">{{ . }}</span>{{ end }}
-        </li>
-        {{ end }}
-      </ul>
-    </div>
-  </section>
-  {{ end }}
   {{ end }}
   {{ if not $all }}
   <section class="module" aria-label="Latest articles">
@@ -74,7 +67,9 @@
   .latest-toolbar-note { font-size: 13px; color: var(--text-2); }
   .latest-page .module { margin-bottom: 14px; }
   .latest-page .latest-items { list-style: none; margin: 0; padding: 0; }
-  .latest-page .latest-item { padding: 10px 0; border-bottom: 1px solid var(--border-faint); }
+  .latest-page .latest-item { padding: 10px 0; border-bottom: 1px solid var(--border-faint); overflow: hidden; }
+  .latest-page .latest-item-thumb { float: left; width: 120px; height: auto; margin: 2px 12px 8px 0; }
+  .latest-page.grid-view .latest-item-thumb { float: none; width: 100%; margin: 0 0 8px; }
   .latest-page .latest-item:last-child { border-bottom: none; }
   .latest-page .latest-item-title { display: block; font-weight: 700; font-size: 15px; line-height: 1.35; }
   .latest-page .latest-item-meta { display: block; font-size: 12px; color: var(--text-2); margin-top: 2px; }

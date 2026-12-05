@@ -626,17 +626,12 @@ def main():
                   f'{len(failed)} failed)')
         time.sleep(POLITE_SLEEP)
 
-    # Stale cleanup: for feeds that succeeded this run, drop pages that
-    # are no longer among their latest items. Pages from feeds that
-    # FAILED are left in place (a bad fetch must not wipe the news).
+    # Archive policy (Dec 5, 2026): once a page is published it STAYS.
+    # Feeds only list their latest items, so deleting every page whose
+    # item rolled off the feed wiped 208 live articles on Dec 5. The
+    # fetcher adds and updates pages; it never deletes them. (The one
+    # orphan cleanup for the Dec 4 renumbering already happened.)
     removed = 0
-    for slug, feed_name in existing_pages().items():
-        if feed_name in succeeded_feeds and slug not in current_slugs:
-            try:
-                os.remove(os.path.join(OUT_DIR, slug + '.md'))
-                removed += 1
-            except OSError:
-                pass
     written = len(current_slugs)
 
     report = {
