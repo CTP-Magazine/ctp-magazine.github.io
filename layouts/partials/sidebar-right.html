@@ -36,7 +36,7 @@
           <div class="module-title">Magazine Status</div>
           <div class="module-body">
             <table>
-              <tr><td class="k">Feeds</td><td class="v">{{ $fr := index .Site.Data "fetch-report" }}{{ if $fr }}{{ $fr.feeds_total }} verified RSS feeds{{ else }}129 verified RSS feeds{{ end }}</td></tr>
+              <tr><td class="k">Feeds</td><td class="v" id="statusFeedsCount">{{ $fr := index .Site.Data "fetch-report" }}{{ if $fr }}{{ $fr.feeds_total }} verified RSS feeds{{ else }}129 verified RSS feeds{{ end }}</td></tr>
               <tr><td class="k">Updates</td><td class="v">Articles updated every 12 hours</td></tr>
               <tr><td class="k">Articles</td><td class="v" id="statusArticleCount">Loading…</td></tr>
               <tr><td class="k">Coverage</td><td class="v">Archaeology &amp; Ancient History · Arts &amp; Culture · Consciousness · Contemporary Spirituality · Energy &amp; Sustainability · Environment &amp; Climate · Futurism &amp; Transhumanism · Health &amp; Wellness · Mindfulness · Nature &amp; Wildlife · NBIC · Near-Death Experiences · Oceans &amp; Marine · Paranormal &amp; Psychic · Philosophy &amp; Ethics · Physics &amp; Preprints · Science &amp; the Future · Space &amp; Astronomy · Technology &amp; AI · UFOs &amp; UAPs</td></tr>

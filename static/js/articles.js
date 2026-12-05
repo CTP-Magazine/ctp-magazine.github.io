@@ -1,5 +1,24 @@
 
-      /* Latest Articles — reads articles.json at runtime, renders cards newest
+      /* Magazine Status — Feeds count loads live, no rebuild needed.
+   The count is baked in at build time as a fallback, then this fetch
+   replaces it with the latest fetch-report.json straight from the repo
+   (raw.githubusercontent serves the newest commit immediately, so the
+   number refreshes whenever the feed run updates the report — no site
+   rebuild). If the fetch fails, the build-time value stays. */
+(function () {
+  var el = document.getElementById('statusFeedsCount');
+  if (!el) return;
+  fetch('https://raw.githubusercontent.com/CTP-Magazine/ctp-magazine.github.io/main/data/fetch-report.json')
+    .then(function (r) { if (!r.ok) throw new Error('feeds'); return r.json(); })
+    .then(function (d) {
+      if (d && typeof d.feeds_total === 'number') {
+        el.textContent = d.feeds_total + ' verified RSS feeds';
+      }
+    })
+    .catch(function () {});
+})();
+
+/* Latest Articles — reads articles.json at runtime, renders cards newest
          first, with pagination and a title search over the loaded cards.
          The page size is not fixed: it fills the vertical space below the
          list, so the articles fill the site and the count scales
