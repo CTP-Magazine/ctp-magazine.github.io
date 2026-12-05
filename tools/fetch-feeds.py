@@ -651,6 +651,21 @@ def main():
     print(f'OK: {ok} feeds, FAILED: {len(failed)} feeds')
     for fb in failed:
         print(f'  FAILED: {fb["name"]} ({fb["url"]}) — {fb["error"]}')
+    # Auto-run the counter (Dec 5, 2026): articles.json is what the
+    # site's Articles count and /latest/ list read, and nothing rebuilt
+    # it — it sat at 278 while the site had 650 pages. Rebuild it from
+    # the published .md pages now, so the count stays current with
+    # every fetch. A regen failure must never fail the fetch itself.
+    try:
+        import subprocess
+        regen = subprocess.run(
+            [sys.executable, os.path.join(REPO_ROOT, 'tools', 'regen-articles.py')],
+            capture_output=True, text=True, timeout=120)
+        print('regen-articles:', (regen.stdout or '').strip() or '(no output)')
+        if regen.returncode != 0:
+            print('regen-articles FAILED:', (regen.stderr or '').strip()[:500])
+    except Exception as exc:  # noqa: BLE001 - regen is best-effort
+        print(f'regen-articles skipped: {exc}')
     return 0 if ok else 1
 
 
