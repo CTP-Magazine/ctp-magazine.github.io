@@ -5,6 +5,9 @@
 <section class="module" aria-label="{{ .Title }}">
 <div class="module-title">{{ .Title }}</div>
 <div class="module-body">{{ .Content }}</div>
+{{ if eq .Section "syndicated" }}
+<div class="share-row"><span class="share-label">Share this:</span><div class="sharethis-inline-share-buttons"></div></div>
+{{ end }}
 </section>
 </main>
 {{ partial "sidebar-right.html" . }}

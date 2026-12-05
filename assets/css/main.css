@@ -216,6 +216,8 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
         font-family: "Rajdhani", sans-serif; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; font-size: 14px;
       }
       .btn:hover { border-color: var(--hover-border); text-decoration: none; }
+      .share-row { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border-faint); display: flex; align-items: center; gap: 10px; }
+      .share-label { font-family: "Rajdhani", sans-serif; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; font-size: 14px; color: var(--muted); }
 
       /* ---------- Support CTP — GoFundMe ---------- */
       #support-ctp { scroll-margin-top: 52px; }
