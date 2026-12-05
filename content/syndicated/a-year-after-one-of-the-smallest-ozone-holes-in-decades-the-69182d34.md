@@ -9,6 +9,12 @@ original_url: "https://spacedaily.com/antarctic-ozone-hole-2026-polar-vortex-rec
 site: "https://www.spacedaily.com/"
 teaser: "The 2026 Antarctic ozone hole ranked seventh-largest by area in 48 years of monitoring after an unusually powerful polar vortex kept the stratosphere primed for ozone loss. It was wide rather than deep, and NASA, NOAA and ESA all say the long-term recovery remains on track. The post A year after …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-year-after-one-of-the-smallest-ozone-holes-in-decades-the-69182d34/Ozone-Hole-Continues-Healing-in-2024-153523-.jpg"
+image_credit: "NASA Earth Observatory image by Lauren Dauphin, using data courtesy of NASA Ozone Watch and GEOS-5 data from the Global Modeling and Assimilation Office at NASA GSFC. Story by James Riordon, NASA’s Earth Science News Team."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AOzone_Hole_Continues_Healing_in_2024_%28153523%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.spacedaily.com/">SpaceDaily</a> &middot; December 2, 2026 &middot; via Space Daily</p>
 

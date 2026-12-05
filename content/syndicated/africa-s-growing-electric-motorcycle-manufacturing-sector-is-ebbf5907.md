@@ -9,6 +9,12 @@ original_url: "https://cleantechnica.com/2026/12/05/africas-growing-electric-mot
 site: "https://cleantechnica.com/"
 teaser: "The total addressable market for electrification of Africa’s motorcycle sector is massive. With over 30 million internal combustion engine motorcycles operating across the major motorcycle markets stretching from East Africa to West Africa, the motorcycle sector naturally became the first port of …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/africa-s-growing-electric-motorcycle-manufacturing-sector-is-ebbf5907/FARMER-JOHN-DOLEZAL-IN-RAIN-GEAR-PASSES-HIS-BARN-DURING-DOWNPOUR.-PROBLEMS-WERE-.jpg"
+image_credit: "Charles O'Rear"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFARMER_JOHN_DOLEZAL_IN_RAIN_GEAR_PASSES_HIS_BARN_DURING_DOWNPOUR._PROBLEMS_WERE_INCREASED_FOR_LOCAL_FARMERS_THIS_YEAR..._-_NARA_-_547315.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://cleantechnica.com/">CleanTechnica</a> &middot; December 5, 2026 &middot; via CleanTechnica</p>
 

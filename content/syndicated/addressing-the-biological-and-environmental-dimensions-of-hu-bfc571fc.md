@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fsci.2026.1945383"
 site: "https://www.frontiersin.org/journals/science/"
 teaser: "Global fertility rates have declined rapidly and universally in recent decades and most nations now have rates below replacement level. This striking reversal from previous concerns about population explosion raises the question: is falling fertility driven primarily by social and cultural change …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/addressing-the-biological-and-environmental-dimensions-of-hu-bfc571fc/Two-panels-of-grotesque-decoration-with-winged-human-figures-birds-and-griffins-.jpg"
+image_credit: "Enea Vico / Tommaso Barlacchi"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ATwo_panels_of_grotesque_decoration%2C_with_winged_human_figures%2C_birds%2C_and_griffins%2C_from_a_series_of_panels_of_different_dimensions_representing_grotesques_MET_DP832534.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/science/">Frontiers Media</a> &middot; November 24, 2026 &middot; via Frontiers in Science</p>
 

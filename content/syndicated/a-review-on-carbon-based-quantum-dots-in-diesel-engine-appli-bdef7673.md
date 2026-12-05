@@ -9,6 +9,12 @@ original_url: "https://physicsworld.com/a/a-review-on-carbon-based-quantum-dots-
 site: "https://physicsworld.com/"
 teaser: "Interview with Dr Jong Boon Ooi from Monash University Malaysia about their recent Review article The post A Review on carbon-based quantum dots in diesel engine applications appeared first on Physics World ."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-review-on-carbon-based-quantum-dots-in-diesel-engine-appli-bdef7673/Carbon-based-at-konemetsa-2007.jpg"
+image_credit: "Zxc"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACarbon_based_at_konemetsa_2007.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://physicsworld.com/">IOP Publishing</a> &middot; December 4, 2026 &middot; via Physics World</p>
 

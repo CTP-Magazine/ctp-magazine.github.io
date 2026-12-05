@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fmars.2026.2015752"
 site: "https://www.frontiersin.org/journals/marine-science/"
 teaser: "On 17 October 2025, the Marine Environment Protection Committee of the International Maritime Organization (IMO) voted 57 to 49 to adjourn for a year rather than adopt the Net-Zero Framework, the first binding greenhouse gas price designed for a global industry. The adjournment has been read as a …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/administrative-law-and-procedural-legitimacy-in-the-imo-net-e98143a8/2026-05-02-Law-Minister-Asaduzzaman-National-Stakeholder-Consultation-on-Procedu.jpg"
+image_credit: "Press Information Department"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A2026-05-02_Law_Minister_Asaduzzaman%2C_National_Stakeholder_Consultation_on_Procedural_Bottlenecks_of_Nari-o-Shishu_Nirjaton_Daman_Tribunals%2C_Mohakhali.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/marine-science/">Frontiers Media</a> &middot; December 4, 2026 &middot; via Frontiers in Marine Science</p>
 
