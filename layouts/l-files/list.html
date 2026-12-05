@@ -3,7 +3,7 @@
 {{ partial "sidebar-left.html" . }}
 <main class="col col-center">
 {{ if eq .RelPermalink "/l-files/" }}
-<div class="lf-hero"><img src="/assets/hero/l-files-hero-banner.png" alt="The L-Files — The LinkedIn archive" width="1920" height="1080" /></div>
+<div class="lf-hero"><picture><source media="(max-width: 800px)" srcset="/assets/hero/l-files-hero-banner-800.jpg" /><img src="/assets/hero/l-files-hero-banner.png" alt="The L-Files — The LinkedIn archive" width="1920" height="1080" /></picture></div>
 {{ end }}
 <section class="module" aria-label="{{ .Title }}">
 <div class="module-title">{{ .Title }}</div>
