@@ -9,6 +9,12 @@ original_url: "https://insighttimer.com/blog/signs-of-therapist-burnout/"
 site: "https://insighttimer.com/blog/"
 teaser: "Burnout among mental health professionals doesn’t usually arrive all at once—it builds slowly, often unnoticed, yet it’s far from uncommon. In 2023, 36% of psychologists reported experiencing burnout, potentially jeopardizing workforce retention in the future. Despite this, early warning signs are …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/7-subtle-signs-of-therapist-burnout-and-how-to-address-them-4ccb3f2d/Left-humerus-with-subtle-signs-of-myeloma.jpg"
+image_credit: "Mikael Häggström"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALeft_humerus_with_subtle_signs_of_myeloma.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://insighttimer.com/blog/">Insight Timer</a> &middot; October 17, 2025 &middot; via Insight Timer Blog</p>
 

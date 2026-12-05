@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMYk5zeGtaYVRW
 site: "https://news.google.com/search?q=ancient%20civilizations&hl=en-US&gl=US&ceid=US:en"
 teaser: "A bond rooted in ancient civilizations China Daily"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-bond-rooted-in-ancient-civilizations-china-daily-a09611ec/North-China-Daily-News-Building-20250501.jpg"
+image_credit: "Suicasmo"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ANorth_China_Daily_News_Building_20250501.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=ancient%20civilizations&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — ancient civilizations</p>
 

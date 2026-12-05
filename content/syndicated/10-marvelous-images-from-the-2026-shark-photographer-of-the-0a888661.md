@@ -9,6 +9,12 @@ original_url: "https://www.popsci.com/environment/shark-photographer-of-the-year
 site: "https://www.popsci.com/"
 teaser: "'These animals are some of the most endangered and heavily fished species on the planet.' The post 10 marvelous images from the 2026 Shark Photographer of the Year awards appeared first on Popular Science ."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/10-marvelous-images-from-the-2026-shark-photographer-of-the-0a888661/Marvin-s-Marvelous-Mechanical-Museum-logo.jpg"
+image_credit: "Marvin Yagoda"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMarvin%27s_Marvelous_Mechanical_Museum_logo.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.popsci.com/">Popular Science</a> &middot; December 5, 2026 &middot; via Popular Science</p>
 

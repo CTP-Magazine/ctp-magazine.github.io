@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMilAJBVV95cUxPdGxMVEhFQzZ0
 site: "https://news.google.com/search?q=ocean&hl=en-US&gl=US&ceid=US:en"
 teaser: "A deep-sea camera north of Hawaii found what looked like a yellow brick road on the seafloor. The crew's first guess was \"the road to Atlantis\" Futura, le média qui explore le monde"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-deep-sea-camera-north-of-hawaii-found-what-looked-like-a-y-851b7a02/Deep-Blue-Sea-Brighton-UK.jpg"
+image_credit: "Andy Li"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ADeep_Blue_Sea%2C_Brighton%2C_UK.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=ocean&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — ocean</p>
 

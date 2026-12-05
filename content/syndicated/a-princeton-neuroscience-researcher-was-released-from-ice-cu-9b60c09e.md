@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVW9IMmoxVjBT
 site: "https://news.google.com/search?q=neuroscience&hl=en-US&gl=US&ceid=US:en"
 teaser: "A Princeton neuroscience researcher was released from ICE custody after public outcry Inquirer.com"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-princeton-neuroscience-researcher-was-released-from-ice-cu-9b60c09e/An-ICE-ERO-officer-fingerprints-someone-in-custody-at-a-processing-center-500441.jpg"
+image_credit: "usicegov"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAn_ICE_ERO_officer_fingerprints_someone_in_custody_at_a_processing_center_%2850044148358%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=neuroscience&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — neuroscience</p>
 

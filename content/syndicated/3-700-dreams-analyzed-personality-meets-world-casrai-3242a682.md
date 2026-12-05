@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOE5aZkNzSGJl
 site: "https://news.google.com/search?q=dream%20science&hl=en-US&gl=US&ceid=US:en"
 teaser: "3,700 Dreams Analyzed: Personality Meets World CASRAI"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/3-700-dreams-analyzed-personality-meets-world-casrai-3242a682/BnF-MS-Gr510-folio-440-recto-detail-Constantine-s-Dream.jpg"
+image_credit: "Bibliothèque nationale de France"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABnF_MS_Gr510_folio_440_recto_-_detail_-_Constantine%27s_Dream.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=dream%20science&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; November 28, 2026 &middot; via Google News — dream science</p>
 

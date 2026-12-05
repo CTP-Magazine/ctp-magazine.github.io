@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdnR0Z2c3R0k4
 site: "https://news.google.com/search?q=wildlife&hl=en-US&gl=US&ceid=US:en"
 teaser: "30 people face wildlife charges in sweeping NC bear hunting investigation WBIR"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/30-people-face-wildlife-charges-in-sweeping-nc-bear-hunting-3b00cf00/Billy-Kahula-O-Brien-Faces-of-the-Fish-and-Wildlife-Service-52529361751-.jpg"
+image_credit: "USFWS Pacific Southwest Region"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABilly_Kahula_O%27Brien-_Faces_of_the_Fish_and_Wildlife_Service_%2852529361751%29.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=wildlife&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — wildlife</p>
 

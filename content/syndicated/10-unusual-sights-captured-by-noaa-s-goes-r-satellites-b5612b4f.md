@@ -9,6 +9,12 @@ original_url: "https://www.noaa.gov/news/10-unusual-sights-captured-by-noaas-goe
 site: "https://www.noaa.gov/"
 teaser: "10 unusual sights captured by NOAA’s GOES-R satellites GOES-17 image of the moon rising over the northeast edge of Earth on March 6, 2020 (Image credit: NOAA/CIRA) Download Image December 4, 2026 Satellites satellite images geostationary satellite (GOES) 0 Off"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/10-unusual-sights-captured-by-noaa-s-goes-r-satellites-b5612b4f/NOAA-Satellites-29832073925-.jpg"
+image_credit: "NOAASatellites"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ANOAA_Satellites_%2829832073925%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.noaa.gov/">NOAA</a> &middot; December 4, 2026 &middot; via NOAA — main news</p>
 
@@ -27,10 +33,7 @@ draft: false
 
 
 <div class="c-field c-field--name-field-media-image c-field--type-image c-field--label-hidden">
-<div class="c-field__content"><div class="c-field__item">    <img srcset="https://www.noaa.gov/sites/default/files/styles/landscape_width_325px_webp/public/2026-12/moon-GOES-NOAA-CIRA.png.webp?h=3ba9c846&amp;itok=m6wFMgKf 325w, https://www.noaa.gov/sites/default/files/styles/landscape_width_428px_webp/public/2026-12/moon-GOES-NOAA-CIRA.png.webp?h=3ba9c846&amp;itok=7LuTATS9 428w, https://www.noaa.gov/sites/default/files/styles/landscape_width_650px_webp/public/2026-12/moon-GOES-NOAA-CIRA.png.webp?h=3ba9c846&amp;itok=nmVQLebT 650w, https://www.noaa.gov/sites/default/files/styles/landscape_width_856px_webp/public/2026-12/moon-GOES-NOAA-CIRA.png.webp?h=3ba9c846&amp;itok=9W-zPJP6 856w, https://www.noaa.gov/sites/default/files/styles/landscape_width_actual_webp/public/2026-12/moon-GOES-NOAA-CIRA.png.webp?h=3ba9c846&amp;itok=ZPrQbV-P 1130w, https://www.noaa.gov/sites/default/files/styles/landscape_width_1275px_webp/public/2026-12/moon-GOES-NOAA-CIRA.png.webp?h=3ba9c846&amp;itok=_jVrDuzl 1275w" sizes="(max-width: 1275px) 100vw, 1275px" width="1275" height="717" src="https://www.noaa.gov/sites/default/files/styles/landscape_width_1275/public/2026-12/moon-GOES-NOAA-CIRA.png?h=3ba9c846&amp;itok=T3aHZXEf" alt="A view from the NOAA GOES-17 satellite shows the white and blue swirl of Earth in the foreground with a detailed image of half the cratered moon &quot;rising&quot; amid the darkness of space in the background." title="A view from the NOAA GOES-17 satellite shows the white and blue swirl of Earth in the foreground with a detailed image of half the cratered moon &quot;rising&quot; amid the darkness of space in the background. (Image credit: NOAA/CIRA)" loading="lazy">
-
-
-</div></div></div>
+<div class="c-field__content"><div class="c-field__item"><img src="https://ctp-magazine.github.io/ctp-magazine-images/images/10-unusual-sights-captured-by-noaa-s-goes-r-satellites-b5612b4f/goes-17-moon.png" alt="A satellite view of a half-illuminated Moon appearing just above Earth's curved, cloud-covered horizon against the blackness of space, with NOAA and CIRA logos in the bottom right corner." /></div></div></div>
 
     
     

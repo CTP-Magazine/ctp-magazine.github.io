@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fevo.2026.1946930"
 site: "https://www.frontiersin.org/journals/ecology-and-evolution/"
 teaser: "Seagrass meadows are a promising candidate for nature-based climate solutions, but efforts to value their contribution to climate mitigation and leverage blue carbon finance is hampered by spatially explicit data on carbon storage potential. This study applies a validated machine-learning carbon …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-predictive-tool-for-seagrass-blue-carbon-valuation-mapping-a59f295b/Western-Australian-Electoral-Districts-1898-South-West.jpg"
+image_credit: "Government of Western Australia"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AWestern_Australian_Electoral_Districts_1898_-_South_West.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/ecology-and-evolution/">Frontiers Media</a> &middot; December 4, 2026 &middot; via Frontiers in Ecology and Evolution</p>
 

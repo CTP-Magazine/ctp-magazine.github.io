@@ -9,6 +9,12 @@ original_url: "https://scripps.ucsd.edu/news/generational-disaster-unfolds-san-d
 site: "https://scripps.ucsd.edu/news/"
 teaser: "New video recorded by a marine ecologist at UC San Diego’s Scripps Institution of Oceanography during recent dives reveal that San Diego’s already fragile kelp forests are being decimated by El Niño conditions in local waters. The weather phenomenon has raised water temperatures more than 11℃ (20℉) …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-generational-disaster-unfolds-in-san-diego-kelp-forests-f573526a/Sea-otter-kelp-forest-Chumash-Heritage-National-Marine-Sanctuary.jpg"
+image_credit: "Robert Schwemmer/NOAA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASea_otter_kelp_forest_Chumash_Heritage_National_Marine_Sanctuary.PNG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://scripps.ucsd.edu/news/">Scripps Institution of Oceanography / UC San Diego</a> &middot; December 2, 2026 &middot; via Scripps Institution of Oceanography</p>
 

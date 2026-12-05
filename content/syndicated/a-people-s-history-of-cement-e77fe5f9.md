@@ -9,6 +9,12 @@ original_url: "https://aeon.co/videos/truth-and-local-legend-blur-in-this-portra
 site: "https://aeon.co/"
 teaser: "Magic dust? Cement bones? Archive footage mixes with local legend in this history of the cement boomtown of Davenport, CA - by Aeon Video Watch on Aeon"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-people-s-history-of-cement-e77fe5f9/History-Channel-Club-Coin.jpg"
+image_credit: "Mk170101"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHistory_Channel_Club_Coin.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://aeon.co/">Aeon Media</a> &middot; December 3, 2026 &middot; via Aeon</p>
 
