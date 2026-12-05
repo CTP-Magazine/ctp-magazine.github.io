@@ -55,9 +55,9 @@ Project management for teams — general-purpose, for any team of two or three o
 
 The disclosure movement and the investor front door. CTPIDM carries the Disclosure Meter, the UFO UAP investment documents, and the investors page — the public record of the case for backing CTP, and the place the raise is made. [ctpidm.github.io](https://ctpidm.github.io/)
 
-### Great Pyramid Project
+### CTP: The Great Pyramid Project
 
-CTP The Great Pyramid Project — the world's tallest modern pyramid, a civilization-scale corporate campus. A next-generation mixed-use corporate megacampus centered around the world's tallest modern pyramid: CTPHQ integrates corporate HQ, AI/R&D ecosystems, luxury residential, hospitality, retail, and destination tourism into a unified live-work innovation environment — a civilization-scale landmark designed for the next era of AI, advanced technology, and integrated urban development. 700–800 ft, a $12B–$15B+ development. [ctp-tgp.github.io](https://ctp-tgp.github.io/)
+CTP: The Great Pyramid Project — the world's tallest modern pyramid, a civilization-scale corporate campus. A next-generation mixed-use corporate megacampus centered around the world's tallest modern pyramid: CTPHQ integrates corporate HQ, AI/R&D ecosystems, luxury residential, hospitality, retail, and destination tourism into a unified live-work innovation environment — a civilization-scale landmark designed for the next era of AI, advanced technology, and integrated urban development. 700–800 ft, a $12B–$15B+ development. [ctp-tgp.github.io](https://ctp-tgp.github.io/)
 
 ### CTPENN
 
