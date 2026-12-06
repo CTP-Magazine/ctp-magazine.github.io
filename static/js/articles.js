@@ -33,7 +33,7 @@
            article count. Fetch just for that, then stop. */
         if (!listEl) {
           if (countEl) {
-            fetch('articles.json').then(function (r) { return r.json(); }).then(function (data) {
+            fetch('/articles.json').then(function (r) { return r.json(); }).then(function (data) {
               var arr = Array.isArray(data) ? data : (data.articles || data.items || []);
               countEl.textContent = arr.length + ' articles in the current edition';
             }).catch(function () {});
@@ -403,7 +403,7 @@
           });
         }
 
-        fetch('articles.json')
+        fetch('/articles.json')
           .then(function (r) { if (!r.ok) throw new Error('articles'); return r.json(); })
           .then(function (data) {
             var arr = Array.isArray(data) ? data : (data.articles || data.items || []);
