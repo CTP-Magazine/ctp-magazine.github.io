@@ -4,12 +4,14 @@
 Sources (in order):
   1. Wikimedia Commons — file page licence must be Public domain or CC0
      ONLY. Anything else (CC BY, CC BY-SA, GFDL, ...) is rejected.
-  2. NASA images.nasa.gov — space-topic articles only, and only when Commons
-     has nothing. NASA's own images only; anything crediting a third party
-     (ESA, SpaceX, Getty, ...) is rejected.
+  3. Feed-image fallback (Dec 6, 2026 — Resofactor's decision): ONLY when
+     Commons + NASA return no passing candidate, the feed entry's own
+     image (enclosure / media:content / media:thumbnail, else the first
+     <img> in the entry content). It is downloaded, downscaled and stored
+     exactly like a cleared image, credited visibly to its publisher —
+     never hotlinked, and never preferred over a cleared match.
 
-NEVER: images from source-site RSS feeds, AI-generated images, hotlinks to
-other publishers. Images are downloaded, downscaled to max 1200 px wide,
+NEVER: AI-generated images, hotlinks to other publishers. Images are downloaded, downscaled to max 1200 px wide,
 stored in the dedicated media repo (CTP-Magazine/ctp-magazine-images —
 NOT the Magazine repo, which has a 1 GB GitHub Pages cap), and served from
 its project Pages:
@@ -32,8 +34,9 @@ Per-image log: tools/image-log.json (slug -> file-page URL, licence,
 credit line, date checked). No match -> text-only card (correct fallback).
 
 HOOKUP (live since Dec 6, 2026): fetch-feeds.py calls
-find_image_for_article per new article at publish time (cap 60/run).
-The workflow step that closes the loop (Pillow install, media-repo
+find_image_for_article per new article at publish time (cap 300/run),
+and once per rewrite of an imageless page that is not already logged
+no_match / download_failed. The workflow step that closes the loop (Pillow install, media-repo
 push, git-add) lives in tools/fetch-images-workflow-step.md — the API
 token cannot push workflow files, so that file is a cafe web-UI job.
 
@@ -602,6 +605,19 @@ def audit_images(log, articles, limit=None, out_path=None):
         slug = entry.get("slug", "")
         title = entry.get("title", "")
         topic = topics.get(slug, "")
+        if entry.get("source") == "feed":
+            # Feed-fallback image: the publisher's own image for their
+            # own article. There is no Commons/NASA metadata to score
+            # it against — record it as unscored, never as weak.
+            results.append({
+                "slug": slug, "title": title,
+                "image": entry.get("pages_url", ""),
+                "source": "feed", "score": None,
+                "shared_words": [], "shared_phrases": [],
+                "weak": False,
+                "reason": "feed fallback image (publisher's own image) — not scored",
+            })
+            continue
         meta = {"title": "", "description": "", "categories": ""}
         note = ""
         try:
@@ -667,6 +683,13 @@ def credit_parts(result):
         return {"credit": who, "license": "Public domain",
                 "source_url": result["page_url"],
                 "source_label": "NASA Image Library"}
+    if result["source"] == "feed":
+        who = result.get("artist", "").strip()
+        label = result.get("source_label", "").strip() or who
+        return {"credit": who or "Original publisher",
+                "license": "Source image",
+                "source_url": result["page_url"],
+                "source_label": label or "Original publisher"}
     artist = result.get("artist", "").strip()
     return {"credit": artist or "Wikimedia Commons contributor",
             "license": result["license"],
@@ -750,7 +773,64 @@ def update_front_matter(md_path, image_url, parts):
     return True
 
 
-def find_image_for_article(title, link, topic, slug, dry_run=False):
+def feed_image_filename(url, slug):
+    """A safe .jpg filename for a feed-fallback image, from its URL."""
+    base = urllib.parse.urlparse(url).path.rsplit("/", 1)[-1]
+    base = re.sub(r"[^A-Za-z0-9._-]+", "-", base).strip("-")
+    base = re.sub(r"\.(jpeg|png|jpg|gif|webp|avif)$", "", base, flags=re.I)
+    base = re.sub(r"-+", "-", base).strip("-")
+    if not base:
+        base = slug + "-feed"
+    return (base[:80] or slug + "-feed") + ".jpg"
+
+
+def try_feed_fallback(feed_image, title, topic, slug, tried, dry_run=False):
+    """Last-resort image: the feed entry's own image (Dec 6, 2026).
+
+    Only called after Commons + NASA return no passing candidate.
+    The image is downloaded, downscaled and stored exactly like a
+    cleared image — never hotlinked — and credited visibly to its
+    publisher (single.html renders the same credit fields). Returns
+    the log entry dict, or a download_failed entry.
+    """
+    url = (feed_image or {}).get("url", "")
+    label = (feed_image or {}).get("source_label", "") or "Original publisher"
+    article_url = (feed_image or {}).get("source_url", "") or ""
+    filename = feed_image_filename(url, slug)
+    rel = f"images/{slug}/{filename}"
+    result = {"source": "feed", "title": title, "url": url,
+              "page_url": article_url, "artist": label,
+              "source_label": label, "license": "Source image"}
+    parts = credit_parts(result)
+    entry = {
+        "slug": slug, "title": title, "status": "ok",
+        "source": "feed", "fallback": "feed_image",
+        "feed_image_url": url, "queries_tried": tried,
+        "file": rel, "pages_url": f"{PAGES_BASE}/{rel}",
+        "commons_url": article_url,
+        "license": "Source image",
+        "credit": rendered_credit(parts),
+        "credit_parts": parts,
+        "date_checked": time.strftime("%Y-%m-%d"),
+    }
+    if dry_run:
+        entry["dry_run"] = True
+        entry["candidate_url"] = url
+        return entry
+    try:
+        dest, w, h, nbytes = download_and_store(url, slug, filename)
+    except Exception as e:
+        print(f"  feed fallback download failed ({e}); leaving article imageless")
+        return {"slug": slug, "title": title, "status": "download_failed",
+                "fallback": "feed_image", "queries_tried": tried,
+                "candidate_url": url,
+                "date_checked": time.strftime("%Y-%m-%d")}
+    entry.update({"width": w, "height": h, "bytes": nbytes, "local_path": dest})
+    return entry
+
+
+def find_image_for_article(title, link, topic, slug, dry_run=False,
+                           feed_image=None):
     """Search -> relevance gate -> download -> store. Returns log entry dict.
 
     Every candidate is scored by relevance_score against the ARTICLE
@@ -759,6 +839,14 @@ def find_image_for_article(title, link, topic, slug, dry_run=False):
     the article stays a text-only card (status no_match, reason
     weak_match). A scorer error never fails the fetch: it is treated
     as no_match and logged.
+
+    Feed-image fallback (Dec 6, 2026): if `feed_image` (the feed
+    entry's own image URL + publisher) is given and the cleared search
+    returns no passing candidate, the feed image is downloaded, stored
+    and credited like any other image (status ok, source "feed"). It
+    never outranks a cleared match, and it is never used when the
+    cleared search itself errored (a failed Commons is not a "no
+    cleared image" verdict).
     """
     queries = derive_queries(title)
     tried = []
@@ -768,6 +856,7 @@ def find_image_for_article(title, link, topic, slug, dry_run=False):
     rejected = []
     excluded = set()
     tries = 0
+    cleared_error = False
 
     def check(candidate, query):
         """Score one candidate. Returns (passed, detail)."""
@@ -804,6 +893,7 @@ def find_image_for_article(title, link, topic, slug, dry_run=False):
             except Exception as e:
                 print(f"  Commons query {q!r} failed: {e}")
                 result = None
+                cleared_error = True
             if not result:
                 break
             ok, detail = check(result, q)
@@ -832,6 +922,7 @@ def find_image_for_article(title, link, topic, slug, dry_run=False):
             except Exception as e:
                 print(f"  NASA query {q!r} failed: {e}")
                 nasa = []
+                cleared_error = True
             qwords = set(content_words(q))
             nasa = [n for n in nasa
                     if qwords & set(content_words(n["title"]))]
@@ -847,6 +938,14 @@ def find_image_for_article(title, link, topic, slug, dry_run=False):
             if result or tries >= MAX_RELEVANCE_TRIES:
                 break
             time.sleep(0.6)
+    # Feed-image fallback (Dec 6, 2026 — Resofactor's decision): only
+    # after the cleared search ran and returned no passing candidate.
+    # Unreachable when a cleared candidate passed (result is set), and
+    # skipped when the cleared search errored.
+    if not result and feed_image and feed_image.get("url") \
+            and not cleared_error:
+        return try_feed_fallback(feed_image, title, topic, slug, tried,
+                                 dry_run=dry_run)
     if not result:
         entry = {"slug": slug, "title": title, "status": "no_match",
                  "queries_tried": tried,

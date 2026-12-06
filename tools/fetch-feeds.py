@@ -36,10 +36,13 @@ environment; they are flagged as failed, not silently dropped.
 
 Usage:  python3 tools/fetch-feeds.py
 Writes: content/syndicated/*.md, data/fetch-report.json
-        (plus, for NEW articles, a staged image under tools/image-store/
-        and image fields in the article front matter — see _attach_image.
-        Staged images reach the media repo via a workflow step described
-        in tools/fetch-images-workflow-step.md.)
+        (plus, for NEW articles — and once per rewrite of an imageless
+        page not already logged no_match/download_failed — a staged
+        image under tools/image-store/ and image fields in the article
+        front matter — see _attach_image. Cleared Commons/NASA first;
+        the feed entry's own image only as a last resort. Staged
+        images reach the media repo via a workflow step described in
+        tools/fetch-images-workflow-step.md.)
 Run manually or from the scheduled workflow (.github/workflows/fetch-feeds.yml).
 """
 import gzip
@@ -55,7 +58,7 @@ import urllib.error
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
-from urllib.parse import urlparse, urlunparse, parse_qs, urlencode
+from urllib.parse import urlparse, urlunparse, parse_qs, urlencode, urljoin
 
 # Repo root is the parent of tools/
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -67,13 +70,18 @@ MAX_ITEMS = 3
 FETCH_TIMEOUT = 20
 POLITE_SLEEP = 0.2
 
-# Image hook cap (Dec 5, 2026): at most this many new articles get an
-# image attempt per fetch. A fetch can write hundreds of pages and each
-# attempt is several Commons API calls, so the cap bounds Actions
-# runtime; the 12-hour cycle catches up on the rest. NOTE: the image
-# tool needs Pillow — the workflow must `pip install Pillow` before
-# running the fetcher (see tools/fetch-images-workflow-step.md).
-IMAGE_CAP = 60
+# Image hook cap (Dec 5, 2026; raised to 300 on Dec 6): at most this
+# many articles get an image attempt per fetch. The latest report
+# (Dec 5 19:12 UTC) wrote 621 pages in one run, so 60 covered under
+# 10% of a run's volume and the backlog grew every run; recent days
+# publish ~100-240 articles/day (~50-120 per fetch), so 300 covers a
+# full normal run and about half of the worst observed catch-up run,
+# with the 12-hour cycle catching the rest. Each attempt is several
+# Commons API calls, so the cap still bounds Actions runtime (~15-30
+# min at 300). NOTE: the image tool needs Pillow — the workflow must
+# `pip install Pillow` before running the fetcher (see
+# tools/fetch-images-workflow-step.md).
+IMAGE_CAP = 300
 
 DESCRIPTIVE_UA = ('CTPMagazineAggregator/1.0 '
                   '(+https://ctp-magazine.github.io/)')
@@ -336,6 +344,58 @@ def parse_date(raw):
         return None
 
 
+def _is_image_url(url):
+    path = urlparse(url).path.lower()
+    return path.endswith((".jpg", ".jpeg", ".png", ".gif", ".webp", ".avif"))
+
+
+def extract_feed_image(elem, content_html, link):
+    """The feed entry's own image URL, or None.
+
+    Priority: Atom <link rel="enclosure" type="image/*"> / RSS
+    <enclosure type="image/*">, media:content (medium="image" or
+    type="image/*"), media:thumbnail, then the first <img> in the
+    entry's content HTML. Relative URLs are resolved against the
+    article link. Used ONLY as a last-resort fallback in the image
+    hook (Dec 6, 2026) — a cleared Commons/NASA match always wins.
+    """
+    for child in elem:
+        if local(child.tag) == "link" \
+                and child.get("rel") == "enclosure" \
+                and (child.get("type") or "").lower().startswith("image/"):
+            return child.get("href", "").strip()
+    for child in elem:
+        if local(child.tag) == "enclosure":
+            url = (child.get("url") or "").strip()
+            typ = (child.get("type") or "").lower()
+            if url and (typ.startswith("image/") or _is_image_url(url)):
+                return url
+    for child in elem:
+        if local(child.tag) == "content":
+            url = (child.get("url") or "").strip()
+            medium = (child.get("medium") or "").lower()
+            typ = (child.get("type") or "").lower()
+            if url and (medium == "image" or typ.startswith("image/")
+                        or _is_image_url(url)):
+                return url
+    for child in elem:
+        if local(child.tag) == "thumbnail":
+            url = (child.get("url") or "").strip()
+            if url:
+                return url
+    if content_html:
+        m = re.search(r'<img\b[^>]*\bsrc\s*=\s*["\']([^"\']+)["\']',
+                      content_html, re.I)
+        if m:
+            src = m.group(1).strip()
+            low = src.lower()
+            if src and not low.startswith("data:") and not any(
+                    b in low for b in ("1x1", "tracking-pixel", "beacon",
+                                      "spacer.gif")):
+                return urljoin(link, src) if link else src
+    return None
+
+
 def parse_feed_xml(data):
     """Parse RSS / Atom / RDF XML bytes into a list of item dicts."""
     try:
@@ -391,7 +451,8 @@ def parse_feed_xml(data):
             desc_el = find_child(e, 'description')
             desc = desc_el.text or '' if desc_el is not None else ''
         items.append({'title': title, 'link': link, 'date': date,
-                      'content': content, 'desc': desc})
+                      'content': content, 'desc': desc,
+                      'feed_image': extract_feed_image(e, content, link)})
     return items
 
 
@@ -726,19 +787,26 @@ def _load_fetch_images():
     return _FETCH_IMAGES_MOD
 
 
-def _attach_image(slug, title, link, topic, path, stats, results, log_entries):
+def _attach_image(slug, title, link, topic, path, stats, results, log_entries,
+                  feed_image=None):
     """Best-effort image attach for one newly written article.
 
     Calls fetch-images.py's find_image_for_article (Public domain / CC0
-    only; NASA own-images as fallback for space topics), writes the
-    image fields into the article's front matter, and records the
-    outcome in stats / results / log_entries. Never raises — every
-    failure path records and returns, so an image failure can never
-    fail the fetch itself.
+    only; NASA own-images as fallback for space topics; the feed
+    entry's own image only as a last resort when the cleared search
+    finds nothing — Dec 6, 2026), writes the image fields into the
+    article's front matter, and records the outcome in stats / results /
+    log_entries. Never raises — every failure path records and returns,
+    so an image failure can never fail the fetch itself.
     """
     if stats['attempts'] >= IMAGE_CAP:
         stats['skipped_by_cap'] += 1
         results.append({'slug': slug, 'status': 'skipped_by_cap'})
+        # Dec 6, 2026: cap-skips are logged like any other outcome, so
+        # they are retryable and auditable instead of invisible.
+        log_entries.append({
+            'slug': slug, 'title': title, 'status': 'skipped_by_cap',
+            'date_checked': datetime.now(timezone.utc).strftime('%Y-%m-%d')})
         return
     stats['attempts'] += 1
     mod = _load_fetch_images()
@@ -748,7 +816,8 @@ def _attach_image(slug, title, link, topic, path, stats, results, log_entries):
                         'error': 'fetch_images unavailable'})
         return
     try:
-        entry = mod.find_image_for_article(title, link, topic, slug)
+        entry = mod.find_image_for_article(title, link, topic, slug,
+                                           feed_image=feed_image)
     except Exception as exc:  # noqa: BLE001 - image hook is best-effort
         stats['failed'] += 1
         results.append({'slug': slug, 'status': 'failed',
@@ -776,11 +845,30 @@ def _attach_image(slug, title, link, topic, path, stats, results, log_entries):
         stats['failed'] += 1
     log_entries.append(entry)
     res = {'slug': slug, 'status': status}
+    if entry.get('source'):
+        res['source'] = entry['source']
+    if entry.get('fallback'):
+        res['fallback'] = entry['fallback']
     if entry.get('no_match_reason'):
         res['reason'] = entry['no_match_reason']
     if entry.get('relevance'):
         res['relevance'] = entry['relevance']
     results.append(res)
+
+
+def _retry_eligible(slug, had_image, image_log):
+    """True if an imageless page deserves one fresh image attempt.
+
+    Dec 6, 2026: a rewrite of a page with no image field gets one
+    attempt — unless the log already records no_match / download_failed
+    for the slug (the Dec 5 unmatchable set is never re-run). A page
+    logged skipped_by_cap IS eligible: the skip said nothing about the
+    article, only that the run was out of attempts.
+    """
+    if had_image:
+        return False
+    return image_log.get(slug, {}).get('status') not in (
+        'no_match', 'download_failed')
 
 
 def main():
@@ -825,6 +913,18 @@ def main():
                    'rejected_weak_match': 0}
     image_results = []
     image_log_entries = []
+    # Image-retry log (Dec 6, 2026): pages rewritten without an image
+    # get one fresh attempt — unless the log already says no_match /
+    # download_failed. Loaded once; a failure to load just means every
+    # imageless rewrite is attempted (best-effort, never fatal).
+    image_log = {}
+    try:
+        _log_path = os.path.join(REPO_ROOT, 'tools', 'image-log.json')
+        if os.path.exists(_log_path):
+            with open(_log_path, encoding='utf-8') as _fh:
+                image_log = json.load(_fh)
+    except Exception as exc:  # noqa: BLE001
+        print(f'image-log load skipped: {exc}')
     os.makedirs(OUT_DIR, exist_ok=True)
     for i, f in enumerate(feeds_sorted, 1):
         try:
@@ -873,6 +973,10 @@ def main():
                 ]
                 path = os.path.join(OUT_DIR, slug + '.md')
                 is_new = not os.path.exists(path)
+                had_image = False
+                if not is_new:
+                    had_image = any(k == 'image'
+                                    for k, v in read_front_matter(path))
                 # Preserve front matter the fetcher does not own (image
                 # fields from the backfill, etc.) when rewriting an
                 # existing page — see merge_front_matter.
@@ -881,13 +985,23 @@ def main():
                     fh.write('\n'.join(fm) + body + '\n')
                 current_slugs.add(slug)
                 kept += 1
-                # New pages only: attach a public-domain image at
-                # publish time. Rewrites keep whatever image fields
-                # they already have (merge_front_matter above).
-                if is_new:
+                # New pages get an image attempt at publish time.
+                # Rewrites of imageless pages get ONE fresh attempt too
+                # (Dec 6, 2026) — unless the log already records
+                # no_match / download_failed for the slug. The feed
+                # entry's own image rides along as a last-resort
+                # fallback inside find_image_for_article; a cleared
+                # match always wins.
+                if _retry_eligible(slug, had_image, image_log):
+                    feed_image = None
+                    if it.get('feed_image'):
+                        feed_image = {'url': it['feed_image'],
+                                      'source_url': it['link'],
+                                      'source_label': f['publisher']}
                     _attach_image(slug, it['title'], it['link'],
                                   f['group'], path, image_stats,
-                                  image_results, image_log_entries)
+                                  image_results, image_log_entries,
+                                  feed_image=feed_image)
             if kept == 0:
                 raise ValueError('no usable items')
             succeeded_feeds.add(f['name'])
@@ -939,6 +1053,12 @@ def main():
                 with open(log_path, encoding='utf-8') as fh:
                     log = json.load(fh)
             for entry in image_log_entries:
+                # A cap-skip must never overwrite a previous 'ok':
+                # the skip said nothing about the article, and the
+                # attached image is still the record of truth.
+                if entry.get('status') == 'skipped_by_cap' and \
+                        log.get(entry['slug'], {}).get('status') == 'ok':
+                    continue
                 log[entry['slug']] = entry
             with open(log_path, 'w', encoding='utf-8') as fh:
                 json.dump(log, fh, indent=1, ensure_ascii=False)
