@@ -22,8 +22,7 @@
 {{ $pageSize := $paginator.PageSize }}
 {{ $pageNum := $paginator.PageNumber }}
 {{ $start := add (mul (sub $pageNum 1) $pageSize) 1 }}
-{{ $end := $total }}
-{{ if lt (mul $pageNum $pageSize) $total }}{{ $end = (mul $pageNum $pageSize) }}{{ end }}
+{{ $end := cond (lt (mul $pageNum $pageSize) $total) (mul $pageNum $pageSize) $total }}
 <div class="lf-page" id="lf-page" data-total="{{ $total }}" data-page="{{ $pageNum }}" data-pages="{{ $paginator.TotalPages }}" data-json="/l-files/index.json">
   <div class="lf-toolbar" role="group" aria-label="Post view">
     <span class="lf-toolbar-label">View:</span>
