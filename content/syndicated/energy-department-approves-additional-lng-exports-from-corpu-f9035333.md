@@ -9,6 +9,12 @@ original_url: "https://www.energy.gov/articles/energy-department-approves-additi
 site: "https://www.energy.gov/"
 teaser: "The U.S. Department of Energy (DOE) authorized a 15.45% increase in exports at Cheniere Energy’s Corpus Christi Liquefaction (CCL) facility in Texas."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/energy-department-approves-additional-lng-exports-from-corpu-f9035333/Department-of-Energy-bilateral-meeting-with-Ukraine-on-February-10-2022-01-.jpg"
+image_credit: "U.S. Department of Energy"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ADepartment_of_Energy_bilateral_meeting_with_Ukraine_on_February_10%2C_2022_%2801%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.energy.gov/">US Department of Energy</a> &middot; December 1, 2026 &middot; via US Department of Energy — main news</p>
 

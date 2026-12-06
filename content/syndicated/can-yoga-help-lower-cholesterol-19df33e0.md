@@ -9,6 +9,12 @@ original_url: "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1316
 site: "https://www.bing.com/news/search?q=yoga"
 teaser: "Yoga may have a positive influence on cholesterol levels, with studies showing potential decreases in total cholesterol and LDL levels, as well as improvements in HDL levels. Specific yoga poses, such ..."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/can-yoga-help-lower-cholesterol-19df33e0/Cholesterol-crystal.jpg"
+image_credit: "Crop by Mikael Häggström of original by Klinkhardt, Julius (1810-1881)"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACholesterol_crystal.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.bing.com/news/search?q=yoga">Bing News</a> &middot; April 23, 2024 &middot; via Bing News — yoga</p>
 

@@ -9,6 +9,12 @@ original_url: "https://science.nasa.gov/earth/earth-observatory/major-storm-soak
 site: "https://www.nasa.gov/earth/"
 teaser: "Earth Observatory Science Earth Observatory Major Storm Soaks Southern… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/major-storm-soaks-southern-california-692eb0a9/Southern-California-ad-Nat-Geo-April-1923.jpg"
+image_credit: "All-Year Club of Southern California"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASouthern_California_ad_-_Nat_Geo_April_1923.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/earth/">NASA</a> &middot; December 4, 2026 &middot; via NASA Earth</p>
 

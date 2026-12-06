@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUkdhamprZzZD
 site: "https://news.google.com/search?q=renewable%20energy&hl=en-US&gl=US&ceid=US:en"
 teaser: "Europe’s clean energy transition risks ‘increased blackouts’ - study Euronews.com"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/europe-s-clean-energy-transition-risks-increased-blackouts-s-0ec53b87/Europe-satellite-orthographic.jpg"
+image_credit: "Wikimedia Commons contributor"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AEurope_satellite_orthographic.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=renewable%20energy&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 5, 2026 &middot; via Google News — renewable energy</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fnano.2026.2013827"
 site: "https://www.frontiersin.org/journals/nanotechnology/"
 teaser: "Nanoimprint lithography (NIL) has emerged as a high-resolution patterning technique, leveraging the deformation of a polymer resist to achieve sub-10 nm precision. Because it is both scalable and cost-effective, NIL has successfully transitioned from laboratory to industrial sectors like …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/engineering-performant-sers-active-platforms-the-evolution-o-eea29525/Niccolo-di-ser-Sozzo-Tegliacci-active-1353-1363-Saint-Peter-P.1966.GP.428-Courta.jpg"
+image_credit: "Niccolò di Ser Sozzo Tegliaccio"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ANiccolo%27_di_ser_Sozzo_Tegliacci_%28active_1353-1363%29_-_Saint_Peter_-_P.1966.GP.428_-_Courtauld_Gallery.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/nanotechnology/">Frontiers Media</a> &middot; November 25, 2026 &middot; via Frontiers in Nanotechnology</p>
 

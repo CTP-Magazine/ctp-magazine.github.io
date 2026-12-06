@@ -9,6 +9,12 @@ original_url: "https://www.nasa.gov/missions/artemis/i-am-artemis-katie-spicer/"
 site: "https://www.nasa.gov/missions/artemis/"
 teaser: "4 Min Read I Am Artemis: Katie Spicer For Katie Spicer, embracing opportunity and challenge has led to giant leaps during her time at NASA. Now as the NASA lander integration lead for Blue Origin’s Blue Moon Mark 2 lander, one of the commercially provided human landing systems for NASA’s Artemis …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/i-am-artemis-katie-spicer-28a55e40/Solar-eclipse-taken-from-Artemis-II-April-2026.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASolar_eclipse_taken_from_Artemis_II_-_April_2026.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/missions/artemis/">NASA</a> &middot; November 12, 2026 &middot; via NASA — Artemis</p>
 

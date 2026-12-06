@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWC1YUnVKNHZa
 site: "https://news.google.com/search?q=psychic&hl=en-US&gl=US&ceid=US:en"
 teaser: "Boulder psychic scammer arrested again, this time for alleged $900,000 con Westword"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/boulder-psychic-scammer-arrested-again-this-time-for-alleged-cd36cf16/Boulder-Colorado-ca.-1900.jpg"
+image_credit: "Detroit Publishing Co."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABoulder%2C_Colorado%2C_ca._1900.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=psychic&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 2, 2026 &middot; via Google News — psychic</p>
 

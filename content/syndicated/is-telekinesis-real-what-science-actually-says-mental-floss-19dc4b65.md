@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xMXB0eEJtWlUy
 site: "https://news.google.com/search?q=telekinesis&hl=en-US&gl=US&ceid=US:en"
 teaser: "Is Telekinesis Real? What Science Actually Says Mental Floss"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/is-telekinesis-real-what-science-actually-says-mental-floss-19dc4b65/Telekinesis-Science-Skepticism-and-Human-Potential-interview-at-World-News-54636.jpg"
+image_credit: "Miroslaw Magola alias Magneticman"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ATelekinesis_Science_Skepticism_and_Human_Potential_interview_at_World_News_%2854636302174%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=telekinesis&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; October 7, 2026 &middot; via Google News — telekinesis</p>
 

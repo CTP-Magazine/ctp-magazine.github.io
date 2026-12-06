@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fenvs.2026.2018528"
 site: "https://www.frontiersin.org/journals/environmental-science/"
 teaser: "IntroductionThe soil fractions responsible for Na+ adsorption after decades of fertilisation are poorly understood. We investigated how 45 years of fertilisation (1978–2023) affected soil Na+ buffering and the organic and mineral fractions involved.MethodsSoils from three long-term treatments were …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/long-term-fertilization-effects-on-na-adsorption-as-influenc-4fbe1379/La-Posa-Long-Term-Visitor-Area-49399883862-.jpg"
+image_credit: "BLMArizona"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALa_Posa_Long_Term_Visitor_Area_%2849399883862%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/environmental-science/">Frontiers Media</a> &middot; December 3, 2026 &middot; via Frontiers in Environmental Science</p>
 

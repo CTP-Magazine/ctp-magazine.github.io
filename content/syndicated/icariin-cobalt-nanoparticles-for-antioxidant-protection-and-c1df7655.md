@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fbioe.2026.2053250"
 site: "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/"
 teaser: "IntroductionOxidative stress and cellular senescence impair osteogenic differentiation. This study assessed the potential of icariin–metal particles to preserve osteogenic differentiation.Methods Icariin (ICA) was assembled separately with Ca2⁺, Co2⁺, Mg2⁺, or Zn2⁺. Particle morphology, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/icariin-cobalt-nanoparticles-for-antioxidant-protection-and-c1df7655/Antioxidant-Protection-Experiment-Container-Deinstallation-iss068e021831-.jpg"
+image_credit: "NASA Johnson Space Center / Nicole Mann"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAntioxidant_Protection_Experiment_Container_Deinstallation_%28iss068e021831%29.jpeg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/bioengineering-and-biotechnology/">Frontiers Media</a> &middot; December 3, 2026 &middot; via Frontiers in Bioengineering and Biotechnology</p>
 

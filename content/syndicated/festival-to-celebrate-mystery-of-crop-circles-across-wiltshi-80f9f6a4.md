@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pM0d0eHlXczFm
 site: "https://news.google.com/search?q=crop%20circles&hl=en-US&gl=US&ceid=US:en"
 teaser: "Festival to celebrate mystery of crop circles across Wiltshire BBC"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/festival-to-celebrate-mystery-of-crop-circles-across-wiltshi-80f9f6a4/MU-KPB-036-Tales-of-Mystery-and-Imagination-by-Edgar-Allan-Poe-page-249-crop-.jpg"
+image_credit: "Edgar Allan Poe"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMU_KPB_036_Tales_of_Mystery_and_Imagination_by_Edgar_Allan_Poe_%28page_249_crop%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=crop%20circles&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; July 17, 2026 &middot; via Google News — crop circles</p>
 

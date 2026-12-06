@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPNklBbGZIRTdQ
 site: "https://news.google.com/search?q=ancient%20civilizations&hl=en-US&gl=US&ceid=US:en"
 teaser: "From Sumer to Homer: How Ancient Civilizations Imagined the Faces of Their Gods GreekReporter.com"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/from-sumer-to-homer-how-ancient-civilizations-imagined-the-f-91c800e3/Homer-and-the-Ancient-Poets-Blake.jpg"
+image_credit: "William Blake"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHomer_and_the_Ancient_Poets_Blake.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=ancient%20civilizations&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 2, 2026 &middot; via Google News — ancient civilizations</p>
 

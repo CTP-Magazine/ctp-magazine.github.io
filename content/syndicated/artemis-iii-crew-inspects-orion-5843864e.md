@@ -9,6 +9,12 @@ original_url: "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orio
 site: "https://www.nasa.gov/"
 teaser: "NASA/Kim Shiflett In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/artemis-iii-crew-inspects-orion-5843864e/Artemis-III-Crew-Visit-to-KSC-KSC-20261117-PH-KLS01-0016-.jpg"
+image_credit: "NASA Kennedy Space Center / NASA/Kim Shiflett"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AArtemis_III_Crew_Visit_to_KSC_%28KSC-20261117-PH-KLS01_0016%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/">NASA</a> &middot; December 4, 2026 &middot; via NASA Breaking News</p>
 

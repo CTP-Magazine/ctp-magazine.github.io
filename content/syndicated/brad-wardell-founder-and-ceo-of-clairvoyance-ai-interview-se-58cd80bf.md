@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdFRhTzVET05U
 site: "https://news.google.com/search?q=clairvoyance&hl=en-US&gl=US&ceid=US:en"
 teaser: "Brad Wardell, Founder and CEO of Clairvoyance AI – Interview Series Unite.AI"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/brad-wardell-founder-and-ceo-of-clairvoyance-ai-interview-se-58cd80bf/Interview-with-the-vampire-serie..jpg"
+image_credit: "Emilysirena"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AInterview_with_the_vampire_serie..jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=clairvoyance&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; November 20, 2026 &middot; via Google News — clairvoyance</p>
 

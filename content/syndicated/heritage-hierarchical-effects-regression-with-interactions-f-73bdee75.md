@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal
 site: "https://journals.plos.org/ploscompbiol/"
 teaser: "by Abdoul Oudouss Diakité, Anne-Marie Madore, Celia M. T. Greenwood, Catherine Laprise Standard GWAS marginal models fail to capture indirect genetic effects from relatives. While family-based designs offer a way to study these effects, they often oversimplify familial dependence by modeling it …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/heritage-hierarchical-effects-regression-with-interactions-f-73bdee75/Haplotype-analysis-of-sickle-cell-trait.jpg"
+image_credit: "Tony Allison"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHaplotype_analysis_of_sickle-cell_trait.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/ploscompbiol/">PLOS</a> &middot; December 4, 2026 &middot; via PLOS Computational Biology</p>
 

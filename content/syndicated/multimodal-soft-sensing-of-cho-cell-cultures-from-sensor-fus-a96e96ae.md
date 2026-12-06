@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fbioe.2026.1995692"
 site: "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/"
 teaser: "IntroductionData-driven soft sensors can provide continuous estimates of key variables in mammalian cell cultures, but apparent predictive performance may reflect temporal trajectories rather than culture-specific information.MethodsWe developed and applied a validation strategy for multimodal soft …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/multimodal-soft-sensing-of-cho-cell-cultures-from-sensor-fus-a96e96ae/Eurofighter-sensor-fusion.jpg"
+image_credit: "unknown, maybe Chris Worning"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AEurofighter_sensor_fusion.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/bioengineering-and-biotechnology/">Frontiers Media</a> &middot; December 3, 2026 &middot; via Frontiers in Bioengineering and Biotechnology</p>
 

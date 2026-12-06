@@ -9,6 +9,12 @@ original_url: "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74
 site: "https://www.nasa.gov/missions/station/"
 teaser: "4 Min Read Expedition 74 Crew Reflects on Mission, Honors Teams on Earth Awardees, Expedition 74 crew members, and NASA Johnson Space Center leadership at Space Center Houston for the Expedition 74 Debrief and Award Ceremony on Nov. 17, 2026. Credits: NASA/Bill Stafford Awardees, Expedition 74 crew …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/expedition-74-crew-reflects-on-mission-honors-teams-on-earth-3c97d85a/Expedition-25-crew-portrait.jpg"
+image_credit: "NASA/Crew of Expedition 25"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AExpedition_25_crew_portrait.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/missions/station/">NASA</a> &middot; December 2, 2026 &middot; via NASA — International Space Station</p>
 

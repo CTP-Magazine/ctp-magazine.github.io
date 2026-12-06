@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40a3RQbUc5cmlG
 site: "https://news.google.com/search?q=artificial%20general%20intelligence&hl=en-US&gl=US&ceid=US:en"
 teaser: "AGI: A Point of No Return? The Rapid City Post"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/agi-a-point-of-no-return-the-rapid-city-post-566ddfe0/Dell-City-Post-Office.jpg"
+image_credit: "WhisperToMe"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ADell_City_Post_Office.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=artificial%20general%20intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — artificial general intelligence</p>
 

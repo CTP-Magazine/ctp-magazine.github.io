@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdEZwMHEyTmVi
 site: "https://news.google.com/search?q=UFO%20disclosure&hl=en-US&gl=US&ceid=US:en"
 teaser: "Latest UFO Files Reveal Bizarre 1957 Encounter off Martha’s Vineyard LAmag"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/latest-ufo-files-reveal-bizarre-1957-encounter-off-martha-s-425dfa86/UFO-files-New-Zealand-Defence-Force-Wellington-Museum-Wellington-NZ-DSC00010.jpg"
+image_credit: "Daderot"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AUFO_files%2C_New_Zealand_Defence_Force_-_Wellington_Museum_-_Wellington%2C_NZ_DSC00010.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=UFO%20disclosure&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; November 30, 2026 &middot; via Google News — UFO disclosure</p>
 

@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYlJyMUJYX2l1
 site: "https://news.google.com/search?q=afterlife&hl=en-US&gl=US&ceid=US:en"
 teaser: "'Afterlife With Archie' Adds 12 To Recurring Cast Deadline"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/afterlife-with-archie-adds-12-to-recurring-cast-deadline-149b6775/Below-the-Deadline-1929-.jpg"
+image_credit: "J. P. McGowan"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABelow_the_Deadline_%281929%29.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=afterlife&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — afterlife</p>
 

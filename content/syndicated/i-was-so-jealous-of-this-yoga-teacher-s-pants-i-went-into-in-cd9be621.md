@@ -9,6 +9,12 @@ original_url: "https://www.yogajournal.com/lifestyle/wide-leg-yoga-pants-search/
 site: "https://www.yogajournal.com/"
 teaser: "I'll never give up hope on finding the perfect yoga pants. The post I Was So Jealous of This Yoga Teacher’s Pants, I Went Into Investigation Mode to Find Them appeared first on Yoga Journal ."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/i-was-so-jealous-of-this-yoga-teacher-s-pants-i-went-into-in-cd9be621/Aside-he-turn-d-for-envy-yet-with-jealous-leer-malign-eyd-them-askance-by-James-.jpg"
+image_credit: "James Gillray"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAside_he_turn%27d_for_envy%2C_yet_with_jealous_leer_malign%2C_eyd_them_askance_by_James_Gillray.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.yogajournal.com/">Yoga Journal</a> &middot; December 4, 2026 &middot; via Yoga Journal</p>
 

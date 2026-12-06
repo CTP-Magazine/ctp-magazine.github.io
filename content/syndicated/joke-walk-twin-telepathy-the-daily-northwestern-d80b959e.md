@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdndaRmd0ZEFP
 site: "https://news.google.com/search?q=telepathy&hl=en-US&gl=US&ceid=US:en"
 teaser: "Joke Walk: Twin telepathy The Daily Northwestern"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/joke-walk-twin-telepathy-the-daily-northwestern-d80b959e/Twin-Peaks-Fire-Walk-with-Me-horizontal-orange-logo.jpg"
+image_credit: "Marmolejo1489"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ATwin_Peaks_Fire_Walk_with_Me_horizontal_orange_logo.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=telepathy&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; October 13, 2026 &middot; via Google News — telepathy</p>
 

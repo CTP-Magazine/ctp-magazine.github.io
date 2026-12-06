@@ -9,6 +9,12 @@ original_url: "https://exopolitics.org/awakened-guardians-responding-to-satanist
 site: "https://exopolitics.org/"
 teaser: "What did an aerospace employee known only as “Mr. X” say he found inside a guarded vault? Kerry Cassidy joins Dr. Michael Salla on Exopolitics Today to revisit one of Project Camelot’s earliest interviews. She recalls how Mr. X described cataloging boxes of UFO photographs, documents, and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/awakened-guardians-responding-to-satanists-luciferians-repti-8b27f694/View-of-the-blade-of-the-Honour-Sabre-of-the-Awakened-Lion.jpg"
+image_credit: "Unknown authorUnknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AView_of_the_blade_of_the_Honour_Sabre_of_the_Awakened_Lion.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://exopolitics.org/">Exopolitics</a> &middot; December 4, 2026 &middot; via Exopolitics</p>
 

@@ -9,6 +9,12 @@ original_url: "https://cleantechnica.com/2026/12/05/h2haul-hydrogen-truck-trial-
 site: "https://cleantechnica.com/"
 teaser: "Europe’s H2Haul project failed to demonstrate commercially viable hydrogen trucking. It had a €28.1 million budget, took 95 months instead of the planned 60, and reported barely one-fifth of the driving target its own coordinator had identified as evidence of viability. The weak result persisted …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/europe-s-28-million-hydrogen-truck-trial-was-late-underused-c183b01d/Africa-and-Europe-from-a-Million-Miles-Away.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAfrica_and_Europe_from_a_Million_Miles_Away.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://cleantechnica.com/">CleanTechnica</a> &middot; December 5, 2026 &middot; via CleanTechnica</p>
 

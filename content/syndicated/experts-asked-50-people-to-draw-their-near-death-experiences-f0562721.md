@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZlhIVjlZamgx
 site: "https://news.google.com/search?q=near-death%20experience&hl=en-US&gl=US&ceid=US:en"
 teaser: "Experts asked 50 people to draw their near-death experiences – and the strangest pattern emerged BBC Science Focus Magazine"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/experts-asked-50-people-to-draw-their-near-death-experiences-f0562721/Focus-Ukrainian-magazine-office.jpg"
+image_credit: "Votanik"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFocus_%28Ukrainian_magazine%29_office.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=near-death%20experience&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; November 20, 2026 &middot; via Google News — near-death experience</p>
 

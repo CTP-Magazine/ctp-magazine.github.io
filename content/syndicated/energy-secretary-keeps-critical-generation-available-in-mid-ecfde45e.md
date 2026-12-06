@@ -9,6 +9,12 @@ original_url: "https://www.energy.gov/articles/energy-secretary-keeps-critical-g
 site: "https://www.energy.gov/"
 teaser: "Emergency order keeps critical generation available to power Americans in the mid-Atlantic region of the United States"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/energy-secretary-keeps-critical-generation-available-in-mid-ecfde45e/The-Mid-Atlantic-States-2.jpg"
+image_credit: "CarolinaMan2002"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AThe_Mid-Atlantic_States_2.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.energy.gov/">US Department of Energy</a> &middot; November 20, 2026 &middot; via US Department of Energy — main news</p>
 

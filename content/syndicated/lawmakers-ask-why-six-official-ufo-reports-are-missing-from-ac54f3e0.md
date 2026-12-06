@@ -9,6 +9,12 @@ original_url: "https://www.liberationtimes.com/home/lawmakers-ask-why-six-offici
 site: "https://www.liberationtimes.com/"
 teaser: "Five U.S. House members have asked the Defense Intelligence Agency (DIA) to release six UFO-related intelligence reports, including two linked to alleged encounters of a black triangular object by government personnel."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/lawmakers-ask-why-six-official-ufo-reports-are-missing-from-ac54f3e0/Pentagon-Ceremony-Salutes-Former-POWs-Missing-in-Action-DVIDS204905.jpg"
+image_credit: "Robert Ward"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APentagon_Ceremony_Salutes_Former_POWs%2C_Missing_in_Action_DVIDS204905.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.liberationtimes.com/">Liberation Times</a> &middot; November 29, 2026 &middot; via Liberation Times</p>
 

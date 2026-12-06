@@ -9,6 +9,12 @@ original_url: "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1461
 site: "https://www.bing.com/news/search?q=astronomy"
 teaser: "Planets, meteors, and an occultation greet us in the last month of the year, as Saturn takes center stage and the Geminids dazzle."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/december-2026-what-s-in-the-sky-this-month-11c8663c/ATAL-Sky-december-2024-1-.jpg"
+image_credit: "Michał Bulsa"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AATAL_Sky%2B_-_december_2024_%281%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.bing.com/news/search?q=astronomy">Bing News</a> &middot; November 30, 2026 &middot; via Bing News — astronomy</p>
 

@@ -9,6 +9,12 @@ original_url: "https://nautil.us/hundreds-of-black-holes-are-revealing-secrets-o
 site: "https://nautil.us/"
 teaser: "The answers to the biggest questions about black holes may finally be answered The post Hundreds of Black Holes Are Revealing Secrets of the Universe appeared first on Nautilus ."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/hundreds-of-black-holes-are-revealing-secrets-of-the-univers-97bc3cbd/Monument-to-the-Black-Hundred.jpg"
+image_credit: "Unknown authorUnknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMonument_to_the_Black_Hundred.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://nautil.us/">Nautilus</a> &middot; December 4, 2026 &middot; via Nautilus</p>
 

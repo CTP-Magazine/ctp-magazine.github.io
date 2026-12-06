@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxONGxkTnVsMTg0
 site: "https://news.google.com/search?q=unidentified%20flying%20object&hl=en-US&gl=US&ceid=US:en"
 teaser: "China tests alien-like hollow aircraft resembling UFO flight in Pentagon files South China Morning Post"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/china-tests-alien-like-hollow-aircraft-resembling-ufo-flight-b4d855b4/Ejection-seart-test-from-YF-4J-Phantom-at-China-Lake-1987.jpg"
+image_credit: "U.S. Navy"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AEjection_seart_test_from_YF-4J_Phantom_at_China_Lake_1987.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=unidentified%20flying%20object&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — unidentified flying object</p>
 

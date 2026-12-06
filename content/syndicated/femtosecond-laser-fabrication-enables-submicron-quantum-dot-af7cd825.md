@@ -9,6 +9,12 @@ original_url: "https://www.nanowerk.com/nanotechnology-news3/newsid=70729.php?ut
 site: "https://www.nanowerk.com/"
 teaser: "A femtosecond laser technique produces quantum dot pixels as small as 700 nanometers, paving the way for high-resolution micro-LED and AR/VR displays."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/femtosecond-laser-fabrication-enables-submicron-quantum-dot-af7cd825/LED-displays-made-in-USSR.jpg"
+image_credit: "Dmitry G"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALED_displays_made_in_USSR.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nanowerk.com/">Nanowerk</a> &middot; December 4, 2026 &middot; via Nanowerk</p>
 

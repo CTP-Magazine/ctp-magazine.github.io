@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWY0o0am42dHE3
 site: "https://news.google.com/search?q=quantum%20computing&hl=en-US&gl=US&ceid=US:en"
 teaser: "AI, quantum computing and encryption security explained CNBC What is the threat to online security and how worried should we be? BBC NSA advises immediate transition to quantum-safe crypto. What you should know. Ars Technica"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ai-quantum-computing-and-encryption-security-explained-cnbc-524127ae/Encryption-examples-8.jpg"
+image_credit: "Own work"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AEncryption_examples-8.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=quantum%20computing&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 3, 2026 &middot; via Google News — quantum computing</p>
 

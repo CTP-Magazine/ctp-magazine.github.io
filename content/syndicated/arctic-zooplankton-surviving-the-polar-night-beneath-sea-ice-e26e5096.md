@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVnpSdHcwcXpa
 site: "https://news.google.com/search?q=marine%20biology&hl=en-US&gl=US&ceid=US:en"
 teaser: "Arctic zooplankton: Surviving the polar night beneath sea ice Phys.org"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/arctic-zooplankton-surviving-the-polar-night-beneath-sea-ice-e26e5096/Spring-polar-night.jpg"
+image_credit: "А. А. Борисов"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASpring_polar_night.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=marine%20biology&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — marine biology</p>
 

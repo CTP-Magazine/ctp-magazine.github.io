@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/plosbiology/article?id=10.1371/journal.
 site: "https://journals.plos.org/plosbiology/"
 teaser: "by Lin-Xing Wei, Hai-Ning Wang, Meng-Nan Hu, Fang Yuan, Shuang-Yi Hu, Ru-Fei Lin, Yu-Xuan Li, Simin Bi, Cheng Zhang, Jinye Zhang, Yiping Sun, Qing Li, Minbiao Ji, Pu Wang, Wei Hua, Kun-Liang Guan, Yue Xiong, Dan Ye, Lei-Lei Chen Microglial proliferation and activation are hallmark features of …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/itaconate-restrains-microgliosis-to-limit-neuropathology-acr-e6ba27c8/Brain-model-in-Louis-Auzoux-Anatomie-clastique-catalogue-1869-.jpg"
+image_credit: "Louis Auzoux (catalogue and signed note)"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABrain_model_in_Louis_Auzoux%2C_Anatomie_clastique_catalogue_%281869%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/plosbiology/">PLOS</a> &middot; December 4, 2026 &middot; via PLOS Biology</p>
 

@@ -9,6 +9,12 @@ original_url: "https://galileocommission.org/galileo-commission-summit-xiii-book
 site: "https://www.galileocommission.org/"
 teaser: "The volume consists of essays by scientists and academics describing their own understanding of what it means to be a wise scientist. The essays include thoughts on their own field of study, such as a neuroscientist or social scientist, through the human qualities that are critical for wisdom in …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/galileo-commission-summit-xiii-book-launch-for-wisdom-in-sci-eee9689e/Secretary-Powell-Signs-GPS-Galileo-Agreement-at-U.S-E.U.-Summit.jpg"
+image_credit: "U.S. Embassy Dublin"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASecretary_Powell_Signs_GPS-Galileo_Agreement_at_U.S-E.U._Summit.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.galileocommission.org/">Galileo Commission (Scientific and Medical Network)</a> &middot; October 29, 2026 &middot; via Galileo Commission</p>
 

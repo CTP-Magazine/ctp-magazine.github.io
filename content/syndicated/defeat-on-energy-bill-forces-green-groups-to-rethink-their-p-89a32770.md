@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbURmOXJRMVZq
 site: "https://news.google.com/search?q=renewable%20energy&hl=en-US&gl=US&ceid=US:en"
 teaser: "Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook The New York Times"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/defeat-on-energy-bill-forces-green-groups-to-rethink-their-p-89a32770/Chicago-Bears-defeat-New-York-Giants-Oct.14-1928.jpg"
+image_credit: "Chicago Tribune"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AChicago_Bears_defeat_New_York_Giants%2C_Oct.14%2C_1928.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=renewable%20energy&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 5, 2026 &middot; via Google News — renewable energy</p>
 

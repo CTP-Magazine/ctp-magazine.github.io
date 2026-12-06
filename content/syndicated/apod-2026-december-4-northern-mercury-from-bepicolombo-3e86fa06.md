@@ -9,6 +9,12 @@ original_url: "https://science.nasa.gov/image-article/apod-2026-december-4-north
 site: "https://www.nasa.gov/"
 teaser: "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/apod-2026-december-4-northern-mercury-from-bepicolombo-3e86fa06/Northern-Hemisphere-Temperatures-Mild-in-December-2006-Image-of-the-Day-DVIDS857.jpg"
+image_credit: "Glenn Research Center"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ANorthern_Hemisphere_Temperatures_Mild_in_December_2006%2C_Image_of_the_Day_DVIDS857308.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/">NASA</a> &middot; December 4, 2026 &middot; via NASA — main news feed</p>
 

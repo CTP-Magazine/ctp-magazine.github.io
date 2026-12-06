@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fenvs.2026.2023297"
 site: "https://www.frontiersin.org/journals/environmental-science/"
 teaser: "PurposeConstructed Technosols require control of initial mixture pH and its persistence during early development. We quantified pH nonadditivity, evaluated Acid and Base Neutralization Capacity (ABNC) descriptors, and measured four-week responses to synthetic exudates and vegetation. Materials and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/formulating-ph-in-constructed-technosols-nonadditive-mixing-58df7f82/PP-film-caps-stability-classes.jpg"
+image_credit: "Elcap"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APP-film-caps-stability_classes.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/environmental-science/">Frontiers Media</a> &middot; December 4, 2026 &middot; via Frontiers in Environmental Science</p>
 

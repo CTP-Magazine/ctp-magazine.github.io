@@ -9,6 +9,12 @@ original_url: "https://galileocommission.org/james-glattfelder-the-sapient-cosmo
 site: "https://www.galileocommission.org/"
 teaser: "What if the polycrisis we are facing is, at its root, a spiritual crisis?"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/james-glattfelder-the-sapient-cosmos-towards-a-deeper-unders-bdb376fe/Lake-Sylvan-towards-Cosmos-Peaks-and-Turret-Head.jpg"
+image_credit: "Pseudopanax at English Wikipedia"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALake_Sylvan_towards_Cosmos_Peaks_and_Turret_Head.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.galileocommission.org/">Galileo Commission (Scientific and Medical Network)</a> &middot; July 7, 2026 &middot; via Galileo Commission</p>
 

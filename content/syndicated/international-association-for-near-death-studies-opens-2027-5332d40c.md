@@ -9,6 +9,12 @@ original_url: "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1316
 site: "https://www.bing.com/news/search?q=near-death+experience"
 teaser: "DURHAM, NC, UNITED STATES, December 1, 2026 / EINPresswire.com / — The International Association for Near-Death Studies (IANDS) has opened its 2027 Annual Conference Call for Proposals, which will ..."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/international-association-for-near-death-studies-opens-2027-5332d40c/International-Working-Men-s-Association-card-of-membership.jpg"
+image_credit: "The New York Public Library"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AInternational_Working_Men%27s_Association_card_of_membership.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.bing.com/news/search?q=near-death+experience">Bing News</a> &middot; December 1, 2026 &middot; via Bing News — near-death experience</p>
 

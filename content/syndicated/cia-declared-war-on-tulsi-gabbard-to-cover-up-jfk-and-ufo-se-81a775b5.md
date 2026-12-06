@@ -9,6 +9,12 @@ original_url: "https://exopolitics.org/cia-declared-war-on-tulsi-gabbard-to-cove
 site: "https://exopolitics.org/"
 teaser: "Could the JFK assassination be linked to modern UFO disclosure? Dr. Michael Salla examines the evidence for a covert connection. In this Exopolitics Today update, Dr. Salla reviews the latest claims regarding the JFK assassination and its potential intersection with extraterrestrial presence. The …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/cia-declared-war-on-tulsi-gabbard-to-cover-up-jfk-and-ufo-se-81a775b5/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg"
+image_credit: "United States Air Force"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://exopolitics.org/">Exopolitics</a> &middot; December 5, 2026 &middot; via Exopolitics</p>
 

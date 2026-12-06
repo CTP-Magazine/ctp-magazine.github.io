@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWE5ldnRwVzFq
 site: "https://news.google.com/search?q=telekinesis&hl=en-US&gl=US&ceid=US:en"
 teaser: "Copyright lawsuit against Travis Scott, SZA, and Future over ‘Telekinesis’ dropped Music Business Worldwide"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/copyright-lawsuit-against-travis-scott-sza-and-future-over-t-15e20ecd/Beatrix-daughter-of-Philip-of-Swabia-files-a-lawsuit-against-her-father-s-murder.jpg"
+image_credit: "Emil Nietzsch Sohn"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABeatrix%2C_daughter_of_Philip_of_Swabia%2C_files_a_lawsuit_against_her_father%27s_murderer%2C_1208.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=telekinesis&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; June 4, 2026 &middot; via Google News — telekinesis</p>
 

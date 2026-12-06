@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fnins.2026.1979486"
 site: "https://www.frontiersin.org/journals/neuroscience/"
 teaser: "ObjectiveTo examine whether two action-video organization formats discrete-maneuvers (DM) and continuous-runs (CR) are differentially associated with post-observation action working-memory performance and cortical hemodynamic responses in elite halfpipe snowboarders.MethodsTwelve national-level …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/effects-of-viewing-discrete-versus-continuous-action-videos-218827d0/Infrared-spectroscopy-of-Dexamethasone.jpg"
+image_credit: "Inventor: Shing Fung Chow"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AInfrared_spectroscopy_of_Dexamethasone.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/neuroscience/">Frontiers Media</a> &middot; December 3, 2026 &middot; via Frontiers in Neuroscience</p>
 

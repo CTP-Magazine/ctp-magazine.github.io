@@ -9,6 +9,12 @@ original_url: "https://spectrum.ieee.org/ieee-president-note-december-2026"
 site: "https://spectrum.ieee.org/"
 teaser: "IEEE is the world’s largest technical professional organization, yet that distinction understates the breadth of what this community accomplishes. Serving as your 2026 president has been one of the greatest honors of my professional life, and it has offered a rare vantage point to witness the full …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ieee-president-s-note-a-global-enterprise-a-shared-mission-fdd770ed/President-Barack-Obama.jpg"
+image_credit: "Official White House Photo by Pete Souza"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APresident_Barack_Obama.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://spectrum.ieee.org/">IEEE</a> &middot; December 1, 2026 &middot; via IEEE Spectrum</p>
 

@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb3A5U0NzVnhu
 site: "https://news.google.com/search?q=REM%20sleep&hl=en-US&gl=US&ceid=US:en"
 teaser: "Researchers Pinpoint Brain Region Involved in Human REM Sleep Technology Networks"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/researchers-pinpoint-brain-region-involved-in-human-rem-slee-aafe1a29/Rem-vs-NREM-sleep.jpg"
+image_credit: "Navreettks"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARem_vs_NREM_sleep.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=REM%20sleep&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 1, 2026 &middot; via Google News — REM sleep</p>
 

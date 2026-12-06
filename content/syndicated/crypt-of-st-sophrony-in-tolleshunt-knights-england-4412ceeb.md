@@ -9,6 +9,12 @@ original_url: "https://www.atlasobscura.com/places/crypt-of-st-sophrony"
 site: "https://www.atlasobscura.com/"
 teaser: "Elder - now Saint - Sophrony Sakharov founded the Monastery of St John the Baptist in Essex in the 1950s. It is the oldest Orthodox monastic community in Britain. It is rare due to the fact that monks and nuns live together on its grounds, on top of that, being open to visitors. Being a living link …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/crypt-of-st-sophrony-in-tolleshunt-knights-england-4412ceeb/Henry-Swinburne-Crypt-of-St-Oswald-s-Church-Malpas-England-B1977.14.3879-Yale-Ce.jpg"
+image_credit: "Henry Swinburne"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHenry_Swinburne_-_Crypt_of_St_Oswald%27s_Church%2C_Malpas%2C_England_-_B1977.14.3879_-_Yale_Center_for_British_Art.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.atlasobscura.com/">Atlas Obscura</a> &middot; December 4, 2026 &middot; via Atlas Obscura</p>
 

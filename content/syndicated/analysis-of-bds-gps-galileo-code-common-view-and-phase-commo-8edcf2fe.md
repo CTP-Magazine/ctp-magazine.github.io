@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fspas.2026.2060019"
 site: "https://www.frontiersin.org/journals/astronomy-and-space-sciences/"
 teaser: "GNSS common view time transfer is a widely adopted technique for high-precision remote time comparison. Common view time transfer can be divided into two categories, namely, code based common view and carrier phase common view. In this study, we make a comprehensive analysis on the two categories …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/analysis-of-bds-gps-galileo-code-common-view-and-phase-commo-8edcf2fe/Gps-compass-galileo-frequency-allocation-Asimsky-05-2008.jpg"
+image_credit: "Asimsky (talk)"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AGps_compass_galileo_frequency_allocation_Asimsky_05_2008.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/astronomy-and-space-sciences/">Frontiers Media</a> &middot; December 3, 2026 &middot; via Frontiers — Astronomy and Space Sciences</p>
 

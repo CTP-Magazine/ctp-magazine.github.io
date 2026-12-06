@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcHktUmZkNERi
 site: "https://news.google.com/search?q=cryonics&hl=en-US&gl=US&ceid=US:en"
 teaser: "Frozen dreams: Walt Disney, pop culture and the science of cryonics DW.com"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/frozen-dreams-walt-disney-pop-culture-and-the-science-of-cry-23f534da/Frozen-Dream.jpg"
+image_credit: "Chragnes"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFrozen_Dream.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=cryonics&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — cryonics</p>
 

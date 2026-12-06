@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMif0FVX3lxTE16RF9xcHlCZzk0
 site: "https://news.google.com/search?q=fusion%20energy&hl=en-US&gl=US&ceid=US:en"
 teaser: "EU launches fusion energy strategy World Nuclear News"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/eu-launches-fusion-energy-strategy-world-nuclear-news-1d4df5f6/Fakir-Mahbub-Anam-Swapan-at-Nuclear-Energy-Strategy-roundtable-in-Ishwardi-2026-.jpg"
+image_credit: "Press Information Department"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFakir_Mahbub_Anam_Swapan_at_Nuclear_Energy_Strategy_roundtable_in_Ishwardi%2C_2026-06-12.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=fusion%20energy&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — fusion energy</p>
 

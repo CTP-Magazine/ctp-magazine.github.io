@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1996051"
 site: "https://www.frontiersin.org/journals/psychology/sections/consciousness-research/"
 teaser: "Insomnia is increasingly understood as a disorder of insufficient de-arousal involving interacting cognitive-emotional and physiological processes. Mindfulness-based approaches may reduce insomnia by modifying attentional and metacognitive responses to wakefulness; however, prevailing theoretical …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/embodied-mindfulness-for-sleep-disturbance-in-psychotherapy-bfd5e8bd/Metacognitive-emotional-regulation-concept-model.jpg"
+image_credit: "Elina.jean.r"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMetacognitive_emotional_regulation_concept_model.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/psychology/sections/consciousness-research/">Frontiers Media</a> &middot; November 26, 2026 &middot; via Frontiers in Psychology — Consciousness Research</p>
 

@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XT3RjcnQ0OF9Z
 site: "https://news.google.com/search?q=interstellar%20travel&hl=en-US&gl=US&ceid=US:en"
 teaser: "Interstellar solar sails hit a bizarre problem at 75% of light speed Science Daily"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/interstellar-solar-sails-hit-a-bizarre-problem-at-75-of-ligh-66ce47ba/Solar-sail-material.jpg"
+image_credit: "NASA/Marshall Space Flight Center"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASolar_sail_material.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=interstellar%20travel&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; November 22, 2026 &middot; via Google News — interstellar travel</p>
 

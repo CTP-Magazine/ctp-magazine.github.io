@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMikAJBVV95cUxPV1ZQYkhFei13
 site: "https://news.google.com/search?q=pyramids&hl=en-US&gl=US&ceid=US:en"
 teaser: "Archaeologists find evidence that the Egyptians built the pyramids using a highly advanced high-tech machine for its time MARCA"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/archaeologists-find-evidence-that-the-egyptians-built-the-py-36b5c941/Egyptian-Soviet-built-Tu-16-Badger.jpg"
+image_credit: "SSgt. Bill Thompson"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AEgyptian_%28Soviet_built%29_Tu-16_Badger.JPEG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=pyramids&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 3, 2026 &middot; via Google News — pyramids</p>
 

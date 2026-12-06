@@ -9,6 +9,12 @@ original_url: "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-o
 site: "https://www.pv-magazine.com/"
 teaser: "Fraunhofer ISE says 2 GW of four-hour battery storage could have reduced Germany’s record day-ahead price to €660 ($715)/MWh during a period of low wind generation, highlighting the role of short-duration storage in managing price spikes. The post Fraunhofer ISE says 2 GW of batteries could curb …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-powe-d9aeba93/Joseph-v-Fraunhofer.jpg"
+image_credit: "Unknown authorUnknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AJoseph_v_Fraunhofer.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.pv-magazine.com/">PV Magazine</a> &middot; December 5, 2026 &middot; via PV Magazine</p>
 

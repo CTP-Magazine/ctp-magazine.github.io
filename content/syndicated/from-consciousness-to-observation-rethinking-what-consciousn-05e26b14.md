@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDNORHdGc1VD
 site: "https://news.google.com/search?q=consciousness%20science&hl=en-US&gl=US&ceid=US:en"
 teaser: "From consciousness to observation: rethinking what consciousness science explains Frontiers"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/from-consciousness-to-observation-rethinking-what-consciousn-05e26b14/Explosion-of-the-Observation-Btv1b9036117m-f1-.jpg"
+image_credit: "Acme Newspicture"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AExplosion_of_the_Observation_%28Btv1b9036117m_f1%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=consciousness%20science&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; August 3, 2026 &middot; via Google News — consciousness science</p>
 

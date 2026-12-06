@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fevo.2026.2016501"
 site: "https://www.frontiersin.org/journals/ecology-and-evolution/"
 teaser: "The spatial distribution of forest soil carbon stocks and their influencing factors are an important basis for assessing regional forest carbon sinks. This study focused on the Langxiang Nature Reserve in China. Based on 214 soil samples collected in autumn 2024 and spring 2025, we measured soil …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/both-vegetation-types-and-spatial-environmental-factors-regu-c13e2c43/The-landslide-scar-and-the-zone-where-vegetation-was-stripped-by-the-resulting-t.jpg"
+image_credit: "U.S. Geological Survey/John Lyons"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AThe_landslide_scar_and_the_zone_where_vegetation_was_stripped_by_the_resulting_tsunami_are_both_visible_in_this_aerial_photo_of_Tracy_Arm_and_South_Sawyer_Glacier%2C_captured_on_August_13%2C_2025._U.S._Geological_Survey%2CJohn_Lyons.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/ecology-and-evolution/">Frontiers Media</a> &middot; December 3, 2026 &middot; via Frontiers in Ecology and Evolution</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fmars.2026.1988841"
 site: "https://www.frontiersin.org/journals/marine-science/"
 teaser: "Stable isotope mixing models are used widely to infer animal diets, but their reliability depends on the accuracy of the trophic discrimination factors (TDFs) that account for the isotopic differences between the consumers’ tissues and the assimilated diet. There are no dugong-specific TDFs. We …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/establishing-stable-isotope-trophic-discrimination-factors-f-2df281f8/Stable-Isotope-Y-12-1948-Oak-Ridge-9077321285-.jpg"
+image_credit: "doe-oakridge"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AStable_Isotope_Y-12_1948_Oak_Ridge_%289077321285%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/marine-science/">Frontiers Media</a> &middot; December 4, 2026 &middot; via Frontiers in Marine Science</p>
 

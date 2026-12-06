@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone
 site: "https://journals.plos.org/plosone/"
 teaser: "by Oludayo Michael Akinsola, Olusegun Olaniyi Adeniyi, Oladeji Bamidele, Oluyinka Opoola, David Oludare Omoniwa, Abdulmojeed Yakubu, Chitra Ramasamy, Malarmathi Muthusamy, Aranganoor Kannan Thiruvenkadan, Abdulraheem Arome Musa"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/correction-population-genomics-of-nigerian-goat-breeds-and-n-935e8e25/Mixed-breed-goat-with-kids.jpg"
+image_credit: "Myself (Adrian Pingstone)."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMixed_breed_goat_with_kids.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/plosone/">PLOS</a> &middot; December 4, 2026 &middot; via PLOS ONE</p>
 

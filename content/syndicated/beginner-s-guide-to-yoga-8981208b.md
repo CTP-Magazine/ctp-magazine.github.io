@@ -9,6 +9,12 @@ original_url: "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1461
 site: "https://www.bing.com/news/search?q=yoga"
 teaser: "Yoga can be a great experience for physical, mental, emotional and spiritual health. Here's everything you need to know before starting yoga, from how to prepare to what to bring."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/beginner-s-guide-to-yoga-8981208b/The-beginner-s-American-history-1898-151059588-.jpg"
+image_credit: "David Henry Montgomery"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AThe_beginner%27s_American_history_1898_%28151059588%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.bing.com/news/search?q=yoga">Bing News</a> &middot; August 23, 2024 &middot; via Bing News — yoga</p>
 

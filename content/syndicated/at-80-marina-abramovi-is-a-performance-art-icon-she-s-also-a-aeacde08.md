@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQUhsWHJKSXMx
 site: "https://news.google.com/search?q=healing%20crystals&hl=en-US&gl=US&ceid=US:en"
 teaser: "At 80, Marina Abramović is a performance art icon. She’s also, alas, a New Age guru selling drops, retreats, and ‘healing’ crystals. Meduza"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/at-80-marina-abramovi-is-a-performance-art-icon-she-s-also-a-aeacde08/Performance-art-2009-G2.jpg"
+image_credit: "George Chernilevsky"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APerformance_art_2009_G2.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=healing%20crystals&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 1, 2026 &middot; via Google News — healing crystals</p>
 

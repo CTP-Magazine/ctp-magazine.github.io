@@ -9,6 +9,12 @@ original_url: "https://www.nasa.gov/technology/space-comms/nasa-volunteers-track
 site: "https://www.nasa.gov/"
 teaser: "4 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) NASA’s Orion spacecraft captures the Moon and the Earth in one frame during the Artemis II crew’s deep space journey on the sixth day of the mission. Credit: NASA As NASA prepares for future Artemis missions and a …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-volunteers-tracked-artemis-ii-could-help-future-mission-bf36fb2e/Volunteers-Help-ESA-NASA-Mission-to-Discover-5-000-Comets-SVS14552-SOHO5000-stil.jpg"
+image_credit: "NASA's Scientific Visualization Studio - null"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AVolunteers_Help_ESA_%26_NASA_Mission_to_Discover_5%2C000_Comets_%28SVS14552_-_SOHO5000_still_inset2%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/">NASA</a> &middot; December 4, 2026 &middot; via NASA — main news feed</p>
 

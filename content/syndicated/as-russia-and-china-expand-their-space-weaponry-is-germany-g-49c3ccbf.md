@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiekFVX3lxTE05dUJRVWJ6cGRw
 site: "https://news.google.com/search?q=space&hl=en-US&gl=US&ceid=US:en"
 teaser: "As Russia and China expand their space weaponry, is Germany gearing up for a space war? DW.com"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/as-russia-and-china-expand-their-space-weaponry-is-germany-g-49c3ccbf/Comparison-of-life-expectancy-in-USA-China-Russia-ru.jpg"
+image_credit: "Lady3mlnm"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AComparison_of_life_expectancy_in_USA_China_Russia_-ru.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=space&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — space</p>
 

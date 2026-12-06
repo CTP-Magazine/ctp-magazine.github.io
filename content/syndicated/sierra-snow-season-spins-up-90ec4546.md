@@ -9,6 +9,12 @@ original_url: "https://science.nasa.gov/earth/earth-observatory/sierra-snow-seas
 site: "https://www.nasa.gov/technology/"
 teaser: "Earth Observatory Science Earth Observatory Sierra Snow Season Spins Up Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/sierra-snow-season-spins-up-90ec4546/Sierra-Snow-Season-Spins-Up-1512690-2-.jpg"
+image_credit: "NASA Earth Observatory/Michala Garrison"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASierra_Snow_Season_Spins_Up_%281512690_-_2%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/technology/">NASA</a> &middot; November 18, 2026 &middot; via NASA — Technology</p>
 

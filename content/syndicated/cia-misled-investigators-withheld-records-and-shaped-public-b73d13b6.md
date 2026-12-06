@@ -9,6 +9,12 @@ original_url: "https://www.theblackvault.com/documentarchive/cia-misled-investig
 site: "https://www.theblackvault.com/documentarchive/"
 teaser: "The House Committee on Oversight and Government Reform’s Task Force on the Declassification of Federal Secrets released a staff report today examining the federal government’s handling of records related to the 1963 assassination of President John F. Kennedy, concluding that the statutory mandate …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/cia-misled-investigators-withheld-records-and-shaped-public-b73d13b6/Lippmann-Public-Opinion-title-page.jpg"
+image_credit: "Walter Lippmann"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALippmann_Public_Opinion_title_page.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.theblackvault.com/documentarchive/">The Black Vault (John Greenewald)</a> &middot; November 30, 2026 &middot; via The Black Vault — Document Archive</p>
 

@@ -9,6 +9,12 @@ original_url: "https://ieet.org/ieet-postdoctoral-fellow-cristiano-cali-wins-dou
 site: "https://ieet.org/"
 teaser: "[fsn_row][fsn_column width=\"12\"][fsn_text] IEET Postdoctoral Fellow at the University of Turin, Cristiano Calì, has been awarded a double prize from the AAPF (Professional Association of Philosophic Practice), a non-profit organization that promotes the application of philosophy and critical …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ieet-postdoctoral-fellow-cristiano-cal-wins-double-award-49099586/Postdoctoral-fellow.jpg"
+image_credit: "Bill Branson (Photographer)"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APostdoctoral_fellow.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://ieet.org/">Institute for Ethics and Emerging Technologies</a> &middot; June 20, 2023 &middot; via IEET</p>
 

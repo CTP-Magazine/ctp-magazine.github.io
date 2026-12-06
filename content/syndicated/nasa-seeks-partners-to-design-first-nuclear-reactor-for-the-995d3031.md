@@ -9,6 +9,12 @@ original_url: "https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-des
 site: "https://www.nasa.gov/technology/"
 teaser: "Artist’s concept of a nuclear fission power system on the Moon’s surface. Credit: NASA NASA is seeking industry partners to develop and test the first nuclear reactor designed to provide electricity on the Moon, a major step toward establishing a sustained human presence on the lunar surface. Lunar …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-995d3031/NASA-Seeks-Research-Proposals-for-Space-Technologies-to-Flight-Test-AFRC2017-007.jpg"
+image_credit: "NASA Armstrong Flight Research Center / NASA/Ken Ulbrich"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ANASA_Seeks_Research_Proposals_for_Space_Technologies_to_Flight_Test_%28AFRC2017-0078-003%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/technology/">NASA</a> &middot; November 23, 2026 &middot; via NASA — Technology</p>
 

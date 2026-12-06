@@ -9,6 +9,12 @@ original_url: "https://www.noaa.gov/news/as-el-nino-menaces-noaa-debuts-ocean-fo
 site: "https://www.noaa.gov/"
 teaser: "As El Nino menaces, NOAA debuts ocean forecast for northeast Pacific Marine heatwaves can drive up strandings of sea lions by disrupting their prey, increasing harmful algal blooms, and driving up strandings and mortality. (Image credit: NOAA Monterey Bay National Marine Sanctuary) Download Image …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/as-el-nino-menaces-noaa-debuts-ocean-forecast-for-northeast-b7b08bf0/January-2023-Northeast-Pacific-bomb-cyclone-path.jpg"
+image_credit: "‪BlueHypercane761"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AJanuary_2023_Northeast_Pacific_bomb_cyclone_path.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.noaa.gov/">NOAA</a> &middot; December 4, 2026 &middot; via NOAA — main news</p>
 

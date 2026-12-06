@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMingFBVV95cUxQOWxKUVA3YURB
 site: "https://news.google.com/search?q=paranormal&hl=en-US&gl=US&ceid=US:en"
 teaser: "Franchise: Paranormal Activity (Japan) Box Office Mojo"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/franchise-paranormal-activity-japan-box-office-mojo-66da1a65/Box-Japan-lacquer-Matsuoka-Museum-of-Art-Tokyo-Japan-DSC07405.jpg"
+image_credit: "Daderot"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABox%2C_Japan%2C_lacquer_-_Matsuoka_Museum_of_Art_-_Tokyo%2C_Japan_-_DSC07405.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=paranormal&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 5, 2026 &middot; via Google News — paranormal</p>
 

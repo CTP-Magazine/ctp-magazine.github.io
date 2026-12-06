@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fnhum.2026.1994784"
 site: "https://www.frontiersin.org/journals/human-neuroscience/"
 teaser: "Post-stroke upper-limb motor dysfunction is a major contributor to limitations in daily activities and rehabilitation outcomes. Objective, continuous, and clinically interpretable assessment is therefore essential for characterizing motor impairment, monitoring functional recovery, and supporting …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/intelligent-assessment-of-post-stroke-upper-limb-motor-funct-15239fec/Post-Fire-Assessment-51842414143-.jpg"
+image_credit: "ShenandoahNPS"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APost_Fire_Assessment_%2851842414143%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/human-neuroscience/">Frontiers Media</a> &middot; December 2, 2026 &middot; via Frontiers in Human Neuroscience</p>
 

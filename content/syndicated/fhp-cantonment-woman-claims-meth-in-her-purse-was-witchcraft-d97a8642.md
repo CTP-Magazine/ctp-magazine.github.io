@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTHdlMFFUNHBQ
 site: "https://news.google.com/search?q=healing%20crystals&hl=en-US&gl=US&ceid=US:en"
 teaser: "FHP: Cantonment Woman Claims Meth In Her Purse Was Witchcraft Healing Crystals NorthEscambia.com"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/fhp-cantonment-woman-claims-meth-in-her-purse-was-witchcraft-d97a8642/Centenarian-woman-voting-in-12th-National-Parliament-Election-Mirpur-Cantonment-.jpg"
+image_credit: "Press Information Department"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACentenarian_woman_voting_in_12th_National_Parliament_Election%2C_Mirpur_Cantonment_Public_School_and_College_center%2C_Dhaka%2C_2024-01-07_%28PID-0011568%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=healing%20crystals&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; June 25, 2026 &middot; via Google News — healing crystals</p>
 

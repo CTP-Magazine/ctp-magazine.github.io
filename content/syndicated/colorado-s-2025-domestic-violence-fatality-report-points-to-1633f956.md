@@ -9,6 +9,12 @@ original_url: "https://theconversation.com/colorados-2025-domestic-violence-fata
 site: "https://theconversation.com/us/"
 teaser: "Murder-suicides are a small portion of overall suicides but account for more than 10% of total intimate partner violence-involved suicides. PBNJ Productions/Royalty Free via Getty Images For the first time in the eight years since data has been collected , more perpetrators of domestic violence …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/colorado-s-2025-domestic-violence-fatality-report-points-to-1633f956/MCCS-Okinawa-hosts-Karaoke-night-to-kick-off-Domestic-Violence-Awareness-Month-2.jpg"
+image_credit: "U.S. Marine Corps photo by Cpl. Thomas Sheng"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMCCS_Okinawa_hosts_Karaoke_night_to_kick_off_Domestic_Violence_Awareness_Month_2025_%289356735%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://theconversation.com/us/">The Conversation</a> &middot; December 4, 2026 &middot; via The Conversation — US</p>
 

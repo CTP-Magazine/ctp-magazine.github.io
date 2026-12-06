@@ -9,6 +9,12 @@ original_url: "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemi
 site: "https://www.nasa.gov/missions/artemis/"
 teaser: "3 Min Read I Am Artemis: Patricia Ortiz Patricia Ortiz stands in front of a mural at NASA’s Armstrong Flight Research Center in Edwards, California, depicting the progress of NASA aviation and space exportation. Credits: NASA/Carla Escamilla When the Orion capsule reentered Earth’s atmosphere …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/i-am-artemis-patricia-ortiz-93275c8c/Patricia-Ortiz-Raptor-Monitoring-8043884724-.jpg"
+image_credit: "Arches National Park"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APatricia_Ortiz_-_Raptor_Monitoring_%288043884724%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/missions/artemis/">NASA</a> &middot; December 3, 2026 &middot; via NASA — Artemis</p>
 

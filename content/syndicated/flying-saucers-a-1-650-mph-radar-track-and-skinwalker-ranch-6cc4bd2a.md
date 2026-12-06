@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOXzhZZ0tDaUtT
 site: "https://news.google.com/search?q=unidentified%20flying%20object&hl=en-US&gl=US&ceid=US:en"
 teaser: "'Flying saucers,' a 1,650 mph radar track and Skinwalker Ranch troops: 10 wild finds in unsealed UFO files Fox News"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/flying-saucers-a-1-650-mph-radar-track-and-skinwalker-ranch-6cc4bd2a/SPG-55-Radar-track-guidance-and-capture-beam-relationships.jpg"
+image_credit: "U.S. Navy"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASPG-55_Radar_track%2C_guidance%2C_and_capture_beam_relationships.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=unidentified%20flying%20object&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; November 28, 2026 &middot; via Google News — unidentified flying object</p>
 

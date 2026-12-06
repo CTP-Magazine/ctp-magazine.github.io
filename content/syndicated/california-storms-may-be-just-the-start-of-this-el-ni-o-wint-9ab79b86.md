@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMioAFBVV95cUxNakcwM3E0MEZ3
 site: "https://news.google.com/search?q=extreme%20weather&hl=en-US&gl=US&ceid=US:en"
 teaser: "California storms may be just the start of this El Niño winter — here’s what to expect NBC News From floods to wildfires, how El Niño is driving severe weather around the world BBC Effects of the Strongest El Niño on Record Will Last Well Into 2027 Inside Climate News"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/california-storms-may-be-just-the-start-of-this-el-ni-o-wint-9ab79b86/California-Atmospheric-River-Storms-Captured-by-NASA-s-AIRS-PIA25597-.jpg"
+image_credit: "NASA/JPL-Caltech"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACalifornia_Atmospheric_River_Storms_Captured_by_NASA%27s_AIRS_%28PIA25597%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=extreme%20weather&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 3, 2026 &middot; via Google News — extreme weather</p>
 

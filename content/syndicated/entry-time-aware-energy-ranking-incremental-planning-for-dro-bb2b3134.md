@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/frobt.2026.2003820"
 site: "https://www.frontiersin.org/journals/robotics-and-ai/"
 teaser: "Time-varying winds, rugged terrain, and low air density couple route geometry with propulsion energy in high-altitude unmanned aerial vehicle (UAV) delivery. In this study, we propose Certified Energy-Ranking Incremental Planning (CERIP), which combines entry-time-aware spatiotemporal search, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/entry-time-aware-energy-ranking-incremental-planning-for-dro-bb2b3134/Rear-Entry-Hub-on-Wind-Turbine.jpg"
+image_credit: "Zkurth"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARear_Entry_Hub_on_Wind_Turbine.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/robotics-and-ai/">Frontiers Media</a> &middot; December 2, 2026 &middot; via Frontiers in Robotics and AI</p>
 

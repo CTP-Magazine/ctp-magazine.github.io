@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMDVyZ2cxYTdM
 site: "https://news.google.com/search?q=consciousness&hl=en-US&gl=US&ceid=US:en"
 teaser: "Animals Are Conscious, and Anthropomorphism Works. Let's Go Wild Psychology Today"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/animals-are-conscious-and-anthropomorphism-works-let-s-go-wi-9a99b3de/Evolutional-Ethics-and-Animal-Psychology-title-page.jpg"
+image_credit: "Edward Payson Evans"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AEvolutional_Ethics_and_Animal_Psychology_title_page.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=consciousness&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 3, 2026 &middot; via Google News — consciousness</p>
 

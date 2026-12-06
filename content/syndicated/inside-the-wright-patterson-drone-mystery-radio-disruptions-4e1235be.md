@@ -9,6 +9,12 @@ original_url: "https://www.theblackvault.com/documentarchive/inside-the-wrightpa
 site: "https://www.theblackvault.com/documentarchive/"
 teaser: "Newly released records detail synchronized drone formations, reported radio interference affecting military personnel, and FBI involvement in investigations that failed to identify the operators. Nearly two years after unauthorized drone activity prompted the closure of the airfield at …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/inside-the-wright-patterson-drone-mystery-radio-disruptions-4e1235be/Johnathan-Newman-tours-Wright-Patterson-AFB-exploring-military-capabilities-and-.jpg"
+image_credit: "Kristof Rixmann"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AJohnathan_Newman_tours_Wright-Patterson_AFB_exploring_military_capabilities_and_innovation.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.theblackvault.com/documentarchive/">The Black Vault (John Greenewald)</a> &middot; November 26, 2026 &middot; via The Black Vault — Document Archive</p>
 

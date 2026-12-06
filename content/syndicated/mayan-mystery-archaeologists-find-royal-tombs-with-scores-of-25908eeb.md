@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdk5vSHRhN1FQ
 site: "https://news.google.com/search?q=archaeology&hl=en-US&gl=US&ceid=US:en"
 teaser: "Mayan mystery: Archaeologists find royal tombs with scores of dead Euronews.com"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/mayan-mystery-archaeologists-find-royal-tombs-with-scores-of-25908eeb/John-Henry-Haynes.-Sepulchral-monument-royal-tombs-of-Phrygia-id.13993423-.jpg"
+image_credit: "John Henry Haynes"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AJohn_Henry_Haynes._Sepulchral_monument%2C_royal_tombs_of_Phrygia_%28id.13993423%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=archaeology&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 3, 2026 &middot; via Google News — archaeology</p>
 

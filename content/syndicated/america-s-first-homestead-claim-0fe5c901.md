@@ -9,6 +9,12 @@ original_url: "https://science.nasa.gov/earth/earth-observatory/americas-first-h
 site: "https://www.nasa.gov/earth/"
 teaser: "Earth Observatory Science Earth Observatory America’s First Homestead Claim Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/america-s-first-homestead-claim-0fe5c901/America-s-First-Homestead-Claim-1530965-oli2-20261005-lrg-.jpg"
+image_credit: "NASA Earth Observatory/Michala Garrison"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAmerica%E2%80%99s_First_Homestead_Claim_%281530965_-_oli2_20261005_lrg%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/earth/">NASA</a> &middot; December 3, 2026 &middot; via NASA Earth</p>
 

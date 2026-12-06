@@ -9,6 +9,12 @@ original_url: "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-do
 site: "https://www.nasa.gov/missions/artemis/"
 teaser: "NASA/Kim Shiflett NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25 engines will power the SLS …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/artemis-iii-astronaut-andre-douglas-visits-vab-fe21db59/NASA-astronaut-Andre-Douglas-ESA-European-Space-Agency-astronaut-Luca-Parmitano-.jpg"
+image_credit: "NASA/Robert Markowitz"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ANASA_astronaut_Andre_Douglas%2C_ESA_%28European_Space_Agency%29_astronaut_Luca_Parmitano%2C_and_NASA_astronauts_Randy_Bresnik_and_Frank_Rubio_take_a_photo_together_on_June_9%2C_2026_%28artemis-iii-crew-announced%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/missions/artemis/">NASA</a> &middot; November 27, 2026 &middot; via NASA — Artemis</p>
 

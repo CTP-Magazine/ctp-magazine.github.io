@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxPck9CLXJUc0RD
 site: "https://news.google.com/search?q=paranormal&hl=en-US&gl=US&ceid=US:en"
 teaser: "Broadway By Design: How PARANORMAL ACTIVITY Masters the Art of the Scare BroadwayWorld"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/broadway-by-design-how-paranormal-activity-masters-the-art-o-46913de2/Paranormal-activity-tshirt.jpg"
+image_credit: "Paranormalactivity"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AParanormal_activity_tshirt.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=paranormal&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 5, 2026 &middot; via Google News — paranormal</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.ufojoe.net/stratton-taylor-knapp/?utm_source=rss&utm_
 site: "https://www.ufojoe.net/"
 teaser: "\"If we don't know what it is, tell the American people we don't know what it is. Don't play these games.\" ~ Jay Stratton ~~~ \"We're here to help get to the bottom of what in the world is going on.\" ~ Dr. Travis Taylor ~~~ If you like what you see on my blog, my Twitter and YouTube Channel and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/aliencon-stratton-taylor-knapp-we-re-here-to-help-get-to-the-1217ba1c/Get-to-the-Bottom-of-it-DPLA-5e0c5decb30fd0c28b4851c21e2bae2f.jpg"
+image_credit: "Office for Emergency Management. Office of War Information. Domestic Operations Branch. Bureau of Special Services. 3/9/1943-9/15/1945"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A%22Get_to_the_Bottom_of_it%21%22_-_DPLA_-_5e0c5decb30fd0c28b4851c21e2bae2f.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.ufojoe.net/">UFO Joe</a> &middot; June 3, 2023 &middot; via UFO Joe</p>
 

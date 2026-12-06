@@ -9,6 +9,12 @@ original_url: "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
 site: "https://www.sciencedaily.com/"
 teaser: "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, but their extraordinary longevity may …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/scientists-discover-fish-from-the-1800s-still-swimming-in-an-0aa3d674/A-view-of-the-south-fork-of-the-American-River-at-Coloma-in-El-Dorado-County-Cal.jpg"
+image_credit: "Carol M. Highsmith"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AA_view_of_the_south_fork_of_the_American_River_at_Coloma_in_El_Dorado_County%2C_California_LCCN2013631014.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.sciencedaily.com/">ScienceDaily LLC</a> &middot; December 4, 2026 &middot; via ScienceDaily — Plants &amp; Animals</p>
 

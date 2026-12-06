@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdHlnUUdnSWNG
 site: "https://news.google.com/search?q=astrology&hl=en-US&gl=US&ceid=US:en"
 teaser: "Horoscopes Today, December 4, 2026 USA Today"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/horoscopes-today-december-4-2026-usa-today-27bc9c37/Horoscope-of-a-Peshwa-circa-19th-century-CE-INHCRF-Collections-Nashik-Maharashtr.jpg"
+image_credit: "SpeakingArch"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHoroscope_of_a_Peshwa%2C_circa_19th_century_CE%2C_INHCRF_Collections%2C_Nashik%2C_Maharashtra.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=astrology&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — astrology</p>
 

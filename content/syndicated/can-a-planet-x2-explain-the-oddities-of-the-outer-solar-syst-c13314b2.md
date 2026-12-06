@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrU0o0SEtsem5H
 site: "https://news.google.com/search?q=astronomy&hl=en-US&gl=US&ceid=US:en"
 teaser: "Can a Planet X2 explain the oddities of the outer solar system? Science News"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/can-a-planet-x2-explain-the-oddities-of-the-outer-solar-syst-c13314b2/Moons-of-solar-system-v7.jpg"
+image_credit: "Originally uploaded from NASA by Bricktop; edited by Deuar, KFP, TotoBaggins"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMoons_of_solar_system_v7.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=astronomy&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — astronomy</p>
 

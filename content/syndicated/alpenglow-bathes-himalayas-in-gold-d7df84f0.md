@@ -9,6 +9,12 @@ original_url: "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes
 site: "https://www.nasa.gov/missions/station/"
 teaser: "Earth Observatory Science Earth Observatory Alpenglow Bathes Himalayas in… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/alpenglow-bathes-himalayas-in-gold-d7df84f0/Alpenglow-Bathes-Himalayas-in-Gold-1523241-lrg-.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAlpenglow_Bathes_Himalayas_in_Gold_%281523241_-_lrg%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/missions/station/">NASA</a> &middot; November 30, 2026 &middot; via NASA — International Space Station</p>
 

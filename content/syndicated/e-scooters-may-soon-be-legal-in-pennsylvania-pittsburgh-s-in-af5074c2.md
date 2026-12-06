@@ -9,6 +9,12 @@ original_url: "https://theconversation.com/e-scooters-may-soon-be-legal-in-penns
 site: "https://theconversation.com/us/"
 teaser: "E-scooters can slip between bike lanes, roads and sidewalks, adding new risks at intersections where riders, drivers and pedestrians cross paths. picture alliance collection via Getty Images You can buy an electric scooter in Pennsylvania, but you can’t legally ride it on a public street, sidewalk …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/e-scooters-may-soon-be-legal-in-pennsylvania-pittsburgh-s-in-af5074c2/Thaddeus-M.-Fowler-Pittsburgh-Pennsylvania-1902.jpg"
+image_credit: "Thaddeus Mortimer Fowler / Adam Cuerden"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AThaddeus_M._Fowler_-_Pittsburgh%2C_Pennsylvania_1902.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://theconversation.com/us/">The Conversation</a> &middot; December 4, 2026 &middot; via The Conversation — US</p>
 

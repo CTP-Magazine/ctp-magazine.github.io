@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ2tnTnJxVVBj
 site: "https://news.google.com/search?q=crop%20circles&hl=en-US&gl=US&ceid=US:en"
 teaser: "Crop circles remain a mystery for researchers and farmers High Plains Journal"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/crop-circles-remain-a-mystery-for-researchers-and-farmers-hi-654c284d/Crop-Circle-Diagram-Lay-Wood-Devizes.jpg"
+image_credit: "Croppy Peace Sign"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACrop_Circle_Diagram_Lay_Wood%2C_Devizes.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=crop%20circles&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; October 30, 2026 &middot; via Google News — crop circles</p>
 

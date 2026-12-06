@@ -9,6 +9,12 @@ original_url: "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-t
 site: "https://www.quantamagazine.org/"
 teaser: "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems. The post Does Behavior Emerge From Beyond the Physical World? first appeared on Quanta Magazine"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/does-behavior-emerge-from-beyond-the-physical-world-bce55fc7/US-Army-52249-Domestic-Violence-Extends-Beyond-Physical-Abuse.jpg"
+image_credit: "Mike Berry"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AUS_Army_52249_Domestic_Violence_Extends_Beyond_Physical_Abuse.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.quantamagazine.org/">Simons Foundation</a> &middot; November 30, 2026 &middot; via Quanta Magazine</p>
 

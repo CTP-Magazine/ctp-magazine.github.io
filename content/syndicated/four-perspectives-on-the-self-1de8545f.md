@@ -9,6 +9,12 @@ original_url: "https://www.essentiafoundation.org/four-perspectives-on-the-self/
 site: "https://www.essentiafoundation.org/"
 teaser: "Different schools of thought describe the self in very different ways, from the brain and integrated information to star-stuff and alters of a universal mind. The author proposes a two-by-two framework, objective vs. subjective and personal vs. universal, giving four perspectives on the self: …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/four-perspectives-on-the-self-1de8545f/Perspectives-Tunisiennes-1-Tunisia-s-agrarian-problems-.jpg"
+image_credit: "Perspectives tunisiennes"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APerspectives_Tunisiennes_1_%28Tunisia%27s_agrarian_problems%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.essentiafoundation.org/">Essentia Foundation</a> &middot; November 27, 2026 &middot; via Essentia Foundation</p>
 

@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRkNDQWVraWZl
 site: "https://news.google.com/search?q=healing%20crystals&hl=en-US&gl=US&ceid=US:en"
 teaser: "Healing Crystals Really Can Alter Your Mind, Research Shows. Here’s the Evidence. Popular Mechanics"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/healing-crystals-really-can-alter-your-mind-research-shows-h-791dc989/Eva-Rothschild-Crystal-Healing-2018-at-Wellington-City-Gallery.jpg"
+image_credit: "The Sick Bay"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AEva_Rothschild_%27Crystal_Healing%27_2018_at_Wellington_City_Gallery.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=healing%20crystals&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; July 14, 2026 &middot; via Google News — healing crystals</p>
 

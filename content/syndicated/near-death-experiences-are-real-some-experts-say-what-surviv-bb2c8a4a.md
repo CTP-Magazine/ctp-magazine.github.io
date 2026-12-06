@@ -9,6 +9,12 @@ original_url: "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1461
 site: "https://www.bing.com/news/search?q=near-death+experience"
 teaser: "Outside the emergency room entrance, Katie Winschief floated above her body as paramedics put her in a wheelchair and rushed her toward the hospital doors. Everyone on the ground grew smaller as she ..."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/near-death-experiences-are-real-some-experts-say-what-surviv-bb2c8a4a/Near-Death-Experience-Illustration.jpg"
+image_credit: "Jesse Krauß"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ANear-Death-Experience_Illustration.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.bing.com/news/search?q=near-death+experience">Bing News</a> &middot; August 30, 2026 &middot; via Bing News — near-death experience</p>
 

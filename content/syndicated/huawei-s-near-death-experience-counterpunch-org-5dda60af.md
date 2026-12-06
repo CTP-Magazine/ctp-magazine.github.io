@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiekFVX3lxTE85ZGlwTUxJdG9U
 site: "https://news.google.com/search?q=near-death%20experience&hl=en-US&gl=US&ceid=US:en"
 teaser: "Huawei’s Near-Death Experience CounterPunch.org"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/huawei-s-near-death-experience-counterpunch-org-5dda60af/Near-Death-Experience-Illustration.jpg"
+image_credit: "Jesse Krauß"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ANear-Death-Experience_Illustration.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=near-death%20experience&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 1, 2026 &middot; via Google News — near-death experience</p>
 

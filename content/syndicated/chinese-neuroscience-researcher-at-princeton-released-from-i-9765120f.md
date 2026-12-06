@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGt5c1JMNElV
 site: "https://news.google.com/search?q=neuroscience&hl=en-US&gl=US&ceid=US:en"
 teaser: "Chinese neuroscience researcher at Princeton released from ICE detention PBS"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/chinese-neuroscience-researcher-at-princeton-released-from-i-9765120f/Calvin-Ball-III-signs-legislation-to-block-the-proposed-ICE-detention-facility-i.jpg"
+image_credit: "Sen. Angela Alsobrooks"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACalvin_Ball_III_signs_legislation_to_block_the_proposed_ICE_detention_facility_in_Elkridge.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=neuroscience&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — neuroscience</p>
 

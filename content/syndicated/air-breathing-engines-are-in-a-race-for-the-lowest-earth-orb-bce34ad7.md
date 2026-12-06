@@ -9,6 +9,12 @@ original_url: "https://www.technologyreview.com/2026/12/04/1150807/air-breathing
 site: "https://www.technologyreview.com/"
 teaser: "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/air-breathing-engines-are-in-a-race-for-the-lowest-earth-orb-bce34ad7/The-terrestrial-air-breathing-mollusks-of-the-United-States-BHL5219648.jpg"
+image_credit: "Binney, Amos; Binney, W. G.; Gould, Augustus A."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AThe_terrestrial_air-breathing_mollusks_of_the_United_States_BHL5219648.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.technologyreview.com/">MIT</a> &middot; December 4, 2026 &middot; via MIT Technology Review</p>
 

@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa3VQLXhkLVQ5
 site: "https://news.google.com/search?q=marine%20biology&hl=en-US&gl=US&ceid=US:en"
 teaser: "Dive Into Marine Sciences: CofC's Annual Marine Biology Graduate Student Colloquium The College Today"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/dive-into-marine-sciences-cofc-s-annual-marine-biology-gradu-96ec691c/SLNSW-14360-A-dive-off-the-highboard-Colleges-swimming-at-Drummoyne.jpg"
+image_credit: "Sam Hood"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASLNSW_14360_A_dive_off_the_highboard_Colleges_swimming_at_Drummoyne.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=marine%20biology&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; September 30, 2026 &middot; via Google News — marine biology</p>
 

@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTTVXM0ZCX0do
 site: "https://news.google.com/search?q=astronomy&hl=en-US&gl=US&ceid=US:en"
 teaser: "Astronomers have watched exoplanets being born—and have now seen them dying, too Scientific American"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/astronomers-have-watched-exoplanets-being-born-and-have-now-152ba234/The-Semi-Automatic-Piano-Player.-in-Scientific-American-Magazine-Vol.87-No.12-19.jpg"
+image_credit: "Unknown authorUnknown author (Scientific American Magazine)"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AThe_Semi-Automatic_Piano-Player._in_Scientific_American_Magazine_Vol.87_No.12_%281902-09-20%29_p.185.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=astronomy&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — astronomy</p>
 

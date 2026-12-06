@@ -9,6 +9,12 @@ original_url: "https://insighttimer.com/blog/insight-timer-named-best-meditation
 site: "https://insighttimer.com/blog/"
 teaser: "Sensor Tower has recognized Insight Timer as the Best Meditation App in its 2025 APAC Awards. Insight Timer ranked as the top APAC-origin meditation app in global charts. Sensor Tower evaluated apps across the APAC region for exceptional creativity and impact in their respective categories. Sensor …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/insight-timer-named-best-meditation-app-by-sensor-tower-apac-ac3b4f21/InSight-Lander.jpg"
+image_credit: "JPL/NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AInSight_Lander.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://insighttimer.com/blog/">Insight Timer</a> &middot; March 6, 2026 &middot; via Insight Timer Blog</p>
 

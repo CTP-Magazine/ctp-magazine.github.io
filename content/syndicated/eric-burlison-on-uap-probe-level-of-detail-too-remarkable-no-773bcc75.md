@@ -9,6 +9,12 @@ original_url: "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1461
 site: "https://www.bing.com/news/search?q=UAP"
 teaser: "Rep. Eric Burlison joins “The Hill on NewsNation” to discuss his call for an investigation into and the preservation of UAP records. His request follows conversations he says he had with an ..."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/eric-burlison-on-uap-probe-level-of-detail-too-remarkable-no-773bcc75/Eric-Burlison-portrait-118th.jpg"
+image_credit: "House Creative Services"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AEric_Burlison_portrait_118th.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.bing.com/news/search?q=UAP">Bing News</a> &middot; December 3, 2026 &middot; via Bing News — UAP</p>
 

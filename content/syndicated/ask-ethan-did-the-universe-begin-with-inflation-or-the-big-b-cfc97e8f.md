@@ -9,6 +9,12 @@ original_url: "https://bigthink.com/starts-with-a-bang/universe-begin-inflation-
 site: "https://bigthink.com/"
 teaser: "Perhaps the biggest question in all the Universe is that of our ultimate origins: where did we come from, how did we get here, and how did it all begin? For nearly all of human history, this was a question that was unanswered scientifically, and that usually resulted in an appeal to religion, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ask-ethan-did-the-universe-begin-with-inflation-or-the-big-b-cfc97e8f/Big-bang-inflation-vs-standard-genericchart.jpg"
+image_credit: "No machine-readable author provided. Cosmocurio assumed (based on copyright claims)."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABig_bang_inflation_vs_standard_genericchart.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://bigthink.com/">Big Think</a> &middot; December 4, 2026 &middot; via Big Think</p>
 

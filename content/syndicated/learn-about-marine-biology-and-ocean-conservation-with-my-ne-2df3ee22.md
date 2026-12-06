@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRUd5ZU9jeHZl
 site: "https://news.google.com/search?q=marine%20biology&hl=en-US&gl=US&ceid=US:en"
 teaser: "Learn about marine biology and ocean conservation with my new online courses! Southern Fried Science"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/learn-about-marine-biology-and-ocean-conservation-with-my-ne-2df3ee22/JGSDF-sergeants-major-learn-Marine-leadership-DVIDS501316.jpg"
+image_credit: "Lance Cpl. Kasey Peacock"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AJGSDF_sergeants_major_learn_Marine_leadership_DVIDS501316.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=marine%20biology&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; November 30, 2026 &middot; via Google News — marine biology</p>
 

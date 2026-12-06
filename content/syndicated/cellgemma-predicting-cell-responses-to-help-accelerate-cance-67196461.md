@@ -9,6 +9,12 @@ original_url: "https://deepmind.google/blog/cellgemma-predicting-cell-responses-
 site: "https://deepmind.google/blog/"
 teaser: ""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/cellgemma-predicting-cell-responses-to-help-accelerate-cance-67196461/Tide-predicting-machine.jpg"
+image_credit: "Reinraum"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ATide-predicting_machine.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://deepmind.google/blog/">Google DeepMind</a> &middot; December 1, 2026 &middot; via Google DeepMind Blog</p>
 
