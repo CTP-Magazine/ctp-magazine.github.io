@@ -767,10 +767,20 @@ def _attach_image(slug, title, link, topic, path, stats, results, log_entries):
         stats['attached'] += 1
     elif status == 'no_match':
         stats['no_match'] += 1
+        # Relevance gate (Dec 6, 2026): the picker found a candidate but
+        # it did not share a distinctive word or phrase with the
+        # article — counted separately so the report shows it.
+        if entry.get('no_match_reason') == 'weak_match':
+            stats['rejected_weak_match'] += 1
     else:  # download_failed or anything else
         stats['failed'] += 1
     log_entries.append(entry)
-    results.append({'slug': slug, 'status': status})
+    res = {'slug': slug, 'status': status}
+    if entry.get('no_match_reason'):
+        res['reason'] = entry['no_match_reason']
+    if entry.get('relevance'):
+        res['relevance'] = entry['relevance']
+    results.append(res)
 
 
 def main():
@@ -811,7 +821,8 @@ def main():
     # Image hook state (Dec 5, 2026): new articles get a public-domain
     # image attached at publish time. Best-effort; see _attach_image.
     image_stats = {'attempts': 0, 'attached': 0, 'no_match': 0,
-                   'failed': 0, 'skipped_by_cap': 0}
+                   'failed': 0, 'skipped_by_cap': 0,
+                   'rejected_weak_match': 0}
     image_results = []
     image_log_entries = []
     os.makedirs(OUT_DIR, exist_ok=True)
@@ -906,6 +917,7 @@ def main():
         'pages_removed_stale': removed,
         'images_attached': image_stats['attached'],
         'images_no_match': image_stats['no_match'],
+        'images_rejected_weak_match': image_stats['rejected_weak_match'],
         'images_failed': image_stats['failed'],
         'images_skipped_by_cap': image_stats['skipped_by_cap'],
         'image_results': image_results,
@@ -939,6 +951,7 @@ def main():
     print(f'OK: {ok} feeds, FAILED: {len(failed)} feeds')
     print(f'Images: {image_stats["attached"]} attached, '
           f'{image_stats["no_match"]} no match, '
+          f'{image_stats["rejected_weak_match"]} rejected weak match, '
           f'{image_stats["failed"]} failed, '
           f'{image_stats["skipped_by_cap"]} skipped by cap')
     for fb in failed:

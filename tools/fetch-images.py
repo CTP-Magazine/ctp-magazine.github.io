@@ -1,0 +1,1098 @@
+#!/usr/bin/env python3
+"""Fetch public-domain images for CTP Magazine articles.
+
+Sources (in order):
+  1. Wikimedia Commons — file page licence must be Public domain or CC0
+     ONLY. Anything else (CC BY, CC BY-SA, GFDL, ...) is rejected.
+  2. NASA images.nasa.gov — space-topic articles only, and only when Commons
+     has nothing. NASA's own images only; anything crediting a third party
+     (ESA, SpaceX, Getty, ...) is rejected.
+
+NEVER: images from source-site RSS feeds, AI-generated images, hotlinks to
+other publishers. Images are downloaded, downscaled to max 1200 px wide,
+stored in the dedicated media repo (CTP-Magazine/ctp-magazine-images —
+NOT the Magazine repo, which has a 1 GB GitHub Pages cap), and served from
+its project Pages:
+    https://ctp-magazine.github.io/ctp-magazine-images/images/<slug>/<file>.jpg
+
+Local staging mirrors the media-repo layout under tools/image-store/.
+Push staged images with:
+    python3 ~/workspace/push_files.py CTP-Magazine ctp-magazine-images \\
+        tools/image-store "Add images for <slugs>" images/<slug>/<file>.jpg ...
+
+The tool updates, LOCALLY ONLY, the article's .md front matter
+(image: + image_credit: + image_license: + image_source_url: +
+image_source_label:) and its articles.json entry (same fields).
+layouts/_default/single.html renders the image with the credit line
+visibly directly under it:
+    Image: <credit> — <license>, via <a href="<source_url>"><source_label></a>
+Nothing here pushes to the Magazine repo.
+
+Per-image log: tools/image-log.json (slug -> file-page URL, licence,
+credit line, date checked). No match -> text-only card (correct fallback).
+
+HOOKUP (live since Dec 6, 2026): fetch-feeds.py calls
+find_image_for_article per new article at publish time (cap 60/run).
+The workflow step that closes the loop (Pillow install, media-repo
+push, git-add) lives in tools/fetch-images-workflow-step.md — the API
+token cannot push workflow files, so that file is a cafe web-UI job.
+
+RELEVANCE GATE (Dec 6, 2026): every candidate is scored against the
+ARTICLE title + topic (relevance_score) before download. A single
+shared generic token is never enough — the Geminid case (an Army
+"BRIGHT STAR 25" photo for a meteor-shower article, matched on
+"star displays") is rejected. A failed candidate tries the next one
+(max 3); if none passes the article stays a text-only card, exactly
+like a no-match. Audit what is already attached, flag only: --audit.
+
+Usage:
+  python3 fetch-images.py --article <md-stem>        single article
+  python3 fetch-images.py --batch 5                   first 5 imageless .md pages
+  python3 fetch-images.py --batch 5 --offset 10      next 5 after offset
+  python3 fetch-images.py --all                       all imageless .md pages
+  python3 fetch-images.py --article <stem> --dry-run  search only, no download
+  python3 fetch-images.py --article <stem> --force    redo an imaged article
+  python3 fetch-images.py --audit                    score attached images, flag only
+  python3 fetch-images.py --audit --audit-limit 20  audit the first 20 attached
+
+Batch drives off the .md pages (357), not articles.json (278 entries,
+only 97 of which have a .md). The articles.json entry is updated when
+one exists for the slug.
+"""
+import argparse
+import hashlib
+import html
+import json
+import os
+import re
+import shutil
+import sys
+import time
+import unicodedata
+import urllib.error
+import urllib.parse
+import urllib.request
+
+from PIL import Image
+
+BASE = os.path.dirname(os.path.abspath(__file__))
+HUGO_ROOT = os.path.dirname(BASE)
+ARTICLES_JSON = os.path.join(HUGO_ROOT, "articles.json")
+CONTENT_DIR = os.path.join(HUGO_ROOT, "content", "syndicated")
+STORE_DIR = os.path.join(BASE, "image-store")
+LOG_PATH = os.path.join(BASE, "image-log.json")
+
+UA = {"User-Agent": "CTP-Magazine/1.0 (public-domain image fetcher; contact info@ctp-energy.com)"}
+COMMONS_API = "https://commons.wikimedia.org/w/api.php"
+NASA_API = "https://images-api.nasa.gov/search"
+NASA_ITEM_API = "https://images-api.nasa.gov/item"
+PAGES_BASE = "https://ctp-magazine.github.io/ctp-magazine-images"
+MAX_WIDTH = 1200
+
+ACCEPTED_LICENSES = {"public domain", "cc0"}
+
+STOPWORDS = {
+    "a", "an", "the", "and", "or", "of", "to", "in", "on", "for", "with",
+    "by", "at", "from", "is", "are", "was", "were", "be", "been", "it",
+    "its", "this", "that", "these", "those", "as", "but", "not", "no",
+    "new", "more", "how", "why", "what", "when", "could", "would", "can",
+    "may", "might", "than", "then", "after", "before", "over", "under",
+    "into", "about", "between", "says", "say", "said", "report", "study",
+    "finds", "found", "shows", "show", "reveals", "first", "next", "just",
+    "also", "here", "there", "their", "his", "her", "our", "your", "one",
+    "two", "three", "per", "via", "using", "used", "use", "among",
+    "el", "la", "los", "las", "de", "del", "en", "un", "una", "et", "le",
+    "der", "die", "das",
+    # Generic headline words — never the subject of a picture. They must not
+    # drive queries or count as title overlap, or a "scientists discover"
+    # query picks a supernova photo for a Mars article and a "making"
+    # query picks a decision-model diagram for an El Niño article.
+    "scientists", "scientist", "discover", "discovers", "discovered",
+    "discovery", "studies", "research", "researchers", "researcher",
+    "reveal", "find", "reports", "making", "makes", "made", "comes",
+    "coming", "goes", "going", "takes", "taking", "gets", "getting",
+    "gives", "giving", "puts", "putting", "situation", "worse", "bad",
+    "unprecedented", "danger", "awaiting", "soon", "tonight", "today",
+    "tomorrow", "ahead", "around", "between", "within", "without",
+    "across", "through", "during", "update", "news", "watch", "peak",
+    "eyes", "great", "calendar", "see", "sees", "seen", "look", "looks",
+    "looking", "way", "ways", "thing", "things", "part", "parts",
+    "year", "years", "month", "months", "week", "weeks", "day", "days",
+    "time", "times", "world",
+    # Contraction fragments and auxiliaries that leak through tokenising
+    # ("Here's" -> "heres", "will" is not a subject word).
+    "will", "shall", "heres", "theres", "whats", "thats", "dont", "cant",
+    "wont", "isnt", "arent", "doesnt", "didnt", "couldnt", "shouldnt",
+    "wouldnt", "aint", "lets", "hows", "whens", "wheres", "whys",
+    # Adjectives and filler that are never a picture's subject.
+    "fast", "powerful", "strong", "massive", "huge", "giant", "tiny",
+    "little", "big", "small", "best", "top", "worst", "key", "main",
+    "prime", "super", "ultra", "mega", "major", "extreme",
+    "meet", "meets", "met", "miss", "mr", "mrs", "ms", "dr", "st",
+    "ive", "youre", "theyre", "weve",
+}
+
+# Relevance gate (Dec 6, 2026): words that turn up in almost any image
+# title, description or category and say nothing about the subject. A
+# match on one of these alone is NEVER relevance — the Geminid case was
+# an Army "BRIGHT STAR 25" photo whose only shared token with the
+# meteor-shower article was "display". These are compared stemmed (see
+# _GENERIC_STEMS below), so both "display" and "displays" are covered.
+RELEVANCE_GENERIC_WORDS = STOPWORDS | {
+    "star", "stars", "photo", "photos", "photograph", "photographs",
+    "photography", "picture", "pictures", "image", "images",
+    "display", "displays", "displayed", "bright", "brightness",
+    "view", "views", "viewed", "day", "days", "show", "shows", "shown",
+    "shot", "shots", "scene", "scenes", "sky", "night", "light",
+    "lights", "lighting", "dark", "black", "white", "blue", "red",
+    "green", "yellow", "orange", "purple", "pink", "brown", "gray",
+    "grey", "color", "colour", "colors", "colours", "full", "close",
+    "closeup", "detail", "details", "taken", "general",
+    "illustration", "illustrations", "diagram", "diagrams",
+    "map", "maps", "chart", "charts", "graph", "graphs",
+    "file", "files", "uploaded", "upload", "created", "creator",
+    "original", "version", "versions", "derivative", "featured",
+    "public", "domain", "copyright", "license", "licensed",
+    "space", "science", "nasa",
+    "work", "works", "campaign", "competition", "self", "published",
+    "category", "categories", "aerial", "future",
+}
+# Short words that are distinctive anyway: "ufo" is the magazine's core
+# topic word and is only 3 letters, so the length>=4 rule below would
+# wrongly drop it. These count as distinctive despite their length.
+RELEVANCE_SHORT_DISTINCTIVE = {"ufo", "uap", "sun", "esa"}
+# Subject phrases made of generic words ("night sky" is two generic
+# words, but it is a real subject). A shared phrase from this list
+# counts even though its words are generic.
+RELEVANCE_SUBJECT_PHRASES = {"night sky", "dark sky", "full moon"}
+# How many relevance-failed candidates to try before giving up and
+# leaving the article a text-only card.
+MAX_RELEVANCE_TRIES = 3
+
+NASA_CENTERS = {"JPL", "GSFC", "JSC", "KSC", "MSFC", "ARC", "GRC", "LaRC",
+                "HQ", "AFRC", "SSC", "NACA"}
+THIRD_PARTY_MARKERS = ("getty", "reuters", "associated press", "ap photo",
+                       "shutterstock", "alamy", "spacex", "esa", "european space agency",
+                       "roscosmos", "cnes", "jaxa", "blue origin", "boeing", "lockheed")
+# A picture of a machine NAMED after the subject is not a picture of the
+# subject (a Gloster Meteor jet for a meteor-shower article). Exclude
+# vehicle-titled results unless the query itself is about a vehicle.
+VEHICLE_WORDS = {"aircraft", "airplane", "plane", "jet", "fighter", "bomber",
+                 "gloster", "helicopter", "car", "truck", "ship", "boat",
+                 "tank", "train", "airliner", "warplane", "express",
+                 "station", "railway", "railroad", "locomotive", "depot",
+                 "transit", "subway", "metro", "bus", "tram", "ferry",
+                 "yacht", "sailboat", "motorboat", "automobile"}
+MAX_ORIGINAL_BYTES = 12_000_000
+MAX_PIXELS = 60_000_000
+
+
+def stem(w):
+    """Light stem so 'geminids' matches 'geminid', 'showers' -> 'shower'."""
+    if len(w) > 3 and w.endswith("s") and not w.endswith("ss"):
+        return w[:-1]
+    return w
+
+
+def slugify(title, link):
+    """Mirror fetch-feeds.py: title words + short hash of the article URL."""
+    base = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
+    base = re.sub(r"-+", "-", base)[:60].strip("-")
+    if not base:
+        base = "story"
+    h = hashlib.md5(link.encode("utf-8")).hexdigest()[:8]
+    return f"{base}-{h}"
+
+
+def content_words(text):
+    # Strip accents so "El Niño" -> "nino", "café" -> "cafe".
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+    words = re.findall(r"[a-z0-9][a-z0-9']*", text.lower())
+    out = []
+    for w in words:
+        w = w.strip("'")
+        if len(w) < 3 or w in STOPWORDS or w.isdigit():
+            continue
+        out.append(w)
+    return out
+
+
+def derive_queries(title):
+    """Ordered search phrases from a title: core phrase first, then shorter.
+
+    Longest first, then adjacent pairs, then single distinctive words.
+    No image is better than a wrong one, so the picker (pick_commons)
+    only accepts a result whose file title actually shares words with
+    the query — junk first-results get rejected and the next query is tried.
+    """
+    words = content_words(title)
+    # Dedupe, preserving order ("Full Moon ... Full Moon" -> one pair).
+    words = list(dict.fromkeys(words))
+    candidates = []
+    if not words:
+        return candidates
+
+    def add(phrase):
+        phrase = " ".join(phrase)
+        if phrase and phrase not in candidates:
+            candidates.append(phrase)
+
+    add(words[:4])
+    add(words[:3])
+    add(words[:2])
+    add(words[-2:])
+    if len(words) > 2:
+        add([words[0], words[-1]])
+    # Per-segment phrases (headlines often put the subject before a colon).
+    for seg in re.split(r"[:\u2014\u2013]", title):
+        seg_words = content_words(seg)
+        if len(seg_words) >= 2:
+            add(seg_words[:3])
+            add(seg_words[:2])
+    # Adjacent pairs, then single distinctive words (last resort):
+    # the first content word (the subject usually leads) plus any
+    # long word. Tail words like "shower" never query alone — a lone
+    # "shower" would match a rain-shower photo for a meteor-shower story.
+    for i in range(len(words) - 1):
+        add(words[i:i + 2])
+    if words and len(words[0]) >= 5:
+        add([words[0]])
+    for w in words:
+        if len(w) >= 7:
+            add([w])
+    return candidates[:12]
+
+
+_GENERIC_STEMS = set(stem(w) for w in RELEVANCE_GENERIC_WORDS)
+
+
+def _distinctive_stems(text):
+    """Stemmed content words minus the relevance-generic list."""
+    return [stem(w) for w in content_words(text)
+            if stem(w) not in _GENERIC_STEMS]
+
+
+def _phrase_set(text):
+    """Stemmed adjacent word pairs from content words.
+
+    Generic words are KEPT here: a subject phrase like "night sky" is
+    two generic words, and the phrase check below decides whether it
+    counts. Stopwords are already removed by content_words.
+    """
+    words = [stem(w) for w in content_words(text)]
+    return {" ".join(words[i:i + 2]) for i in range(len(words) - 1)}
+
+
+def relevance_score(article_title, topic, image_meta):
+    """Score a candidate image against the ARTICLE (not the query).
+
+    This is the second gate after pick_commons' title gate: the picker
+    scores a candidate against the search query, and a 2-word query
+    like "star displays" can still land a wholly unrelated file (the
+    Army "BRIGHT STAR 25" photo for a Geminid meteor-shower article).
+    Scoring against the article title + topic catches that class: the
+    article never says "star", so the only shared token is "display",
+    which is generic and does not count.
+
+    image_meta: dict with "title", "description", "categories" (any may
+    be missing or empty). Deterministic text scoring only — no AI, no
+    extra credits, no network calls.
+
+    Returns (score, detail) where detail is
+    {"score", "shared_words", "shared_phrases", "passed", "reason"}.
+    Pass rule: at least one shared distinctive word (length >= 4, or
+    in RELEVANCE_SHORT_DISTINCTIVE) or one shared two-word phrase
+    (both words distinctive, or in RELEVANCE_SUBJECT_PHRASES).
+    Score = shared words + 2 per shared phrase (for logging only;
+    the pass/fail is the rule above, not a threshold).
+    """
+    meta = image_meta or {}
+    article_text = " ".join([article_title or "", topic or ""])
+    a_words = set(_distinctive_stems(article_text))
+    a_phrases = _phrase_set(article_text)
+    image_text = " ".join([(meta.get(k) or "") for k in
+                           ("title", "description", "categories")])
+    i_words = set(_distinctive_stems(image_text))
+    i_phrases = _phrase_set(image_text)
+    shared_words = sorted(
+        w for w in a_words & i_words
+        if len(w) >= 4 or w in RELEVANCE_SHORT_DISTINCTIVE)
+    shared_phrases = sorted(
+        p for p in a_phrases & i_phrases
+        if p in RELEVANCE_SUBJECT_PHRASES
+        or all(w not in _GENERIC_STEMS for w in p.split(" ")))
+    score = len(shared_words) + 2 * len(shared_phrases)
+    passed = bool(shared_words) or bool(shared_phrases)
+    if passed:
+        bits = shared_words + shared_phrases
+        reason = "shared: " + ", ".join(bits)
+    else:
+        reason = "no shared distinctive word or phrase"
+    return score, {"score": score, "shared_words": shared_words,
+                   "shared_phrases": shared_phrases, "passed": passed,
+                   "reason": reason}
+
+
+def get_json(url):
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return json.load(resp)
+
+
+def commons_search(query):
+    params = {
+        "action": "query", "format": "json",
+        "generator": "search", "gsrsearch": query,
+        "gsrnamespace": 6, "gsrlimit": 12,
+        "prop": "imageinfo",
+        "iiprop": "url|extmetadata|size|mime",
+        "iiurlwidth": MAX_WIDTH,
+    }
+    url = COMMONS_API + "?" + urllib.parse.urlencode(params)
+    data = get_json(url)
+    pages = (data.get("query") or {}).get("pages") or {}
+    results = []
+    for p in pages.values():
+        ii = (p.get("imageinfo") or [{}])[0]
+        em = ii.get("extmetadata") or {}
+        lic = (em.get("LicenseShortName") or {}).get("value", "").strip()
+        mime = ii.get("mime", "")
+        results.append({
+            "source": "commons",
+            "title": p.get("title", ""),
+            "page_url": "https://commons.wikimedia.org/wiki/" + urllib.parse.quote(
+                p.get("title", "").replace(" ", "_")),
+            "url": ii.get("url", ""),
+            "thumburl": ii.get("thumburl", ""),
+            "width": ii.get("width", 0),
+            "height": ii.get("height", 0),
+            "size": ii.get("size", 0),
+            "mime": mime,
+            "license": lic,
+            "artist": re.sub(r"<[^>]+>", "", (em.get("Artist") or {}).get("value", "")).strip(),
+            # Relevance gate evidence (Dec 6, 2026): the file's own
+            # description + categories, fetched in the same call — no
+            # extra request. HTML stripped; categories are |-separated.
+            "description": html.unescape(re.sub(
+                r"<[^>]+>", " ",
+                (em.get("ImageDescription") or {}).get("value", ""))).strip(),
+            "categories": (em.get("Categories") or {}).get("value", ""),
+        })
+    return results
+
+
+def is_public_domain(lic):
+    return lic.lower().strip() in ACCEPTED_LICENSES or \
+        lic.lower().strip().startswith("public domain")
+
+
+def pick_commons(query, exclude=None):
+    """Best Public-domain/CC0 jpeg/png for this query, or None.
+
+    `exclude`: titles (as returned in "title") to skip — the relevance
+    gate uses it to try the next candidate after rejecting one.
+
+    Relevance gate: the file's TITLE must share (stemmed) words with the
+    query — at least 2 for a 3+ word query, at least 1 for a shorter one
+    (generic headline words are stopwords, so any overlap word is a
+    subject word). Commons full-text search ranks loosely, and the first
+    public-domain hit is often unrelated (a tiger for a meteor-shower
+    query, a supercomputer for a Mars query, a jet aircraft named
+    "Meteor" for a meteor query). No image beats a wrong image, so a
+    query with no title-matching result returns None and the caller
+    tries the next, shorter query.
+    """
+    qwords = set(stem(w) for w in content_words(query))
+    if not qwords:
+        return None
+    # Short queries must match every word (a 2-word query matching only
+    # one word is how a "meteor shower" search returns a jet or a
+    # "personality meets" search returns a politician). Longer queries
+    # need any 2 subject words.
+    need = len(qwords) if len(qwords) <= 2 else 2
+    query_is_vehicle = bool(qwords & VEHICLE_WORDS)
+    best = None
+    best_score = None
+    for r in commons_search(query):
+        if exclude and r["title"] in exclude:
+            continue
+        if not is_public_domain(r["license"]):
+            continue
+        if r["mime"] not in ("image/jpeg", "image/png"):
+            continue
+        if r["width"] < 400:
+            continue
+        if not r["url"]:
+            continue
+        if r["width"] * max(r["height"], 1) > MAX_PIXELS:
+            continue
+        title_words = set(stem(w) for w in content_words(
+            r["title"].replace("File:", "")))
+        if not query_is_vehicle and title_words & VEHICLE_WORDS:
+            continue
+        overlap = len(qwords & title_words)
+        if overlap < need:
+            continue
+        # Highest overlap wins; widest breaks ties; largest file (least
+        # compressed) breaks the rest — deterministic, no coin flips.
+        score = (overlap, r["width"], r.get("size", 0))
+        if best is None or score > best_score:
+            best, best_score = r, score
+    return best
+
+
+def nasa_search(query):
+    params = {"q": query, "media_type": "image", "page_size": 5}
+    url = NASA_API + "?" + urllib.parse.urlencode(params)
+    data = get_json(url)
+    items = ((data.get("collection") or {}).get("items") or [])
+    results = []
+    for it in items:
+        d = (it.get("data") or [{}])[0]
+        links = it.get("links") or []
+        href = links[0].get("href", "") if links else ""
+        if not href:
+            continue
+        text = " ".join(str(d.get(k, "")) for k in
+                        ("title", "description", "photographer", "center"))
+        low = text.lower()
+        if any(m in low for m in THIRD_PARTY_MARKERS):
+            continue
+        center = d.get("center", "")
+        if center and center not in NASA_CENTERS:
+            continue
+        results.append({
+            "source": "nasa",
+            "title": d.get("title", ""),
+            "description": d.get("description", ""),
+            "categories": "",
+            "page_url": "https://images.nasa.gov/details/" + (d.get("nasa_id", "") or ""),
+            "url": href,
+            "width": 0, "height": 0,
+            "license": "Public domain",
+            "artist": (d.get("photographer") or d.get("center") or "NASA").strip(),
+        })
+    return results
+
+
+def clean_filename(commons_title):
+    name = commons_title.replace("File:", "")
+    name = re.sub(r"[^A-Za-z0-9._-]+", "-", name).strip("-")
+    name = re.sub(r"-+", "-", name)
+    name = re.sub(r"\.(jpeg|png|jpg)$", "", name, flags=re.I)
+    return (name[:80] or "image") + ".jpg"
+
+
+def download_and_store(url, slug, filename, thumburl=""):
+    """Download, downscale to max 1200 px wide, save as JPEG in the store.
+
+    Big originals (over ~12 MB, e.g. multi-thousand-pixel TIFFs/PNGs)
+    are fetched as Wikimedia's 1200 px thumbnail instead — same image,
+    far smaller. Retries once on a truncated download. Raises only on
+    a repeated failure; the caller treats that as no image, never a crash.
+    """
+    raw = None
+    last_err = None
+    for attempt in range(2):
+        try:
+            req = urllib.request.Request(url, headers=UA, method="GET")
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                size = resp.headers.get("Content-Length")
+                if size and int(size) > MAX_ORIGINAL_BYTES and thumburl:
+                    raise ValueError("original too large; use thumbnail")
+                raw = resp.read()
+            break
+        except Exception as e:
+            last_err = e
+            if thumburl and "too large" in str(e):
+                url, thumburl = thumburl, ""
+                continue
+            time.sleep(1)
+    if raw is None:
+        raise RuntimeError(f"download failed after retries: {last_err}")
+    tmp = os.path.join("/tmp", f"fetch-images-{slug}.bin")
+    with open(tmp, "wb") as f:
+        f.write(raw)
+    with Image.open(tmp) as im:
+        if im.mode in ("RGBA", "LA", "P"):
+            bg = Image.new("RGB", im.size, (255, 255, 255))
+            if im.mode == "P":
+                im = im.convert("RGBA")
+            bg.paste(im, mask=im.split()[-1] if im.mode in ("RGBA", "LA") else None)
+            im = bg
+        elif im.mode != "RGB":
+            im = im.convert("RGB")
+        if im.width > MAX_WIDTH:
+            im = im.resize((MAX_WIDTH, int(im.height * MAX_WIDTH / im.width)),
+                           Image.LANCZOS)
+        dest_dir = os.path.join(STORE_DIR, "images", slug)
+        os.makedirs(dest_dir, exist_ok=True)
+        dest = os.path.join(dest_dir, filename)
+        im.save(dest, "JPEG", quality=85, optimize=True)
+        width, height = im.size
+    os.remove(tmp)
+    return dest, width, height, os.path.getsize(dest)
+
+
+def commons_file_info(title):
+    """Description + categories for one Commons file, by exact title.
+
+    Audit use only. Returns {"title", "description", "categories"}.
+    Raises on API trouble; the caller treats that as unscored.
+    """
+    params = {"action": "query", "format": "json", "titles": title,
+              "prop": "imageinfo", "iiprop": "extmetadata"}
+    url = COMMONS_API + "?" + urllib.parse.urlencode(params)
+    data = get_json(url)
+    pages = (data.get("query") or {}).get("pages") or {}
+    for p in pages.values():
+        if "missing" in p:
+            continue
+        em = ((p.get("imageinfo") or [{}])[0].get("extmetadata") or {})
+        return {
+            "title": p.get("title", "").replace("File:", ""),
+            "description": html.unescape(re.sub(
+                r"<[^>]+>", " ",
+                (em.get("ImageDescription") or {}).get("value", ""))).strip(),
+            "categories": (em.get("Categories") or {}).get("value", ""),
+        }
+    return {"title": title.replace("File:", ""), "description": "",
+            "categories": ""}
+
+
+def nasa_item(nasa_id):
+    """Title + description for one NASA library item, by nasa_id.
+
+    Audit use only. Raises on API trouble.
+    """
+    url = NASA_ITEM_API + "/" + urllib.parse.quote(nasa_id)
+    data = get_json(url)
+    items = ((data.get("collection") or {}).get("items") or [])
+    if not items:
+        return {"title": "", "description": "", "categories": ""}
+    d = (items[0].get("data") or [{}])[0]
+    return {"title": d.get("title", ""), "description": d.get("description", ""),
+            "categories": ""}
+
+
+def audit_images(log, articles, limit=None, out_path=None):
+    """Score every currently attached image. FLAG ONLY.
+
+    Reads image-log.json 'ok' entries, re-fetches each image's Commons
+    description + categories (or NASA title + description), and scores
+    it against the article title + topic with relevance_score. Writes
+    only the audit file — it never strips an image or edits front
+    matter, articles.json, or the log. Stripping is Resofactor's call.
+    Returns (audited, weak, out_path).
+    """
+    if out_path is None:
+        out_path = os.path.join(BASE, "image-audit.json")
+    topics = {}
+    for a in articles:
+        try:
+            topics[slugify(a["title"], a["link"])] = a.get("topic", "")
+        except Exception:
+            continue
+    entries = [v for v in log.values() if v.get("status") == "ok"]
+    entries.sort(key=lambda v: v.get("slug", ""))
+    if limit:
+        entries = entries[:limit]
+    results = []
+    for entry in entries:
+        slug = entry.get("slug", "")
+        title = entry.get("title", "")
+        topic = topics.get(slug, "")
+        meta = {"title": "", "description": "", "categories": ""}
+        note = ""
+        try:
+            if entry.get("source") == "nasa":
+                nasa_id = (entry.get("commons_url", "")
+                           .rstrip("/").rsplit("/", 1)[-1])
+                meta = nasa_item(nasa_id)
+                if not meta.get("title"):
+                    # Fall back to the stored filename, derived from
+                    # the NASA title at attach time.
+                    base = os.path.basename(entry.get("file", ""))
+                    meta["title"] = (base[:-4].replace("-", " ")
+                                     if base.endswith(".jpg") else base)
+            else:
+                page = urllib.parse.unquote(entry.get("commons_url", ""))
+                file_title = page.rsplit("/wiki/", 1)[-1].replace("_", " ")
+                if not file_title.startswith("File:"):
+                    file_title = "File:" + file_title
+                meta = commons_file_info(file_title)
+        except Exception as e:  # noqa: BLE001 - audit is best-effort per item
+            note = f"metadata fetch failed: {e}"
+        try:
+            score, detail = relevance_score(title, topic, meta)
+        except Exception as e:  # noqa: BLE001
+            score, detail = None, {"shared_words": [],
+                                   "shared_phrases": [], "passed": False,
+                                   "reason": f"scorer_error: {e}"}
+        results.append({
+            "slug": slug, "title": title,
+            "image": entry.get("pages_url", ""),
+            "source": entry.get("source", ""),
+            "score": score,
+            "shared_words": detail["shared_words"],
+            "shared_phrases": detail["shared_phrases"],
+            "weak": not detail["passed"],
+            "reason": (note + "; " if note else "") + detail["reason"],
+        })
+        time.sleep(0.6)
+    results.sort(key=lambda r: (not r["weak"],
+                                r["score"] if r["score"] is not None else -1))
+    weak = sum(1 for r in results if r["weak"])
+    out = {"generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+           "audited": len(results), "weak": weak, "results": results}
+    with open(out_path, "w") as f:
+        json.dump(out, f, indent=1, ensure_ascii=False)
+        f.write("\n")
+    print(f"Audit: {len(results)} attached images scored, {weak} weak.")
+    for r in results:
+        if r["weak"]:
+            print(f"  WEAK ({r['score']}): [{r['slug']}] {r['title'][:60]}")
+    print(f"Audit file: {out_path}")
+    return len(results), weak, out_path
+
+
+def credit_parts(result):
+    """Structured credit: source name, licence, link to the file page.
+
+    The article template renders these visibly under the image as:
+        Image: <credit> — <license>, via <a href="<source_url>"><source_label></a>
+    """
+    if result["source"] == "nasa":
+        who = result.get("artist", "").strip() or "NASA"
+        return {"credit": who, "license": "Public domain",
+                "source_url": result["page_url"],
+                "source_label": "NASA Image Library"}
+    artist = result.get("artist", "").strip()
+    return {"credit": artist or "Wikimedia Commons contributor",
+            "license": result["license"],
+            "source_url": result["page_url"],
+            "source_label": "Wikimedia Commons"}
+
+
+def rendered_credit(parts):
+    """The exact line the article template shows under the image."""
+    return (f"Image: {parts['credit']} — {parts['license']}, "
+            f"via {parts['source_label']}")
+
+
+def load_log():
+    if os.path.exists(LOG_PATH):
+        with open(LOG_PATH) as f:
+            return json.load(f)
+    return {}
+
+
+def save_log(log):
+    with open(LOG_PATH, "w") as f:
+        json.dump(log, f, indent=1, ensure_ascii=False)
+        f.write("\n")
+
+
+def load_articles():
+    with open(ARTICLES_JSON) as f:
+        return json.load(f)
+
+
+def save_articles(articles):
+    with open(ARTICLES_JSON, "w") as f:
+        json.dump(articles, f, indent=1)
+        f.write("\n")
+
+
+def clear_front_matter_image(md_path):
+    """Remove image + credit lines from a .md front matter."""
+    with open(md_path) as f:
+        text = f.read()
+    if not text.startswith("---\n"):
+        return
+    end = text.find("\n---", 4)
+    if end < 0:
+        return
+    head, rest = text[:end], text[end:]
+    for key in ("image", "image_credit", "image_license",
+                "image_source_url", "image_source_label"):
+        head = re.sub(rf'\n{key}: ".*?"', "", head)
+    with open(md_path, "w") as f:
+        f.write(head.rstrip("\n") + "\n" + rest)
+
+
+def update_front_matter(md_path, image_url, parts):
+    """Write image + structured credit fields at the end of the YAML front
+    matter. Every article visibly cites its source image: source name,
+    licence, and a link to the file page (rendered by single.html)."""
+    with open(md_path) as f:
+        text = f.read()
+    if not text.startswith("---\n"):
+        raise ValueError(f"{md_path}: no YAML front matter")
+    end = text.find("\n---", 4)
+    if end < 0:
+        raise ValueError(f"{md_path}: front matter not closed")
+    head, rest = text[:end], text[end:]
+    head = head.rstrip("\n")
+    # Replace existing image/credit lines if a previous run wrote them.
+    for key in ("image", "image_credit", "image_license",
+                "image_source_url", "image_source_label"):
+        head = re.sub(rf'\n{key}: ".*?"', "", head)
+    def q(v):
+        return '"' + v.replace("\\", "\\\\").replace('"', '\\"') + '"'
+    head += (f'\nimage: {q(image_url)}'
+             f'\nimage_credit: {q(parts["credit"])}'
+             f'\nimage_license: {q(parts["license"])}'
+             f'\nimage_source_url: {q(parts["source_url"])}'
+             f'\nimage_source_label: {q(parts["source_label"])}\n')
+    with open(md_path, "w") as f:
+        f.write(head + rest)
+    return True
+
+
+def find_image_for_article(title, link, topic, slug, dry_run=False):
+    """Search -> relevance gate -> download -> store. Returns log entry dict.
+
+    Every candidate is scored by relevance_score against the ARTICLE
+    title + topic before download (Dec 6, 2026). A failed candidate
+    tries the next one (max MAX_RELEVANCE_TRIES total); if none passes
+    the article stays a text-only card (status no_match, reason
+    weak_match). A scorer error never fails the fetch: it is treated
+    as no_match and logged.
+    """
+    queries = derive_queries(title)
+    tried = []
+    result = None
+    used_query = None
+    relevance = None
+    rejected = []
+    excluded = set()
+    tries = 0
+
+    def check(candidate, query):
+        """Score one candidate. Returns (passed, detail)."""
+        nonlocal tries
+        try:
+            score, detail = relevance_score(title, topic, candidate)
+        except Exception as e:  # noqa: BLE001 - scorer is best-effort
+            print(f"  relevance check failed ({e}); treating as no match")
+            detail = {"score": None, "shared_words": [],
+                      "shared_phrases": [], "passed": False,
+                      "reason": "scorer_error"}
+            rejected.append({"title": candidate.get("title", ""),
+                             "score": None, "reason": "scorer_error",
+                             "query": query})
+            excluded.add(candidate.get("title", ""))
+            tries += 1
+            return False, detail
+        if detail["passed"]:
+            return True, detail
+        rejected.append({"title": candidate.get("title", ""),
+                         "score": score, "reason": detail["reason"],
+                         "query": query})
+        excluded.add(candidate.get("title", ""))
+        tries += 1
+        print(f"  rejected weak match (score {score}): "
+              f"{candidate.get('title', '')[:70]}")
+        return False, detail
+
+    for q in queries:
+        tried.append(q)
+        while tries < MAX_RELEVANCE_TRIES:
+            try:
+                result = pick_commons(q, exclude=excluded)
+            except Exception as e:
+                print(f"  Commons query {q!r} failed: {e}")
+                result = None
+            if not result:
+                break
+            ok, detail = check(result, q)
+            if ok:
+                used_query = q
+                relevance = detail
+                break
+            result = None
+            if tries >= MAX_RELEVANCE_TRIES:
+                break
+            time.sleep(0.6)
+        if result:
+            break
+        if tries >= MAX_RELEVANCE_TRIES:
+            break
+        time.sleep(0.6)
+    # NASA fallback: space topics only, Commons empty. Same title gate:
+    # the NASA item's title must share a word with the query, then the
+    # same relevance gate as Commons candidates.
+    if not result and topic and "space" in topic.lower() \
+            and tries < MAX_RELEVANCE_TRIES:
+        for q in queries[:2]:
+            tried.append("nasa:" + q)
+            try:
+                nasa = nasa_search(q)
+            except Exception as e:
+                print(f"  NASA query {q!r} failed: {e}")
+                nasa = []
+            qwords = set(content_words(q))
+            nasa = [n for n in nasa
+                    if qwords & set(content_words(n["title"]))]
+            for n in nasa:
+                if tries >= MAX_RELEVANCE_TRIES:
+                    break
+                ok, detail = check(n, "nasa:" + q)
+                if ok:
+                    result = n
+                    used_query = "nasa:" + q
+                    relevance = detail
+                    break
+            if result or tries >= MAX_RELEVANCE_TRIES:
+                break
+            time.sleep(0.6)
+    if not result:
+        entry = {"slug": slug, "title": title, "status": "no_match",
+                 "queries_tried": tried,
+                 "date_checked": time.strftime("%Y-%m-%d")}
+        if rejected:
+            entry["no_match_reason"] = "weak_match"
+            entry["rejected"] = rejected
+        return entry
+    filename = clean_filename(result["title"]) if result["source"] == "commons" \
+        else re.sub(r"[^A-Za-z0-9._-]+", "-", result["title"].lower())[:60].strip("-") + ".jpg"
+    rel = f"images/{slug}/{filename}"
+    parts = credit_parts(result)
+    entry = {
+        "slug": slug, "title": title, "status": "ok",
+        "source": result["source"], "query": used_query,
+        "relevance": relevance,
+        "file": rel, "pages_url": f"{PAGES_BASE}/{rel}",
+        "commons_url": result["page_url"],
+        "license": result["license"],
+        "credit": rendered_credit(parts),
+        "credit_parts": parts,
+        "date_checked": time.strftime("%Y-%m-%d"),
+    }
+    if dry_run:
+        entry["dry_run"] = True
+        entry["candidate_url"] = result["url"]
+        return entry
+    try:
+        dest, w, h, nbytes = download_and_store(
+            result["url"], slug, filename,
+            thumburl=result.get("thumburl", ""))
+    except Exception as e:
+        print(f"  download failed ({e}); leaving article imageless")
+        return {"slug": slug, "title": title, "status": "download_failed",
+                "queries_tried": tried, "query": used_query,
+                "candidate_url": result["url"],
+                "date_checked": time.strftime("%Y-%m-%d")}
+    entry.update({"width": w, "height": h, "bytes": nbytes, "local_path": dest})
+    return entry
+
+
+def parse_md_front_matter(md_path):
+    """Title / original_url / topic from a syndicated .md front matter."""
+    with open(md_path, encoding="utf-8") as f:
+        head = f.read(2000)
+    if not head.startswith("---\n"):
+        return None
+    def field(name):
+        m = re.search(rf'^{name}: "(.*)"$', head, re.M)
+        return m.group(1) if m else ""
+    title = field("title")
+    link = field("original_url")
+    topic = field("topic")
+    if not title or not link:
+        return None
+    return {"title": title, "link": link, "topic": topic}
+
+
+def md_has_image(md_path):
+    with open(md_path, encoding="utf-8") as f:
+        return '\nimage: "' in f.read(2000)
+
+
+def process_md(md_path, articles, dry_run=False, force=False):
+    """Batch path: drive off the .md page (the published article).
+
+    articles.json only covers 97 of the 357 .md pages, so the backfill
+    iterates .md files; the articles.json entry is updated when one
+    exists (matched by slug). Returns (entry, in_json).
+    """
+    fm = parse_md_front_matter(md_path)
+    if fm is None:
+        print(f"[{os.path.basename(md_path)}] no usable front matter; skipping")
+        return None, False
+    title, link, topic = fm["title"], fm["link"], fm["topic"]
+    slug = slugify(title, link)
+    print(f"[{slug}] {title[:70]}")
+    if md_has_image(md_path) and not force:
+        print("  already has image; skipping (use --force to redo)")
+        return None, False
+    art_json = next((a for a in articles
+                     if slugify(a["title"], a["link"]) == slug), None)
+    if force and md_has_image(md_path):
+        clear_front_matter_image(md_path)
+        shutil.rmtree(os.path.join(STORE_DIR, "images", slug),
+                      ignore_errors=True)
+        if art_json:
+            for key in ("image", "image_credit", "image_license",
+                        "image_source_url", "image_source_label"):
+                art_json[key] = ""
+            art_json["image_usable"] = False
+        print("  cleared old image fields; re-searching")
+    entry = find_image_for_article(title, link, topic, slug, dry_run=dry_run)
+    if entry["status"] != "ok":
+        if entry["status"] == "no_match" \
+                and entry.get("no_match_reason") == "weak_match":
+            print(f"  weak match rejected "
+                  f"({len(entry.get('rejected', []))} candidates, "
+                  f"scores {[r.get('score') for r in entry.get('rejected', [])]})")
+        elif entry["status"] == "no_match":
+            print(f"  no public-domain match (tried: {entry['queries_tried']})")
+        else:
+            print(f"  {entry['status']}")
+        return entry, False
+    print(f"  {entry['source']} | {entry['license']} | {entry['file']} "
+          f"({entry.get('width')}x{entry.get('height')}, {entry.get('bytes')} B)")
+    if not dry_run:
+        update_front_matter(md_path, entry["pages_url"], entry["credit_parts"])
+        if art_json:
+            art_json["image"] = entry["pages_url"]
+            art_json["image_usable"] = True
+            art_json["image_credit"] = entry["credit_parts"]["credit"]
+            art_json["image_license"] = entry["credit_parts"]["license"]
+            art_json["image_source_url"] = entry["credit_parts"]["source_url"]
+            art_json["image_source_label"] = entry["credit_parts"]["source_label"]
+            art_json["image_hero_eligible"] = False
+    return entry, art_json is not None
+
+
+def process_article(article, dry_run=False, force=False):
+    title = article["title"]
+    link = article["link"]
+    topic = article.get("topic", "")
+    slug = slugify(title, link)
+    md_path = os.path.join(CONTENT_DIR, slug + ".md")
+    print(f"[{slug}] {title[:70]}")
+    if article.get("image") and not force:
+        print("  already has image; skipping (use --force to redo)")
+        return None
+    if force and article.get("image"):
+        # Clear the old image first: a no-match must leave the article
+        # imageless, never pointing at a replaced/deleted file.
+        clear_front_matter_image(md_path)
+        shutil.rmtree(os.path.join(STORE_DIR, "images", slug),
+                      ignore_errors=True)
+        for key in ("image", "image_credit", "image_license",
+                    "image_source_url", "image_source_label"):
+            article[key] = ""
+        article["image_usable"] = False
+        print("  cleared old image fields; re-searching")
+    if not os.path.exists(md_path):
+        print(f"  WARNING: no .md file at {md_path}; skipping")
+        return None
+    entry = find_image_for_article(title, link, topic, slug, dry_run=dry_run)
+    if entry["status"] != "ok":
+        if entry["status"] == "no_match" \
+                and entry.get("no_match_reason") == "weak_match":
+            print(f"  weak match rejected "
+                  f"({len(entry.get('rejected', []))} candidates, "
+                  f"scores {[r.get('score') for r in entry.get('rejected', [])]})")
+        else:
+            print(f"  no public-domain match (tried: {entry['queries_tried']})")
+        return entry
+    print(f"  {entry['source']} | {entry['license']} | {entry['file']} "
+          f"({entry.get('width')}x{entry.get('height')}, {entry.get('bytes')} B)")
+    if not dry_run:
+        update_front_matter(md_path, entry["pages_url"], entry["credit_parts"])
+        article["image"] = entry["pages_url"]
+        article["image_usable"] = True
+        article["image_credit"] = entry["credit_parts"]["credit"]
+        article["image_license"] = entry["credit_parts"]["license"]
+        article["image_source_url"] = entry["credit_parts"]["source_url"]
+        article["image_source_label"] = entry["credit_parts"]["source_label"]
+        article["image_hero_eligible"] = False
+    return entry
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__,
+                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--article", help=".md stem of one article")
+    ap.add_argument("--batch", type=int, help="process first N imageless articles")
+    ap.add_argument("--all", action="store_true", help="process all imageless articles")
+    ap.add_argument("--offset", type=int, default=0)
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--force", action="store_true",
+                    help="re-process an article that already has an image")
+    ap.add_argument("--audit", action="store_true",
+                    help="score attached images and write tools/image-audit.json; "
+                         "flag only, never strips or edits anything")
+    ap.add_argument("--audit-limit", type=int, default=None,
+                    help="audit only the first N attached images")
+    ap.add_argument("--audit-out", default=None,
+                    help="where to write the audit JSON "
+                         "(default: tools/image-audit.json)")
+    args = ap.parse_args()
+
+    articles = load_articles()
+    log = load_log()
+
+    if args.audit:
+        audit_images(log, articles, limit=args.audit_limit,
+                     out_path=args.audit_out)
+        return
+
+    if args.article:
+        slug = args.article
+        md_path = os.path.join(CONTENT_DIR, slug + ".md")
+        if not os.path.exists(md_path):
+            print(f"No such article file: {md_path}")
+            sys.exit(1)
+        art = next((a for a in articles
+                    if slugify(a["title"], a["link"]) == slug), None)
+        if art is None:
+            print(f"No articles.json entry for slug {slug}")
+            sys.exit(1)
+        changed = False
+        entry = process_article(art, dry_run=args.dry_run, force=args.force)
+        if entry and not args.dry_run:
+            log[entry["slug"]] = entry
+            if entry["status"] == "ok" and not args.dry_run:
+                changed = True
+        save_log(log)
+        if changed:
+            save_articles(articles)
+            print("Updated articles.json.")
+        print(f"Log: {LOG_PATH}")
+        return
+
+    # Batch: drive off the .md pages. articles.json covers only 97 of the
+    # 357 .md pages, so iterating it would miss most published articles.
+    import glob as _glob
+    md_files = sorted(_glob.glob(os.path.join(CONTENT_DIR, "*.md")))
+    imageless = [p for p in md_files if not md_has_image(p)]
+    if args.all:
+        todo = imageless[args.offset:]
+    elif args.batch:
+        todo = imageless[args.offset:args.offset + args.batch]
+    else:
+        ap.error("give --article, --batch N, or --all")
+    print(f"{len(imageless)} imageless .md pages; processing {len(todo)}.")
+
+    changed = False
+    for md_path in todo:
+        entry, in_json = process_md(md_path, articles,
+                                    dry_run=args.dry_run, force=args.force)
+        if entry and not args.dry_run:
+            log[entry["slug"]] = entry
+            if entry["status"] == "ok" and not args.dry_run and in_json:
+                changed = True
+    save_log(log)
+    if changed:
+        save_articles(articles)
+        print(f"Updated articles.json ({len(todo)} processed).")
+    print(f"Log: {LOG_PATH}")
+
+
+if __name__ == "__main__":
+    main()
