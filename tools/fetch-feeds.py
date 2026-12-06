@@ -601,13 +601,13 @@ def canonical_link(link):
 
 def slugify(title, link):
     """Stable, readable slug: title words + short hash of the article URL.
-    The hash uses the canonical link, so a story keeps its slug when
-    only a tracking token rotates."""
+    The hash uses the raw link, matching the slugs of the 760 article
+    pages already on disk (and the JS derivation in static/js/articles.js)."""
     base = re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-')
     base = re.sub(r'-+', '-', base)[:60].strip('-')
     if not base:
         base = 'story'
-    h = hashlib.md5(canonical_link(link).encode('utf-8')).hexdigest()[:8]
+    h = hashlib.md5(link.encode('utf-8')).hexdigest()[:8]
     return f'{base}-{h}'
 
 
