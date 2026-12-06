@@ -1,0 +1,21 @@
+CTP Magazine duplicate cleanup — Dec 6, 2026
+Rule: one file per canonical destination URL. Keeper = has image.
+Authorized: Resofactor "Clean up the magazine articles" Dec 6 — same
+exception as Dec 5 to the archive policy ('published pages are NEVER
+deleted'); these 4 are pre-fix Bing duplicate leftovers whose twins
+carry images. The 2 cross-aggregator twins (Penrose quantum
+consciousness, UAP materials / Congress) have no same-destination
+twin on disk and were NOT deleted.
+
+DROP near-death-experiences-are-real-some-experts-say-what-surviv-165338e8.md
+  KEEP near-death-experiences-are-real-some-experts-say-what-surviv-bb2c8a4a.md (has image)
+  canonical: usatoday.com/story/life/health-wellness/2026/08/30/near-death-experiences-real/91339410007
+DROP uap-whistleblower-jake-barber-joins-rep-burlison-s-office-a92eb308.md
+  KEEP uap-whistleblower-jake-barber-joins-rep-burlison-s-office-6ad7def3.md (has image)
+  canonical: msn.com/en-us/news/other/uap-whistleblower-jake-barber-joins-rep-burlisons-office/ar-AA2ioN39
+DROP the-geminid-meteor-shower-has-begun-what-to-expect-from-one-574be8a1.md
+  KEEP the-geminid-meteor-shower-has-begun-what-to-expect-from-one-4c4810d8.md (has image)
+  canonical: space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-sh
+DROP why-mike-love-s-greatest-legacy-may-be-his-advocacy-for-medi-2f01e921.md
+  KEEP why-mike-love-s-greatest-legacy-may-be-his-advocacy-for-medi-d202a8a7.md (has image)
+  canonical: smithsonianmag.com/arts-culture/why-mike-loves-greatest-legacy-may-be-his-advocacy-for-meditation-as-a-way-to-
