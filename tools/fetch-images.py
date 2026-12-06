@@ -17,6 +17,13 @@ NOT the Magazine repo, which has a 1 GB GitHub Pages cap), and served from
 its project Pages:
     https://ctp-magazine.github.io/ctp-magazine-images/images/<slug>/<file>.jpg
 
+Mobile variants (Dec 6, 2026): every stored image also gets
+<file>-800.jpg (mobile) and <file>-400.jpg (list thumbnail) in the same
+folder, same JPEG quality, never upscaled. The templates serve them via
+srcset (see layouts/partials/responsive-img.html), so phones download the
+small file instead of the 1200 px one. Push them with the full image —
+same command, same folder — or they 404 on the live site.
+
 Local staging mirrors the media-repo layout under tools/image-store/.
 Push staged images with:
     python3 ~/workspace/push_files.py CTP-Magazine ctp-magazine-images \\
@@ -91,6 +98,15 @@ NASA_API = "https://images-api.nasa.gov/search"
 NASA_ITEM_API = "https://images-api.nasa.gov/item"
 PAGES_BASE = "https://ctp-magazine.github.io/ctp-magazine-images"
 MAX_WIDTH = 1200
+# Mobile variants (Dec 6, 2026 — phones were downloading the full 1200 px
+# file even for a 120 px list thumbnail). download_and_store writes, next
+# to each full image, an 800 px mobile version and a 400 px thumbnail
+# version: <base>-800.jpg and <base>-400.jpg, same JPEG quality. The
+# templates serve them via srcset, so the browser picks the right file;
+# the full 1200 px file is untouched and stays the default src.
+MOBILE_WIDTH = 800
+THUMB_WIDTH = 400
+VARIANT_WIDTHS = (MOBILE_WIDTH, THUMB_WIDTH)
 
 ACCEPTED_LICENSES = {"public domain", "cc0"}
 
@@ -486,13 +502,26 @@ def clean_filename(commons_title):
     return (name[:80] or "image") + ".jpg"
 
 
+def variant_filename(filename, width):
+    """Variant name for a stored image: Foo.jpg -> Foo-800.jpg."""
+    base, _ext = os.path.splitext(filename)
+    return f"{base}-{width}.jpg"
+
+
 def download_and_store(url, slug, filename, thumburl=""):
-    """Download, downscale to max 1200 px wide, save as JPEG in the store.
+    """Download, downscale to max 1200 px wide, save as JPEG in the store,
+    plus the -800 (mobile) and -400 (thumbnail) variants.
 
     Big originals (over ~12 MB, e.g. multi-thousand-pixel TIFFs/PNGs)
     are fetched as Wikimedia's 1200 px thumbnail instead — same image,
     far smaller. Retries once on a truncated download. Raises only on
     a repeated failure; the caller treats that as no image, never a crash.
+
+    Variants are always written, even when the full image is already at
+    or below the variant width (then the variant is the image as-is, no
+    upscale) — so every <base>-800.jpg / <base>-400.jpg URL the templates
+    build by convention exists. Returns (dest, width, height, nbytes,
+    variants), where variants maps "800"/"400" to the stored file info.
     """
     raw = None
     last_err = None
@@ -533,8 +562,24 @@ def download_and_store(url, slug, filename, thumburl=""):
         dest = os.path.join(dest_dir, filename)
         im.save(dest, "JPEG", quality=85, optimize=True)
         width, height = im.size
+        variants = {}
+        for vw in VARIANT_WIDTHS:
+            vname = variant_filename(filename, vw)
+            vdest = os.path.join(dest_dir, vname)
+            if im.width > vw:
+                v = im.resize((vw, int(im.height * vw / im.width)),
+                              Image.LANCZOS)
+            else:
+                v = im
+            v.save(vdest, "JPEG", quality=85, optimize=True)
+            variants[str(vw)] = {
+                "file": f"images/{slug}/{vname}",
+                "pages_url": f"{PAGES_BASE}/images/{slug}/{vname}",
+                "width": v.width, "height": v.height,
+                "bytes": os.path.getsize(vdest),
+            }
     os.remove(tmp)
-    return dest, width, height, os.path.getsize(dest)
+    return dest, width, height, os.path.getsize(dest), variants
 
 
 def commons_file_info(title):
@@ -818,14 +863,15 @@ def try_feed_fallback(feed_image, title, topic, slug, tried, dry_run=False):
         entry["candidate_url"] = url
         return entry
     try:
-        dest, w, h, nbytes = download_and_store(url, slug, filename)
+        dest, w, h, nbytes, variants = download_and_store(url, slug, filename)
     except Exception as e:
         print(f"  feed fallback download failed ({e}); leaving article imageless")
         return {"slug": slug, "title": title, "status": "download_failed",
                 "fallback": "feed_image", "queries_tried": tried,
                 "candidate_url": url,
                 "date_checked": time.strftime("%Y-%m-%d")}
-    entry.update({"width": w, "height": h, "bytes": nbytes, "local_path": dest})
+    entry.update({"width": w, "height": h, "bytes": nbytes, "local_path": dest,
+                  "variants": variants})
     return entry
 
 
@@ -976,7 +1022,7 @@ def find_image_for_article(title, link, topic, slug, dry_run=False,
         entry["candidate_url"] = result["url"]
         return entry
     try:
-        dest, w, h, nbytes = download_and_store(
+        dest, w, h, nbytes, variants = download_and_store(
             result["url"], slug, filename,
             thumburl=result.get("thumburl", ""))
     except Exception as e:
@@ -985,7 +1031,8 @@ def find_image_for_article(title, link, topic, slug, dry_run=False,
                 "queries_tried": tried, "query": used_query,
                 "candidate_url": result["url"],
                 "date_checked": time.strftime("%Y-%m-%d")}
-    entry.update({"width": w, "height": h, "bytes": nbytes, "local_path": dest})
+    entry.update({"width": w, "height": h, "bytes": nbytes, "local_path": dest,
+                  "variants": variants})
     return entry
 
 

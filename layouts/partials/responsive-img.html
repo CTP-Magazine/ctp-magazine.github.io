@@ -1,0 +1,18 @@
+{{/* Responsive article image (Dec 6, 2026).
+  .img     — full image URL (1200 px, in the media repo)
+  .sizes   — sizes attribute for this placement
+  .class   — img class (optional)
+  .alt     — alt text
+  .loading — "lazy" (default) or "eager"
+  Builds the -400 / -800 variant URLs from the full URL by convention
+  (Foo.jpg -> Foo-400.jpg, Foo-800.jpg). Every stored image carries
+  both variants, so the URLs exist. If the URL has no image extension
+  (not one of ours), renders a plain <img> with no srcset. */}}
+{{ $img := .img }}
+{{ $ext := replaceRE "^.*\\.(jpg|jpeg|png|webp)$" "$1" $img }}
+{{ if ne $ext $img }}
+  {{ $base := replaceRE "\\.(jpg|jpeg|png|webp)$" "" $img }}
+  <img src="{{ $img }}" srcset="{{ $base }}-400.{{ $ext }} 400w, {{ $base }}-800.{{ $ext }} 800w, {{ $img }} 1200w" sizes="{{ .sizes }}"{{ with .class }} class="{{ . }}"{{ end }} alt="{{ .alt }}" loading="{{ .loading | default "lazy" }}">
+{{ else }}
+  <img src="{{ $img }}"{{ with .class }} class="{{ . }}"{{ end }} alt="{{ .alt }}" loading="{{ .loading | default "lazy" }}">
+{{ end }}

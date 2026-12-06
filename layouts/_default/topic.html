@@ -20,7 +20,7 @@
       <ul class="topic-items">
         {{ range $items }}
         <li class="topic-item">
-          {{ with .Params.image }}<img class="topic-item-thumb" src="{{ . }}" alt="" loading="lazy">{{ end }}
+          {{ with .Params.image }}{{ partial "responsive-img.html" (dict "img" . "sizes" "(max-width: 720px) 90vw, 300px" "class" "topic-item-thumb" "alt" "" "loading" "lazy") }}{{ end }}
           <a class="topic-item-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
           <span class="topic-item-meta">{{ .Date.Format "Jan 2, 2006" }} &middot; {{ .Params.publisher }} &middot; <strong>{{ .Params.class }}</strong></span>
           {{ with .Params.teaser }}<span class="topic-item-teaser">{{ . }}</span>{{ end }}

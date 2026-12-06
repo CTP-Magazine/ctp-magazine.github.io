@@ -42,7 +42,7 @@
         <ul class="latest-items">
           {{ range $grp.pages }}
           <li class="latest-item">
-            {{ with .Params.image }}<img class="latest-item-thumb" src="{{ . }}" alt="" loading="lazy">{{ end }}
+            {{ with .Params.image }}{{ partial "responsive-img.html" (dict "img" . "sizes" "(max-width: 720px) 90vw, 300px" "class" "latest-item-thumb" "alt" "" "loading" "lazy") }}{{ end }}
             <a class="latest-item-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
             <span class="latest-item-meta">{{ .Date.Format "Jan 2, 2006" }} &middot; {{ .Params.publisher }} &middot; <strong>{{ .Params.class }}</strong></span>
             {{ with .Params.teaser }}<span class="latest-item-teaser">{{ . }}</span>{{ end }}
