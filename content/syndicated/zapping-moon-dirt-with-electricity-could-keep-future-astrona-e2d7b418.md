@@ -9,6 +9,12 @@ original_url: "https://phys.org/news/2026-12-zapping-moon-dirt-electricity-futur
 site: "https://phys.org/space-news/"
 teaser: "Oxygen doesn't usually seem like it's heavy. But when you have to haul literal tons of it up to the moon for astronauts to breathe and to power their rockets, it quickly becomes apparent that it'd be better not to. Enter the idea of in situ resource utilization (ISRU), where scientists and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/zapping-moon-dirt-with-electricity-could-keep-future-astrona-e2d7b418/NASA-astronaut-Jack-Hathaway-wears-a-portable-breathing-apparatus-iss074e0433194.jpg"
+image_credit: "NASA Johnson Space Center"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ANASA_astronaut_Jack_Hathaway_wears_a_portable_breathing_apparatus_%28iss074e0433194%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://phys.org/space-news/">Science X</a> &middot; December 4, 2026 &middot; via Phys.org — Space News</p>
 

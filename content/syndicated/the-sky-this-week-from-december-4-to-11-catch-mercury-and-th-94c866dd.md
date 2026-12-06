@@ -9,6 +9,12 @@ original_url: "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1316
 site: "https://www.bing.com/news/search?q=astronomy"
 teaser: "Friday, December 4Last week, we viewed the Winter Hexagon, which has cleared the eastern horizon by 10 P.M. local time. This week, we're looking within this large asterism for a smaller one: the ..."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-sky-this-week-from-december-4-to-11-catch-mercury-and-th-94c866dd/ATAL-Sky-december-2024-1-.jpg"
+image_credit: "Michał Bulsa"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AATAL_Sky%2B_-_december_2024_%281%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.bing.com/news/search?q=astronomy">Bing News</a> &middot; December 3, 2026 &middot; via Bing News — astronomy</p>
 

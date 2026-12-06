@@ -9,6 +9,12 @@ original_url: "https://www.newscientist.com/article/2602609-your-gut-microbiome-
 site: "https://www.newscientist.com/"
 teaser: "Separate stool samples, which reveal our gut microbial signature, were almost always matched to the same individual in a study of nearly 500 people"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/your-gut-microbiome-may-be-unique-enough-to-single-you-out-i-0199682a/Gut-brain-microbiome-axis.jpg"
+image_credit: "U3239091"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AGut-brain-microbiome_axis.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.newscientist.com/">New Scientist Ltd</a> &middot; December 4, 2026 &middot; via New Scientist</p>
 

@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd2dNTXJ5ZF9j
 site: "https://news.google.com/search?q=UAP%20disclosure&hl=en-US&gl=US&ceid=US:en"
 teaser: "UAP whistleblower Barber joins Burlison's office as a senior adviser on UAPs Newstalk KZRG"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/uap-whistleblower-barber-joins-burlison-s-office-as-a-senior-99366685/A-swearing-in-ceremony-for-Senior-Adviser-and-Special-Envoy-Steve-Witkoff-on-May.jpg"
+image_credit: "The White House"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AA_swearing-in_ceremony_for_Senior_Adviser_and_Special_Envoy_Steve_Witkoff_on_May_6%2C_2025.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=UAP%20disclosure&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; November 18, 2026 &middot; via Google News — UAP disclosure</p>
 

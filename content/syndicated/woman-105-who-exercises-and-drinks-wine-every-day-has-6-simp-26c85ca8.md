@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZUVBalNOZ3ly
 site: "https://news.google.com/search?q=longevity&hl=en-US&gl=US&ceid=US:en"
 teaser: "Woman, 105, Who Exercises and Drinks Wine Every Day Has 6 Simple Tips for a Long Life TODAY.com"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/woman-105-who-exercises-and-drinks-wine-every-day-has-6-simp-26c85ca8/Woman-Who-Walked-Alone.jpg"
+image_credit: "Paramount Pictures"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AWoman_Who_Walked_Alone.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=longevity&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 2, 2026 &middot; via Google News — longevity</p>
 

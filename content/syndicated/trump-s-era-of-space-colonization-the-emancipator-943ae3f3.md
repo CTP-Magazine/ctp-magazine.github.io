@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUFR2UDUyTDFT
 site: "https://news.google.com/search?q=space%20colonization&hl=en-US&gl=US&ceid=US:en"
 teaser: "Trump’s Era of ‘Space Colonization’ The Emancipator"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/trump-s-era-of-space-colonization-the-emancipator-943ae3f3/Landsat-6-Era-Ground-Space-System-Configuration.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALandsat_6-Era_Ground-Space_System_Configuration.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=space%20colonization&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; July 10, 2026 &middot; via Google News — space colonization</p>
 

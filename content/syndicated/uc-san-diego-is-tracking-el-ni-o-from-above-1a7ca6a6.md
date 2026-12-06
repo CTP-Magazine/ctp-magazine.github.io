@@ -9,6 +9,12 @@ original_url: "https://scripps.ucsd.edu/news/uc-san-diego-tracking-el-nino-above
 site: "https://scripps.ucsd.edu/news/"
 teaser: "California’s coastline is dynamic and ever-changing. Waves and other natural forces reshape its beaches and erode its cliffs all the time. These changes impact millions of people, as California’s coastlines are home to critical infrastructure such as highways, railways, homes, parklands, public …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/uc-san-diego-is-tracking-el-ni-o-from-above-1a7ca6a6/Noblewoman-Figurine-Rattle-Jaina-Style-Late-Classic-Mayan-San-Diego-Museum-of-Ma.jpg"
+image_credit: "Daderot"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ANoblewoman_Figurine_Rattle%2C_Jaina_Style%2C_Late_Classic_Mayan_-_San_Diego_Museum_of_Man_-_DSC06869.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://scripps.ucsd.edu/news/">Scripps Institution of Oceanography / UC San Diego</a> &middot; December 4, 2026 &middot; via Scripps Institution of Oceanography</p>
 

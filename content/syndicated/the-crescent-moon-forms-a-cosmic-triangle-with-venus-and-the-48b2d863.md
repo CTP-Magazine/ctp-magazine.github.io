@@ -9,6 +9,12 @@ original_url: "https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic
 site: "https://www.space.com/"
 teaser: "The waning crescent moon meets Venus and the bright star Spica in the predawn sky on Dec. 5."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-48b2d863/Crescent-moon-and-setting-sun-over-G-seberg-1.jpg"
+image_credit: "W.carter"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACrescent_moon_and_setting_sun_over_G%C3%A5seberg_1.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.space.com/">Future plc</a> &middot; December 4, 2026 &middot; via Space.com</p>
 

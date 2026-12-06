@@ -9,6 +9,12 @@ original_url: "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1461
 site: "https://www.bing.com/news/search?q=yoga"
 teaser: "Consistency is more important than intensity. Gentle daily yoga practice, mindful eating and a balanced lifestyle can be part of supporting digestion for the long term."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/yoga-for-better-digestion-5-asanas-to-support-gut-health-00218d09/Furniture-support-female-sphinx-with-Hathor-style-curls-MET-DP110464.jpg"
+image_credit: "Wikimedia Commons contributor"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFurniture_support-_female_sphinx_with_Hathor-style_curls_MET_DP110464.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.bing.com/news/search?q=yoga">Bing News</a> &middot; December 4, 2026 &middot; via Bing News — yoga</p>
 

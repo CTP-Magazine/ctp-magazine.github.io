@@ -9,6 +9,12 @@ original_url: "https://bigthink.com/series/the-big-think-interview/fermi-paradox
 site: "https://bigthink.com/"
 teaser: "In the summer of 1950, Enrico Fermi interrupted a lunchtime debate about flying saucers at Los Alamos with a question: where is everybody? The Milky Way holds hundreds of billions of stars, most with planets, and has had ten billion years to produce civilizations. We still haven’t found one. In …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/we-re-on-the-edge-of-the-greatest-discovery-in-history-c8bf2454/Thomas-Baines-The-greatest-hunt-in-history-near-Bloemfontein-1860-0627.jpg"
+image_credit: "Thomas Baines"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AThomas_Baines-The_greatest_hunt_in_history_near_Bloemfontein_1860-0627.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://bigthink.com/">Big Think</a> &middot; December 3, 2026 &middot; via Big Think</p>
 

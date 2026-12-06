@@ -9,6 +9,12 @@ original_url: "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-su
 site: "https://the-decoder.com/"
 teaser: "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists' singing voices. Universal Music executive Michael Nash welcomes the move, saying fans buy subscriptions for …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-e02d2fc1/A-Fully-Cut-Fairy-Tale-MET-DP829326.jpg"
+image_credit: "Hans Christian Andersen"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AA_Fully_Cut_Fairy_Tale_MET_DP829326.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://the-decoder.com/">The Decoder</a> &middot; December 5, 2026 &middot; via The Decoder</p>
 

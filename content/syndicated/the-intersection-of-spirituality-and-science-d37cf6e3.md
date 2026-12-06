@@ -9,6 +9,12 @@ original_url: "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1316
 site: "https://www.bing.com/news/search?q=spirituality"
 teaser: "Something occasionally dawns on me: reading quantum physics papers, one confronts the very same issues discussed in spiritual books.Of course, the vocabulary differs. One side speaks of the \"observer ..."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-intersection-of-spirituality-and-science-d37cf6e3/Intersection-of-Van-Ness-Avenue-and-Bay-Street-with-Galileo-Academy-of-Science-a.jpg"
+image_credit: "Goodshoped35110s"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AIntersection_of_Van_Ness_Avenue_and_Bay_Street_with_Galileo_Academy_of_Science_and_Technology_in_background.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.bing.com/news/search?q=spirituality">Bing News</a> &middot; November 29, 2026 &middot; via Bing News — spirituality</p>
 

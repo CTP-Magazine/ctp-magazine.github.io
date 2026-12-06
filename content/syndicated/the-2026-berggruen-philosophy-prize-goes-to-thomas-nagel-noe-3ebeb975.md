@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcG9xY3FoZFdo
 site: "https://news.google.com/search?q=philosophy&hl=en-US&gl=US&ceid=US:en"
 teaser: "The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel Noema Magazine"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel-noe-3ebeb975/KSR-Nyaya-Philosophy-Prize-letter-1908.jpg"
+image_credit: "Karpur Srinivasa Rao"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AKSR_Nyaya_Philosophy_Prize_letter_1908.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=philosophy&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — philosophy</p>
 

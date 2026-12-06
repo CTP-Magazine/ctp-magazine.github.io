@@ -9,6 +9,12 @@ original_url: "https://greatergood.berkeley.edu/article/item/theres_more_to_resi
 site: "https://greatergood.berkeley.edu/"
 teaser: "Resilience can sound empowering. Yet it can also become a responsibility, a socially imposed burden that people are expected to demonstrate when they are ill, aging, or struggling. We are often told to be resilient. Mental health guidance, the media, and even governments encourage us to become more …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/there-s-more-to-resilience-than-bouncing-back-from-hardship-42e649fb/Lessons-in-bouncing-back-Summer-Commander-s-Cup-promotes-resiliency-140804-A-IV6.jpg"
+image_credit: "Cpl. Gun Woo Song"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALessons_in_bouncing_back%2C_Summer_Commander%E2%80%99s_Cup_promotes_resiliency_140804-A-IV618-399.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://greatergood.berkeley.edu/">Greater Good Science Center / UC Berkeley</a> &middot; December 4, 2026 &middot; via Greater Good Science Center</p>
 

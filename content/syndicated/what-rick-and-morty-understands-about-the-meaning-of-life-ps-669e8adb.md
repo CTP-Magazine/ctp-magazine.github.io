@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOXFTRUk5dWx4
 site: "https://news.google.com/search?q=philosophy&hl=en-US&gl=US&ceid=US:en"
 teaser: "What \"Rick and Morty\" Understands About the Meaning of Life Psychology Today"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/what-rick-and-morty-understands-about-the-meaning-of-life-ps-669e8adb/Rick-and-Morty-title-card.jpg"
+image_credit: "Justin Roiland and Dan Harmon"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARick_and_Morty_title_card.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=philosophy&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — philosophy</p>
 

@@ -9,6 +9,12 @@ original_url: "https://phys.org/news/2026-12-habitability-mars-implications-life
 site: "https://phys.org/space-news/"
 teaser: "Sixty years of scientific exploration have established that Mars once hosted multiple environments capable of supporting living organisms and that the planet might still be habitable in localized environments today. A better understanding of the processes that control habitability is crucial to …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-changing-habitability-of-mars-and-implications-for-findi-8a47d1aa/Squishy-PU-Changing-Mat.jpg"
+image_credit: "Rernniss"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASquishy_PU_Changing_Mat.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://phys.org/space-news/">Science X</a> &middot; December 4, 2026 &middot; via Phys.org — Space News</p>
 

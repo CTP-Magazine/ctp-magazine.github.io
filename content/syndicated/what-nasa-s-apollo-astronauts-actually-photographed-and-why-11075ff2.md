@@ -9,6 +9,12 @@ original_url: "https://openminds.tv/what-nasas-apollo-astronauts-actually-photog
 site: "https://www.openminds.tv/"
 teaser: "The word “UFO” tends to trigger one of two responses: credulous excitement or immediate eye-rolling. But when the source material is NASA mission photography and declassified crew debriefing documents — some originally stamped Confidential — it becomes harder to dismiss out of hand. A set of …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/what-nasa-s-apollo-astronauts-actually-photographed-and-why-11075ff2/Apollo-16-astronauts-geology-training-1971-06-10.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AApollo_16_astronauts_geology_training_1971-06-10.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.openminds.tv/">Open Minds</a> &middot; May 8, 2026 &middot; via Open Minds</p>
 

@@ -9,6 +9,12 @@ original_url: "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1316
 site: "https://www.bing.com/news/search?q=UFO"
 teaser: "Dive into the newly released UFO files spanning over 70 years of unexplained aerial phenomena, featuring military clips, radar data, and historic sightings. This video explores strange encounters from ..."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/unresolved-radar-tracks-and-exotic-material-strange-finds-in-a8ae65e7/UFO-files-New-Zealand-Defence-Force-Wellington-Museum-Wellington-NZ-DSC00010.jpg"
+image_credit: "Daderot"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AUFO_files%2C_New_Zealand_Defence_Force_-_Wellington_Museum_-_Wellington%2C_NZ_DSC00010.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.bing.com/news/search?q=UFO">Bing News</a> &middot; December 4, 2026 &middot; via Bing News — UFO</p>
 

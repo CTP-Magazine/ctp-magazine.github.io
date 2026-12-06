@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcTBCRXBJX195
 site: "https://news.google.com/search?q=fusion%20energy&hl=en-US&gl=US&ceid=US:en"
 teaser: "US firm’s solid-state lasers could power fusion plants with 50x more energy per pulse Interesting Engineering"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/us-firm-s-solid-state-lasers-could-power-fusion-plants-with-31e9c5bf/Interesting-Engineering.jpg"
+image_credit: "Interesting Engineering"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AInteresting_Engineering.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=fusion%20energy&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — fusion energy</p>
 

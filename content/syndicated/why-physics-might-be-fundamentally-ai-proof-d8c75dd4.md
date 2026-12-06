@@ -9,6 +9,12 @@ original_url: "https://www.essentiafoundation.org/why-physics-might-be-fundament
 site: "https://www.essentiafoundation.org/"
 teaser: "AI can do math, but can it ever discover fundamentally new physics? What if Einstein had access to ChatGPT? And is this a question we can answer? Cosmologist Brian Keating, Chancellor’s Distinguished Professor of Physics at UC San Diego, is Principal Investigator of the Simons Observatory and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/why-physics-might-be-fundamentally-ai-proof-d8c75dd4/The-Feynman-Lectures-on-Physics.jpg"
+image_credit: "Barak Sh"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AThe_Feynman_Lectures_on_Physics.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.essentiafoundation.org/">Essentia Foundation</a> &middot; November 13, 2026 &middot; via Essentia Foundation</p>
 

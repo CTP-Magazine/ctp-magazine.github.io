@@ -9,6 +9,12 @@ original_url: "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1316
 site: "https://www.bing.com/news/search?q=consciousness"
 teaser: "Hebrew University researchers propose that the brain stem, not the cerebral cortex, may generate our basic sense of conscious experience."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/where-does-consciousness-begin-israeli-researchers-point-to-c03464bd/Where-does-my-heart-beat-now-US-CD-promo.jpg"
+image_credit: "Epic Records"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AWhere_does_my_heart_beat_now_US_CD_promo.jpeg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.bing.com/news/search?q=consciousness">Bing News</a> &middot; November 21, 2026 &middot; via Bing News — consciousness</p>
 

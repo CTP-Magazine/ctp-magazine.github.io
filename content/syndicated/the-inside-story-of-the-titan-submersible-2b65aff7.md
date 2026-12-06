@@ -9,6 +9,12 @@ original_url: "https://deepseanews.com/2024/06/the-inside-story-of-the-titan-sub
 site: "https://www.deepseanews.com/"
 teaser: "A great bit of writing and journalism at Wired on the avoidable Titan submersible incident. “A trove of tens of thousands of internal OceanGate emails, documents, and photographs provided exclusively to WIRED by anonymous sources sheds new light on Titan ’s development, from its initial design and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-inside-story-of-the-titan-submersible-2b65aff7/Inside-Story-of-C-C-Julian.jpg"
+image_credit: "Record"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AInside_Story_of_C_C_Julian.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.deepseanews.com/">Deep Sea News</a> &middot; June 13, 2024 &middot; via Deep Sea News</p>
 

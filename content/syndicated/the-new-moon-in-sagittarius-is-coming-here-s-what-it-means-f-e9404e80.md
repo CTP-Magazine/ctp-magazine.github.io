@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMipgFBVV95cUxNamhxaXNMbWxZ
 site: "https://news.google.com/search?q=astrology&hl=en-US&gl=US&ceid=US:en"
 teaser: "The New Moon in Sagittarius Is Coming—Here’s What It Means for Every Star Sign Vogue"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-new-moon-in-sagittarius-is-coming-here-s-what-it-means-f-e9404e80/Full-moon-in-Sagittarius.jpg"
+image_credit: "Joselodos"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFull_moon_in_Sagittarius.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=astrology&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — astrology</p>
 

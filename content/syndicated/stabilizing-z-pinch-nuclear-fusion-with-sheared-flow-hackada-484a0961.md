@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeGJsc2JrRGRw
 site: "https://news.google.com/search?q=fusion%20energy&hl=en-US&gl=US&ceid=US:en"
 teaser: "Stabilizing Z-Pinch Nuclear Fusion With Sheared Flow Hackaday"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/stabilizing-z-pinch-nuclear-fusion-with-sheared-flow-hackada-484a0961/Solution-structure-of-the-P30-trans-form-of-Alpha-Hemoglobin-Stabilizing-Protein.jpg"
+image_credit: "Polyharmony"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASolution_structure_of_the_P30-trans_form_of_Alpha_Hemoglobin_Stabilizing_Protein_%28AHSP%29.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=fusion%20energy&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 3, 2026 &middot; via Google News — fusion energy</p>
 

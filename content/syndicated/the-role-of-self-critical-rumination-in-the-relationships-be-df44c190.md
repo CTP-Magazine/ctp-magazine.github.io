@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1659151"
 site: "https://www.frontiersin.org/journals/psychology/sections/consciousness-research/"
 teaser: "Background and objectivesAdverse childhood experiences (ACEs) are associated with pain-related functional impairments and Opioid Use Disorder (OUD), amongst a plethora of mental and physical health issues. The “ecophenotype” hypothesis of ACEs-induced individual variability in mental health has …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-role-of-self-critical-rumination-in-the-relationships-be-df44c190/The-role-of-self-esteem-in-social-media.jpg"
+image_credit: "Jcexeter123"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AThe_role_of_self-esteem_in_social_media.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/psychology/sections/consciousness-research/">Frontiers Media</a> &middot; December 1, 2026 &middot; via Frontiers in Psychology — Consciousness Research</p>
 

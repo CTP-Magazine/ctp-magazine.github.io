@@ -9,6 +9,12 @@ original_url: "https://www.ufojoe.net/semivan-aliens1/?utm_source=rss&utm_medium
 site: "https://www.ufojoe.net/"
 teaser: "\"I was completely awake and saw what I saw. And they were really odd looking, they weren't Grays. And they were a completely different type. When I described them to Colm Kelleher, at one point (laughs), he named them for me.\" ~ Jim Semivan ~~~ If you like what you see on my blog, Twitter and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/transcript-former-cia-spy-the-government-is-afraid-because-t-cae4dc12/1993-CIA-map-of-the-former-Yugoslavia.jpg"
+image_credit: "CIA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A1993_CIA_map_of_the_former_Yugoslavia.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.ufojoe.net/">UFO Joe</a> &middot; May 29, 2024 &middot; via UFO Joe</p>
 

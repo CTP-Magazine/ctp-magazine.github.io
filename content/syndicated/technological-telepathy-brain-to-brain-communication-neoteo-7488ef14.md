@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc3BCX0R6MndC
 site: "https://news.google.com/search?q=telepathy&hl=en-US&gl=US&ceid=US:en"
 teaser: "Technological Telepathy: Brain-to-Brain Communication NeoTeo"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/technological-telepathy-brain-to-brain-communication-neoteo-7488ef14/Computed-tomography-of-human-brain-large.jpg"
+image_credit: "Department of Radiology, Uppsala University Hospital. Uploaded by Mikael Häggström."
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AComputed_tomography_of_human_brain_-_large.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=telepathy&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — telepathy</p>
 

@@ -9,6 +9,12 @@ original_url: "https://science.nasa.gov/earth/earth-observatory/the-stormy-south
 site: "https://www.nasa.gov/technology/"
 teaser: "Earth Observatory Science Earth Observatory The Stormy Southwest Pacific Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-stormy-southwest-pacific-1abfeec1/The-Stormy-Southwest-Pacific-1513718-lrg-.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AThe_Stormy_Southwest_Pacific_%281513718_-_lrg%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/technology/">NASA</a> &middot; November 20, 2026 &middot; via NASA — Technology</p>
 

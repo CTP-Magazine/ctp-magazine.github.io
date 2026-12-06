@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc0xuemxvLXEw
 site: "https://news.google.com/search?q=archaeology&hl=en-US&gl=US&ceid=US:en"
 teaser: "Untouched Maya royal tombs in Guatemala hint at an early Teotihuacan presence Archaeology News Online Magazine"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/untouched-maya-royal-tombs-in-guatemala-hint-at-an-early-teo-d80b36b8/Incised-creamware-bowl-depicting-two-nobles-hunting-a-deer-Maya-Maya-lowlands-re.jpg"
+image_credit: "Daderot"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AIncised_creamware_bowl_depicting_two_nobles_hunting_a_deer%2C_Maya%2C_Maya_lowlands_region%2C_Late_Classic_Period%2C_600-900_AD%2C_ceramic_-_Royal_Ontario_Museum_-_DSC04486.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=archaeology&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 5, 2026 &middot; via Google News — archaeology</p>
 

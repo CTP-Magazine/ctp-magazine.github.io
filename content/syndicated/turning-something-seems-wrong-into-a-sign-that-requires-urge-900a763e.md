@@ -9,6 +9,12 @@ original_url: "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1461
 site: "https://www.bing.com/news/search?q=consciousness"
 teaser: "Hello, this is Dr. Hashibiro. Before summarizing a patient you feel \"something is wrong with\" as simply having an \"impaired consciousness\" or \"clear consciousness,\" there are things you need to verify ..."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/turning-something-seems-wrong-into-a-sign-that-requires-urge-900a763e/The-ferns-seem-to-be-up-to-something...-32933279077-.jpg"
+image_credit: "Mustang Joe"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AThe_ferns_seem_to_be_up_to_something..._%2832933279077%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.bing.com/news/search?q=consciousness">Bing News</a> &middot; December 4, 2026 &middot; via Bing News — consciousness</p>
 

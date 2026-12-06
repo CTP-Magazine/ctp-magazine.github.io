@@ -9,6 +9,12 @@ original_url: "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b145e
 site: "https://www.bing.com/news/search?q=meditation"
 teaser: "At the peak of his musical prowess and fame, the enigmatic Beach Boy turned to the practice as a guide to inner peace. He would become one of its most famous champions ..."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/why-mike-love-s-greatest-legacy-may-be-his-advocacy-for-medi-d202a8a7/Life-is-Better-from-Yume-Wo-KatareIMG-20230916-131548-05.jpg"
+image_credit: "経済特区"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALife_is_Better%E2%80%A6from_Yume_Wo_KatareIMG_20230916_131548_05.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.bing.com/news/search?q=meditation">Bing News</a> &middot; December 1, 2026 &middot; via Bing News — meditation</p>
 

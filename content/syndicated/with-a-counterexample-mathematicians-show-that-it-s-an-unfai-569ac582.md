@@ -9,6 +9,12 @@ original_url: "https://www.quantamagazine.org/with-a-counterexample-mathematicia
 site: "https://www.quantamagazine.org/"
 teaser: "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know. The post With a Counterexample, Mathematicians Show That It’s an Unfair World first appeared on Quanta Magazine"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/with-a-counterexample-mathematicians-show-that-it-s-an-unfai-569ac582/Ronalddevore-mathematician-USC.jpg"
+image_credit: "Ahowsc123"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARonalddevore_mathematician_USC.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.quantamagazine.org/">Simons Foundation</a> &middot; December 2, 2026 &middot; via Quanta Magazine</p>
 

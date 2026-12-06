@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPc2g3d0FyRmt4
 site: "https://news.google.com/search?q=space&hl=en-US&gl=US&ceid=US:en"
 teaser: "Trump administration cuts to key NASA center eroded space science, technology and safety, new report says Scientific American"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/trump-administration-cuts-to-key-nasa-center-eroded-space-sc-e7ee2053/President-Donald-J.-Trump-Vice-President-Mike-Pence-and-Republican-Legislators-c.jpg"
+image_credit: "The White House from Washington, DC"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APresident_Donald_J._Trump%2C_Vice_President_Mike_Pence%2C_and_Republican_Legislators_celebrate_the_passage_of_the_Tax_Cuts_Act.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=space&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — space</p>
 

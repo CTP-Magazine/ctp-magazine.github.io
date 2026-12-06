@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fnhum.2026.1946817"
 site: "https://www.frontiersin.org/journals/human-neuroscience/"
 teaser: "Emotional stimuli can interfere with executive functioning, yet the temporal stage at which this interference emerges remains unclear. The present study investigated whether negative emotional stimuli, differing from neutral stimuli in both valence and arousal, modulate early perceptual-attentional …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/temporal-dynamics-of-emotional-interference-during-executive-736c222e/Against-Gender-Based-Violence-Acting-Drama-on-Stage-20121006.jpg"
+image_credit: "玄史生"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAgainst_Gender-Based_Violence_Acting_Drama_on_Stage_20121006.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/human-neuroscience/">Frontiers Media</a> &middot; December 2, 2026 &middot; via Frontiers in Human Neuroscience</p>
 

@@ -9,6 +9,12 @@ original_url: "https://openminds.tv/the-1975-lumberton-ufo-wave-police-across-no
 site: "https://www.openminds.tv/"
 teaser: "In the early morning hours of April 3, 1975, shortly after a violent thunderstorm swept through southeastern North Carolina, police officers in the town of Lumberton began reporting something unusual in the sky."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-1975-lumberton-ufo-wave-police-across-north-carolina-rep-a5565dc0/Sawmills-North-Carolina-police-department.jpg"
+image_credit: "WXchaser"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASawmills%2C_North_Carolina%2C_police_department.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.openminds.tv/">Open Minds</a> &middot; March 11, 2026 &middot; via Open Minds</p>
 

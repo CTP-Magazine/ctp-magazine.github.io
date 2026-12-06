@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fnhum.2026.1989019"
 site: "https://www.frontiersin.org/journals/human-neuroscience/"
 teaser: "Autism spectrum disorder (ASD) has a highly heterogeneous clinical presentation and underlying neurobiology. Core ASD features, including social communication difficulties and restricted, repetitive behaviors, are linked to distributed cortico-subcortical networks rather than a single brain region. …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/temporal-interference-stimulation-for-deep-brain-circuits-in-0b87d988/Bipolar-disorder-spectrum-graph.jpg"
+image_credit: "RyTellyFan91"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABipolar_disorder_spectrum_graph.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/human-neuroscience/">Frontiers Media</a> &middot; December 2, 2026 &middot; via Frontiers in Human Neuroscience</p>
 

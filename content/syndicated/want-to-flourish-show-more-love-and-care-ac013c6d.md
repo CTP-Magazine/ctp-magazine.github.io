@@ -9,6 +9,12 @@ original_url: "https://greatergood.berkeley.edu/article/item/want_to_flourish_sh
 site: "https://greatergood.berkeley.edu/"
 teaser: "Throughout human history, people keep asking a fundamental question: What does a worthwhile life look like? In recent years, flourishing has been proposed as a “north star” to guide our human endeavors toward an aspirational vision for human well-being. One framework for flourishing takes a broad …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/want-to-flourish-show-more-love-and-care-ac013c6d/I-choose-prevention-because...I-want-to-take-care-of-me-18119301112-.jpg"
+image_credit: "SAMHSA from Rockville"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AI_choose_prevention_because...I_want_to_take_care_of_me_%2818119301112%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://greatergood.berkeley.edu/">Greater Good Science Center / UC Berkeley</a> &middot; December 2, 2026 &middot; via Greater Good Science Center</p>
 

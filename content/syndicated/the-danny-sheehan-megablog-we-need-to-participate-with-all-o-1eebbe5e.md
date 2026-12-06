@@ -9,6 +9,12 @@ original_url: "https://www.ufojoe.net/sheehan-mega/?utm_source=rss&utm_medium=rs
 site: "https://www.ufojoe.net/"
 teaser: "I've seen the pictures of, \"a big huge, like, natural gas tank. It was a big, long Tic Tac with rounded edges and stuff like that. And it was like fifty feet away and you can tell he just turned because you can see the interior of the cockpit.\" ~Daniel Sheehan at UFO MegaCon ~~~ After several years …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-danny-sheehan-megablog-we-need-to-participate-with-all-o-1eebbe5e/Life-in-a-thousand-worlds-The-Most-Horrible-Auction-in-our-Universe.jpg"
+image_credit: "William Shuler Harris"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALife_in_a_thousand_worlds_-_The_Most_Horrible_Auction_in_our_Universe.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.ufojoe.net/">UFO Joe</a> &middot; March 12, 2024 &middot; via UFO Joe</p>
 

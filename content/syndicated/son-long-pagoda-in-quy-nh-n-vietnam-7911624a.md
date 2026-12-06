@@ -9,6 +9,12 @@ original_url: "https://www.atlasobscura.com/places/son-long-pagoda"
 site: "https://www.atlasobscura.com/"
 teaser: "Tucked quietly at the base of Truong Uc Mountain, Son Long Pagoda, reverently called the Cave Pagoda by local residents, stands as a profound spiritual refuge with a history spanning over three hundred years. Long rooted in regional history, the temple derives its popular name from its most …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/son-long-pagoda-in-quy-nh-n-vietnam-7911624a/Long-Doi-Son-Bronze-Drum-a.jpg"
+image_credit: "Gary Todd"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALong_Doi_Son_Bronze_Drum_a.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.atlasobscura.com/">Atlas Obscura</a> &middot; December 4, 2026 &middot; via Atlas Obscura</p>
 

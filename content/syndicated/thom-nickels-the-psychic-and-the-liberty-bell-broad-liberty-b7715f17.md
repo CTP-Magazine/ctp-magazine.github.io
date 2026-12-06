@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVFVwcF9yZXJX
 site: "https://news.google.com/search?q=psychic&hl=en-US&gl=US&ceid=US:en"
 teaser: "Thom Nickels: The psychic and the Liberty Bell Broad + Liberty"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/thom-nickels-the-psychic-and-the-liberty-bell-broad-liberty-b7715f17/Liberty-Bell-Civic-Center-Park-Denver-DSC01228.jpg"
+image_credit: "Daderot"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALiberty_Bell_-_Civic_Center_Park%2C_Denver_-_DSC01228.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=psychic&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — psychic</p>
 

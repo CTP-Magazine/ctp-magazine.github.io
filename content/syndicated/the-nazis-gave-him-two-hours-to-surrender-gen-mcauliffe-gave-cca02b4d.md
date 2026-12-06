@@ -9,6 +9,12 @@ original_url: "https://bigthink.com/books/nuts-battle-of-the-bulge/"
 site: "https://bigthink.com/"
 teaser: "The Battle of the Bulge was Adolf Hitler’s last desperate gamble to salvage some measure of survival for his Third Reich. The Führer’s plan was to launch a shocking surprise offensive across an 85-​­mile front in Belgium and Luxembourg, aiming to reach the Meuse River within two days, then make a …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-nazis-gave-him-two-hours-to-surrender-gen-mcauliffe-gave-cca02b4d/St.-Christopher-carries-the-Christ-child-a-hermit-guiding-him-with-a-lamp-Book-o.jpg"
+image_credit: "Master of Jean Rolin II"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASt._Christopher_carries_the_Christ-child%2C_a_hermit_guiding_him_with_a_lamp_-_Book_of_hours_Simon_de_Varie_-_KB_74_G37_-_074v_min.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://bigthink.com/">Big Think</a> &middot; December 4, 2026 &middot; via Big Think</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja
 site: "https://www.theguardian.com/environment/"
 teaser: "The law will fast-track US datacenter and fracking projects, undermining tribal sovereignty, critics say Donald Trump has signed into law a sweeping bill that rewrites federal permitting rules, aimed at speeding up the process for building federal infrastructure and energy projects in the United …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/trump-signs-baaja-energy-permitting-bill-into-law-despite-en-0e5d70b9/President-Trump-Signs-an-Executive-Order-50119222336-.jpg"
+image_credit: "The White House from Washington, DC"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APresident_Trump_Signs_an_Executive_Order_%2850119222336%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.theguardian.com/environment/">The Guardian</a> &middot; December 3, 2026 &middot; via The Guardian — Environment</p>
 

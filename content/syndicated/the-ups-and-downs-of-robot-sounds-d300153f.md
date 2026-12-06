@@ -9,6 +9,12 @@ original_url: "https://spectrum.ieee.org/robot-sounds"
 site: "https://spectrum.ieee.org/"
 teaser: "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-ups-and-downs-of-robot-sounds-d300153f/Ups-N-Downs-Title-Card.jpg"
+image_credit: "Warner Bros. Pictures"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AUps_%27N_Downs_Title_Card.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://spectrum.ieee.org/">IEEE</a> &middot; December 5, 2026 &middot; via IEEE Spectrum</p>
 

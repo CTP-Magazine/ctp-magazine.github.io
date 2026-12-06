@@ -9,6 +9,12 @@ original_url: "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fu
 site: "https://techcrunch.com/"
 teaser: "YouTube stopped short of removing or fully demonetizing AI-generated music."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/youtube-says-it-s-cutting-off-fully-ai-tracks-from-subscript-3a1adfac/Buddha-Cutting-off-hair-2-Van-Linh-pagoda.jpg"
+image_credit: "Mrfly911"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABuddha_Cutting_off_hair_2_-_Van_Linh_pagoda.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://techcrunch.com/">TechCrunch</a> &middot; December 5, 2026 &middot; via TechCrunch</p>
 

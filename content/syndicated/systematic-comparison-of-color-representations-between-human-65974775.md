@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal
 site: "https://journals.plos.org/ploscompbiol/"
 teaser: "by Nipun Ravindu Wickramanayaka, Masafumi Oizumi The representational structure of human color perception across a vast color space remains incompletely understood. While classical studies measured numerous color pairs, these measurements compared only similar colors, and exploring the global …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/systematic-comparison-of-color-representations-between-human-65974775/Color-temperature-comparison-of-5-CFLs.jpg"
+image_credit: "User:Splarka"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AColor_temperature_comparison_of_5_CFLs.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/ploscompbiol/">PLOS</a> &middot; December 3, 2026 &middot; via PLOS Computational Biology</p>
 

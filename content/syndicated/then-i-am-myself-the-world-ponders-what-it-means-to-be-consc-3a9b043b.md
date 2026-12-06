@@ -9,6 +9,12 @@ original_url: "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b145e
 site: "https://www.bing.com/news/search?q=consciousness"
 teaser: "The human brain is the most complex information integrator known in the universe. With 86 billion neurons and 100 trillion connections between them, the brain gives us our rich subjective experiences ..."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/then-i-am-myself-the-world-ponders-what-it-means-to-be-consc-3a9b043b/Henri-Rousseau-Myself-Portrait-Landscape-Google-Art-Project.jpg"
+image_credit: "Henri Rousseau"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHenri_Rousseau_-_Myself-_Portrait_%E2%80%93_Landscape_-_Google_Art_Project.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.bing.com/news/search?q=consciousness">Bing News</a> &middot; August 6, 2024 &middot; via Bing News — consciousness</p>
 

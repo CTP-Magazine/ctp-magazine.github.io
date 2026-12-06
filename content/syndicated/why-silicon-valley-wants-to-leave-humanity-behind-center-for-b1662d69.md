@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTlVURWkzSnU4
 site: "https://news.google.com/search?q=transhumanism&hl=en-US&gl=US&ceid=US:en"
 teaser: "Why Silicon Valley Wants to Leave Humanity Behind [ Center for Humane Technology ] | Substack"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/why-silicon-valley-wants-to-leave-humanity-behind-center-for-b1662d69/Silicon-Valley.jpg"
+image_credit: "Wikimedia Commons contributor"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASilicon_Valley.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=transhumanism&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; October 29, 2026 &middot; via Google News — transhumanism</p>
 

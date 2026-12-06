@@ -9,6 +9,12 @@ original_url: "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-sup
 site: "https://www.statnews.com/"
 teaser: "The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/supreme-court-rejects-emergency-appeal-for-religious-exempti-910d0801/Wells-High-School-Wells-Maine-1903-Postcard.jpg"
+image_credit: "Unknown authorUnknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AWells_High_School_Wells_Maine_1903_Postcard.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.statnews.com/">STAT News</a> &middot; December 4, 2026 &middot; via STAT News</p>
 

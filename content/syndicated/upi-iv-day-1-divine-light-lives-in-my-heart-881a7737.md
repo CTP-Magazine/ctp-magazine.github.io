@@ -9,6 +9,12 @@ original_url: "https://uplift.love/upiiv-day-1-divine-light-lives-in-my-heart/"
 site: "https://upliftconnect.com/"
 teaser: "Throughout the day remember to use your breathing to feel peace flowing through you, and say to yourself \"Divine light lives in my heart.\""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/upi-iv-day-1-divine-light-lives-in-my-heart-881a7737/Light-up-your-lives-.jpg"
+image_credit: "Framedtwinkles"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALight_up_your_lives%21.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://upliftconnect.com/">Uplift Connect</a> &middot; December 4, 2026 &middot; via Uplift Connect</p>
 

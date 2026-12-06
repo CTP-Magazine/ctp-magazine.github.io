@@ -9,6 +9,12 @@ original_url: "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1461
 site: "https://www.bing.com/news/search?q=spirituality"
 teaser: "Spirituality should be incorporated into care for both serious illness and overall health, according to a study led by researchers at Harvard T.H. Chan School of Public Health and Brigham and Women's ..."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/spirituality-linked-with-better-health-outcomes-patient-care-32386425/Patient-care-4910052-.jpg"
+image_credit: "Lt. Col. John Hall"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APatient_care_%284910052%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.bing.com/news/search?q=spirituality">Bing News</a> &middot; July 12, 2022 &middot; via Bing News — spirituality</p>
 

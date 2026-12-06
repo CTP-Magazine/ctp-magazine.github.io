@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fcomp.2026.2032108"
 site: "https://www.frontiersin.org/journals/computer-science/"
 teaser: "Adult second-language (L2) learners often fail to acquire non-native sound contrasts. Most pronunciation technology tells them only whether an utterance sounded right. Motor-learning research calls this knowledge of results (KR) and contrasts it with knowledge of performance (KP), information about …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/tongue-to-forearm-haptic-feedback-for-adult-l2-pronunciation-1aacb74d/Customer-feedback-sign-at-Jaspers-Community-Cafe-Medway-Adult-Education-Centre-R.jpg"
+image_credit: "OathOn"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACustomer_feedback_sign_at_Jaspers_Community_Cafe%2C_Medway_Adult_Education_Centre%2C_Rochester%2C_Kent.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/computer-science/">Frontiers Media</a> &middot; December 3, 2026 &middot; via Frontiers in Computer Science</p>
 

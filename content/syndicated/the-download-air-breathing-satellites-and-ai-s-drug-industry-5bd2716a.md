@@ -9,6 +9,12 @@ original_url: "https://www.technologyreview.com/2026/12/04/1150892/the-download-
 site: "https://www.technologyreview.com/"
 teaser: "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-download-air-breathing-satellites-and-ai-s-drug-industry-5bd2716a/101st-Equipment-Download-at-Mihail-Kog-lniceanu-Air-Base-Romania-7307635-.jpg"
+image_credit: "U.S. Army photo by Spc. Elizabeth MacPherson"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A101st_Equipment_Download_at_Mihail_Kog%C4%83lniceanu_Air_Base%2C_Romania_%287307635%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.technologyreview.com/">MIT</a> &middot; December 4, 2026 &middot; via MIT Technology Review</p>
 

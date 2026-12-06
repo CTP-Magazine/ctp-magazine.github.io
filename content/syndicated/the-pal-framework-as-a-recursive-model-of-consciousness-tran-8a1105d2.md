@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1926534"
 site: "https://www.frontiersin.org/journals/psychology/sections/consciousness-research/"
 teaser: "Meditation research explains a good deal about what practice does to attention and emotion. It explains much less about how years of practice change the structure of conscious experience and the sense of self. This article presents the Prerequisites–Aspects–Levels (PAL) framework as a recursive …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-pal-framework-as-a-recursive-model-of-consciousness-tran-8a1105d2/Trust-by-Design-Framework-Five-Principles-.jpg"
+image_credit: "gamma.app"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ATrust_by_Design_Framework_%28Five_Principles%29.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/psychology/sections/consciousness-research/">Frontiers Media</a> &middot; November 26, 2026 &middot; via Frontiers in Psychology — Consciousness Research</p>
 

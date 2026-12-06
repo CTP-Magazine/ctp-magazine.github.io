@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNczFJdnpDWFBk
 site: "https://news.google.com/search?q=pyramids&hl=en-US&gl=US&ceid=US:en"
 teaser: "Watch Lost Tombs of The Pyramids Disney Plus"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/watch-lost-tombs-of-the-pyramids-disney-plus-8a5ad1b9/FMIB-46604-Tomb-of-the-Lost-Explorers.jpg"
+image_credit: "Raymond L. Newcomb"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFMIB_46604_Tomb_of_the_Lost_Explorers.jpeg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=pyramids&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 3, 2026 &middot; via Google News — pyramids</p>
 

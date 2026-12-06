@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYjQ4akduYnVj
 site: "https://news.google.com/search?q=crop%20circles&hl=en-US&gl=US&ceid=US:en"
 teaser: "Why do most scientists consider UFO reports and crop circles insufficient evidence of visiting aliens? Britannica"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/why-do-most-scientists-consider-ufo-reports-and-crop-circles-baf7a6b6/Crop-Circle-Diagram-Lay-Wood-Devizes.jpg"
+image_credit: "Croppy Peace Sign"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACrop_Circle_Diagram_Lay_Wood%2C_Devizes.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=crop%20circles&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; November 8, 2026 &middot; via Google News — crop circles</p>
 

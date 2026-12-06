@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fnano.2026.2032052"
 site: "https://www.frontiersin.org/journals/nanotechnology/"
 teaser: "Living organisms control water to transport matter, transfer energy and drive chemical reactions. In this perspective, we argue that porous silicon can give engineering materials comparable control over water. Its pore architecture, surface chemistry and semiconducting skeleton can be shaped across …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/water-driven-porous-silicon-as-a-platform-for-blue-materials-17d12460/Platform-trainer-Buffalo-white-blue.jpg"
+image_credit: "Kuchen"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APlatform_trainer_Buffalo_white-blue.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/nanotechnology/">Frontiers Media</a> &middot; November 25, 2026 &middot; via Frontiers in Nanotechnology</p>
 

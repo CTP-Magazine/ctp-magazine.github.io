@@ -9,6 +9,12 @@ original_url: "https://exopolitics.org/three-jedi-admirals-and-the-secret-space-
 site: "https://exopolitics.org/"
 teaser: "Why would three “Jedi Admirals” choose to materialize inside a high-security meeting? And what message did they reportedly bring to Earth’s space commands? In this special Exopolitics Today commentary, Dr. Michael Salla shares George Kavassilas’s follow-up account of a reported meeting near Green …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/three-jedi-admirals-and-the-secret-space-command-meeting-nea-46076fe8/Green-Mountain-Lakewood-Colorado-.jpg"
+image_credit: "Thomson200"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AGreen_Mountain_%28Lakewood%2C_Colorado%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://exopolitics.org/">Exopolitics</a> &middot; December 4, 2026 &middot; via Exopolitics</p>
 

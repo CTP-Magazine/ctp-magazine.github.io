@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fncom.2026.1925593"
 site: "https://www.frontiersin.org/journals/computational-neuroscience/"
 teaser: "How the brain represents the outside world with precision and allows for generalization is a fundamental question in neuroscience. One way of interpreting activity in neural systems is by contrasting two opposing coding principles: efficient coding, which produces high-dimensional, uncorrelated …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/spectral-power-laws-emerge-naturally-from-realistic-tuning-c-76263edf/Spectral.jpg"
+image_credit: "W.Henne"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASpectral.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/computational-neuroscience/">Frontiers Media</a> &middot; November 25, 2026 &middot; via Frontiers in Computational Neuroscience</p>
 

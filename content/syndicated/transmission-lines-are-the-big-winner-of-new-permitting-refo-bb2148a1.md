@@ -9,6 +9,12 @@ original_url: "https://grist.org/energy/transmission-lines-are-the-big-winner-of
 site: "https://grist.org/"
 teaser: "Even environmental groups fighting BAAJA say its transmission grid reforms are vital to meeting U.S. climate and clean energy goals. Here’s how they work."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/transmission-lines-are-the-big-winner-of-new-permitting-refo-bb2148a1/Transmission-lines-in-the-Palm-Springs-South-Coast-Field-Office-33618049028-.jpg"
+image_credit: "blmcalifornia"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ATransmission_lines_in_the_Palm_Springs-South_Coast_Field_Office_%2833618049028%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://grist.org/">Grist</a> &middot; December 5, 2026 &middot; via Grist</p>
 

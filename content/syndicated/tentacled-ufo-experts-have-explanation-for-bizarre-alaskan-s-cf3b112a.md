@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa3hKMmpWVTg2
 site: "https://news.google.com/search?q=unidentified%20flying%20object&hl=en-US&gl=US&ceid=US:en"
 teaser: "Tentacled UFO? Experts have explanation for bizarre Alaskan sight FOX 8 News"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/tentacled-ufo-experts-have-explanation-for-bizarre-alaskan-s-cf3b112a/Tentacled-Snake-1.jpg"
+image_credit: "Jlamarch"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ATentacled_Snake_1.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=unidentified%20flying%20object&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; November 14, 2026 &middot; via Google News — unidentified flying object</p>
 

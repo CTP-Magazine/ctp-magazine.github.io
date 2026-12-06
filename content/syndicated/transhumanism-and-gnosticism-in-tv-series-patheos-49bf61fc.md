@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdS01Tjc5VUpx
 site: "https://news.google.com/search?q=transhumanism&hl=en-US&gl=US&ceid=US:en"
 teaser: "Transhumanism And Gnosticism In TV Series Patheos"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/transhumanism-and-gnosticism-in-tv-series-patheos-49bf61fc/Logo-Anarcho-Transhumanism.jpg"
+image_credit: "Parad0x369M"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALogo_Anarcho-Transhumanism.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=transhumanism&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; September 2, 2026 &middot; via Google News — transhumanism</p>
 

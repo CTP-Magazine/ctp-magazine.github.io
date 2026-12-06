@@ -9,6 +9,12 @@ original_url: "https://www.pv-magazine.com/2026/12/05/we-can-prevent-a-solar-che
 site: "https://www.pv-magazine.com/"
 teaser: "Cybersecurity experts speaking at pv magazine Week Europe 2026 warned that AI-driven cyberattacks, ransomware and geopolitical tensions could increasingly threaten solar assets in 2027. They called for stronger cybersecurity standards, tighter control of remote access and greater investment in …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/we-can-prevent-a-solar-chernobyl-40749da5/Chernobyl-2019-G23.jpg"
+image_credit: "George Chernilevsky"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AChernobyl_2019_G23.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.pv-magazine.com/">PV Magazine</a> &middot; December 5, 2026 &middot; via PV Magazine</p>
 

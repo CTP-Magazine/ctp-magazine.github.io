@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTWF6TUV0UzI1
 site: "https://news.google.com/search?q=climate%20change&hl=en-US&gl=US&ceid=US:en"
 teaser: "Warren Buffett believed in climate change — and profited from its causes Grist"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/warren-buffett-believed-in-climate-change-and-profited-from-410f5c75/President-Barack-Obama-and-Warren-Buffett-in-the-Oval-Office-July-14-2010.jpg"
+image_credit: "Pete Souza"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APresident_Barack_Obama_and_Warren_Buffett_in_the_Oval_Office%2C_July_14%2C_2010.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=climate%20change&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 3, 2026 &middot; via Google News — climate change</p>
 

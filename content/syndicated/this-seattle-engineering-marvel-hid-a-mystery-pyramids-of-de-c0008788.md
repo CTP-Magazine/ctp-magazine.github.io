@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qUGtCYzRCYktw
 site: "https://news.google.com/search?q=pyramids&hl=en-US&gl=US&ceid=US:en"
 teaser: "This Seattle Engineering Marvel Hid a Mystery: Pyramids of Dead Fish The New York Times"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/this-seattle-engineering-marvel-hid-a-mystery-pyramids-of-de-c0008788/Drakes-Fish-Chips-Low-Petergate-York-Apr26-03.jpg"
+image_credit: "Malcolmxl5"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ADrakes_Fish_%26_Chips_Low_Petergate_York_Apr26_03.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=pyramids&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; November 28, 2026 &middot; via Google News — pyramids</p>
 

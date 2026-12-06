@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOOHdFR2l2ZC10
 site: "https://news.google.com/search?q=artificial%20general%20intelligence&hl=en-US&gl=US&ceid=US:en"
 teaser: "Stop Treating AI as an Alien Creature: DeepMind’s New Research Paper Pushes Back Against AI Doomsday Theories 36Kr"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/stop-treating-ai-as-an-alien-creature-deepmind-s-new-researc-159e810b/Riot-control-team-pushes-protesters-back-6413850-.jpg"
+image_credit: "U.S. Army National Guard photo by Sgt. Zachary Zippe"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARiot_control_team_pushes_protesters_back_%286413850%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=artificial%20general%20intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 5, 2026 &middot; via Google News — artificial general intelligence</p>
 

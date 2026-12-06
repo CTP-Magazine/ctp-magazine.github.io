@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMickFVX3lxTFBhdkI5ZXZDQW44
 site: "https://news.google.com/search?q=UFO%20disclosure&hl=en-US&gl=US&ceid=US:en"
 teaser: "UFO: Disclosure | Market Data & Trends | Blockworks Intel Blockworks"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ufo-disclosure-market-data-trends-blockworks-intel-blockwork-dd7e1768/Market-Data-Index-N225-on-20050726-202627-UTC.jpg"
+image_credit: "Wikimedia Commons contributor"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMarket_Data_Index_N225_on_20050726_202627_UTC.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=UFO%20disclosure&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; November 23, 2026 &middot; via Google News — UFO disclosure</p>
 

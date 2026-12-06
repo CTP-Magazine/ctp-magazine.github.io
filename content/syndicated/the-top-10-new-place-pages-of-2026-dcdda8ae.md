@@ -9,6 +9,12 @@ original_url: "https://www.atlasobscura.com/articles/the-top-10-new-place-pages-
 site: "https://www.atlasobscura.com/"
 teaser: "Here at Atlas Obscura, we pride ourselves on featuring the world’s most wondrous, surprising, and inspiring destinations. Our map of the world currently holds over 32,000 Places , most of them contributed by members of our community of curious travelers. Those contributions are featured regularly …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-top-10-new-place-pages-of-2026-dcdda8ae/Place-Pietri-Rabat.jpg"
+image_credit: "Taha ahh"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APlace_Pietri_Rabat.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.atlasobscura.com/">Atlas Obscura</a> &middot; December 5, 2026 &middot; via Atlas Obscura</p>
 

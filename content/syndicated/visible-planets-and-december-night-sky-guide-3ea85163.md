@@ -9,6 +9,12 @@ original_url: "https://earthsky.org/astronomy-essentials/visible-planets-tonight
 site: "https://earthsky.org/"
 teaser: "Visible planets and night sky guide: Before dawn, look for Mercury, Venus, Mars and Jupiter. And get ready for the Geminid meteors - see video tips here! The post Visible planets and December night sky guide first appeared on EarthSky ."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/visible-planets-and-december-night-sky-guide-3ea85163/Saturn-s-rings-in-visible-light-and-radio.jpg"
+image_credit: "NASA / JPL / Space Science Institute"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASaturn%27s_rings_in_visible_light_and_radio.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://earthsky.org/">EarthSky</a> &middot; December 5, 2026 &middot; via EarthSky</p>
 
