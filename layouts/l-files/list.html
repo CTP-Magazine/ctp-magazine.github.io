@@ -19,7 +19,7 @@
 {{ else }}
 {{ $total := len $posts }}
 {{ $paginator := .Paginate $posts }}
-{{ $pageSize := $paginator.PageSize }}
+{{ $pageSize := $paginator.PagerSize }}
 {{ $pageNum := $paginator.PageNumber }}
 {{ $start := add (mul (sub $pageNum 1) $pageSize) 1 }}
 {{ $end := cond (lt (mul $pageNum $pageSize) $total) (mul $pageNum $pageSize) $total }}
