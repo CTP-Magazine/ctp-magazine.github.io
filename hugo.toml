@@ -12,7 +12,7 @@ disableKinds = ["RSS"]
   tag = "hashtags"
 
 [pagination]
-  pagerSize = 20
+  pagerSize = 30
 
 [markup]
   [markup.goldmark]

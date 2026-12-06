@@ -17,18 +17,266 @@
 {{ if eq (len $posts) 0 }}
 <p class="small muted">No posts here yet.</p>
 {{ else }}
-<p class="small muted">{{ len $posts }} posts published so far. More years arrive one chunk at a time.</p>
+{{ $total := len $posts }}
 {{ $paginator := .Paginate $posts }}
-<ul style="margin:10px 0 0; padding-left:17px">
-{{ range $paginator.Pages }}
-<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> — {{ .Date.Format "2 January 2006" }}</li>
-{{ end }}
-</ul>
-<div class="lf-pager">
-<span>{{ if $paginator.HasPrev }}<a href="{{ $paginator.Prev.URL }}">← Newer</a>{{ end }}</span>
-<span>Page {{ $paginator.PageNumber }} of {{ $paginator.TotalPages }}</span>
-<span>{{ if $paginator.HasNext }}<a href="{{ $paginator.Next.URL }}">Older →</a>{{ end }}</span>
+{{ $pageSize := $paginator.PageSize }}
+{{ $pageNum := $paginator.PageNumber }}
+{{ $start := add (mul (sub $pageNum 1) $pageSize) 1 }}
+{{ $end := $total }}
+{{ if lt (mul $pageNum $pageSize) $total }}{{ $end = (mul $pageNum $pageSize) }}{{ end }}
+<div class="lf-page" id="lf-page" data-total="{{ $total }}" data-page="{{ $pageNum }}" data-pages="{{ $paginator.TotalPages }}" data-json="/l-files/index.json">
+  <div class="lf-toolbar" role="group" aria-label="Post view">
+    <span class="lf-toolbar-label">View:</span>
+    <button type="button" class="lf-view-btn is-active" data-view="list">List</button>
+    <button type="button" class="lf-view-btn" data-view="grid">Grid</button>
+    <span class="lf-toolbar-sep" aria-hidden="true">|</span>
+    <span class="lf-toolbar-label">Per page:</span>
+    <button type="button" class="lf-per-btn is-active" data-per="30">30</button>
+    <button type="button" class="lf-per-btn" data-per="60">60</button>
+    <button type="button" class="lf-per-btn" data-per="90">90</button>
+    <span class="lf-count" id="lf-count" data-start="{{ $start }}" data-end="{{ $end }}" data-total="{{ $total }}">Showing {{ $start }}–{{ $end }} of {{ $total }} posts</span>
+  </div>
+  <ul class="lf-items" id="lf-items">
+  {{ range $paginator.Pages }}
+  <li class="lf-item"><a href="{{ .RelPermalink }}">{{ .Title }}</a><span class="lf-item-date">{{ .Date.Format "2 January 2006" }}</span></li>
+  {{ end }}
+  </ul>
+  <div class="lf-pager" id="lf-pager">
+    <span>{{ if $paginator.HasPrev }}<a href="{{ $paginator.Prev.URL }}">← Newer</a>{{ end }}</span>
+    <span>Page {{ $pageNum }} of {{ $paginator.TotalPages }}</span>
+    <span>{{ if $paginator.HasNext }}<a href="{{ $paginator.Next.URL }}">Older →</a>{{ end }}</span>
+  </div>
 </div>
+<style>
+  /* L-Files: list/grid toggle, per-page 30/60/90, eBay-style count and pager. */
+  .lf-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; padding: 10px 12px; border: 1px solid var(--border-soft); background: var(--surface); font-size: 14px; color: var(--text-2); }
+  .lf-toolbar-label { font-weight: 700; color: var(--text-1); }
+  .lf-toolbar .lf-view-btn, .lf-toolbar .lf-per-btn { padding: 6px 14px; border: 1px solid var(--border-soft); background: var(--surface); color: var(--text-2); cursor: pointer; font: inherit; font-weight: 700; }
+  .lf-toolbar .lf-view-btn.is-active, .lf-toolbar .lf-per-btn.is-active { background: var(--blue-wash); color: var(--link-hover); border-color: var(--link-hover); }
+  .lf-toolbar-sep { color: var(--border-soft); }
+  .lf-count { margin-left: auto; font-size: 13px; color: var(--text-2); }
+  .lf-items { list-style: none; margin: 10px 0 0; padding: 0; }
+  .lf-item { padding: 8px 0; border-bottom: 1px solid var(--border-faint); overflow: hidden; }
+  .lf-item:last-child { border-bottom: none; }
+  .lf-item a { font-weight: 700; }
+  .lf-item-date { color: var(--text-2); font-size: 13px; white-space: nowrap; }
+  .lf-item-date::before { content: " \2014  "; }
+  .lf-page.grid-view .lf-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+  .lf-page.grid-view .lf-item { border: 1px solid var(--border-soft); background: var(--surface); padding: 12px; }
+  .lf-page.grid-view .lf-item a { display: block; font-size: 15px; line-height: 1.35; margin-bottom: 4px; }
+  .lf-page.grid-view .lf-item-date { display: block; }
+  .lf-page.grid-view .lf-item-date::before { content: ""; }
+  .lf-pager { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--border-faint); font-size: 14px; }
+  .lf-pager .lf-pages { display: flex; gap: 4px; flex-wrap: wrap; align-items: center; }
+  .lf-pager .lf-page-btn { padding: 4px 10px; border: 1px solid var(--border-soft); background: var(--surface); color: var(--text-2); cursor: pointer; font: inherit; text-decoration: none; }
+  .lf-pager .lf-page-btn.is-active { background: var(--blue-wash); color: var(--link-hover); border-color: var(--link-hover); font-weight: 700; }
+  .lf-pager .lf-page-btn.lf-ellipsis { border: none; background: none; cursor: default; padding: 4px 2px; }
+  .lf-pager .lf-page-btn:disabled { opacity: .45; cursor: default; }
+</style>
+<script>
+(function () {
+  var page = document.getElementById('lf-page');
+  if (!page) return;
+  var itemsEl = document.getElementById('lf-items');
+  var countEl = document.getElementById('lf-count');
+  var pagerEl = document.getElementById('lf-pager');
+  var total = parseInt(page.getAttribute('data-total'), 10) || 0;
+  var serverPage = parseInt(page.getAttribute('data-page'), 10) || 1;
+  var jsonUrl = page.getAttribute('data-json') || '/l-files/index.json';
+  var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+
+  // Scope: the archive index covers every year. On a year/month page, filter
+  // by the date prefix from the URL path. /l-files/ -> all posts.
+  function scopePrefix() {
+    var m = window.location.pathname.match(/\/l-files\/posts\/(\d{4})(?:\/(\d{2}))?\//);
+    if (!m) return '';
+    return m[2] ? (m[1] + '-' + m[2] + '-') : (m[1] + '-');
+  }
+  var prefix = scopePrefix();
+
+  function fmt(n) { return n.toLocaleString('en-US'); }
+  function fmtDate(iso) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso || '');
+    if (!m) return iso || '';
+    return parseInt(m[3], 10) + ' ' + MONTHS[parseInt(m[2], 10) - 1] + ' ' + m[1];
+  }
+
+  var params = new URLSearchParams(window.location.search);
+  var per = parseInt(params.get('per') || localStorage.getItem('lf-per') || '30', 10);
+  if ([30, 60, 90].indexOf(per) === -1) per = 30;
+  var curPage = 1;
+  var pathPage = window.location.pathname.match(/\/page\/(\d+)\//);
+  if (params.get('page')) curPage = parseInt(params.get('page'), 10) || 1;
+  else if (pathPage) curPage = parseInt(pathPage[1], 10) || 1;
+  else curPage = serverPage;
+  var view = localStorage.getItem('lf-view') || 'list';
+  var cache = null;
+  var fetching = null;
+  var serverPageSize = 30;
+
+  function applyView() {
+    page.classList.toggle('grid-view', view === 'grid');
+    page.querySelectorAll('.lf-view-btn').forEach(function (b) {
+      b.classList.toggle('is-active', b.getAttribute('data-view') === view);
+    });
+  }
+  function applyPer() {
+    page.querySelectorAll('.lf-per-btn').forEach(function (b) {
+      b.classList.toggle('is-active', parseInt(b.getAttribute('data-per'), 10) === per);
+    });
+  }
+  function formatCount(a, b, t) {
+    countEl.textContent = 'Showing ' + fmt(a) + '\u2013' + fmt(b) + ' of ' + fmt(t) + ' posts';
+  }
+  function formatServerCount() {
+    var a = parseInt(countEl.getAttribute('data-start'), 10) || 0;
+    var b = parseInt(countEl.getAttribute('data-end'), 10) || 0;
+    var t = parseInt(countEl.getAttribute('data-total'), 10) || 0;
+    formatCount(a, b, t);
+  }
+  function pageWindow(cur, totalPages) {
+    var out = [];
+    if (totalPages <= 7) { for (var i = 1; i <= totalPages; i++) out.push(i); return out; }
+    out.push(1);
+    var start = Math.max(2, cur - 1), end = Math.min(totalPages - 1, cur + 1);
+    if (start > 2) out.push('\u2026');
+    for (var i = start; i <= end; i++) out.push(i);
+    if (end < totalPages - 1) out.push('\u2026');
+    out.push(totalPages);
+    return out;
+  }
+  function renderPager(totalPages) {
+    var html = '';
+    html += '<span><button type="button" class="lf-page-btn" data-page="' + (curPage - 1) + '"' + (curPage <= 1 ? ' disabled' : '') + '>\u2190 Newer</button></span>';
+    html += '<span class="lf-pages">';
+    pageWindow(curPage, totalPages).forEach(function (p) {
+      if (p === '\u2026') { html += '<span class="lf-page-btn lf-ellipsis">\u2026</span>'; return; }
+      html += '<button type="button" class="lf-page-btn' + (p === curPage ? ' is-active' : '') + '" data-page="' + p + '">' + p + '</button>';
+    });
+    html += '</span>';
+    html += '<span>Page ' + curPage + ' of ' + totalPages + '</span>';
+    html += '<span><button type="button" class="lf-page-btn" data-page="' + (curPage + 1) + '"' + (curPage >= totalPages ? ' disabled' : '') + '>Older \u2192</button></span>';
+    pagerEl.innerHTML = html;
+  }
+  function render() {
+    if (!cache) return;
+    var totalPages = Math.max(1, Math.ceil(cache.length / per));
+    if (curPage > totalPages) curPage = totalPages;
+    if (curPage < 1) curPage = 1;
+    var start = (curPage - 1) * per;
+    var slice = cache.slice(start, start + per);
+    itemsEl.innerHTML = '';
+    slice.forEach(function (p) {
+      var li = document.createElement('li');
+      li.className = 'lf-item';
+      var a = document.createElement('a');
+      a.href = p.permalink;
+      a.textContent = p.title;
+      var sp = document.createElement('span');
+      sp.className = 'lf-item-date';
+      sp.textContent = fmtDate(p.date);
+      li.appendChild(a);
+      li.appendChild(sp);
+      itemsEl.appendChild(li);
+    });
+    var a = cache.length ? start + 1 : 0;
+    var b = Math.min(start + per, cache.length);
+    formatCount(a, b, cache.length);
+    renderPager(totalPages);
+    updateUrl();
+    applyPer();
+  }
+  function updateUrl() {
+    var q = new URLSearchParams();
+    if (curPage > 1) q.set('page', String(curPage));
+    if (per !== 30) q.set('per', String(per));
+    var qs = q.toString();
+    var base = window.location.pathname.replace(/\/page\/\d+\//, '/');
+    var url = base + (qs ? '?' + qs : '');
+    try { window.history.replaceState(null, '', url); } catch (e) {}
+  }
+  function ensureData() {
+    if (cache) return Promise.resolve(cache);
+    if (fetching) return fetching;
+    fetching = fetch(jsonUrl).then(function (r) {
+      if (!r.ok) throw new Error('index failed');
+      return r.json();
+    }).then(function (data) {
+      var arr = Array.isArray(data) ? data : [];
+      if (prefix) arr = arr.filter(function (p) { return (p.date || '').indexOf(prefix) === 0; });
+      cache = arr;
+      return cache;
+    }).catch(function (e) {
+      fetching = null;
+      throw e;
+    });
+    return fetching;
+  }
+  function goTo(targetPage) {
+    targetPage = parseInt(targetPage, 10);
+    if (!targetPage || targetPage < 1) return;
+    itemsEl.innerHTML = '<li class="lf-item">Loading\u2026</li>';
+    ensureData().then(function () {
+      curPage = targetPage;
+      render();
+    }).catch(function () {
+      // Fall back to the server-paginated page.
+      var base = window.location.pathname.replace(/\/page\/\d+\//, '/');
+      window.location.href = targetPage <= 1 ? base : (base.replace(/\/$/, '') + '/page/' + targetPage + '/');
+    });
+  }
+
+  // View toggle: pure layout switch, no data fetch.
+  page.querySelectorAll('.lf-view-btn').forEach(function (b) {
+    b.addEventListener('click', function () {
+      view = b.getAttribute('data-view');
+      localStorage.setItem('lf-view', view);
+      applyView();
+    });
+  });
+  // Per-page: switch to the archive index and re-render at the new size.
+  page.querySelectorAll('.lf-per-btn').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var v = parseInt(b.getAttribute('data-per'), 10);
+      if (v === per) return;
+      per = v;
+      localStorage.setItem('lf-per', String(v));
+      curPage = 1;
+      applyPer();
+      itemsEl.innerHTML = '<li class="lf-item">Loading\u2026</li>';
+      ensureData().then(render).catch(function () {
+        per = 30;
+        localStorage.setItem('lf-per', '30');
+        applyPer();
+        formatServerCount();
+      });
+    });
+  });
+  // Server pager links: take over client-side once the index is in hand.
+  pagerEl.addEventListener('click', function (e) {
+    var a = e.target.closest('a');
+    if (a) {
+      e.preventDefault();
+      var m = a.getAttribute('href').match(/\/page\/(\d+)\//);
+      var target = m ? parseInt(m[1], 10) : 1;
+      if (a.textContent.indexOf('Newer') !== -1 && !m) target = curPage - 1;
+      goTo(target);
+      return;
+    }
+    var btn = e.target.closest('[data-page]');
+    if (btn && !btn.disabled) goTo(btn.getAttribute('data-page'));
+  });
+
+  applyView();
+  applyPer();
+  formatServerCount();
+  // A saved per-page other than the server size, or a ?page= link, needs the
+  // archive index right away; otherwise the server-rendered page is correct.
+  if (per !== serverPageSize || params.get('page')) {
+    ensureData().then(render).catch(function () { formatServerCount(); });
+  }
+})();
+</script>
 {{ end }}
 {{ end }}
 </div>
