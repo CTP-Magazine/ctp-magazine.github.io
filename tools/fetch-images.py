@@ -845,8 +845,8 @@ def find_image_for_article(title, link, topic, slug, dry_run=False,
     returns no passing candidate, the feed image is downloaded, stored
     and credited like any other image (status ok, source "feed"). It
     never outranks a cleared match, and it is never used when the
-    cleared search itself errored (a failed Commons is not a "no
-    cleared image" verdict).
+    cleared search itself errored or the scorer errored (a failed
+    Commons or a broken scorer is not a "no cleared image" verdict).
     """
     queries = derive_queries(title)
     tried = []
@@ -857,14 +857,16 @@ def find_image_for_article(title, link, topic, slug, dry_run=False,
     excluded = set()
     tries = 0
     cleared_error = False
+    scorer_error = False
 
     def check(candidate, query):
         """Score one candidate. Returns (passed, detail)."""
-        nonlocal tries
+        nonlocal tries, scorer_error
         try:
             score, detail = relevance_score(title, topic, candidate)
         except Exception as e:  # noqa: BLE001 - scorer is best-effort
             print(f"  relevance check failed ({e}); treating as no match")
+            scorer_error = True
             detail = {"score": None, "shared_words": [],
                       "shared_phrases": [], "passed": False,
                       "reason": "scorer_error"}
@@ -941,9 +943,9 @@ def find_image_for_article(title, link, topic, slug, dry_run=False,
     # Feed-image fallback (Dec 6, 2026 — Resofactor's decision): only
     # after the cleared search ran and returned no passing candidate.
     # Unreachable when a cleared candidate passed (result is set), and
-    # skipped when the cleared search errored.
+    # skipped when the cleared search or the scorer errored.
     if not result and feed_image and feed_image.get("url") \
-            and not cleared_error:
+            and not cleared_error and not scorer_error:
         return try_feed_fallback(feed_image, title, topic, slug, tried,
                                  dry_run=dry_run)
     if not result:
