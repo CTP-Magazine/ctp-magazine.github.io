@@ -42,10 +42,11 @@
         <ul class="latest-items">
           {{ range $grp.pages }}
           <li class="latest-item">
-            {{ with .Params.image }}{{ partial "responsive-img.html" (dict "img" . "sizes" "(max-width: 720px) 90vw, 300px" "class" "latest-item-thumb" "alt" "" "loading" "lazy") }}{{ end }}
-            <a class="latest-item-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
             <span class="latest-item-meta">{{ .Date.Format "Jan 2, 2006" }} &middot; {{ .Params.publisher }} &middot; <strong>{{ .Params.class }}</strong></span>
+            <a class="latest-item-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+            {{ with .Params.image }}{{ partial "responsive-img.html" (dict "img" . "sizes" "(max-width: 720px) 90vw, 300px" "class" "latest-item-thumb" "alt" "" "loading" "lazy") }}{{ end }}
             {{ with .Params.teaser }}<span class="latest-item-teaser">{{ . }}</span>{{ end }}
+            {{ if and .Params.original_url .Params.publisher }}<a class="latest-item-source" href="{{ .Params.original_url }}" target="_blank" rel="noopener">Read more at {{ .Params.publisher }}</a>{{ end }}
           </li>
           {{ end }}
         </ul>
@@ -68,12 +69,12 @@
   .latest-page .module { margin-bottom: 14px; }
   .latest-page .latest-items { list-style: none; margin: 0; padding: 0; }
   .latest-page .latest-item { padding: 10px 0; border-bottom: 1px solid var(--border-faint); overflow: hidden; }
-  .latest-page .latest-item-thumb { float: left; width: 120px; height: auto; margin: 2px 12px 8px 0; }
-  .latest-page.grid-view .latest-item-thumb { float: none; width: 100%; margin: 0 0 8px; }
+  .latest-page .latest-item-thumb { float: left; width: 120px; height: 90px; object-fit: contain; object-position: left center; margin: 2px 12px 8px 0; }
   .latest-page .latest-item:last-child { border-bottom: none; }
   .latest-page .latest-item-title { display: block; font-weight: 700; font-size: 15px; line-height: 1.35; }
   .latest-page .latest-item-meta { display: block; font-size: 12px; color: var(--text-2); margin-top: 2px; }
   .latest-page .latest-item-teaser { display: block; font-size: 13px; color: var(--text-2); margin-top: 4px; line-height: 1.45; }
+  .latest-page .latest-item-source { display: block; clear: both; font-size: 13px; font-weight: 700; margin-top: 4px; }
   .latest-page.grid-view .latest-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
   .latest-page.grid-view .latest-item { border: 1px solid var(--border-soft); background: var(--surface); padding: 12px; }
 </style>
