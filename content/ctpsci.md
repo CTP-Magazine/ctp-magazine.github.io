@@ -29,21 +29,19 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 </style>
 
 <div class="ctpsci-acc">
-<button type="button" class="ctpsci-acc-head" aria-expanded="true">Space &amp; Astronomy <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<button type="button" class="ctpsci-acc-head" aria-expanded="true">Archaeology &amp; Ancient History <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body">
-<p><strong>The category.</strong> Spaceflight, astronomy, exoplanets, telescopes and the search for life beyond Earth — from NASA, ESA, ESO and the space press.</p>
-<p><strong>How CTP applies.</strong> Gravity in the physical domain is nothing more than the attraction between larger and smaller groups of C-energy Units in the C-domain (CTP-P1-027). The CTP Gravity Control System™ is about controlling, modulating or blocking that attraction — and with it, manipulating gravity directly and revolutionizing space and other kinds of travel. C-domain travel (CTP-P1-035), the expansion of the physical universe (CTP-P1-060) and other civilizations (CTP-P1-076) are part of the same account. The craft exist and someone has them; CTP has not built its own yet. Hardware is what capital builds.</p>
-<p class="ctpsci-more"><a href="/topics/space-astronomy/">More in the Magazine: Space &amp; Astronomy »</a></p>
-</div>
+<p><strong>The category.</strong> Archaeology and ancient history — digs, discoveries and the deep human past.</p>
+<p><strong>How CTP applies.</strong> Pyramids of all shapes have the capacity to focus and amplify C-energy, just as certain crystals do (CTP-P1-063). Very large pyramids have a very large capacity to focus C-energy — there is a reason the pharaohs in Egypt built them: they sensed their capacity to preserve everlasting life. Pyramids are the lighthouses or beacons for C-energy-based super fast travel; one day, on many more galaxies, stars and planets, we will find pyramids built in many places. CTP: The Great Pyramid Project carries that forward as a civilization-scale campus. Civilizations (CTP-P1-036) and crop circles (CTP-P1-073) are part of the same record.</p>
+<p class="ctpsci-more"><a href="/topics/archaeology-ancient-history/">More in the Magazine: Archaeology &amp; Ancient History »</a></p>
 </div>
 
 <div class="ctpsci-acc">
-<button type="button" class="ctpsci-acc-head" aria-expanded="false">UFOs &amp; UAPs (CTPcraft) <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Arts &amp; Culture <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
-<p><strong>The category.</strong> UFO and UAP sightings, disclosure, government records and the phenomena themselves — the evidence, as reported.</p>
-<p><strong>How CTP applies.</strong> The UAP record shows the hardware works; CTP supplies the science. Nimitz 2004 is the demonstration, not folklore. CTP Energy can explain UFO phenomena (CTP-P1-003): the CTP Energy Cycle™ and T-energy Units describe how thought in the C-domain translates into physical motion. The craft exist and someone has them; CTP has not built its own yet. Hardware is what capital builds.</p>
-<p class="ctpsci-more"><a href="/topics/ufos-uaps/">More in the Magazine: UFOs &amp; UAPs (CTPcraft) »</a></p>
-</div>
+<p><strong>The category.</strong> Arts and culture — art, music, books, film and the life of the imagination.</p>
+<p><strong>How CTP applies.</strong> The Magazine covers the arts as reported. The science has not yet published an application to this category — there is no Phase I article on art, music, books or film. What the science does say, in general, is that the imagination itself is C-body activity: C-energy Units "think" of being something or someone, in the C-domain (CTP-P1-001). An application to the arts would start there.</p>
+<p class="ctpsci-more"><a href="/topics/arts-culture/">More in the Magazine: Arts &amp; Culture »</a></p>
 </div>
 
 <div class="ctpsci-acc">
@@ -54,52 +52,6 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p>Dreams are part of the same account. There are two kinds of dream experience (CTP-P1-041). In one, the C-body does not leave the P-body. In the other, the C-body actually leaves the physical body — it always does that during REM sleep — still connected via the C-energy Cord. The travel is in the C-domain, not physical space travel. The ego mind translates C-domain experiences into the terms and symbols of physical life, which is why remembered dreams so often read as a jumble. During a 24-hour day we spend around a third of our time in the C-domain, and the C-body must do that to regenerate itself every night (CTP-P1-031). Higher mind (CTP-P1-049) and ego mind (CTP-P1-042) are the published treatments of how that thinking is organised.</p>
 <p class="ctpsci-more"><a href="/topics/consciousness/">More in the Magazine: Consciousness »</a></p>
 </div>
-</div>
-
-<div class="ctpsci-acc">
-<button type="button" class="ctpsci-acc-head" aria-expanded="false">Near-Death Experiences <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
-<div class="ctpsci-acc-body hidden">
-<p><strong>The category.</strong> Near-death experiences, as reported by the two NDE organisations with live feeds — IANDS and the Institute of Noetic Sciences.</p>
-<p><strong>How CTP applies.</strong> A near-death experience happens when there is so much trauma or damage to the physical body, the P-body, that the C-body is about to check out — still connected via the C-energy Cord (CTP-P1-054). Once the cord is severed, the C-body can never return; that is final physical death. During the experience the person's C-energy is highly focused on the C-body, so the memories are much clearer than in a typical dream. When the P-body dies, the C-body is permanently detached from it and continues its pure non-physical C-domain existence (CTP-P1-031).</p>
-<p class="ctpsci-more"><a href="/topics/near-death-experiences/">More in the Magazine: Near-Death Experiences »</a></p>
-</div>
-</div>
-
-<div class="ctpsci-acc">
-<button type="button" class="ctpsci-acc-head" aria-expanded="false">Physics &amp; Preprints <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
-<div class="ctpsci-acc-body hidden">
-<p><strong>The category.</strong> Physics preprints and research news — arXiv papers, Physics World, Fermilab, Nature Physics and the journals.</p>
-<p><strong>How CTP applies.</strong> For a hundred years physicists, Einstein included, have worked on a Unified Field Theory — one set of laws unifying the four known forces. The underlying unity is the CTP Energy Cycle™: all scientists to date have been missing two non-physical energies, C-energy and T-energy, in order to develop it (CTP-P1-068). The creation of atoms and other physical forces from C-energy via T-energy — T-energy Units plugged into both the physical and the non-physical sides — is the missing link. CTP is post-relativistic: the science underneath space-time and its topographies (CTP-P1-001). No Time-No Space (CTP-P1-055) and the Physical Domain V-Point (CTP-P1-058) are part of the same account.</p>
-<p class="ctpsci-more"><a href="/topics/physics-preprints/">More in the Magazine: Physics &amp; Preprints »</a></p>
-</div>
-</div>
-
-<div class="ctpsci-acc">
-<button type="button" class="ctpsci-acc-head" aria-expanded="false">Science &amp; the Future <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
-<div class="ctpsci-acc-body hidden">
-<p><strong>The category.</strong> General science, futurism, deep tech and the shape of what's coming — the wider science story.</p>
-<p><strong>How CTP applies.</strong> The science itself is the shape of what's coming. Key CTP Discoveries (CTP-P1-072) and the C1–C8 course series set out the new science of our spiritual existence, of creation of events and conditions, of thought and thinking, of dreams, of species and civilizations, of the paranormal, and of higher self and aspects. The sequence is capital first, research second, craft third: capital is what produces the first proof, not what follows it.</p>
-<p class="ctpsci-more"><a href="/topics/science-future/">More in the Magazine: Science &amp; the Future »</a></p>
-</div>
-</div>
-
-<div class="ctpsci-acc">
-<button type="button" class="ctpsci-acc-head" aria-expanded="false">Archaeology &amp; Ancient History <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
-<div class="ctpsci-acc-body hidden">
-<p><strong>The category.</strong> Archaeology and ancient history — digs, discoveries and the deep human past.</p>
-<p><strong>How CTP applies.</strong> Pyramids of all shapes have the capacity to focus and amplify C-energy, just as certain crystals do (CTP-P1-063). Very large pyramids have a very large capacity to focus C-energy — there is a reason the pharaohs in Egypt built them: they sensed their capacity to preserve everlasting life. Pyramids are the lighthouses or beacons for C-energy-based super fast travel; one day, on many more galaxies, stars and planets, we will find pyramids built in many places. CTP: The Great Pyramid Project carries that forward as a civilization-scale campus. Civilizations (CTP-P1-036) and crop circles (CTP-P1-073) are part of the same record.</p>
-<p class="ctpsci-more"><a href="/topics/archaeology-ancient-history/">More in the Magazine: Archaeology &amp; Ancient History »</a></p>
-</div>
-</div>
-
-<div class="ctpsci-acc">
-<button type="button" class="ctpsci-acc-head" aria-expanded="false">Arts &amp; Culture <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
-<div class="ctpsci-acc-body hidden">
-<p><strong>The category.</strong> Arts and culture — art, music, books, film and the life of the imagination.</p>
-<p><strong>How CTP applies.</strong> The Magazine covers the arts as reported. The science has not yet published an application to this category — there is no Phase I article on art, music, books or film. What the science does say, in general, is that the imagination itself is C-body activity: C-energy Units "think" of being something or someone, in the C-domain (CTP-P1-001). An application to the arts would start there.</p>
-<p class="ctpsci-more"><a href="/topics/arts-culture/">More in the Magazine: Arts &amp; Culture »</a></p>
-</div>
-</div>
 
 <div class="ctpsci-acc">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Contemporary Spirituality <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
@@ -107,7 +59,6 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p><strong>The category.</strong> Spirituality and consciousness in the present day — practice, belief and the science beyond materialism.</p>
 <p><strong>How CTP applies.</strong> The science treats the spiritual as a domain with its own laws, not a metaphor: the C-domain is the spiritual domain, named from the first letter of Consciousness (CTP-P1-001). Gods (CTP-P1-047), higher self (CTP-P1-050), higher mind (CTP-P1-049), spiritual healing (CTP-P1-065) and yoga and meditation (CTP-P1-070) are the published treatments. C2: The New Science of Our Spiritual Existence (CTP-P1-080) and C8: The Science of Higher Self and Aspects (CTP-P1-086) are the course texts.</p>
 <p class="ctpsci-more"><a href="/topics/contemporary-spirituality/">More in the Magazine: Contemporary Spirituality »</a></p>
-</div>
 </div>
 
 <div class="ctpsci-acc">
@@ -117,7 +68,6 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p><strong>How CTP applies.</strong> CTP reframes energy itself. C-energy is the energy that permeates the C-domain, and the CTP Energy Cycle™ is the process of energy and information transfer between the C-domain and the P-domain via T-energy Units (CTP-P1-001, CTP-P1-014). Physical energy — P-energy, atoms and known physical energies — is what C-energy Units appear as in the P-domain. Sustainability starts from that picture: the energy is already there, in the C-domain; the work is translation.</p>
 <p class="ctpsci-more"><a href="/topics/energy-sustainability/">More in the Magazine: Energy &amp; Sustainability »</a></p>
 </div>
-</div>
 
 <div class="ctpsci-acc">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Environment &amp; Climate <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
@@ -125,7 +75,6 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p><strong>The category.</strong> The planet's climate and environment — Earth science, weather and the changing climate.</p>
 <p><strong>How CTP applies.</strong> Planet Earth is made of a huge number of C-energy Units, and collectively they have an enormous amount of power to create conditions for extreme weather (CTP-P1-045). The planet reacts to what we think, not only to what we do — violent, negative and extreme thinking is not a natural state of nature, and the Earth tries to correct that via the creation of violent weather. Planet Earth Reactions (CTP-P1-061) and the C-Energy Earth Disturbance Detector™ (CTP-P1-022) are part of the same account: the Earth is a live C-energy conglomeration, and its weather is its response.</p>
 <p class="ctpsci-more"><a href="/topics/environment-climate/">More in the Magazine: Environment &amp; Climate »</a></p>
-</div>
 </div>
 
 <div class="ctpsci-acc">
@@ -135,7 +84,6 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p><strong>How CTP applies.</strong> The future of the human, in CTP, is the C-body's future. C-domain travel (CTP-P1-035), civilizations (CTP-P1-036), evolution and species (CTP-P1-044) and other civilizations (CTP-P1-076) are the published treatments — and interstellar travel (CTP-P1-074) is in the original site's navigation. The transhuman question, what the human becomes, is answered in the science by the C-body: our spirit, made of C-energy Units, which continues its pure non-physical C-domain existence when the P-body dies (CTP-P1-031).</p>
 <p class="ctpsci-more"><a href="/topics/futurism-transhumanism/">More in the Magazine: Futurism &amp; Transhumanism »</a></p>
 </div>
-</div>
 
 <div class="ctpsci-acc">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Health &amp; Wellness <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
@@ -143,7 +91,6 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p><strong>The category.</strong> Physical health, fitness, nutrition, sleep and exercise — the body, as reported.</p>
 <p><strong>How CTP applies.</strong> The C-energy Units involved in the creation of the atoms and molecules of the body are critical to the health of the same, and the C-energy Units making up the C-body are of equal importance for healing: the state of your mind dictates the state of your health (CTP-P1-023). A healer generates a healing thought, configured C-energy, and directs it toward the part of the physical body that is sick; the P-Body C-Energy Healer™ is designed to amplify that healing thought and focus it where it is needed, over several healing sessions. Spiritual Healing (CTP-P1-065) and the DNA Experiment (CTP-P1-018) are part of the same account.</p>
 <p class="ctpsci-more"><a href="/topics/health-wellness/">More in the Magazine: Health &amp; Wellness »</a></p>
-</div>
 </div>
 
 <div class="ctpsci-acc">
@@ -153,7 +100,6 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p><strong>How CTP applies.</strong> The C-body-mind is the instrument: the simple CTP experiments depend on one's ability to focus or use C-body-mind effectively, so the quality of results varies from person to person — but the science of the action is uniform for all (CTP-P1-020). Yoga and meditation are among the phenomena CTP explains (CTP-P1-085). Ego mind (CTP-P1-042) and higher mind (CTP-P1-049) are the published treatments of how that attention is organised.</p>
 <p class="ctpsci-more"><a href="/topics/mindfulness/">More in the Magazine: Mindfulness »</a></p>
 </div>
-</div>
 
 <div class="ctpsci-acc">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Nature &amp; Wildlife <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
@@ -162,6 +108,13 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p><strong>How CTP applies.</strong> Animals and plants are Double Layer C-energy Entities: two layers of C-energy Units, one creating the physical atoms of the body and a second, the C-body, which can generate independent thoughts of action (CTP-P1-016). A rock is Single Layer — one layer of C-energy Units thinking of being something in a physical domain (CTP-P1-015). That is what makes dead matter different from a live being. C-domain &amp; Animals (CTP-P1-032), C-domain &amp; Plants (CTP-P1-034) and Evolution &amp; Species (CTP-P1-044) are the published treatments.</p>
 <p class="ctpsci-more"><a href="/topics/nature-wildlife/">More in the Magazine: Nature &amp; Wildlife »</a></p>
 </div>
+
+<div class="ctpsci-acc">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Near-Death Experiences <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Near-death experiences, as reported by the two NDE organisations with live feeds — IANDS and the Institute of Noetic Sciences.</p>
+<p><strong>How CTP applies.</strong> A near-death experience happens when there is so much trauma or damage to the physical body, the P-body, that the C-body is about to check out — still connected via the C-energy Cord (CTP-P1-054). Once the cord is severed, the C-body can never return; that is final physical death. During the experience the person's C-energy is highly focused on the C-body, so the memories are much clearer than in a typical dream. When the P-body dies, the C-body is permanently detached from it and continues its pure non-physical C-domain existence (CTP-P1-031).</p>
+<p class="ctpsci-more"><a href="/topics/near-death-experiences/">More in the Magazine: Near-Death Experiences »</a></p>
 </div>
 
 <div class="ctpsci-acc">
@@ -170,7 +123,6 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p><strong>The category.</strong> Oceans and marine life — the seas, their creatures and the science of the deep.</p>
 <p><strong>How CTP applies.</strong> Water is a Single Layer C-energy Entity — one layer of C-energy Units thinking of being something in a physical domain (CTP-P1-015) — and the creatures of the sea are Double Layer entities, with a C-body of their own (CTP-P1-016). Water Crystals (CTP-P1-069) and the CTP Water Crystals Booth™ (CTP-P1-021) are the science's work on water itself.</p>
 <p class="ctpsci-more"><a href="/topics/oceans-marine/">More in the Magazine: Oceans &amp; Marine »</a></p>
-</div>
 </div>
 
 <div class="ctpsci-acc">
@@ -183,7 +135,6 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p><strong>How CTP applies — entities, ghosts and out-of-body experience.</strong> There are two kinds of entities by the C-energy content they carry (CTP-P1-015, CTP-P1-016). Single Layer C-energy Entities — rocks, crystals, water, metal — have one layer of C-energy Units thinking of being something in a physical domain. Double Layer C-energy Entities — humans, animals, plants, all live beings — have two layers: one creating the physical atoms of the body, and a second, the C-body, which can generate independent thoughts of action. Ghosts (CTP-P1-046) and auras (CTP-P1-071) are among the phenomena the science explains, and out-of-body experiences (CTP-P1-056) are the C-body leaving the P-body, still connected by the C-energy Cord.</p>
 <p class="ctpsci-more"><a href="/topics/paranormal-psychic/">More in the Magazine: Paranormal &amp; Psychic »</a></p>
 </div>
-</div>
 
 <div class="ctpsci-acc">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Philosophy &amp; Ethics <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
@@ -192,6 +143,29 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p><strong>How CTP applies.</strong> CTP's first move is philosophical: consciousness is fundamental, not a by-product of the brain (CTP-P1-001) — and the science must be understood and evaluated on its own terms, not by the rules of the physical sciences it stands underneath. Concepts (CTP-P1-037), Gods (CTP-P1-047), Higher Self (CTP-P1-050) and Thoughts (CTP-P1-066) are the published treatments. The questions this category argues — what the mind is, what we are, what we owe each other — are the questions the science is built on.</p>
 <p class="ctpsci-more"><a href="/topics/philosophy-ethics/">More in the Magazine: Philosophy &amp; Ethics »</a></p>
 </div>
+
+<div class="ctpsci-acc">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Physics &amp; Preprints <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Physics preprints and research news — arXiv papers, Physics World, Fermilab, Nature Physics and the journals.</p>
+<p><strong>How CTP applies.</strong> For a hundred years physicists, Einstein included, have worked on a Unified Field Theory — one set of laws unifying the four known forces. The underlying unity is the CTP Energy Cycle™: all scientists to date have been missing two non-physical energies, C-energy and T-energy, in order to develop it (CTP-P1-068). The creation of atoms and other physical forces from C-energy via T-energy — T-energy Units plugged into both the physical and the non-physical sides — is the missing link. CTP is post-relativistic: the science underneath space-time and its topographies (CTP-P1-001). No Time-No Space (CTP-P1-055) and the Physical Domain V-Point (CTP-P1-058) are part of the same account.</p>
+<p class="ctpsci-more"><a href="/topics/physics-preprints/">More in the Magazine: Physics &amp; Preprints »</a></p>
+</div>
+
+<div class="ctpsci-acc">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Science &amp; the Future <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> General science, futurism, deep tech and the shape of what's coming — the wider science story.</p>
+<p><strong>How CTP applies.</strong> The science itself is the shape of what's coming. Key CTP Discoveries (CTP-P1-072) and the C1–C8 course series set out the new science of our spiritual existence, of creation of events and conditions, of thought and thinking, of dreams, of species and civilizations, of the paranormal, and of higher self and aspects. The sequence is capital first, research second, craft third: capital is what produces the first proof, not what follows it.</p>
+<p class="ctpsci-more"><a href="/topics/science-future/">More in the Magazine: Science &amp; the Future »</a></p>
+</div>
+
+<div class="ctpsci-acc">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Space &amp; Astronomy <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Spaceflight, astronomy, exoplanets, telescopes and the search for life beyond Earth — from NASA, ESA, ESO and the space press.</p>
+<p><strong>How CTP applies.</strong> Gravity in the physical domain is nothing more than the attraction between larger and smaller groups of C-energy Units in the C-domain (CTP-P1-027). The CTP Gravity Control System™ is about controlling, modulating or blocking that attraction — and with it, manipulating gravity directly and revolutionizing space and other kinds of travel. C-domain travel (CTP-P1-035), the expansion of the physical universe (CTP-P1-060) and other civilizations (CTP-P1-076) are part of the same account. The craft exist and someone has them; CTP has not built its own yet. Hardware is what capital builds.</p>
+<p class="ctpsci-more"><a href="/topics/space-astronomy/">More in the Magazine: Space &amp; Astronomy »</a></p>
 </div>
 
 <div class="ctpsci-acc">
@@ -201,6 +175,13 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p><strong>How CTP applies.</strong> The science's application to technology is published as a set of CTP devices: the CTP Water Crystals Booth™ (CTP-P1-021), C-Energy Earth Disturbance Detector™ (CTP-P1-022), P-Body C-Energy Healer™ (CTP-P1-023), C-Domain Communicator™ (CTP-P1-024), P-Domain Objects Mover™ (CTP-P1-025), C-Body Separator™ (CTP-P1-026), CTP Gravity Control System™ (CTP-P1-027) and C-Energy Frequency Modulator™ (CTP-P1-028). And the frame for AI itself: C-energy Units are information-intelligent structures, awareness nodes (CTP-P1-001) — intelligence, in CTP, starts in the C-domain, not in a machine.</p>
 <p class="ctpsci-more"><a href="/topics/technology-ai/">More in the Magazine: Technology &amp; AI »</a></p>
 </div>
+
+<div class="ctpsci-acc">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">UFOs &amp; UAPs (CTPcraft) <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> UFO and UAP sightings, disclosure, government records and the phenomena themselves — the evidence, as reported.</p>
+<p><strong>How CTP applies.</strong> The UAP record shows the hardware works; CTP supplies the science. Nimitz 2004 is the demonstration, not folklore. CTP Energy can explain UFO phenomena (CTP-P1-003): the CTP Energy Cycle™ and T-energy Units describe how thought in the C-domain translates into physical motion. The craft exist and someone has them; CTP has not built its own yet. Hardware is what capital builds.</p>
+<p class="ctpsci-more"><a href="/topics/ufos-uaps/">More in the Magazine: UFOs &amp; UAPs (CTPcraft) »</a></p>
 </div>
 
 <script>
