@@ -4,7 +4,9 @@ All hero images are 1920×1080 JPEG (quality 85), centre-cropped to 16:9 from th
 full-resolution originals listed below. Every image comes from the safe pool only:
 NASA public-domain imagery with a NASA-only credit line, or ESO press-release
 imagery under CC BY 4.0. No commercial, ESA/JAXA-credited, or named-photographer
-images are used.
+images are used — with ONE exception, hero-07 (below): an excerpted scan of the
+commercial 1974 Cosmo Special, used with credit and source links, not public
+domain and not CC-BY.
 
 ## hero-01-gum-nebulae.jpg — Gum 10 and Gum 11 nebulae
 
@@ -63,3 +65,11 @@ images are used.
 - Original size: 5568 × 3712 px
 - Credit line: NASA
 - Licence: Public domain (NASA)
+
+## hero-07-cosmo-st-george-disc.jpg — Glowing disc near St. George (Cosmo Special 1974)
+
+- Subject: Glowing red-orange disc in a blue sky, photographed near St. George, Utah — the lead image of "UFOs Around the World, Cosmo Special, 1974" (UFO Photo Collection 1, Cosmo Publishing Co.).
+- Source: scan by @badtaste_books, Instagram https://www.instagram.com/p/Df5ryujEb7E/ (slide 1 of an 11-slide carousel, Nov 18, 2026). Book for sale at https://pinakotheca.com/ (Pinakotheca Books). Bibliographic record for the parent magazine: https://cir.nii.ac.jp/crid/1971712334670218797
+- Original size: 2225 × 2966 px portrait; centre cover crop to 1920×1080 (anchor y 0.36, disc fully in frame, caption bar excluded), no upscaling, no stretching, no bars.
+- Credit line: Scans via @badtaste_books · UFOs Around the World, Cosmo Special 1974
+- Licence: NOT public domain, NOT CC-BY. Commercial 1974 publication (Cosmo Publishing Co., Japan); used here as a single-image excerpt with credit and source links. No public scan of the full 92-page book exists; the book is not cleared for full republication.
