@@ -628,6 +628,59 @@ def fm_escape(s):
     return '"' + s.replace('\\', '\\\\').replace('"', '\\"') + '"'
 
 
+# Keys the fetcher owns and rewrites on every fetch. Every other
+# front-matter field on an existing page is preserved verbatim (see
+# merge_front_matter). The backfill adds image fields to these pages,
+# and a fetch rewrite must never wipe them.
+FETCHER_FM_KEYS = {'title', 'date', 'publisher', 'feed', 'topic', 'class',
+                   'original_url', 'site', 'teaser', 'draft'}
+
+
+def read_front_matter(path):
+    """Ordered [(key, raw_value)] pairs from a page's front matter.
+
+    Values are returned verbatim — never unquoted or re-escaped — so
+    they round-trip byte-for-byte (some credit values carry invisible
+    characters). Blank lines inside the block are skipped.
+    """
+    try:
+        text = open(path, encoding='utf-8').read()
+    except OSError:
+        return []
+    m = re.search(r'^---\n(.*?)\n---', text, re.S)
+    if not m:
+        return []
+    fields = []
+    for line in m.group(1).splitlines():
+        if not line.strip() or ':' not in line:
+            continue
+        k, _, v = line.partition(':')
+        fields.append((k.strip(), v.strip()))
+    return fields
+
+
+def merge_front_matter(path, fm):
+    """Merge an existing page's front matter into the fetcher's fresh fm.
+
+    Dec 5, 2026 (El Niño): the fetcher rewrote pages wholesale, and a
+    rewrite dropped the image: / image_credit: fields the backfill had
+    added — they had to be restored by hand. Now, when the fetcher
+    writes a file that already exists, every front-matter field it
+    does not own is kept verbatim, in its original order, appended
+    after the fetcher's own fields. New pages (no existing file) and
+    pages with no extra fields come back unchanged.
+    """
+    if not os.path.exists(path):
+        return fm
+    extras = [(k, v) for k, v in read_front_matter(path)
+              if k not in FETCHER_FM_KEYS]
+    if not extras:
+        return fm
+    # fm is ['---', <fetcher fields...>, 'draft: false', '---', ''].
+    extra_lines = [f'{k}: {v}' for k, v in extras]
+    return fm[:-2] + extra_lines + fm[-2:]
+
+
 def main():
     feeds = parse_feed_list()
     print(f'{len(feeds)} feeds in the cleared list')
@@ -710,6 +763,10 @@ def main():
                     '',
                 ]
                 path = os.path.join(OUT_DIR, slug + '.md')
+                # Preserve front matter the fetcher does not own (image
+                # fields from the backfill, etc.) when rewriting an
+                # existing page — see merge_front_matter.
+                fm = merge_front_matter(path, fm)
                 with open(path, 'w', encoding='utf-8') as fh:
                     fh.write('\n'.join(fm) + body + '\n')
                 current_slugs.add(slug)
