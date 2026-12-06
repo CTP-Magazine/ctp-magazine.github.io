@@ -490,18 +490,70 @@ def item_body_and_teaser(item, feed):
     return byline + '\n\n' + body_text + '\n\n' + source, teaser
 
 
+TRACKING_PARAMS = {'tid', 'ref', 'c', 'mkt', 'aid', 'fbclid', 'gclid',
+                   'mc_cid', 'mc_eid', 'vero_id', '_ga'}
+
+
+def canonical_link(link):
+    """Canonical URL for dedup: unwrap Bing apiclick to its destination,
+    strip tracking parameters, normalise case/host/trailing slash.
+
+    Bing News apiclick links carry a rotating tid= token, so the same
+    story arrives under a different URL on every fetch. The destination
+    sits in the url= parameter — that is the real article link. Other
+    aggregators rotate utm_*/ref/tid-style tokens the same way. Two
+    links that differ only in tracking tokens canonicalise to one, so
+    the same story keeps one slug and one file.
+    """
+    if not link:
+        return ''
+    try:
+        p = urlparse(link.strip())
+    except ValueError:
+        return link.strip()
+    if 'bing.com' in (p.netloc or '').lower() and p.path.endswith('/apiclick.aspx'):
+        dest = parse_qs(p.query).get('url', [None])[0]
+        if dest:
+            return canonical_link(dest)
+    qs = parse_qs(p.query, keep_blank_values=True)
+    qs = {k: v for k, v in qs.items()
+          if k not in TRACKING_PARAMS and not k.lower().startswith('utm_')}
+    netloc = (p.netloc or '').lower()
+    if netloc.startswith('www.'):
+        netloc = netloc[4:]
+    path = p.path.rstrip('/') or '/'
+    query = urlencode(sorted(qs.items()), doseq=True)
+    return urlunparse((p.scheme.lower(), netloc, path, '', query, ''))
+
+
 def slugify(title, link):
-    """Stable, readable slug: title words + short hash of the article URL."""
+    """Stable, readable slug: title words + short hash of the article URL.
+    The hash uses the canonical link, so a story keeps its slug when
+    only a tracking token rotates."""
     base = re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-')
     base = re.sub(r'-+', '-', base)[:60].strip('-')
     if not base:
         base = 'story'
-    h = hashlib.md5(link.encode('utf-8')).hexdigest()[:8]
+    h = hashlib.md5(canonical_link(link).encode('utf-8')).hexdigest()[:8]
     return f'{base}-{h}'
 
 
 def norm_title(title):
-    return re.sub(r'[^a-z0-9]+', ' ', title.lower()).strip()
+    """Normalised title for dedup: lowercase, curly quotes straightened,
+    and a trailing ' - <publisher>' / ' | <publisher>' / ' — <publisher>'
+    suffix stripped. Aggregators append the original publisher's name to
+    the headline ('... - Science News', '... | The Hill', '... — Grist'),
+    so the same story arrives with and without it; the suffix is only
+    stripped when it has no digits and at most 3 words, so 'Story - Part 2'
+    style endings are left alone. The strip must run before punctuation is
+    dropped — the separators it looks for are punctuation."""
+    t = (title or '').lower()
+    t = (t.replace('\u2018', "'").replace('\u2019', "'")
+          .replace('\u201c', '"').replace('\u201d', '"'))
+    m = re.search(r'\s+[-|–—]\s+([a-z][a-z &]{0,29})$', t)
+    if m and m.group(1).count(' ') <= 2:
+        t = t[:m.start()]
+    return re.sub(r'[^a-z0-9]+', ' ', t).strip()
 
 
 def fetch_url(url):
@@ -539,7 +591,10 @@ def fetch_url(url):
 
 
 def existing_pages():
-    """Map of slug -> feed name for pages already in content/syndicated/."""
+    """Map of slug -> {feed, title, link} for pages already in
+    content/syndicated/. Titles and links seed the dedup sets in main()
+    so a story already on disk is never written twice — within a run,
+    across runs, or across feeds carrying the same story."""
     pages = {}
     if not os.path.isdir(OUT_DIR):
         return pages
@@ -547,12 +602,25 @@ def existing_pages():
         if not fn.endswith('.md'):
             continue
         slug = fn[:-3]
+        entry = {'feed': '', 'title': '', 'link': ''}
         try:
             text = open(os.path.join(OUT_DIR, fn), encoding='utf-8').read()
         except OSError:
+            pages[slug] = entry
             continue
-        m = re.search(r'^feed:\s*"(.*)"\s*$', text, re.M)
-        pages[slug] = m.group(1) if m else ''
+        m = re.search(r'^---\n(.*?)\n---', text, re.S)
+        if m:
+            for line in m.group(1).splitlines():
+                if ':' not in line:
+                    continue
+                k, _, v = line.partition(':')
+                k = k.strip()
+                # Front matter stores the article link as original_url.
+                if k == 'original_url':
+                    k = 'link'
+                if k in entry:
+                    entry[k] = v.strip().strip('"')
+        pages[slug] = entry
     return pages
 
 
@@ -569,7 +637,30 @@ def main():
     ok = 0
     failed = []
     succeeded_feeds = set()
+    # Dedup seeds from disk (Dec 5, 2026): the old code only deduped
+    # titles within a single run, so a story whose aggregator link
+    # rotates its tracking token came back as a new file every run.
+    # Seed both sets from every page already published, so a story on
+    # disk is never written twice — same title, same canonical link,
+    # across runs and across feeds.
+    # NOTE: the link seed is a map canonical-link -> set of titles, and
+    # a link only blocks when the title matches too. Some feeds reuse
+    # one landing-page URL for different daily stories (EarthSky sun
+    # news: a new update every day, same URL) — a bare link match would
+    # silently stop those updates. The title seed is the primary guard;
+    # the link map exists so a retitled re-arrival of the same story
+    # still resolves to the same slug.
     seen_titles = set()
+    seen_links = {}
+    for _slug, _info in existing_pages().items():
+        if _info.get('title'):
+            seen_titles.add(norm_title(_info['title']))
+        if _info.get('link'):
+            _canon = canonical_link(_info['link'])
+            if _canon:
+                seen_links.setdefault(_canon, set()).add(
+                    norm_title(_info['title']))
+    print(f'{len(seen_titles)} titles, {len(seen_links)} links already on disk')
     current_slugs = set()
     written = 0
     os.makedirs(OUT_DIR, exist_ok=True)
@@ -590,7 +681,16 @@ def main():
                 key = norm_title(it['title'])
                 if not key or key in seen_titles:
                     continue
+                canon = canonical_link(it['link'])
+                # Same canonical link AND same normalized title: the same
+                # story arriving again (rotated tracking token, another
+                # feed). Link alone never blocks — see the seed note above
+                # (EarthSky daily updates share one landing-page URL).
+                if canon and canon in seen_links and key in seen_links[canon]:
+                    continue
                 seen_titles.add(key)
+                if canon:
+                    seen_links.setdefault(canon, set()).add(key)
                 slug = slugify(it['title'], it['link'])
                 body, teaser = item_body_and_teaser(it, f)
                 date_iso = it['date'] or datetime.now(timezone.utc).isoformat()

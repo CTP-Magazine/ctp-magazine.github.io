@@ -1,0 +1,150 @@
+CTP Magazine duplicate cleanup — Dec 5, 2026
+Rule: one file per normalized title. Keeper = has image, then longest body,
+then newest date, then smallest slug (deterministic tie-break).
+Authorized: Resofactor 'Fix it' Dec 5 — explicit exception to the Dec 5 archive
+policy ('published pages are NEVER deleted').
+
+## 4x — pentagon releases eighth batch of declassified ufo files including a 1952 cia flying saucer evaluati
+KEEP pentagon-releases-eighth-batch-of-declassified-ufo-files-inc-af6e6c05.md  (img=Y body=797 date=2026-11-20 pub=Bing News)
+DROP pentagon-releases-eighth-batch-of-declassified-ufo-files-inc-10e6a7b1.md  (img=- body=797 date=2026-11-20 pub=Bing News)
+DROP pentagon-releases-eighth-batch-of-declassified-ufo-files-inc-41a5274f.md  (img=- body=797 date=2026-11-20 pub=Bing News)
+DROP pentagon-releases-eighth-batch-of-declassified-ufo-files-inc-f5b96f96.md  (img=- body=807 date=2026-11-20 pub=Google News)
+
+## 3x — a stolen nasa moon rover wheel ended up for sale on facebook and landed a contractor in handcuffs
+KEEP a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-55caca72.md  (img=Y body=747 date=2026-12-04 pub=Bing News)
+DROP a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-5ee3744f.md  (img=Y body=747 date=2026-12-04 pub=Bing News)
+DROP a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-aebcb8e8.md  (img=Y body=574 date=2026-12-04 pub=Future plc)
+
+## 3x — atheist doctor who died for 3 minutes says near death experience proves afterlife
+KEEP atheist-doctor-who-died-for-3-minutes-says-near-death-experi-000650f0.md  (img=Y body=886 date=2026-12-02 pub=Bing News)
+DROP atheist-doctor-who-died-for-3-minutes-says-near-death-experi-408df42b.md  (img=Y body=886 date=2026-12-02 pub=Bing News)
+DROP atheist-doctor-who-died-for-3-minutes-says-near-death-experi-d81e8e93.md  (img=- body=886 date=2026-12-02 pub=Bing News)
+
+## 3x — beginner s guide to yoga
+KEEP beginner-s-guide-to-yoga-8981208b.md  (img=Y body=749 date=2024-08-23 pub=Bing News)
+DROP beginner-s-guide-to-yoga-dbaf1665.md  (img=- body=749 date=2024-08-23 pub=Bing News)
+DROP beginner-s-guide-to-yoga-ff0fba1e.md  (img=Y body=749 date=2024-08-23 pub=Bing News)
+
+## 3x — december 2026 what s in the sky this month
+KEEP december-2026-what-s-in-the-sky-this-month-a5370c9d.md  (img=Y body=805 date=2026-11-30 pub=Bing News)
+DROP december-2026-what-s-in-the-sky-this-month-11c8663c.md  (img=Y body=699 date=2026-11-30 pub=Bing News)
+DROP december-2026-what-s-in-the-sky-this-month-74c0ec2e.md  (img=- body=805 date=2026-11-30 pub=Bing News)
+
+## 3x — eric burlison on uap probe level of detail too remarkable not to investigate the hill
+KEEP eric-burlison-on-uap-probe-level-of-detail-too-remarkable-no-447fae7f.md  (img=Y body=757 date=2026-12-03 pub=Bing News)
+DROP eric-burlison-on-uap-probe-level-of-detail-too-remarkable-no-0ec7df83.md  (img=- body=757 date=2026-12-03 pub=Bing News)
+DROP eric-burlison-on-uap-probe-level-of-detail-too-remarkable-no-773bcc75.md  (img=Y body=757 date=2026-12-03 pub=Bing News)
+
+## 3x — giant underground ufo bunker plan revealed in pentagon docs
+KEEP giant-underground-ufo-bunker-plan-revealed-in-pentagon-docs-a9fbf0a9.md  (img=Y body=678 date=2026-11-27 pub=Bing News)
+DROP giant-underground-ufo-bunker-plan-revealed-in-pentagon-docs-46ae4f25.md  (img=- body=678 date=2026-11-27 pub=Bing News)
+DROP giant-underground-ufo-bunker-plan-revealed-in-pentagon-docs-b0c22f6a.md  (img=Y body=678 date=2026-11-27 pub=Bing News)
+
+## 3x — quantum consciousness is not what you think roger penrose
+KEEP quantum-consciousness-is-not-what-you-think-roger-penrose-ne-a35d67ae.md  (img=- body=802 date=2026-12-04 pub=Google News)
+DROP quantum-consciousness-is-not-what-you-think-roger-penrose-8e3947c9.md  (img=- body=745 date=2026-12-04 pub=Bing News)
+DROP quantum-consciousness-is-not-what-you-think-roger-penrose-b5047529.md  (img=- body=745 date=2026-12-04 pub=Bing News)
+
+## 3x — top secret spy planes or alien aircraft the mystery ufo black triangles sparking cover up claims
+KEEP top-secret-spy-planes-or-alien-aircraft-the-mystery-ufo-blac-a0116c52.md  (img=- body=799 date=2026-12-05 pub=Google News)
+DROP top-secret-spy-planes-or-alien-aircraft-the-mystery-ufo-blac-72fbb416.md  (img=- body=747 date=2026-12-04 pub=Bing News)
+DROP top-secret-spy-planes-or-alien-aircraft-the-mystery-ufo-blac-be743ce4.md  (img=- body=747 date=2026-12-04 pub=Bing News)
+
+## 3x — uap materials that challenge biology congress wants answers
+KEEP uap-materials-that-challenge-biology-congress-wants-answers-5aebdde1.md  (img=- body=905 date=2026-12-03 pub=Google News)
+DROP uap-materials-that-challenge-biology-congress-wants-answers-2c93016c.md  (img=- body=719 date=2026-12-02 pub=Bing News)
+DROP uap-materials-that-challenge-biology-congress-wants-answers-5b31b99d.md  (img=- body=719 date=2026-12-02 pub=Bing News)
+
+## 2x — 2 billion stars and thousands of new exoplanets emerge in most extensive survey of our galaxy yet
+KEEP 2-billion-stars-and-thousands-of-new-exoplanets-emerge-in-mo-5fd9aa7f.md  (img=Y body=820 date=2026-12-02 pub=Bing News)
+DROP 2-billion-stars-and-thousands-of-new-exoplanets-emerge-in-mo-170e6ced.md  (img=- body=820 date=2026-12-02 pub=Bing News)
+
+## 2x — can a planet x2 explain the oddities of the outer solar system
+KEEP can-a-planet-x2-explain-the-oddities-of-the-outer-solar-syst-c13314b2.md  (img=Y body=716 date=2026-12-04 pub=Google News)
+DROP can-a-planet-x2-explain-the-oddities-of-the-outer-solar-syst-13bd2c5d.md  (img=Y body=555 date=2026-12-04 pub=Society for Science)
+
+## 2x — does meditation really calm the mind
+KEEP does-meditation-really-calm-the-mind-dfd0aafa.md  (img=Y body=770 date=2026-12-04 pub=Bing News)
+DROP does-meditation-really-calm-the-mind-673f7ba1.md  (img=- body=770 date=2026-12-04 pub=Bing News)
+
+## 2x — i learned about spirituality but couldn t change not until i let go of the idea that i m not good en
+KEEP i-learned-about-spirituality-but-couldn-t-change-not-until-i-ef30de2c.md  (img=Y body=780 date=2026-12-03 pub=Bing News)
+DROP i-learned-about-spirituality-but-couldn-t-change-not-until-i-0031ab88.md  (img=- body=780 date=2026-12-03 pub=Bing News)
+
+## 2x — meditation in daily life and its effects 1 minute meditation 10 minute meditation
+KEEP meditation-in-daily-life-and-its-effects-1-minute-meditation-692c9d99.md  (img=Y body=760 date=2026-12-03 pub=Bing News)
+DROP meditation-in-daily-life-and-its-effects-1-minute-meditation-a1677be8.md  (img=- body=760 date=2026-12-03 pub=Bing News)
+
+## 2x — mindfulness meditation may ease pain cravings and stress
+KEEP mindfulness-meditation-may-ease-pain-cravings-and-stress-5de87a9c.md  (img=Y body=749 date=2026-12-03 pub=Bing News)
+DROP mindfulness-meditation-may-ease-pain-cravings-and-stress-7f640249.md  (img=- body=749 date=2026-12-03 pub=Bing News)
+
+## 2x — near death experiences are real some experts say what survivors saw
+KEEP near-death-experiences-are-real-some-experts-say-what-surviv-bb2c8a4a.md  (img=Y body=856 date=2026-08-30 pub=Bing News)
+DROP near-death-experiences-are-real-some-experts-say-what-surviv-2f14fe5a.md  (img=- body=856 date=2026-08-30 pub=Bing News)
+
+## 2x — on this day in space dec 4 1965 nasa launches gemini 7 astronauts on 2 week test flight to make the 
+KEEP on-this-day-in-space-dec-4-1965-nasa-launches-gemini-7-astro-8f14b1ab.md  (img=Y body=772 date=2026-12-04 pub=Bing News)
+DROP on-this-day-in-space-dec-4-1965-nasa-launches-gemini-7-astro-e862665b.md  (img=- body=772 date=2026-12-04 pub=Bing News)
+
+## 2x — participating in bikin yoga week
+KEEP participating-in-bikin-yoga-week-4b57d6c0.md  (img=- body=743 date=2026-12-04 pub=Bing News)
+DROP participating-in-bikin-yoga-week-69ff4722.md  (img=- body=743 date=2026-12-04 pub=Bing News)
+
+## 2x — research on virtual reality approaching near death experiences without drugs
+KEEP research-on-virtual-reality-approaching-near-death-experienc-09d5a584.md  (img=- body=797 date=2026-12-04 pub=Bing News)
+DROP research-on-virtual-reality-approaching-near-death-experienc-360bcd80.md  (img=- body=797 date=2026-12-04 pub=Bing News)
+
+## 2x — spirituality linked with better health outcomes patient care
+KEEP spirituality-linked-with-better-health-outcomes-patient-care-32386425.md  (img=- body=803 date=2022-07-12 pub=Bing News)
+DROP spirituality-linked-with-better-health-outcomes-patient-care-ac037458.md  (img=- body=803 date=2022-07-12 pub=Bing News)
+
+## 2x — telepathic instruments co founder charl laubscher feels gross about how much he relies on google
+KEEP telepathic-instruments-co-founder-charl-laubscher-feels-gros-6f061056.md  (img=- body=771 date=2026-12-05 pub=Google News)
+DROP telepathic-instruments-co-founder-charl-laubscher-feels-gros-f816f6c1.md  (img=- body=770 date=2026-12-05 pub=The Verge (Vox Media))
+
+## 2x — the faintest supernova ever found could change the way astronomers measure cosmic distances
+KEEP the-faintest-supernova-ever-found-could-change-the-way-astro-0377ca86.md  (img=- body=800 date=2026-12-04 pub=Bing News)
+DROP the-faintest-supernova-ever-found-could-change-the-way-astro-03cd7917.md  (img=- body=800 date=2026-12-04 pub=Bing News)
+
+## 2x — the geminid meteor shower has begun what to expect from one of the best shooting star displays of 20
+KEEP the-geminid-meteor-shower-has-begun-what-to-expect-from-one-4c4810d8.md  (img=- body=760 date=2026-12-04 pub=Bing News)
+DROP the-geminid-meteor-shower-has-begun-what-to-expect-from-one-6cefabd3.md  (img=- body=760 date=2026-12-04 pub=Bing News)
+
+## 2x — then i am myself the world ponders what it means to be conscious
+KEEP then-i-am-myself-the-world-ponders-what-it-means-to-be-consc-3a9b043b.md  (img=- body=785 date=2024-08-06 pub=Bing News)
+DROP then-i-am-myself-the-world-ponders-what-it-means-to-be-consc-b8e44f1d.md  (img=- body=785 date=2024-08-06 pub=Bing News)
+
+## 2x — turning something seems wrong into a sign that requires urgency assessing consciousness to connect t
+KEEP turning-something-seems-wrong-into-a-sign-that-requires-urge-900a763e.md  (img=- body=804 date=2026-12-04 pub=Bing News)
+DROP turning-something-seems-wrong-into-a-sign-that-requires-urge-e7e37021.md  (img=- body=804 date=2026-12-04 pub=Bing News)
+
+## 2x — uap whistleblower jake barber joins rep burlison s office
+KEEP uap-whistleblower-jake-barber-joins-rep-burlison-s-office-6ad7def3.md  (img=- body=696 date=2026-11-27 pub=Bing News)
+DROP uap-whistleblower-jake-barber-joins-rep-burlison-s-office-85c50fe2.md  (img=- body=696 date=2026-11-27 pub=Bing News)
+
+## 2x — warren buffett believed in climate change and profited from its causes
+KEEP warren-buffett-believed-in-climate-change-and-profited-from-410f5c75.md  (img=- body=754 date=2026-12-03 pub=Google News)
+DROP warren-buffett-believed-in-climate-change-and-profited-from-d05675d4.md  (img=- body=471 date=2026-12-03 pub=Grist)
+
+## 2x — yoga for better digestion 5 asanas to support gut health
+KEEP yoga-for-better-digestion-5-asanas-to-support-gut-health-00218d09.md  (img=- body=764 date=2026-12-04 pub=Bing News)
+DROP yoga-for-better-digestion-5-asanas-to-support-gut-health-f226a8c7.md  (img=- body=764 date=2026-12-04 pub=Bing News)
+
+Groups: 29  files removed: 40  files remaining: 759
+
+ADDENDUM — same-link duplicate found during verification (Dec 5, 2026):
+- launch-preview-spacex-falcon-9-rocket-to-launch-canadian-rad-759d1042.md  REMOVED
+  kept: spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-sate-759d1042.md
+  reason: same canonical link, same date, same teaser, same body (1249 vs 1233
+  bytes — the 16-byte difference is the title itself); titles differ only by the
+  "Launch preview: " prefix. Same story, two files.
+- NOT removed: the two EarthSky sun-news files sharing one landing-page URL
+  (sun-news-fast-solar-wind-arrives-auroras-possible-tonight-53348205.md and
+  sun-news-sunspot-number-bounced-up-in-november-53348205.md) — different dates,
+  different teasers, different daily updates; the URL is a rolling page, not a
+  single story. Same for the three CDC items sharing a generic podcast-download
+  URL. A bare link match must never block these — fetch-feeds.py only blocks on
+  a link match when the normalized title matches too.
+
+TOTAL REMOVED: 41 files (40 title-group duplicates + 1 same-link duplicate).
