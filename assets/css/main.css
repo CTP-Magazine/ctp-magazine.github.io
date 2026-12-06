@@ -1315,10 +1315,9 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
         padding: 7px 10px; pointer-events: none;
       }
       .hero-credit b { color: #ffffff; font-weight: normal; }
-      /* Topic hero rotator "< >" arrows: circular, over the hero image,
-         same 40px pattern as the CTP Music .mp-nav buttons. The homepage
-         hero has no arrows, so these rules only apply where the buttons
-         exist (topic pages and /topics/). */
+      /* Hero rotator "< >" arrows: circular, over the hero image,
+         same 40px pattern as the CTP Music .mp-nav buttons. Applies
+         wherever the buttons exist (homepage hero, topic pages, /topics/). */
       .hero-arrow {
         position: absolute; top: 50%; transform: translateY(-50%); z-index: 5;
         width: 40px; height: 40px; border-radius: 50%; cursor: pointer;

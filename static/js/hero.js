@@ -106,8 +106,7 @@
         timer = setInterval(nextHero, 11000);
       }
       document.addEventListener('visibilitychange', function(){ if(document.hidden){ stop(); } else { start(); } });
-      /* "< >" arrows (topic rotator only — the homepage hero has none):
-         step one hero at a time in order and restart the 11s timer. */
+      /* "< >" arrows: step one hero at a time in order and restart the 11s timer. */
       var prevBtn = viewport.querySelector('.hero-prev');
       var nextBtn = viewport.querySelector('.hero-next');
       if(prevBtn){ prevBtn.addEventListener('click', function(){ showHero(heroIdx - 1); start(); }); }
