@@ -1,0 +1,19 @@
+[book]
+title = "CTP Magazine — Technical User Manual"
+authors = ["Resofactor"]
+description = "Technical user manual for CTP Magazine, the CTPVerse news portal: the feed engine, the image pipeline, topics, and running the site."
+language = "en"
+multilingual = false
+src = "src"
+
+[build]
+build-dir = "book"
+create-missing = false
+
+[output.html]
+default-theme = "coal"
+preferred-dark-theme = "coal"
+additional-css = ["themes.css", "ctpverse.css", "ctpcea.css"]
+additional-js = ["ctpverse-theme.js", "ctp-music.js", "ctpcea.js"]
+git-repository-url = "https://github.com/CTP-Magazine/ctp-magazine.github.io"
+edit-url-template = "https://github.com/CTP-Magazine/ctp-magazine.github.io/edit/main/docs/{path}"

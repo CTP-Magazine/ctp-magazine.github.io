@@ -1,0 +1,473 @@
+<!DOCTYPE HTML>
+<html lang="en" class="coal" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <!-- Set the site theme before first paint (same key as the main site) -->
+        <script>(function(){try{var VALID=['ctp-phase-i','club-ctp-light','club-ctp-medium','club-ctp-medium-dark','club-ctp-dark','calamares','eos','eos-light','eos-medium','eos-medium-dark','eos-dark','space-cadet-light','space-cadet-medium','space-cadet-medium-dark','space-cadet-dark','founder','founder-light','founder-medium','founder-medium-dark','founder-dark','midnight-blue','midnight','ctpeteams','ctpenn','tecknotronic-psy','tecknotronic-matrix','ctpix','cdomain-light','cdomain-medium','cdomain-medium-dark','cdomain-dark','frey-light','frey-medium','frey-medium-dark','frey-dark','light','medium','dark','nuke-dark','matrix','amber','catppuccin','cerulean','synthwave','dracula','nord','cyberpunk','tokyonight','solarized','void-signal','plasma-field','cathode-green','deep-current','convergence','convergence-light','convergence-medium','convergence-medium-dark','convergence-dark','corporate','l-files-dark','l-files-white','l-files-ctp-light','l-files-ctp-medium','l-files-ctp-medium-dark','l-files-ctp-dark'];var m=/[?&]theme=([A-Za-z0-9-]+)/.exec(location.search);var t=m?decodeURIComponent(m[1]):null;if(!t||VALID.indexOf(t)===-1){t=localStorage.getItem('ctp-magazine-theme');}if(t&&VALID.indexOf(t)>-1){document.documentElement.setAttribute('data-theme',t);}else{document.documentElement.setAttribute('data-theme','eos');}}catch(e){}})();</script>
+        <title>The 20 Topics - CTP Magazine — Technical User Manual</title>
+
+
+        <!-- Custom HTML head -->
+        
+        <meta name="description" content="Technical user manual for CTP Magazine, the CTPVerse news portal: the feed engine, the image pipeline, topics, and running the site.">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="favicon.svg">
+        <link rel="shortcut icon" href="favicon.png">
+        <link rel="stylesheet" href="css/variables.css">
+        <link rel="stylesheet" href="css/general.css">
+        <link rel="stylesheet" href="css/chrome.css">
+        <link rel="stylesheet" href="css/print.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="FontAwesome/css/font-awesome.css">
+        <link rel="stylesheet" href="fonts/fonts.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" href="highlight.css">
+        <link rel="stylesheet" href="tomorrow-night.css">
+        <link rel="stylesheet" href="ayu-highlight.css">
+
+        <!-- Custom theme stylesheets -->
+        <link rel="stylesheet" href="themes.css">
+        <link rel="stylesheet" href="ctpverse.css">
+        <link rel="stylesheet" href="ctpcea.css">
+
+    </head>
+    <body class="sidebar-visible no-js">
+    <!-- CTP Magazine site chrome: masthead + top nav, full width above the book. -->
+    <!-- Nav links are root-relative so the homepage anchors land on /. -->
+    <div class="ctp-site-chrome">
+      <header class="masthead">
+        <div class="logo-mark" role="img" aria-label="CTP">CTP</div>
+        <div class="wordmark">
+          <div class="name">CTP Magazine<sup style="font-size:14px; letter-spacing:0;">&trade;</sup></div>
+          <div class="tag">Space, consciousness, and the beyond &mdash; curated daily from around the internet.<br />Your Gateway into the C-domain.</div>
+        </div>
+        <div class="head-right signin-area">
+          <a class="signin-btn" href="#">Sign in</a>
+          <a class="join-btn" href="#">Join</a>
+          <div class="signin-note">One login across the CTPVerse · <a href="https://club-ctp.github.io/" target="_blank" rel="noopener">Club CTP</a></div>
+        </div>
+      </header>
+      <!-- CTPCEA — CTP Conscious Energy Activator. Same eye-slit strip as the
+           main sites: 10 strips, toggle + "< >" arrows, 10s auto-advance.
+           Images are the docs' own copies in assets/ctpcea/. -->
+      <section class="ctpcea" id="ctpcea" aria-label="CTP Conscious Energy Activator">
+        <div class="ctpcea-slide is-active"><picture><source media="(max-width: 700px)" srcset="assets/ctpcea/ctpcea-1-800.jpg"><img src="assets/ctpcea/ctpcea-1.jpg" alt="" aria-hidden="true" fetchpriority="high"></picture></div>
+        <div class="ctpcea-slide"><picture><source media="(max-width: 700px)" data-srcset="assets/ctpcea/ctpcea-2-800.jpg"><img data-src="assets/ctpcea/ctpcea-2.jpg" alt="" aria-hidden="true" loading="lazy"></picture></div>
+        <div class="ctpcea-slide"><picture><source media="(max-width: 700px)" data-srcset="assets/ctpcea/ctpcea-3-800.jpg"><img data-src="assets/ctpcea/ctpcea-3.jpg" alt="" aria-hidden="true" loading="lazy"></picture></div>
+        <div class="ctpcea-slide"><picture><source media="(max-width: 700px)" data-srcset="assets/ctpcea/ctpcea-4-800.jpg"><img data-src="assets/ctpcea/ctpcea-4.jpg" alt="" aria-hidden="true" loading="lazy"></picture></div>
+        <div class="ctpcea-slide"><picture><source media="(max-width: 700px)" data-srcset="assets/ctpcea/ctpcea-5-800.jpg"><img data-src="assets/ctpcea/ctpcea-5.jpg" alt="" aria-hidden="true" loading="lazy"></picture></div>
+        <div class="ctpcea-slide"><picture><source media="(max-width: 700px)" data-srcset="assets/ctpcea/ctpcea-6-800.jpg"><img data-src="assets/ctpcea/ctpcea-6.jpg" alt="" aria-hidden="true" loading="lazy"></picture></div>
+        <div class="ctpcea-slide"><picture><source media="(max-width: 700px)" data-srcset="assets/ctpcea/ctpcea-7-800.jpg"><img data-src="assets/ctpcea/ctpcea-7.jpg" alt="" aria-hidden="true" loading="lazy"></picture></div>
+        <div class="ctpcea-slide"><picture><source media="(max-width: 700px)" data-srcset="assets/ctpcea/ctpcea-8-800.jpg"><img data-src="assets/ctpcea/ctpcea-8.jpg" alt="" aria-hidden="true" loading="lazy"></picture></div>
+        <div class="ctpcea-slide"><picture><source media="(max-width: 700px)" data-srcset="assets/ctpcea/ctpcea-9-800.jpg"><img data-src="assets/ctpcea/ctpcea-9.jpg" alt="" aria-hidden="true" loading="lazy"></picture></div>
+        <div class="ctpcea-slide"><picture><source media="(max-width: 700px)" data-srcset="assets/ctpcea/ctpcea-10-800.jpg"><img data-src="assets/ctpcea/ctpcea-10.jpg" alt="" aria-hidden="true" loading="lazy"></picture></div>
+        <button type="button" class="ctpcea-arrow ctpcea-prev" id="ctpceaPrev" aria-label="Previous">&lt;</button>
+        <button type="button" class="ctpcea-arrow ctpcea-next" id="ctpceaNext" aria-label="Next">&gt;</button>
+      </section>
+      <nav class="topnav" aria-label="Main navigation">
+        <div class="nav-links">
+          <a href="/">Home</a>
+          <a href="/l-files/">L-Files</a>
+          <a href="/latest/">Latest Articles</a>
+          <a href="/releases/">Releases</a>
+          <a href="/topics/">Topics</a>
+          <a href="/syndicate/">Syndicate</a>
+          <a href="/tags/">Tags</a>
+          <a href="https://ctpverse.github.io/" target="_blank" rel="noopener">Ecosystem</a>
+          <a href="/docs/" aria-current="page">Docs</a>
+        </div>
+        <div class="nav-controls">
+          <button type="button" class="ctpcea-toggle" id="ctpceaToggle" aria-pressed="true" title="Toggle the CTP Conscious Energy Activator strip">CTPCEA</button>
+          <div class="theme-picker">
+            <label for="themeSelect">Theme</label>
+            <select id="themeSelect" aria-label="Site theme">
+              <option value="ctp-phase-i">CTP Phase I</option>
+              <option value="club-ctp-light">Club CTP Light</option>
+              <option value="club-ctp-medium">Club CTP Medium</option>
+              <option value="club-ctp-medium-dark">Club CTP Medium Dark</option>
+              <option value="club-ctp-dark">Club CTP Dark</option>
+              <option value="calamares">CTP-EOS Calamares</option>
+              <option value="eos" selected>CTP-EOS Cynamic</option>
+              <option value="eos-light">CTP-EOS Light</option>
+              <option value="eos-medium">CTP-EOS Medium</option>
+              <option value="eos-medium-dark">CTP-EOS Medium Dark</option>
+              <option value="eos-dark">CTP-EOS Dark</option>
+              <option value="space-cadet-light">CTP Space Cadet Light</option>
+              <option value="space-cadet-medium">CTP Space Cadet Medium</option>
+              <option value="space-cadet-medium-dark">CTP Space Cadet Medium Dark</option>
+              <option value="space-cadet-dark">CTP Space Cadet Dark</option>
+              <option value="founder">CTP Founder</option>
+              <option value="founder-light">CTP Founder Light</option>
+              <option value="founder-medium">CTP Founder Medium</option>
+              <option value="founder-medium-dark">CTP Founder Medium Dark</option>
+              <option value="founder-dark">CTP Founder Dark</option>
+              <option value="midnight-blue">CTP Midnight Blue</option>
+              <option value="midnight">CTP Midnight</option>
+              <option value="ctpeteams">CTPETEAMS</option>
+              <option value="ctpenn">CTPENN</option>
+              <option value="tecknotronic-psy">CTP Tecknotronic Psy</option>
+              <option value="tecknotronic-matrix">CTP Tecknotronic Matrix</option>
+              <option value="ctpix">CTPIX</option>
+              <option value="cdomain-light">C-domain Light</option>
+              <option value="cdomain-medium">C-domain Medium</option>
+              <option value="cdomain-medium-dark">C-domain Medium Dark</option>
+              <option value="cdomain-dark">C-domain Dark</option>
+              <option value="frey-light">Frey Light</option>
+              <option value="frey-medium">Frey Medium</option>
+              <option value="frey-medium-dark">Frey Medium Dark</option>
+              <option value="frey-dark">Frey Dark</option>
+              <option value="light">CTP Light</option>
+              <option value="medium">CTP Medium</option>
+              <option value="dark">CTP Dark</option>
+              <option value="nuke-dark">CTP Nuke Dark</option>
+              <option value="matrix">CTP Matrix</option>
+              <option value="amber">CTP Amber</option>
+              <option value="catppuccin">CTP Catppuccin</option>
+              <option value="cerulean">CTP Cerulean</option>
+              <option value="synthwave">CTP Synthwave</option>
+              <option value="dracula">CTP Dracula</option>
+              <option value="nord">CTP Nord</option>
+              <option value="cyberpunk">CTP Cyberpunk</option>
+              <option value="tokyonight">CTP Tokyo Night</option>
+              <option value="solarized">CTP Solarized</option>
+              <option value="void-signal">CTP Void Signal</option>
+              <option value="plasma-field">CTP Plasma Field</option>
+              <option value="cathode-green">CTP Cathode Green</option>
+              <option value="deep-current">CTP Deep Current</option>
+              <option value="convergence">CTP Convergence</option>
+              <option value="convergence-light">CTP Convergence Light</option>
+              <option value="convergence-medium">CTP Convergence Medium</option>
+              <option value="convergence-medium-dark">CTP Convergence Medium Dark</option>
+              <option value="convergence-dark">CTP Convergence Dark</option>
+              <option value="corporate">CTP Corporate</option>
+              <option value="l-files-dark">CTP L-Files News Dark</option>
+              <option value="l-files-white">CTP L-Files News Light</option>
+              <option value="l-files-ctp-light">CTP L-Files Light</option>
+              <option value="l-files-ctp-medium">CTP L-Files Medium</option>
+              <option value="l-files-ctp-medium-dark">CTP L-Files Medium Dark</option>
+              <option value="l-files-ctp-dark">CTP L-Files Dark</option>
+            </select>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div id="body-container">
+        <!-- Provide site root to javascript -->
+        <script>
+            var path_to_root = "";
+            var default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "coal" : "coal";
+        </script>
+
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                var theme = localStorage.getItem('mdbook-theme');
+                var sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            var theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            var html = document.querySelector('html');
+            html.classList.remove('coal')
+            html.classList.add(theme);
+            var body = document.querySelector('body');
+            body.classList.remove('no-js')
+            body.classList.add('js');
+        </script>
+
+        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            var body = document.querySelector('body');
+            var sidebar = null;
+            var sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+            }
+            sidebar_toggle.checked = sidebar === 'visible';
+            body.classList.remove('sidebar-visible');
+            body.classList.add("sidebar-" + sidebar);
+        </script>
+
+        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+            <div class="sidebar-scrollbox">
+                <ol class="chapter"><li class="chapter-item expanded affix "><a href="introduction.html">Introduction</a></li><li class="chapter-item expanded affix "><li class="part-title">The Manual</li><li class="chapter-item expanded "><a href="01-overview.html"><strong aria-hidden="true">1.</strong> Overview</a></li><li class="chapter-item expanded "><a href="02-feed-engine.html"><strong aria-hidden="true">2.</strong> The Feed Engine</a></li><li class="chapter-item expanded "><a href="03-image-pipeline.html"><strong aria-hidden="true">3.</strong> The Image Pipeline</a></li><li class="chapter-item expanded "><a href="04-articles-topics-front-page.html"><strong aria-hidden="true">4.</strong> Articles, Topics & the Front Page</a></li><li class="chapter-item expanded "><a href="05-the-20-topics.html" class="active"><strong aria-hidden="true">5.</strong> The 20 Topics</a></li><li class="chapter-item expanded "><a href="06-l-files-ufo-feed.html"><strong aria-hidden="true">6.</strong> L-Files & the UFO Feed</a></li><li class="chapter-item expanded "><a href="07-sharing-syndication.html"><strong aria-hidden="true">7.</strong> Sharing & Syndication</a></li><li class="chapter-item expanded "><a href="08-running-the-site.html"><strong aria-hidden="true">8.</strong> Running the Site</a></li><li class="chapter-item expanded "><a href="09-themes-masthead.html"><strong aria-hidden="true">9.</strong> Themes & Masthead</a></li><li class="chapter-item expanded "><a href="10-homepage-modules.html"><strong aria-hidden="true">10.</strong> Homepage & Modules</a></li><li class="chapter-item expanded "><a href="11-editorial-policy.html"><strong aria-hidden="true">11.</strong> Editorial Policy</a></li><li class="chapter-item expanded "><a href="12-branding-legal.html"><strong aria-hidden="true">12.</strong> Branding & Legal</a></li><li class="chapter-item expanded "><a href="13-deployment-repos.html"><strong aria-hidden="true">13.</strong> Deployment & Repos</a></li><li class="chapter-item expanded "><a href="14-known-gaps.html"><strong aria-hidden="true">14.</strong> Known Gaps</a></li><li class="chapter-item expanded "><a href="15-omni-lineage-beyond.html"><strong aria-hidden="true">15.</strong> OMNI Lineage & Beyond</a></li></ol>
+            </div>
+            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <!-- Track and set sidebar scroll position -->
+        <script>
+            var sidebarScrollbox = document.querySelector('#sidebar .sidebar-scrollbox');
+            sidebarScrollbox.addEventListener('click', function(e) {
+                if (e.target.tagName === 'A') {
+                    sessionStorage.setItem('sidebar-scroll', sidebarScrollbox.scrollTop);
+                }
+            }, { passive: true });
+            var sidebarScrollTop = sessionStorage.getItem('sidebar-scroll');
+            sessionStorage.removeItem('sidebar-scroll');
+            if (sidebarScrollTop) {
+                // preserve sidebar scroll position when navigating via links within sidebar
+                sidebarScrollbox.scrollTop = sidebarScrollTop;
+            } else {
+                // scroll sidebar to current active section when navigating via "next/previous chapter" buttons
+                var activeSection = document.querySelector('#sidebar .active');
+                if (activeSection) {
+                    activeSection.scrollIntoView({ block: 'center' });
+                }
+            }
+        </script>
+
+        <div id="page-wrapper" class="page-wrapper">
+            <div class="page">
+                                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
+                            <i class="fa fa-bars"></i>
+                        </label>
+                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
+                            <i class="fa fa-paint-brush"></i>
+                        </button>
+                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        </ul>
+                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">CTP Magazine — Technical User Manual</h1>
+
+                    <div class="right-buttons">
+                        <a href="print.html" title="Print this book" aria-label="Print this book">
+                            <i id="print-button" class="fa fa-print"></i>
+                        </a>
+                        <a href="https://github.com/CTP-Magazine/ctp-magazine.github.io" title="Git repository" aria-label="Git repository">
+                            <i id="git-repository-button" class="fa fa-github"></i>
+                        </a>
+                        <a href="https://github.com/CTP-Magazine/ctp-magazine.github.io/edit/main/docs/src/05-the-20-topics.md" title="Suggest an edit" aria-label="Suggest an edit">
+                            <i id="git-edit-button" class="fa fa-edit"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="search-wrapper" class="hidden">
+                    <form id="searchbar-outer" class="searchbar-outer">
+                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                    </form>
+                    <div id="searchresults-outer" class="searchresults-outer hidden">
+                        <div id="searchresults-header" class="searchresults-header"></div>
+                        <ul id="searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="content" class="content">
+                    <main>
+                        <h1 id="the-20-topics"><a class="header" href="#the-20-topics">The 20 Topics</a></h1>
+<p>The Magazine has twenty topics. Each one is a single file in <code>content/topics/</code> — a title, a description, and the rules for what belongs on its page — served at <code>/topics/&lt;slug&gt;/</code>.</p>
+<h2 id="how-a-topic-gets-its-articles"><a class="header" href="#how-a-topic-gets-its-articles">How a topic gets its articles</a></h2>
+<p>The feed list lives in <code>rss-feeds.md</code>: 24 sections, 220 feeds. When the engine writes an article, it stamps the article with a topic value taken from the feed's section. A topic page then shows:</p>
+<ul>
+<li><strong>Its own articles</strong> — every article carrying its topic value, and</li>
+<li><strong>Cross-pool articles</strong> — stories pulled in from the shared pools (the aggregator pool and the consciousness pool), but only from the feeds the page names, and</li>
+<li><strong>minus any excluded feeds.</strong></li>
+</ul>
+<p>Five pages use a topic value that differs from their address: Near-Death Experiences reads <code>consciousness</code>, Physics &amp; Preprints reads <code>physics</code>, Science &amp; the Future reads <code>general</code>, Space &amp; Astronomy reads <code>space</code>, UFOs &amp; UAPs reads <code>ufo</code>.</p>
+<p>The counts below are what a reader actually sees on each page, verified December 6, 2026 by replaying the page rules against the 760 articles on disk. The 20 pages together show 686 articles; the other 74 sit in the aggregator and general pools and are claimed by no page (Chapter 14).</p>
+<h2 id="the-twenty"><a class="header" href="#the-twenty">The twenty</a></h2>
+<h3 id="archaeology--ancient-history--29-articles"><a class="header" href="#archaeology--ancient-history--29-articles">Archaeology &amp; Ancient History — 29 articles</a></h3>
+<p>Archaeology and ancient history — digs, discoveries and the deep human past. Its own feeds (5): Archaeology Magazine, ScienceDaily — Fossils &amp; Ruins, World History Encyclopedia, The Past, Biblical Archaeology Society. Plus aggregator stories from Google News — ancient civilizations and Google News — pyramids.</p>
+<h3 id="arts--culture--18-articles"><a class="header" href="#arts--culture--18-articles">Arts &amp; Culture — 18 articles</a></h3>
+<p>Arts and culture — art, music, books, film and the life of the imagination. Its own feeds (6): Open Culture, The Marginalian, Colossal, Atlas Obscura, Public Domain Review, Boing Boing. No cross-pool.</p>
+<h3 id="consciousness--69-articles"><a class="header" href="#consciousness--69-articles">Consciousness — 69 articles</a></h3>
+<p>Consciousness science, mind and brain research, meditation, spirituality and the science beyond materialism. Near-death experiences have their own page. Its own feeds (21 across two sections): IANDS, Institute of Noetic Sciences, The Conversation — US, Aeon, PsyPost, ScienceDaily — Mind &amp; Brain, Frontiers in Science, PLOS ONE, Lion's Roar, Tricycle, Waking Times, In5D, Ram Dass, Essentia Foundation, Galileo Commission, Windbridge Research Center, Frontiers in Psychology — Consciousness Research, Frontiers in Human Neuroscience, Frontiers in Neuroscience, Neuroscience News, On Being. The two NDE organisation feeds (IANDS, Institute of Noetic Sciences) are excluded here — their stories go to the Near-Death Experiences page. The shared consciousness pool holds 75 articles; this page shows 69 of them.</p>
+<h3 id="contemporary-spirituality--57-articles"><a class="header" href="#contemporary-spirituality--57-articles">Contemporary Spirituality — 57 articles</a></h3>
+<p>Spirituality and consciousness in the present day — practice, belief and the science beyond materialism. Its own feeds (3): Spirituality and Practice, Eckhart Tolle, Uplift Connect. Plus stories from the consciousness and aggregator pools, from Institute of Noetic Sciences, Lion's Roar, Tricycle, Waking Times, In5D, Ram Dass, Essentia Foundation, Galileo Commission, Windbridge Research Center, Frontiers in Psychology — Consciousness Research, Google News — spirituality, Google News — spiritual healing, and Bing News — spirituality. Only 9 articles carry this topic's own value; the other 48 come through the cross-pool.</p>
+<h3 id="energy--sustainability--19-articles"><a class="header" href="#energy--sustainability--19-articles">Energy &amp; Sustainability — 19 articles</a></h3>
+<p>Energy and sustainability — power, renewables and building a world that lasts. Its own feeds (6): US Department of Energy — main news, ScienceDaily — Matter &amp; Energy, CleanTechnica, Electrek, Renewable Energy World, PV Magazine. No cross-pool.</p>
+<h3 id="environment--climate--34-articles"><a class="header" href="#environment--climate--34-articles">Environment &amp; Climate — 34 articles</a></h3>
+<p>The planet's climate and environment — Earth science, weather and the changing climate. Its own feeds (9): NASA Earth, NOAA — main news, Frontiers in Environmental Science, ScienceDaily — Earth &amp; Climate, The Guardian — Environment, Mongabay, Carbon Brief, Grist, Phys.org — Earth News. Plus aggregator stories from Google News — extreme weather.</p>
+<h3 id="futurism--transhumanism--27-articles"><a class="header" href="#futurism--transhumanism--27-articles">Futurism &amp; Transhumanism — 27 articles</a></h3>
+<p>Futurism and transhumanism — the shape of what's coming and the future of the human. Its own feeds (4): IEET, Future of Life Institute, Wait But Why, Next Big Future. Plus stories from the general and aggregator pools, from Futurism, Singularity Hub, and Google News — interstellar travel.</p>
+<h3 id="health--wellness--11-articles"><a class="header" href="#health--wellness--11-articles">Health &amp; Wellness — 11 articles</a></h3>
+<p>Physical health, fitness, nutrition, sleep and exercise — the body, as reported. Its own feeds (3): CDC Online Newsroom, Bing News — yoga, STAT News. No cross-pool.</p>
+<h3 id="mindfulness--38-articles"><a class="header" href="#mindfulness--38-articles">Mindfulness — 38 articles</a></h3>
+<p>Meditation, awareness, stress, resilience and the psychology of well-being — the mind, as reported. Its own feeds (6): Bing News — meditation, Mindful.org, Calm Blog, Insight Timer Blog, Yoga Journal, Greater Good Science Center. Plus stories from the consciousness pool, from Frontiers in Psychology — Consciousness Research, Frontiers in Human Neuroscience, ScienceDaily — Mind &amp; Brain, and PsyPost.</p>
+<h3 id="nature--wildlife--6-articles"><a class="header" href="#nature--wildlife--6-articles">Nature &amp; Wildlife — 6 articles</a></h3>
+<p>The living world — wildlife, ecosystems, animals and plants, as reported. Its own feeds (2): Frontiers in Ecology and Evolution, ScienceDaily — Plants &amp; Animals. No cross-pool.</p>
+<h3 id="nbic--24-articles"><a class="header" href="#nbic--24-articles">NBIC — 24 articles</a></h3>
+<p>NBIC — Nano, Bio, Information and Cognitive: the converging technologies. Its own feeds (7): National Nanotechnology Initiative (NNI), Nanowerk, PLOS Computational Biology, PLOS Biology, Frontiers in Computational Neuroscience, Frontiers in Bioengineering and Biotechnology, Frontiers in Nanotechnology. No cross-pool — its feeds are dedicated to NBIC only.</p>
+<h3 id="near-death-experiences--6-articles"><a class="header" href="#near-death-experiences--6-articles">Near-Death Experiences — 6 articles</a></h3>
+<p>Near-death experiences, as reported by the two NDE organisations with live feeds — IANDS and the Institute of Noetic Sciences. This page has no topic value of its own: it is fed by feed filter only, pulling the IANDS and Institute of Noetic Sciences stories out of the shared consciousness pool (3 each). The 75 in the pool is not the NDE count; 6 is.</p>
+<h3 id="oceans--marine--21-articles"><a class="header" href="#oceans--marine--21-articles">Oceans &amp; Marine — 21 articles</a></h3>
+<p>Oceans and marine life — the seas, their creatures and the science of the deep. Its own feeds (6): Frontiers in Marine Science, Scripps Institution of Oceanography, MBARI, Hakai Magazine, Schmidt Ocean Institute, Deep Sea News. Plus stories from the environment-climate pool, from NOAA — main news.</p>
+<h3 id="paranormal--psychic--37-articles"><a class="header" href="#paranormal--psychic--37-articles">Paranormal &amp; Psychic — 37 articles</a></h3>
+<p>The paranormal and the psychic — clairvoyance, telepathy, out-of-body experience and the unexplained, as reported. This page has <strong>no dedicated feeds of its own</strong> — the two candidate feeds both fail (Paracast still returns 403; the Scientific and Medical Network feed returns a web page, not a feed). It lives entirely on the cross-pool: Institute of Noetic Sciences plus Google News searches for clairvoyance, premonition, telepathy, extrasensory perception, out of body experience, telekinesis, crop circles, and healing crystals.</p>
+<h3 id="philosophy--ethics--21-articles"><a class="header" href="#philosophy--ethics--21-articles">Philosophy &amp; Ethics — 21 articles</a></h3>
+<p>Philosophy and ethics — the big questions, argued in the open. Its own feeds (6): Philosophy Now, Daily Nous, 3 Quarks Daily, Stanford Encyclopedia of Philosophy, Internet Encyclopedia of Philosophy, Practical Ethics (Oxford). Plus stories from the consciousness pool, from Aeon.</p>
+<h3 id="physics--preprints--13-articles"><a class="header" href="#physics--preprints--13-articles">Physics &amp; Preprints — 13 articles</a></h3>
+<p>Physics preprints and research news — arXiv papers, Physics World, Fermilab, Nature Physics and the journals. Its own feeds (11 across two sections): arXiv — Astrophysics (all), arXiv — Cosmology &amp; Extragalactic, arXiv — Earth &amp; Planetary, arXiv — Physics (all), arXiv — Quantum Physics, Frontiers — Astronomy and Space Sciences, Physics World, Fermilab News, Nature Physics, arXiv — High Energy Physics, Theory, arXiv — General Physics. Several arXiv feeds were failing with 403 Forbidden in the latest run (Chapter 2).</p>
+<h3 id="science--the-future--95-articles"><a class="header" href="#science--the-future--95-articles">Science &amp; the Future — 95 articles</a></h3>
+<p>General science, futurism, deep tech and the shape of what's coming — the wider science story. Its own feeds (25): Phys.org — all science, ScienceDaily — all, Science Magazine — News, Nature, Live Science, ScienceAlert, MIT Technology Review, Ars Technica — Science, Futurism, Singularity Hub, IEEE Spectrum, Wired — Science, SciTechDaily, Nautilus, Big Think, New Scientist, Quanta Magazine, BBC Science &amp; Environment, The Guardian — Science, Nature Communications, Scientific Reports, PNAS, Popular Science, Science News, Undark Magazine. No cross-pool. This is the largest topic on the site.</p>
+<h3 id="space--astronomy--77-articles"><a class="header" href="#space--astronomy--77-articles">Space &amp; Astronomy — 77 articles</a></h3>
+<p>Spaceflight, astronomy, exoplanets, telescopes and the search for life beyond Earth — from NASA, ESA, ESO and the space press. Its own feeds (23 across two sections): NASA Breaking News, NASA Image of the Day, NASA — main news feed, NASA — International Space Station, NASA — Artemis, NASA — Technology, NASA Science — Photojournal, ESO News, Space.com, Universe Today, Phys.org — Space News, ScienceDaily — Space &amp; Time, Astronomy Magazine, SpaceNews, EarthSky, AmericaSpace, Space Daily, Spaceflight Now, NASA Watch, Teslarati, Everyday Astronaut, Space Policy Online, Astronomy Now. No cross-pool.</p>
+<h3 id="technology--ai--51-articles"><a class="header" href="#technology--ai--51-articles">Technology &amp; AI — 51 articles</a></h3>
+<p>Technology and artificial intelligence — computing, AI research and the machines we build. Its own feeds (12): arXiv — Computer Science, Artificial Intelligence (cs.AI), ScienceDaily — Computers &amp; Math, The Verge, TechCrunch, The Register, ZDNet, OpenAI Blog, Google DeepMind Blog, The Decoder, The Gradient, Frontiers in Robotics and AI, Frontiers in Computer Science. Plus stories from the general pool, from MIT Technology Review, Ars Technica — Science, IEEE Spectrum, and Wired — Science.</p>
+<h3 id="ufos--uaps--33-articles"><a class="header" href="#ufos--uaps--33-articles">UFOs &amp; UAPs — 33 articles</a></h3>
+<p>UFO and UAP sightings, disclosure, government records and the phenomena themselves — the evidence, as reported. Its own feeds (9 across two sections): The Black Vault — Document Archive, Liberation Times, MUFON, UFO Sightings Daily, The War Zone, Open Minds, UFO Joe, The Sol Foundation, Exopolitics. No cross-pool.</p>
+<h2 id="two-mismatches-to-know-about"><a class="header" href="#two-mismatches-to-know-about">Two mismatches to know about</a></h2>
+<ul>
+<li><code>rss-feeds.md</code> section 5 is headed "(17)" but its table holds 25 feed rows; the file's own summary confirms 25. The heading is stale.</li>
+<li>The feed list's prose names some aggregator feeds the topic pages do not actually use — Google News — archaeology and ancient history, further Futurism aggregators (transhumanism, longevity, cryonics, Mars/space colonization), and Google News — paranormal and psychic. The topic pages' feed filters do not include them, so those stories do not appear on those pages. The counts above follow the filters, which is what the site renders.</li>
+</ul>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="04-articles-topics-front-page.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <i class="fa fa-angle-left"></i>
+                            </a>
+
+                            <a rel="next prefetch" href="06-l-files-ufo-feed.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <i class="fa fa-angle-right"></i>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="04-articles-topics-front-page.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <i class="fa fa-angle-left"></i>
+                    </a>
+
+                    <a rel="next prefetch" href="06-l-files-ufo-feed.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <i class="fa fa-angle-right"></i>
+                    </a>
+            </nav>
+
+        </div>
+
+<aside id="ctp-rightcol" class="col-right" aria-label="CTP Magazine site modules">
+<section class="module" id="ctp-music" aria-label="CTP Music">
+          <div class="module-title"><a href="https://ctp-music.github.io/" target="_blank" rel="noopener">CTP Music</a></div>
+          <div class="module-body">
+            <div class="mp-label">Now Playing</div>
+            <div class="mp-station-row">
+              <button type="button" class="mp-nav" id="mpPrev" aria-label="Previous station">&#8249;</button>
+              <div class="mp-channel-wrap">
+                <div class="mp-group" id="mpGroup">Chillout &amp; Lounge</div>
+                <div class="mp-channel" id="mpChannel">Abstrait</div>
+                <div class="mp-genre"><span id="mpGenreText">Chillout / Lounge</span> · <a id="mpGenreLink" href="https://laut.fm/abstrait" target="_blank" rel="noopener">laut.fm</a></div>
+              </div>
+              <button type="button" class="mp-nav" id="mpNext" aria-label="Next station">&#8250;</button>
+            </div>
+            <iframe id="mpWidget" class="mp-widget" title="CTP Music — laut.fm player" allow="autoplay"></iframe>
+            <div class="mp-fallback" id="mpFallback" hidden>
+              <div class="mp-fallback-name" id="mpFallbackName">Abstrait</div>
+              <div class="mp-fallback-text">Player unreachable — listen on laut.fm</div>
+              <a id="mpFallbackLink" href="https://laut.fm/abstrait" target="_blank" rel="noopener">Listen on laut.fm</a>
+            </div>
+            <div class="mp-status" id="mpStatus">Stream loaded — press play</div>
+            <div class="mp-source"><a id="mpSourceLink" href="https://laut.fm/abstrait" target="_blank" rel="noopener">stream.laut.fm/abstrait</a></div>
+            <p class="mp-note">Player is <a href="https://laut.fm/" target="_blank" rel="noopener">laut.fm</a>'s own — the stream plays inside their widget, not ours.</p>
+            <div class="cdom-head">C-DOMAIN FREQUENCIES</div>
+            <p class="cdom-body">Sounds of consciousness from around the internet. We&rsquo;re building our own streaming stations &mdash; artists are welcome to <a href="mailto:info@ctp-energy.com">get in touch</a> and submit their MP3s for the stream.</p>
+          </div>
+        </section>
+<section class="module status" id="magazine-status" aria-label="Magazine status">
+          <div class="module-title">Magazine Status</div>
+          <div class="module-body">
+            <table>
+              <tr><td class="k">Feeds</td><td class="v">220 verified RSS feeds</td></tr>
+              <tr><td class="k">Articles</td><td class="v">758 &mdash; 708 with images (Dec 6, 2026)</td></tr>
+              <tr><td class="k">Updates</td><td class="v">Articles updated every 12 hours</td></tr>
+              <tr><td class="k">Coverage</td><td class="v">20 topics</td></tr>
+              <tr><td class="k">Publisher</td><td class="v">CTP Energy</td></tr>
+            </table>
+          </div>
+        </section>
+<section class="module promo" id="club-ctp" aria-label="Club CTP">
+          <div class="module-title">Club CTP</div>
+          <div class="module-body">
+            <p class="big">One membership across the whole CTP ecosystem</p>
+            <p>Explorer Free &middot; Member $5/mo &middot; Premium $15/mo &middot; Patron $50/mo &middot; Founder&rsquo;s Circle Custom</p>
+            <a class="btn" href="https://club-ctp.github.io/" target="_blank" rel="noopener">See Club CTP</a>
+          </div>
+        </section>
+<section class="module" id="support-ctp-paypal" aria-label="Support CTP via PayPal">
+          <div class="module-title">Support CTP &mdash; PayPal</div>
+          <p class="support-subtitle">A separate campaign &mdash; direct support via PayPal.</p>
+          <div class="module-body support-body">
+            <p>Support the work directly via PayPal.</p>
+            <p class="support-actions"><a class="btn btn-primary" href="https://www.paypal.com/donate?business=ctpenergy@gmail.com" target="_blank" rel="noopener">Support via PayPal</a></p>
+          </div>
+        </section>
+</aside>
+
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="elasticlunr.min.js"></script>
+        <script src="mark.min.js"></script>
+        <script src="searcher.js"></script>
+
+        <script src="clipboard.min.js"></script>
+        <script src="highlight.js"></script>
+        <script src="book.js"></script>
+
+        <!-- Custom JS scripts -->
+        <script src="ctpverse-theme.js"></script>
+        <script src="ctp-music.js"></script>
+        <script src="ctpcea.js"></script>
+
+
+    </div>
+    </body>
+</html>
