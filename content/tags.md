@@ -25,7 +25,7 @@ url: /tags/
 - [Science & the Future](/topics/science-future/)
 - [Space & Astronomy](/topics/space-astronomy/)
 - [Technology & AI](/topics/technology-ai/)
-- [UFOs & UAPs](/topics/ufos-uaps/)
+- [UFOs & UAPs (CTPcraft)](/topics/ufos-uaps/)
 
 ## Search tags
 

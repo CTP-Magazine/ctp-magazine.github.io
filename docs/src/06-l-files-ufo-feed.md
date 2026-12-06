@@ -8,7 +8,7 @@ The archive lives at `/l-files/`, under `content/l-files/posts/` by year and mon
 
 ## The UFO feed
 
-The UFO feed is the shared syndication engine that carries UFO and UAP stories with images, running on CTPIDM and Space Systems. Its script is `aggregate-ufo.py` (identical on both sites). The Magazine's UFOs & UAPs topic draws from the same syndication stream.
+The UFO feed is the shared syndication engine that carries UFO and UAP stories with images, running on CTPIDM and Space Systems. Its script is `aggregate-ufo.py` (identical on both sites). The Magazine's UFOs & UAPs (CTPcraft) topic draws from the same syndication stream.
 
 ### How it works
 

@@ -42,7 +42,7 @@ TOPIC_DISPLAY = {
     "consciousness": "Consciousness",
     "space": "Space & Astronomy",
     "technology-ai": "Technology & AI",
-    "ufo": "UFOs & UAPs",
+    "ufo": "UFOs & UAPs (CTPcraft)",
     "environment-climate": "Environment & Climate",
     "nbic": "NBIC",
     "mindfulness": "Mindfulness",

@@ -5,7 +5,7 @@ CTP Magazine is the news portal of the CTPVerse. It curates space, consciousness
 ## What the site is
 
 - **A syndication portal, not a newsroom.** There is no staff and no original reporting desk. Every article arrives through the feed engine (Chapter 2), is illustrated by the image pipeline (Chapter 3), and is published as a page under `content/syndicated/`.
-- **Twenty topics.** Every article belongs to one of twenty topics, from Archaeology & Ancient History to UFOs & UAPs. Chapter 5 accounts for all twenty.
+- **Twenty topics.** Every article belongs to one of twenty topics, from Archaeology & Ancient History to UFOs & UAPs (CTPcraft). Chapter 5 accounts for all twenty.
 - **The L-Files.** Alongside syndication, the Magazine carries the L-Files archive — Resofactor's LinkedIn archive, December 2021 to December 2026 — and the UFO feed. See Chapter 6.
 - **The CTP lens.** The Magazine's purpose is promoting the science and the terminology: defining the phenomena it covers — space, consciousness, near-death experiences, UFOs and UAPs — through Conscious Translational Physics. The CTPSci science section (Chapter 4) is the reference for that.
 

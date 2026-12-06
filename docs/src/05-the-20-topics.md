@@ -10,9 +10,17 @@ The feed list lives in `rss-feeds.md`: 24 sections, 220 feeds. When the engine w
 - **Cross-pool articles** — stories pulled in from the shared pools (the aggregator pool and the consciousness pool), but only from the feeds the page names, and
 - **minus any excluded feeds.**
 
-Five pages use a topic value that differs from their address: Near-Death Experiences reads `consciousness`, Physics & Preprints reads `physics`, Science & the Future reads `general`, Space & Astronomy reads `space`, UFOs & UAPs reads `ufo`.
+Five pages use a topic value that differs from their address: Near-Death Experiences reads `consciousness`, Physics & Preprints reads `physics`, Science & the Future reads `general`, Space & Astronomy reads `space`, UFOs & UAPs (CTPcraft) reads `ufo`.
 
 The counts below are what a reader actually sees on each page, verified December 6, 2026 by replaying the page rules against the 760 articles on disk. The 20 pages together show 686 articles; the other 74 sit in the aggregator and general pools and are claimed by no page (Chapter 14).
+
+![The topics index page on desktop: the topic hero rotator, then one module per topic — "ARCHAEOLOGY & ANCIENT HISTORY — 29 STORIES", "ARTS & CULTURE — 18 STORIES", "CONSCIOUSNESS — 69 STORIES" — each with a one-line description and a "Browse" link. Screenshot taken December 6, 2026.](assets/screenshots/topics-desktop.jpg)
+
+*The topics index, desktop. Each module carries the topic's story count, a one-line description, and a link to the topic's own page. The counts here match the counts in this chapter — Archaeology 29, Arts & Culture 18, Consciousness 69 — because both were verified against the same articles. Counts move every twelve hours. Screenshot taken December 6, 2026.*
+
+![The topics index page on a phone: the same modules stacked in one column. Screenshot taken December 6, 2026.](assets/screenshots/topics-mobile.jpg)
+
+*The topics index on a phone (390 pixels wide). Same modules, stacked in one column. Screenshot taken December 6, 2026.*
 
 ## The twenty
 
@@ -92,7 +100,7 @@ Spaceflight, astronomy, exoplanets, telescopes and the search for life beyond Ea
 
 Technology and artificial intelligence — computing, AI research and the machines we build. Its own feeds (12): arXiv — Computer Science, Artificial Intelligence (cs.AI), ScienceDaily — Computers & Math, The Verge, TechCrunch, The Register, ZDNet, OpenAI Blog, Google DeepMind Blog, The Decoder, The Gradient, Frontiers in Robotics and AI, Frontiers in Computer Science. Plus stories from the general pool, from MIT Technology Review, Ars Technica — Science, IEEE Spectrum, and Wired — Science.
 
-### UFOs & UAPs — 33 articles
+### UFOs & UAPs (CTPcraft) — 33 articles
 
 UFO and UAP sightings, disclosure, government records and the phenomena themselves — the evidence, as reported. Its own feeds (9 across two sections): The Black Vault — Document Archive, Liberation Times, MUFON, UFO Sightings Daily, The War Zone, Open Minds, UFO Joe, The Sol Foundation, Exopolitics. No cross-pool.
 

@@ -315,7 +315,7 @@
 <h2 id="what-the-site-is"><a class="header" href="#what-the-site-is">What the site is</a></h2>
 <ul>
 <li><strong>A syndication portal, not a newsroom.</strong> There is no staff and no original reporting desk. Every article arrives through the feed engine (Chapter 2), is illustrated by the image pipeline (Chapter 3), and is published as a page under <code>content/syndicated/</code>.</li>
-<li><strong>Twenty topics.</strong> Every article belongs to one of twenty topics, from Archaeology &amp; Ancient History to UFOs &amp; UAPs. Chapter 5 accounts for all twenty.</li>
+<li><strong>Twenty topics.</strong> Every article belongs to one of twenty topics, from Archaeology &amp; Ancient History to UFOs &amp; UAPs (CTPcraft). Chapter 5 accounts for all twenty.</li>
 <li><strong>The L-Files.</strong> Alongside syndication, the Magazine carries the L-Files archive — Resofactor's LinkedIn archive, December 2021 to December 2026 — and the UFO feed. See Chapter 6.</li>
 <li><strong>The CTP lens.</strong> The Magazine's purpose is promoting the science and the terminology: defining the phenomena it covers — space, consciousness, near-death experiences, UFOs and UAPs — through Conscious Translational Physics. The CTPSci science section (Chapter 4) is the reference for that.</li>
 </ul>
@@ -499,7 +499,7 @@
 <li><strong>Cross-pool articles</strong> — stories pulled in from the shared pools (the aggregator pool and the consciousness pool), but only from the feeds the page names, and</li>
 <li><strong>minus any excluded feeds.</strong></li>
 </ul>
-<p>Five pages use a topic value that differs from their address: Near-Death Experiences reads <code>consciousness</code>, Physics &amp; Preprints reads <code>physics</code>, Science &amp; the Future reads <code>general</code>, Space &amp; Astronomy reads <code>space</code>, UFOs &amp; UAPs reads <code>ufo</code>.</p>
+<p>Five pages use a topic value that differs from their address: Near-Death Experiences reads <code>consciousness</code>, Physics &amp; Preprints reads <code>physics</code>, Science &amp; the Future reads <code>general</code>, Space &amp; Astronomy reads <code>space</code>, UFOs &amp; UAPs (CTPcraft) reads <code>ufo</code>.</p>
 <p>The counts below are what a reader actually sees on each page, verified December 6, 2026 by replaying the page rules against the 760 articles on disk. The 20 pages together show 686 articles; the other 74 sit in the aggregator and general pools and are claimed by no page (Chapter 14).</p>
 <p><img src="assets/screenshots/topics-desktop.jpg" alt="The topics index page on desktop: the topic hero rotator, then one module per topic — &quot;ARCHAEOLOGY &amp; ANCIENT HISTORY — 29 STORIES&quot;, &quot;ARTS &amp; CULTURE — 18 STORIES&quot;, &quot;CONSCIOUSNESS — 69 STORIES&quot; — each with a one-line description and a &quot;Browse&quot; link. Screenshot taken December 6, 2026." /></p>
 <p><em>The topics index, desktop. Each module carries the topic's story count, a one-line description, and a link to the topic's own page. The counts here match the counts in this chapter — Archaeology 29, Arts &amp; Culture 18, Consciousness 69 — because both were verified against the same articles. Counts move every twelve hours. Screenshot taken December 6, 2026.</em></p>
@@ -544,7 +544,7 @@
 <p>Spaceflight, astronomy, exoplanets, telescopes and the search for life beyond Earth — from NASA, ESA, ESO and the space press. Its own feeds (23 across two sections): NASA Breaking News, NASA Image of the Day, NASA — main news feed, NASA — International Space Station, NASA — Artemis, NASA — Technology, NASA Science — Photojournal, ESO News, Space.com, Universe Today, Phys.org — Space News, ScienceDaily — Space &amp; Time, Astronomy Magazine, SpaceNews, EarthSky, AmericaSpace, Space Daily, Spaceflight Now, NASA Watch, Teslarati, Everyday Astronaut, Space Policy Online, Astronomy Now. No cross-pool.</p>
 <h3 id="technology--ai--51-articles"><a class="header" href="#technology--ai--51-articles">Technology &amp; AI — 51 articles</a></h3>
 <p>Technology and artificial intelligence — computing, AI research and the machines we build. Its own feeds (12): arXiv — Computer Science, Artificial Intelligence (cs.AI), ScienceDaily — Computers &amp; Math, The Verge, TechCrunch, The Register, ZDNet, OpenAI Blog, Google DeepMind Blog, The Decoder, The Gradient, Frontiers in Robotics and AI, Frontiers in Computer Science. Plus stories from the general pool, from MIT Technology Review, Ars Technica — Science, IEEE Spectrum, and Wired — Science.</p>
-<h3 id="ufos--uaps--33-articles"><a class="header" href="#ufos--uaps--33-articles">UFOs &amp; UAPs — 33 articles</a></h3>
+<h3 id="ufos--uaps--33-articles"><a class="header" href="#ufos--uaps--33-articles">UFOs &amp; UAPs (CTPcraft) — 33 articles</a></h3>
 <p>UFO and UAP sightings, disclosure, government records and the phenomena themselves — the evidence, as reported. Its own feeds (9 across two sections): The Black Vault — Document Archive, Liberation Times, MUFON, UFO Sightings Daily, The War Zone, Open Minds, UFO Joe, The Sol Foundation, Exopolitics. No cross-pool.</p>
 <h2 id="two-mismatches-to-know-about"><a class="header" href="#two-mismatches-to-know-about">Two mismatches to know about</a></h2>
 <ul>
@@ -556,7 +556,7 @@
 <p>The L-Files are the LinkedIn archive: Resofactor's posts from December 2021 to December 2026, integrated into the Magazine. 6,282 posts are live — December 2021 and 2022 — of 25,897 in the full archive, plus about 240 articles. The source is the official LinkedIn export. The remaining years follow at one year a week; the 2023 set (4,427 files on disk) is next.</p>
 <p>The archive lives at <code>/l-files/</code>, under <code>content/l-files/posts/</code> by year and month. The default theme for the L-Files is <code>eos</code>. The sidebar Tags module is not to be touched. The L-Files are also the source of the Magazine's hero slide 2 (Chapter 10).</p>
 <h2 id="the-ufo-feed"><a class="header" href="#the-ufo-feed">The UFO feed</a></h2>
-<p>The UFO feed is the shared syndication engine that carries UFO and UAP stories with images, running on CTPIDM and Space Systems. Its script is <code>aggregate-ufo.py</code> (identical on both sites). The Magazine's UFOs &amp; UAPs topic draws from the same syndication stream.</p>
+<p>The UFO feed is the shared syndication engine that carries UFO and UAP stories with images, running on CTPIDM and Space Systems. Its script is <code>aggregate-ufo.py</code> (identical on both sites). The Magazine's UFOs &amp; UAPs (CTPcraft) topic draws from the same syndication stream.</p>
 <h3 id="how-it-works"><a class="header" href="#how-it-works">How it works</a></h3>
 <ol>
 <li><strong>Aggregate.</strong> The script gathers the UFO feeds, removes duplicates, and writes <code>data/ufo_feed.json</code>.</li>
@@ -592,7 +592,7 @@
 <h3 id="the-company-page"><a class="header" href="#the-company-page">The company page</a></h3>
 <p>The CTP Magazine LinkedIn company page is live at <code>linkedin.com/company/ctp-magazine/</code> (ID 147073573, industry Periodical Publishing), with logo, banner and a 1,973-character description live. It is a company page, not a Showcase page — so Magazine content can be syndicated via the API into the page and drive traffic and followers back to the Magazine.</p>
 <h2 id="downloadable-assets"><a class="header" href="#downloadable-assets">Downloadable assets</a></h2>
-<p>The downloadable-assets repo is live at <code>github.com/CTP-Magazine/downloadable-assets</code> (public). It holds 20 lane subfolders mirroring the Magazine's 20 topics, UFOs &amp; UAPs first, each with a README. The first asset is <code>ufos-uaps/ufos-around-the-world-cosmo-special-1974/</code> — an asset README, the cover, and three sample interior pages.</p>
+<p>The downloadable-assets repo is live at <code>github.com/CTP-Magazine/downloadable-assets</code> (public). It holds 20 lane subfolders mirroring the Magazine's 20 topics, UFOs &amp; UAPs (CTPcraft) first, each with a README. The first asset is <code>ufos-uaps/ufos-around-the-world-cosmo-special-1974/</code> — an asset README, the cover, and three sample interior pages.</p>
 <p>Rights: "UFOs Around the World, Cosmo Special, 1974" is a commercial publication (Cosmo Publishing Co., Japan) under copyright — not public domain, not CC-BY. No public full scan of the 92 pages exists anywhere. The asset is excerpt and links only, stated plainly in the asset README. A full public posting of the 92 pages cannot be done on these rights findings.</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="running-the-site"><a class="header" href="#running-the-site">Running the Site</a></h1>
 <h2 id="the-workflows"><a class="header" href="#the-workflows">The workflows</a></h2>

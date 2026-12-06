@@ -38,11 +38,11 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 </div>
 
 <div class="ctpsci-acc">
-<button type="button" class="ctpsci-acc-head" aria-expanded="false">UFOs &amp; UAPs <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">UFOs &amp; UAPs (CTPcraft) <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
 <p><strong>The category.</strong> UFO and UAP sightings, disclosure, government records and the phenomena themselves — the evidence, as reported.</p>
 <p><strong>How CTP applies.</strong> The UAP record shows the hardware works; CTP supplies the science. Nimitz 2004 is the demonstration, not folklore. CTP Energy can explain UFO phenomena (CTP-P1-003): the CTP Energy Cycle™ and T-energy Units describe how thought in the C-domain translates into physical motion. The craft exist and someone has them; CTP has not built its own yet. Hardware is what capital builds.</p>
-<p class="ctpsci-more"><a href="/topics/ufos-uaps/">More in the Magazine: UFOs &amp; UAPs »</a></p>
+<p class="ctpsci-more"><a href="/topics/ufos-uaps/">More in the Magazine: UFOs &amp; UAPs (CTPcraft) »</a></p>
 </div>
 </div>
 
