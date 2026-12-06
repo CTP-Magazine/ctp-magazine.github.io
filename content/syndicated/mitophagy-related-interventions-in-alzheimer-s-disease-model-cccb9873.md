@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fnins.2026.2005885"
 site: "https://www.frontiersin.org/journals/neuroscience/"
 teaser: "BackgroundImpaired mitochondrial clearance can disrupt neuronal function and brain immune responses in Alzheimer’s disease (AD). We examined cognitive and neuroimmune outcomes of mitophagy-related interventions in AD models to assess the consistency of behavioral effects and their relationship to …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/mitophagy-related-interventions-in-alzheimer-s-disease-model-cccb9873/Alzheimers-disease-Beta-amyloid-plaque-formation.jpg"
+image_credit: "National Institute on Aging"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAlzheimers_disease-Beta-amyloid_plaque_formation.PNG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/neuroscience/">Frontiers Media</a> &middot; December 4, 2026 &middot; via Frontiers in Neuroscience</p>
 

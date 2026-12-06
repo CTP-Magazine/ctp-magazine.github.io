@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fspas.2026.2013088"
 site: "https://www.frontiersin.org/journals/astronomy-and-space-sciences/"
 teaser: "Kinetic Alfvén waves are dispersive electromagnetic fluctuations that can contribute to energy transport and wave–particle interactions in Earth’s magnetosphere. We use a reduced model to examine how the parallel electron-pressure gradient and finite electron mass influence the normalized …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/pressure-inertia-scaling-in-a-reduced-model-of-kinetic-alfv-711cc207/A-model-space-suit-being-tested-for-use-with-the-Reduced-Gravity-Walking-Simulat.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AA_model_space_suit_being_tested_for_use_with_the_Reduced_Gravity_Walking_Simulator.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/astronomy-and-space-sciences/">Frontiers Media</a> &middot; November 30, 2026 &middot; via Frontiers — Astronomy and Space Sciences</p>
 

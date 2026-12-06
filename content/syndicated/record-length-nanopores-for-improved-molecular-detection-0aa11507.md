@@ -9,6 +9,12 @@ original_url: "https://www.nanowerk.com/nanotechnology-news3/newsid=70731.php?ut
 site: "https://www.nanowerk.com/"
 teaser: "Chemists have built record-length protein nanopores that retain molecules for longer, which makes single-molecule sensing more precise."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/record-length-nanopores-for-improved-molecular-detection-0aa11507/12in-Vinyl-LP-Record-Angle.jpg"
+image_credit: "Evan-Amos"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A12in-Vinyl-LP-Record-Angle.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nanowerk.com/">Nanowerk</a> &middot; December 4, 2026 &middot; via Nanowerk</p>
 

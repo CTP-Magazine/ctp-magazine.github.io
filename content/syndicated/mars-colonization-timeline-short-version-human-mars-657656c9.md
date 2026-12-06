@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR2RQWmcyN1d0
 site: "https://news.google.com/search?q=Mars%20colonization&hl=en-US&gl=US&ceid=US:en"
 teaser: "Mars Colonization Timeline – Short Version human Mars"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/mars-colonization-timeline-short-version-human-mars-657656c9/Human-to-Mars-Long-Stay-Surface-Mission-Concept.jpg"
+image_credit: "Hoppy Price, John Baker, Firouz Naderi"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHuman_to_Mars_Long-Stay_Surface_Mission_Concept.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=Mars%20colonization&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; July 15, 2026 &middot; via Google News — Mars colonization</p>
 

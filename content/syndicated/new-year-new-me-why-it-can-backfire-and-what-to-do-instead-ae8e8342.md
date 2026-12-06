@@ -9,6 +9,12 @@ original_url: "https://blog.calm.com/blog/new-year-new-me"
 site: "https://www.calm.com/blog/"
 teaser: "You don't need to reinvent yourself every year. Learn why the “new year, new me” mindset can be toxic and get 6 tips for a calmer, more sustainable start to the year."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/new-year-new-me-why-it-can-backfire-and-what-to-do-instead-ae8e8342/Soviet-Tu-22M-Backfire-1982.jpg"
+image_credit: "Unknown authorUnknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASoviet_Tu-22M_Backfire%2C_1982.JPEG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.calm.com/blog/">Calm</a> &middot; December 2, 2026 &middot; via Calm Blog</p>
 

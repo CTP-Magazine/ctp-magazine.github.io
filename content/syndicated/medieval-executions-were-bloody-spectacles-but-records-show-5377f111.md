@@ -9,6 +9,12 @@ original_url: "https://phys.org/news/2026-12-medieval-bloody-spectacles-witnesse
 site: "https://phys.org/"
 teaser: "Recent attempts in the United States to livestream a public execution have attracted significant worldwide scrutiny. Amnesty International noted that only Afghanistan and Iran are known to have carried out public executions in 2025. In Britain, the last execution happened in 1964, while the last …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/medieval-executions-were-bloody-spectacles-but-records-show-5377f111/Torturing-and-execution-of-witches-in-medieval-miniature.jpg"
+image_credit: "AnonymousUnknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ATorturing_and_execution_of_witches_in_medieval_miniature.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://phys.org/">Science X</a> &middot; December 5, 2026 &middot; via Phys.org — all science</p>
 

@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxNem96eDU4SVdF
 site: "https://news.google.com/search?q=premonition&hl=en-US&gl=US&ceid=US:en"
 teaser: "‘Premonition’ Series Based on Sandra Bullock Movie In Development at ABC Dread Central"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/premonition-series-based-on-sandra-bullock-movie-in-developm-42d2d4d0/Dread-Central-logo.jpg"
+image_credit: "Dread Central"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ADread_Central_logo.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=premonition&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — premonition</p>
 

@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUS1CemhQaXZH
 site: "https://news.google.com/search?q=clairvoyance&hl=en-US&gl=US&ceid=US:en"
 teaser: "‘Prophecy’ Review: Clairvoyance and Control WSJ"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/prophecy-review-clairvoyance-and-control-wsj-4a3ee4f7/The-Confederate-States-of-America-in-prophecy-DPLA-aeeb61c40d7e484fabc30e3571636.jpg"
+image_credit: "Seat, W. H"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AThe_Confederate_States_of_America_in_prophecy_-_DPLA_-_aeeb61c40d7e484fabc30e35716369da_%28page_28%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=clairvoyance&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; April 21, 2026 &middot; via Google News — clairvoyance</p>
 

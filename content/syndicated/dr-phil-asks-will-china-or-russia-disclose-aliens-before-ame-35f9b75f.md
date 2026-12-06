@@ -9,6 +9,12 @@ original_url: "https://www.ufosightingsdaily.com/2026/12/dr-phil-asks-will-china
 site: "https://www.ufosightingsdaily.com/"
 teaser: "Date of video: December 4, 2026 Location of video: The Real Story, Envoy TV Source: Dr. Phil Youtube Now this is something on the minds of most UFO researhers...Dr. Phil just asked the question Washington does not want to answer ...what happens if China or Russia tells the world about aliens before …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/dr-phil-asks-will-china-or-russia-disclose-aliens-before-ame-35f9b75f/Comparison-of-life-expectancy-in-USA-China-Russia-ru.jpg"
+image_credit: "Lady3mlnm"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AComparison_of_life_expectancy_in_USA_China_Russia_-ru.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.ufosightingsdaily.com/">UFO Sightings Daily</a> &middot; December 5, 2026 &middot; via UFO Sightings Daily</p>
 

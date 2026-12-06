@@ -9,6 +9,12 @@ original_url: "https://www.ufosightingsdaily.com/2026/12/bright-white-and-orange
 site: "https://www.ufosightingsdaily.com/"
 teaser: "Computer generated image of eyewitness account. Date of sighting: November 3, 2026, 4:10 AM Location of sighting: Buckeye, Arizona, USA Source: https://nuforc.org/sighting/?id=202181 Now this is a wild one, guys! An aviation expert was driving the Phoenix bypass route toward San Diego, California …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/orange-orb-chases-aviation-expert-car-for-28-minutes-near-bu-c26e9522/Moscow-car-show-2026-07-31-Peugeot-Expert-04.jpg"
+image_credit: "Retired electrician"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMoscow_car_show_2026-07-31_Peugeot_Expert_04.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.ufosightingsdaily.com/">UFO Sightings Daily</a> &middot; December 5, 2026 &middot; via UFO Sightings Daily</p>
 

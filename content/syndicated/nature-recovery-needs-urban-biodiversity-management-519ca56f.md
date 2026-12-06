@@ -9,6 +9,12 @@ original_url: "https://www.newscientist.com/article/2602733-nature-recovery-need
 site: "https://www.newscientist.com/"
 teaser: "Global biodiversity ambitions only become reality through action on the ground. Across London's beloved parks, it’s crucial to restore natural processes, build climate resilience and manage landscapes for future generations."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nature-recovery-needs-urban-biodiversity-management-519ca56f/Recovery-vehicle-of-USERS-National-Museum-of-Nature-and-Science-Tokyo-DSC07331.jpg"
+image_credit: "Daderot"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARecovery_vehicle_of_USERS_-_National_Museum_of_Nature_and_Science%2C_Tokyo_-_DSC07331.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.newscientist.com/">New Scientist Ltd</a> &middot; December 4, 2026 &middot; via New Scientist</p>
 

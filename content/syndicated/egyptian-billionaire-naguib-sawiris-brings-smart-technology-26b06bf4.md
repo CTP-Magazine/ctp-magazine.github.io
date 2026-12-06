@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQzVDc0VlV1Fr
 site: "https://news.google.com/search?q=pyramids&hl=en-US&gl=US&ceid=US:en"
 teaser: "Egyptian Billionaire Naguib Sawiris Brings Smart Technology to Giza Pyramids CEOWORLD magazine"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/egyptian-billionaire-naguib-sawiris-brings-smart-technology-26b06bf4/Penny-Magazine-1835-361-Egyptian-Vultures.jpg"
+image_credit: "Unknown authorUnknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APenny_Magazine_1835_361_Egyptian_Vultures.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=pyramids&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 5, 2026 &middot; via Google News — pyramids</p>
 

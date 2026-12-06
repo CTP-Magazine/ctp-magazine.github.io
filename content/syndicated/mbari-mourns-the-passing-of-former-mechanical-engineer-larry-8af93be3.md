@@ -9,6 +9,12 @@ original_url: "https://www.mbari.org/news/mbari-mourns-the-passing-of-former-mec
 site: "https://www.mbari.org/"
 teaser: "Larry Bird, a mechanical engineer at MBARI for 25 years, passed away on August 25 at the age of 74. A master fabricator, Bird rose from welder to engineer, and helped build many of the vehicles and instruments that support MBARI's research. The post MBARI mourns the passing of former mechanical …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/mbari-mourns-the-passing-of-former-mechanical-engineer-larry-8af93be3/Larry-Bird-ISU.jpg"
+image_credit: "Unknown"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALarry_Bird_ISU.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.mbari.org/">Monterey Bay Aquarium Research Institute</a> &middot; November 30, 2026 &middot; via MBARI</p>
 

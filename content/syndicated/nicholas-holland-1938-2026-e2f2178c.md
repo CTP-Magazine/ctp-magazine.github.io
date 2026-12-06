@@ -9,6 +9,12 @@ original_url: "https://scripps.ucsd.edu/news/nicholas-holland-1938-2026"
 site: "https://scripps.ucsd.edu/news/"
 teaser: "Nicholas Holland, a zoologist whose association with UC San Diego’s Scripps Institution of Oceanography spanned nearly 60 years, died October 12. He was 88 years old. Holland pioneered a branch of evolutionary biology, contributing some of the earliest papers in the then-nascent field of …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nicholas-holland-1938-2026-e2f2178c/George-V-and-Nicholas-II-in-Berlin-1913.jpg"
+image_credit: "Ernst Sandau"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AGeorge_V_and_Nicholas_II_in_Berlin%2C_1913.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://scripps.ucsd.edu/news/">Scripps Institution of Oceanography / UC San Diego</a> &middot; December 1, 2026 &middot; via Scripps Institution of Oceanography</p>
 

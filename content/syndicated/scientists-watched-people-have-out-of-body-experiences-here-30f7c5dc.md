@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT24yOTBkWW5k
 site: "https://news.google.com/search?q=out%20of%20body%20experience&hl=en-US&gl=US&ceid=US:en"
 teaser: "Scientists Watched People Have Out-of-Body Experiences. Here’s What They Saw. VICE"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/scientists-watched-people-have-out-of-body-experiences-here-30f7c5dc/Cassells-Carpentry.83-84-saw-vice.jpg"
+image_credit: "C. W. D. Boxall, Henry Adams, F. W. Loasby"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACassells_Carpentry.83-84_saw_vice.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=out%20of%20body%20experience&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; November 14, 2026 &middot; via Google News — out of body experience</p>
 

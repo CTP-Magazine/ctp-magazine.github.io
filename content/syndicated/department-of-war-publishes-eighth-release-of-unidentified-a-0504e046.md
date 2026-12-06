@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYjhVNGpDYmwt
 site: "https://news.google.com/search?q=UAP&hl=en-US&gl=US&ceid=US:en"
 teaser: "Department of War Publishes Eighth Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO U.S. Department of War (.gov)"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/department-of-war-publishes-eighth-release-of-unidentified-a-0504e046/US-Department-of-War-simplified-logo.jpg"
+image_credit: "Unknown authorUnknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AUS_Department_of_War_simplified_logo.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=UAP&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; November 20, 2026 &middot; via Google News — UAP</p>
 

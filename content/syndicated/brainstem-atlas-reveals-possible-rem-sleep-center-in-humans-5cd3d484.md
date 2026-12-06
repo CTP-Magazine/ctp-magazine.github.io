@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeklEMTVMdkxx
 site: "https://news.google.com/search?q=REM%20sleep&hl=en-US&gl=US&ceid=US:en"
 teaser: "Brainstem atlas reveals possible REM sleep center in humans Medical Xpress"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/brainstem-atlas-reveals-possible-rem-sleep-center-in-humans-5cd3d484/Artist-s-Rendition-of-Possible-ATLAS-Telescope-Design-2008-12-2276-.jpg"
+image_credit: "IMAGE: NASA, J.F.&amp;A., STScI, FISO Working Group"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AArtist%27s_Rendition_of_Possible_ATLAS_Telescope_Design_%282008-12-2276%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=REM%20sleep&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; November 27, 2026 &middot; via Google News — REM sleep</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.psypost.org/psychologists-identify-an-overlooked-soci
 site: "https://www.psypost.org/"
 teaser: "Two people earning the same paycheck can hold very different views of their country's economy. New research across 11 European nations suggests that how people feel treated over their finances may help explain why."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/psychologists-identify-an-overlooked-social-factor-behind-ho-9e743a32/Psychologist-at-work.jpg"
+image_credit: "Healme24"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APsychologist_at_work.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.psypost.org/">PsyPost</a> &middot; December 4, 2026 &middot; via PsyPost</p>
 

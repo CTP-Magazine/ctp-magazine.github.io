@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2xPODk5d3E0
 site: "https://news.google.com/search?q=telekinesis&hl=en-US&gl=US&ceid=US:en"
 teaser: "Mind and body control - how to channel your ‘internal telekinesis’ Patient.info"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/mind-and-body-control-how-to-channel-your-internal-telekines-14a62238/Body-Mind-SOUL-Matter-Energy-SPIRIT.jpg"
+image_credit: "Dustin Dewynne"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABody-Mind-SOUL--Matter-Energy-SPIRIT.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=telekinesis&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; October 21, 2026 &middot; via Google News — telekinesis</p>
 

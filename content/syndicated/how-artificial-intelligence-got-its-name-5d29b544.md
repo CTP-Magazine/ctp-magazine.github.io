@@ -9,6 +9,12 @@ original_url: "https://nautil.us/how-artificial-intelligence-got-its-name-128737
 site: "https://nautil.us/"
 teaser: "Stanford University computer scientist John McCarthy first coined the term in the 1950s The post How Artificial Intelligence Got Its Name appeared first on Nautilus ."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-artificial-intelligence-got-its-name-5d29b544/Artificial-intelligence-prompt-completion-by-dalle-mini.jpg"
+image_credit: "Prompt by JPxG, model by Boris Dayma, upscaler by Xintao Wang, Liangbin Xie et al."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AArtificial_intelligence_prompt_completion_by_dalle_mini.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://nautil.us/">Nautilus</a> &middot; December 5, 2026 &middot; via Nautilus</p>
 

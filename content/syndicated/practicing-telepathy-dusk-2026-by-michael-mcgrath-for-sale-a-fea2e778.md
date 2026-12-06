@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pY2ZlREd2aWVt
 site: "https://news.google.com/search?q=telepathy&hl=en-US&gl=US&ceid=US:en"
 teaser: "Practicing Telepathy, Dusk (2026) by Michael McGrath - For Sale Artsy"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/practicing-telepathy-dusk-2026-by-michael-mcgrath-for-sale-a-fea2e778/Alexandr-Barchenko-article-on-telepathy-scan-1911.jpg"
+image_credit: "ru:Барченко, Александр Васильевич"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAlexandr_Barchenko_article_on_telepathy_scan_1911.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=telepathy&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 5, 2026 &middot; via Google News — telepathy</p>
 

@@ -9,6 +9,12 @@ original_url: "https://spectrum.ieee.org/ieee-tryengineering-nslc-partnership"
 site: "https://spectrum.ieee.org/"
 teaser: "“I found a new passion in engineering and learned a lot of new things,” said a participant at this year’s IEEE TryEngineering Summer Institutes . Designed for high school students ages 14 to 17, the nine-day residential program at universities combines engineering experience with critical thinking, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/new-partnership-helps-ieee-tryengineering-summer-institute-e-d767d53b/Conservation-Partnership-Helps-Family-Farm-Thrive-7698867750-.jpg"
+image_credit: "USDAgov"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AConservation_Partnership_Helps_Family_Farm_Thrive_%287698867750%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://spectrum.ieee.org/">IEEE</a> &middot; December 3, 2026 &middot; via IEEE Spectrum</p>
 

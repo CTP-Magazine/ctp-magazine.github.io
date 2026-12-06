@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtVW5nUDc3OUNp
 site: "https://news.google.com/search?q=ancient%20history&hl=en-US&gl=US&ceid=US:en"
 teaser: "Rediscovering Rosa Luxemburg’s History of Ancient Rome Jacobin"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/rediscovering-rosa-luxemburg-s-history-of-ancient-rome-jacob-71ecd145/Rosa-Luxemburg.jpg"
+image_credit: "Unknown authorUnknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARosa_Luxemburg.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=ancient%20history&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; November 24, 2026 &middot; via Google News — ancient history</p>
 

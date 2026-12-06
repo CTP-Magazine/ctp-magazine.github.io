@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOU1PZFdTbDVJ
 site: "https://news.google.com/search?q=spiritual%20healing&hl=en-US&gl=US&ceid=US:en"
 teaser: "Sand Creek Massacre Spiritual Healing Run keeps memories alive (On Running) Daily Camera"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/sand-creek-massacre-spiritual-healing-run-keeps-memories-ali-e473bf5b/Battle-of-Washita-Sand-Creek-Massacre-by-Frederic-Remington.jpg"
+image_credit: "Frederic Remington"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABattle_of_Washita_-_Sand_Creek_Massacre_by_Frederic_Remington.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=spiritual%20healing&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 2, 2026 &middot; via Google News — spiritual healing</p>
 

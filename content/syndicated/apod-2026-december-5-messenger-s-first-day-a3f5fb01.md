@@ -9,6 +9,12 @@ original_url: "https://science.nasa.gov/image-article/apod-2011-october-8-messen
 site: "https://www.nasa.gov/"
 teaser: "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/apod-2026-december-5-messenger-s-first-day-a3f5fb01/Christian-Messenger-Bonham-Tex.-Vol.-4-No.-50-Ed.-1-Wednesday-December-25-1878-D.jpg"
+image_credit: "Burnett, Thomas R"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AChristian_Messenger_%28Bonham%2C_Tex.%29%2C_Vol._4%2C_No._50%2C_Ed._1_Wednesday%2C_December_25%2C_1878_-_DPLA_-_75280f7800b4d5f5de68cbab32193817_%28page_6%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/">NASA</a> &middot; December 5, 2026 &middot; via NASA Breaking News</p>
 

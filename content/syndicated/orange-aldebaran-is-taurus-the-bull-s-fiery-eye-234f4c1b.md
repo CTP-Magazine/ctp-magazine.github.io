@@ -9,6 +9,12 @@ original_url: "https://earthsky.org/brightest-stars/aldebaran-is-taurus-bloodsho
 site: "https://earthsky.org/"
 teaser: "Aldebaran is an enormous star that marks one of the eyes of Taurus the Bull. It's best viewed in Northern Hemisphere winter and spring. The post Orange Aldebaran is Taurus the Bull’s fiery eye first appeared on EarthSky ."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/orange-aldebaran-is-taurus-the-bull-s-fiery-eye-234f4c1b/F18.v.-Bull-for-Taurus-NLW-MS-735C.jpg"
+image_credit: "Unknown authorUnknown author"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AF18.v._Bull_for_Taurus_-_NLW_MS_735C.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://earthsky.org/">EarthSky</a> &middot; December 4, 2026 &middot; via EarthSky</p>
 

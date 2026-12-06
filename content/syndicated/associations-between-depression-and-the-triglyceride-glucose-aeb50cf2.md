@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone
 site: "https://journals.plos.org/plosone/"
 teaser: "by Bum Ju Lee, Jeong Hee Chi Background The relationship between depression and the triglyceride‒glucose (TyG) index remains controversial. We aimed to examine the association between TyG index values and depression in a large Korean population and suggest potential surrogate markers comprising a …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/associations-between-depression-and-the-triglyceride-glucose-aeb50cf2/Hawaii-hotspot-cross-sectional-diagram.jpg"
+image_credit: "Joel E. Robinson, USGS."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHawaii_hotspot_cross-sectional_diagram.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/plosone/">PLOS</a> &middot; December 4, 2026 &middot; via PLOS ONE</p>
 

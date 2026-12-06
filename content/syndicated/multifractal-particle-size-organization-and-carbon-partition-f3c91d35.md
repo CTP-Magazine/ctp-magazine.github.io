@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fevo.2026.2045349"
 site: "https://www.frontiersin.org/journals/ecology-and-evolution/"
 teaser: "Soil particle-size distribution (PSD) integrates long-term wind sorting, surface disturbance and soil development in drylands. It is closely related to soil fertility, organic carbon retention and erosion susceptibility. However, conventional particle-size classes and selected fractal parameters …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/multifractal-particle-size-organization-and-carbon-partition-f3c91d35/Monitoring-native-plant-restoration-efforts-after-the-Martin-Fire-49750548597-.jpg"
+image_credit: "USFWS Pacific Southwest Region"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMonitoring_native_plant_restoration_efforts_after_the_Martin_Fire_%2849750548597%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/ecology-and-evolution/">Frontiers Media</a> &middot; December 4, 2026 &middot; via Frontiers in Ecology and Evolution</p>
 

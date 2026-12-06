@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUVWxnSGZ5WlZX
 site: "https://news.google.com/search?q=astronomy&hl=en-US&gl=US&ceid=US:en"
 teaser: "Archive treasure hunt finds black holes aren't depleting their galaxies' cores of star-forming gas Phys.org"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/archive-treasure-hunt-finds-black-holes-aren-t-depleting-the-12c428a7/Treasure-hunt-map-Unsplash-.jpg"
+image_credit: "N. ellladee"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ATreasure_hunt_map_%28Unsplash%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=astronomy&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — astronomy</p>
 

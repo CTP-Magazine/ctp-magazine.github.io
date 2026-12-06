@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV1RvOGIwb05a
 site: "https://news.google.com/search?q=dream%20science&hl=en-US&gl=US&ceid=US:en"
 teaser: "Do spiders dream? Scientists found something surprising while watching them sleep Cleveland.com"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/do-spiders-dream-scientists-found-something-surprising-while-c2d5e5fa/Maurice-Petty-holding-part-while-watching-1971-Carolina-500.jpg"
+image_credit: "Don Hunter"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMaurice_Petty_holding_part_while_watching_1971_Carolina_500.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=dream%20science&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — dream science</p>
 

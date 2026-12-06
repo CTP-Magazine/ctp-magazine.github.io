@@ -9,6 +9,12 @@ original_url: "https://www.ufosightingsdaily.com/2026/12/enormous-rectangle-ufo-
 site: "https://www.ufosightingsdaily.com/"
 teaser: "Computer generated photo of UFO event, no photo in report. Date of sighting: November 3, 2026, about 6:30 PM Location of sighting: Twentynine Palms, California, USA Source: https://nuforc.org/sighting/?id=202248 Now this is a huge one guys! A family of four was out in the Mojave Desert near …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/enormous-rectangle-ufo-1-to-2-football-fields-long-passes-ov-cd52881d/Bullet-Tree-Falls-Football-Field-Panorama.jpg"
+image_credit: "Nosferattus"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABullet_Tree_Falls_Football_Field_Panorama.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.ufosightingsdaily.com/">UFO Sightings Daily</a> &middot; December 5, 2026 &middot; via UFO Sightings Daily</p>
 

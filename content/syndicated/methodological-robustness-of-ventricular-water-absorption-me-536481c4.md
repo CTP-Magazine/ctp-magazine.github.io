@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fnins.2026.2045519"
 site: "https://www.frontiersin.org/journals/neuroscience/"
 teaser: "Ventricular water absorption (VWA), estimated from jugular venous radioactivity after intraventricular 15O-labelled water administration using population pharmacokinetic modelling, is a model-derived in vivo measure of cerebrospinal fluid (CSF)-to-blood water exchange. Considerable inter-patient …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/methodological-robustness-of-ventricular-water-absorption-me-536481c4/Absorption-measurement-by-UV-Spectrometer-in-laboratory.jpg"
+image_credit: "Aurora Wild"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAbsorption_measurement_by_UV_Spectrometer_in_laboratory.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/neuroscience/">Frontiers Media</a> &middot; December 3, 2026 &middot; via Frontiers in Neuroscience</p>
 

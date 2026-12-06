@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZzlCNU5wOFB5
 site: "https://news.google.com/search?q=quantum%20consciousness&hl=en-US&gl=US&ceid=US:en"
 teaser: "Scientists Dismissed a Theory of Consciousness for 40 Years. New Evidence Suggests They Spoke Too Soon. Popular Mechanics"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/scientists-dismissed-a-theory-of-consciousness-for-40-years-8e4fb356/February-1931-issue-Popular-Mechanics-1-1616107746-04.jpg"
+image_credit: "magazine staff"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFebruary_1931_issue_Popular_Mechanics_1-1616107746_04.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=quantum%20consciousness&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; October 7, 2026 &middot; via Google News — quantum consciousness</p>
 

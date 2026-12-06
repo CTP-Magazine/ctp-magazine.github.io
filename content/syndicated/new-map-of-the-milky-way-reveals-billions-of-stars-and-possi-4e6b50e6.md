@@ -9,6 +9,12 @@ original_url: "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1461
 site: "https://www.bing.com/news/search?q=astronomy"
 teaser: "The Gaia space observatory has identified 2.8 billion stars and other objects in our galaxy, giving astronomers the most detailed view yet of our cosmic surroundings."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/new-map-of-the-milky-way-reveals-billions-of-stars-and-possi-4e6b50e6/Michelangelo-Sistine-Chapel-Creation-of-stars-and-planets-detail-God.jpg"
+image_credit: "Michelangelo"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMichelangelo_Sistine_Chapel_-_Creation_of_stars_and_planets_-_detail_God.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.bing.com/news/search?q=astronomy">Bing News</a> &middot; December 2, 2026 &middot; via Bing News — astronomy</p>
 

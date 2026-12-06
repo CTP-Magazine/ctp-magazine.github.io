@@ -9,6 +9,12 @@ original_url: "https://plato.stanford.edu/entries/epistemology-naturalized/"
 site: "https://plato.stanford.edu/"
 teaser: "[Revised entry by Patrick Rysiew on December 4, 2026. Changes to: Main text, Bibliography, notes.html] Naturalism in epistemology, as elsewhere, has a long history. But it is only relatively recently that it has gone by just that name and received so much focused attention. As in other areas of …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/naturalism-in-epistemology-64540b34/Flag-of-Anarcho-Naturalism.jpg"
+image_credit: "FoXwkpdia"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFlag_of_Anarcho-Naturalism.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://plato.stanford.edu/">Stanford Encyclopedia of Philosophy</a> &middot; December 5, 2026 &middot; via Stanford Encyclopedia of Philosophy</p>
 

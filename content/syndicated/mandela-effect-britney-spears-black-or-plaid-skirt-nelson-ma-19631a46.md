@@ -9,6 +9,12 @@ original_url: "https://in5d.com/mandela-effect-britney-spears-black-or-plaid-ski
 site: "https://in5d.com/"
 teaser: "Was Britney Spears' Baby One More Time skirt black or red plaid? Explore this famous Mandela Effect with an original 432 Hz comedy soundtrack. The article Mandela Effect: Britney Spears’ Black or Plaid Skirt? | Nelson Mandela Meets Himself | Ep. 2 originally appeared on In5D , the Esoteric, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/mandela-effect-britney-spears-black-or-plaid-skirt-nelson-ma-19631a46/Britney-Spears-Blackout-Logo.jpg"
+image_credit: "Spieler mexikaner"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABritney_Spears_-_Blackout_Logo.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://in5d.com/">In5D</a> &middot; December 3, 2026 &middot; via In5D</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-de
 site: "https://www.noaa.gov/"
 teaser: "NOAA advances the future of fire detection Next-Generation Fire System strengthens wildfire monitoring and forecasting December 3, 2026 A firefighter sprays water on a burning home after the Norte Fire moved through the area on October 16, 2026 in San Juan Capistrano, California. At the time, the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/noaa-advances-the-future-of-fire-detection-9f33c7ac/Leak-detection-test-for-fire-hydrant-Arlington-MA.jpg"
+image_credit: "Daderot"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALeak_detection_test_for_fire_hydrant_-_Arlington%2C_MA.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.noaa.gov/">NOAA</a> &middot; December 2, 2026 &middot; via NOAA — main news</p>
 

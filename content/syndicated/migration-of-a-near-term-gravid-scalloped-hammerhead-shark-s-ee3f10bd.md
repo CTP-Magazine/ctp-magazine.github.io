@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fmars.2026.1998986"
 site: "https://www.frontiersin.org/journals/marine-science/"
 teaser: "Movements of scalloped hammerhead sharks (Sphyrna lewini) in the Eastern Tropical Pacific have been documented, but their migratory ecology in Panama remains poorly understood. This study used satellite telemetry to track a near-term gravid female tagged in Punta Chame, Panama, after …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/migration-of-a-near-term-gravid-scalloped-hammerhead-shark-s-ee3f10bd/Zeravshan-Okrug.-Nomad-Migration-near-the-Village-of-Piandzhshambe-Siab-WDL11176.jpg"
+image_credit: "Kun, Aleksandr L., 1840-1888"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AZeravshan_Okrug._Nomad_Migration_near_the_Village_of_Piandzhshambe_Siab_WDL11176.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/marine-science/">Frontiers Media</a> &middot; December 4, 2026 &middot; via Frontiers in Marine Science</p>
 

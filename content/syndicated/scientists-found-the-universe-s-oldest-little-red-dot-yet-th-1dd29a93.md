@@ -9,6 +9,12 @@ original_url: "https://www.wired.com/story/scientists-found-the-universes-oldest
 site: "https://www.wired.com/"
 teaser: "The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/scientists-found-the-universe-s-oldest-little-red-dot-yet-th-1dd29a93/Oldest-Light-in-the-Universe-SVS30133-.jpg"
+image_credit: "NASA's Scientific Visualization Studio - Marit Jentoft-Nilsen, Global Science and Technology, Inc./Mark Malanoski"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AOldest_Light_in_the_Universe_%28SVS30133%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.wired.com/">Condé Nast</a> &middot; December 5, 2026 &middot; via Wired — Science</p>
 

@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNnJONnpkQ1Ew
 site: "https://news.google.com/search?q=ancient%20civilizations&hl=en-US&gl=US&ceid=US:en"
 teaser: "National Geographic explorers unearth 2 ancient Mayan tombs ABC News - Breaking News, Latest News and Videos"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/national-geographic-explorers-unearth-2-ancient-mayan-tombs-e7925dd2/April-1889-First-image-in-National-Geographic.jpg"
+image_credit: "The National Geographic Magazine"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AApril_1889_-_First_image_in_National_Geographic.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=ancient%20civilizations&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 3, 2026 &middot; via Google News — ancient civilizations</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.nano.gov/2026budgetsupplement/"
 site: "https://www.nano.gov/"
 teaser: "NNI Supplement to the President’s 2026 Budget Date Published April 9, 2026 Description This document is a supplement to the President’s 2026 Budget request and serves as the Annual Report for the National Nanotechnology Initiative (NNI), called for under the provisions of the 21 st Century …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nni-supplement-to-the-president-s-2026-budget-7f09fe35/President-George-H.-W.-Bush-signing-the-Omnibus-Budget-Reconciliation-Act-of-198.jpg"
+image_credit: "George H. W. Bush Presidential Library"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APresident_George_H._W._Bush_signing_the_Omnibus_Budget_Reconciliation_Act_of_1989_%28P08956-16A%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nano.gov/">National Nanotechnology Initiative / US government</a> &middot; April 9, 2026 &middot; via National Nanotechnology Initiative (NNI)</p>
 

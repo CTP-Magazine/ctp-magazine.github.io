@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT2NFeUJ4V1lX
 site: "https://news.google.com/search?q=spirituality&hl=en-US&gl=US&ceid=US:en"
 teaser: "Meet Variety’s Faith and Spirituality in Entertainment Honorees Variety"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/meet-variety-s-faith-and-spirituality-in-entertainment-honor-4e397a3a/Faith-Thomas-Aug-1927-Variety.jpg"
+image_credit: "Universal Pictures"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFaith_Thomas_-_Aug_1927_Variety.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=spirituality&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 2, 2026 &middot; via Google News — spirituality</p>
 

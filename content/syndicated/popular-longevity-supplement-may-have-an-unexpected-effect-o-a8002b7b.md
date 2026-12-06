@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSHIyYjhmM2Jf
 site: "https://news.google.com/search?q=longevity&hl=en-US&gl=US&ceid=US:en"
 teaser: "Popular Longevity Supplement May Have an Unexpected Effect on The Brain, Study Finds ScienceAlert"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/popular-longevity-supplement-may-have-an-unexpected-effect-o-a8002b7b/Placas-Ingreso-Biblioteca-Popular-Evaristo-Segat.jpg"
+image_credit: "ES Biblioteca Popular"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APlacas_Ingreso_Biblioteca_Popular_Evaristo_Segat.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=longevity&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — longevity</p>
 

@@ -9,6 +9,12 @@ original_url: "https://plato.stanford.edu/entries/sport/"
 site: "https://plato.stanford.edu/"
 teaser: "[Revised entry by John William Devine and Francisco Javier Lopez Frias on December 4, 2026. Changes to: Main text, Bibliography, notes.html] Sport is a recent subject of systematic philosophical inquiry. Indeed, the philosophy of sport as an academic sub-field dates back only to the 1970s. Yet, in …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/philosophy-of-sport-1bfc0e3b/Science-in-Sport-or-the-Pleasures-of-Natural-Philosophy-BM-1893-0331.124-.jpg"
+image_credit: "Published by:John Wallis"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AScience_in_Sport_or_the_Pleasures_of_Natural_Philosophy_%28BM_1893%2C0331.124%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://plato.stanford.edu/">Stanford Encyclopedia of Philosophy</a> &middot; December 4, 2026 &middot; via Stanford Encyclopedia of Philosophy</p>
 

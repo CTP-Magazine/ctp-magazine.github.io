@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tdUpFV0tZaWtS
 site: "https://news.google.com/search?q=REM%20sleep&hl=en-US&gl=US&ceid=US:en"
 teaser: "New wearable ultrasound patch boosts REM sleep without drugs or surgery Science Daily"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/new-wearable-ultrasound-patch-boosts-rem-sleep-without-drugs-89f0edff/Science-On-a-Sphere-IMERG-Daily-Precipitation-Climatology-2001-2022-SVS5478-.jpg"
+image_credit: "NASA's Scientific Visualization Studio - Global Science and Technology, Inc./Alex Kekesi, NASA/GSFC/George Huffman, University of Maryland/Jackson Tan, ADNET Systems, Inc./Laurence Schuler, ADNET Systems, Inc./Ian Jones"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AScience_On_a_Sphere-_IMERG_Daily_Precipitation_Climatology_%282001_-_2022%29_%28SVS5478%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=REM%20sleep&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; November 16, 2026 &middot; via Google News — REM sleep</p>
 

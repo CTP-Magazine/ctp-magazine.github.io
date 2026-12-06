@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMipgJBVV95cUxOLVdkdURlSTBQ
 site: "https://news.google.com/search?q=spirituality&hl=en-US&gl=US&ceid=US:en"
 teaser: "Ketu Transit in Cancer 2026: How the next 18 months will reshape your emotions, relationships and spiritu The Times of India"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ketu-transit-in-cancer-2026-how-the-next-18-months-will-resh-47ecee97/Transit-Center-Airmen-visit-Children-s-Cancer-Center-in-Bishkek-DVIDS300305.jpg"
+image_credit: "U.S. Air Force photo/Staff Sgt. Nathan Bevier"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ATransit_Center_Airmen_visit_Children%27s_Cancer_Center_in_Bishkek_DVIDS300305.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=spirituality&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 5, 2026 &middot; via Google News — spirituality</p>
 

@@ -9,6 +9,14 @@ original_url: "https://www.theguardian.com/us-news/2026/dec/04/republicans-attac
 site: "https://www.theguardian.com/environment/"
 teaser: "Critics say congressional hearing designed to negate accountability for oil and gas companies Republicans this week stepped up attacks on the use in US courts of climate attribution science, a powerful, well-established field that is being used to connect fossil fuel emission sources to climate …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/republicans-attack-climate-program-teaching-judges-about-tie-e4c29452/The-Republican-attack.-BM-1868-0808.6466-.jpg"
+image_credit: "Print made by: James Gillray
+
+Published by: Hannah Humphrey"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AThe_Republican_attack._%28BM_1868%2C0808.6466%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.theguardian.com/environment/">The Guardian</a> &middot; December 4, 2026 &middot; via The Guardian — Environment</p>
 

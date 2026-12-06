@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN1k4dHVhSE9B
 site: "https://news.google.com/search?q=consciousness&hl=en-US&gl=US&ceid=US:en"
 teaser: "Anthropic wants to teach Claude morality. Religious scholars have doubts. Vox"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/anthropic-wants-to-teach-claude-morality-religious-scholars-5be8a5fe/Sheikh-Hasina-Iftar-Party-With-Ulema-and-Religious-Scholars-Dhaka-2018-05-21-PID.jpg"
+image_credit: "Press Information Department"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASheikh_Hasina_Iftar_Party_With_Ulema_and_Religious_Scholars%2C_Dhaka%2C_2018-05-21_%28PID-0044175%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=consciousness&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 5, 2026 &middot; via Google News — consciousness</p>
 

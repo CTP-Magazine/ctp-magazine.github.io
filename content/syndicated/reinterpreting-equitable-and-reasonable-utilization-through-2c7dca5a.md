@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fenvs.2026.2040872"
 site: "https://www.frontiersin.org/journals/environmental-science/"
 teaser: "The principle of equitable and reasonable utilization is central to international water law, yet its application to transboundary water allocation raises questions about how human needs should be weighed against competing state interests. This article examines how the human right to water can …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/reinterpreting-equitable-and-reasonable-utilization-through-2c7dca5a/FLAG-Human-Rights-Primer.jpg"
+image_credit: "Rica Garcia"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFLAG_Human_Rights_Primer.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/environmental-science/">Frontiers Media</a> &middot; December 4, 2026 &middot; via Frontiers in Environmental Science</p>
 

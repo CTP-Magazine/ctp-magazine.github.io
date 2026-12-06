@@ -9,6 +9,12 @@ original_url: "https://theconversation.com/portal-fantasies-that-whisk-fans-away
 site: "https://theconversation.com/us/"
 teaser: "Like other portal fantasies, 'The Chronicles of Narnia' invites children into a made-up world that has lessons of their own. David Bedell/Wikimedia Commons , CC BY-SA One of the most anticipated movies of 2027 is “ The Magician’s Nephew ,” the latest offering from filmmaker Greta Gerwig. The …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/portal-fantasies-that-whisk-fans-away-to-fantasy-universes-l-8ef9590f/Claude-Monet-The-Portal-of-Rouen-Cathedral-in-Morning-Light-1894-Getty-Center-20.jpg"
+image_credit: "Claude Monet"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AClaude_Monet_-_The_Portal_of_Rouen_Cathedral_in_Morning_Light_%281894%29_-_Getty_Center_2001.33.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://theconversation.com/us/">The Conversation</a> &middot; December 4, 2026 &middot; via The Conversation — US</p>
 

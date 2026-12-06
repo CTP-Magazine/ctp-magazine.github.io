@@ -9,6 +9,12 @@ original_url: "https://schmidtocean.org/measuring-the-oceans-whispers/"
 site: "https://schmidtocean.org/"
 teaser: "Scientists completed the most comprehensive study of “salt finger mixing” in the tropical Atlantic in over 20 years—a hard-to-measure ocean physics phenomenon that may have a strong impact on phytoplankton growth and carbon export to the deep ocean. Video and photos available here. BRIDGETOWN, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/measuring-the-ocean-s-whispers-landmark-study-explores-how-f-a54838ef/Automatic-scale-dials-and-cement-batchers-at-Six-Companies-low-level-concrete-mi.jpg"
+image_credit: "Unknown authorUnknown author or not provided"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A%22Automatic_scale_dials_and_cement_batchers_at_Six_Companies%27_low_level_concrete_mixing_plant.%22_-_NARA_-_293626.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://schmidtocean.org/">Schmidt Ocean Institute</a> &middot; October 7, 2026 &middot; via Schmidt Ocean Institute</p>
 

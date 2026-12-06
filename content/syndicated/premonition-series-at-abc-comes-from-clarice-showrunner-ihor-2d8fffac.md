@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zN0NfMjAxbDZl
 site: "https://news.google.com/search?q=premonition&hl=en-US&gl=US&ceid=US:en"
 teaser: "‘Premonition’ Series at ABC Comes From ‘Clarice’ Showrunner iHorror"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/premonition-series-at-abc-comes-from-clarice-showrunner-ihor-2d8fffac/A-Premonition-DPLA-c1371d00e6870e46155d07ccdee79fe7.jpg"
+image_credit: "U.S. Senate. Office of Senate Curator.?"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AA_Premonition_-_DPLA_-_c1371d00e6870e46155d07ccdee79fe7.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=premonition&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 5, 2026 &middot; via Google News — premonition</p>
 

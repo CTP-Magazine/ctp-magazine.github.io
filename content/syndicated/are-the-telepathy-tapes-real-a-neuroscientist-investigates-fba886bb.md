@@ -9,6 +9,12 @@ original_url: "https://www.essentiafoundation.org/are-the-telepathy-tapes-real-a
 site: "https://www.essentiafoundation.org/"
 teaser: "Neuroscientist Marjorie Woollacott, emeritus professor at the University of Oregon, is working with fellow researchers on a rigorous scientific investigation of the claims made in The Telepathy Tapes, the hugely popular podcast series, which explores alleged telepathic abilities in non-speaking …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/are-the-telepathy-tapes-real-a-neuroscientist-investigates-fba886bb/Alexandr-Barchenko-article-on-telepathy-scan-1911.jpg"
+image_credit: "ru:Барченко, Александр Васильевич"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAlexandr_Barchenko_article_on_telepathy_scan_1911.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.essentiafoundation.org/">Essentia Foundation</a> &middot; December 4, 2026 &middot; via Essentia Foundation</p>
 

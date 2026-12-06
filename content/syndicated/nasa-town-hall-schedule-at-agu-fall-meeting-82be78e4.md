@@ -9,6 +9,12 @@ original_url: "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fal
 site: "https://www.nasa.gov/earth/"
 teaser: "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AM Opening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look Observations NASA Administrator Jared Isaacman [NASA HQ] 158 – South MC 12:15 PM Meeting Next-Generation Landsat Science Needs: The Sustainable Land …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-town-hall-schedule-at-agu-fall-meeting-82be78e4/NASA-Town-Hall-NHQ202307190022-.jpg"
+image_credit: "NASA Headquarters / NASA/Bill Ingalls"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ANASA_Town_Hall_%28NHQ202307190022%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/earth/">NASA</a> &middot; December 2, 2026 &middot; via NASA Earth</p>
 

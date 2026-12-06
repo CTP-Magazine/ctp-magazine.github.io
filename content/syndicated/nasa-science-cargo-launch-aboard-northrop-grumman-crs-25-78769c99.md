@@ -9,6 +9,12 @@ original_url: "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboar
 site: "https://www.nasa.gov/missions/station/"
 teaser: "Northrop Grumman’s Cygnus XL cargo spacecraft lifts atop a SpaceX Falcon 9 rocket from Cape Canaveral Space Force Station in Florida on Nov. 29, 2026, to resupply the International Space Station. Credit: NASA NASA is sending more science investigations, technology demonstrations, and crew supplies …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25-78769c99/Antares-CRS-18-Cargo-Resupply-Launch-52483296106-.jpg"
+image_credit: "NASA Goddard Photo and Video"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAntares_CRS-18_Cargo_Resupply_Launch_%2852483296106%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/missions/station/">NASA</a> &middot; November 29, 2026 &middot; via NASA — International Space Station</p>
 

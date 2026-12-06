@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone
 site: "https://journals.plos.org/plosone/"
 teaser: "by Omer Seid, Yeshalem Mulugeta Demilew, Dereje Birhanu, Tsinuel Girma Background Despite their vulnerability to stunted growth, children aged 5–9 years in Ethiopia have received relatively limited scientific attention and programmatic focus in nutrition compared with other life-course stages. …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/individual-and-contextual-level-determinants-of-stunting-amo-e255227d/Amhara-Region-emblem.jpg"
+image_credit: "Amhara Regional Government"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAmhara_Region_emblem.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/plosone/">PLOS</a> &middot; December 4, 2026 &middot; via PLOS ONE</p>
 

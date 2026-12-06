@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdHRPRExZY1VT
 site: "https://news.google.com/search?q=UAP&hl=en-US&gl=US&ceid=US:en"
 teaser: "Ross Coulthart Q&A: UFO secrets, JFK records and Canada’s UAP investigation | Reality Check NewsNation"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ross-coulthart-q-a-ufo-secrets-jfk-records-and-canada-s-uap-3f7f73ff/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg"
+image_credit: "United States Air Force"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=UAP&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — UAP</p>
 

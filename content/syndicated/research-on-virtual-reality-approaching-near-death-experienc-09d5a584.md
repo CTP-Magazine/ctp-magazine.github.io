@@ -9,6 +9,12 @@ original_url: "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b145e
 site: "https://www.bing.com/news/search?q=near-death+experience"
 teaser: "Research on Virtual Reality Approaching Near-Death Experiences Without DrugsEleven minutes is about the time it takes to watch one video during a lunch break. Seeing the result that anxiety about ..."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/research-on-virtual-reality-approaching-near-death-experienc-09d5a584/Virtual-Reality-DVIDS171704.jpg"
+image_credit: "Lance Cheung"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AVirtual_Reality_DVIDS171704.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.bing.com/news/search?q=near-death+experience">Bing News</a> &middot; December 4, 2026 &middot; via Bing News — near-death experience</p>
 

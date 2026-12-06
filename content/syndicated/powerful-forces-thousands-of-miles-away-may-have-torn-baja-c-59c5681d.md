@@ -9,6 +9,12 @@ original_url: "https://scitechdaily.com/powerful-forces-thousands-of-miles-away-
 site: "https://scitechdaily.com/"
 teaser: "New research suggests that the formation of the Gulf of California was influenced by powerful geological forces thousands of miles away. The geological forces that helped tear Baja California away from mainland Mexico nearly 12 million years ago may have originated on the other side of the Pacific …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/powerful-forces-thousands-of-miles-away-may-have-torn-baja-c-59c5681d/Volcanic-Eruption-in-the-Philippines-Forces-Thousands-to-Evacuate-NESDIS-2020-01.jpg"
+image_credit: "NOAA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AVolcanic_Eruption_in_the_Philippines_Forces_Thousands_to_Evacuate_%28NESDIS_2020-01-13%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://scitechdaily.com/">SciTechDaily</a> &middot; December 5, 2026 &middot; via SciTechDaily</p>
 

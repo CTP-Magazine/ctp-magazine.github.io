@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fnano.2026.1985102"
 site: "https://www.frontiersin.org/journals/nanotechnology/"
 teaser: "Multiferroic and magnetoelectric thin films enable interactions among electric polarization, magnetic order, mechanical strain, and optical excitation, creating opportunities for multifunctional energy and electronic devices. Their usefulness, however, depends on the strength and stability of the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/multiferroic-thin-films-for-energy-applications-5fb5172a/Applications-of-Household-Solar-Energy-Storage-Systems.jpg"
+image_credit: "Yan lance"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AApplications_of_Household_Solar_Energy_Storage_Systems.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/nanotechnology/">Frontiers Media</a> &middot; November 26, 2026 &middot; via Frontiers in Nanotechnology</p>
 

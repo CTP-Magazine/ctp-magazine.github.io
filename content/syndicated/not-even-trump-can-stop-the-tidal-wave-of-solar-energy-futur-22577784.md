@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQjBaTDhYYjNB
 site: "https://news.google.com/search?q=renewable%20energy&hl=en-US&gl=US&ceid=US:en"
 teaser: "Not Even Trump Can Stop the Tidal Wave of Solar Energy Futurism"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/not-even-trump-can-stop-the-tidal-wave-of-solar-energy-futur-22577784/Stop-trump-signs.jpg"
+image_credit: "Maggie Jones"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AStop_trump_signs.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=renewable%20energy&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 5, 2026 &middot; via Google News — renewable energy</p>
 

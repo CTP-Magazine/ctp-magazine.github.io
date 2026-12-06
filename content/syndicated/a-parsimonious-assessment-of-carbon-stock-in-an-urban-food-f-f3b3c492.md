@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fenvs.2026.1967276"
 site: "https://www.frontiersin.org/journals/environmental-science/"
 teaser: "Hitherto, the role of urban Food Forests (UFFs) in the provision of ecosystem services has received little scholarly attention, particularly in the Global South. What remains largely unknown is the contribution of UFFs to carbon stocks, a field that has remained the purview of scientists. This …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-parsimonious-assessment-of-carbon-stock-in-an-urban-food-f-f3b3c492/Jacaranda-trees-in-Montagu-Ave-Harare-Zimbabwe-in-1975.jpg"
+image_credit: "GrahamBould"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AJacaranda_trees_in_Montagu_Ave%2C_Harare%2C_Zimbabwe_in_1975.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/environmental-science/">Frontiers Media</a> &middot; December 3, 2026 &middot; via Frontiers in Environmental Science</p>
 

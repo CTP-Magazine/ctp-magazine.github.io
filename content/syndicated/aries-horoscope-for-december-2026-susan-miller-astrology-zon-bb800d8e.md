@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nRkdFWXRmMWtN
 site: "https://news.google.com/search?q=astrology&hl=en-US&gl=US&ceid=US:en"
 teaser: "Aries Horoscope for December 2026 Susan Miller Astrology Zone"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/aries-horoscope-for-december-2026-susan-miller-astrology-zon-bb800d8e/Susan-Sweney-Irish-identity-document-19-December-1940.jpg"
+image_credit: "Irish consulate in Paris"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASusan_Sweney_Irish_identity_document_19_December_1940.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=astrology&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — astrology</p>
 

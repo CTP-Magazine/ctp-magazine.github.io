@@ -9,6 +9,12 @@ original_url: "https://www.sciencedaily.com/releases/2026/11/261130075024.htm"
 site: "https://www.sciencedaily.com/"
 teaser: "Once driven to the brink of extinction, one of the world’s heaviest insects is making a remarkable recovery in New Zealand. Conservationists have released more than 11,000 giant wētā into the wild, establishing new populations and offering hope for other endangered insects."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/one-of-the-world-s-largest-insects-is-making-an-incredible-c-654a3484/036-Worlds-Largest-Axe-Nackawic-NB.jpg"
+image_credit: "Share Bear (dmahalin@gmail.com)"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A036_-_Worlds_Largest_Axe_Nackawic_NB.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.sciencedaily.com/">ScienceDaily LLC</a> &middot; December 4, 2026 &middot; via ScienceDaily — Plants &amp; Animals</p>
 

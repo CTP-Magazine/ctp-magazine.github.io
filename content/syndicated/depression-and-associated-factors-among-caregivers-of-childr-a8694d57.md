@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone
 site: "https://journals.plos.org/plosone/"
 teaser: "by Assasahegn Tedla, Tigabu Munye Aytenew, Sintayehu Asnakew, Getasew Legas, Getnet Mihretie Beyene, Kirubel Shiferaw, Amsalu Belete, Gashaw Mehiret Wubet, Agmas Wasie Abate, Birhanu Mengist Munie Introduction Caring for children and adolescents with mental and neurodevelopmental disorders places …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/depression-and-associated-factors-among-caregivers-of-childr-a8694d57/Tropical-Depression-analysis-14-Oct-1940.jpg"
+image_credit: "NOAA Central Imaging Library"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ATropical_Depression_analysis_14_Oct_1940.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/plosone/">PLOS</a> &middot; December 4, 2026 &middot; via PLOS ONE</p>
 

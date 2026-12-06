@@ -9,6 +9,14 @@ original_url: "https://journals.plos.org/plosbiology/article?id=10.1371/journal.
 site: "https://journals.plos.org/plosbiology/"
 teaser: "by Shunlong Wang, Ying Huang, Xiaoyu Wang, Qun Wu, Wahid Zaman, Nanjie Ren, Fei Wang, Qian Han, Qiyong Liu, Xiaotian Tang, Yingjun Cui, Zhiming Yuan, Han Xia Mosquitoes are the most important disease vectors, yet single-cell RNA sequencing (scRNA-seq) studies on mosquitoes remain limited. Here, we …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/single-cell-atlases-of-the-midgut-of-four-mosquito-species-r-a35e6988/Single-Cell-RNA-Seq-NIH-BioArt-767-.jpg"
+image_credit: "Courtesy of NIAID
+
+Ryan Kissinger"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASingle_Cell_RNA_Seq_%28NIH_BioArt_767%29.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/plosbiology/">PLOS</a> &middot; December 4, 2026 &middot; via PLOS Biology</p>
 

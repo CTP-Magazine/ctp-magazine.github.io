@@ -9,6 +9,12 @@ original_url: "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexico
 site: "https://www.nasa.gov/earth/"
 teaser: "1 min read Pixels & Parcels – Managing New Mexico’s Water with Landsat Earth (ESD) Earth Explore Explore Earth Science Agriculture Air Quality Climate Change Drought Freshwater Life on Earth Severe Storms Snow and Ice The Global Ocean The Ozone Hole Science at Work Earth Science at Work Technology …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/pixels-parcels-managing-new-mexico-s-water-with-landsat-750b49c5/Pixels-Parcels-Managing-New-Mexico-s-Water-with-Landsat-SVS15122-.jpg"
+image_credit: "NASA's Scientific Visualization Studio - eMITS/Chris Burns"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APixels_%26_Parcels_-_Managing_New_Mexico%27s_Water_with_Landsat_%28SVS15122%29.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/earth/">NASA</a> &middot; December 3, 2026 &middot; via NASA Earth</p>
 
