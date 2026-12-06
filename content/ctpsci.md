@@ -3,7 +3,7 @@ title: "CTPSci — CTP Sciences"
 url: /ctpsci/
 ---
 
-<p class="lead">CTP Magazine exists to promote the science and the terminology. CTPSci is the reference for that work: each phenomenon the Magazine covers, defined in plain terms, with what CTP contributes toward addressing it.</p>
+<p class="lead">CTP Magazine exists to promote the science and the terminology. CTPSci is the reference for that work: each of the Magazine's 19 categories — every topic except NBIC — with what the category covers and how CTP science applies to it.</p>
 
 ## The science in brief
 
@@ -29,10 +29,19 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 </style>
 
 <div class="ctpsci-acc">
-<button type="button" class="ctpsci-acc-head" aria-expanded="true">UFOs &amp; UAPs <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<button type="button" class="ctpsci-acc-head" aria-expanded="true">Space &amp; Astronomy <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body">
-<p><strong>The phenomenon.</strong> Craft and objects in the sky and on sensors that move in ways no known aircraft can — instant acceleration, right-angle turns at speed, no visible propulsion — recorded by military pilots and instruments, going back decades. The Nimitz encounter of 2004 is the best-known case.</p>
-<p><strong>What CTP contributes.</strong> The UAP record shows the hardware works; CTP supplies the science. Nimitz 2004 is the demonstration, not folklore. CTP Energy can explain UFO phenomena (CTP-P1-003): the CTP Energy Cycle™ and T-energy Units describe how thought in the C-domain translates into physical motion. The craft exist and someone has them; CTP has not built its own yet. Hardware is what capital builds.</p>
+<p><strong>The category.</strong> Spaceflight, astronomy, exoplanets, telescopes and the search for life beyond Earth — from NASA, ESA, ESO and the space press.</p>
+<p><strong>How CTP applies.</strong> Gravity in the physical domain is nothing more than the attraction between larger and smaller groups of C-energy Units in the C-domain (CTP-P1-027). The CTP Gravity Control System™ is about controlling, modulating or blocking that attraction — and with it, manipulating gravity directly and revolutionizing space and other kinds of travel. C-domain travel (CTP-P1-035), the expansion of the physical universe (CTP-P1-060) and other civilizations (CTP-P1-076) are part of the same account. The craft exist and someone has them; CTP has not built its own yet. Hardware is what capital builds.</p>
+<p class="ctpsci-more"><a href="/topics/space-astronomy/">More in the Magazine: Space &amp; Astronomy »</a></p>
+</div>
+</div>
+
+<div class="ctpsci-acc">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">UFOs &amp; UAPs <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> UFO and UAP sightings, disclosure, government records and the phenomena themselves — the evidence, as reported.</p>
+<p><strong>How CTP applies.</strong> The UAP record shows the hardware works; CTP supplies the science. Nimitz 2004 is the demonstration, not folklore. CTP Energy can explain UFO phenomena (CTP-P1-003): the CTP Energy Cycle™ and T-energy Units describe how thought in the C-domain translates into physical motion. The craft exist and someone has them; CTP has not built its own yet. Hardware is what capital builds.</p>
 <p class="ctpsci-more"><a href="/topics/ufos-uaps/">More in the Magazine: UFOs &amp; UAPs »</a></p>
 </div>
 </div>
@@ -40,72 +49,157 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <div class="ctpsci-acc">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Consciousness <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
-<p><strong>The phenomenon.</strong> Awareness itself — the fact that we experience, think, remember and intend, and that no physical measurement has ever located where that experience happens.</p>
-<p><strong>What CTP contributes.</strong> In CTP, consciousness is fundamental, not a by-product of the brain. The units of the C-body that make thinking are C-energy Units: information-intelligent structures, awareness nodes, operating in the C-domain under C-domain laws. They interact via C-force, which produces awareness and perception dynamically. The C-body — our spirit — is made of C-energy Units, and our spirit-soul is one of the most complex C-energy Units partnerships (CTP-P1-001).</p>
+<p><strong>The category.</strong> Consciousness science, mind and brain research, meditation, spirituality and the science beyond materialism.</p>
+<p><strong>How CTP applies.</strong> In CTP, consciousness is fundamental, not a by-product of the brain. The units of the C-body that make thinking are C-energy Units: information-intelligent structures, awareness nodes, operating in the C-domain under C-domain laws. They interact via C-force, which produces awareness and perception dynamically. The C-body — our spirit — is made of C-energy Units, and our spirit-soul is one of the most complex C-energy Units partnerships (CTP-P1-001).</p>
+<p>Dreams are part of the same account. There are two kinds of dream experience (CTP-P1-041). In one, the C-body does not leave the P-body. In the other, the C-body actually leaves the physical body — it always does that during REM sleep — still connected via the C-energy Cord. The travel is in the C-domain, not physical space travel. The ego mind translates C-domain experiences into the terms and symbols of physical life, which is why remembered dreams so often read as a jumble. During a 24-hour day we spend around a third of our time in the C-domain, and the C-body must do that to regenerate itself every night (CTP-P1-031). Higher mind (CTP-P1-049) and ego mind (CTP-P1-042) are the published treatments of how that thinking is organised.</p>
 <p class="ctpsci-more"><a href="/topics/consciousness/">More in the Magazine: Consciousness »</a></p>
 </div>
 </div>
 
 <div class="ctpsci-acc">
-<button type="button" class="ctpsci-acc-head" aria-expanded="false">Near-death experiences <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Near-Death Experiences <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
-<p><strong>The phenomenon.</strong> People brought back from the edge of death report leaving their body, moving through a non-physical place, meeting the dead — and remembering it more clearly than a dream.</p>
-<p><strong>What CTP contributes.</strong> A near-death experience happens when there is so much trauma or damage to the physical body, the P-body, that the C-body is about to check out — still connected via the C-energy Cord (CTP-P1-054). Once the cord is severed, the C-body can never return; that is final physical death. During the experience the person's C-energy is highly focused on the C-body, so the memories are much clearer than in a typical dream. When the P-body dies, the C-body is permanently detached from it and continues its pure non-physical C-domain existence (CTP-P1-031).</p>
+<p><strong>The category.</strong> Near-death experiences, as reported by the two NDE organisations with live feeds — IANDS and the Institute of Noetic Sciences.</p>
+<p><strong>How CTP applies.</strong> A near-death experience happens when there is so much trauma or damage to the physical body, the P-body, that the C-body is about to check out — still connected via the C-energy Cord (CTP-P1-054). Once the cord is severed, the C-body can never return; that is final physical death. During the experience the person's C-energy is highly focused on the C-body, so the memories are much clearer than in a typical dream. When the P-body dies, the C-body is permanently detached from it and continues its pure non-physical C-domain existence (CTP-P1-031).</p>
 <p class="ctpsci-more"><a href="/topics/near-death-experiences/">More in the Magazine: Near-Death Experiences »</a></p>
 </div>
 </div>
 
 <div class="ctpsci-acc">
-<button type="button" class="ctpsci-acc-head" aria-expanded="false">ESP &amp; telepathy <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Physics &amp; Preprints <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
-<p><strong>The phenomenon.</strong> Perceiving information, or receiving another person's thoughts, without any physical sense carrying the message.</p>
-<p><strong>What CTP contributes.</strong> ESP and telepathy work on the same C-energy, or thought reception, principle (CTP-P1-043). Success depends on how good a person is at being in tune with their inner self, their C-body, and on their ability to receive thoughts — C-energy — sent by others. Most of us are 99.9% focused on physical life and only 0.1% on the inner self; practice in using the mind, or C-body, for sensing other C-energy makes a person better at it. Astral travel, precognition and ESP are domain functions, not pseudoscience.</p>
-<p class="ctpsci-more"><a href="/topics/paranormal-psychic/">More in the Magazine: Paranormal &amp; Psychic »</a></p>
+<p><strong>The category.</strong> Physics preprints and research news — arXiv papers, Physics World, Fermilab, Nature Physics and the journals.</p>
+<p><strong>How CTP applies.</strong> For a hundred years physicists, Einstein included, have worked on a Unified Field Theory — one set of laws unifying the four known forces. The underlying unity is the CTP Energy Cycle™: all scientists to date have been missing two non-physical energies, C-energy and T-energy, in order to develop it (CTP-P1-068). The creation of atoms and other physical forces from C-energy via T-energy — T-energy Units plugged into both the physical and the non-physical sides — is the missing link. CTP is post-relativistic: the science underneath space-time and its topographies (CTP-P1-001). No Time-No Space (CTP-P1-055) and the Physical Domain V-Point (CTP-P1-058) are part of the same account.</p>
+<p class="ctpsci-more"><a href="/topics/physics-preprints/">More in the Magazine: Physics &amp; Preprints »</a></p>
 </div>
 </div>
 
 <div class="ctpsci-acc">
-<button type="button" class="ctpsci-acc-head" aria-expanded="false">Clairvoyance &amp; premonition <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Science &amp; the Future <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
-<p><strong>The phenomenon.</strong> Sensing upcoming events, seeing things far away in the physical world, or connecting with a person who is physically dead or missing — including déjà vu, the sense of having lived a moment before.</p>
-<p><strong>What CTP contributes.</strong> Clairvoyance is the capacity to pick up information via the C-domain (CTP-P1-038). The C-energy Units behind the atoms of an object — the keys of a missing person, for example — store memories and images of events transferred to them via that person's own C-body and C-energy Units. ESP, premonition and déjà vu are among the phenomena CTP explains (CTP-P1-087).</p>
-<p class="ctpsci-more"><a href="/topics/paranormal-psychic/">More in the Magazine: Paranormal &amp; Psychic »</a></p>
+<p><strong>The category.</strong> General science, futurism, deep tech and the shape of what's coming — the wider science story.</p>
+<p><strong>How CTP applies.</strong> The science itself is the shape of what's coming. Key CTP Discoveries (CTP-P1-072) and the C1–C8 course series set out the new science of our spiritual existence, of creation of events and conditions, of thought and thinking, of dreams, of species and civilizations, of the paranormal, and of higher self and aspects. The sequence is capital first, research second, craft third: capital is what produces the first proof, not what follows it.</p>
+<p class="ctpsci-more"><a href="/topics/science-future/">More in the Magazine: Science &amp; the Future »</a></p>
 </div>
 </div>
 
 <div class="ctpsci-acc">
-<button type="button" class="ctpsci-acc-head" aria-expanded="false">Dreams &amp; out-of-body experiences <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Archaeology &amp; Ancient History <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
-<p><strong>The phenomenon.</strong> In sleep we dream, and in some dreams we leave the body entirely — travelling somewhere that is not a physical place, and sometimes remembering it on waking.</p>
-<p><strong>What CTP contributes.</strong> There are two kinds of dream experience (CTP-P1-041). In one, the C-body does not leave the P-body. In the other, the C-body actually leaves the physical body — it always does that during REM sleep — still connected via the C-energy Cord. The travel is in the C-domain, not physical space travel. The ego mind translates C-domain experiences into the terms and symbols of physical life, which is why remembered dreams so often read as a jumble. During a 24-hour day we spend around a third of our time in the C-domain, and the C-body must do that to regenerate itself every night (CTP-P1-031).</p>
-<p class="ctpsci-more"><a href="/topics/paranormal-psychic/">More in the Magazine: Paranormal &amp; Psychic »</a></p>
+<p><strong>The category.</strong> Archaeology and ancient history — digs, discoveries and the deep human past.</p>
+<p><strong>How CTP applies.</strong> Pyramids of all shapes have the capacity to focus and amplify C-energy, just as certain crystals do (CTP-P1-063). Very large pyramids have a very large capacity to focus C-energy — there is a reason the pharaohs in Egypt built them: they sensed their capacity to preserve everlasting life. Pyramids are the lighthouses or beacons for C-energy-based super fast travel; one day, on many more galaxies, stars and planets, we will find pyramids built in many places. CTP: The Great Pyramid Project carries that forward as a civilization-scale campus. Civilizations (CTP-P1-036) and crop circles (CTP-P1-073) are part of the same record.</p>
+<p class="ctpsci-more"><a href="/topics/archaeology-ancient-history/">More in the Magazine: Archaeology &amp; Ancient History »</a></p>
 </div>
 </div>
 
 <div class="ctpsci-acc">
-<button type="button" class="ctpsci-acc-head" aria-expanded="false">Psychokinesis — moving objects with the mind <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Arts &amp; Culture <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
-<p><strong>The phenomenon.</strong> Objects moving or bending with no physical contact — a coin sliding across a table, a spoon bending — by focus and intent alone.</p>
-<p><strong>What CTP contributes.</strong> CTP shares simple experiments that demonstrate the existence of C-energy and the C-domain as the medium along which energy or a message is sent (CTP-P1-020). Results depend on one's ability to focus or use C-body-mind effectively; no physical force-energy can explain the transfer of thought-action-intent-energy observed. "We all have the ability to move a penny... that depends only on us and our ability to focus C-energy." Moving or bending objects with one's mind is among the phenomena CTP explains (CTP-P1-087).</p>
-<p class="ctpsci-more"><a href="/topics/paranormal-psychic/">More in the Magazine: Paranormal &amp; Psychic »</a></p>
+<p><strong>The category.</strong> Arts and culture — art, music, books, film and the life of the imagination.</p>
+<p><strong>How CTP applies.</strong> The Magazine covers the arts as reported. The science has not yet published an application to this category — there is no Phase I article on art, music, books or film. What the science does say, in general, is that the imagination itself is C-body activity: C-energy Units "think" of being something or someone, in the C-domain (CTP-P1-001). An application to the arts would start there.</p>
+<p class="ctpsci-more"><a href="/topics/arts-culture/">More in the Magazine: Arts &amp; Culture »</a></p>
 </div>
 </div>
 
 <div class="ctpsci-acc">
-<button type="button" class="ctpsci-acc-head" aria-expanded="false">Meditation &amp; the C-body-mind <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Contemporary Spirituality <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
-<p><strong>The phenomenon.</strong> Sitting still, focusing attention inward, and finding that attention itself changes what a person can sense and do.</p>
-<p><strong>What CTP contributes.</strong> The C-body-mind is the instrument: the simple CTP experiments depend on one's ability to focus or use C-body-mind effectively, so the quality of results varies from person to person — but the science of the action is uniform for all (CTP-P1-020). Yoga and meditation are among the phenomena CTP explains (CTP-P1-085).</p>
+<p><strong>The category.</strong> Spirituality and consciousness in the present day — practice, belief and the science beyond materialism.</p>
+<p><strong>How CTP applies.</strong> The science treats the spiritual as a domain with its own laws, not a metaphor: the C-domain is the spiritual domain, named from the first letter of Consciousness (CTP-P1-001). Gods (CTP-P1-047), higher self (CTP-P1-050), higher mind (CTP-P1-049), spiritual healing (CTP-P1-065) and yoga and meditation (CTP-P1-070) are the published treatments. C2: The New Science of Our Spiritual Existence (CTP-P1-080) and C8: The Science of Higher Self and Aspects (CTP-P1-086) are the course texts.</p>
+<p class="ctpsci-more"><a href="/topics/contemporary-spirituality/">More in the Magazine: Contemporary Spirituality »</a></p>
+</div>
+</div>
+
+<div class="ctpsci-acc">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Energy &amp; Sustainability <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Energy and sustainability — power, renewables and building a world that lasts.</p>
+<p><strong>How CTP applies.</strong> CTP reframes energy itself. C-energy is the energy that permeates the C-domain, and the CTP Energy Cycle™ is the process of energy and information transfer between the C-domain and the P-domain via T-energy Units (CTP-P1-001, CTP-P1-014). Physical energy — P-energy, atoms and known physical energies — is what C-energy Units appear as in the P-domain. Sustainability starts from that picture: the energy is already there, in the C-domain; the work is translation.</p>
+<p class="ctpsci-more"><a href="/topics/energy-sustainability/">More in the Magazine: Energy &amp; Sustainability »</a></p>
+</div>
+</div>
+
+<div class="ctpsci-acc">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Environment &amp; Climate <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> The planet's climate and environment — Earth science, weather and the changing climate.</p>
+<p><strong>How CTP applies.</strong> Planet Earth is made of a huge number of C-energy Units, and collectively they have an enormous amount of power to create conditions for extreme weather (CTP-P1-045). The planet reacts to what we think, not only to what we do — violent, negative and extreme thinking is not a natural state of nature, and the Earth tries to correct that via the creation of violent weather. Planet Earth Reactions (CTP-P1-061) and the C-Energy Earth Disturbance Detector™ (CTP-P1-022) are part of the same account: the Earth is a live C-energy conglomeration, and its weather is its response.</p>
+<p class="ctpsci-more"><a href="/topics/environment-climate/">More in the Magazine: Environment &amp; Climate »</a></p>
+</div>
+</div>
+
+<div class="ctpsci-acc">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Futurism &amp; Transhumanism <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Futurism and transhumanism — the shape of what's coming and the future of the human.</p>
+<p><strong>How CTP applies.</strong> The future of the human, in CTP, is the C-body's future. C-domain travel (CTP-P1-035), civilizations (CTP-P1-036), evolution and species (CTP-P1-044) and other civilizations (CTP-P1-076) are the published treatments — and interstellar travel (CTP-P1-074) is in the original site's navigation. The transhuman question, what the human becomes, is answered in the science by the C-body: our spirit, made of C-energy Units, which continues its pure non-physical C-domain existence when the P-body dies (CTP-P1-031).</p>
+<p class="ctpsci-more"><a href="/topics/futurism-transhumanism/">More in the Magazine: Futurism &amp; Transhumanism »</a></p>
+</div>
+</div>
+
+<div class="ctpsci-acc">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Health &amp; Wellness <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Physical health, fitness, nutrition, sleep and exercise — the body, as reported.</p>
+<p><strong>How CTP applies.</strong> The C-energy Units involved in the creation of the atoms and molecules of the body are critical to the health of the same, and the C-energy Units making up the C-body are of equal importance for healing: the state of your mind dictates the state of your health (CTP-P1-023). A healer generates a healing thought, configured C-energy, and directs it toward the part of the physical body that is sick; the P-Body C-Energy Healer™ is designed to amplify that healing thought and focus it where it is needed, over several healing sessions. Spiritual Healing (CTP-P1-065) and the DNA Experiment (CTP-P1-018) are part of the same account.</p>
+<p class="ctpsci-more"><a href="/topics/health-wellness/">More in the Magazine: Health &amp; Wellness »</a></p>
+</div>
+</div>
+
+<div class="ctpsci-acc">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Mindfulness <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Meditation, awareness, stress, resilience and the psychology of well-being — the mind, as reported.</p>
+<p><strong>How CTP applies.</strong> The C-body-mind is the instrument: the simple CTP experiments depend on one's ability to focus or use C-body-mind effectively, so the quality of results varies from person to person — but the science of the action is uniform for all (CTP-P1-020). Yoga and meditation are among the phenomena CTP explains (CTP-P1-085). Ego mind (CTP-P1-042) and higher mind (CTP-P1-049) are the published treatments of how that attention is organised.</p>
 <p class="ctpsci-more"><a href="/topics/mindfulness/">More in the Magazine: Mindfulness »</a></p>
 </div>
 </div>
 
 <div class="ctpsci-acc">
-<button type="button" class="ctpsci-acc-head" aria-expanded="false">C-energy Entities <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Nature &amp; Wildlife <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
-<p><strong>The phenomenon.</strong> Everything in the physical world — a rock, a person, a place said to be haunted — is something in the C-domain first. What makes dead matter different from a live being?</p>
-<p><strong>What CTP contributes.</strong> There are two kinds of entities by the C-energy content they carry (CTP-P1-015, CTP-P1-016). Single Layer C-energy Entities — rocks, crystals, water, metal — have one layer of C-energy Units thinking of being something in a physical domain. Double Layer C-energy Entities — humans, animals, plants, all live beings — have two layers: one creating the physical atoms of the body, and a second, the C-body, which can generate independent thoughts of action. Ghosts are among the phenomena the CTP paranormal course lists as explained by the science (CTP-P1-085).</p>
+<p><strong>The category.</strong> The living world — wildlife, ecosystems, animals and plants, as reported.</p>
+<p><strong>How CTP applies.</strong> Animals and plants are Double Layer C-energy Entities: two layers of C-energy Units, one creating the physical atoms of the body and a second, the C-body, which can generate independent thoughts of action (CTP-P1-016). A rock is Single Layer — one layer of C-energy Units thinking of being something in a physical domain (CTP-P1-015). That is what makes dead matter different from a live being. C-domain &amp; Animals (CTP-P1-032), C-domain &amp; Plants (CTP-P1-034) and Evolution &amp; Species (CTP-P1-044) are the published treatments.</p>
+<p class="ctpsci-more"><a href="/topics/nature-wildlife/">More in the Magazine: Nature &amp; Wildlife »</a></p>
+</div>
+</div>
+
+<div class="ctpsci-acc">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Oceans &amp; Marine <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Oceans and marine life — the seas, their creatures and the science of the deep.</p>
+<p><strong>How CTP applies.</strong> Water is a Single Layer C-energy Entity — one layer of C-energy Units thinking of being something in a physical domain (CTP-P1-015) — and the creatures of the sea are Double Layer entities, with a C-body of their own (CTP-P1-016). Water Crystals (CTP-P1-069) and the CTP Water Crystals Booth™ (CTP-P1-021) are the science's work on water itself.</p>
+<p class="ctpsci-more"><a href="/topics/oceans-marine/">More in the Magazine: Oceans &amp; Marine »</a></p>
+</div>
+</div>
+
+<div class="ctpsci-acc">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Paranormal &amp; Psychic <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> The paranormal and the psychic — clairvoyance, telepathy, out-of-body experience and the unexplained, as reported.</p>
+<p><strong>How CTP applies — ESP &amp; telepathy.</strong> Perceiving information, or receiving another person's thoughts, without any physical sense carrying the message, works on the same C-energy, or thought reception, principle (CTP-P1-043). Success depends on how good a person is at being in tune with their inner self, their C-body, and on their ability to receive thoughts — C-energy — sent by others. Most of us are 99.9% focused on physical life and only 0.1% on the inner self; practice in using the mind, or C-body, for sensing other C-energy makes a person better at it. Astral travel, precognition and ESP are domain functions, not pseudoscience.</p>
+<p><strong>How CTP applies — clairvoyance &amp; premonition.</strong> Clairvoyance is the capacity to pick up information via the C-domain (CTP-P1-038). The C-energy Units behind the atoms of an object — the keys of a missing person, for example — store memories and images of events transferred to them via that person's own C-body and C-energy Units. ESP, premonition and déjà vu are among the phenomena CTP explains (CTP-P1-087).</p>
+<p><strong>How CTP applies — psychokinesis.</strong> CTP shares simple experiments that demonstrate the existence of C-energy and the C-domain as the medium along which energy or a message is sent (CTP-P1-020). Results depend on one's ability to focus or use C-body-mind effectively; no physical force-energy can explain the transfer of thought-action-intent-energy observed. "We all have the ability to move a penny... that depends only on us and our ability to focus C-energy." Moving or bending objects with one's mind is among the phenomena CTP explains (CTP-P1-087).</p>
+<p><strong>How CTP applies — entities, ghosts and out-of-body experience.</strong> There are two kinds of entities by the C-energy content they carry (CTP-P1-015, CTP-P1-016). Single Layer C-energy Entities — rocks, crystals, water, metal — have one layer of C-energy Units thinking of being something in a physical domain. Double Layer C-energy Entities — humans, animals, plants, all live beings — have two layers: one creating the physical atoms of the body, and a second, the C-body, which can generate independent thoughts of action. Ghosts (CTP-P1-046) and auras (CTP-P1-071) are among the phenomena the science explains, and out-of-body experiences (CTP-P1-056) are the C-body leaving the P-body, still connected by the C-energy Cord.</p>
 <p class="ctpsci-more"><a href="/topics/paranormal-psychic/">More in the Magazine: Paranormal &amp; Psychic »</a></p>
+</div>
+</div>
+
+<div class="ctpsci-acc">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Philosophy &amp; Ethics <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Philosophy and ethics — the big questions, argued in the open.</p>
+<p><strong>How CTP applies.</strong> CTP's first move is philosophical: consciousness is fundamental, not a by-product of the brain (CTP-P1-001) — and the science must be understood and evaluated on its own terms, not by the rules of the physical sciences it stands underneath. Concepts (CTP-P1-037), Gods (CTP-P1-047), Higher Self (CTP-P1-050) and Thoughts (CTP-P1-066) are the published treatments. The questions this category argues — what the mind is, what we are, what we owe each other — are the questions the science is built on.</p>
+<p class="ctpsci-more"><a href="/topics/philosophy-ethics/">More in the Magazine: Philosophy &amp; Ethics »</a></p>
+</div>
+</div>
+
+<div class="ctpsci-acc">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Technology &amp; AI <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Technology and artificial intelligence — computing, AI research and the machines we build.</p>
+<p><strong>How CTP applies.</strong> The science's application to technology is published as a set of CTP devices: the CTP Water Crystals Booth™ (CTP-P1-021), C-Energy Earth Disturbance Detector™ (CTP-P1-022), P-Body C-Energy Healer™ (CTP-P1-023), C-Domain Communicator™ (CTP-P1-024), P-Domain Objects Mover™ (CTP-P1-025), C-Body Separator™ (CTP-P1-026), CTP Gravity Control System™ (CTP-P1-027) and C-Energy Frequency Modulator™ (CTP-P1-028). And the frame for AI itself: C-energy Units are information-intelligent structures, awareness nodes (CTP-P1-001) — intelligence, in CTP, starts in the C-domain, not in a machine.</p>
+<p class="ctpsci-more"><a href="/topics/technology-ai/">More in the Magazine: Technology &amp; AI »</a></p>
 </div>
 </div>
 
@@ -125,6 +219,8 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 
 ## Sources
 
-Drazen Premate, Phase I founding statement and articles, as published on the original CTP site: CTP-P1-001 (the science), CTP-P1-003 (CTP Energy explains psychic, UFO, ESP and other phenomena), CTP-P1-015 and CTP-P1-016 (Single and Double Layer C-energy Entities), CTP-P1-017 (ESP, clairvoyance, telepathy and UFOs), CTP-P1-020 (simple CTP experiments, C-body-mind), CTP-P1-031 (the C-body and the C-energy Cord), CTP-P1-038 (clairvoyance), CTP-P1-041 (dreams), CTP-P1-043 (ESP and telepathy), CTP-P1-054 (near-death experiences), CTP-P1-085 (the paranormal course), CTP-P1-087 (ESP, premonition, psychokinesis, déjà vu). Also: "CTPSci Sciences — A New Frontier in Consciousness and Post-Quantum CTP Energy" and "Expanded Implications of CTP Energy Science."
+Drazen Premate, Phase I founding statement and articles, as published on the original CTP site: CTP-P1-001 (the science), CTP-P1-003 (CTP Energy explains psychic, UFO, ESP and other phenomena), CTP-P1-014 (CTP Energy Cycle™), CTP-P1-015 and CTP-P1-016 (Single and Double Layer C-energy Entities), CTP-P1-017 (ESP, clairvoyance, telepathy and UFOs), CTP-P1-018 (DNA Experiment), CTP-P1-020 (simple CTP experiments, C-body-mind), CTP-P1-021 (CTP Water Crystals Booth™), CTP-P1-022 (C-Energy Earth Disturbance Detector™), CTP-P1-023 (P-Body C-Energy Healer™), CTP-P1-024 (C-Domain Communicator™), CTP-P1-025 (P-Domain Objects Mover™), CTP-P1-026 (C-Body Separator™), CTP-P1-027 (CTP Gravity Control System™), CTP-P1-028 (C-Energy Frequency Modulator™), CTP-P1-031 (the C-body and the C-energy Cord), CTP-P1-032 (C-domain &amp; Animals), CTP-P1-034 (C-domain &amp; Plants), CTP-P1-035 (C-domain Travel), CTP-P1-036 (Civilizations), CTP-P1-037 (Concepts), CTP-P1-038 (clairvoyance), CTP-P1-041 (dreams), CTP-P1-042 (Ego Mind), CTP-P1-043 (ESP and telepathy), CTP-P1-044 (Evolution &amp; Species), CTP-P1-045 (Extreme Weather), CTP-P1-046 (Ghosts), CTP-P1-047 (Gods), CTP-P1-049 (Higher Mind), CTP-P1-050 (Higher Self), CTP-P1-054 (near-death experiences), CTP-P1-055 (No Time-No Space), CTP-P1-056 (Out of Body Experiences), CTP-P1-058 (Physical Domain V-Point), CTP-P1-060 (Physical Universe Expansion), CTP-P1-061 (Planet Earth Reactions), CTP-P1-063 (Pyramids &amp; C-energy), CTP-P1-065 (Spiritual Healing), CTP-P1-066 (Thoughts), CTP-P1-068 (Unified Field Theory), CTP-P1-069 (Water Crystals), CTP-P1-070 (Yoga &amp; Meditation), CTP-P1-071 (Auras), CTP-P1-073 (Crop Circles), CTP-P1-074 (Interstellar Travel), CTP-P1-076 (Other Civilizations), CTP-P1-080 (C2: The New Science of Our Spiritual Existence), CTP-P1-085 (C7: The New Science of Paranormal), CTP-P1-086 (C8: The Science of Higher Self and Aspects), CTP-P1-087 (the mission statement Q&amp;A: ESP, premonition, psychokinesis, déjà vu). Also: "CTPSci Sciences — A New Frontier in Consciousness and Post-Quantum CTP Energy", "Expanded Implications of CTP Energy Science", "CTP Must Be Understood and Evaluated on Its Own Terms", and the CTP Energy white paper. The Great Pyramid material is in "CTP: The Great Pyramid" and "CTP: The Great Pyramid Project Campus" in the CTP source corpus.
+
+NBIC has no entry here: the Magazine's NBIC topic (Nano, Bio, Information and Cognitive — the converging technologies) is not mirrored in CTPSci.
 
 For general contact: [info@ctp-energy.com](mailto:info@ctp-energy.com). For investors: [investors@ctp-energy.com](mailto:investors@ctp-energy.com). For media: [media@ctp-energy.com](mailto:media@ctp-energy.com).
