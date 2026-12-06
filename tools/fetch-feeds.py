@@ -36,6 +36,10 @@ environment; they are flagged as failed, not silently dropped.
 
 Usage:  python3 tools/fetch-feeds.py
 Writes: content/syndicated/*.md, data/fetch-report.json
+        (plus, for NEW articles, a staged image under tools/image-store/
+        and image fields in the article front matter — see _attach_image.
+        Staged images reach the media repo via a workflow step described
+        in tools/fetch-images-workflow-step.md.)
 Run manually or from the scheduled workflow (.github/workflows/fetch-feeds.yml).
 """
 import gzip
@@ -62,6 +66,14 @@ REPORT = os.path.join(REPO_ROOT, 'data', 'fetch-report.json')
 MAX_ITEMS = 3
 FETCH_TIMEOUT = 20
 POLITE_SLEEP = 0.2
+
+# Image hook cap (Dec 5, 2026): at most this many new articles get an
+# image attempt per fetch. A fetch can write hundreds of pages and each
+# attempt is several Commons API calls, so the cap bounds Actions
+# runtime; the 12-hour cycle catches up on the rest. NOTE: the image
+# tool needs Pillow — the workflow must `pip install Pillow` before
+# running the fetcher (see tools/fetch-images-workflow-step.md).
+IMAGE_CAP = 60
 
 DESCRIPTIVE_UA = ('CTPMagazineAggregator/1.0 '
                   '(+https://ctp-magazine.github.io/)')
@@ -681,6 +693,86 @@ def merge_front_matter(path, fm):
     return fm[:-2] + extra_lines + fm[-2:]
 
 
+_FETCH_IMAGES_MOD = None
+_FETCH_IMAGES_TRIED = False
+
+
+def _load_fetch_images():
+    """Load tools/fetch-images.py once, or None if unavailable.
+
+    The file is named fetch-images.py (hyphen), so it cannot be
+    imported by name — it is loaded by path with importlib instead.
+    No restructure of fetch-images.py is needed: its argparse lives
+    under `if __name__ == '__main__'`, so loading it runs no CLI code.
+    The image tool needs Pillow (it downscales with PIL). The fetch
+    workflow must `pip install Pillow` — until it does, the load fails
+    here in Actions and every article is recorded as failed (visible
+    in the fetch report), never a crash.
+    """
+    global _FETCH_IMAGES_MOD, _FETCH_IMAGES_TRIED
+    if _FETCH_IMAGES_TRIED:
+        return _FETCH_IMAGES_MOD
+    _FETCH_IMAGES_TRIED = True
+    try:
+        import importlib.util
+        tools_dir = os.path.dirname(os.path.abspath(__file__))
+        path = os.path.join(tools_dir, 'fetch-images.py')
+        spec = importlib.util.spec_from_file_location('fetch_images', path)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        _FETCH_IMAGES_MOD = mod
+    except Exception as exc:  # noqa: BLE001 - ImportError (no Pillow) or load error
+        print(f'image hook unavailable (fetch-images load failed: {exc})')
+    return _FETCH_IMAGES_MOD
+
+
+def _attach_image(slug, title, link, topic, path, stats, results, log_entries):
+    """Best-effort image attach for one newly written article.
+
+    Calls fetch-images.py's find_image_for_article (Public domain / CC0
+    only; NASA own-images as fallback for space topics), writes the
+    image fields into the article's front matter, and records the
+    outcome in stats / results / log_entries. Never raises — every
+    failure path records and returns, so an image failure can never
+    fail the fetch itself.
+    """
+    if stats['attempts'] >= IMAGE_CAP:
+        stats['skipped_by_cap'] += 1
+        results.append({'slug': slug, 'status': 'skipped_by_cap'})
+        return
+    stats['attempts'] += 1
+    mod = _load_fetch_images()
+    if mod is None:
+        stats['failed'] += 1
+        results.append({'slug': slug, 'status': 'failed',
+                        'error': 'fetch_images unavailable'})
+        return
+    try:
+        entry = mod.find_image_for_article(title, link, topic, slug)
+    except Exception as exc:  # noqa: BLE001 - image hook is best-effort
+        stats['failed'] += 1
+        results.append({'slug': slug, 'status': 'failed',
+                        'error': str(exc)[:160]})
+        return
+    status = entry.get('status')
+    if status == 'ok':
+        try:
+            mod.update_front_matter(path, entry['pages_url'],
+                                    entry['credit_parts'])
+        except Exception as exc:  # noqa: BLE001
+            stats['failed'] += 1
+            results.append({'slug': slug, 'status': 'failed',
+                            'error': f'front matter: {exc}'[:160]})
+            return
+        stats['attached'] += 1
+    elif status == 'no_match':
+        stats['no_match'] += 1
+    else:  # download_failed or anything else
+        stats['failed'] += 1
+    log_entries.append(entry)
+    results.append({'slug': slug, 'status': status})
+
+
 def main():
     feeds = parse_feed_list()
     print(f'{len(feeds)} feeds in the cleared list')
@@ -716,6 +808,12 @@ def main():
     print(f'{len(seen_titles)} titles, {len(seen_links)} links already on disk')
     current_slugs = set()
     written = 0
+    # Image hook state (Dec 5, 2026): new articles get a public-domain
+    # image attached at publish time. Best-effort; see _attach_image.
+    image_stats = {'attempts': 0, 'attached': 0, 'no_match': 0,
+                   'failed': 0, 'skipped_by_cap': 0}
+    image_results = []
+    image_log_entries = []
     os.makedirs(OUT_DIR, exist_ok=True)
     for i, f in enumerate(feeds_sorted, 1):
         try:
@@ -763,6 +861,7 @@ def main():
                     '',
                 ]
                 path = os.path.join(OUT_DIR, slug + '.md')
+                is_new = not os.path.exists(path)
                 # Preserve front matter the fetcher does not own (image
                 # fields from the backfill, etc.) when rewriting an
                 # existing page — see merge_front_matter.
@@ -771,6 +870,13 @@ def main():
                     fh.write('\n'.join(fm) + body + '\n')
                 current_slugs.add(slug)
                 kept += 1
+                # New pages only: attach a public-domain image at
+                # publish time. Rewrites keep whatever image fields
+                # they already have (merge_front_matter above).
+                if is_new:
+                    _attach_image(slug, it['title'], it['link'],
+                                  f['group'], path, image_stats,
+                                  image_results, image_log_entries)
             if kept == 0:
                 raise ValueError('no usable items')
             succeeded_feeds.add(f['name'])
@@ -798,14 +904,43 @@ def main():
         'feeds_failed': len(failed),
         'pages_written': written,
         'pages_removed_stale': removed,
+        'images_attached': image_stats['attached'],
+        'images_no_match': image_stats['no_match'],
+        'images_failed': image_stats['failed'],
+        'images_skipped_by_cap': image_stats['skipped_by_cap'],
+        'image_results': image_results,
         'failed': failed,
     }
     os.makedirs(os.path.dirname(REPORT), exist_ok=True)
     with open(REPORT, 'w', encoding='utf-8') as fh:
         json.dump(report, fh, ensure_ascii=False, indent=1)
+    # Merge this run's image outcomes into tools/image-log.json, the
+    # backfill tool's per-image record. Best-effort: the file is only
+    # committed if the workflow stages it (see
+    # tools/fetch-images-workflow-step.md); a failure here never fails
+    # the fetch.
+    if image_log_entries:
+        try:
+            log_path = os.path.join(REPO_ROOT, 'tools', 'image-log.json')
+            log = {}
+            if os.path.exists(log_path):
+                with open(log_path, encoding='utf-8') as fh:
+                    log = json.load(fh)
+            for entry in image_log_entries:
+                log[entry['slug']] = entry
+            with open(log_path, 'w', encoding='utf-8') as fh:
+                json.dump(log, fh, indent=1, ensure_ascii=False)
+                fh.write('\n')
+            print(f'image-log: {len(image_log_entries)} entries merged')
+        except Exception as exc:  # noqa: BLE001
+            print(f'image-log update skipped: {exc}')
     print(f'Wrote {len(current_slugs)} syndicated pages to {OUT_DIR}')
     print(f'Removed {removed} stale pages')
     print(f'OK: {ok} feeds, FAILED: {len(failed)} feeds')
+    print(f'Images: {image_stats["attached"]} attached, '
+          f'{image_stats["no_match"]} no match, '
+          f'{image_stats["failed"]} failed, '
+          f'{image_stats["skipped_by_cap"]} skipped by cap')
     for fb in failed:
         print(f'  FAILED: {fb["name"]} ({fb["url"]}) — {fb["error"]}')
     # Auto-run the counter (Dec 5, 2026): articles.json is what the
