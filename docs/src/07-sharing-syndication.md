@@ -18,7 +18,16 @@ The plan, approved December 5, is to syndicate Magazine content into LinkedIn th
 - **Clearance classes:** full-text feeds (30) free with attribution; abstract-and-link feeds (8); excerpt-and-link feeds (182) headline plus a line, never full commercial text.
 - **The relevance gate is a required part of the build** (Chapter 3).
 
-The poster build is paused (`tools/linkedin-syndicate.py` and the allowlist file are not created). It resumes only on Resofactor's say-so and after API approval. The build stays generic — never tied to the CTPIDM app.
+The poster build is DONE as code only (Dec 7, 2026): `tools/linkedin-syndicate.py`
+plus `data/linkedin-allowlist.yaml` are in the repo. It runs in DRY-RUN by
+default and its live post is triple-gated — it refuses to post until the
+Community Management API approval lands AND Resofactor approves a test post
+AND an access token is configured. Nothing posts until then. The allowlist's
+10 feeds are PROVISIONAL picks (Resofactor's Dec 5 picks were never written
+down) and must be confirmed by him before anything posts. The workflow file
+(`.github/workflows/linkedin-syndicate.yml`) is written locally only — the
+GitHub token lacks workflow scope, so it goes in through the web UI (cafe step).
+The build stays generic — never tied to the CTPIDM app.
 
 ### The LinkedIn app
 
