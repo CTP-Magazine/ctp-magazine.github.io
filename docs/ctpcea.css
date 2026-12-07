@@ -28,3 +28,47 @@
 @media (max-width: 700px){
   .ctp-site-chrome .ctpcea-arrow { width: 28px; height: 36px; min-height: 36px; font-size: 16px; }
 }
+/* Size cycle (CTPCEA button): narrow is the default slit above — untouched.
+   Half is 2x the slit height, full is 4x. The strip images are the real
+   half/full bands cropped from the same OIG source as the slit, so the
+   taller states reveal real content, never a zoom of the slit. */
+.ctp-site-chrome .ctpcea { container-type: inline-size; }
+.ctp-site-chrome .ctpcea.is-half { aspect-ratio: 1920 / 462; }
+.ctp-site-chrome .ctpcea.is-full { aspect-ratio: 1920 / 924; }
+.ctp-site-chrome .ctpcea { transition: aspect-ratio .35s ease; }
+/* CTP Magazine lockup on the half and full states only, lower right.
+   Locked format: Orbitron CTP over MAGAZINE, both lines sharing the same
+   left/right ink guides, thin rule between spanning the same guides,
+   small Arial TM above the rule at the right edge. White lettering.
+   Hidden on the narrow slit — narrow is untouched.
+   The lockup scales proportionally with the strip via container-relative
+   units (no transform scale): the brand font-size is set in cqw, half and
+   full being different cqw values of the same lockup. Ink guides are
+   enforced by construction from measured Orbitron metrics — CTP 900 has
+   69.03px ink @30px with 1.68px left / 0.45px right bearings, MAGAZINE 700
+   has 65.58px ink @11px with 0.62px left bearing: MAGAZINE letter-spacing
+   0.0448em makes its ink exactly as wide as CTP's, and a 0.0967em left
+   margin lines its ink left edge up with CTP's, so both lines share the
+   same left and right ink guides at every size. The rule is trimmed by
+   the same bearings so it spans exactly the ink. */
+.ctp-site-chrome .ctpcea-brand { display: none; position: absolute; right: 16px; bottom: 14px; z-index: 4;
+  color: #fff; text-align: left; pointer-events: none;
+  font-size: 30px;
+  font-size: clamp(18.6px, 2.5424cqw, 30px);
+  width: 2.372em; }
+.ctp-site-chrome .ctpcea.is-half .ctpcea-brand, .ctp-site-chrome .ctpcea.is-full .ctpcea-brand { display: block; }
+.ctp-site-chrome .ctpcea.is-full .ctpcea-brand { font-size: 40.5px;
+  font-size: clamp(25.5px, 3.4322cqw, 40.5px); }
+.ctp-site-chrome .ctpcea-brand-top { font-family: "Orbitron", sans-serif; font-weight: 900; font-size: 1em;
+  line-height: 1; letter-spacing: 0; color: #fff; text-shadow: 0 1px 5px rgba(0,0,0,.65); }
+.ctp-site-chrome .ctpcea-brand-mid { position: relative; margin: 0.3333em 0 0.1667em; font-size: 1em; }
+.ctp-site-chrome .ctpcea-brand-rule { height: 1px; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.6);
+  margin-left: 0.056em; margin-right: 0.015em; }
+.ctp-site-chrome .ctpcea-brand-tm { position: absolute; right: 0.0562em; bottom: 0.375em; font-family: Arial, sans-serif;
+  font-size: 0.2667em; line-height: 1; letter-spacing: 0; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.65); }
+.ctp-site-chrome .ctpcea-brand-bot { font-family: "Orbitron", sans-serif; font-weight: 700; font-size: 0.3667em;
+  line-height: 1; letter-spacing: 0.0448em; margin-left: 0.0967em; color: #fff; text-shadow: 0 1px 5px rgba(0,0,0,.65); }
+/* Mobile: smaller corner offset; the clamp floors keep the lockup legible. */
+@media (max-width: 700px){
+  .ctp-site-chrome .ctpcea-brand { right: 10px; bottom: 10px; }
+}
