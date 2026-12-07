@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """CTP Magazine syndicated-news fetcher.
 
-Reads the cleared feed list from rss-feeds.md (sections 1-24), fetches
+Reads the cleared feed list from rss-feeds.md (sections 1-25), fetches
 each RSS/Atom feed, and generates one Hugo content page per syndicated
 item under content/syndicated/<slug>.md. Each page is rendered by the
 magazine's own single template, so the reader reads the story ON the
@@ -124,13 +124,14 @@ SECTION_GROUP = {
     22: ('philosophy-ethics', 'Philosophy & Ethics'),
     23: ('arts-culture', 'Arts & Culture'),
     24: ('nbic', 'NBIC'),
+    25: ('linux-open-source', 'Linux and Open Source'),
 }
 GROUP_ORDER = ['space', 'ufo', 'consciousness', 'physics', 'general', 'aggregator',
                'health-wellness', 'mindfulness', 'contemporary-spirituality',
                'nature-wildlife', 'environment-climate', 'technology-ai',
                'archaeology-ancient-history', 'paranormal-psychic',
                'energy-sustainability', 'oceans-marine', 'futurism-transhumanism',
-               'philosophy-ethics', 'arts-culture', 'nbic']
+               'philosophy-ethics', 'arts-culture', 'nbic', 'linux-open-source']
 GROUP_TITLES = {
     'space': 'Space / Astronomy',
     'ufo': 'UFO / UAP',
@@ -152,6 +153,7 @@ GROUP_TITLES = {
     'philosophy-ethics': 'Philosophy & Ethics',
     'arts-culture': 'Arts & Culture',
     'nbic': 'NBIC',
+    'linux-open-source': 'Linux and Open Source',
 }
 SUB10 = {
     'Google News topic feeds': 'Google News',

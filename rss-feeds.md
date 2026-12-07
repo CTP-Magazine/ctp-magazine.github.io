@@ -1,18 +1,19 @@
 # CTP Magazine — RSS Feed List
 
-**Compiled:** 2026-11-19; updated 2026-12-05 (91 feeds added); updated 2026-12-07 (109 feeds + 3 Nature exceptions added). Every URL below was verified live by fetching it and confirming it returns valid RSS/Atom with items. Nothing here costs money, needs a sign-up, or needs a royalty payment to *read*. The syndication column is about what you may *republish* — that is a separate question, and it is where the rules bite.
+**Compiled:** 2026-11-19; updated 2026-12-05 (91 feeds added); updated 2026-12-07 (109 feeds + 3 Nature exceptions + 21 distro news added). Every URL below was verified live by fetching it and confirming it returns valid RSS/Atom with items. Nothing here costs money, needs a sign-up, or needs a royalty payment to *read*. The syndication column is about what you may *republish* — that is a separate question, and it is where the rules bite.
 
 ## Summary
 
-- **Total verified feeds: 332** (129 + 91 added 2026-12-05 + 109 added 2026-12-07 + 3 Nature exceptions added 2026-12-07)
+- **Total verified feeds: 353** (129 + 91 added 2026-12-05 + 109 added 2026-12-07 + 3 Nature exceptions + 21 distro news added 2026-12-07)
 - **Full text allowed: 41** — NASA (8 feeds, public domain), ESO (CC BY 4.0 press releases), The Conversation (CC BY-ND 4.0), Frontiers (13: Science, Astronomy & Space Sciences, Psychology — Consciousness Research, Human Neuroscience, Ecology and Evolution, Environmental Science, Marine Science, Neuroscience, Robotics and AI, Computer Science, Computational Neuroscience, Bioengineering and Biotechnology, Nanotechnology — all CC-BY), PLOS (3: ONE, Computational Biology, Biology — all CC-BY), CDC Online Newsroom (public domain), NOAA (public domain), US Department of Energy (public domain), National Nanotechnology Initiative (public domain), plus Quantum (CC-BY 4.0), NSF News (public domain), DARPA News (public domain), UK Space Agency (Open Government Licence), ESA Blogs / DESY / Symmetry / NRAO / NOIRLab (free reuse with credit), KFF Health News (CC BY-NC-ND 4.0), MIT News — AI (syndication with attribution line).
 - **Abstract + link: 8** — arXiv (title + abstract are CC0; full paper text only where that individual paper is CC-licensed, which is a minority).
-- **Excerpt + link only: 283** — all commercial news publishers and all aggregator feeds. Title + short excerpt + prominent link back to the source.
-- **Topic breakdown (by fetcher group):** Space / Astronomy 30 · UFO / UAP 15 · Consciousness / NDE / Mind / Spirituality 29 · Physics / Preprints 17 · General Science / Futurism / Deep Tech 34 · Aggregator & Topic-Search 56 · Health & Wellness 7 · Mindfulness 10 · Contemporary Spirituality 7 · Nature & Wildlife 6 · Environment & Climate 18 · Technology & AI 22 · Archaeology & Ancient History 10 · Paranormal & Psychic 3 dedicated (draws on §10 aggregators) · Energy & Sustainability 12 · Oceans & Marine 12 · Futurism & Transhumanism 8 · Philosophy & Ethics 11 · Arts & Culture 12 · NBIC 13.
+- **Excerpt + link only: 304** — all commercial news publishers and all aggregator feeds. Title + short excerpt + prominent link back to the source.
+- **Topic breakdown (by fetcher group):** Space / Astronomy 30 · UFO / UAP 15 · Consciousness / NDE / Mind / Spirituality 29 · Physics / Preprints 17 · General Science / Futurism / Deep Tech 34 · Aggregator & Topic-Search 56 · Health & Wellness 7 · Mindfulness 10 · Contemporary Spirituality 7 · Nature & Wildlife 6 · Environment & Climate 18 · Technology & AI 22 · Archaeology & Ancient History 10 · Paranormal & Psychic 3 dedicated (draws on §10 aggregators) · Energy & Sustainability 12 · Oceans & Marine 12 · Futurism & Transhumanism 8 · Philosophy & Ethics 11 · Arts & Culture 12 · NBIC 13 · Linux and Open Source 21.
 - **New sections (added 2026-12-04):** Health & Wellness 2 · Mindfulness 1 · Nature & Wildlife 1 · Environment & Climate 3 · Technology & AI 2 · Archaeology & Ancient History 1 · Energy & Sustainability 2 · Oceans & Marine 1 · Philosophy & Ethics 1 · Arts & Culture 1 · NBIC 2 · Contemporary Spirituality, Paranormal & Psychic and Futurism & Transhumanism have no dedicated new feed — they draw on existing feeds by topic filter.
 - **Added 2026-12-05:** 91 feeds — every section grew; Contemporary Spirituality and Futurism & Transhumanism got their first dedicated feeds (3 and 4). Paranormal & Psychic still has no dedicated publisher feed — it draws on the two new §10 aggregators (Google News — paranormal #163, Google News — psychic #164) by topic filter.
 - **Added 2026-12-07:** 109 feeds — every section grew; Paranormal & Psychic got its first dedicated publisher feeds (3).
 - **Added 2026-12-07 (Nature exceptions):** 3 feeds — Nature Machine Intelligence, Nature Biotechnology, Nature Nanotechnology, filed under NBIC by his explicit exception to the domain rule (nature.com already in the list); Machine Intelligence to Info/Cogno, Biotechnology to Bio, Nanotechnology to Nano.
+- **Added 2026-12-07 (distro news):** 21 feeds — Linux and Open Source, a new section (§25); 16 distro news feeds (news only, no comments) + 5 DistroWatch feeds.
 
 ## Clearance policy — every feed on this list is cleared
 
@@ -619,6 +620,36 @@ NBIC — Nano, Bio, Information and Cognitive: the converging technologies. **NB
 | 329 | NSF News | US National Science Foundation | https://www.nsf.gov/rss/rss_www_news.xml | **FULL TEXT** — public domain (US federal government work) | Credit NSF | 2026-12-07 |
 | 330 | DARPA News | DARPA | https://www.darpa.mil/rss.xml | **FULL TEXT** — public domain (US federal government work) | Credit DARPA | 2026-12-07 |
 | 331 | GEN | Genetic Engineering & Biotechnology News | https://www.genengnews.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit GEN | 2026-12-07 |
+
+---
+
+## 25. Linux and Open Source (added 2026-12-07)
+
+Linux and open source — distribution news and releases. Distro news feeds are news only, no comments. DistroWatch feeds cover releases, new distributions, headlines, the weekly roundup and upstream packages. All excerpt + link only.
+
+| # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
+|---|------|-----------|---------|-------|-------------|---------|
+| 335 | Debian | Debian | https://www.debian.org/News/news | **EXCERPT + LINK** — all rights reserved; RDF feed | Link back; credit Debian | 2026-12-07 |
+| 336 | Arch Linux | Arch Linux | https://archlinux.org/feeds/news/ | **EXCERPT + LINK** — all rights reserved | Link back; credit Arch Linux | 2026-12-07 |
+| 337 | Ubuntu | Canonical | https://ubuntu.com/blog/feed | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Canonical | 2026-12-07 |
+| 338 | Fedora Magazine | Fedora Magazine | https://fedoramagazine.org/feed/ | **EXCERPT + LINK** — all rights reserved | Link back; credit Fedora Magazine | 2026-12-07 |
+| 339 | Fedora Community Blog | Fedora Community Blog | https://communityblog.fedoraproject.org/feed/ | **EXCERPT + LINK** — all rights reserved | Link back; credit Fedora Community Blog | 2026-12-07 |
+| 340 | openSUSE | openSUSE | https://news.opensuse.org/feed/ | **EXCERPT + LINK** — all rights reserved | Link back; credit openSUSE | 2026-12-07 |
+| 341 | Linux Mint | Linux Mint | https://blog.linuxmint.com/?feed=rss2 | **EXCERPT + LINK** — all rights reserved | Link back; credit Linux Mint | 2026-12-07 |
+| 342 | elementary OS | elementary OS | https://blog.elementary.io/feed.xml | **EXCERPT + LINK** — all rights reserved | Link back; credit elementary OS | 2026-12-07 |
+| 343 | Manjaro | Manjaro | https://forum.manjaro.org/c/announcements.rss | **EXCERPT + LINK** — all rights reserved; announcements only | Link back; credit Manjaro | 2026-12-07 |
+| 344 | Gentoo | Gentoo | https://www.gentoo.org/feed.xml | **EXCERPT + LINK** — all rights reserved | Link back; credit Gentoo | 2026-12-07 |
+| 345 | NixOS | NixOS | https://nixos.org/blog/feed.xml | **EXCERPT + LINK** — all rights reserved | Link back; credit NixOS | 2026-12-07 |
+| 346 | Alpine Linux | Alpine Linux | https://alpinelinux.org/atom.xml | **EXCERPT + LINK** — all rights reserved | Link back; credit Alpine Linux | 2026-12-07 |
+| 347 | Void Linux | Void Linux | https://voidlinux.org/atom.xml | **EXCERPT + LINK** — all rights reserved | Link back; credit Void Linux | 2026-12-07 |
+| 348 | EndeavourOS | EndeavourOS | https://endeavouros.com/feed/ | **EXCERPT + LINK** — all rights reserved | Link back; credit EndeavourOS | 2026-12-07 |
+| 349 | postmarketOS | postmarketOS | https://postmarketos.org/blog/feed.atom | **EXCERPT + LINK** — all rights reserved | Link back; credit postmarketOS | 2026-12-07 |
+| 350 | Raspberry Pi | Raspberry Pi | https://www.raspberrypi.com/news/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Raspberry Pi | 2026-12-07 |
+| 351 | DistroWatch — News/releases | DistroWatch | https://distrowatch.com/news/dw.xml | **EXCERPT + LINK** — all rights reserved | Link back; credit DistroWatch | 2026-12-07 |
+| 352 | DistroWatch — Latest distributions | DistroWatch | https://distrowatch.com/news/dwd.xml | **EXCERPT + LINK** — all rights reserved | Link back; credit DistroWatch | 2026-12-07 |
+| 353 | DistroWatch — Headlines | DistroWatch | https://distrowatch.com/news/headline.xml | **EXCERPT + LINK** — all rights reserved | Link back; credit DistroWatch | 2026-12-07 |
+| 354 | DistroWatch — Weekly | DistroWatch | https://distrowatch.com/news/dww.xml | **EXCERPT + LINK** — all rights reserved | Link back; credit DistroWatch | 2026-12-07 |
+| 355 | DistroWatch — Latest upstream packages | DistroWatch | https://distrowatch.com/news/dwp.xml | **EXCERPT + LINK** — all rights reserved | Link back; credit DistroWatch | 2026-12-07 |
 
 ---
 
