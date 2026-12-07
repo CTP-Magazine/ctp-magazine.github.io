@@ -20,20 +20,44 @@
   try{ reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){}
   var STATES = ['narrow', 'half', 'full', 'off'];
   var LABELS = { narrow: 'narrow slit', half: 'half size', full: 'full banner', off: 'off' };
+  /* Rotation: the incoming slide's state-specific (half/full) image is
+     swapped in while the slide is still hidden, then we wait for it to
+     decode BEFORE starting the 1.2s crossfade — otherwise the slide fades
+     in black/empty and the image pops in mid-fade (the visible "jump").
+     A short timeout caps the wait so a slow image never stalls rotation.
+     A generation token makes rapid arrow clicks safe: only the latest
+     requested transition applies. */
+  var showToken = 0;
+  var pendingTarget = -1;
   function show(n){
+    var token = ++showToken;
     var prev = slides[idx];
-    idx = (n + slides.length) % slides.length;
-    var next = slides[idx];
-    if(prev !== next){
+    var target = (n + slides.length) % slides.length;
+    var next = slides[target];
+    if(prev === next) return;
+    pendingTarget = target;
+    var state = currentState();
+    setSlideAssets(next, state);
+    var img = next.querySelector('img');
+    var wait = Promise.resolve();
+    if(img){
+      var decoded = null;
+      try{ decoded = img.decode(); }catch(e){ decoded = null; }
+      var timeout = new Promise(function(res){ setTimeout(res, 1500); });
+      wait = Promise.race([Promise.resolve(decoded).catch(function(){}), timeout]);
+    }
+    wait.then(function(){
+      if(token !== showToken) return; /* superseded by a newer show() */
+      pendingTarget = -1;
+      idx = target;
       prev.classList.remove('is-active');
       next.classList.add('is-active');
-      setSlideAssets(next, currentState());
       preloadStateAssets(next);
-    }
+    });
   }
   function randomNext(){
     var pool = [];
-    for(var i=0;i<slides.length;i++){ if(i!==idx) pool.push(i); }
+    for(var i=0;i<slides.length;i++){ if(i!==idx && i!==pendingTarget) pool.push(i); }
     return pool[Math.floor(Math.random()*pool.length)];
   }
   function stop(){ if(timer){ clearInterval(timer); timer = null; } }
@@ -124,9 +148,13 @@
   }
   var prevBtn = document.getElementById('ctpceaPrev');
   var nextBtn = document.getElementById('ctpceaNext');
-  function manual(n){ show(n); start(); }
-  if(prevBtn){ prevBtn.addEventListener('click', function(){ manual(idx-1); }); }
-  if(nextBtn){ nextBtn.addEventListener('click', function(){ manual(idx+1); }); }
+  function manual(delta){
+    var base = pendingTarget !== -1 ? pendingTarget : idx;
+    show(base + delta);
+    start();
+  }
+  if(prevBtn){ prevBtn.addEventListener('click', function(){ manual(-1); }); }
+  if(nextBtn){ nextBtn.addEventListener('click', function(){ manual(1); }); }
   document.addEventListener('visibilitychange', function(){
     if(document.hidden){ stop(); } else { start(); }
   });
