@@ -127,6 +127,21 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
       .tag-cloud a:hover { border-color: var(--hover-border); color: var(--link-hover); text-decoration: none; }
       .tag-cloud a.is-active { color: var(--link-hover); font-weight: 700; border-color: var(--hover-border); }
 
+      /* News by Subject — frequency-scaled cloud on the Unknown Country
+         model: borderless light text, size by article count, wraps like
+         prose. Scoped to #tags so the Hashtags cloud keeps its pill style. */
+      #tags .tag-cloud { display: block; line-height: 2; }
+      #tags .tag-cloud a {
+        display: inline; padding: 0; margin-right: 12px; border: none; background: none;
+        color: var(--text); overflow-wrap: anywhere;
+      }
+      #tags .tag-cloud a:hover { color: var(--link-hover); text-decoration: underline; }
+      #tags .tag-cloud a.ts1 { font-size: 12.5px; color: var(--muted); }
+      #tags .tag-cloud a.ts2 { font-size: 14.5px; }
+      #tags .tag-cloud a.ts3 { font-size: 17px; font-weight: 600; }
+      #tags .tag-cloud a.ts4 { font-size: 20px; font-weight: 700; }
+      #tags .tag-cloud a.ts5 { font-size: 24px; font-weight: 700; }
+
       .li-group { margin-bottom: 12px; }
       .li-group:last-child { margin-bottom: 0; }
       .li-group h4 {
