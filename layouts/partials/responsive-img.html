@@ -12,7 +12,10 @@
 {{ $ext := replaceRE "^.*\\.(jpg|jpeg|png|webp)$" "$1" $img }}
 {{ if ne $ext $img }}
   {{ $base := replaceRE "\\.(jpg|jpeg|png|webp)$" "" $img }}
-  <img src="{{ $img }}" srcset="{{ $base }}-400.{{ $ext }} 400w, {{ $base }}-800.{{ $ext }} 800w, {{ $img }} 1200w" sizes="{{ .sizes }}"{{ with .class }} class="{{ . }}"{{ end }} alt="{{ .alt }}" loading="{{ .loading | default "lazy" }}">
+  {{/* src is the -400 variant (the fallback for no-srcset browsers and
+       for any preload path): never the 1200px full. srcset still offers
+       400/800/1200 and the sizes slot picks the right one. */}}
+  <img src="{{ $base }}-400.{{ $ext }}" srcset="{{ $base }}-400.{{ $ext }} 400w, {{ $base }}-800.{{ $ext }} 800w, {{ $img }} 1200w" sizes="{{ .sizes }}"{{ with .class }} class="{{ . }}"{{ end }} alt="{{ .alt }}" loading="{{ .loading | default "lazy" }}">
 {{ else }}
   <img src="{{ $img }}"{{ with .class }} class="{{ . }}"{{ end }} alt="{{ .alt }}" loading="{{ .loading | default "lazy" }}">
 {{ end }}

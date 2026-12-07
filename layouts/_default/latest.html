@@ -44,7 +44,7 @@
           <li class="latest-item">
             <span class="latest-item-meta">{{ .Date.Format "Jan 2, 2006" }} &middot; {{ .Params.publisher }} &middot; <strong>{{ .Params.class }}</strong></span>
             <a class="latest-item-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
-            {{ with .Params.image }}{{ partial "responsive-img.html" (dict "img" . "sizes" "(max-width: 720px) 90vw, 300px" "class" "latest-item-thumb" "alt" "" "loading" "lazy") }}{{ end }}
+            {{ with .Params.image }}{{ partial "responsive-img.html" (dict "img" . "sizes" "120px" "class" "latest-item-thumb" "alt" "" "loading" "lazy") }}{{ end }}
             {{ with .Params.teaser }}<span class="latest-item-teaser">{{ . }}</span>{{ end }}
             {{ if and .Params.original_url .Params.publisher }}<a class="latest-item-source" href="{{ .Params.original_url }}" target="_blank" rel="noopener">Read more at {{ .Params.publisher }}</a>{{ end }}
           </li>

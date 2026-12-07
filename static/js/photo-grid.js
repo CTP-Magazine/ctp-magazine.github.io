@@ -39,6 +39,7 @@
     if (!src) return '';
     var s = String(src).split('?')[0].split('#')[0];
     s = s.replace(/-800(\.[a-z0-9]+)$/i, '$1');
+    s = s.replace(/-400(\.[a-z0-9]+)$/i, '$1');
     s = s.replace(/^https?:\/\/[^\/]+/i, '');
     s = s.replace(/^\.\//, '').replace(/^\//, '');
     return s.toLowerCase();
@@ -133,6 +134,19 @@
     return base + '-' + md5hex(String(link)).slice(0, 8);
   }
 
+  /* Grid-variant pick for the article pool (Dec 7 2026): articles.json
+     carries the full 1200px URL, but a grid cell is only ~300px wide
+     (~170px on phones). Serve the -800 variant on desktop, the -400
+     variant on narrow screens — never the full file. Falls back to the
+     original URL when it has no image extension or is already a
+     variant. Mirrors the hero pool's pick800 on desktop. */
+  function gridVariant(url) {
+    var m = String(url).match(/^(.*)\.(jpg|jpeg|png|webp)$/i);
+    if (!m) return url;
+    if (/-400$|-800$/.test(m[1])) return url;
+    return m[1] + (window.innerWidth <= 800 ? '-400.' : '-800.') + m[2];
+  }
+
   /* Article pool: every imaged article, linking to its local page. */
   function loadArticlePool() {
     fetch('/articles.json').then(function (r) {
@@ -146,7 +160,7 @@
         var t = a.title || '';
         var u = a.url || a.link || '';
         if (!t || !u) return;
-        addEntry(img, '/syndicated/' + articleSlug(t, u) + '/', t, false);
+        addEntry(gridVariant(img), '/syndicated/' + articleSlug(t, u) + '/', t, false);
       });
     }).catch(function () { /* hero-only pool keeps rotating */ });
   }
