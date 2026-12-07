@@ -64,7 +64,7 @@
 (function () {
     var select = document.getElementById('themeSelect');
     if (!select) return;
-    var VALID = ['ctp-phase-i','club-ctp-light','club-ctp-medium','club-ctp-medium-dark','club-ctp-dark','calamares','eos','eos-light','eos-medium','eos-medium-dark','eos-dark','space-cadet-light','space-cadet-medium','space-cadet-medium-dark','space-cadet-dark','founder','founder-light','founder-medium','founder-medium-dark','founder-dark','midnight-blue','midnight','ctpeteams','ctpenn','tecknotronic-psy','tecknotronic-matrix','ctpix','cdomain-light','cdomain-medium','cdomain-medium-dark','cdomain-dark','frey-light','frey-medium','frey-medium-dark','frey-dark','light','medium','dark','nuke-dark','matrix','amber','catppuccin','cerulean','synthwave','dracula','nord','cyberpunk','tokyonight','solarized','void-signal','plasma-field','cathode-green','deep-current','convergence','convergence-light','convergence-medium','convergence-medium-dark','convergence-dark','corporate','l-files-dark','l-files-white','l-files-ctp-light','l-files-ctp-medium','l-files-ctp-medium-dark','l-files-ctp-dark'];
+    var VALID = ['ctp-phase-i','club-ctp-light','club-ctp-medium','club-ctp-medium-dark','club-ctp-dark','calamares','eos','eos-light','eos-medium','eos-medium-dark','eos-dark','space-cadet-light','space-cadet-medium','space-cadet-medium-dark','space-cadet-dark','founder','founder-light','founder-medium','founder-medium-dark','founder-dark','midnight-blue','midnight','ctpeteams','ctpeteams-ii','ctpenn','ctpenn-ii','tecknotronic-psy','tecknotronic-matrix','ctpix','cdomain-light','cdomain-medium','cdomain-medium-dark','cdomain-dark','frey-light','frey-medium','frey-medium-dark','frey-dark','light','medium','dark','nuke-dark','matrix','amber','catppuccin','cerulean','synthwave','dracula','nord','cyberpunk','tokyonight','solarized','void-signal','plasma-field','cathode-green','deep-current','convergence','convergence-light','convergence-medium','convergence-medium-dark','convergence-dark','corporate','l-files-dark','l-files-white','l-files-ctp-light','l-files-ctp-medium','l-files-ctp-medium-dark','l-files-ctp-dark'];
     function currentTheme() { return document.documentElement.getAttribute("data-theme") || "eos"; }
     select.value = currentTheme();
     function onPick() {
@@ -97,6 +97,10 @@
         if (!chrome) return;
         root.style.setProperty('--ctp-chrome-height', chrome.offsetHeight + 'px');
     }
+    /* Exposed so ctpcea.js can re-measure right after it changes the
+       strip size (narrow/half/full/off) — the chrome height changes
+       with it, and the sidebar / right column tops follow this value. */
+    window.__ctpMeasureChrome = measure;
     measure();
     if (document.fonts && document.fonts.ready) {
         document.fonts.ready.then(measure);
@@ -107,4 +111,17 @@
         resizeTimer = setTimeout(measure, 120);
     });
     window.addEventListener('load', measure);
+    /* The CTPCEA strip changes the chrome height when its size state
+       changes (narrow/half/full/off — a class change on #ctpcea).
+       The strip's own script applies the persisted state AFTER this
+       file first measures, and the toggle button changes it on click,
+       so re-measure on every class change; without this the sidebar
+       and right column keep the old (stale) top and overlap the nav
+       strip — the intermittent docs skew. MutationObserver callbacks
+       run before the next paint, so the corrected offset is in place
+       for first paint. */
+    var strip = document.getElementById('ctpcea');
+    if (strip && window.MutationObserver) {
+        new MutationObserver(function () { measure(); }).observe(strip, { attributes: true, attributeFilter: ['class'] });
+    }
 })();
