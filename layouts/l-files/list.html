@@ -48,19 +48,19 @@
 </div>
 <style>
   /* L-Files: list/grid toggle, per-page 30/60/90, eBay-style count and pager. */
-  .lf-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; padding: 10px 12px; border: 1px solid var(--border-soft); background: var(--surface); font-size: 14px; color: var(--text-2); }
+  .lf-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; padding: 10px 12px; border: 1px solid var(--border-soft); background: var(--surface); font-size: 14px; color: var(--text-2); min-width: 0; }
   .lf-toolbar-label { font-weight: 700; color: var(--text-1); }
   .lf-toolbar .lf-view-btn, .lf-toolbar .lf-per-btn { padding: 6px 14px; border: 1px solid var(--border-soft); background: var(--surface); color: var(--text-2); cursor: pointer; font: inherit; font-weight: 700; }
   .lf-toolbar .lf-view-btn.is-active, .lf-toolbar .lf-per-btn.is-active { background: var(--blue-wash); color: var(--link-hover); border-color: var(--link-hover); }
   .lf-toolbar-sep { color: var(--border-soft); }
   .lf-count { margin-left: auto; font-size: 13px; color: var(--text-2); }
   .lf-items { list-style: none; margin: 10px 0 0; padding: 0; }
-  .lf-item { padding: 8px 0; border-bottom: 1px solid var(--border-faint); overflow: hidden; }
+  .lf-item { padding: 8px 0; border-bottom: 1px solid var(--border-faint); overflow: hidden; min-width: 0; }
   .lf-item:last-child { border-bottom: none; }
-  .lf-item a { font-weight: 700; }
+  .lf-item a { font-weight: 700; overflow-wrap: anywhere; }
   .lf-item-date { color: var(--text-2); font-size: 13px; white-space: nowrap; }
   .lf-item-date::before { content: " \2014  "; }
-  .lf-page.grid-view .lf-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+  .lf-page.grid-view .lf-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: 10px; }
   .lf-page.grid-view .lf-item { border: 1px solid var(--border-soft); background: var(--surface); padding: 12px; }
   .lf-page.grid-view .lf-item a { display: block; font-size: 15px; line-height: 1.35; margin-bottom: 4px; }
   .lf-page.grid-view .lf-item-date { display: block; }

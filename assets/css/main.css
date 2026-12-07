@@ -1,6 +1,14 @@
 
 button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
       * { box-sizing: border-box; }
+      /* ---------- Wrapper guard (mobile) ---------- */
+      /* No horizontal overflow may widen the layout viewport: with
+         overflow-x clipped, a too-wide child can never defeat the
+         720px single-column media query and squeeze the page into a
+         narrow column. clip (not hidden) keeps sticky/scroll intact. */
+      html, body { overflow-x: clip; }
+      @supports not (overflow-x: clip) { html, body { overflow-x: hidden; } }
+      img, iframe { max-width: 100%; }
       :root { --page-max: 1180px; }
       html[data-width="nuke"] { --page-max: 1180px; }
       html[data-width="full"] { --page-max: 100%; }
@@ -88,14 +96,14 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
       .col-right { position: relative; }
 
       /* ---------- Module boxes (Nuke style) ---------- */
-      .module { background: var(--surface); border: 1px solid var(--border-soft); }
+      .module { background: var(--surface); border: 1px solid var(--border-soft); min-width: 0; }
       .module-title {
         font-family: "Rajdhani", sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 2px;
         text-transform: uppercase; color: var(--heading);
         background: var(--blue-wash); border-bottom: 1px solid var(--line);
         padding: 8px 12px;
       }
-      .module-body { padding: 12px; }
+      .module-body { padding: 12px; min-width: 0; }
       .module-body p { margin: 0 0 10px; color: var(--text-2); }
       .module-body p:last-child { margin-bottom: 0; }
 
@@ -202,8 +210,8 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
 
       /* ---------- Right column ---------- */
       .status { position: static; }
-      .status table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
-      .status td { padding: 6px 4px; border-bottom: 1px solid var(--border-faint); vertical-align: top; }
+      .status table { width: 100%; border-collapse: collapse; font-size: 13.5px; table-layout: fixed; }
+      .status td { padding: 6px 4px; border-bottom: 1px solid var(--border-faint); vertical-align: top; overflow-wrap: anywhere; }
       .status tr:last-child td { border-bottom: none; }
       .status td.k { font-family: "Share Tech Mono", monospace; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .5px; width: 38%; padding-top: 8px; }
       .status td.v { color: var(--text); }
@@ -297,7 +305,7 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
         .col-left { order: 2; width: 100%; }
         .col-center, .col-left, .col-right { display: flex; flex-direction: column; align-items: stretch; }
         .col-right { order: 3; width: 100%; }
-        .layout .module { width: 100%; }
+        .layout .module { width: 100%; min-width: 0; }
         .masthead .wordmark .name { font-size: 24px; }
         .hero .hero-name { font-size: 21px; }
         .featured img { width: 150px; height: 150px; }
@@ -1343,7 +1351,7 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
       #ctp-music .module-title a { color: inherit; text-decoration: none; }
       #ctp-music .module-title a:hover { text-decoration: underline; }
       /* laut.fm's widget collapses to 120px tall when its frame is wider than 399px, leaving a white gap in a taller frame — cap the frame at 399px so it stays in its 190px mode */
-      .mp-widget { width: 100%; max-width: 399px; height: 190px; margin: 0 auto; border: 0; display: block; background: var(--blue-wash); }
+      .mp-widget { width: 100%; max-width: 100%; height: 190px; margin: 0 auto; border: 0; display: block; background: var(--blue-wash); }
       /* Player fallback — shown when the laut.fm widget fails to load, so a
          dead player reads as a dark module panel, never a white void. */
       .mp-fallback { width: 100%; max-width: 399px; height: 190px; margin: 0 auto; background: var(--blue-wash); border: 1px solid var(--border-soft); color: var(--text); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 12px; }
