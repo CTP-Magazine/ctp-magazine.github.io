@@ -1,75 +1,1210 @@
 {
- "generated_at": "2026-12-05T19:12:58.045068+00:00",
- "feeds_total": 220,
- "feeds_succeeded": 207,
- "feeds_failed": 13,
- "pages_written": 621,
+ "generated_at": "2026-12-07T15:07:06.580116+00:00",
+ "feeds_total": 30,
+ "feeds_succeeded": 30,
+ "feeds_failed": 0,
+ "pages_written": 90,
  "pages_removed_stale": 0,
- "failed": [
+ "images_attached": 79,
+ "images_no_match": 11,
+ "images_rejected_weak_match": 1,
+ "images_failed": 0,
+ "images_skipped_by_cap": 0,
+ "image_results": [
   {
-   "name": "NASA Science — Photojournal",
-   "url": "https://science.nasa.gov/feed/photojournal/latest-content/",
-   "error": "no items parsed"
+   "slug": "asteroids-didymos-and-dimorphos-after-impact-d97fc551",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 8,
+    "shared_words": [
+     "asteroid",
+     "didymo",
+     "dimorpho",
+     "impact"
+    ],
+    "shared_phrases": [
+     "asteroid didymo",
+     "didymo dimorpho"
+    ],
+    "passed": true,
+    "reason": "shared: asteroid, didymo, dimorpho, impact, asteroid didymo, didymo dimorpho"
+   }
   },
   {
-   "name": "arXiv — Astrophysics (all)",
-   "url": "http://arxiv.org/rss/astro-ph",
-   "error": "HTTP Error 403: Forbidden"
+   "slug": "apollo-17-vip-site-anaglyph-9957219f",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 9,
+    "shared_words": [
+     "anaglyph",
+     "apollo",
+     "site"
+    ],
+    "shared_phrases": [
+     "apollo vip",
+     "site anaglyph",
+     "vip site"
+    ],
+    "passed": true,
+    "reason": "shared: anaglyph, apollo, site, apollo vip, site anaglyph, vip site"
+   }
   },
   {
-   "name": "arXiv — Cosmology & Extragalactic (astro-ph.CO)",
-   "url": "http://arxiv.org/rss/astro-ph.CO",
-   "error": "HTTP Error 403: Forbidden"
+   "slug": "spherex-seeing-through-dust-ceda295e",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "spherex"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: spherex"
+   }
   },
   {
-   "name": "arXiv — Earth & Planetary (astro-ph.EP)",
-   "url": "http://arxiv.org/rss/astro-ph.EP",
-   "error": "HTTP Error 403: Forbidden"
+   "slug": "effects-of-spatio-temporal-features-of-komorebi-dappled-ligh-7e851f7a",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "effect"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: effect"
+   }
   },
   {
-   "name": "arXiv — Physics (all)",
-   "url": "https://arxiv.org/rss/physics",
-   "error": "HTTP Error 403: Forbidden"
+   "slug": "an-exploratory-study-linking-individual-aesthetic-and-musica-dbdd747e",
+   "status": "no_match"
   },
   {
-   "name": "arXiv — Quantum Physics (quant-ph)",
-   "url": "http://arxiv.org/rss/quant-ph",
-   "error": "HTTP Error 403: Forbidden"
+   "slug": "adults-with-visual-impairment-show-distinct-kinematic-and-pe-efb7f272",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [
+     "adult",
+     "visual"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: adult, visual"
+   }
   },
   {
-   "name": "arXiv — High Energy Physics, Theory (hep-th)",
-   "url": "http://arxiv.org/rss/hep-th",
-   "error": "no items parsed"
+   "slug": "a-new-method-for-sleep-stage-recognition-based-on-dual-chann-3dc2949c",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [
+     "method",
+     "signal"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: method, signal"
+   }
   },
   {
-   "name": "arXiv — General Physics (physics.gen-ph)",
-   "url": "https://arxiv.org/rss/physics.gen-ph",
-   "error": "HTTP Error 403: Forbidden"
+   "slug": "fnirs-based-minimum-spanning-tree-analysis-in-neuropsychiatr-3ef65605",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 7,
+    "shared_words": [
+     "minimum",
+     "spanning",
+     "tree"
+    ],
+    "shared_phrases": [
+     "minimum spanning",
+     "spanning tree"
+    ],
+    "passed": true,
+    "reason": "shared: minimum, spanning, tree, minimum spanning, spanning tree"
+   }
   },
   {
-   "name": "arXiv — Computer Science, Artificial Intelligence (cs.AI)",
-   "url": "https://arxiv.org/rss/cs.AI",
-   "error": "no items parsed"
+   "slug": "metabolic-trajectories-in-large-artery-atherosclerosis-versu-ab319589",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 4,
+    "shared_words": [
+     "adult",
+     "young"
+    ],
+    "shared_phrases": [
+     "young adult"
+    ],
+    "passed": true,
+    "reason": "shared: adult, young, young adult"
+   }
   },
   {
-   "name": "AmericaSpace",
-   "url": "https://www.americaspace.com/feed",
-   "error": "no items parsed"
+   "slug": "what-makes-a-good-research-oriented-large-language-model-f397e2ab",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [
+     "good",
+     "model"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: good, model"
+   }
   },
   {
-   "name": "Space Daily",
-   "url": "https://www.spacedaily.com/rss/",
-   "error": "HTTP Error 403: Forbidden"
+   "slug": "enhancing-non-local-interaction-modelling-for-ab-initio-biom-624cc036",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "local"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: local"
+   }
   },
   {
-   "name": "Undark Magazine",
-   "url": "https://undark.org/feed",
-   "error": "HTTP Error 403: Forbidden"
+   "slug": "simple-three-dimensional-pose-features-support-human-and-mac-b94685f5",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 3,
+    "shared_words": [
+     "feature",
+     "support",
+     "understanding"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: feature, support, understanding"
+   }
   },
   {
-   "name": "Everyday Astronaut",
-   "url": "https://www.everydayastronaut.com/feed/",
-   "error": "returned an HTML page, not a feed"
+   "slug": "author-correction-multiplexed-precise-genome-engineering-in-979234a4",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [
+     "author",
+     "system"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: author, system"
+   }
+  },
+  {
+   "slug": "top-ten-news-stories-in-2026-f59adacf",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "storie"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: storie"
+   }
+  },
+  {
+   "slug": "modular-mrna-encoded-helper-proteins-enhance-dna-delivery-4653675d",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [
+     "delivery",
+     "modular"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: delivery, modular"
+   }
+  },
+  {
+   "slug": "self-assembled-nanoparticles-inside-mitochondria-induce-pyro-05bef591",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "assembled"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: assembled"
+   }
+  },
+  {
+   "slug": "programmable-extension-of-barrel-nanopores-enhances-analyte-7b0321c5",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [
+     "barrel",
+     "extension"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: barrel, extension"
+   }
+  },
+  {
+   "slug": "reaction-encoded-structural-plasticity-in-peptide-nanofibril-ca17f7d7",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [
+     "catalysi",
+     "reaction"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: catalysi, reaction"
+   }
+  },
+  {
+   "slug": "acoustic-paint-for-ultrasound-guided-surgery-a8b54679",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "acoustic"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: acoustic"
+   }
+  },
+  {
+   "slug": "acoustic-tumour-paint-for-real-time-imaging-surgical-guidanc-2a341215",
+   "status": "no_match"
+  },
+  {
+   "slug": "near-infrared-nerve-specific-fluorophores-enable-intraoperat-c7b2e7d5",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 6,
+    "shared_words": [
+     "enable",
+     "infrared",
+     "near",
+     "nerve"
+    ],
+    "shared_phrases": [
+     "near infrared"
+    ],
+    "passed": true,
+    "reason": "shared: enable, infrared, near, nerve, near infrared"
+   }
+  },
+  {
+   "slug": "updated-debian-13-13-8-released-738d0055",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "updated"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: updated"
+   }
+  },
+  {
+   "slug": "updated-debian-13-13-7-released-3b0e8d93",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "updated"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: updated"
+   }
+  },
+  {
+   "slug": "debian-11-long-term-support-reaches-end-of-life-10f3fa88",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 4,
+    "shared_words": [
+     "long",
+     "term"
+    ],
+    "shared_phrases": [
+     "long term"
+    ],
+    "passed": true,
+    "reason": "shared: long, term, long term"
+   }
+  },
+  {
+   "slug": "update-to-php-8-5-12-and-or-php-legacy-8-3-36-to-prevent-rem-9dc66485",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [],
+    "shared_phrases": [
+     "php php"
+    ],
+    "passed": true,
+    "reason": "shared: php php"
+   }
+  },
+  {
+   "slug": "update-to-ca-certificates-mozilla-3-131-1-1-to-prevent-man-i-7ed1cd8f",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [
+     "attack",
+     "middle"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: attack, middle"
+   }
+  },
+  {
+   "slug": "mkinitcpio-42-requires-manual-intervention-for-tpm2-based-un-148e8cbe",
+   "status": "no_match"
+  },
+  {
+   "slug": "ubuntu-for-robotics-demo-part-1-installing-and-running-a-rob-a5babc1e",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 6,
+    "shared_words": [
+     "demo",
+     "robot",
+     "robotic",
+     "source"
+    ],
+    "shared_phrases": [
+     "robotic demo"
+    ],
+    "passed": true,
+    "reason": "shared: demo, robot, robotic, source, robotic demo"
+   }
+  },
+  {
+   "slug": "when-the-clock-is-ticking-how-vendor-backed-openstack-suppor-d5466aac",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [
+     "clock",
+     "ticking"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: clock, ticking"
+   }
+  },
+  {
+   "slug": "snap-your-robot-s-ros-2-lyrical-apps-on-core26-66aed7ce",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "lyrical"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: lyrical"
+   }
+  },
+  {
+   "slug": "run-your-first-local-ai-model-on-fedora-with-ollama-2000c528",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 3,
+    "shared_words": [
+     "local"
+    ],
+    "shared_phrases": [
+     "run local"
+    ],
+    "passed": true,
+    "reason": "shared: local, run local"
+   }
+  },
+  {
+   "slug": "real-time-jamming-on-fedora-low-latency-electric-bass-with-s-488b654b",
+   "status": "ok",
+   "source": "feed",
+   "fallback": "feed_image"
+  },
+  {
+   "slug": "how-a-missing-build-flag-made-btop-crash-on-fedora-with-amd-c3df8bae",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [],
+    "shared_phrases": [
+     "amd gpu"
+    ],
+    "passed": true,
+    "reason": "shared: amd gpu"
+   }
+  },
+  {
+   "slug": "increase-community-elected-seats-from-two-to-three-on-fedora-0b75ef21",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 3,
+    "shared_words": [
+     "community",
+     "council",
+     "elected"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: community, council, elected"
+   }
+  },
+  {
+   "slug": "twif-november-23-to-29-2026-7751443a",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "november"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: november"
+   }
+  },
+  {
+   "slug": "fedora-s-dist-git-on-forgejo-what-a-proof-of-concept-found-33eca683",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 4,
+    "shared_words": [
+     "concept",
+     "proof"
+    ],
+    "shared_phrases": [
+     "proof concept"
+    ],
+    "passed": true,
+    "reason": "shared: concept, proof, proof concept"
+   }
+  },
+  {
+   "slug": "hack-week-hacks-the-week-fdb912e7",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "hack"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: hack"
+   }
+  },
+  {
+   "slug": "planet-news-roundup-676c8949",
+   "status": "ok",
+   "source": "feed",
+   "fallback": "feed_image"
+  },
+  {
+   "slug": "tumbleweed-monthly-update-november-2026-9d66c2b4",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [
+     "monthly",
+     "november"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: monthly, november"
+   }
+  },
+  {
+   "slug": "linux-mint-27-adrien-beta-release-ab947876",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 4,
+    "shared_words": [
+     "beta",
+     "release"
+    ],
+    "shared_phrases": [
+     "beta release"
+    ],
+    "passed": true,
+    "reason": "shared: beta, release, beta release"
+   }
+  },
+  {
+   "slug": "monthly-news-october-2026-59ac78c2",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [
+     "monthly",
+     "october"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: monthly, october"
+   }
+  },
+  {
+   "slug": "monthly-news-september-2026-a3b11768",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "monthly"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: monthly"
+   }
+  },
+  {
+   "slug": "faster-more-helpful-and-more-yours-3d067705",
+   "status": "no_match"
+  },
+  {
+   "slug": "elementary-os-8-1-1-available-now-4a6b2f7b",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 3,
+    "shared_words": [
+     "available"
+    ],
+    "shared_phrases": [
+     "available now"
+    ],
+    "passed": true,
+    "reason": "shared: available, available now"
+   }
+  },
+  {
+   "slug": "elementary-os-8-1-available-now-2c192222",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 3,
+    "shared_words": [
+     "available"
+    ],
+    "shared_phrases": [
+     "available now"
+    ],
+    "passed": true,
+    "reason": "shared: available, available now"
+   }
+  },
+  {
+   "slug": "testing-update-2026-12-01-kernels-thunderbird-c4b377b4",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "thunderbird"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: thunderbird"
+   }
+  },
+  {
+   "slug": "unstable-update-december-2026-f1f9c58a",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "december"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: december"
+   }
+  },
+  {
+   "slug": "testing-update-2026-11-28-plasma-6-8-3-cosmic-1-12-0-pamac-1-7d760fca",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [
+     "plasma",
+     "testing"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: plasma, testing"
+   }
+  },
+  {
+   "slug": "emudhra-intermediate-ca-compromise-e43c39d1",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "intermediate"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: intermediate"
+   }
+  },
+  {
+   "slug": "gentoo-infrastructure-sponsors-wanted-61f0b19c",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [
+     "gentoo",
+     "linux"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: gentoo, linux"
+   }
+  },
+  {
+   "slug": "copy-fail-dirty-frag-and-fragnesia-kernel-vulnerabilities-10364858",
+   "status": "ok",
+   "source": "feed",
+   "fallback": "feed_image"
+  },
+  {
+   "slug": "nixos-26-11-released-d1640a6d",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "nixo"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: nixo"
+   }
+  },
+  {
+   "slug": "one-billion-objects-and-no-database-inside-cache-nixos-org-999fac49",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "billion"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: billion"
+   }
+  },
+  {
+   "slug": "documentation-team-funding-8f6384e4",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "funding"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: funding"
+   }
+  },
+  {
+   "slug": "alpine-3-25-0-released-c348131a",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "alpine"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: alpine"
+   }
+  },
+  {
+   "slug": "security-advisory-openssh-server-password-authentication-byp-a36b75d6",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 4,
+    "shared_words": [
+     "advisory",
+     "security"
+    ],
+    "shared_phrases": [
+     "security advisory"
+    ],
+    "passed": true,
+    "reason": "shared: advisory, security, security advisory"
+   }
+  },
+  {
+   "slug": "alpine-3-21-10-3-22-8-3-23-8-and-3-24-4-released-62ff9cbb",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "alpine"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: alpine"
+   }
+  },
+  {
+   "slug": "changes-to-linux-firmware-may-require-manual-intervention-1fa3f44d",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "change"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: change"
+   }
+  },
+  {
+   "slug": "xbps-0-60-d4c7398f",
+   "status": "no_match"
+  },
+  {
+   "slug": "introducing-void-linux-enterprise-edition-0f6a41f3",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 4,
+    "shared_words": [
+     "linux",
+     "void"
+    ],
+    "shared_phrases": [
+     "void linux"
+    ],
+    "passed": true,
+    "reason": "shared: linux, void, void linux"
+   }
+  },
+  {
+   "slug": "titan-nova-is-available-1a59debb",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "titan"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: titan"
+   }
+  },
+  {
+   "slug": "titan-neo-with-some-fixes-and-upstream-updates-is-available-9f2acd1d",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "titan"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: titan"
+   }
+  },
+  {
+   "slug": "what-s-new-in-endeavouros-titan-release-3bdd7dff",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "release"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: release"
+   }
+  },
+  {
+   "slug": "nura-in-2026-11-sxmo-1-19-0-1b3fb5d2",
+   "status": "ok",
+   "source": "feed",
+   "fallback": "feed_image"
+  },
+  {
+   "slug": "fundraising-and-budget-updates-2221694d",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "source"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: source"
+   }
+  },
+  {
+   "slug": "nura-in-2026-10-osc-tokio-statutes-and-project-updates-d46ffa27",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "project"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: project"
+   }
+  },
+  {
+   "slug": "suspend-to-ram-comes-to-raspberry-pi-5-df98109f",
+   "status": "no_match"
+  },
+  {
+   "slug": "meet-the-ui-designer-for-raspberry-pi-os-7fe65ede",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "designer"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: designer"
+   }
+  },
+  {
+   "slug": "new-from-raspberry-pi-press-learn-to-code-with-c-ed083b04",
+   "status": "ok",
+   "source": "feed",
+   "fallback": "feed_image"
+  },
+  {
+   "slug": "distrowatch-weekly-issue-1202-3f59ffdc",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [
+     "issue",
+     "weekly"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: issue, weekly"
+   }
+  },
+  {
+   "slug": "distribution-release-minios-6-0-0-db66e989",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "distribution"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: distribution"
+   }
+  },
+  {
+   "slug": "distribution-release-ultramarine-linux-45-60cbe653",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "distribution"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: distribution"
+   }
+  },
+  {
+   "slug": "gentoo-20261206-64802d0e",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 4,
+    "shared_words": [
+     "gentoo",
+     "linux"
+    ],
+    "shared_phrases": [
+     "gentoo linux"
+    ],
+    "passed": true,
+    "reason": "shared: gentoo, linux, gentoo linux"
+   }
+  },
+  {
+   "slug": "ruscalinux-1-99-3-c5cd1a6e",
+   "status": "no_match"
+  },
+  {
+   "slug": "pulsar-2-0-preview-a53cf0c4",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "pulsar"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: pulsar"
+   }
+  },
+  {
+   "slug": "nura-prepares-for-new-version-of-sxmo-32d9b101",
+   "status": "no_match",
+   "reason": "weak_match"
+  },
+  {
+   "slug": "solus-introduces-a-faster-version-of-eopkg-6b8bdeb7",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "solu"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: solu"
+   }
+  },
+  {
+   "slug": "freebsd-foundation-receives-investment-to-further-nine-sub-p-958bb7ec",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "project"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: project"
+   }
+  },
+  {
+   "slug": "distrowatch-weekly-issue-1201-2f275ab2",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [
+     "issue",
+     "weekly"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: issue, weekly"
+   }
+  },
+  {
+   "slug": "distrowatch-weekly-issue-1200-0fb2c59f",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [
+     "issue",
+     "weekly"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: issue, weekly"
+   }
+  },
+  {
+   "slug": "distrowatch-weekly-issue-1199-a03e2470",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [
+     "issue",
+     "weekly"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: issue, weekly"
+   }
+  },
+  {
+   "slug": "sqlite-3-55-0-e8f9b029",
+   "status": "no_match"
+  },
+  {
+   "slug": "opera-142-0-6098-9-0846230f",
+   "status": "no_match"
+  },
+  {
+   "slug": "flex-2-7-17-92f95ae0",
+   "status": "no_match"
+  },
+  {
+   "slug": "exposure-matters-more-than-persuasiveness-for-digital-mass-p-7e7b17ac",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [
+     "mass",
+     "matter"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: mass, matter"
+   }
+  },
+  {
+   "slug": "redefine-evidence-based-interventions-as-ongoing-partnership-f216a743",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [
+     "ongoing",
+     "partnership"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: ongoing, partnership"
+   }
+  },
+  {
+   "slug": "deepfakes-pollute-digital-space-and-need-upstream-safeguards-7023936f",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 1,
+    "shared_words": [
+     "digital"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: digital"
+   }
+  },
+  {
+   "slug": "the-national-clinical-research-program-a-new-chapter-for-cli-3214609c",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [
+     "clinical",
+     "program"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: clinical, program"
+   }
+  },
+  {
+   "slug": "acute-infections-and-long-term-conditions-7a83536b",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 2,
+    "shared_words": [
+     "acute",
+     "infection"
+    ],
+    "shared_phrases": [],
+    "passed": true,
+    "reason": "shared: acute, infection"
+   }
+  },
+  {
+   "slug": "inner-hair-cell-targeted-aav-gene-therapy-in-dfnb9-congenita-41d9b2b5",
+   "status": "ok",
+   "source": "commons",
+   "relevance": {
+    "score": 5,
+    "shared_words": [
+     "cell",
+     "hair",
+     "inner"
+    ],
+    "shared_phrases": [
+     "hair cell"
+    ],
+    "passed": true,
+    "reason": "shared: cell, hair, inner, hair cell"
+   }
   }
- ]
+ ],
+ "failed": []
 }
