@@ -5,7 +5,7 @@
                       rotator sits on; ONLY that page's hero is rendered
                       (one slide, no arrows — a topic page shows its own
                       topic only, never other topics' heroes). Omit for
-                      the /topics/ directory, which renders all 20.
+                      the /topics/ directory, which renders all 34.
        random_start — (optional) true: the rotator starts on a random
                       hero (used by the /topics/ directory page).
      Each slide links to its topic page. Prev/next arrows (directory
@@ -18,10 +18,17 @@
      Each hero lives in its OWN folder — static/assets/topics/<slug>/hero.jpg
      (+ hero-800.jpg) — one folder per topic, so no mistake calls can happen:
      a topic page can only ever reference its own folder's hero, and the
-     /topics/ directory pulls one hero from each of the 20 folders.
+     /topics/ directory pulls one hero from each of the 34 folders.
      NO TEXT on the slides (user rule Dec 4 14:43): no credit/caption
      overlay here, and the hero images themselves carry no baked-in
-     words, letters or symbols — pure graphics only. */}}
+     words, letters or symbols — pure graphics only.
+     PROMO EXCEPTION Dec 7, 2026 (Resofactor): the .topic-promo HTML overlay
+     below (CTP Magazine Presents + the topic's branded name from
+     data/topic-brands.yaml) IS text on the slide — approved as live HTML
+     text in real Orbitron, NOT baked into the image. The hero images
+     themselves remain pure graphics. The promo is one framed unit inside
+     the hero: small "CTP Magazine Presents" credit on top, big branded
+     name below, both rows in the top ~78% of the hero. */}}
 {{ $topics := sort (where .site.RegularPages "Params.topic_page" true) "Title" }}
 {{ $anchor := .anchor }}
 {{ $ordered := slice }}
@@ -47,6 +54,23 @@
         </picture>
         {{ end }}
       </a>
+      {{/* Topic promo — one framed unit inside the hero: small presenter
+           credit on top, big branded name below (data/topic-brands.yaml).
+           HTML text in real Orbitron; pointer-events none so the slide
+           link and the rotator arrows stay clickable. Lives inside the
+           slide so it dissolves with it and changes per slide on /topics/. */}}
+      {{ $brand := index (index $.site.Data "topic-brands") $t.File.BaseFileName }}
+      {{ if $brand }}
+      <div class="topic-promo">
+        <div class="topic-promo-rows">
+          <div class="topic-promo-presents">CTP Magazine Presents</div>
+          {{/* Length class keeps long designators inside the hero: the name
+               wraps to at most 2 lines and the block can never outgrow the
+               top 78% of the banner. Thresholds are character counts. */}}
+          <div class="topic-promo-name{{ if gt (len $brand) 24 }} is-xlong{{ else if gt (len $brand) 16 }} is-long{{ end }}">{{ $brand }}</div>
+        </div>
+      </div>
+      {{ end }}
     </figure>
     {{ end }}
     {{ if gt (len $ordered) 1 }}

@@ -54,5 +54,8 @@ disableKinds = ["RSS"]
   source = "assets"
   target = "assets"
 [[module.mounts]]
+  source = "data"
+  target = "data"
+[[module.mounts]]
   source = "articles.json"
   target = "data/articles.json"
