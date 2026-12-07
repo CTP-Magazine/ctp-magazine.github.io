@@ -3,7 +3,11 @@
    and a size cycle on the existing CTPCEA button (no dropdown, no new
    button): narrow slit (default, unchanged) -> half -> full -> off ->
    narrow ... The current state persists in localStorage (ctpcea-size);
-   readers who had the old ctpcea-off=1 migrate to off. */
+   readers who had the old ctpcea-off=1 migrate to off.
+   Half and full serve REAL assets cropped from the same OIG source as the
+   slit (ctpcea-N-half.jpg / ctpcea-N-full.jpg, plus -800 mobile), centered
+   on the slit band — switching size reveals real content, never a zoom of
+   the slit. */
 (function(){
   var section = document.getElementById('ctpcea');
   var toggle = document.getElementById('ctpceaToggle');
@@ -23,6 +27,8 @@
     if(prev !== next){
       prev.classList.remove('is-active');
       next.classList.add('is-active');
+      setSlideAssets(next, currentState());
+      preloadStateAssets(next);
     }
   }
   function randomNext(){
@@ -50,6 +56,46 @@
     if(section.classList.contains('is-half')) return 'half';
     return 'narrow';
   }
+  /* Real half/full assets, derived from the narrow URL by naming convention.
+     The narrow slit is one band of its OIG source; half/full are wider
+     bands of the SAME source, centered on the slit band. The narrow URL is
+     cached on first use so swapping back never derives from a half/full URL. */
+  function urlFor(narrowUrl, state, isMobile){
+    if(!narrowUrl || (state !== 'half' && state !== 'full')) return narrowUrl;
+    var suffix = state === 'half' ? '-half' : '-full';
+    if(isMobile) return narrowUrl.replace('-800.jpg', suffix + '-800.jpg');
+    return narrowUrl.replace(/\.jpg$/i, suffix + '.jpg');
+  }
+  function setSlideAssets(slide, state){
+    var img = slide.querySelector('img');
+    if(!img) return;
+    var srcEl = slide.querySelector('source');
+    var narrow = img.getAttribute('data-narrow') || img.getAttribute('src');
+    if(!img.getAttribute('data-narrow')) img.setAttribute('data-narrow', narrow);
+    var narrow800 = srcEl ? (srcEl.getAttribute('data-narrow-800') || srcEl.getAttribute('srcset')) : null;
+    if(srcEl && narrow800 && !srcEl.getAttribute('data-narrow-800')) srcEl.setAttribute('data-narrow-800', narrow800);
+    var newSrc = urlFor(narrow, state, false);
+    if(newSrc && img.getAttribute('src') !== newSrc) img.setAttribute('src', newSrc);
+    if(srcEl && narrow800){
+      var newSrcset = urlFor(narrow800, state, true);
+      if(newSrcset && srcEl.getAttribute('srcset') !== newSrcset) srcEl.setAttribute('srcset', newSrcset);
+    }
+  }
+  function preloadStateAssets(slide){
+    var img = slide.querySelector('img');
+    if(!img) return;
+    var srcEl = slide.querySelector('source');
+    var narrow = img.getAttribute('data-narrow') || img.getAttribute('src');
+    var narrow800 = srcEl ? (srcEl.getAttribute('data-narrow-800') || srcEl.getAttribute('srcset')) : null;
+    var isMobile = false;
+    try{ isMobile = window.matchMedia('(max-width: 700px)').matches; }catch(e){}
+    var base = (isMobile && narrow800) ? narrow800 : narrow;
+    var mob = isMobile && !!narrow800;
+    ['half', 'full'].forEach(function(state){
+      var u = urlFor(base, state, mob);
+      if(u){ var pre = new Image(); pre.src = u; }
+    });
+  }
   function applyState(state){
     section.classList.remove('is-half', 'is-full', 'is-off');
     if(state === 'half') section.classList.add('is-half');
@@ -63,11 +109,13 @@
       toggle.setAttribute('title', 'CTPCEA banner: ' + LABELS[state] + ' — click for ' + LABELS[next]);
     }
     try{ localStorage.setItem('ctpcea-size', state); }catch(e){}
+    setSlideAssets(slides[idx], state);
     if(off) stop(); else start();
   }
   /* Random start on every visit (never the same strip twice in a row). */
   slides.forEach(function(s,i){ s.classList.toggle('is-active', i===idx); });
   applyState(readState());
+  preloadStateAssets(slides[idx]);
   if(toggle){
     toggle.addEventListener('click', function(){
       var cur = currentState();
