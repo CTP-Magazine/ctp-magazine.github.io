@@ -1,0 +1,84 @@
+# LinkedIn syndication allowlist — CTP Magazine
+#
+# PROVISIONAL PICKS (Dec 7, 2026) — READ THIS FIRST.
+# Resofactor decided the 10 external feeds on Dec 5, 2026, but the picks were
+# never written down (see memory 2026-12-05, "poster build — PAUSED"). These 10
+# are PROVISIONAL picks chosen Dec 7 to make the poster buildable and dry-runnable.
+# They are NOT Resofactor's confirmed picks. He MUST confirm or replace them
+# before anything posts to LinkedIn. Nothing posts until the Community Management
+# API approval lands AND he approves a test post, so there is a natural checkpoint.
+#
+# Rules (his, Dec 5):
+# - Exactly 10 external feeds. Magazine-original content does NOT count in the 10.
+# - Magazine-original pieces lead. External feeds go out as curated LINKS only
+#   (headline + 1-2 sentences + link, never full commercial text).
+# - Clearance classes: full-text feeds (public domain / CC-BY) free with
+#   attribution; abstract feeds = abstract + link; excerpt feeds = headline +
+#   a line + link, never full commercial text.
+# - Max 2 posts/day, check every 6 hours.
+#
+# `feed` must match the feed name exactly as it appears in articles.json
+# (the fetcher's feed label), so the poster can match aggregated items to feeds.
+# `terms` is one of: full | abstract | excerpt.
+
+feeds:
+  - name: "NASA Breaking News"
+    feed: "NASA Breaking News"
+    url: "https://www.nasa.gov/rss/dyn/breaking_news.rss"
+    terms: "full"
+    attribution: "Credit NASA"
+
+  - name: "NASA Image of the Day"
+    feed: "NASA Image of the Day"
+    url: "https://www.nasa.gov/rss/dyn/lg_image_of_the_day.rss"
+    terms: "full"
+    attribution: "Credit NASA"
+
+  - name: "Astronomy Picture of the Day (APOD)"
+    feed: "Astronomy Picture of the Day (APOD)"
+    url: "https://science.nasa.gov/feed/apod-basic/"
+    terms: "full"
+    attribution: "Credit NASA APOD"
+    note: "Cleared-credit items only — the fetcher's image-rights filter drops privately-held credits."
+
+  - name: "ESO News"
+    feed: "ESO News"
+    url: "https://www.eso.org/public/news/feed/"
+    terms: "full"
+    attribution: "Credit ESO"
+
+  - name: "Liberation Times"
+    feed: "Liberation Times"
+    url: "https://www.liberationtimes.com/home/rss.xml"
+    terms: "excerpt"
+    attribution: "Credit Liberation Times"
+
+  - name: "UFO Sightings Daily"
+    feed: "UFO Sightings Daily"
+    url: "https://www.ufosightingsdaily.com/feeds/posts/default"
+    terms: "excerpt"
+    attribution: "Credit UFO Sightings Daily"
+
+  - name: "The Conversation — US"
+    feed: "The Conversation — US"
+    url: "https://theconversation.com/us/articles.atom"
+    terms: "full"
+    attribution: "Originally published on The Conversation"
+
+  - name: "Frontiers in Science"
+    feed: "Frontiers in Science"
+    url: "https://www.frontiersin.org/journals/science/rss"
+    terms: "full"
+    attribution: "Cite the authors and Frontiers as the original publisher"
+
+  - name: "PLOS ONE"
+    feed: "PLOS ONE"
+    url: "https://journals.plos.org/plosone/feed/atom"
+    terms: "full"
+    attribution: "Cite the authors and PLOS ONE as the original source"
+
+  - name: "UK Space Agency"
+    feed: "UK Space Agency"
+    url: "https://www.gov.uk/government/organisations/uk-space-agency.atom"
+    terms: "full"
+    attribution: "Credit UK Space Agency"
