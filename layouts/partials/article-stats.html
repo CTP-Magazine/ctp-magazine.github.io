@@ -1,0 +1,10 @@
+{{/* article-stats.html — article totals computed at build time from the
+     published article pages themselves (content/syndicated/), so the
+     numbers move with the repo: total articles, and how many carry a
+     cleared image (front-matter `image:` set). Returns a dict:
+     {"total": N, "withImages": M}. */}}
+{{ $arts := where .Site.RegularPages "Section" "syndicated" }}
+{{ $total := len $arts }}
+{{ $withImg := 0 }}
+{{ range $arts }}{{ if .Params.image }}{{ $withImg = add $withImg 1 }}{{ end }}{{ end }}
+{{ return (dict "total" $total "withImages" $withImg) }}

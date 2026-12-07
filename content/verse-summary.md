@@ -29,7 +29,7 @@ The operating system. CTP-EOS is the CTP Energy Operating System — the Disclos
 
 ### CTP Magazine
 
-This site. A daily-updating magazine portal in the classic OMNI style, curating space, astronomy, consciousness, near-death experiences, UFOs and UAPs from 220 verified feeds — every one vetted live and cleared for what the magazine may republish. Articles refresh every 12 hours, each with its attribution and a link back to the original. The L-Files archive holds the LinkedIn record, 25,897 posts from December 2021 onward. [ctp-magazine.github.io](https://ctp-magazine.github.io/)
+This site. A daily-updating magazine portal in the classic OMNI style, curating space, astronomy, consciousness, near-death experiences, UFOs and UAPs from {{< feedcount >}} verified feeds — every one vetted live and cleared for what the magazine may republish. Articles refresh every 12 hours, each with its attribution and a link back to the original. The L-Files archive holds the LinkedIn record, 25,897 posts from December 2021 onward. [ctp-magazine.github.io](https://ctp-magazine.github.io/)
 
 ### FIN-DSP
 

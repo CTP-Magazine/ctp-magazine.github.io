@@ -1,0 +1,9 @@
+{{/* feed-count.html — the verified RSS feed count, computed at build time
+     from the canonical feed list (rss-feeds.md, the file the fetcher
+     itself reads). Counts the numbered table rows — one per verified
+     feed. When a feed is added to rss-feeds.md and the site deploys,
+     this number goes up on its own; nothing is hardcoded anywhere.
+     Deliberately NOT read from data/fetch-report.json: that file is a
+     per-run report (its feeds_total is only the feeds that run touched),
+     which is why the module used to report the wrong number. */}}
+{{- len (findRE `(?m)^\| [0-9]+ \|` (readFile "rss-feeds.md")) -}}

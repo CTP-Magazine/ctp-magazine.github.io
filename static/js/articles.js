@@ -1,22 +1,9 @@
 
-      /* Magazine Status — Feeds count loads live, no rebuild needed.
-   The count is baked in at build time as a fallback, then this fetch
-   replaces it with the latest fetch-report.json straight from the repo
-   (raw.githubusercontent serves the newest commit immediately, so the
-   number refreshes whenever the feed run updates the report — no site
-   rebuild). If the fetch fails, the build-time value stays. */
-(function () {
-  var el = document.getElementById('statusFeedsCount');
-  if (!el) return;
-  fetch('https://raw.githubusercontent.com/CTP-Magazine/ctp-magazine.github.io/main/data/fetch-report.json')
-    .then(function (r) { if (!r.ok) throw new Error('feeds'); return r.json(); })
-    .then(function (d) {
-      if (d && typeof d.feeds_total === 'number') {
-        el.textContent = d.feeds_total + ' verified RSS feeds';
-      }
-    })
-    .catch(function () {});
-})();
+/* Magazine Status counts (Feeds, Articles) are baked in at build time by
+   Hugo from the repo itself (rss-feeds.md, content/syndicated/,
+   content/topics/) — no runtime fetch overwrites them. The old
+   fetch-report.json fetch was removed: that report is per-run, not the
+   verified total, and it kept clobbering the correct build-time number. */
 
 /* Latest Articles — reads articles.json at runtime, renders cards newest
          first, with pagination and a title search over the loaded cards.
@@ -27,17 +14,10 @@
         var PAGE = 10;
         var PAGE_MIN = 4, PAGE_MAX = 60;
         var listEl = document.getElementById('articleList');
-        var countEl = document.getElementById('statusArticleCount');
         /* Pages without the Latest Articles section (e.g. /legal.html) have
-           no article list — but the Magazine Status module still shows the
-           article count. Fetch just for that, then stop. */
+           no article list — the Magazine Status article count is baked in
+           at build time, so nothing to fetch here. */
         if (!listEl) {
-          if (countEl) {
-            fetch('/articles.json').then(function (r) { return r.json(); }).then(function (data) {
-              var arr = Array.isArray(data) ? data : (data.articles || data.items || []);
-              countEl.textContent = arr.length + ' articles in the current edition';
-            }).catch(function () {});
-          }
           return;
         }
         var prevBtn = document.getElementById('artPrev');
@@ -413,7 +393,6 @@
               return db - da;
             });
             page = 1;
-            if (countEl) countEl.textContent = all.length + ' articles in the current edition';
             render();
             if (window.requestAnimationFrame) {
               window.requestAnimationFrame(function () { fitAndRender(); });
@@ -427,7 +406,6 @@
             p.className = 'art-note';
             p.textContent = 'The latest articles are loading — please refresh in a moment.';
             listEl.appendChild(p);
-            if (countEl) countEl.textContent = 'Loading…';
           });
       })();
     
