@@ -272,22 +272,6 @@
   "image_hero_eligible": false
  },
  {
-  "title": "APOD: 2026 December 7 – Deep Andromeda",
-  "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
-  "source": "NASA",
-  "publisher": "NASA",
-  "feed": "NASA Breaking News",
-  "topic": "Space & Astronomy",
-  "date": "2026-12-07T05:05:00+00:00",
-  "excerpt": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written …",
-  "terms": "full",
-  "attribution": "Credit NASA / NASA Breaking News + link",
-  "image": "https://ctp-magazine.github.io/ctp-magazine-images/images/apod-2026-december-7-deep-andromeda-c4c1d6ad/Deep-Depression-BOB-08-04-December-2008-0600Z.jpg",
-  "image_usable": true,
-  "image_credit": "Nasa",
-  "image_hero_eligible": false
- },
- {
   "title": "A Greener Anatahan",
   "link": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
   "source": "NASA",
@@ -832,16 +816,16 @@
   "image_hero_eligible": false
  },
  {
-  "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+  "title": "Parker: Sounds of the Solar Wind",
   "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
   "source": "NASA",
   "publisher": "NASA",
-  "feed": "NASA Breaking News",
+  "feed": "Astronomy Picture of the Day (APOD)",
   "topic": "Space & Astronomy",
   "date": "2026-12-06T05:05:00+00:00",
-  "excerpt": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief …",
+  "excerpt": "APOD: 2026 December 6 - Parker: Sounds of the Solar Wind Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. 2026 December 6 Parker: Sounds of the …",
   "terms": "full",
-  "attribution": "Credit NASA / NASA Breaking News + link",
+  "attribution": "Credit NASA / Astronomy Picture of the Day (APOD) + link",
   "image": "https://ctp-magazine.github.io/ctp-magazine-images/images/apod-2026-december-6-parker-sounds-of-the-solar-wind-94b19807/The-Day-the-Solar-Wind-Disappeared-from-Mars-SVS14477-MAVEN-Solar-Wind-Disappear.jpg",
   "image_usable": true,
   "image_credit": "NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Dan Gallagher, ADNET Systems, Inc./Aaron E. Lepsch, USRA/Kel Elkins, NASA/GSFC/Greg Shirah, Global Science and Technology, Inc./Cindy Starr, University of Colorado Boulder/Willow Reed, NASA/GSFC/Nancy Neal-Jones, University of Iowa/Jasper Halekas, University of Colorado Boulder/Skylar Shaver, University of California, Berkeley/Abigail Azari, UCLA/Yingjuan Ma, University of California, Berkeley/Shannon Curry, KBR Wyle Services, LLC/Walt Feimer, KBR Wyle Services, LLC/Chris Meaney, KBR Wyle Services, LLC/Jonathan North, LPI/John Blackwell, KBR Wyle Services, LLC/Kim Dongjae",
@@ -12655,22 +12639,6 @@
   "image_hero_eligible": false
  },
  {
-  "title": "NASA’s Northrop Grumman CRS-25 Mission Overview",
-  "link": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
-  "source": "NASA",
-  "publisher": "NASA",
-  "feed": "NASA — International Space Station",
-  "topic": "Space & Astronomy",
-  "date": "2026-11-24T19:09:16+00:00",
-  "excerpt": "NASA’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25, will deliver about 11,000 pounds of science and supplies to the International Space Station. The mission will be the third flight of the company’s Cygnus XL, the larger, more cargo-capable version of the …",
-  "terms": "full",
-  "attribution": "Credit NASA / NASA — International Space Station + link",
-  "image": "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-s-northrop-grumman-crs-25-mission-overview-128c5a7e/Northrop-Grumman-CRS-24-Science-jsc2026e014319-.jpg",
-  "image_usable": true,
-  "image_credit": "NASA Johnson Space Center / Dan Goods",
-  "image_hero_eligible": false
- },
- {
   "title": "Webb Reveals New Details in Supernova Remnant",
   "link": "https://www.nasa.gov/image-detail/cas-a-webb-miri/",
   "source": "NASA",
@@ -14188,22 +14156,6 @@
   "image": "",
   "image_usable": false,
   "image_credit": "NSF NOIRLab",
-  "image_hero_eligible": false
- },
- {
-  "title": "Astronauts Across Generations Share the Stage",
-  "link": "https://www.nasa.gov/image-article/astronauts-across-generations-share-the-stage/",
-  "source": "NASA",
-  "publisher": "NASA",
-  "feed": "NASA — Artemis",
-  "topic": "Space & Astronomy",
-  "date": "2026-11-09T16:56:29+00:00",
-  "excerpt": "From left: NASA astronauts Randy Bresnik, Luca Parmitano, Russell “Rusty” Schweickart, Frank Rubio, and Bob Hines onstage at the Artemis Celebration Gala at NASA’s Kennedy Space Center Visitor Complex in Merritt Island, Florida, on Nov. 6, 2026. Purpose Entertainment/Shanna Lockwood On Nov. 6, …",
-  "terms": "full",
-  "attribution": "Credit NASA / NASA — Artemis + link",
-  "image": "https://ctp-magazine.github.io/ctp-magazine-images/images/astronauts-across-generations-share-the-stage-ca5fdef3/From-left-NASA-astronauts-Randy-Bresnik-Luca-Parmitano-Russell-Rusty-Schweickart.jpg",
-  "image_usable": true,
-  "image_credit": "Purpose Entertainment/Shanna Lockwood",
   "image_hero_eligible": false
  },
  {

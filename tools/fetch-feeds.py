@@ -404,19 +404,150 @@ def extract_feed_image(elem, content_html, link):
 
 
 def apod_public_domain(item):
-    """APOD filter (Dec 7, 2026): keep public-domain items only.
+    """APOD filter (Dec 7, 2026), now the general image-rights filter.
 
-    The APOD feed carries apod:copyright / apod:credit naming the
-    rights holder. An item whose rights name a private holder is
-    privately-held imagery and must not be ingested. Keep only items
-    with no rights field, or whose rights name NASA, ESA, or public
-    domain.
+    Keep only items whose image rights/credits name a cleared holder
+    (NASA/ESA/ESO/NRAO/NOIRLab agency imagery, US government work,
+    public domain, or a Creative Commons licence). Any credit naming
+    a private holder — or an unclear credit — drops the item. When in
+    doubt, drop it. See image_rights_clear.
     """
-    rights = (item.get('rights') or '').lower()
-    if not rights.strip():
+    return image_rights_clear(item)
+
+
+# Image-rights allowlist (Dec 7, 2026): a credit naming one of these
+# is cleared for our use — agency imagery (NASA/ESA/ESO/NRAO/NOIRLab),
+# US government work (public domain by law), public domain, or a
+# Creative Commons licence. Anything else names a private holder and
+# is questionable. The list is deliberately narrow: when in doubt, the
+# item is dropped, never published.
+CLEARED_RIGHTS_TOKENS = (
+    'nasa', 'esa', 'eso', 'nrao', 'noirlab', 'noaa', 'usgs',
+    'national park service', 'cdc', 'department of energy',
+    'national nanotechnology initiative', 'public domain',
+    'u.s. government', 'us government', 'cc-by', 'cc by', 'cc0',
+    'creative commons',
+)
+
+# Feeds whose items can carry agency imagery that may be privately
+# held (photo-heavy / APOD-like feeds). The filter applies to all of
+# these, not just APOD.
+AGENCY_IMAGE_PUBLISHERS = {
+    'nasa', 'european space agency', 'esa',
+    'european southern observatory', 'eso',
+    'national radio astronomy observatory', 'nrao',
+    'nsf noirlab', 'noirlab',
+}
+AGENCY_IMAGE_HOSTS = {
+    'nasa.gov', 'science.nasa.gov',
+    'blogs.esa.int', 'eso.org',
+    'public.nrao.edu', 'noirlab.edu',
+}
+
+
+def is_agency_image_feed(feed):
+    """True for feeds whose items can carry agency imagery that may be
+    privately held: NASA, ESA, ESO, NRAO, NOIRLab, and APOD."""
+    pub = (feed.get('publisher') or '').strip().lower()
+    if pub in AGENCY_IMAGE_PUBLISHERS:
         return True
-    return ('nasa' in rights or 'esa' in rights or
-            'public domain' in rights)
+    rss = (feed.get('rss') or '').lower()
+    if 'apod' in rss:
+        return True
+    try:
+        host = urlparse(rss).netloc.lower()
+    except ValueError:
+        return False
+    if host.startswith('www.'):
+        host = host[4:]
+    return host in AGENCY_IMAGE_HOSTS
+
+
+def _rights_cleared(text):
+    """True if a rights/credit string names a cleared holder (or names
+    nothing at all — no rights stated means nothing to object to)."""
+    t = (text or '').lower()
+    if not t.strip():
+        return True
+    return any(tok in t for tok in CLEARED_RIGHTS_TOKENS)
+
+
+def extract_image_credits(item):
+    """Image credit strings for one feed item, from two sources.
+
+    1. The RSS rights field (apod:copyright / apod:credit, and any
+       <copyright>/<credit> element) — the APOD feed carries these.
+    2. Credit labels inside the item's content/description HTML. The
+       general NASA feeds carry NO per-item rights element (verified
+       Dec 7, 2026: every item's rights field is empty), so the rights
+       check alone catches nothing there — the credit lives in the
+       content: the APOD meta table ("Credit & Copyright" <th> with
+       the name in the following <td>) and "Credit: <name>" hero and
+       caption labels on NASA news items. Prose that merely uses the
+       word "credit" (e.g. "credit the Homestead Act ...") has no
+       label and is never matched.
+    """
+    credits = []
+    rights = (item.get('rights') or '').strip()
+    if rights:
+        credits.append(rights)
+    blob = (item.get('content') or '') + '\n' + (item.get('desc') or '')
+    if not blob.strip():
+        return [c for c in credits if c.strip()]
+    # NASA WordPress image credits: <div class="hds-credits">...</div>
+    # inside <figcaption>. This is the precise source — the div holds
+    # exactly the credit, e.g. "Credit: NASA" or "CSA/Joshua Kutryk".
+    # (Experiment images in a NASA article are credited to the
+    # institution/company that provided them — Lockheed Martin,
+    # Encapsulate Inc., a university — and those ARE image credits,
+    # not experiment descriptions. They are caught here, as intended.)
+    # The class token must be exactly hds-credits: the page also has
+    # a "credits-and-details" block whose nested share button would
+    # otherwise be misread as a credit ("Share").
+    for m in re.finditer(
+            r'<div[^>]*class="[^"]*\bhds-credits\b[^"]*"[^>]*>(.*?)</div>',
+            blob, re.I | re.S):
+        credits.append(strip_html(m.group(1)))
+    # APOD meta table: "Credit & Copyright" <th>, name in the <td>.
+    # The ampersand arrives HTML-encoded (&#038;), so allow any short
+    # run of non-tag text between "Credit" and "Copyright".
+    m = re.search(
+        r'credit[^<]{0,20}copyright[^<]*</th>\s*<td[^>]*>(.*?)</td>',
+        blob, re.I | re.S)
+    if m:
+        credits.append(strip_html(m.group(1)))
+    # "Credit: <name>" / "Image Credit: <name>" labels, plain text.
+    # (Fallback for feeds that don't use the divs above.) Capture stops
+    # at a sentence end, comma, or newline, and at 40 characters, so a
+    # following paragraph cannot smuggle an allowlist token into a
+    # private credit.
+    plain = strip_html(blob)
+    for m in re.finditer(
+            r'(?:image|photo|video)?\s*credits?\s*:\s*([A-Za-z][^\n.;,]{0,40})',
+            plain, re.I):
+        credits.append(m.group(1).strip())
+    # Exact-duplicate credits (same credit read twice) add nothing.
+    seen = set()
+    out = []
+    for c in credits:
+        c = c.strip()
+        if c and c.lower() not in seen:
+            seen.add(c.lower())
+            out.append(c)
+    return out
+
+
+def image_rights_clear(item):
+    """Image-rights filter (Dec 7, 2026): keep only items whose image
+    rights/credits name a cleared holder. Any credit naming a private
+    holder — or an unclear credit — drops the item. When in doubt,
+    drop it. An item with no credit signal at all is kept (nothing to
+    object to); the filter only acts on credits it can read.
+    """
+    for credit in extract_image_credits(item):
+        if not _rights_cleared(credit):
+            return False
+    return True
 
 
 def parse_feed_xml(data):
@@ -962,14 +1093,19 @@ def main():
         try:
             data = fetch_url(f['rss'])
             items = parse_feed_xml(data)
-            if 'apod' in f['rss'].lower():
-                # APOD: public-domain items only (NASA/ESA/public-domain
-                # credits); privately-held images are dropped, never
+            if is_agency_image_feed(f):
+                # Image-rights filter (Dec 7, 2026): agency feeds can
+                # carry privately-held imagery (APOD items arrive via
+                # the general NASA feeds too, with the credit inside
+                # the content, not in a rights element). Keep only
+                # items whose image credits name a cleared holder;
+                # privately-held or unclear images are dropped, never
                 # ingested blindly.
                 _before = len(items)
-                items = [it for it in items if apod_public_domain(it)]
-                print(f"APOD filter: kept {len(items)} of {_before} items "
-                      f"(public domain only)")
+                items = [it for it in items if image_rights_clear(it)]
+                print(f"Image-rights filter ({f['name']}): kept "
+                      f"{len(items)} of {_before} items "
+                      f"(cleared credits only)")
             if not items:
                 raise ValueError('no items parsed')
             kept = 0
