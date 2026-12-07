@@ -1,39 +1,9 @@
 {
-  "generated": "2026-12-06T19:37:54.050335+00:00",
-  "date_checked": "2026-12-06",
+  "generated": "2026-12-07T05:00:56.438899+00:00",
+  "date_checked": "2026-12-07",
   "feeds_total": 220,
-  "feeds_succeeded": 205,
+  "feeds_succeeded": 207,
   "feeds_failed": [
-    {
-      "num": 2,
-      "feed": "NASA Image of the Day",
-      "url": "https://www.nasa.gov/rss/dyn/lg_image_of_the_day.rss",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "num": 3,
-      "feed": "NASA — main news feed",
-      "url": "https://www.nasa.gov/feed/",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "num": 4,
-      "feed": "NASA — International Space Station",
-      "url": "https://www.nasa.gov/missions/station/feed/",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "num": 5,
-      "feed": "NASA — Artemis",
-      "url": "https://www.nasa.gov/missions/artemis/feed/",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "num": 6,
-      "feed": "NASA — Technology",
-      "url": "https://www.nasa.gov/technology/feed/",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
     {
       "num": 17,
       "feed": "Space Daily",
@@ -65,6 +35,12 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
+      "num": 35,
+      "feed": "arXiv — Quantum Physics (quant-ph)",
+      "url": "http://arxiv.org/rss/quant-ph",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
       "num": 57,
       "feed": "Everyday Astronaut",
       "url": "https://www.everydayastronaut.com/feed/",
@@ -83,56 +59,176 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 119,
-      "feed": "NASA Earth",
-      "url": "https://www.nasa.gov/earth/feed/",
+      "num": 106,
+      "feed": "Google News — extrasensory perception",
+      "url": "https://news.google.com/rss/search?q=extrasensory%20perception&hl=en-US&gl=US&ceid=US:en",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 122,
+      "feed": "arXiv — Computer Science, Artificial Intelligence (cs.AI)",
+      "url": "https://arxiv.org/rss/cs.AI",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "num": 139,
       "feed": "Undark Magazine",
       "url": "https://undark.org/feed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 193,
+      "feed": "The Past",
+      "url": "https://www.the-past.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
-  "items_fetched": 3776,
-  "duplicates_removed": 99,
-  "near_duplicates_removed": 24,
+  "items_fetched": 3802,
+  "duplicates_removed": 113,
+  "near_duplicates_removed": 27,
   "near_duplicate_groups": [
     {
-      "kept_title": "Arkansas Tornado Extreme Weather - Times Argus",
-      "kept_feed": "Google News — extreme weather",
-      "kept_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQlkwN2JLUDVfN3I1MTU3RFBMUHZpeGtPYS1zN0xVYmtzNGtFZktBb0dSQm00UVJQTWZkVl9RbTRWUlJ5dkNab1NiaWdkd3dFcnMzbVJsaTBvVXlIUzRBSDhVdllYdDFOMm1FdHNBVllqYV94dGp6S0p2emVnUlRnM2duOFhjeEo2bmU1QjkzYlU2a0JaNUg3aVFnSTNHSmRDc0dZZl9IMWZQaXVURXVoSWFoaV9LbXZVTzNiYk5R?oc=5",
-      "dropped_title": "Arkansas Tornado Extreme Weather - WV News",
-      "dropped_feed": "Google News — extreme weather",
-      "dropped_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVnQxSlRTVTlwd0V0NTdEbDJHSmN4Z3hVQTR0VXZlU2d4dXhSVDdMSEo5UnVWNDZBWDZVRjVrcDZrM0lUcmltNkRybjNTaC1RRWwyY196ZXpzM3FJRTdqZHNDSXluQTZ4TGE1OS1NU3FmNnZkRTF4bGhwNDMwQVNTNVozY3I0dkhkUU9tZ19KLTExa2tqaVVVMng4dDFTSm9qNy1CRnE1U3hUblEtREoyVXhUX2hVUQ?oc=5",
+      "kept_title": "FWC meeting over endangered species species protections - Action News Jax",
+      "kept_feed": "Google News — endangered species",
+      "kept_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWHMxQlZwRHI2MEFnanVkc3R4MVdlLWE3RnB6NVBuR1VyTFVlNTMwSi1Ga3ZILXhIVzRPVTV5VnkwQTk3ZlE3SFJMdERSWnZWRWd6WjZBVjBNQXkwWDR6cFBkNkEyaUJ2LS1tWXFvajFfcnIydXJzamJRYlZEQm1HV1ZiTEppeXRFNjBYRmR3NkN6bFkwLVNHbDlNT29YLWRCWUdpSllnVTVNOGFhbld0Nms2RDBxXzdMY2Z2UUtKeDNmWGhmYXlpV1FFWlIwcFk?oc=5",
+      "dropped_title": "FWC meeting over endangered species species protections - Yahoo",
+      "dropped_feed": "Google News — endangered species",
+      "dropped_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU1pOMW10bnhsYTFucVBCLTNRemlaeWxDWnZFS094Q2JKWnNzUUNEWVBjR0Z5Z3NjcEVPUi0tejBBMncxbmZ0Zkd0YlNhZlZpcTFiemtZTU9qRnFTbVFaTmFNT2lKRHdGVHZFRmJ1a2JRNnVHLVhrQ2x3aTcxeThpM2pXZkJhM2lQTHB6cg?oc=5",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Pyramids maintain perfect start, Petro Atlético win Angolan derby as Simba held in TotalEnergies CAF Champions League - CAFOnline.com",
+      "kept_title": "INFQ, IONQ Stocks Rise Overnight: Two Quantum Computing Companies Won $34M In UK Government Contracts - Yahoo Finance",
+      "kept_feed": "Google News — quantum computing",
+      "kept_link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM2hrUmt3VUg4ZENtY0hULVAyd3BnM3RjX2FDSF9kZ21PTUl2MzdmWE1qZTQyTXBKdkI2SEszcERqc3dhbzhqV2hBcE5tcEREanlHTkFGVVI3U25Qd0o1WXd0TGxWVVZVeE13a1plaVlra3ZmZnlwTVJOWWM3WnJ4WGFqelpnSVAyVHlNSE1OOG1KOEM1c2txTW1Dd0M?oc=5",
+      "dropped_title": "Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX",
+      "dropped_feed": "Google News — quantum computing",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "FWC meeting over endangered species species protections - Action News Jax",
+      "kept_feed": "Google News — endangered species",
+      "kept_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWHMxQlZwRHI2MEFnanVkc3R4MVdlLWE3RnB6NVBuR1VyTFVlNTMwSi1Ga3ZILXhIVzRPVTV5VnkwQTk3ZlE3SFJMdERSWnZWRWd6WjZBVjBNQXkwWDR6cFBkNkEyaUJ2LS1tWXFvajFfcnIydXJzamJRYlZEQm1HV1ZiTEppeXRFNjBYRmR3NkN6bFkwLVNHbDlNT29YLWRCWUdpSllnVTVNOGFhbld0Nms2RDBxXzdMY2Z2UUtKeDNmWGhmYXlpV1FFWlIwcFk?oc=5",
+      "dropped_title": "Conservationist urges FWC to step up protections for Florida’s endangered species after federal rule - Yahoo",
+      "dropped_feed": "Google News — endangered species",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd0s1UVlnd3BfMGVkRlBvRzM4dlBDX1IzNFgyZVdQbU9DUHVNWG1GSTJ1cTM0Q3dXQVB2UG1qTW54b1lzRTlaQkxad1VDX0NCR181bk9WczcwQnMwbW1aLTJhbzhhWnBoWUtlTVFJZ21zOFFLLTNBNG1LeXQ2bXJkSGxuSnRtSmdBTXNKSHYzWVkySFBmekdyQTBwbVpUTnhvZEhz?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "FWC meeting over endangered species species protections - Action News Jax",
+      "kept_feed": "Google News — endangered species",
+      "kept_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWHMxQlZwRHI2MEFnanVkc3R4MVdlLWE3RnB6NVBuR1VyTFVlNTMwSi1Ga3ZILXhIVzRPVTV5VnkwQTk3ZlE3SFJMdERSWnZWRWd6WjZBVjBNQXkwWDR6cFBkNkEyaUJ2LS1tWXFvajFfcnIydXJzamJRYlZEQm1HV1ZiTEppeXRFNjBYRmR3NkN6bFkwLVNHbDlNT29YLWRCWUdpSllnVTVNOGFhbld0Nms2RDBxXzdMY2Z2UUtKeDNmWGhmYXlpV1FFWlIwcFk?oc=5",
+      "dropped_title": "Conservationist urges FWC to step up protections for Florida’s endangered species after federal rule - Action News Jax",
+      "dropped_feed": "Google News — endangered species",
+      "dropped_link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcG5JczZUTlVBQmRJZTA5UGk5TlVBcFpHWU5fTTMxempWMDI2OXpqSmNpeF9RcHBZSXFEUmd5REdRRWxVZ0ZRWTkxUWxzSEJfZG9FdC1LSGRxOWYxVlRVOUFHUjVKR2tIdW4wVHg3V2ZKZk9pTTBzS0FydVk2QllRYXYwNDYtcWZaNjd1OEM4Q3BWRVNSZVl2RU81anM3czNPWHg5RjVYS25MalJxR0FBeUdJNzU5ZzFqYTlnQzdibTJEc0NRdXFDQ1VZZHhsOWNqQWNXYUtrbmFFbzhWdEFqZ0QzTmNLUUJRTGtsdG50TGpCd1XSAYcCQVVfeXFMUG5USDNxX1A4RldfVC1EUVBYWnl6NGgyT05QSTdZeUNaV0hyNER5a2FxMWJMei1HaEJBb3dJb0RBcWRRc3oyMVdaLXN0NkFOQlNHNmhOOXZnUHUzYWJXMS1ZeEpsZUw4REs4ZWZnZmpzd1pqbGxqN25XdmZKRWg1cFRHencwakY0aS1zZlNpMWd6ZXNNSGlsSFk5QTE2bUxJbFNHVFFYelV1V0NqR0FqSlJ1LV9RQlFWbWp5WDE5RlVJV190VFd4Ujk0VXlwcGRQM002Q1RWWVV2UjdhelZuaklfNnNYVkswTlA4X295MGZzYnc0NEt1UDBZVkVBbHByZHFnajNKdnc?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "IonQ Wins £12.9 Million ($16.7 Million USD) UK ProQure Contract to Build 256-Qubit OCTET System at NQCC - Quantum Computing Report",
+      "kept_feed": "Google News — quantum computing",
+      "kept_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNGZLNFhEdlFvNFNhNmFuMDd1R2ExRGpxVlZBR2NIOVNZbDZCSnJwWVc0eExEaWoxSHF5b3dQalg0eHlJT2FfeWwtYUdTUVlwMzlQVUg4YnV5QzRYbWtEUEZNYjJxYnFLY0JEakZmelliX24xSXhPcXFyVEt5SGM5RXlYRnpHdWx4a0ZfTVgza1Z1VzJBSTJMalJnUVI4N1liWnRCb1hHRjZPV1VLYWh2R2R4UmY4QVk2YVBOZ09KWnMxYTBJOW1TY3dUSmYxeTdJ0gHWAUFVX3lxTE90UVJMWUVyQ1p1VTVzOW5qYkQycHpzNzRoTXRlalBhUzNrbzRFLVlIT1Y0bUtqZEI2cjNFN19LRGlvWGNCRldPcjVub2hqajhHT1J5a3B0cFVjN3B0Q0JqWXVYTjB0Zl93c2RQUzZiUHM0QWMwdmxDbk8tSFdXeE5hdUF0QjZtcjJKbEZnUXp2ajQxMFpQdTlpeUUzTThvbGVJUEtVS3NiYjFWWUIxU0IxX2p2SnVNWldKdU5zc094bTB4cVlfWjFYUHptMmNPY1EwV2IyMWc?oc=5",
+      "dropped_title": "Infleqtion Wins £14 Million ($18.2 Million USD) UK ProQure Contract to Build 1,000-Qubit Dual-Species Neutral-Atom System - Quantum Computing Report",
+      "dropped_feed": "Google News — quantum computing",
+      "dropped_link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMkllODdUMUVpTldhV2NRVnJoT3VGUE9URG5EZkNreEVTcDRhR1ZxeWhfM2h2enA1YlZVQlhzQjNKTjhoXzN4bmZXaUFuV0xZSWJwV1pJUXZoNFVUcjlWejRjcnZLT0NrenJmR1hyS08wNmwzY1JrczZzX0lmdHlGSHdWRmZZeHlNS282UGpYN0FWaVc0LUVQVHRQM2J1MHRlVmx1ZmNxcE1uc21SVGE2aTZHNW40bXh5Y2pmUnNzYndUZVlhRDd3Z25NemdfVUloT3Ezelo4WlVmUkFxWGhGMkJSZVVlT1HSAewBQVVfeXFMT0UxUFJjeTVVcDkxbG5oUzJNd1I1YUxGVC10a0g0SXU4bjd6c0tnY2M1RkMtN0Nsem91STZzWGh1eXNTeXhGV2VqdjBHeW9ZT1hyREF1Y3ppMnV6Zkc1VjBKcnJQOUlJenpCN3V4UUJnVUxGV2RKQm9GaXY2QzNJMTg3QmlQVkc0YWt1VEhSLXdGNldnLUZJaEtmckpxMmpxc1hLT20yYURXR2hScWx3eXUwRloyOUJHSXFMY2VvWEplX0RycTdzQnhUUG5Ka1Nhb2g3Zzd0Qy1pdUNPZm1kNjJTcmVsSGdNV1RlRGk?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Daily Horoscope for December 07, 2026 - Sun Sentinel",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM2NUY21SQVRhZTd6UUZ1QWJLZ0RySUNxMUJCS2Z6UWxGYnVTZmZHOE9qaEN4NktUdkJaN3VmeUFYdWlBbW9PeDEtN3kwQU0yNlVLbWtubkhURHM1VEkwYzRnX2FtaHpOWHVXTmpjSlpjLXhrc0hseDhWa0U5Q0czWUJNUQ?oc=5",
+      "dropped_title": "Daily Horoscope for December 07, 2026 - Chicago Tribune",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQXhqQ0tmalZuN1BIVTZnTlJVbDUyRU51TVVSUl80eTN3NTVZMzl3dm9SOWdORFBTczlRM08yZ0ZpbDE2cmMyZTFFS2xDclZ6cVV3T0JLY1pvMXRGV1EzSTI5c3FMOGhPVzJaT19VaV9BRjlaMDVFV002ZjB6R2NYbU0zVjNHZw?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Gaia observes the movements of galaxies—millions of light-years away",
+      "kept_feed": "Phys.org — Space News",
+      "kept_link": "https://phys.org/news/2026-12-gaia-movements-galaxies-millions-years.html",
+      "dropped_title": "Gaia observes the movements of galaxies—millions of light-years away - Phys.org",
+      "dropped_feed": "Google News — astronomy",
+      "dropped_link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MUl9UeE0tTDRDbXNsN04tZ0c5UlRhRzJTUW5GejdUSGZJd2JETUdGVDBvR0FQdzdkaTctQk53Xy10YmRuSWc4aHo5TnpiSmh5WDRSTE94aVFrZVBLeXZXZF90V1hBeG85U2lSWmM2azhWYTU0MUZaNzRaOVNmZw?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "1 Reason Alphabet Could Be the Best Quantum Computing Stock to Buy Before 2027 - Yahoo Finance",
+      "kept_feed": "Google News — quantum computing",
+      "kept_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZFJzX3M3N3I2Q0VXMmpfNWRGYUpkdy02QnBheUNZRmdiLVZzS09rMkhpbFg1WmtQWVJhcVBPSFhuRmNxTWRlTC1fc0hqOE11eUZ6MkNnZG9IeG9GYnFhZXhmZFpWQjlDQUhqSFRRVTZxTUJLUXJMb0t2TzV3NTJ3OFMybTBTN09WN21VbVFUblo2MmdLdkxsdQ?oc=5",
+      "dropped_title": "1 Reason IBM Could Be the Best Quantum Computing Stock to Buy Before 2027 - Nasdaq",
+      "dropped_feed": "Google News — quantum computing",
+      "dropped_link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTU9adGN5ZVZ6NG5mck9ka29ucDI2MVEtZjZFbWt4TlBLd052WGxYa2F1c2FCUXd5TTJ6VDV6QzZtUkNPNU10d2UtemxNT19GbXlvYThtNU81M3p4UGs3cGpmb2tBOGFJVDBKUFlMRkRoLWpSb09WTHJ6WXFWY1hrWXEwdmRNcVJLTFB6SGVnb3gtR0wxQ0E?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "1 Reason Alphabet Could Be the Best Quantum Computing Stock to Buy Before 2027 - Yahoo Finance",
+      "kept_feed": "Google News — quantum computing",
+      "kept_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZFJzX3M3N3I2Q0VXMmpfNWRGYUpkdy02QnBheUNZRmdiLVZzS09rMkhpbFg1WmtQWVJhcVBPSFhuRmNxTWRlTC1fc0hqOE11eUZ6MkNnZG9IeG9GYnFhZXhmZFpWQjlDQUhqSFRRVTZxTUJLUXJMb0t2TzV3NTJ3OFMybTBTN09WN21VbVFUblo2MmdLdkxsdQ?oc=5",
+      "dropped_title": "1 Reason IBM Could Be the Best Quantum Computing Stock to Buy Before 2027 - The Motley Fool",
+      "dropped_feed": "Google News — quantum computing",
+      "dropped_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYkloVGdscXdhNHMwTGFiVVRNdHdyd2FIYTJlYzRIVDlVcnN2Y2Y2NFFfYmJoUlhqemlvUGJRQ3dqa203N3o2X2d6UktONE5aOWVsWFJvMGlSYjRicHpRV2duWkplLWRHRmpFZS1XRWVaOWt6ZVBlWjlMWDdzNGptQTBtYW8tUjFtSjh2bzNRUGd1Z0VybkQ4V1ZLM256Qm5rTzl4VllRN3BxTzczWEctRGkzd3IyT0U?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Bay Area communities prepare for more extreme weather as El Niño season ramps up - Yahoo",
+      "kept_feed": "Google News — extreme weather",
+      "kept_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbDhEMU9wek9Ka0FpTGk1MXlZSFV1bk5wV0FJMDBPaF84cFBWNHZzbUYxQzk2dHY2eDBXTXRQVU1FZHd4WWRXNXlNbDcyRTk2c3lKT2l1S0VPdU9QYlNEbmJIb2hxSXVhRHo1ZUtHVXY3b21VYjUyVmtrVjMxY29TWVg5S20yOWQzbTk3bEMySXMwZUlyNG1aQUdGeTBnQQ?oc=5",
+      "dropped_title": "Ecuador El Niño Extreme Weather - WV News",
+      "dropped_feed": "Google News — extreme weather",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVTlKOFh0Sm5UY01yUGFUWHZxeEFNNVlvdW1DLW1qSTVTWDlLNVFFSHRoLTgzR0dDNDZyT2V0UkxNRkVxeWxDaWgwaHdsZVVxRmpQNGpRYkFNbUlUdWRfV2pURG5GLXFUbVhoWHc4NmtMcjJvUEtYTlY5bnFGTTVuWDdMU2ltLXVhcDV0OXZnRFVudy1LVEFPNlNpLURXLTE2QVdaN1d1YThNVFJFM1hMRTc2T29pbS1S?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Egyptian Premier League Table, Fixtures & Results – Al Ahly, Zamalek & Pyramids - 懂球帝",
       "kept_feed": "Google News — pyramids",
-      "kept_link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOb3pTOGYxOUdKVWRuVTJTWGxlODFmZ3Q0Y3RnZm5sNEZILThSUHI3VHQ1MDIwX010SDFIdlkycTUzc1dVbnJSeEJ6bXFTQVFJRlgwVVViRXFWTEhjWjNta3JoQ1lGMEZjTF9WUURFZUJzU0ZXUmJnTVFkZ3RJWEF2NEtvRlFYVDlOb3l0cTRIM0U2WU53SmFuTUwzaVN2aEtpUVFtRlUwU0k4REgyMW9ndVZUVXpHWV9rdGRSb0lWM2pJUkVZZ3Jobml0c1NsbWp5TkRfMHV0OVlrSlhkS3pKVnltSE91S3kxOTVUdmRGbXFEeDliTV9LUUNZckZSZw?oc=5",
-      "dropped_title": "Match facts: Horoya v Pyramids (CAF Champions League) - Egyptian Football - Sports - Ahram Online",
+      "kept_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92UGY2S2ZhQkxyaXFMLXdnSHNhaXkybmpYamRWVXFNd25JOGNuckREZm1MNldhUG1YRkxBRzFaRVhsNU5lc0h3MVhLcVR5U3ZyUG52Zm5uUjNkX1N3X1k0ajRabEdNcDBj?oc=5",
+      "dropped_title": "CAF Champions League: Pyramids FC thrash Horoya 3-0 - Egyptian Gazette",
       "dropped_feed": "Google News — pyramids",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVlFrSExHdklBb1hadGhrVmhtSHp6MjQ3XzNlZ012SEFtOHZoM0RSWGJRU2hlMFpNdEhFLXo5d1NHX0RaRlI2MVRuNm55WG9HQXVZblZRbjhqd3h0NXhrVDF1M3puZ05YZ0laT1RZMzJyWGhtOFg2cl9Ld2cyWk0tQ2hKcjdUNW9WQ2E4S3RYSHRZdFRuUGRTSEpVOGhmb1I2WGk2OWZiQU1LTUsyUVZEcVk2VQ?oc=5",
+      "dropped_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNlUzOE9FcUNrVzRmWTdxcTBlTFZHY3Z3WnlWVHFaRU1vTVJFd2hTMWpESGM2WWNPQ2VRQ3RyVzBTbDV1X3JuR3dCVk83cmJPUUtuNk5YdzNVUGZSQlJISzBiVGVrLV9zLUkyQXo3U25fRjBIekVFMFQ3c3RGaEtOa2NRcXRJLTlqb2h1MWNLdkI?oc=5",
       "signal": "aggregator-event"
     },
     {
-      "kept_title": "The South Braces for More Tornadoes After Severe Storms Battered the Region - The New York Times",
-      "kept_feed": "Google News — extreme weather",
-      "kept_link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNnZvdWdzWFZTQk9KbGVWb05RR2ZIbHVjWFFpUld3VURUVDVMR1g2dUlvZ1l1OEhCVjk3Vy0yRUlJdkFJRk9TbWhwN293TGN4aGlxV1hxUFVFNEFCY0dkcjNlZXVTY0JiSHVGU0U0OVdwWjV4d2JQYkNQQ2lIaGJoSDlPNmlwbWFaVUJhaWZwOA?oc=5",
-      "dropped_title": "Severe weather heads east after tornadoes hit the South - ABC News - Breaking News, Latest News and Videos",
-      "dropped_feed": "Google News — extreme weather",
-      "dropped_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcGMyM0cyRFJXT1Nwb2xIX2VJbXhZa0ZqZjdiVWl0azVYSC1Ld0xSbGVCTVRYT19GV2o1Y1lvVVMwM09HZUVlMGtxSzRmVmJfU1IzbmpzT0pnbnVKWmxwaEEyaEFGaWtFcU5GSG16QmlVNFZKSkw0NWV6S2xKVVVUXzBzd3FVejVDUEd5cGtDQXNHdnNIcDRWc9IBngFBVV95cUxNMklpU0dyQV8xZWNBOXJxdmhGNnZ3ejFFcC1ITFNwWHVFcGQ5UUNROGluSHVmTmhUN29xVFFXaFBIWXByeWxTVnZJdl82SXF5bC0zRFlxMWdIaHY4dHN2aGxxaElfVnRIcmZTOVl0SDVrODBvV0UzdllQeW1iaTROUFk5U0M3bUpKdzN2LXNVSXBHc2hkaDlwa1EybTVoZw?oc=5",
+      "kept_title": "[Longevity & Generations] When Longer Lives Delay the Transfer of Wealth - Economy.ac",
+      "kept_feed": "Google News — longevity",
+      "kept_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sRldsZ0dnS0N2NldabmdDbkxQRGVRQ1hHWTBVR2llOWVJb2xWaEpIdGdaYzZBejhiTVhtLV9jcVRTU0pfTjBrcG45d09ySjNPMG43ZW1jMVBhZw?oc=5",
+      "dropped_title": "[Longevity & Generations] The Public Return on Longer Lives - Economy.ac",
+      "dropped_feed": "Google News — longevity",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mc196NldBOG5RYm9oTk04UTlnWlZiZ09GeUt5UVdwSlBjOEhFOWRNdDAyWXFBQ1luSEpDQktkMUloOVdqWGhLeVk2SEMtTE0yVHhaamUwTDludw?oc=5",
       "signal": "aggregator-event"
     },
     {
-      "kept_title": "Tornadoes, damaging winds, hail shift east Sunday - The Weather Channel",
-      "kept_feed": "Google News — extreme weather",
-      "kept_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPazVnT0pFbFFnMEYzVk5CSS00U3lmTHNxRjZGY1R3b29TRjl2UUdWSjB1b1FvVmlQWTNGUWxvT291Z1Y1SnhoREVPV0FXTVFVV2NwVDNEYmtPT1BZSFhZRjQzY01kb3JibVN3bllrQWZqcV9pZlhLazdvN1JNc09qdzdIZmNXaVdHT0pNZlo5Rm9VcGd1?oc=5",
-      "dropped_title": "Cross-country storm charges toward East Coast with heavy rain, damaging winds and tornado threat - FOX Weather",
-      "dropped_feed": "Google News — extreme weather",
-      "dropped_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY2ZHM3U3V21EbHFZVklOOTd4TWRXR192dDVKTEhDODRSQndUalpleVJaZ3V5Ui01SlUtX3NnSm5xNU03WkpRSmZtc1hVR1VJalJCMXhvczhyR0JMY1NNMmpZWkJxdDZTODBVZ0xGQTJQcUF1RHhsZEJrekJMZVI2aVdsWm9ZbG5IZXFzOVZtMzFpR1BUNktHQ09oQdIBoAFBVV95cUxQQlZ4d2tpZExoVUZDMHBYSkZMbEM2MWpJV3dtbWNOa2FKTXo4UTJmejE4REc2VFpTMEUyU2NxSThVX0ppTm4zSUk1cDAwanRubjFnNEhhb0hyVnRyaWVEdmZCbXVnUmxlX25LbUJKR1ZhaUdTTDVCdFJNbGR3aWZOWTFMMUJLNF9uUklwa1lnTXdpM3lha05iTGtQazdYRkxw?oc=5",
+      "kept_title": "Daily Horoscope for December 07, 2026 - Sun Sentinel",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM2NUY21SQVRhZTd6UUZ1QWJLZ0RySUNxMUJCS2Z6UWxGYnVTZmZHOE9qaEN4NktUdkJaN3VmeUFYdWlBbW9PeDEtN3kwQU0yNlVLbWtubkhURHM1VEkwYzRnX2FtaHpOWHVXTmpjSlpjLXhrc0hseDhWa0U5Q0czWUJNUQ?oc=5",
+      "dropped_title": "Horoscope Today: Daily astrological predictions for December 07, 2026 - The Times of India",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPV01QRkZVMm5Bd0RQWDlGRjRLZEVsNTAwWmlROVJoVnAwZ3pjN3ZSdk9mSjRrOWNLYmZqay05LWxZclpjQUpybDdGek5OdWVBUEl5TUgwcE0yM0ZEMUhUeld0b1JqSFNkTDIxOXpCdWFsWGhQMVRzOGdveU1jRnBGMDR5MmJ5bklsNEVYbVEwWU9VQkdUbEJ1ekhUcFJXRlpsOF9wU3h6UFhhcUFXN2VVWjNNLXpkd0NSNXNUY2xvQUZSS1QyNURoRm14ZnZ4SnFERjVnSmwxNmZTU2dLaGRVNFp5RdIB6AFBVV95cUxNZEl2RVpDZEhjZ1FMcTJGUzI0UjczcXpQMElHdXVyY3Utc1hDOG5ZUm16MG15UHVDdG5BNElILUlSV0YtdGhXUV9pNXVFZFFuT0dBRmxIUXlXQXR5VVRJSkJsMXFsM2NSZFRncGdmVHhHREV0RDM1TkxzTnBsLVhSSEJFY0tYMHJsUjMtaVUwNTIxYkZtN19jVFNDMEtJZjl2aUpqYnBmRnozT3luRFJLdWtiUWtvN2JpZjM5dVhPZVR0eGFXS2VUTHEyNm9qYm8tTFlyTmhFMGtwem80Q1dDUmphUHNpWWxr?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Climate Change Made the El Niño Drying Out Guanacaste Six Times More Likely - The Tico Times",
+      "kept_feed": "Google News — climate change",
+      "kept_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNakFMb3VNX1VYTVYycUh4NHNNanR6V2daUHJKdW90dk85cmdaRDhjX1JBcWZhRXpzcjU2QVl4VmFLbDM0SEtyUTEza2RmV1E5UFlRZWRoU0VCbU9OQWgwWThkOTBvZlNwMWo5MXlrbzNjRUxhR2NFQXkyci1CelY3VFdUZnctWmNhMVZDcw?oc=5",
+      "dropped_title": "Opinion: The view of climate change from Savoonga brings with it a call to action - Anchorage Daily News",
+      "dropped_feed": "Google News — climate change",
+      "dropped_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeml2YnV2LXZYdjFDa2I3NFVodlp4SEVENkNpRl9neFBfdFFTNE14d3dyUkFicG1KWjBQakRTS24xQjRkWFBJSjgtclJiSU9GVkc0emlWaGVmRUdJMzBOSVRKR1NEX0VyWkU1VXgxVzFHcE15OUxWSEtwd0RjMWhEQ3U2SHF2NXRLakJYaVZiLV9SMy02WWlmd2JxdWxraFNYS0tWVHd0ZjlQQmlxaWRSc3JNdm5OM3VYTXc2QUh3?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "China Launches First Commercial Space Station",
+      "kept_feed": "Futurism",
+      "kept_link": "https://futurism.com/space/china-commericla-cargo-space-station-azspace",
+      "dropped_title": "China Launches First Commercial Space Station - Futurism",
+      "dropped_feed": "Google News — space",
+      "dropped_link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xNE5lSzBwUWtIV0RRMExOZV8yMW5MdFAxZGllRUFWYTV4ZVJYZ0VNVHlHZ05GckhvZTI0ZjlsQTliZ0xaRjA4MmhNMi0yN29ZMHJrTEtUX2V4aktqZHFkb2NhUXZUYk5UcHRUWlZFbko2dV9HMzhiT0twNA?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "De-stress: Meditation offers life’s panorama",
+      "kept_feed": "Bing News — meditation",
+      "kept_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b163d76bf984c1c890961e9e560a0ef&url=https%3a%2f%2ftimesofindia.indiatimes.com%2ftoi-blogs%2ffrom-toi-print%2fde-stress-meditation-offers-lifes-panorama%2farticleshow%2f136512107.cms&c=21497991972463335&mkt=en-us",
+      "dropped_title": "Peaceful flower meditation: Relaxing music and serene floral scenes for stress relief",
+      "dropped_feed": "Bing News — meditation",
+      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b163d76bf984c1c890961e9e560a0ef&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fmusic%2fpeaceful-flower-meditation-relaxing-music-and-serene-floral-scenes-for-stress-relief%2fvi-AA2ddVcX&c=17721167094307473564&mkt=en-us",
       "signal": "aggregator-event"
     },
     {
@@ -148,15 +244,6 @@
       "kept_title": "TotalEnergies CAF Champions League 2026/27 fixture: Horoya AC vs Pyramids VAR update - CAFOnline.com",
       "kept_feed": "Google News — pyramids",
       "kept_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORXlBc1MtX0htcWdJSVpnY0QtOXFtNnZXTzBhMDhHZzNnMWdSLXJ0TU1remlJa3BIcHpOc0JERWM2a2x3MnJscUZrUE1yM0lJQWhzbTBnUm1JWmJXRmY4SWRnYzRiLU1xQTRUNGdGRV81WVA4bGhicThZR3hGUUh2cWZMdmEzUHZoRW9hT2lBUF81eVN4bEFwOXl1YkhvVjF3R25QTExUM2xfNGlqb19iUGEyd28?oc=5",
-      "dropped_title": "Before kick-off: CAF spring an unexpected surprise on Pyramids - شبكة تواصل الإخبارية",
-      "dropped_feed": "Google News — pyramids",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JR0FwRUhzSnRFWU5fREktX1hYSTZNdVVwZ3ByZTExY2U1c2JWSFhwQXBHOFVMWHc3a0pIb2FEQ1BvUjA0ZVV0b1pjckJJMU9jVGww?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "TotalEnergies CAF Champions League 2026/27 fixture: Horoya AC vs Pyramids VAR update - CAFOnline.com",
-      "kept_feed": "Google News — pyramids",
-      "kept_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORXlBc1MtX0htcWdJSVpnY0QtOXFtNnZXTzBhMDhHZzNnMWdSLXJ0TU1remlJa3BIcHpOc0JERWM2a2x3MnJscUZrUE1yM0lJQWhzbTBnUm1JWmJXRmY4SWRnYzRiLU1xQTRUNGdGRV81WVA4bGhicThZR3hGUUh2cWZMdmEzUHZoRW9hT2lBUF81eVN4bEFwOXl1YkhvVjF3R25QTExUM2xfNGlqb19iUGEyd28?oc=5",
       "dropped_title": "Before kick-off: CAF spring an unexpected surprise on Pyramids - Goal.com",
       "dropped_feed": "Google News — pyramids",
       "dropped_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcG5ocUpWM2QtbjBJajMySVdHNUM2aVd1eWppQ2d3ZDBaSmhqWG5zcjNHakVFYnUxQThqMWxuUlhjRlZyR3E3T05uQzBlZnNOVzRSSW5OY2Ntemo0NGhaMGZXRk91b1lEUElEbGlkTzlQMEFqM2k3c0hOT3FHYjFMa1R4dzcwZXFSN2pQYnA5X0trSmRLakpzM01mOVloZFp0Zi1xTldmTjR4Qjd6NlRN?oc=5",
@@ -165,11 +252,38 @@
     {
       "kept_title": "The case for a philosophy class - The Duke Chronicle",
       "kept_feed": "Google News — philosophy",
-      "kept_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xMUUydHlpT01uRzJ6NHhhUmtjdkduTTZTOWtWQVQyUHZGWWJzTWtGVS03SVp4QnlUVFh2SklESTJBcEhZNkJBOWJXeUN5dXl4eHl4R21xMTY3UG04S2dhS0JvRmlzUmlaSWNPNmJMRTNBVFFz?oc=5",
+      "kept_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xY0ZhU1dVem9TR2JEanZEOVVDeXc0QXUxdnVhek9DdEFDd3NtSzBpcTZqem9QZ256eW5XTE9jTXd2YlhzZm9LMzJPU2liTlpxLUtqSF9LYThwYS1hWFZ3UFVtRGdVdmdKYUMtNFZZSQ?oc=5",
       "dropped_title": "A N.J. high school student makes the case for teaching philosophy to kids | Opinion - NJ.com",
       "dropped_feed": "Google News — philosophy",
       "dropped_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYU1laE9aOFFPQzJOMHgxM3U1RmczQjk4REkxYjcyazFWbjVsNU4xYnh0UW9KRXZVeGlrQVR0UVRXeFFhNS1HUkFNOFRJRXc5SFlCS0tsSFFwRXE5QnFQV3RUZ21KRU9RN09hbTZub0xQeFJxLVdEdzM4UzFhNE1hX0FOLTItNmRkU3dTQUVOaHctUV9XZ1M3dWVTNWM1RXNKbHkwT25hZEhLY1lLVlByUXU5aFNJVVYta1d3?oc=5",
       "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "TotalEnergies CAF Champions League 2026/27 fixture: Horoya AC vs Pyramids VAR update - CAFOnline.com",
+      "kept_feed": "Google News — pyramids",
+      "kept_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORXlBc1MtX0htcWdJSVpnY0QtOXFtNnZXTzBhMDhHZzNnMWdSLXJ0TU1remlJa3BIcHpOc0JERWM2a2x3MnJscUZrUE1yM0lJQWhzbTBnUm1JWmJXRmY4SWRnYzRiLU1xQTRUNGdGRV81WVA4bGhicThZR3hGUUh2cWZMdmEzUHZoRW9hT2lBUF81eVN4bEFwOXl1YkhvVjF3R25QTExUM2xfNGlqb19iUGEyd28?oc=5",
+      "dropped_title": "LIVE: Horoya vs Pyramids | CAF Champions League - beIN SPORTS",
+      "dropped_feed": "Google News — pyramids",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN0hUcjhUMWxqNnNicnl3c2dZMkxMbzJfWEp5RHo2d3N0VmQtZjNNQWV2a190ZDRiOGVqbzdjZWpFZl9Qd3lJeldLUDNKVnBNR1pYeUpGbnFsZ3JydEJIU1BPaVU5S3BoekFZcUx2dm5ORGdZVVljN2ItMi1sbHNaMGxONFBaX3lKQ0wyVVNRSzRfS21XRGRuZ3AtMXBvTE9ENEpXa3VqS3lJeWZjc2VMMGNUTUtWQ1dXZFdJdGFxZ2pTcm8?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "TotalEnergies CAF Champions League 2026/27 fixture: Horoya AC vs Pyramids VAR update - CAFOnline.com",
+      "kept_feed": "Google News — pyramids",
+      "kept_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORXlBc1MtX0htcWdJSVpnY0QtOXFtNnZXTzBhMDhHZzNnMWdSLXJ0TU1remlJa3BIcHpOc0JERWM2a2x3MnJscUZrUE1yM0lJQWhzbTBnUm1JWmJXRmY4SWRnYzRiLU1xQTRUNGdGRV81WVA4bGhicThZR3hGUUh2cWZMdmEzUHZoRW9hT2lBUF81eVN4bEFwOXl1YkhvVjF3R25QTExUM2xfNGlqb19iUGEyd28?oc=5",
+      "dropped_title": "Horoya vs Pyramids Highlights: Egyptian Side Cruises to 3-0 Victory to Stay Top of Group D - beIN SPORTS",
+      "dropped_feed": "Google News — pyramids",
+      "dropped_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVWYzQ29SUmJvc1pjSHZIUV9QbkJBTG52OTcwal9KZHVpRzk3RHZ1SmNhN1FiZmRraTIxV1JmanE4WGFOdnFyTnNzcUhvbVBWNk9QcnFGX0tCaU96dEZEUzdteC1qZnVvdF9CbjgtYkt0UV9FMzV2Q0picEtjNnY0VE92N2NtMGxmMXZIaF9OSXlpYmZUczZyMnZZdmVOMVUwWWdnWjdJWnVNTU0zVkp5Z1FpeXJfTGhrazdhN0g5aFk0U1JmUmxVOXFOV3RCNzdoYnpV?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Rare Texas bison jump shows Southern Plains hunters drove herds off the same cliff for 3,000 years",
+      "kept_feed": "Phys.org — all science",
+      "kept_link": "https://phys.org/news/2026-11-rare-texas-bison-southern-plains.html",
+      "dropped_title": "Rare Texas bison jump shows Southern Plains hunters drove herds off the same cliff for 3,000 years - Phys.org",
+      "dropped_feed": "Google News — archaeology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12bEs1MmgxZXBHaWNMb183OG1jYmpxQXdUUzdYazBMN1YtQkZKS2NyVDZDdjA4Y3lDRi01bDdQWGI1SFRWUVQ2S0ZCY21aQmU2MEFrZm5RX2d4T1RpR3J3d255NDRLSWF4UGhld3hZYzRGcGR3SGc?oc=5",
+      "signal": "title-similarity"
     },
     {
       "kept_title": "Letter to the Editor: How climate change is affecting our state - Arizona Daily Sun",
@@ -181,13 +295,13 @@
       "signal": "aggregator-event"
     },
     {
-      "kept_title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
-      "kept_feed": "Space.com",
-      "kept_link": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
+      "kept_title": "Day 6 of the 2026 Space Telescope Advent Calendar: A 'Superbubble' at the Heart of a Nebula - The Atlantic",
+      "kept_feed": "Google News — space",
+      "kept_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR3A0dEUzclJ2ZmNLYzNPbWhZSXF2eHp1N1gzMzRIcVo2SkRKVVBTTFdIRUkxa3g1Sm9hSzV1RWtpVmFCeDg0dEJCVno2MC1TMzY5Q3RQczhiYTJDek1ObFc2WEM3RVpCRERhWXo2RkxhTnBUOXVWclFjajVWZG9hRDBfZjg2ZlhxR1lNYWFPWDJBNGl2LWdBSlJYNkY4RUJBbHpSV1BsMk4zdUlKeVpmMVN0WXdtM1FJR3lDZUpTWGQ?oc=5",
       "dropped_title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station - Space",
       "dropped_feed": "Google News — space",
       "dropped_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPczNXVGVXOS1VOElMcC1xVlV6VUhTVklIUE91azZ6R0M2Y1VCY1BqRzhuaF9td1IwLUZNOV81WUtrTFlzMjdvXzlCd3hEUEtLTXAyZVJLMWM2VmVRV2hjQlJSY3BXSmJObVlCR1ExUlBlbktvVllOQVBzaThZMGpkRHZ3?oc=5",
-      "signal": "title-similarity"
+      "signal": "aggregator-event"
     },
     {
       "kept_title": "Weekly Horoscope from December 6 to December 12: What to Expect for Your Sign - TODAY.com",
@@ -196,15 +310,6 @@
       "dropped_title": "Your Horoscope for the Week of December 6 - Cosmopolitan",
       "dropped_feed": "Google News — astrology",
       "dropped_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRnBhb0hpMGp5cEktRkxUVGtjWjJmWEUwS3JvbkN0UTZRX2hpaTNvMks1NFprX1d1a2dveERoSURJRDI3WUF1MHdORlY5MDZ1T2hXaDl1Z2JLdnBjb3dEUzlmRVFGY1hnX183bFdXNzhsZ3JTTm5Ldk1XdWZneENLNElEOW95LVNCM3c?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Weekly Horoscope from December 6 to December 12: What to Expect for Your Sign - TODAY.com",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ0Y5QVEtVnJkRWZCTkhkN0ZPeUpGODlOSEV3STQyUnNwcm93TVNUOE9ENVIwcHMxRktscVo3bnFhclZVZEFxU3VXMXMxOUdTbEI1VHZ3aDFUTWliV01GWW9DRkdWQlU0UklZT3hlX2k2YktFYUVBMnVIb24zWDFsdjRwaW5CVHJYajdHbDJ3TldabXc5VlRpdDVvUQ?oc=5",
-      "dropped_title": "Gemini Horoscope for December 6, 2026 - Yahoo",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0X0p3UnNxSlV3VV9fS0VQMjJwbG5RV3RzS0taTElQVGJwUm42XzJ2ZW1WMDFheWxsVWZJdGpMRjBPREVMMlVFU19rYl9DTW9SaTRaM3NyblRWQTRQTld2YWVPMUtUWXJZd1hVaGFHdDBuZw?oc=5",
       "signal": "aggregator-event"
     },
     {
@@ -217,15 +322,6 @@
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Do black holes destroy information?",
-      "kept_feed": "Space.com",
-      "kept_link": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
-      "dropped_title": "Do black holes destroy information? - Space",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmNIM1Npc1ZUOVFheGJEYTRBV1lvM2QyZDI3S1NkS25CRW11MWFjWEN0Sk9HWGFST0dsZDFCNEhLd1d6NF8zWmFjb1FFb3dNak1hQzdzY3gxWThoYlFJMFpTclZmZEdxcURFR2J6YnMyX21fOWVVQzNMWmhhOW9pTUg1OS0?oc=5",
-      "signal": "title-similarity"
-    },
-    {
       "kept_title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
       "kept_feed": "Wired — Science",
       "kept_link": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
@@ -233,120 +329,39 @@
       "dropped_feed": "Google News — space",
       "dropped_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQnp0TzV0YkpOOVVWMlBtaWgyVVFkeEhhRzM1TEZqbkd1SHVzbzVmOUlLMDNWZVF1SjJ1SWplckhWdU0yQlMxMDN3YTlCN1hFZ0FIX2JPSlFKcFVkYUNIZEtNQzdkUzBqNWYwaHdZNmhzRldhWGFvMzZsTkFGbHNtcmp0UlZvcjQ1OVRiSWh2Um9YLU1ubTNnOFpabEU4dlpMNVc4dGV3?oc=5",
       "signal": "title-similarity"
-    },
-    {
-      "kept_title": "State DOT Seeks Input On Statewide Rural Wildlife Crossing Study - Aberdeen Insider",
-      "kept_feed": "Google News — wildlife",
-      "kept_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR29FN0xGVjZVQjVoeUQ3MUQ4STg5bC1kODFicmEtNTRRS3JBc1EzaHp1bk1fa1FmSHRFV2tVMHh4SmVtM2hnSlU4Sng2b2Q5b1FWQm5YZ0gtNTlKQTVkTFotSWc2Zk9vWkZXZlpBb0N4VFR5TVBkdlZEblE1Z1lDMl9zdEl6bjEza2plbnN3emhsa1hNdHo5TA?oc=5",
-      "dropped_title": "The world’s largest wildlife crossing is opening near Los Angeles - Inquirer.com",
-      "dropped_feed": "Google News — wildlife",
-      "dropped_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS0tad3NLN2t2YzIwS0dFSkNNN2RjYXZQSTgzRWVFQTZWdnNja0drazVLdmpDNkRBMTJSd0k1cTV6emlLODZKWUYtMEhlN0RmdzFzSE5yemM4bWpnaGVLMHVDNDZlTURYVmlta2UzZDhEaGEzXzBCbm1oRlNlUEtpcm1HaFlBMVVCRU1hZjc0ZHlvdHdqMjl5RTZNbTVVeEtpcTJrZDJpaTZrZjRrTE1Qc01SOEg?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Your Weekly Horoscopes by Madame Clairevoyant: December 6–12 - The Cut",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWdPU0dFTUFlRlFtbEN4bldnY0NUZXBzTW1GdkRLVmZVUkI0NDM3b0Vma2ZPV3gxX2pncDRPcUdrMGFVeVB5dmFzVThZblMyZW1HNEYwUGViU1oxX0ROMUtCekJwVmZic2JEellkU1lqQW03MUNXd0ZiNjAtTVF2dXlpVmRQRVVFSUY2UDRPRjZuUDNKSGVrYmx3?oc=5",
-      "dropped_title": "Horoscopes Today, December 6, 2026 - USA Today",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMWtmaE5NOGhwak1oeFRUT01WNnJ0RWpUcGJNRFVCcDRuVVN0UjBHcGJrNUZrQklLeTJnVGJGamYwMzhBdXJnVjBOR0lDTzdfVE1KQTQ2cXRrRmkwaDhIdDZ4Ykx6enVkLWJkaVM4TkMydDl2d0d2d3JnMzRRWE13NWp0eGtiQUhDWEdfd2w1YkM?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "ABC Is Developing a TV Series Based on Sandra Bullock’s Critically Panned 2007 Thriller Premonition - Creepy Catalog",
-      "kept_feed": "Google News — premonition",
-      "kept_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVpiWEJMTmNlbkowZzVCWVJwSEhHbmhzRUFXMmpMaURSS3RURHNxdzRCUzhFLWxjbEg5LUhzWXBFNFlKbkdWU2lCS1JmRkp4SXRRQW41RWQ5R2RCZ3dJN0o2VmhzLUVoMWtXYlRUQmp2SEh2Q1lENjNwQkU5TDNTZVJQN0NOaHFQWUZwVmV3TXJWemxvU0k5bF9Ndjl4RjJOUzN0eTY1M2JvbXU1eUI2ZFkzZ2hDa0ZpNW14amR6SHZMNWM?oc=5",
-      "dropped_title": "ABC Develops Sandra Bullock Thriller Premonition Into TV Series - cwibc.co.id",
-      "dropped_feed": "Google News — premonition",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CM2J1clY4bkxlNkhidkl1RHR3c1BWclhZY1lVMG56X3NJcnJHbURrdEQtVmRPUDJSdFlEREhRMHBRaWxxRXpsbEkzZVQ5blNNWmpwY0hSX0NfMWlxc2w3eXVpd0daY3hv?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Harvard Business School Is Teaching … Spirituality? - The New York Times",
-      "kept_feed": "Google News — spirituality",
-      "kept_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43cHhmdnhQQ3FTSkhDQlZDMmg2NEQyS1dObGVFcXJ1ckROSTFXQk5UdzF2YzZ5QllQdk1xcDNEdloxOTMyZ29HLUZGVWw0UnppQlhITWs4RThxbEkwTzgwT05UdVZLbnhxVHIwdXE2blpqUTBvWnV5VXJHeHg?oc=5",
-      "dropped_title": "Harvard Business School Is Teaching … Spirituality?",
-      "dropped_feed": "Bing News — spirituality",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15b9831dca48c59c28a4813655d930&url=https%3a%2f%2fwww.nytimes.com%2f2026%2f12%2f06%2fbriefing%2fharvard-business-school.html&c=12552477482698027653&mkt=en-us",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
-      "kept_feed": "Space.com",
-      "kept_link": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew",
-      "dropped_title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
-      "dropped_feed": "Bing News — space",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15b9828ed44d649316e8b051901d99&url=https%3a%2f%2fwww.space.com%2fentertainment%2fspace-movies-shows%2fstar-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew&c=14886905141785875143&mkt=en-us",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
-      "kept_feed": "Space.com",
-      "kept_link": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
-      "dropped_title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
-      "dropped_feed": "Bing News — space",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15b9828ed44d649316e8b051901d99&url=https%3a%2f%2fwww.space.com%2fspace-exploration%2fon-this-day-in-space-december-6-2026&c=10475734331431372052&mkt=en-us",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Do black holes destroy information?",
-      "kept_feed": "Space.com",
-      "kept_link": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
-      "dropped_title": "Do black holes destroy information?",
-      "dropped_feed": "Bing News — space",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15b9828ed44d649316e8b051901d99&url=https%3a%2f%2fwww.space.com%2fastronomy%2fblack-holes%2fdo-black-holes-destroy-information&c=4644038401542166294&mkt=en-us",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "UK Government Awards Over £140 Million ($181.8 Million USD) Across 11 Quantum Computing Firms Under ProQure Phase 1 - Quantum Computing Report",
-      "kept_feed": "Google News — quantum computing",
-      "kept_link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPT0VpUE9Ob2N5SzFyUjFGM0lBMEs4ZE9KZTN3Y201ZUsyOVEwZmZRNlc4SkhscUhUUlZNYzdYT2I0MThheDhRRkNpeFRwWDRyVTV3RHp0OF93UlhmZmJiZzZVTTFiX2dYMHRxNzdTUG5QMVVyR3dabVQ2dnNZNGtCMHUzVFdKX1RDc1B4SUpTb0tsWGtCek92c01KQ1hablZudlJZcFRadTVmczZSX1FTN2IwTVpsc3RzRFVoRDEwZG5jRU85ZHNUbE00TEFpNjFneGZLcDZqTUszaS1rSlpaLdIB5gFBVV95cUxQWXJsSExOMWlPaDI1Mmx6WWZURXFudlVqSGFzdlZ3eUJjQzNFaGJDeDFVeFdEbWRnWWxyckVoYlJKSF9PQVBXRXdGUkJPZmJ2V1d3U3dMdXJVOHFXQ2hlLVZBcjg4WjJFa0pyZ1BiSnJKRlNJZGppNjB4N3FWbjBDU0dhamFsaWkyYVRYcy1EQVJ3RWJQVnYybXRhcjFEeTZnTnRmYzB5czZudXBJcUxTa0xWdE91aXB4RWExR21YT3hubHhUQW4zUF9ES3JZY0Vsd3NPTVVUeEo2T0pHN2VVTDdEYTIxZw?oc=5",
-      "dropped_title": "IQM Selected to Lead £14 Million ($18.2 Million USD) UK ProQure Consortium for Superconducting Quantum Testbed - Quantum Computing Report",
-      "dropped_feed": "Google News — quantum computing",
-      "dropped_link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcFFpMkExTXRLQTRYR1RlYklqdDJBUFZCcmRrbURVUHNzTGhyTkRWY0lkLTVlT21xNk5qTEd1dlJwcmQ3TmFTc2cxTF9CTWQ3THdfb1QwRlYtYmoyTjg1SHJXeE9TWEk4c3NEWmVYX0l1cC0yRGhuQTRJSUhJajlYejRtZWFXOVQ1NG93czR3Rmk4N1l0cUJicnNsc0JlMldHVEJIY0J3R1R4WEhfWm5mRDI4T3Jab3ljcENwUmxXbTNCbktBQXJtVURjV1V3LUlJbjlxeXoxSGNpZ9IB3wFBVV95cUxOa0ZpY1hpUFo0YW91SHJnZjdRZEpqT1pWNXh0S1BmYjNHUEtOMEdYQ09fNm9EN1dNY01LenNESFR2VlI5TC1meXhfR2ROdjhoa2p5RzVSM2JGVnRVVFUtR3h6T083NjhnTGVnc1piNktIQnFxNW93d0ZZYTloZEVyUl93XzAxZXp4dGhxeVR0Q0xDR2JLQXY5Q2d0X0xseUZJa05qUFIzYjZBamQ5QlBUT01sWWpDZFhPczdiV0EwdjNuV0haTFV6aEphVEkwRE1FNG1GQW45V2hfN3A3ZW1Z?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "The Sky Today on Sunday, December 6: Galaxy Perseus A glows",
-      "kept_feed": "Astronomy Magazine",
-      "kept_link": "https://www.astronomy.com/observing/the-sky-today-sunday-december-6-2026/",
-      "dropped_title": "The Sky Today on Sunday, December 6: Galaxy Perseus A glows",
-      "dropped_feed": "Bing News — astronomy",
-      "dropped_link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15b9833c1645ab932ee855bb4cedf7&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthe-sky-today-on-sunday-december-6-galaxy-perseus-a-glows%2far-AA2iXNJv&c=7686018813986518405&mkt=en-us",
-      "signal": "title-similarity"
     }
   ],
-  "articles_written": 276,
+  "articles_written": 273,
   "excerpt_over_limit": 0,
-  "images_logged": 101,
+  "images_logged": 110,
   "images_usable": 0,
   "images_hero_eligible": 0,
   "terms_breakdown": {
     "full_text": 1,
     "abstract": 0,
-    "excerpt": 275
+    "excerpt": 272
   },
   "topic_breakdown": {
-    "Archaeology & Ancient History": 1,
+    "Archaeology & Ancient History": 0,
     "Arts & Culture": 0,
-    "Consciousness": 19,
-    "Contemporary Spirituality": 4,
+    "Consciousness": 20,
+    "Contemporary Spirituality": 5,
     "Energy & Sustainability": 0,
     "Environment & Climate": 10,
     "Futurism & Transhumanism": 1,
-    "Health & Wellness": 2,
-    "Mindfulness": 0,
+    "Health & Wellness": 3,
+    "Mindfulness": 2,
     "Nature & Wildlife": 0,
     "NBIC": 0,
-    "Near-Death Experiences": 7,
+    "Near-Death Experiences": 4,
     "Oceans & Marine": 0,
     "Paranormal & Psychic": 6,
     "Philosophy & Ethics": 0,
     "Physics & Preprints": 1,
-    "Science & the Future": 190,
-    "Space & Astronomy": 27,
-    "Technology & AI": 1,
-    "UFOs & UAPs": 7
+    "Science & the Future": 185,
+    "Space & Astronomy": 28,
+    "Technology & AI": 0,
+    "UFOs & UAPs": 8
   },
   "articles_without_topic": 0
 }
