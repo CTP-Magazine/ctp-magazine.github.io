@@ -160,6 +160,12 @@
     }
     try{ localStorage.setItem('ctpcea-size', state); }catch(e){}
     setSlideAssets(slides[idx], state);
+    /* The strip height changes with the state — re-measure the site
+       chrome height now, so the docs sidebar / right column tops
+       (which follow --ctp-chrome-height) track the real chrome
+       instead of the stale narrow value. Without this the sidebar
+       and right column overlap the nav strip after a size change. */
+    if(window.__ctpMeasureChrome){ try{ window.__ctpMeasureChrome(); }catch(e){} }
     if(off) stop(); else start();
   }
   /* Random start on every visit (never the same strip twice in a row). */
