@@ -28,7 +28,7 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 .ctpsci-more{font-size:14px;}
 </style>
 
-<div class="ctpsci-acc">
+<div class="ctpsci-acc" id="archaeology">
 <button type="button" class="ctpsci-acc-head" aria-expanded="true">Archaeology &amp; Ancient History <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body">
 <p><strong>The category.</strong> Archaeology and ancient history — digs, discoveries and the deep human past.</p>
@@ -36,7 +36,7 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/archaeology-ancient-history/">More in the Magazine: Archaeology &amp; Ancient History »</a></p>
 </div>
 
-<div class="ctpsci-acc">
+<div class="ctpsci-acc" id="arts">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Arts &amp; Culture <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
 <p><strong>The category.</strong> Arts and culture — art, music, books, film and the life of the imagination.</p>
@@ -44,7 +44,7 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/arts-culture/">More in the Magazine: Arts &amp; Culture »</a></p>
 </div>
 
-<div class="ctpsci-acc">
+<div class="ctpsci-acc" id="consciousness">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Consciousness <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
 <p><strong>The category.</strong> Consciousness science, mind and brain research, meditation, spirituality and the science beyond materialism.</p>
@@ -53,7 +53,7 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/consciousness/">More in the Magazine: Consciousness »</a></p>
 </div>
 
-<div class="ctpsci-acc">
+<div class="ctpsci-acc" id="spirituality">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Contemporary Spirituality <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
 <p><strong>The category.</strong> Spirituality and consciousness in the present day — practice, belief and the science beyond materialism.</p>
@@ -61,7 +61,7 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/contemporary-spirituality/">More in the Magazine: Contemporary Spirituality »</a></p>
 </div>
 
-<div class="ctpsci-acc">
+<div class="ctpsci-acc" id="energy">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Energy &amp; Sustainability <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
 <p><strong>The category.</strong> Energy and sustainability — power, renewables and building a world that lasts.</p>
@@ -69,7 +69,7 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/energy-sustainability/">More in the Magazine: Energy &amp; Sustainability »</a></p>
 </div>
 
-<div class="ctpsci-acc">
+<div class="ctpsci-acc" id="environment">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Environment &amp; Climate <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
 <p><strong>The category.</strong> The planet's climate and environment — Earth science, weather and the changing climate.</p>
@@ -77,7 +77,7 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/environment-climate/">More in the Magazine: Environment &amp; Climate »</a></p>
 </div>
 
-<div class="ctpsci-acc">
+<div class="ctpsci-acc" id="futurism">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Futurism &amp; Transhumanism <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
 <p><strong>The category.</strong> Futurism and transhumanism — the shape of what's coming and the future of the human.</p>
@@ -85,7 +85,7 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/futurism-transhumanism/">More in the Magazine: Futurism &amp; Transhumanism »</a></p>
 </div>
 
-<div class="ctpsci-acc">
+<div class="ctpsci-acc" id="health">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Health &amp; Wellness <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
 <p><strong>The category.</strong> Physical health, fitness, nutrition, sleep and exercise — the body, as reported.</p>
@@ -93,7 +93,7 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/health-wellness/">More in the Magazine: Health &amp; Wellness »</a></p>
 </div>
 
-<div class="ctpsci-acc">
+<div class="ctpsci-acc" id="mindfulness">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Mindfulness <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
 <p><strong>The category.</strong> Meditation, awareness, stress, resilience and the psychology of well-being — the mind, as reported.</p>
@@ -101,7 +101,7 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/mindfulness/">More in the Magazine: Mindfulness »</a></p>
 </div>
 
-<div class="ctpsci-acc">
+<div class="ctpsci-acc" id="nature">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Nature &amp; Wildlife <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
 <p><strong>The category.</strong> The living world — wildlife, ecosystems, animals and plants, as reported.</p>
@@ -109,7 +109,7 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/nature-wildlife/">More in the Magazine: Nature &amp; Wildlife »</a></p>
 </div>
 
-<div class="ctpsci-acc">
+<div class="ctpsci-acc" id="nde">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Near-Death Experiences <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
 <p><strong>The category.</strong> Near-death experiences, as reported by the two NDE organisations with live feeds — IANDS and the Institute of Noetic Sciences.</p>
@@ -117,7 +117,7 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/near-death-experiences/">More in the Magazine: Near-Death Experiences »</a></p>
 </div>
 
-<div class="ctpsci-acc">
+<div class="ctpsci-acc" id="oceans">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Oceans &amp; Marine <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
 <p><strong>The category.</strong> Oceans and marine life — the seas, their creatures and the science of the deep.</p>
@@ -125,7 +125,7 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/oceans-marine/">More in the Magazine: Oceans &amp; Marine »</a></p>
 </div>
 
-<div class="ctpsci-acc">
+<div class="ctpsci-acc" id="paranormal">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Paranormal &amp; Psychic <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
 <p><strong>The category.</strong> The paranormal and the psychic — clairvoyance, telepathy, out-of-body experience and the unexplained, as reported.</p>
@@ -136,7 +136,7 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/paranormal-psychic/">More in the Magazine: Paranormal &amp; Psychic »</a></p>
 </div>
 
-<div class="ctpsci-acc">
+<div class="ctpsci-acc" id="philosophy">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Philosophy &amp; Ethics <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
 <p><strong>The category.</strong> Philosophy and ethics — the big questions, argued in the open.</p>
@@ -144,7 +144,7 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/philosophy-ethics/">More in the Magazine: Philosophy &amp; Ethics »</a></p>
 </div>
 
-<div class="ctpsci-acc">
+<div class="ctpsci-acc" id="physics">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Physics &amp; Preprints <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
 <p><strong>The category.</strong> Physics preprints and research news — arXiv papers, Physics World, Fermilab, Nature Physics and the journals.</p>
@@ -152,7 +152,7 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/physics-preprints/">More in the Magazine: Physics &amp; Preprints »</a></p>
 </div>
 
-<div class="ctpsci-acc">
+<div class="ctpsci-acc" id="science">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Science &amp; the Future <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
 <p><strong>The category.</strong> General science, futurism, deep tech and the shape of what's coming — the wider science story.</p>
@@ -160,7 +160,7 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/science-future/">More in the Magazine: Science &amp; the Future »</a></p>
 </div>
 
-<div class="ctpsci-acc">
+<div class="ctpsci-acc" id="space">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Space &amp; Astronomy <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
 <p><strong>The category.</strong> Spaceflight, astronomy, exoplanets, telescopes and the search for life beyond Earth — from NASA, ESA, ESO and the space press.</p>
@@ -168,7 +168,7 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/space-astronomy/">More in the Magazine: Space &amp; Astronomy »</a></p>
 </div>
 
-<div class="ctpsci-acc">
+<div class="ctpsci-acc" id="technology">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Technology &amp; AI <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
 <p><strong>The category.</strong> Technology and artificial intelligence — computing, AI research and the machines we build.</p>
@@ -176,7 +176,7 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/technology-ai/">More in the Magazine: Technology &amp; AI »</a></p>
 </div>
 
-<div class="ctpsci-acc">
+<div class="ctpsci-acc" id="ufos">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">UFOs &amp; UAPs (CTPcraft) <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
 <p><strong>The category.</strong> UFO and UAP sightings, disclosure, government records and the phenomena themselves — the evidence, as reported.</p>
@@ -195,6 +195,17 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
       if (body) body.classList.toggle('hidden', open);
     });
   });
+  // Expand the section named in the URL hash, so sidebar CTPSci links land on it.
+  var hash = (window.location.hash || '').slice(1);
+  if (hash) {
+    var acc = document.getElementById(hash);
+    if (acc && acc.classList.contains('ctpsci-acc')) {
+      var h = acc.querySelector('.ctpsci-acc-head');
+      var b = acc.querySelector('.ctpsci-acc-body');
+      if (h) h.setAttribute('aria-expanded', 'true');
+      if (b) b.classList.remove('hidden');
+    }
+  }
 })();
 </script>
 
