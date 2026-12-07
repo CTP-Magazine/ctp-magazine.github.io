@@ -1,6 +1,9 @@
 /* CTPCEA — CTP Conscious Energy Activator.
-   Random 10-second rotator over the ten eye-slit strips, with "< >" arrows
-   and an on/off toggle persisted in localStorage (default ON). */
+   Random 10-second rotator over the 26 eye-slit strips, with "< >" arrows
+   and a size cycle on the existing CTPCEA button (no dropdown, no new
+   button): narrow slit (default, unchanged) -> half -> full -> off ->
+   narrow ... The current state persists in localStorage (ctpcea-size);
+   readers who had the old ctpcea-off=1 migrate to off. */
 (function(){
   var section = document.getElementById('ctpcea');
   var toggle = document.getElementById('ctpceaToggle');
@@ -11,6 +14,8 @@
   var timer = null;
   var reduceMotion = false;
   try{ reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){}
+  var STATES = ['narrow', 'half', 'full', 'off'];
+  var LABELS = { narrow: 'narrow slit', half: 'half size', full: 'full banner', off: 'off' };
   function show(n){
     var prev = slides[idx];
     idx = (n + slides.length) % slides.length;
@@ -31,24 +36,42 @@
     if(reduceMotion || section.classList.contains('is-off')) return;
     timer = setInterval(function(){ show(randomNext()); }, 10000);
   }
-  function isOff(){
-    try{ return localStorage.getItem('ctpcea-off') === '1'; }catch(e){ return false; }
+  function readState(){
+    try{
+      var s = localStorage.getItem('ctpcea-size');
+      if(s && STATES.indexOf(s) !== -1) return s;
+      if(localStorage.getItem('ctpcea-off') === '1') return 'off';
+    }catch(e){}
+    return 'narrow';
   }
-  function applyOff(off){
-    section.classList.toggle('is-off', off);
+  function currentState(){
+    if(section.classList.contains('is-off')) return 'off';
+    if(section.classList.contains('is-full')) return 'full';
+    if(section.classList.contains('is-half')) return 'half';
+    return 'narrow';
+  }
+  function applyState(state){
+    section.classList.remove('is-half', 'is-full', 'is-off');
+    if(state === 'half') section.classList.add('is-half');
+    else if(state === 'full') section.classList.add('is-full');
+    else if(state === 'off') section.classList.add('is-off');
+    var off = (state === 'off');
     if(toggle){
       toggle.setAttribute('aria-pressed', off ? 'false' : 'true');
       toggle.classList.toggle('is-off', off);
+      var next = STATES[(STATES.indexOf(state) + 1) % STATES.length];
+      toggle.setAttribute('title', 'CTPCEA banner: ' + LABELS[state] + ' — click for ' + LABELS[next]);
     }
-    try{ localStorage.setItem('ctpcea-off', off ? '1' : '0'); }catch(e){}
+    try{ localStorage.setItem('ctpcea-size', state); }catch(e){}
     if(off) stop(); else start();
   }
   /* Random start on every visit (never the same strip twice in a row). */
   slides.forEach(function(s,i){ s.classList.toggle('is-active', i===idx); });
-  if(isOff()){ applyOff(true); } else { start(); }
+  applyState(readState());
   if(toggle){
     toggle.addEventListener('click', function(){
-      applyOff(!section.classList.contains('is-off'));
+      var cur = currentState();
+      applyState(STATES[(STATES.indexOf(cur) + 1) % STATES.length]);
     });
   }
   var prevBtn = document.getElementById('ctpceaPrev');

@@ -1537,6 +1537,35 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
    1920x231 (800x96 mobile), so the height follows the width by aspect-ratio. */
 .ctpcea { position: relative; width: 100%; aspect-ratio: 1920 / 231; overflow: hidden; background: #000; }
 .ctpcea.is-off { display: none; }
+/* Size cycle (CTPCEA button): narrow is the default slit above — untouched.
+   Half is 2x the slit height, full is 4x. The strip images cover-crop to
+   fill, so the taller states zoom into the artwork. */
+.ctpcea.is-half { aspect-ratio: 1920 / 462; }
+.ctpcea.is-full { aspect-ratio: 1920 / 924; }
+.ctpcea { transition: aspect-ratio .35s ease; }
+/* CTP Magazine lockup on the half and full states only, lower right.
+   Locked format: Orbitron CTP over MAGAZINE, both lines sharing the same
+   left/right ink guides (CTP 30px/900 = 70px ink; MAGAZINE 11px/700 with
+   .56px letterspacing = 70px), thin rule between spanning the same
+   guides, small Arial TM above the rule at the right edge. White
+   lettering. Hidden on the narrow slit — narrow is untouched. */
+.ctpcea-brand { display: none; position: absolute; right: 16px; bottom: 14px; z-index: 4;
+  color: #fff; text-align: left; pointer-events: none; }
+.ctpcea.is-half .ctpcea-brand, .ctpcea.is-full .ctpcea-brand { display: block; }
+.ctpcea-brand-top { font-family: "Orbitron", sans-serif; font-weight: 900; font-size: 30px;
+  line-height: 1; letter-spacing: 0; color: #fff; text-shadow: 0 1px 5px rgba(0,0,0,.65); }
+.ctpcea-brand-mid { position: relative; margin: 10px 0 5px; }
+.ctpcea-brand-rule { height: 1px; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.6); }
+.ctpcea-brand-tm { position: absolute; right: 0; bottom: 3px; font-family: Arial, sans-serif;
+  font-size: 8px; line-height: 1; letter-spacing: 0; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.65); }
+.ctpcea-brand-bot { font-family: "Orbitron", sans-serif; font-weight: 700; font-size: 11px;
+  line-height: 1; letter-spacing: .56px; color: #fff; text-shadow: 0 1px 5px rgba(0,0,0,.65); }
+/* Full state reads larger; mobile reads smaller. Anchored to the corner. */
+.ctpcea.is-full .ctpcea-brand { transform: scale(1.35); transform-origin: bottom right; }
+@media (max-width: 700px){
+  .ctpcea-brand { transform: scale(.62); transform-origin: bottom right; right: 10px; bottom: 10px; }
+  .ctpcea.is-full .ctpcea-brand { transform: scale(.85); transform-origin: bottom right; }
+}
 .ctpcea-slide { position: absolute; inset: 0; opacity: 0; transition: opacity 1.2s ease; pointer-events: none; }
 .ctpcea-slide.is-active { opacity: 1; pointer-events: auto; }
 .ctpcea-slide.is-leaving { opacity: 0; }
