@@ -23,15 +23,35 @@
   function randomDelay() { return 9000 + Math.random() * 13000; }
 
   /* ---------- image pool ---------- */
-  var pool = [];            /* { src, href, alt, external } */
-  var visible = {};         /* src -> true while shown in a cell */
+  var pool = [];            /* { src, href, alt, external, key } */
+  var visible = {};         /* canonical key -> true while shown in a cell */
+  var reserved = {};        /* canonical key -> true while picked but not yet committed */
+
+  /* Canonical identity for an image. The same photo can reach the pool
+     under two different URLs — its full-size URL and its -800 variant
+     (or an absolute vs a relative path) — and the initial grid cells
+     carry the full-size URL in their img src while the pool carries the
+     -800 variant. Without canonicalisation those are treated as two
+     different images, so the same photo lands in two cells at once
+     (the Cosmo-disc duplicate, Dec 7 2026). Stripping the -800 suffix
+     and the scheme/host makes one photo one key. */
+  function canonical(src) {
+    if (!src) return '';
+    var s = String(src).split('?')[0].split('#')[0];
+    s = s.replace(/-800(\.[a-z0-9]+)$/i, '$1');
+    s = s.replace(/^https?:\/\/[^\/]+/i, '');
+    s = s.replace(/^\.\//, '').replace(/^\//, '');
+    return s.toLowerCase();
+  }
 
   function addEntry(src, href, alt, external) {
     if (!src) return;
+    var key = canonical(src);
+    if (!key) return;
     for (var i = 0; i < pool.length; i++) {
-      if (pool[i].src === src) return;
+      if (pool[i].key === key) return;
     }
-    pool.push({ src: src, href: href || '#', alt: alt || '', external: !!external });
+    pool.push({ src: src, href: href || '#', alt: alt || '', external: !!external, key: key });
   }
 
   /* Hero pool, scraped from the live page (never hardcoded): every hero
@@ -140,9 +160,16 @@
     if (!pool.length) return null;
     for (var tries = 0; tries < 25; tries++) {
       var e = pool[Math.floor(Math.random() * pool.length)];
-      if (!visible[e.src]) return e;
+      if (!visible[e.key] && !reserved[e.key]) {
+        /* Claim it NOW. The pick used to stay unmarked until the swap
+           committed (after the preload plus the 580ms fade), so two
+           cells flipping near-simultaneously could pick the same image.
+           Reserving at pick time closes that window. */
+        reserved[e.key] = true;
+        return e;
+      }
     }
-    return null; /* every candidate is on screen — skip this round */
+    return null; /* every candidate is on screen or claimed — skip this round */
   }
 
   function doSwap(cell, next) {
@@ -164,8 +191,9 @@
       }
       var srcEl = cell.querySelector('source');
       if (srcEl) srcEl.parentNode.removeChild(srcEl);
-      if (oldSrc) delete visible[oldSrc];
-      visible[next.src] = true;
+      if (oldSrc) delete visible[canonical(oldSrc)];
+      visible[next.key] = true;
+      delete reserved[next.key];
     }
     if (reduceMotion) { commit(); return; }
     cell.classList.add('is-flipping');
@@ -182,8 +210,18 @@
     if (!next) { schedule(cell); return; }
     /* Preload first — the fade only starts once the new image is in hand. */
     var pre = new Image();
-    pre.onload = function () { doSwap(cell, next); schedule(cell); };
-    pre.onerror = function () { schedule(cell); };
+    var settled = false;
+    function release() {
+      if (settled) return;
+      settled = true;
+      delete reserved[next.key];
+      schedule(cell);
+    }
+    pre.onload = function () { if (settled) return; settled = true; doSwap(cell, next); schedule(cell); };
+    pre.onerror = function () { release(); };
+    /* Safety: a preload that never settles must not hold the image
+       hostage forever — release the claim after 15s and move on. */
+    setTimeout(release, 15000);
     pre.src = next.src;
   }
 
@@ -196,7 +234,7 @@
   /* ---------- start ---------- */
   cells.forEach(function (cell) {
     var src = currentSrc(cell);
-    if (src) visible[src] = true;
+    if (src) visible[canonical(src)] = true;
   });
   seedHeroPool();
   loadArticlePool();
