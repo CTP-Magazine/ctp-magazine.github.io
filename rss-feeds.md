@@ -1,19 +1,21 @@
 # CTP Magazine — RSS Feed List
 
-**Compiled:** 2026-11-19; updated 2026-12-05 (91 feeds added); updated 2026-12-07 (109 feeds + 3 Nature exceptions + 21 distro news added). Every URL below was verified live by fetching it and confirming it returns valid RSS/Atom with items. Nothing here costs money, needs a sign-up, or needs a royalty payment to *read*. The syndication column is about what you may *republish* — that is a separate question, and it is where the rules bite.
+**Compiled:** 2026-11-19; updated 2026-12-05 (91 feeds added); updated 2026-12-07 (109 feeds + 3 Nature exceptions + 21 distro news + 5 Nature journals + APOD added). Every URL below was verified live by fetching it and confirming it returns valid RSS/Atom with items. Nothing here costs money, needs a sign-up, or needs a royalty payment to *read*. The syndication column is about what you may *republish* — that is a separate question, and it is where the rules bite.
 
 ## Summary
 
-- **Total verified feeds: 353** (129 + 91 added 2026-12-05 + 109 added 2026-12-07 + 3 Nature exceptions + 21 distro news added 2026-12-07)
-- **Full text allowed: 41** — NASA (8 feeds, public domain), ESO (CC BY 4.0 press releases), The Conversation (CC BY-ND 4.0), Frontiers (13: Science, Astronomy & Space Sciences, Psychology — Consciousness Research, Human Neuroscience, Ecology and Evolution, Environmental Science, Marine Science, Neuroscience, Robotics and AI, Computer Science, Computational Neuroscience, Bioengineering and Biotechnology, Nanotechnology — all CC-BY), PLOS (3: ONE, Computational Biology, Biology — all CC-BY), CDC Online Newsroom (public domain), NOAA (public domain), US Department of Energy (public domain), National Nanotechnology Initiative (public domain), plus Quantum (CC-BY 4.0), NSF News (public domain), DARPA News (public domain), UK Space Agency (Open Government Licence), ESA Blogs / DESY / Symmetry / NRAO / NOIRLab (free reuse with credit), KFF Health News (CC BY-NC-ND 4.0), MIT News — AI (syndication with attribution line).
+- **Total verified feeds: 359** (129 + 91 added 2026-12-05 + 109 added 2026-12-07 + 3 Nature exceptions + 21 distro news + 5 Nature journals + APOD added 2026-12-07)
+- **Full text allowed: 44** — NASA (8 feeds, public domain), ESO (CC BY 4.0 press releases), The Conversation (CC BY-ND 4.0), Frontiers (13: Science, Astronomy & Space Sciences, Psychology — Consciousness Research, Human Neuroscience, Ecology and Evolution, Environmental Science, Marine Science, Neuroscience, Robotics and AI, Computer Science, Computational Neuroscience, Bioengineering and Biotechnology, Nanotechnology — all CC-BY), PLOS (3: ONE, Computational Biology, Biology — all CC-BY), CDC Online Newsroom (public domain), NOAA (public domain), US Department of Energy (public domain), National Nanotechnology Initiative (public domain), plus Quantum (CC-BY 4.0), NSF News (public domain), DARPA News (public domain), UK Space Agency (Open Government Licence), ESA Blogs / DESY / Symmetry / NRAO / NOIRLab (free reuse with credit), KFF Health News (CC BY-NC-ND 4.0), MIT News — AI (syndication with attribution line), Scientific Reports Psychology and Neuroscience (CC-BY 4.0), APOD public-domain items only (filtered — see §1).
 - **Abstract + link: 8** — arXiv (title + abstract are CC0; full paper text only where that individual paper is CC-licensed, which is a minority).
-- **Excerpt + link only: 304** — all commercial news publishers and all aggregator feeds. Title + short excerpt + prominent link back to the source.
-- **Topic breakdown (by fetcher group):** Space / Astronomy 30 · UFO / UAP 15 · Consciousness / NDE / Mind / Spirituality 29 · Physics / Preprints 17 · General Science / Futurism / Deep Tech 34 · Aggregator & Topic-Search 56 · Health & Wellness 7 · Mindfulness 10 · Contemporary Spirituality 7 · Nature & Wildlife 6 · Environment & Climate 18 · Technology & AI 22 · Archaeology & Ancient History 10 · Paranormal & Psychic 3 dedicated (draws on §10 aggregators) · Energy & Sustainability 12 · Oceans & Marine 12 · Futurism & Transhumanism 8 · Philosophy & Ethics 11 · Arts & Culture 12 · NBIC 13 · Linux and Open Source 21.
+- **Excerpt + link only: 307** — all commercial news publishers and all aggregator feeds. Title + short excerpt + prominent link back to the source.
+- **Topic breakdown (by fetcher group):** Space / Astronomy 31 · UFO / UAP 15 · Consciousness / NDE / Mind / Spirituality 29 · Physics / Preprints 17 · General Science / Futurism / Deep Tech 34 · Aggregator & Topic-Search 56 · Health & Wellness 7 · Mindfulness 10 · Contemporary Spirituality 7 · Nature & Wildlife 6 · Environment & Climate 18 · Technology & AI 22 · Archaeology & Ancient History 10 · Paranormal & Psychic 3 dedicated (draws on §10 aggregators) · Energy & Sustainability 12 · Oceans & Marine 12 · Futurism & Transhumanism 8 · Philosophy & Ethics 11 · Arts & Culture 12 · NBIC 14 · Linux and Open Source 21 · Psychology & Neuroscience 3 · Medicine & Biotechnology 1.
 - **New sections (added 2026-12-04):** Health & Wellness 2 · Mindfulness 1 · Nature & Wildlife 1 · Environment & Climate 3 · Technology & AI 2 · Archaeology & Ancient History 1 · Energy & Sustainability 2 · Oceans & Marine 1 · Philosophy & Ethics 1 · Arts & Culture 1 · NBIC 2 · Contemporary Spirituality, Paranormal & Psychic and Futurism & Transhumanism have no dedicated new feed — they draw on existing feeds by topic filter.
 - **Added 2026-12-05:** 91 feeds — every section grew; Contemporary Spirituality and Futurism & Transhumanism got their first dedicated feeds (3 and 4). Paranormal & Psychic still has no dedicated publisher feed — it draws on the two new §10 aggregators (Google News — paranormal #163, Google News — psychic #164) by topic filter.
 - **Added 2026-12-07:** 109 feeds — every section grew; Paranormal & Psychic got its first dedicated publisher feeds (3).
 - **Added 2026-12-07 (Nature exceptions):** 3 feeds — Nature Machine Intelligence, Nature Biotechnology, Nature Nanotechnology, filed under NBIC by his explicit exception to the domain rule (nature.com already in the list); Machine Intelligence to Info/Cogno, Biotechnology to Bio, Nanotechnology to Nano.
 - **Added 2026-12-07 (distro news):** 21 feeds — Linux and Open Source, a new section (§25); 16 distro news feeds (news only, no comments) + 5 DistroWatch feeds.
+- **Added 2026-12-07 (Nature journals, round two):** 5 feeds — Nature Biomedical Engineering (NBIC, Bio strand), Nature Human Behaviour, Nature Scientific Reports Psychology and Neuroscience (both CC-BY full text), Nature Medicine; domain exceptions approved by him (nature.com already in the list). GenomeWeb explicitly NOT added — its terms restrict even displaying headlines.
+- **Added 2026-12-07 (APOD):** Astronomy Picture of the Day, filed under Space & Astronomy; the fetcher filters on apod:copyright/apod:credit and keeps public-domain items only (NASA/ESA/public-domain credits), dropping privately-held images.
 
 ## Clearance policy — every feed on this list is cleared
 
@@ -83,6 +85,7 @@ This is not legal advice. If a publisher ever asks for a takedown, take the item
 | 227 | NRAO News | National Radio Astronomy Observatory | https://public.nrao.edu/news/feed | **FULL TEXT** — NSF-funded US observatory — free reuse with credit | Credit NRAO | 2026-12-07 |
 | 228 | NOIRLab News | NSF NOIRLab | https://noirlab.edu/public/news/feed/ | **FULL TEXT** — NSF-funded US observatory — free reuse with credit | Credit NOIRLab | 2026-12-07 |
 | 229 | CNES | CNES (French Space Agency) | https://www.cnes.fr/en/rss.xml | **EXCERPT + LINK** — all rights reserved | Link back; credit CNES | 2026-12-07 |
+| 356 | Astronomy Picture of the Day (APOD) | NASA | https://science.nasa.gov/feed/apod-basic/ | **FULL TEXT — public-domain items only** — fetcher filters on apod:copyright/apod:credit; keeps NASA/ESA/public-domain items, drops privately-held images | Link back; credit NASA APOD | 2026-12-07 |
 
 ---
 
@@ -620,6 +623,7 @@ NBIC — Nano, Bio, Information and Cognitive: the converging technologies. **NB
 | 329 | NSF News | US National Science Foundation | https://www.nsf.gov/rss/rss_www_news.xml | **FULL TEXT** — public domain (US federal government work) | Credit NSF | 2026-12-07 |
 | 330 | DARPA News | DARPA | https://www.darpa.mil/rss.xml | **FULL TEXT** — public domain (US federal government work) | Credit DARPA | 2026-12-07 |
 | 331 | GEN | Genetic Engineering & Biotechnology News | https://www.genengnews.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit GEN | 2026-12-07 |
+| 357 | Nature Biomedical Engineering | Nature Portfolio | https://www.nature.com/natbiomedeng.rss | **EXCERPT + LINK** — commercial, all rights reserved; articles are CC BY or CC BY-NC-ND at the author's choice, so no blanket full-text licence for the feed; NBIC Bio strand | Link back; credit Nature Biomedical Engineering | 2026-12-07 |
 
 ---
 
@@ -650,6 +654,28 @@ Linux and open source — distribution news and releases. Distro news feeds are 
 | 353 | DistroWatch — Headlines | DistroWatch | https://distrowatch.com/news/headline.xml | **EXCERPT + LINK** — all rights reserved | Link back; credit DistroWatch | 2026-12-07 |
 | 354 | DistroWatch — Weekly | DistroWatch | https://distrowatch.com/news/dww.xml | **EXCERPT + LINK** — all rights reserved | Link back; credit DistroWatch | 2026-12-07 |
 | 355 | DistroWatch — Latest upstream packages | DistroWatch | https://distrowatch.com/news/dwp.xml | **EXCERPT + LINK** — all rights reserved | Link back; credit DistroWatch | 2026-12-07 |
+
+---
+
+## 26. Psychology & Neuroscience (added 2026-12-07)
+
+Psychology and neuroscience — behaviour, mind, brain. Nature Human Behaviour is the flagship journal feed; Scientific Reports psychology and neuroscience subject feeds are fully open access (CC-BY), so full text is cleared.
+
+| # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
+|---|------|-----------|---------|-------|-------------|---------|
+| 358 | Nature Human Behaviour | Nature Portfolio | https://www.nature.com/nathumbehav.rss | **EXCERPT + LINK** — commercial, all rights reserved; articles are CC BY or CC BY-NC-ND at the author's choice, so no blanket full-text licence for the feed | Link back; credit Nature Human Behaviour | 2026-12-07 |
+| 359 | Nature Scientific Reports — Psychology | Nature Portfolio | https://www.nature.com/subjects/psychology/srep.atom | **FULL TEXT** — CC-BY 4.0, fully open access | Link back; credit Scientific Reports | 2026-12-07 |
+| 360 | Nature Scientific Reports — Neuroscience | Nature Portfolio | https://www.nature.com/subjects/neuroscience/srep.atom | **FULL TEXT** — CC-BY 4.0, fully open access | Link back; credit Scientific Reports | 2026-12-07 |
+
+---
+
+## 27. Medicine & Biotechnology (added 2026-12-07)
+
+Medicine and biotechnology — clinical research, biomedical science, biotech.
+
+| # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
+|---|------|-----------|---------|-------|-------------|---------|
+| 361 | Nature Medicine | Nature Portfolio | https://www.nature.com/nm.rss | **EXCERPT + LINK** — commercial, all rights reserved; articles are CC BY or CC BY-NC-ND at the author's choice, so no blanket full-text licence for the feed | Link back; credit Nature Medicine | 2026-12-07 |
 
 ---
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """CTP Magazine syndicated-news fetcher.
 
-Reads the cleared feed list from rss-feeds.md (sections 1-25), fetches
+Reads the cleared feed list from rss-feeds.md (sections 1-27), fetches
 each RSS/Atom feed, and generates one Hugo content page per syndicated
 item under content/syndicated/<slug>.md. Each page is rendered by the
 magazine's own single template, so the reader reads the story ON the
@@ -125,13 +125,16 @@ SECTION_GROUP = {
     23: ('arts-culture', 'Arts & Culture'),
     24: ('nbic', 'NBIC'),
     25: ('linux-open-source', 'Linux and Open Source'),
+    26: ('psychology-neuroscience', 'Psychology & Neuroscience'),
+    27: ('medicine-biotechnology', 'Medicine & Biotechnology'),
 }
 GROUP_ORDER = ['space', 'ufo', 'consciousness', 'physics', 'general', 'aggregator',
                'health-wellness', 'mindfulness', 'contemporary-spirituality',
                'nature-wildlife', 'environment-climate', 'technology-ai',
                'archaeology-ancient-history', 'paranormal-psychic',
                'energy-sustainability', 'oceans-marine', 'futurism-transhumanism',
-               'philosophy-ethics', 'arts-culture', 'nbic', 'linux-open-source']
+               'philosophy-ethics', 'arts-culture', 'nbic', 'linux-open-source',
+               'psychology-neuroscience', 'medicine-biotechnology']
 GROUP_TITLES = {
     'space': 'Space / Astronomy',
     'ufo': 'UFO / UAP',
@@ -154,6 +157,8 @@ GROUP_TITLES = {
     'arts-culture': 'Arts & Culture',
     'nbic': 'NBIC',
     'linux-open-source': 'Linux and Open Source',
+    'psychology-neuroscience': 'Psychology & Neuroscience',
+    'medicine-biotechnology': 'Medicine & Biotechnology',
 }
 SUB10 = {
     'Google News topic feeds': 'Google News',
@@ -398,6 +403,22 @@ def extract_feed_image(elem, content_html, link):
     return None
 
 
+def apod_public_domain(item):
+    """APOD filter (Dec 7, 2026): keep public-domain items only.
+
+    The APOD feed carries apod:copyright / apod:credit naming the
+    rights holder. An item whose rights name a private holder is
+    privately-held imagery and must not be ingested. Keep only items
+    with no rights field, or whose rights name NASA, ESA, or public
+    domain.
+    """
+    rights = (item.get('rights') or '').lower()
+    if not rights.strip():
+        return True
+    return ('nasa' in rights or 'esa' in rights or
+            'public domain' in rights)
+
+
 def parse_feed_xml(data):
     """Parse RSS / Atom / RDF XML bytes into a list of item dicts."""
     try:
@@ -436,6 +457,7 @@ def parse_feed_xml(data):
             content = content_el.text or '' if content_el is not None else ''
             sum_el = find_child(e, 'summary')
             desc = sum_el.text or '' if sum_el is not None else ''
+            rights = ''
         else:
             title = strip_html((find_child(e, 'title').text or '')
                                if find_child(e, 'title') is not None else '')
@@ -452,8 +474,16 @@ def parse_feed_xml(data):
                     break
             desc_el = find_child(e, 'description')
             desc = desc_el.text or '' if desc_el is not None else ''
+            # Rights holder (Dec 7, 2026): the APOD feed carries
+            # apod:copyright / apod:credit; the fetcher filters on it.
+            rights = ''
+            for _rname in ('copyright', 'credit'):
+                _rel = find_child(e, _rname)
+                if _rel is not None and _rel.text:
+                    rights = (rights + ' ' + strip_html(_rel.text)).strip()
         items.append({'title': title, 'link': link, 'date': date,
                       'content': content, 'desc': desc,
+                      'rights': rights,
                       'feed_image': extract_feed_image(e, content, link)})
     return items
 
@@ -932,6 +962,14 @@ def main():
         try:
             data = fetch_url(f['rss'])
             items = parse_feed_xml(data)
+            if 'apod' in f['rss'].lower():
+                # APOD: public-domain items only (NASA/ESA/public-domain
+                # credits); privately-held images are dropped, never
+                # ingested blindly.
+                _before = len(items)
+                items = [it for it in items if apod_public_domain(it)]
+                print(f"APOD filter: kept {len(items)} of {_before} items "
+                      f"(public domain only)")
             if not items:
                 raise ValueError('no items parsed')
             kept = 0
