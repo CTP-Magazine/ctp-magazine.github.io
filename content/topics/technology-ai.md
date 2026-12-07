@@ -4,7 +4,7 @@ layout: topic
 url: /topics/technology-ai/
 topic: technology-ai
 topic_page: true
-weight: 20
+weight: 32
 description: Technology and artificial intelligence — computing, AI research and the machines we build.
 topics:
   - general

@@ -4,7 +4,7 @@ layout: topic
 url: /topics/futurism-transhumanism/
 topic: futurism-transhumanism
 topic_page: true
-weight: 12
+weight: 14
 description: Futurism and transhumanism — the shape of what's coming and the future of the human.
 topics:
   - general

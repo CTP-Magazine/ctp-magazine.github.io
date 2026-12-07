@@ -4,7 +4,7 @@ layout: topic
 url: /topics/contemporary-spirituality/
 topic: contemporary-spirituality
 topic_page: true
-weight: 9
+weight: 8
 description: Spirituality and consciousness in the present day — practice, belief and the science beyond materialism.
 topics:
   - consciousness

@@ -4,7 +4,7 @@ layout: topic
 url: /topics/near-death-experiences/
 topic: consciousness
 topic_page: true
-weight: 4
+weight: 22
 description: Near-death experiences, as reported by the two NDE organisations with live feeds — IANDS and the Institute of Noetic Sciences.
 feeds:
   - IANDS

@@ -4,7 +4,7 @@ layout: topic
 url: /topics/physics-preprints/
 topic: physics
 topic_page: true
-weight: 5
+weight: 26
 description: Physics preprints and research news — arXiv papers, Physics World, Fermilab, Nature Physics and the journals.
 ---
 

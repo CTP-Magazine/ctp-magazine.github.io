@@ -4,7 +4,7 @@ layout: topic
 url: /topics/archaeology-ancient-history/
 topic: archaeology-ancient-history
 topic_page: true
-weight: 7
+weight: 2
 description: Archaeology and ancient history — digs, discoveries and the deep human past.
 topics:
   - aggregator

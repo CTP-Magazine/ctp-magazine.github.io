@@ -4,7 +4,7 @@ layout: topic
 url: /topics/nbic/
 topic: nbic
 topic_page: true
-weight: 16
+weight: 21
 description: "NBIC — Nano, Bio, Information and Cognitive: the converging technologies."
 ---
 

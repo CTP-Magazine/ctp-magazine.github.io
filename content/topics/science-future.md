@@ -4,7 +4,7 @@ layout: topic
 url: /topics/science-future/
 topic: general
 topic_page: true
-weight: 6
+weight: 29
 description: General science, futurism, deep tech and the shape of what's coming — the wider science story.
 ---
 

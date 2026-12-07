@@ -4,7 +4,7 @@ layout: topic
 url: /topics/ufos-uaps/
 topic: ufo
 topic_page: true
-weight: 2
+weight: 33
 description: UFO and UAP sightings, disclosure, government records and the phenomena themselves — the evidence, as reported.
 ---
 

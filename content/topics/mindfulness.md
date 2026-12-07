@@ -4,7 +4,7 @@ layout: topic
 url: /topics/mindfulness/
 topic: mindfulness
 topic_page: true
-weight: 14
+weight: 19
 description: Meditation, awareness, stress, resilience and the psychology of well-being — the mind, as reported.
 topics:
   - consciousness

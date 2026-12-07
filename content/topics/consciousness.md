@@ -4,7 +4,7 @@ layout: topic
 url: /topics/consciousness/
 topic: consciousness
 topic_page: true
-weight: 3
+weight: 7
 description: Consciousness science, mind and brain research, meditation, spirituality and the science beyond materialism. Near-death experiences have their own page.
 exclude_feeds:
   - IANDS

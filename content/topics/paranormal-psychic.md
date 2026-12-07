@@ -4,7 +4,7 @@ layout: topic
 url: /topics/paranormal-psychic/
 topic: paranormal-psychic
 topic_page: true
-weight: 18
+weight: 24
 description: The paranormal and the psychic — clairvoyance, telepathy, out-of-body experience and the unexplained, as reported.
 topics:
   - consciousness

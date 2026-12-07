@@ -4,7 +4,7 @@ layout: topic
 url: /topics/space-astronomy/
 topic: space
 topic_page: true
-weight: 1
+weight: 31
 description: Spaceflight, astronomy, exoplanets, telescopes and the search for life beyond Earth — from NASA, ESA, ESO and the space press.
 ---
 

@@ -4,7 +4,7 @@ layout: topic
 url: /topics/energy-sustainability/
 topic: energy-sustainability
 topic_page: true
-weight: 10
+weight: 11
 description: Energy and sustainability — power, renewables and building a world that lasts.
 ---
 

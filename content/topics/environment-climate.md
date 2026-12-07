@@ -4,7 +4,7 @@ layout: topic
 url: /topics/environment-climate/
 topic: environment-climate
 topic_page: true
-weight: 11
+weight: 12
 description: The planet's climate and environment — Earth science, weather and the changing climate.
 topics:
   - aggregator

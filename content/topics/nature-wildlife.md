@@ -4,7 +4,7 @@ layout: topic
 url: /topics/nature-wildlife/
 topic: nature-wildlife
 topic_page: true
-weight: 15
+weight: 20
 description: The living world — wildlife, ecosystems, animals and plants, as reported.
 ---
 

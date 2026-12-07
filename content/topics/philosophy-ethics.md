@@ -4,7 +4,7 @@ layout: topic
 url: /topics/philosophy-ethics/
 topic: philosophy-ethics
 topic_page: true
-weight: 19
+weight: 25
 description: Philosophy and ethics — the big questions, argued in the open.
 topics:
   - consciousness

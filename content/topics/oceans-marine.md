@@ -4,7 +4,7 @@ layout: topic
 url: /topics/oceans-marine/
 topic: oceans-marine
 topic_page: true
-weight: 17
+weight: 23
 description: Oceans and marine life — the seas, their creatures and the science of the deep.
 topics:
   - environment-climate

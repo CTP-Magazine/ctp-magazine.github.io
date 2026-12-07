@@ -4,7 +4,7 @@ layout: topic
 url: /topics/arts-culture/
 topic: arts-culture
 topic_page: true
-weight: 8
+weight: 3
 description: Arts and culture — art, music, books, film and the life of the imagination.
 ---
 

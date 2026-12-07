@@ -4,7 +4,7 @@ layout: topic
 url: /topics/health-wellness/
 topic: health-wellness
 topic_page: true
-weight: 13
+weight: 16
 description: Physical health, fitness, nutrition, sleep and exercise — the body, as reported.
 ---
 
