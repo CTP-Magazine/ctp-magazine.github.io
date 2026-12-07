@@ -1601,7 +1601,14 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
    0.0448em makes its ink exactly as wide as CTP's, and a 0.0967em left
    margin lines its ink left edge up with CTP's, so both lines share the
    same left and right ink guides at every size. The rule is trimmed by
-   the same bearings so it spans exactly the ink. */
+   the same bearings so it spans exactly the ink. The rule sits EVEN top
+   and bottom (locked format): measured from the live Dec 7 full-mode
+   render, the old 0.3333em/0.1667em margins put the rule 20px below CTP
+   and only 9px above MAGAZINE, so it read as attached to MAGAZINE.
+   The 0.185em/0.315em margins compensate the line-box padding (CTP
+   carries ~6.5px below its glyphs, MAGAZINE ~1.25px above) and centre
+   the rule in the visual gap at every size; the TM bottom offset is
+   trimmed to match so the TM keeps clear of CTP once the rule rises. */
 .ctpcea-brand { display: none; position: absolute; right: 16px; bottom: 14px; z-index: 4;
   color: #fff; text-align: left; pointer-events: none;
   font-size: 30px;
@@ -1612,10 +1619,10 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
   font-size: clamp(25.5px, 3.4322cqw, 40.5px); }
 .ctpcea-brand-top { font-family: "Orbitron", sans-serif; font-weight: 900; font-size: 1em;
   line-height: 1; letter-spacing: 0; color: #fff; text-shadow: 0 1px 5px rgba(0,0,0,.65); }
-.ctpcea-brand-mid { position: relative; margin: 0.3333em 0 0.1667em; font-size: 1em; }
+.ctpcea-brand-mid { position: relative; margin: 0.185em 0 0.315em; font-size: 1em; }
 .ctpcea-brand-rule { height: 1px; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.6);
   margin-left: 0.056em; margin-right: 0.015em; }
-.ctpcea-brand-tm { position: absolute; right: 0.0562em; bottom: 0.375em; font-family: Arial, sans-serif;
+.ctpcea-brand-tm { position: absolute; right: 0.0562em; bottom: 0.25em; font-family: Arial, sans-serif;
   font-size: 0.2667em; line-height: 1; letter-spacing: 0; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.65); }
 .ctpcea-brand-bot { font-family: "Orbitron", sans-serif; font-weight: 700; font-size: 0.3667em;
   line-height: 1; letter-spacing: 0.0448em; margin-left: 0.0967em; color: #fff; text-shadow: 0 1px 5px rgba(0,0,0,.65); }
