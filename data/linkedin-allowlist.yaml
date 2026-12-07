@@ -1,12 +1,20 @@
 # LinkedIn syndication allowlist — CTP Magazine
 #
-# PROVISIONAL PICKS (Dec 7, 2026) — READ THIS FIRST.
-# Resofactor decided the 10 external feeds on Dec 5, 2026, but the picks were
-# never written down (see memory 2026-12-05, "poster build — PAUSED"). These 10
-# are PROVISIONAL picks chosen Dec 7 to make the poster buildable and dry-runnable.
-# They are NOT Resofactor's confirmed picks. He MUST confirm or replace them
-# before anything posts to LinkedIn. Nothing posts until the Community Management
-# API approval lands AND he approves a test post, so there is a natural checkpoint.
+# RESOFACTOR'S "SAMPLE FROM ALL CONTENT TOPICS" PICKS (Dec 7, 2026).
+# The Dec 7 provisional 10 were heavily space/UFO (6 of 10). Resofactor
+# directed: "sample from ALL content topics." These 10 replace them.
+# Space/UFO is now 2 of 10 (APOD + Liberation Times — the disclosure core);
+# the other 8 span computing, robotics/AI, health, energy, environment,
+# physics, and two broad generalists (The Conversation, PLOS ONE) that
+# sample consciousness, philosophy, psychology, NBIC, nature, arts and
+# futurism across their range.
+#
+# Honest gaps (10 feeds cannot cover all 34 topics one-to-one):
+# - No dedicated slot for Archaeology, Arts/Film/TV, Linux, Oceans/Nature,
+#   or Psychology — these are sampled only through the two broad feeds.
+# - Crypto, Cybersecurity, Gaming, Amiga, Aviation, VR/AR have NO dedicated
+#   verified publisher feed in the 359 (they draw on aggregator topic feeds
+#   by filter), so no feed could be picked for them here.
 #
 # Rules (his, Dec 5):
 # - Exactly 10 external feeds. Magazine-original content does NOT count in the 10.
@@ -16,69 +24,84 @@
 #   attribution; abstract feeds = abstract + link; excerpt feeds = headline +
 #   a line + link, never full commercial text.
 # - Max 2 posts/day, check every 6 hours.
+# - Nothing posts until the Community Management API approval lands AND he
+#   approves a test post.
 #
 # `feed` must match the feed name exactly as it appears in articles.json
 # (the fetcher's feed label), so the poster can match aggregated items to feeds.
 # `terms` is one of: full | abstract | excerpt.
 
 feeds:
-  - name: "NASA Breaking News"
-    feed: "NASA Breaking News"
-    url: "https://www.nasa.gov/rss/dyn/breaking_news.rss"
-    terms: "full"
-    attribution: "Credit NASA"
-
-  - name: "NASA Image of the Day"
-    feed: "NASA Image of the Day"
-    url: "https://www.nasa.gov/rss/dyn/lg_image_of_the_day.rss"
-    terms: "full"
-    attribution: "Credit NASA"
-
   - name: "Astronomy Picture of the Day (APOD)"
     feed: "Astronomy Picture of the Day (APOD)"
     url: "https://science.nasa.gov/feed/apod-basic/"
     terms: "full"
     attribution: "Credit NASA APOD"
+    topics: "Space, Astrobiology & SETI"
     note: "Cleared-credit items only — the fetcher's image-rights filter drops privately-held credits."
-
-  - name: "ESO News"
-    feed: "ESO News"
-    url: "https://www.eso.org/public/news/feed/"
-    terms: "full"
-    attribution: "Credit ESO"
 
   - name: "Liberation Times"
     feed: "Liberation Times"
     url: "https://www.liberationtimes.com/home/rss.xml"
     terms: "excerpt"
     attribution: "Credit Liberation Times"
-
-  - name: "UFO Sightings Daily"
-    feed: "UFO Sightings Daily"
-    url: "https://www.ufosightingsdaily.com/feeds/posts/default"
-    terms: "excerpt"
-    attribution: "Credit UFO Sightings Daily"
+    topics: "UFOs & UAPs (disclosure core)"
+    note: "Slower flow — newest item in articles.json is 2026-11-29."
 
   - name: "The Conversation — US"
     feed: "The Conversation — US"
     url: "https://theconversation.com/us/articles.atom"
     terms: "full"
     attribution: "Originally published on The Conversation"
-
-  - name: "Frontiers in Science"
-    feed: "Frontiers in Science"
-    url: "https://www.frontiersin.org/journals/science/rss"
-    terms: "full"
-    attribution: "Cite the authors and Frontiers as the original publisher"
+    topics: "Broad generalist — Consciousness, Philosophy, Health, Technology & AI, Environment, Arts, Science & Future"
 
   - name: "PLOS ONE"
     feed: "PLOS ONE"
     url: "https://journals.plos.org/plosone/feed/atom"
     terms: "full"
     attribution: "Cite the authors and PLOS ONE as the original source"
+    topics: "Broad science — Science & Future, Medicine, Psychology, NBIC, Nature"
 
-  - name: "UK Space Agency"
-    feed: "UK Space Agency"
-    url: "https://www.gov.uk/government/organisations/uk-space-agency.atom"
+  - name: "Frontiers in Robotics and AI"
+    feed: "Frontiers in Robotics and AI"
+    url: "https://www.frontiersin.org/journals/robotics-and-ai/rss"
     terms: "full"
-    attribution: "Credit UK Space Agency"
+    attribution: "Cite the authors and Frontiers as the original publisher"
+    topics: "Robotics, Technology & AI"
+
+  - name: "Frontiers in Computer Science"
+    feed: "Frontiers in Computer Science"
+    url: "https://www.frontiersin.org/journals/computer-science/rss"
+    terms: "full"
+    attribution: "Cite the authors and Frontiers as the original publisher"
+    topics: "Computing, Software Developers"
+
+  - name: "KFF Health News"
+    feed: "KFF Health News"
+    url: "https://kffhealthnews.org/feed/"
+    terms: "full"
+    attribution: "Attribute KFF Health News; do not edit the text"
+    topics: "Health, Medicine"
+
+  - name: "US Department of Energy — main news"
+    feed: "US Department of Energy — main news"
+    url: "https://www.energy.gov/feed"
+    terms: "full"
+    attribution: "Credit DOE"
+    topics: "Energy"
+    note: "Slower flow — newest items in articles.json are 2026-12-01."
+
+  - name: "Frontiers in Environmental Science"
+    feed: "Frontiers in Environmental Science"
+    url: "https://www.frontiersin.org/journals/environmental-science/rss"
+    terms: "full"
+    attribution: "Cite the authors and Frontiers as the original publisher"
+    topics: "Environment"
+
+  - name: "Quantum"
+    feed: "Quantum"
+    url: "https://quantum-journal.org/feed/"
+    terms: "full"
+    attribution: "Cite the authors and Quantum as the original source"
+    topics: "Physics, Quantum computing"
+    note: "Replaces DESY (Dec 7): the DESY RSS feed is serving 2009 German archive items (0/5 pass the relevance gate). Quantum is 5/5, full text CC-BY."
