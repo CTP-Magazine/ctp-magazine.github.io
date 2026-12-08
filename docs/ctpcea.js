@@ -1,22 +1,23 @@
 /* CTPCEA — CTP Conscious Energy Activator. Docs-local copy of the strip
    script used on the main sites (CTP Magazine, CTP-EOS, CTP-PSY, CTPVerse).
    Same 26 eye-slit strips, same "< >" arrows, same 10s rotator, same
-   five-mode cycle on the existing CTPCEA button (no dropdown, no new
+   four-mode cycle on the existing CTPCEA button (no dropdown, no new
    button): narrow slit (default, unchanged) -> half -> full -> close
-   (tight eyes, right in your face) -> dynamic (auto-morphs between the
-   presentation layers, never turns itself off) -> off -> narrow ...
+   (tight eyes, right in your face) -> off -> narrow ...
    The current mode persists in localStorage (ctpcea-size), shared with
    the main site on the same origin; readers who had the old ctpcea-off=1
-   migrate to off.
+   migrate to off, and readers who had saved 'dynamic' fall back to
+   narrow (dynamic was removed Dec 8, 2026: the auto-morph resized the
+   banner on the rotator's tick and pushed the reader's view up and down
+   mid-read).
    Half and full serve REAL assets cropped from the same OIG source as the
    slit (ctpcea-N-half.jpg / ctpcea-N-full.jpg, plus -800 mobile), centered
    on the slit band — switching size reveals real content, never a zoom of
-   the slit. Close serves REAL tight-eyes crops of the same source
-   (ctpcea-N-close-full.jpg / ctpcea-N-close-half.jpg, plus -800 mobile),
-   cropped on that face's own eye centre with the eyes at the frame centre
-   in every one, so crossfades don't jump. Dynamic steps through the five
-   presentation layers (narrow, half, full, close-half, close-full) on the
-   rotator's own tick, so the consciousness is always shifting. The docs
+   the slit. Close serves a REAL tight-eyes crop of the same source
+   (ctpcea-N-close-full.jpg, plus -800 mobile), cropped on that face's
+   own eye centre with the eyes at the frame centre in every one, so
+   crossfades don't jump. (The close-half crops stay in the repo,
+   unused since dynamic was removed.) The docs
    strip keeps its lazy loading: strips beyond the active one carry their
    image in data-src / data-srcset and load just before they are shown;
    the state asset is applied at load time. */
@@ -30,23 +31,18 @@
   var timer = null;
   var reduceMotion = false;
   try{ reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){}
-  var STATES = ['narrow', 'half', 'full', 'close', 'dynamic', 'off'];
-  var LABELS = { narrow: 'narrow slit', half: 'half size', full: 'full banner', close: 'close up — right in your eyes', dynamic: 'dynamic — always shifting', off: 'off' };
+  var STATES = ['narrow', 'half', 'full', 'close', 'off'];
+  var LABELS = { narrow: 'narrow slit', half: 'half size', full: 'full banner', close: 'close up — right in your eyes', off: 'off' };
   /* A view is the rendered presentation: the height class and the image
-     suffix. The close mode shows the tight eyes at full height; dynamic
-     steps through all five views. */
+     suffix. The close mode shows the tight eyes at full height. */
   var VIEWS = {
     'narrow':     { cls: '',        suffix: '' },
     'half':       { cls: 'is-half', suffix: '-half' },
     'full':       { cls: 'is-full', suffix: '-full' },
-    'close-half': { cls: 'is-half', suffix: '-close-half' },
     'close-full': { cls: 'is-full', suffix: '-close-full' }
   };
-  var MORPH = ['narrow', 'half', 'full', 'close-half', 'close-full'];
   var mode = 'narrow';
-  var morphIdx = 0;
   function currentView(){
-    if(mode === 'dynamic') return VIEWS[MORPH[morphIdx]];
     if(mode === 'close') return VIEWS['close-full'];
     if(mode === 'off') return null;
     return VIEWS[mode];
@@ -116,21 +112,8 @@
     stop();
     if(reduceMotion || mode === 'off') return;
     timer = setInterval(function(){
-      if(mode === 'dynamic') advanceMorph();
       show(randomNext());
     }, 10000);
-  }
-  /* Dynamic morph: step to the next presentation layer. The height class
-     and the current slide's assets change now, so the incoming face (set
-     by show() right after) arrives on the new view. Off is never a morph
-     step — dynamic never turns itself off. */
-  function advanceMorph(){
-    morphIdx = (morphIdx + 1) % MORPH.length;
-    var view = currentView();
-    section.classList.remove('is-half', 'is-full');
-    if(view && view.cls) section.classList.add(view.cls);
-    if(view) setSlideAssets(slides[idx], view);
-    if(window.__ctpMeasureChrome){ try{ window.__ctpMeasureChrome(); }catch(e){} }
   }
   function readState(){
     try{
@@ -179,7 +162,7 @@
     try{ isMobile = window.matchMedia('(max-width: 700px)').matches; }catch(e){}
     var base = (isMobile && narrow800) ? narrow800 : narrow;
     var mob = isMobile && !!narrow800;
-    ['-half', '-full', '-close-half', '-close-full'].forEach(function(suffix){
+    ['-half', '-full', '-close-full'].forEach(function(suffix){
       var u = urlFor(base, suffix, mob);
       if(u){ var pre = new Image(); pre.src = u; }
     });
