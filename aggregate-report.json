@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T00:57:19.389110+00:00",
+  "generated": "2026-12-08T22:45:06.383570+00:00",
   "date_checked": "2026-12-08",
   "feeds_total": 359,
   "feeds_succeeded": 344,
@@ -11,21 +11,27 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
+      "num": 31,
+      "feed": "arXiv — Astrophysics (all)",
+      "url": "http://arxiv.org/rss/astro-ph",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
       "num": 32,
       "feed": "arXiv — Cosmology & Extragalactic (astro-ph.CO)",
       "url": "http://arxiv.org/rss/astro-ph.CO",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 33,
-      "feed": "arXiv — Earth & Planetary (astro-ph.EP)",
-      "url": "http://arxiv.org/rss/astro-ph.EP",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
       "num": 34,
       "feed": "arXiv — Physics (all)",
       "url": "https://arxiv.org/rss/physics",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 35,
+      "feed": "arXiv — Quantum Physics (quant-ph)",
+      "url": "http://arxiv.org/rss/quant-ph",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
@@ -47,21 +53,15 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 87,
-      "feed": "Google News — consciousness science",
-      "url": "https://news.google.com/rss/search?q=consciousness%20science&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
       "num": 139,
       "feed": "Undark Magazine",
       "url": "https://undark.org/feed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 145,
-      "feed": "Google News — wildlife",
-      "url": "https://news.google.com/rss/search?q=wildlife&hl=en-US&gl=US&ceid=US:en",
+      "num": 151,
+      "feed": "Google News — fusion energy",
+      "url": "https://news.google.com/rss/search?q=fusion%20energy&hl=en-US&gl=US&ceid=US:en",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
@@ -95,375 +95,222 @@
       "error": "ValueError: returned an HTML page, not a feed"
     }
   ],
-  "items_fetched": 5703,
-  "duplicates_removed": 112,
-  "near_duplicates_removed": 37,
+  "items_fetched": 5676,
+  "duplicates_removed": 124,
+  "near_duplicates_removed": 20,
   "near_duplicate_groups": [
     {
-      "kept_title": "Virgo Horoscope for December 2026 - Susan Miller Astrology Zone",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaFp0UGszRHBKWW9xdWdOek00Z1JIVnZqdTlUYm04V2ktNnFnOW9KWm84QS1seGFJdFBsYk4yZWhBajFsYi1aRkRsSHN1dFNhakxxOVRwdTVBcTJlb0psNHlPSG0tSERXMlZob21NcXFra2E1cm1SQ2ktZXRZc2lEdURB?oc=5",
-      "dropped_title": "Scorpio Horoscope for December 2026 - Page 5 of 6 - Susan Miller Astrology Zone",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOUxtYlhlb0tXc3pDaFdrcVo3OFlkLVJFbzFPY3hvdHU3M1RZSDlMcGFxU1VUUjVDNTJBcUoxeUNiaDFGcmdac3ZQUkZsNlFLX2g1Q1UwRTFlRjhOQkFzdUZxdHFMdXcwcFJwczV6SjA0V2dWdDAxeFAxR2JrX19LZmRaczE?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Michael Caine used just three words to define his life philosophy. It started with an acting note. - Upworthy",
-      "kept_feed": "Google News — philosophy",
-      "kept_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZzZnZ0QxWGFDQjRBTzFzREVMU01nX2c2ODlEZWJ0U2ZoU0Y0bndDUnJXYkllR2E3V0lqOC1xUTBVWjNubzlSNnZmczU1c21VYzhROTRISm9hbXhXeU9tVU56clpaRGpLblN5VGZIN1FzeUpIZ1o4ZE5aTENHd01qVEtPQ1NoTGw2MzVyMV9aaEVOVUVHOFFHczNzYVBNZDllQWRyQjN3RFlLa0I1V0V2dmQtLURLUWRxNHhlTVlKUQ?oc=5",
-      "dropped_title": "Michael Caine used just three words to define his life philosophy. It started with an acting note. - Yahoo",
-      "dropped_feed": "Google News — philosophy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeU9FOXl0Ym5SLXRqMHByS2lYVk9LOWRXcVoxNzQ2MU5ZWDFDRDMtajZUM21lZGFObTI0YUotOUw5VFBGYXNMT0hIbzRwNDVxNjMwU3hUNy1Jd3daZ1RmdHliVzcwWl82OGlyMGJGM3I0RHA0V1RHQ3ZMd0tCTHktall2OFhIYzZrV000N2YwY25pbDJaRFN5QzBNbG9uVHVya0NzYkxjYTBsdEhFVWhV?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Existentially Threatened by a Data Center, This Colorful Fish Moves One Step Closer to Federal Protection - Inside Climate News",
-      "kept_feed": "Google News — endangered species",
-      "kept_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRDU5dmFIenlkaWd2U1BHUUZmdHdBZnhjNnNvRUh6b1EwbHlIelRfVEJFV2xNYjl6bmdxejJQeHhzU2JTSC03S0hoTzM5TFVpc3BKQ3MydkVKakZVNU5DVHZWZ3hmTWVUbmFGZWZYLW9HU0NtQl9CanV0UTZwOWRYMGNSbTJrVGx4Q2NRSDFkOTd6eVB5b2pHaXdNOGlBVVk?oc=5",
-      "dropped_title": "Existentially Threatened by a Data Center, This Colorful Fish Moves One Step Closer to Federal Protection",
-      "dropped_feed": "Inside Climate News",
-      "dropped_link": "https://insideclimatenews.org/news/07122026/birmingham-darter-closer-to-endangered-species-status/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "kept_feed": "Lifeboat Foundation",
-      "kept_link": "https://lifeboat.com/blog/2026/12/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "dropped_title": "NASA Rejoices in First Images from Roman Space Telescope",
-      "dropped_feed": "Space Policy Online",
-      "dropped_link": "https://spacepolicyonline.com/news/nasa-rejoices-in-first-images-from-roman-space-telescope/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "kept_feed": "Lifeboat Foundation",
-      "kept_link": "https://lifeboat.com/blog/2026/12/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "dropped_title": "NASA Rejoices in First Images from Roman Space Telescope - Space Policy Online",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYVFLdFVHSlEzdmhyY0U4Zmh2WTFIa1VyZWZpaFhQUDA5UjZsOGJGRFlzbFJaZFQ1dGFDbDFnQ1NXTHdoaVBjTnc0X0ljQlF0cGxqanBlRHM2cDIyY0JNN2xjZjY0ZGpkdF9QY2JOaEtOdjN3UWVOSDFhb18zWlh5WEdYc2NzLU1uRmlYSHh1UTBJRkdpbjNJ?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "kept_feed": "Lifeboat Foundation",
-      "kept_link": "https://lifeboat.com/blog/2026/12/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "dropped_title": "NASA's Roman telescope returns jaw-dropping first images from space - WBAL-TV",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUkRoM04wVzNrS091UURZSXBGQk92ZUxRR0NrRWZ1TVhQSnNmT1hJbFFtTHFuLVdFTjJpQ0JlWEMta1dLZm9ISjlqeG1MVjhmUUFteGVqYUhmMmN2UkJiZUNuQUNTakxZOGRvM3BZb21IV0hMNVFPNm5vZ2RkTFBITHdJSjFkaXVKSGRsV1BFV053aVZFSy1Od3FrVXdua0JpOGtDVmwzQQ?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "A distant planetary system may resemble our own in its early stages",
-      "kept_feed": "Phys.org — Space News",
-      "kept_link": "https://phys.org/news/2026-12-distant-planetary-resemble-early-stages.html",
-      "dropped_title": "A distant planetary system may resemble our own in its early stages - Phys.org",
-      "dropped_feed": "Google News — astronomy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zQ2g3LV9feXdfTGhBYWRlTGZpX1U2aExnTjkycWZUXzZfNXgtM042V29tcUdlTEZ2MllWMmVTaHpLbnRraG8yY3hDQzRfVDNmMlJ2NHhBdE0waHBlYkNNSkpPaWpjN3hBcW9MV1RVRjVTdzZVQVdra2tEYW9ILVU?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "kept_feed": "Lifeboat Foundation",
-      "kept_link": "https://lifeboat.com/blog/2026/12/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "dropped_title": "NASA's Roman Space Telescope First Images Revealed",
-      "dropped_feed": "NASA Image of the Day",
-      "dropped_link": "https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "kept_feed": "Lifeboat Foundation",
-      "kept_link": "https://lifeboat.com/blog/2026/12/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "dropped_title": "NASA’s Roman Space Telescope First Images Revealed",
+      "kept_title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat - NASA (.gov)",
+      "kept_feed": "Google News — space",
+      "kept_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDZ4SUFQR3NNdjVoQXBLcm9FTE5BMUlqWmFjWWU1aXc5ZkNuT0tGOE1kVlZXeWtpc1FPU1hJbWdUNUpIbGRFbzhKUkw5M3NxWnM5Ny03VThjWjNReUMtd2g0cjMxYkY3azR2ek9TMkktR0NoNXY4QU40NHVzTlhFeGFidTBERl9KbTlONThoMXl1d1NhYkFfWVRDNXFPVkdoN1Rxaw?oc=5",
+      "dropped_title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
       "dropped_feed": "NASA Breaking News",
-      "dropped_link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+      "dropped_link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Archaeologists digging around Alamo Church unearth more than 500,000 artifacts - Yahoo",
-      "kept_feed": "Google News — archaeology",
-      "kept_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdHd5Ymp2bE5wei1CTGRnUHBwOXdIbnh2ak9HQ0RJOG84OVRKVmR3MTJNS3pDdHctTTkydTh4cTFVbVU0TnhVeG9FdTdTU2ZUZFJkNGJNcllURVNibVk2by11VkhtaUppamZ6cDU4X2MydGtGY1lnNEM2Rk5XODVYdTRlMy1XQTl3a3Y4d1lzaDVjVDRHX3NjRUhiSHBjNlFxVHBn?oc=5",
-      "dropped_title": "Archaeologists digging around Alamo Church unearth more than 500,000 artifacts - San Antonio Express-News",
-      "dropped_feed": "Google News — archaeology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWl9TLVhNRHNIR3ZkVm85Q29nZFdQVmszdjB6bS1vZW56SkxsTWJjS09BV3FsUHRERzh1OGFZSzBYekQwZ0VhcV9mQ0xvNnd4YzVYeUgxSmFlcnBkM3ZCaUdBT1AyZ3FKNXVpd3dEVFk4UzZKU0xEekVoYmdpMGRYdnFtdkVaemRBcDdfWU5XYnh5OUR6VXVzazdNeWxpcjVCWk9RYlJ0Yw?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "AI told the BBC how to build and detonate a bomb",
-      "kept_feed": "BBC Science & Environment",
-      "kept_link": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
-      "dropped_title": "AI told the BBC how to build and detonate a bomb",
-      "dropped_feed": "BBC Science & Environment",
-      "dropped_link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Studies reveal nearly 10-fold higher neurodegeneration risk in sleep behavior disorder - Medical Xpress",
-      "kept_feed": "Google News — REM sleep",
-      "kept_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbTBkbmFBazdyWTZYV2RSLUlEcHVxLVAyY3Y1Qk1zbWdCaHA1QldYX09iWG0tcGs2NGVwX2gwb2xfRXJ5Y1ZXNGI2SGdMSnJoWEdtMmxNejNrblh0VF8zMklmLU5fM3piUTRfTkFxakUyWXN3VUdUZTM5eXN6a1VULTNNUy1nUFU2OGNSRmZ6YWNla25UdWlYQg?oc=5",
-      "dropped_title": "Studies reveal nearly 10-fold higher neurodegeneration risk in sleep behavior disorder",
-      "dropped_feed": "Medical Xpress",
-      "dropped_link": "https://medicalxpress.com/news/2026-12-reveal-higher-neurodegeneration-behavior-disorder.html",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "kept_feed": "Lifeboat Foundation",
-      "kept_link": "https://lifeboat.com/blog/2026/12/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "dropped_title": "NASA unveils Nancy Grace Roman Space Telescope's 'magical' first images - Reuters",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVEJMWnB0WjRPb3BrX3IxdzJlLXFnNFhfMnZ5VWRVaWJsZU4yOENBbVY3UGNLLUpsQ1JRRzhQYzBLdl9Ua2hhdjlqcVRPY2lQQ3ctTlg1OVpmN09qX0s3VHVNTmY3NFZXMGM5SnN2SFNXTG12TmItMkx4cFFhSDg5SEprWHYzUmlhS3ZMQWtyNmhUT2RwVWJhTUt1V0NENFM5V0dZMWR3?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Nasa releases stunning first images from Nancy Grace Roman telescope - The Guardian",
-      "kept_feed": "Google News — astronomy",
-      "kept_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmdnZXRueVh4TTF1SURFX2tzRTlpdk5vZ3FUUFZiX1lOaGNQUVF0V1pUcEdXaWo1X2Z2cFZZX093UHdtX3BSclJmMWZnTEhFekNkaWZUcE9GRzBPUGN2WGV6ek4wV045a2pIamY4Ml9YaElma05URW1YcG40d3hWSktyUVNkOXhLQUFSQjNDOUs1al8tZGVfWA?oc=5",
-      "dropped_title": "Breaking news: Humanity’s magnificent window into the universe, the Nancy Grace Roman Space Telescope, captured its very first cosmic vignettes.\n\nIt is expected to map millions of galaxies in the cosmos while also investigating the mysteries of dark matter. https://wapo.st/4jDs1eM - Facebook",
-      "dropped_feed": "Google News — astronomy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeDJoS2hGYS02VjBJRkF4ZGthMDRkYkI4a1NydjRQcnctejlNcVJZcFpUS0lYMjJCdEVtREhpejEtQzJpX3pfRHNRNkJEY0FmWkJjNmxJeXZQZkV3SjFRQzIwMVJmaG4tcXIxQTAzTDAyQlpjcHgxX0pZcG5VbG5JaVRuRlM2TXBJbGF1c0pac0xDbVhod2lIQndMZ3NyMVd4TEV1emRvWGdJX3hyMW1tT0Z0dkdzNGpBd0xHbWFaTTdSMTVqZVFtdDZpNURHS1JUcWZjTENWZjUwSThm?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "kept_feed": "Lifeboat Foundation",
-      "kept_link": "https://lifeboat.com/blog/2026/12/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "dropped_title": "NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy",
-      "dropped_feed": "Wired — Science",
-      "dropped_link": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "kept_feed": "Lifeboat Foundation",
-      "kept_link": "https://lifeboat.com/blog/2026/12/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "dropped_title": "See the long-awaited first images from NASA’s Nancy Grace Roman Space Telescope - NBC News",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdFR5MU5GRU54a1JhZXE0V2tURExVcWJPOVoxRUZWbmxjR2RzMFVYZHVheWRnUjhQTm56YndnT0x2aloyUUxRa3d5Q1Q5ZUVQNlNQaWg4cFFBdGJQVElxTmNfNVgzN3BWTUU3ckRKYjlUd0ZhU0pQTUdMX3NWb3VMYU5haE9HUmw5OHdTVEs3Q0pjM0tjSERnM0JB?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "First images from NASA’s Roman Space Telescope capture the universe like never before - NPR",
-      "kept_feed": "Google News — space",
-      "kept_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUlVZeVRydlFleTdfMnhfcFIzM2pYdVpwV3dzQkhuZWNqeUtpRWVTdkdwMWFiMm9YTkFJaGJVU1FIVDJUUno2RXJ4N3gxTENseDJGbkdaWElWUDN5bkE3TDVMY2FHWkt3SjR5SjFtdzZrMzdrbzQ3aGx4djhlZWdha3BTQ3dWUmlTdVczWWxoOExmNjBsNHdfRHNCNkZfZw?oc=5",
-      "dropped_title": "Nasa publishes first images of the Universe from new space telescope",
-      "dropped_feed": "BBC Science & Environment",
-      "dropped_link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "kept_feed": "Lifeboat Foundation",
-      "kept_link": "https://lifeboat.com/blog/2026/12/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "dropped_title": "NASA releases first images from Nancy Grace Roman Space Telescope - Astronomy Magazine",
-      "dropped_feed": "Google News — astronomy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLUNOWXAtZXNVeGhiVzhRMUpaNURuaXNTandEUEhtRC1MTU9RcWdZOVItakFwbzdrdGpaSzhPRkdXejFaVUtVWngxbE9TdHVkczR3TWFSV3ZoeEQ3VzkzWmtCTWdxTG9yblQxYXlfSXo1VEt5eFJHV2IyeklUNENvbHpnOVdDTHdyRGprQXJ4bUJBZ21hU0RBYmZ6SjB0ZE1Wa1E?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "kept_feed": "Lifeboat Foundation",
-      "kept_link": "https://lifeboat.com/blog/2026/12/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "dropped_title": "Nancy Grace Roman space telescope 1st images released Monday!",
-      "dropped_feed": "EarthSky",
-      "dropped_link": "https://earthsky.org/space/nancy-grace-roman-space-telescope/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Brain Fluid Flow Accelerates Parkinson’s Protein Clumping",
-      "kept_feed": "Neuroscience News",
-      "kept_link": "https://neurosciencenews.com/alpha-synuclein-parkinsons-flow-32463/",
-      "dropped_title": "Brain Fluid Flow Accelerates Parkinson’s Protein Clumping - Neuroscience News",
-      "dropped_feed": "Google News — neuroscience",
-      "dropped_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aTERsZlp2WXJrelFOaUxMcHN4WDJEU0xFZmpYRlRBaTFlSHFQbXFocm5NR2Y0ZnI5NVpMOXJhdFQzX3lpV3Nwc0I3aFVjV0txakRreWlKRFN0aERpUGtJVjZtTElGWVJnSnkzNnY4S2NZNlBMd2c?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "kept_feed": "Lifeboat Foundation",
-      "kept_link": "https://lifeboat.com/blog/2026/12/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "dropped_title": "See the first images from NASA’s Roman space telescope - Science News",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSllNbmtwYWxWVHdXUy1pOW9MTnVGRnNsQTBZLVRVQ2JnSmVrZUlMV0c3c2JoWTJ6OGQ4TmFQS2FNVl9QSC1CQXN2d3ZkTzlfNUU1RW42ekVjWGZvMW5jaEtndWk0RU5MenIzU1RxYTBzZUFJTXZ5cFVhWXZpMnlKRQ?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "kept_feed": "Lifeboat Foundation",
-      "kept_link": "https://lifeboat.com/blog/2026/12/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "dropped_title": "See the first images from NASA’s Roman space telescope",
-      "dropped_feed": "Science News",
-      "dropped_link": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Here are the first photos from NASA’s new Roman Space Telescope",
-      "kept_feed": "The Verge",
-      "kept_link": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
-      "dropped_title": "NASA unveils stunning \"first light\" images from the Roman Space Telescope. See the photos. - CBS News",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sdWVFTFg5aVgwU3I2Qi1tbkxrSXFvaWhVVVkxUkoyc043UmkwSnR6aHRfZ1FreWVHZk0tSGpjZnB5RDJnVnkwUmwwUnp1R2pMSHZjeXJGenhickxuZEdmalhvZEVvMURrc1BKQVJkY1ppQXo1eWZGQg?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Nasa releases stunning first images from Nancy Grace Roman telescope - The Guardian",
-      "kept_feed": "Google News — astronomy",
-      "kept_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmdnZXRueVh4TTF1SURFX2tzRTlpdk5vZ3FUUFZiX1lOaGNQUVF0V1pUcEdXaWo1X2Z2cFZZX093UHdtX3BSclJmMWZnTEhFekNkaWZUcE9GRzBPUGN2WGV6ek4wV045a2pIamY4Ml9YaElma05URW1YcG40d3hWSktyUVNkOXhLQUFSQjNDOUs1al8tZGVfWA?oc=5",
-      "dropped_title": "First Images From Nancy Grace Roman Space Telescope",
-      "dropped_feed": "NASA Watch",
-      "dropped_link": "https://nasawatch.com/2026/12/07/first-images-from-nancy-grace-roman-space-telescope/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "The top 5 philosophical songs",
-      "kept_feed": "Big Think",
-      "kept_link": "https://bigthink.com/mini-philosophy/the-top-5-philosophical-songs/",
-      "dropped_title": "The top 5 philosophical songs - Big Think",
-      "dropped_feed": "Google News — philosophy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DVGo3SEQwZEF0bkY0OHRKVG81VWE1M0paU0lXOVBIT09FZXJ6UGRJT1pnbmJGdV9IZmxGNFZsSmdyLVd3cUViRzFfa1pGTkdYbjlxWFRMTVh3ZF9XTzgxZlRTWHBHM3hjQi1zNEZlSzItREZPM2c?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "kept_feed": "Lifeboat Foundation",
-      "kept_link": "https://lifeboat.com/blog/2026/12/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "dropped_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope - NASA Jet Propulsion Laboratory (JPL) (.gov)",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORlE3RGlVM2V2UHJuUFI0WDJYR19xSFV1REFwdEs3cnBGY3A4WTc4cjMwN1dBLVVsYUFvNGVlXzJMQlBWNERXcWljejlJOGdIT3FPa1Q2M0d0eHB6UktLTTdCRVlGQ2hKdXdTUkJfbzFiVEM0a0ZLb2ZOaFJZZWFKNkZzUjJjZXZVME03VDA0Q3JLRWprLTZRQkRKdlQ?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "First images from NASA’s Roman Space Telescope capture the universe like never before - NPR",
-      "kept_feed": "Google News — space",
-      "kept_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUlVZeVRydlFleTdfMnhfcFIzM2pYdVpwV3dzQkhuZWNqeUtpRWVTdkdwMWFiMm9YTkFJaGJVU1FIVDJUUno2RXJ4N3gxTENseDJGbkdaWElWUDN5bkE3TDVMY2FHWkt3SjR5SjFtdzZrMzdrbzQ3aGx4djhlZWdha3BTQ3dWUmlTdVczWWxoOExmNjBsNHdfRHNCNkZfZw?oc=5",
-      "dropped_title": "Adopt a Pixel Nancy Grace Roman Space Telescope - NASA Science (.gov)",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xdWl0NWV2WGQ3TXlic0k4Nlc5QXFuZzlXNll5NzZWaGw0dFkxeUFveERNQVZtdkFReU5EbEhaRUlYZGE0WjFuMDZxd3FqZUdXdW94cTVmTW9rUExLMEpwR2drRi1hMWJqZjZZLTN5Nnl1eUlSWUJScw?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal 'just how extraordinarily beautiful the universe really is'",
+      "kept_title": "On this day space! Dec. 8, 1990: NASA's Galileo probe to Jupiter flies by Earth (for the 1st time!) before heading on to the outer solar system",
       "kept_feed": "Space.com",
-      "kept_link": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
-      "dropped_title": "NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal 'just how extraordinarily beautiful the universe really is' - Space",
-      "dropped_feed": "Google News — astronomy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOG9UYnRrdEpreS0wSTBRVVo2ZmZyUXdMWGJXTmRWZ2tGRTRSVzJJTk9sUnFTb0Ixd3dIR19yZm9Mb3dEa0Y2OTdWTWgwY3hLUVphQkxUUklpQ2wwN1JzNXdUbTcwY0x6Q1hkZzhmTm1YNktSQkVXOFd5SXJ6dUZGWFFhR1NPbG1fanlYT2NjeWQtQTQtNzFWM3lJTTJ0QXIzbmhKaDVSNVRKeTA?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "kept_feed": "Lifeboat Foundation",
-      "kept_link": "https://lifeboat.com/blog/2026/12/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "dropped_title": "NASA releases first images from Nancy Grace Roman Space Telescope",
-      "dropped_feed": "Astronomy Magazine",
-      "dropped_link": "https://www.astronomy.com/science/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "kept_feed": "Lifeboat Foundation",
-      "kept_link": "https://lifeboat.com/blog/2026/12/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "dropped_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope - NASA (.gov)",
+      "kept_link": "https://www.space.com/space-exploration/on-this-day-in-space-december-8-2026",
+      "dropped_title": "On this day space! Dec. 8, 1990: NASA's Galileo probe to Jupiter flies by Earth (for the 1st time!) before heading on to the outer solar system - Space",
       "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd3FuZC1XakJ1XzB4SERMeUtqakZVS2FVblZfaGVQYnBUSWZHNVZvdkVsRS0zVFloY25BSnJ1bVZ3OWZNNVYzTTdrVWZoLVJsN0RXcDVsZEU0aFZhcG9fM19ndEJ1TnZIUDNlM0dlX2hNSW82RGZNVWV1MFl2NDhFb0NUOFF5Q2x2cThtSkx3WWF0WXdPX0t4ZXdXb1o4V0o3Vnc?oc=5",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM2dIalhnN29zVzlEcl90NnpLc2ZweHBMZXY5S2JyR0JLWFhZTTZaTXRpdW0zTzB5Vnd4R3hMOU9kVFhQc21kTzlGWi03aGc5WUZSRnhhYlJpUVdwMDEwNzBrbnVMR1hROGQ3R0FSdlQzR2t1Z01fZTJLTTNreGV4Zlhn?oc=5",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "kept_feed": "Lifeboat Foundation",
-      "kept_link": "https://lifeboat.com/blog/2026/12/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "dropped_title": "The first images from the Roman Space Telescope - The Planetary Society",
+      "kept_title": "Scorpio Horoscope for December 2026 - Page 5 of 6 - Susan Miller Astrology Zone",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOUxtYlhlb0tXc3pDaFdrcVo3OFlkLVJFbzFPY3hvdHU3M1RZSDlMcGFxU1VUUjVDNTJBcUoxeUNiaDFGcmdac3ZQUkZsNlFLX2g1Q1UwRTFlRjhOQkFzdUZxdHFMdXcwcFJwczV6SjA0V2dWdDAxeFAxR2JrX19LZmRaczE?oc=5",
+      "dropped_title": "Virgo Horoscope for December 2026 - Susan Miller Astrology Zone",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaFp0UGszRHBKWW9xdWdOek00Z1JIVnZqdTlUYm04V2ktNnFnOW9KWm84QS1seGFJdFBsYk4yZWhBajFsYi1aRkRsSHN1dFNhakxxOVRwdTVBcTJlb0psNHlPSG0tSERXMlZob21NcXFra2E1cm1SQ2ktZXRZc2lEdURB?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos",
+      "dropped_title": "American satellites capture interior of China's mysterious Shenlong space plane (photos) - Space",
       "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSzVzeGo1VUhLbXA1TTF1bDFyR1QyVGdHNjRMUmVXUWp6anZVZFlKejZLT0RhMlgyZHJJMldWclJIRWNzZ1preFNrQzJqUmFzWDREZEVadENhcE01dngxb2Jna0pld2YyZDdNSUUtNWU5LWxlalFFbHhJNTMyaUZSNTBxM2ZZOXZYeVE?oc=5",
+      "dropped_link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONE16QmIyX0JUS3lLcUhlTFNBVUJLQ2dfZGRFX2xsWHV2OHVsOTl3Y1FDYzQ2RldzNE1pZGM0bll0Z2Z3R085ampGX0h5NWljanpnU1l4UVVGQTRqSkxzUzVDd2dXenZmOG1SWXRCYXNXX1dsVDA4dGlveXY5c2p1WVlDRDZMODByejAxYVA4clZPU2RQdHNXUUtwWWUzQVFURG5Kd0pYMUZfVkpSbUJWTmt2RVRGZkRUU2VhWmJDZ05DNDJ0R21HRWpWVVh1TlFWTFBaQ0s5dGRQNjZRNHc?oc=5",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Nasa releases stunning first images from Nancy Grace Roman telescope - The Guardian",
-      "kept_feed": "Google News — astronomy",
-      "kept_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmdnZXRueVh4TTF1SURFX2tzRTlpdk5vZ3FUUFZiX1lOaGNQUVF0V1pUcEdXaWo1X2Z2cFZZX093UHdtX3BSclJmMWZnTEhFekNkaWZUcE9GRzBPUGN2WGV6ek4wV045a2pIamY4Ml9YaElma05URW1YcG40d3hWSktyUVNkOXhLQUFSQjNDOUs1al8tZGVfWA?oc=5",
-      "dropped_title": "Nancy Grace Roman Space Telescope releases its first images - University of California, Berkeley",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMmF5UTc3UUVCcHRoWXQ4Ty1XQWhQbnpJNTN3bG4zNjRZU1cyQUtNT0ZSUzdudlQzc2xZcndDcW1HTGE2dWcwME1wZ0JGaXo3cVIwZy1zM3NUaThnNFZPTktlYVB4aV82SVVZb240UHFOdThFM3kwbWFwLVItOXlBRGRWb1hObHBMdERtbHFIS2NtZw?oc=5",
-      "signal": "title-similarity"
+      "kept_title": "Scorpio Horoscope for December 2026 - Page 5 of 6 - Susan Miller Astrology Zone",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOUxtYlhlb0tXc3pDaFdrcVo3OFlkLVJFbzFPY3hvdHU3M1RZSDlMcGFxU1VUUjVDNTJBcUoxeUNiaDFGcmdac3ZQUkZsNlFLX2g1Q1UwRTFlRjhOQkFzdUZxdHFMdXcwcFJwczV6SjA0V2dWdDAxeFAxR2JrX19LZmRaczE?oc=5",
+      "dropped_title": "Cancer Horoscope for December 2026 - Susan Miller Astrology Zone",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc2VVOEFmS1llamt2MktiSk9xcGt3SVM0Q09ReTdSbURaUU12ejVWazJCNlFVaEREQ1F2T1FXd2JyZmliMFpGLUdDSHBGdWFwanlsYTVpSHpOLWJHRDJnSGRYWjFyZmZoTERIWEQ1bHYxTVYyM29Za202VGpXRGpic0NTTQ?oc=5",
+      "signal": "aggregator-event"
     },
     {
-      "kept_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "kept_feed": "Lifeboat Foundation",
-      "kept_link": "https://lifeboat.com/blog/2026/12/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "dropped_title": "NASA unveils Roman Space Telescope’s jaw-dropping first images",
-      "dropped_feed": "Popular Science",
-      "dropped_link": "https://www.popsci.com/science/first-images-roman-space-telescope/",
-      "signal": "title-similarity"
+      "kept_title": "Scorpio Horoscope for December 2026 - Page 5 of 6 - Susan Miller Astrology Zone",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOUxtYlhlb0tXc3pDaFdrcVo3OFlkLVJFbzFPY3hvdHU3M1RZSDlMcGFxU1VUUjVDNTJBcUoxeUNiaDFGcmdac3ZQUkZsNlFLX2g1Q1UwRTFlRjhOQkFzdUZxdHFMdXcwcFJwczV6SjA0V2dWdDAxeFAxR2JrX19LZmRaczE?oc=5",
+      "dropped_title": "Taurus Horoscope for December 2026 - Susan Miller Astrology Zone",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX1V2cER6d3Atb3hkMDIyamhDTHluNHNmWVg5NWlmSWRRZUt4QUhncTg4dEdmZEtiNks2RTRDbW16cFZfYjJNd29DTFFuQWFRZHNpeXduY1drejNRME1XMzdIem93YnE4a1lTWEZnV1E2M3kwZGxBUVpRLTAydlBkVXU5TQ?oc=5",
+      "signal": "aggregator-event"
     },
     {
-      "kept_title": "Nasa releases stunning first images from Nancy Grace Roman telescope - The Guardian",
-      "kept_feed": "Google News — astronomy",
-      "kept_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmdnZXRueVh4TTF1SURFX2tzRTlpdk5vZ3FUUFZiX1lOaGNQUVF0V1pUcEdXaWo1X2Z2cFZZX093UHdtX3BSclJmMWZnTEhFekNkaWZUcE9GRzBPUGN2WGV6ek4wV045a2pIamY4Ml9YaElma05URW1YcG40d3hWSktyUVNkOXhLQUFSQjNDOUs1al8tZGVfWA?oc=5",
-      "dropped_title": "Nasa releases stunning first images from Nancy Grace Roman telescope",
-      "dropped_feed": "The Guardian — Science",
-      "dropped_link": "https://www.theguardian.com/science/2026/dec/07/nasa-first-images-nancy-grace-roman-telescope",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "kept_feed": "Lifeboat Foundation",
-      "kept_link": "https://lifeboat.com/blog/2026/12/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "dropped_title": "First photos of space from Nasa's Nancy Grace Roman telescope - BBC",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zV1FoZW84SWxrdGY4Z1lyMWlnSktMZWdfZDdwbUtyNGdHMDFXd0h5akNxSVN3S1cxMWhkdGVmRU5lcm5ZSm9haGJzS0I4MkVTbnRSZFpTQlI5QU0?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "kept_feed": "Lifeboat Foundation",
-      "kept_link": "https://lifeboat.com/blog/2026/12/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "dropped_title": "Lose yourself in the spectacular first images from NASA’s Roman Space Telescope - Scientific American",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY1J4TUNGY0NZSW1PSmpYc2t0SG9tTjJfM2hTcHFsaEprOUhsQnBDM0w2MmVGd2tRLVNsb2NYYUg4U0ZCNE9xazBPUWRGMDk5MlNsLW16a0JIYlBUT2duNWVNWjZ6cElCelUwaEg2NDZWb3BxTGhENVRZUUNDUFVndG9DcGtpYm5xTmdXU19ObWEyZ1JUZEQzdW1hUHItZUY4Z3VRcUljNVh0ZEo2bGdnMURLWHlHUVlnZFZn?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "kept_feed": "Lifeboat Foundation",
-      "kept_link": "https://lifeboat.com/blog/2026/12/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-      "dropped_title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "kept_title": "NASA Selects First Vendors for Space Weather Constellation - NASA (.gov)",
+      "kept_feed": "Google News — space",
+      "kept_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNkp5cU5TXzQwcThqck1OX0gxUmRuZXNyanlHUkZHT2tXdFVtNVE0djFyV2ZLYTFYSnZKWEZwRE1TT1IzNHVLaWwtOHZIMDhqdVdhUlM5UUpXRXlLQ3ZWdFZzeFZYdEVoUlNqcmlGMmotUktKSmxfRXIyRVI4Y1FsV3didmhhb184aUdoa0lIZVZicjJ0ZWY5Mw?oc=5",
+      "dropped_title": "NASA Selects First Vendors for Space Weather Constellation",
       "dropped_feed": "NASA Breaking News",
-      "dropped_link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "dropped_link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/astronomy/black-holes/ripples-in-spacetime-from-black-hole-collisions-fail-to-reveal-the-secrets-of-event-horizons",
+      "dropped_title": "Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons - Space",
+      "dropped_feed": "Google News — astronomy",
+      "dropped_link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONnhva3pnVTZ0WUZlaHVVX3lYc0NMSTNqTFVNVFV2ckFFY0h1R1FWN3Nncm1JaFlzQmRDcjhPdjZHX0xVNk0yR201TUFyMXRpNllnVTdTTWw1MlpWeTVGM3N1OGZxR1otQWJsb3E2OXUyQkZyRHphNGFIN2doY0RUMmxZeGFWU1lnWEJpbnZKTnRkek9QRHA5c3puNmNlNzlYY1haOW16RTcyMG15TWhnajJmcXAtVVZyUVFRQ0UtTnNHTFJpN1VDa0l5S2cxZW1GalE?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Can spirituality change your brain? Celtic service explores the link - Yahoo",
+      "kept_feed": "Google News — spirituality",
+      "kept_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdGVlNUxXNl83azl4LVhzTGJoeTFYOElOOXZYMEVKaFRrNnFqQTZIeXpmQ0hVT1pWN21ESU1SZGI5WktFZzF1UGlGamVqcXZYNHNWU0ZqcXVOeDFJcF9vVUUwSFdBUDVZbUpFRkU4TExDYm11a1luVExwWWY3YktfUDBLUi1pNDJZaFZsWVZldDBLNkIwdjVZUUZxVUxteERka3lNaF9pSThYRmtKUUQweldsbXgzekQ1SFE?oc=5",
+      "dropped_title": "Can spirituality change your brain? Celtic service explores the link - Oakridger",
+      "dropped_feed": "Google News — spirituality",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeEZfQUw0MUJqUmViV3hxZ0E5dkxscTF6UG4zUXQ5V1o5V3lqSU9yRFNSNEV5ekhrYTU4ZjJsU3M2TkI0ZkdaVjJGTGtpaUc5MFo5U2M0b1V2aTNzRDF5ZlpFNHJWa0RBMkRoWEt6aS02ZG9RUFlKVkdzUVBuV1pTUGIzbzFDdXllN1VLZE14dG80RWFJR2pUbjVhSlh0SDZUd0lvMU14WldmT3AtaElXT3lJRWhwY1h4ZmhRMWNBcUROQm8?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Obama recounts 2015 warning from Musk on AI",
+      "kept_feed": "The Hill",
+      "kept_link": "https://thehill.com/policy/technology/6266903-obama-remembers-musk-ai-warning/",
+      "dropped_title": "Obama recounts 2015 warning from Musk on AI - The Hill",
+      "dropped_feed": "Google News — artificial general intelligence",
+      "dropped_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRy1mNS1JNGZaN1RwVUd5UmdxZ3NMNDY5NnE0VTY5aGozWEJYTlBRRFpxd0x5Vmo2RGlFMzdZN08wNjdkOFZJdFl6VjVtODhIV1FONlR3V2RUUHNxOF8zcUN3VlNmVVU3N1dqZVlSR2wtY1dWMWVNOWxNUldaQ09fN1ZnOXI?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "US government loosens block on wind power approvals",
+      "kept_feed": "Ars Technica — Science",
+      "kept_link": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+      "dropped_title": "US government loosens block on wind power approvals - Ars Technica",
+      "dropped_feed": "Google News — renewable energy",
+      "dropped_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd1NucWZhNmpaQXpBZ2U3SnE2WVBHcVI0UnBBc0gwbThLaWJvNUN3YWFtRXJ0YXk0OWh0MVRPNUx6Mnk0Sy1EWkxvSXFpUmZ2VkZudXdFNjhHemFlN2hjYVF5REliV0s2d2xkTVZKT1B4aHM5cEctWUZOM0NnUDNLb0lhbUo4NElGZERUdjRzQWw2OVNWc2dJ?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Online program helps wildlife biologist earn master’s degree and build meaningful connections - Clemson News",
+      "kept_feed": "Google News — wildlife",
+      "kept_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRHdNb0tKRXBwRUFoczlwV1Z1Z2tPNEZTTVdxU3hSWjdPcmJ4YXlxNHlHellvYjlJSTIxbk9Ka0Q3UDRNcTNEOUprczJiTEZUcEFjM201dDNmT3dBdXcxMzJJNllrMkhhRkJTT0pnNk9WeEk0T1FQSl9FN1BTbkFtdWk5WnNrYnBoS0NvTGplN0NxZ1Y5MUpHRE1uTEFUTTBsNnhLbVltNEFfanlOdlhyNnhkWGhqZnlhanc?oc=5",
+      "dropped_title": "Colorado launches New Wildlife Collision Prevention Program - Colorado Governor's Office (.gov)",
+      "dropped_feed": "Google News — wildlife",
+      "dropped_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUnNDNDltOFF0ZDlUQUVqYTR2dVRnNm94dkk1eUFBeFRzNXlGMW94aUZkVWplWWJBZEpUVlZiSWRPUGNEOHlNNDMyM3F0NEdDQUttYVZSWGVkX01MUnJ1TjR4MXkxb2xsNUZnTk5hZ3kzODI3eE9nSF9uaTZ3ZWE3bkVZZ0ZvY3FROVJNS2lJNFhadnpUN2xHam5wVmRrOTBfVlVxaExKMnYtSXNFTUM0?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+      "kept_feed": "MIT News — Artificial Intelligence",
+      "kept_link": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+      "dropped_title": "Data centers can produce pollution that is detectable from space, MIT study finds - MIT News",
+      "dropped_feed": "Google News — space",
+      "dropped_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcUk5ZzUtWElMZVZKbnZVX0ZzWDEwaW5kUHc4MkRYeGkxTVRqRlQwNGJPNzkyQTVGcWFfNF91ajBrZGxQQnBkVm5iZVdSem83TzM2NWNPcUJVTzlfSUMta1A4R2NOVVhzTmZUQnZVVV9wbE5pTExwVnQzSjdSR05zcFlxQVVQbVFycWhoZGxnOFo?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Administrative+%26%238211%3B+Renewable+energy+credit+ruling+withstands+appellate+attacks - Virginia Lawyers Weekly",
+      "kept_feed": "Google News — renewable energy",
+      "kept_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcGgwNGJFTmxzSFdMRTVyYjVJX2NscGZKOUZMdk9GcU5jOUxXRnk3anJkTFo2MHRiR0JCaGxiMFhfM0NVWHZBdWJSRkxZNi1fUVdCMUk0SFFReVZHbDhtRUM0cUxLY1hDcnYxMUtOSWx1WkkwMXBDUGxFNktkR08tdDhxMW1Ua09rQ29nWmRiXy1qMmRjbzVmNA?oc=5",
+      "dropped_title": "Renewable energy capacity in Africa: Ethiopia passes Egypt - DNE Africa",
+      "dropped_feed": "Google News — renewable energy",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10SXppR2dodkpyWEVXY1lhbDRqblhtZHlVUzhxNGFiazNaWlRtUlBIQ0stZjV1OFFZX1ptQmZLZ2FQemcxS016NjdLRXRKVXo2OVctZXEwNExVaEluejFQLTZvaUJGSTlOQ01MUFdtaDIweEppZzNTZmxB?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "The search for aliens yielded nothing—some blame hostile AI, but evolution provides clues",
+      "kept_feed": "Phys.org — Space News",
+      "kept_link": "https://phys.org/news/2026-12-aliens-yielded-blame-hostile-ai.html",
+      "dropped_title": "The search for aliens yielded nothing—some blame hostile AI, but evolution provides clues - Phys.org",
+      "dropped_feed": "Google News — artificial general intelligence",
+      "dropped_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Sb0w5Vl9nYmhvT2FEODZ0amV0N0tUYWl3NFZfTnM1R2pFS2hRQlVLSVRzWUJ3Um5aX1M2QVFkeFJjZkdCcEJ6elV5eFh1VUpnc29XRDg3a1F1TTI2cTdIZHRjc3AtQTB0TDZKYjhKdmI1cDZL?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Astronomers find a galaxy that stopped making stars at least 12.5 billion years ago",
+      "kept_feed": "Phys.org — Space News",
+      "kept_link": "https://phys.org/news/2026-12-astronomers-galaxy-stars-billion-years.html",
+      "dropped_title": "Astronomers find a galaxy that stopped making stars at least 12.5 billion years ago - Phys.org",
+      "dropped_feed": "Google News — astronomy",
+      "dropped_link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OQ2dpMkg4c0pvUjFvR0lsMFdINzNEdnVyVEZUWWhqNE5Qbm43SHNITHVQWHVQUmZzUk1XTnVfcWU5YlFZUDdiZUE4MnZKdzFvVDg5VHlzbjQyeUtkMFVLUEw3bV8zZ1NBMkY4Y0FsWHN4dHphM3hXeVhWR0RCdw?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "3 Quantum Computing Stocks to Buy With $3,000 for 2027 - Yahoo Finance",
+      "kept_feed": "Google News — quantum computing",
+      "kept_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNREEwS01DNllucVpsaHRzZHRzLXNVeDZReElJOG00UUZiUGt3ZEhCM2pYUlVoblhKeGU0dkt3blBCcUc1WXZ6V2lIN1NRbnJyRFNxc0tDWXRlVXotUk1oTVU2MVpscnQyVDF6QTlhZnNIWUxGMF83VWFibjBqNmxzblAzczdZVzJxYXBPNDNrMTRvaU9uN1pad0lR?oc=5",
+      "dropped_title": "3 Quantum Computing Stocks to Buy With $3,000 for 2027 - Nasdaq",
+      "dropped_feed": "Google News — quantum computing",
+      "dropped_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05YmpOVzNkZlpRNk5nYnFHSFNFM2ZsRjF4bkk4NXRnNzl4Ykw3SFFsSGhkZHVwVS1admJUeS1BVVFxbGNyU2ZvSXdUNl9hYlRScjhTc043TTExUlJGV2J5Z0UyM3Rnc3M3QkdNa2VMUWp0ZXF0TDhDWGltY0w?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Administrative+%26%238211%3B+Renewable+energy+credit+ruling+withstands+appellate+attacks - Virginia Lawyers Weekly",
+      "kept_feed": "Google News — renewable energy",
+      "kept_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcGgwNGJFTmxzSFdMRTVyYjVJX2NscGZKOUZMdk9GcU5jOUxXRnk3anJkTFo2MHRiR0JCaGxiMFhfM0NVWHZBdWJSRkxZNi1fUVdCMUk0SFFReVZHbDhtRUM0cUxLY1hDcnYxMUtOSWx1WkkwMXBDUGxFNktkR08tdDhxMW1Ua09rQ29nWmRiXy1qMmRjbzVmNA?oc=5",
+      "dropped_title": "Pacific renewable energy investment: a prospectus - Devpolicy Blog from the Development Policy Centre",
+      "dropped_feed": "Google News — renewable energy",
+      "dropped_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUjRmWUhyc3BnSWZYakVSaHFObjhDMDNyWnpHS3ZzNFFQRTNaaXZlQktRUmI5c1Nud3hLdzM3aFlXRGVrR1Q1YWNGbWJsQ1lsa1NsTHhNVnJQYXA3WXNnZEZEV05qUG5sdVFFMnpxTnNfMHhvdDh6VFRac1lJODQyM0s2dFJWalU?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Honduran man shot by ICE agent in San Antonio has reportedly regained consciousness - San Antonio Current",
+      "kept_feed": "Google News — consciousness",
+      "kept_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZWxFMFd2OGNPQS1iSGppTXNheXk5Y0twbFFWZi1iX3MzNXNTZUI5MDJEbTBsVHdCTVNaSWdSYjdZMS1KNXRTQWtUbmVDWWswTkowVkotN1RqTWxud0hUWEwwMEsxUVFoNGZKWVNNZjdUcU5TMFlHRVIyM3BZRlpHQzRfbUxHajNNVHNuZHU2UGdHeVQzVVAzcXNsWHpJVTNHYzdCNm0xTjNzSllXejBPbVJveG1ybXh2RjhOWmkzb0NVV3FnYWNuc3JpaHc?oc=5",
+      "dropped_title": "Honduran man shot by ICE agent in San Antonio has regained consciousness, lawyer says - The Texas Tribune",
+      "dropped_feed": "Google News — consciousness",
+      "dropped_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV2ttVm51S3RZdlBtRlpaaW05Mld1VDhydnF2cjJZamEwaDljY0FhY2hXZUUtZEY4WVZhUi01QTFTMkhkRTlFamRkenRCb0g3c0JJUk1pSXRhd2lMMkRmcUhFcDcza0pKZjBWYU5sdlNTd3BDRlRCSzF2VU9QTWJ6UGt3eVA4aDh4ZW4zRlhEQUtQX25IOHJCWHpLNzRhMUk?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin",
+      "kept_feed": "The Conversation — US",
+      "kept_link": "https://theconversation.com/arctic-saw-record-greening-worsening-ocean-acidification-in-2026-including-first-extensively-corrosive-ocean-basin-295593",
+      "dropped_title": "Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin - The Conversation",
+      "dropped_feed": "Google News — ocean",
+      "dropped_link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONktkcHVJWjUycXpxdlNYZHNYYWtMMnFwcHVQaGdzdjRMeERvRXNnNHpDazBVcEVwUGQ5bjk3bFowYnd6WkdMSkljQWZ0dVAwellYbkxWRnpRUXhhRnJoVjBXR3pwTUtOVFFJODVNWkVtZ0NpamZNblBjWGd6QkJWN1FDNzJ6MmVJbVUya09hZWY0ZmFZMy1aTWNNekJEQkFXdXNaSXFMMHhreVNqSkFqMFhodExvSG1BUEhBa2hsT0JFaDRXaGV3WGxnbWZCN0ZURDlwM3Z2QjdseTdPV09QLS1BYw?oc=5",
       "signal": "title-similarity"
     }
   ],
-  "articles_written": 263,
+  "articles_written": 280,
   "excerpt_over_limit": 0,
-  "images_logged": 177,
+  "images_logged": 186,
   "images_usable": 3,
-  "images_hero_eligible": 2,
+  "images_hero_eligible": 1,
   "terms_breakdown": {
-    "full_text": 3,
+    "full_text": 5,
     "abstract": 0,
-    "excerpt": 260
+    "excerpt": 275
   },
   "topic_breakdown": {
     "Archaeology & Ancient History": 0,
     "Arts & Culture": 0,
     "Consciousness": 7,
-    "Contemporary Spirituality": 1,
-    "Energy & Sustainability": 1,
-    "Environment & Climate": 4,
-    "Futurism & Transhumanism": 1,
+    "Contemporary Spirituality": 4,
+    "Energy & Sustainability": 0,
+    "Environment & Climate": 2,
+    "Futurism & Transhumanism": 0,
     "Health & Wellness": 0,
     "Mindfulness": 0,
     "Nature & Wildlife": 0,
-    "NBIC": 0,
-    "Near-Death Experiences": 1,
+    "NBIC": 3,
+    "Near-Death Experiences": 0,
     "Oceans & Marine": 0,
     "Paranormal & Psychic": 0,
     "Philosophy & Ethics": 0,
     "Physics & Preprints": 0,
-    "Science & the Future": 231,
-    "Space & Astronomy": 15,
+    "Science & the Future": 239,
+    "Space & Astronomy": 22,
     "Technology & AI": 0,
-    "UFOs & UAPs": 2
+    "UFOs & UAPs": 3
   },
   "articles_without_topic": 0
 }
