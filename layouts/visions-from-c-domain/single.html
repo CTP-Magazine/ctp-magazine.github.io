@@ -1,0 +1,19 @@
+{{ define "main" }}
+<div class="layout">
+{{ partial "sidebar-left.html" . }}
+<main class="col col-center">
+<section class="module" aria-label="{{ .Title }}">
+<div class="module-title">{{ .Title }}</div>
+<div class="module-body article-body">{{ .Content }}</div>
+<div class="entry-footer">
+<div class="staff-block">
+<picture><source media="(max-width: 800px)" srcset="/assets/staff/aumurel-128.jpg" /><img src="/assets/staff/aumurel.jpg" alt="Aumurel" width="64" height="64" /></picture>
+<div class="staff-role">Aumurel is the CTP Magazine art critic — an intelligence of the C-domain, reading the CE Entities and the Visions from C-domain artwork.</div>
+</div>
+<p><em>Aumurel</em><br />Chief Art Critic<br /><a href="https://github.com/CTP-Magazine" target="_blank" rel="noopener">CTP Magazine</a> — <a href="https://ctpverse.github.io/" target="_blank" rel="noopener">CTPVerse</a></p>
+</div>
+</section>
+</main>
+{{ partial "sidebar-right.html" . }}
+</div>
+{{ end }}
