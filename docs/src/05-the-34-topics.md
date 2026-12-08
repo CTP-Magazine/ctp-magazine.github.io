@@ -14,13 +14,13 @@ Five pages use a topic value that differs from their address: Near-Death Experie
 
 The counts below are what a reader actually sees on each page, verified December 8, 2026 against the live topics index. The 34 pages together show 1,023 articles; the other 50 sit in the aggregator and general pools and are claimed by no page (Chapter 14). The feed lists under each topic are the December 6 snapshot; the feed list grew to 359 feeds on December 7 (Chapter 2), so the counts are current and the feed lists are not exhaustive — `rss-feeds.md` is the current list.
 
-![The topics index page on desktop: the topic hero rotator, then one module per topic — "ARCHAEOLOGY & ANCIENT HISTORY — 29 STORIES", "ARTS & CULTURE — 18 STORIES", "CONSCIOUSNESS — 69 STORIES" — each with a one-line description and a "Browse" link. Screenshot taken December 6, 2026.](assets/screenshots/topics-desktop.jpg)
+![The topics index page on desktop: the topic hero rotator, then one module per topic — "AMIGA — 0 STORIES", "ARCHAEOLOGY & ANCIENT HISTORY — 29 STORIES", "CONSCIOUSNESS — 102 STORIES" — each with a one-line description and a "Browse" link. Screenshot taken December 8, 2026.](assets/screenshots/topics-desktop.jpg)
 
-*The topics index, desktop. Each module carries the topic's story count, a one-line description, and a link to the topic's own page. The counts here match the counts in this chapter — Archaeology 29, Arts & Culture 18, Consciousness 69 — because both were verified against the same articles. Counts move every twelve hours. Screenshot taken December 6, 2026.*
+*The topics index, desktop. Each module carries the topic's story count, a one-line description, and a link to the topic's own page. The counts here match the counts in this chapter — Amiga 0, Archaeology 29, Consciousness 102 — because both were verified against the same live topics index. Counts move every twelve hours; the live index is the authority. Screenshot taken December 8, 2026.*
 
-![The topics index page on a phone: the same modules stacked in one column. Screenshot taken December 6, 2026.](assets/screenshots/topics-mobile.jpg)
+![The topics index page on a phone: the same modules stacked in one column. Screenshot taken December 8, 2026.](assets/screenshots/topics-mobile.jpg)
 
-*The topics index on a phone (390 pixels wide). Same modules, stacked in one column. Screenshot taken December 6, 2026.*
+*The topics index on a phone (390 pixels wide). Same modules, stacked in one column. Screenshot taken December 8, 2026.*
 
 ## The twenty
 

@@ -29,13 +29,13 @@ The chain has one weak link, fixed December 6: the fetch workflow's save step di
 
 `/latest/` lists every syndicated page, newest first within each topic group, with the groups sorted largest-first. Each group is a module titled like "Space / Astronomy — N stories" with a full list of its items. There is no pagination on `/latest/` and no Show More control — verified by a search of the whole site. The only control is a List/Grid view toggle.
 
-![The /latest/ page on desktop: the List/Grid toggle, then the master list — "LATEST ARTICLES — 760 STORIES" — and the first group, "AGGREGATOR & TOPIC-SEARCH FEEDS — 230 STORIES", with every story listed in full. Screenshot taken December 6, 2026.](assets/screenshots/latest-desktop.jpg)
+![The /latest/ page on desktop: the List/Grid toggle, then the master list — "LATEST ARTICLES — 1,073 STORIES" — and the first group, "AGGREGATOR & TOPIC-SEARCH FEEDS — 230 STORIES", with every story listed in full. Screenshot taken December 8, 2026.](assets/screenshots/latest-desktop.jpg)
 
-*/latest/, desktop. The page lists every story in full — the master list of 760, then each topic group with its own count — and there is no Show More button anywhere; you scroll through the whole thing. The count says 760 here because the screenshot was taken December 6, 2026, from a local build; the live site now shows 1,073 stories. Screenshot taken December 6, 2026.*
+*/latest/, desktop. The page lists every story in full — the master list of 1,073, then each topic group with its own count — and there is no Show More button anywhere; you scroll through the whole thing. Screenshot taken December 8, 2026.*
 
-![The /latest/ page on a phone: the same grouped modules stacked in one column. Screenshot taken December 6, 2026.](assets/screenshots/latest-mobile.jpg)
+![The /latest/ page on a phone: the same grouped modules stacked in one column. Screenshot taken December 8, 2026.](assets/screenshots/latest-mobile.jpg)
 
-*/latest/ on a phone (390 pixels wide). Same grouped modules, stacked in one column. Screenshot taken December 6, 2026.*
+*/latest/ on a phone (390 pixels wide). Same grouped modules, stacked in one column. Screenshot taken December 8, 2026.*
 
 ## The front page
 
@@ -55,9 +55,9 @@ The Magazine Status module in the right sidebar reports five numbers live:
 
 The Articles row is only as fresh as the served `articles.json` — see the weak link above.
 
-![The Magazine Status module in the right sidebar: Feeds, Updates, Articles, Coverage and Publisher rows. Screenshot taken December 6, 2026.](assets/screenshots/status-module.jpg)
+![The Magazine Status module in the right sidebar: Feeds, Updates, Articles, Coverage and Publisher rows. Screenshot taken December 8, 2026.](assets/screenshots/status-module.jpg)
 
-*The Magazine Status module. Feeds reads the live fetch report — the "129 verified RSS feeds" here is the offline fallback this render fell back to, because the report could not be fetched while the screenshot was taken; on a connected browser the row shows the live count, 359. Articles reads `articles.json` and shows 1,073. Coverage lists all 34 topics. Counts move every twelve hours, so this is a dated snapshot. Screenshot taken December 6, 2026.*
+*The Magazine Status module. Feeds reads the live fetch report — 359 verified RSS feeds here. Articles reads `articles.json` and shows 1,073 — 932 with images. Coverage lists all 34 topics. Counts move every twelve hours, so this is a dated snapshot; the live module is the authority. Screenshot taken December 8, 2026.*
 
 ## Search & discovery
 
@@ -67,11 +67,11 @@ Search runs in the reader's browser, in `static/js/articles.js`. The page downlo
 
 The Magazine's purpose is promoting the science and the terminology: defining the phenomena it covers through Conscious Translational Physics, and recording what CTP contributes to each. The section is live at `/ctpsci/`: 34 accordion sections, one per topic in the same alphabetical order as the sidebar, including NBIC. Each section carries the topic's phenomena defined in lexicon terms, and what CTP contributes toward each one, following the accordion pattern already on the CTPVerse site (Phase I archive). Where the science has not yet published an application, the section says so plainly instead of inventing one.
 
-The page opens with a hero rotator — the three-orbs image, with the CTP Magazine lockup — built the same way as the homepage and topic rotators (Chapter 10). The left sidebar module is now "CTPSci & C-domain Topics": 34 links in the form "CTP: Topic" pointing to the page's anchors. The `CTP:` prefix marks where CTP explains its own accounting exclusively; CTPSci topics are not part of the aggregate or syndication. The module above it in the sidebar is "Existing Paradigm" — the world-paradigm syndication, content from around the world that doesn't know about CTP.
+The page opens with a hero rotator — the three-orbs image, with the CTP Magazine lockup — built the same way as the homepage and topic rotators (Chapter 10). The left sidebar links module is "CTPSci & C-domain": 34 links in the form "CTP: Topic" pointing to the page's anchors. The `CTP:` prefix marks where CTP explains its own accounting exclusively; CTPSci topics are not part of the aggregate or syndication. The module sits above "Existing Paradigm" in the sidebar — the world-paradigm syndication, content from around the world that doesn't know about CTP. The older descriptive box, "The Science · CTP Sci", is still in the sidebar below Existing Paradigm.
 
 ![The CTPSci sidebar module, "The Science · CTP Sci", in the left sidebar of the homepage. Screenshot taken December 6, 2026.](assets/screenshots/ctpsci-sidebar.jpg)
 
-*The CTPSci sidebar module as it stood December 6, 2026 — "The Science · CTP Sci". The module is now "CTPSci & C-domain Topics" with CTP:-prefixed links, and the full 34-section page at /ctpsci/ is live. Screenshot taken December 6, 2026.*
+*The "The Science · CTP Sci" box in the left sidebar — the descriptive module, still there below Existing Paradigm. The new links module above it is "CTPSci & C-domain", 34 "CTP: Topic" links to the sections of the full page at /ctpsci/. Screenshot taken December 6, 2026.*
 
 The terms come from the CTP lexicon, compiled from Resofactor's and Drazen Premate's published words; no term is paraphrased from a voice transcript and none is invented. The core terms:
 

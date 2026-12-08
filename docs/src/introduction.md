@@ -14,7 +14,7 @@ Counts in this book were verified against the live site and the repo on December
 
 ## Screenshots
 
-Every walkthrough step in this book carries a screenshot of the screen it describes, taken December 6, 2026, desktop at 1280 pixels wide and phone at 390 pixels where the layout differs. The pictures live in the book's own folder (`docs/src/assets/screenshots/`), never hotlinked. Counts inside them — the article total in the status module, the story counts on the topics page — move every twelve hours, so each caption carries the date it was taken.
+Every walkthrough step in this book carries a screenshot of the screen it describes, taken December 8, 2026, desktop at 1280 pixels wide and phone at 390 pixels where the layout differs. The pictures live in the book's own folder (`docs/src/assets/screenshots/`), never hotlinked. Counts inside them — the article total in the status module, the story counts on the topics page — move every twelve hours, so each caption carries the date it was taken. A screenshot is a dated snapshot of the layout, not a live number: the live site is the authority for every count, so this book does not need a new commit when a count moves — only when the layout or the structure changes.
 
 ## The science in one paragraph
 

@@ -1,12 +1,12 @@
 # Homepage & Modules
 
-![The homepage on desktop: masthead, hero with the Cosmo St. George disc, navigation, the left sidebar (Organization, Main Menu, Topics, The Science · CTP Sci), the centre column (hero banner modules, From the Magazine, Latest Articles with search and List/Grid toggle) and the right sidebar (CTP Music, Photo of the Edition, Magazine Status, Visions from C-domain). Screenshot taken December 6, 2026.](assets/screenshots/homepage-desktop.jpg)
+![The homepage on desktop: masthead, hero rotator, navigation, the left sidebar (Organization, Main Menu, CTPSci & C-domain, Existing Paradigm, The Science · CTP Sci), the centre column (hero, Browse the Topics, CTP-EOS and CTPETEAMS banners, From the Magazine, Latest Articles with search and List/Grid toggle) and the right sidebar (CTP Music, Photo of the Edition, Magazine Status, Visions from C-domain). Screenshot taken December 8, 2026.](assets/screenshots/homepage-desktop.jpg)
 
-*The homepage, desktop. Left to right: the sidebar with the menu, topics and the CTPSci module; the centre column with the hero, the banner modules and the Latest Articles cards; the right sidebar with the music player, the photo of the edition and the Magazine Status module. The hero here shows the Cosmo St. George disc, the first slide, with its credit line underneath. Screenshot taken December 6, 2026.*
+*The homepage, desktop. Left to right: the sidebar with the menu, the CTPSci & C-domain links and Existing Paradigm; the centre column with the hero, the topic browser, the banner modules and the Latest Articles cards; the right sidebar with the music player, the photo of the edition and the Magazine Status module. The hero rotator starts on a random slide, so the slide shown here is whatever came up — the Aurora over Earth's limb, in this render. Screenshot taken December 8, 2026.*
 
-![The homepage on a phone: masthead, hero, navigation and the same modules stacked in one column. Screenshot taken December 6, 2026.](assets/screenshots/homepage-mobile.jpg)
+![The homepage on a phone: masthead, hero, navigation and the same modules stacked in one column. Screenshot taken December 8, 2026.](assets/screenshots/homepage-mobile.jpg)
 
-*The homepage on a phone (390 pixels wide). The same page — masthead, hero, navigation and modules — stacked in one column, sidebars below the centre column. Nothing runs off the page. Screenshot taken December 6, 2026.*
+*The homepage on a phone (390 pixels wide). The same page — masthead, hero, navigation and modules — stacked in one column, sidebars below the centre column. Nothing runs off the page. Screenshot taken December 8, 2026.*
 
 ## The hero rotator
 
@@ -58,11 +58,12 @@ One line in the header only, the banner in the body, no body text. The banner sp
 
 1. **CTP Magazine Organization** — the org logo, linked to `github.com/CTP-Magazine`.
 2. **Main Menu** — Home, Magazine Releases, Topics, About the Magazine, Syndicate With Us, Club CTP, Tags, Site Manual, Ecosystem, Dev Record.
-3. **The L-Files / Memoirs of Drazen** — shown only on `/l-files/` pages.
-4. **Existing Paradigm** — "All Topics" plus all 34 topics in alphabetical order. Renamed December 8: this is the world-paradigm syndication — content from around the world that doesn't know about CTP.
-5. **CTPSci & C-domain Topics** — 34 links in the form "CTP: Topic" to the /ctpsci/ anchors (Chapter 4). Renamed December 8.
-6. **CTP Ads** — the tall-banner rotator above.
-7. **CTPVerse Sites** — the sites rotator above.
+3. **CTPSci & C-domain** — 34 links in the form "CTP: Topic" to the /ctpsci/ anchors (Chapter 4). Added December 8.
+4. **The L-Files / Memoirs of Drazen** — shown only on `/l-files/` pages.
+5. **Existing Paradigm** — "All Topics" plus all 34 topics in alphabetical order. Renamed December 8: this is the world-paradigm syndication — content from around the world that doesn't know about CTP.
+6. **The Science · CTP Sci** — the descriptive science module, still there below Existing Paradigm.
+7. **CTP Ads** — the tall-banner rotator above.
+8. **CTPVerse Sites** — the sites rotator above.
 
 **Right sidebar** (`layouts/partials/sidebar-right.html`), in order:
 

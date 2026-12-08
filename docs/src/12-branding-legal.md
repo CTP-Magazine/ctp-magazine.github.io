@@ -16,7 +16,7 @@ The CTPIDM logo is a different mark (Orbitron CTPIDM™) and is not used on the 
 
 ## Public contacts
 
-These are the public-facing addresses. The direct address `resofactor@ctp-energy.com` never appears in public content.
+These are the public-facing addresses. The direct address never appears in public content.
 
 | Purpose | Address |
 |---|---|
