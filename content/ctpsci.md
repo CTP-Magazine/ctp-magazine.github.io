@@ -3,7 +3,7 @@ title: "CTPSci — CTP Sciences"
 url: /ctpsci/
 ---
 
-<p class="lead">CTP Magazine exists to promote the science and the terminology. CTPSci is the reference for that work: each of the Magazine's 19 categories — every topic except NBIC — with what the category covers and how CTP science applies to it.</p>
+<p class="lead">CTP Magazine exists to promote the science and the terminology. CTPSci is the reference for that work: each of the Magazine's 34 categories — every topic — with what the category covers and how CTP science applies to it.</p>
 
 ## The science in brief
 
@@ -28,6 +28,14 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 .ctpsci-more{font-size:14px;}
 </style>
 
+<div class="ctpsci-acc" id="amiga">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Amiga <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Amiga — the Commodore home computer, its hardware, software and the retro computing scene around it.</p>
+<p><strong>How CTP applies.</strong> The science has not yet published an application to this category — there is no Phase I article on the Amiga or on retro computing.</p>
+<p class="ctpsci-more"><a href="/topics/amiga/">More in the Magazine: Amiga »</a></p>
+</div>
+
 <div class="ctpsci-acc" id="archaeology">
 <button type="button" class="ctpsci-acc-head" aria-expanded="true">Archaeology &amp; Ancient History <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body">
@@ -42,6 +50,30 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p><strong>The category.</strong> Arts and culture — art, music, books, film and the life of the imagination.</p>
 <p><strong>How CTP applies.</strong> The Magazine covers the arts as reported. The science has not yet published an application to this category — there is no Phase I article on art, music, books or film. What the science does say, in general, is that the imagination itself is C-body activity: C-energy Units "think" of being something or someone, in the C-domain (CTP-P1-001). An application to the arts would start there.</p>
 <p class="ctpsci-more"><a href="/topics/arts-culture/">More in the Magazine: Arts &amp; Culture »</a></p>
+</div>
+
+<div class="ctpsci-acc" id="astrobiology">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Astrobiology &amp; SETI <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Astrobiology and SETI — the search for life beyond Earth, and the science of life's origins and distribution.</p>
+<p><strong>How CTP applies.</strong> Other Civilizations (CTP-P1-076) is the published treatment of life and civilizations beyond Earth; Interstellar Travel (CTP-P1-074) carries the travel side, and Evolution &amp; Species (CTP-P1-044) covers how species arise.</p>
+<p class="ctpsci-more"><a href="/topics/astrobiology-seti/">More in the Magazine: Astrobiology &amp; SETI »</a></p>
+</div>
+
+<div class="ctpsci-acc" id="aviation">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Aviation &amp; Aerospace <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Aviation and aerospace — flight, aircraft, spacecraft and the engineering of getting off the ground.</p>
+<p><strong>How CTP applies.</strong> The craft are the subject of UFOs (CTP-P1-067); the CTP Gravity Control System™ (CTP-P1-027) is the published device work on gravity. CTP has not built its own craft yet — hardware is what capital builds.</p>
+<p class="ctpsci-more"><a href="/topics/aviation-aerospace/">More in the Magazine: Aviation &amp; Aerospace »</a></p>
+</div>
+
+<div class="ctpsci-acc" id="computing">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Computing <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Computing — computers, code, systems and the machines that run them.</p>
+<p><strong>How CTP applies.</strong> The science has not yet published an application to computing as such. The closest published device work is the C-Domain Communicator™ (CTP-P1-024) and Instant Communication (CTP-P1-051).</p>
+<p class="ctpsci-more"><a href="/topics/computing/">More in the Magazine: Computing »</a></p>
 </div>
 
 <div class="ctpsci-acc" id="consciousness">
@@ -61,6 +93,22 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/contemporary-spirituality/">More in the Magazine: Contemporary Spirituality »</a></p>
 </div>
 
+<div class="ctpsci-acc" id="crypto">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Cryptocurrency &amp; Blockchain <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Cryptocurrency and blockchain — digital money, decentralised ledgers and the systems built on them.</p>
+<p><strong>How CTP applies.</strong> The science has not yet published an application to this category — there is no Phase I article on cryptocurrency or blockchain.</p>
+<p class="ctpsci-more"><a href="/topics/cryptocurrency-blockchain/">More in the Magazine: Cryptocurrency &amp; Blockchain »</a></p>
+</div>
+
+<div class="ctpsci-acc" id="cybersecurity">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Cybersecurity &amp; Privacy <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Cybersecurity and privacy — keeping systems, data and people safe, and the fight over who watches whom.</p>
+<p><strong>How CTP applies.</strong> The science has not yet published an application to this category — there is no Phase I article on cybersecurity or privacy.</p>
+<p class="ctpsci-more"><a href="/topics/cybersecurity-privacy/">More in the Magazine: Cybersecurity &amp; Privacy »</a></p>
+</div>
+
 <div class="ctpsci-acc" id="energy">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Energy &amp; Sustainability <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
@@ -77,6 +125,14 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/environment-climate/">More in the Magazine: Environment &amp; Climate »</a></p>
 </div>
 
+<div class="ctpsci-acc" id="film">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Film, TV &amp; Media <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Film, TV and media — screen stories, broadcasting and the media that carries them.</p>
+<p><strong>How CTP applies.</strong> The science has not yet published an application to this category — there is no Phase I article on film, television or media. What the science does say, in general, is that the imagination itself is C-body activity: C-energy Units "think" of being something or someone, in the C-domain (CTP-P1-001).</p>
+<p class="ctpsci-more"><a href="/topics/film-tv-media/">More in the Magazine: Film, TV &amp; Media »</a></p>
+</div>
+
 <div class="ctpsci-acc" id="futurism">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Futurism &amp; Transhumanism <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
@@ -85,12 +141,36 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/futurism-transhumanism/">More in the Magazine: Futurism &amp; Transhumanism »</a></p>
 </div>
 
+<div class="ctpsci-acc" id="gaming">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Gaming <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Gaming — video games, play, and the worlds players inhabit.</p>
+<p><strong>How CTP applies.</strong> The science has not yet published an application to this category — there is no Phase I article on gaming. What the science does say, in general, is that the imagination itself is C-body activity: C-energy Units "think" of being something or someone, in the C-domain (CTP-P1-001).</p>
+<p class="ctpsci-more"><a href="/topics/gaming/">More in the Magazine: Gaming »</a></p>
+</div>
+
 <div class="ctpsci-acc" id="health">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Health &amp; Wellness <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
 <p><strong>The category.</strong> Physical health, fitness, nutrition, sleep and exercise — the body, as reported.</p>
 <p><strong>How CTP applies.</strong> The C-energy Units involved in the creation of the atoms and molecules of the body are critical to the health of the same, and the C-energy Units making up the C-body are of equal importance for healing: the state of your mind dictates the state of your health (CTP-P1-023). A healer generates a healing thought, configured C-energy, and directs it toward the part of the physical body that is sick; the P-Body C-Energy Healer™ is designed to amplify that healing thought and focus it where it is needed, over several healing sessions. Spiritual Healing (CTP-P1-065) and the DNA Experiment (CTP-P1-018) are part of the same account.</p>
 <p class="ctpsci-more"><a href="/topics/health-wellness/">More in the Magazine: Health &amp; Wellness »</a></p>
+</div>
+
+<div class="ctpsci-acc" id="linux">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Linux &amp; Open Source <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Linux and open source — the open operating system, its distributions and the community that builds them.</p>
+<p><strong>How CTP applies.</strong> The science has not yet published an application to this category — there is no Phase I article on Linux or open source.</p>
+<p class="ctpsci-more"><a href="/topics/linux-open-source/">More in the Magazine: Linux &amp; Open Source »</a></p>
+</div>
+
+<div class="ctpsci-acc" id="medicine">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Medicine &amp; Biotechnology <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Medicine and biotechnology — healing, the human body, and the engineering of life itself.</p>
+<p><strong>How CTP applies.</strong> The DNA Experiment (CTP-P1-018) and the P-Body C-Energy Healer™ (CTP-P1-023) are the published treatments, and Spiritual Healing (CTP-P1-065) carries the healing side.</p>
+<p class="ctpsci-more"><a href="/topics/medicine-biotechnology/">More in the Magazine: Medicine &amp; Biotechnology »</a></p>
 </div>
 
 <div class="ctpsci-acc" id="mindfulness">
@@ -107,6 +187,14 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p><strong>The category.</strong> The living world — wildlife, ecosystems, animals and plants, as reported.</p>
 <p><strong>How CTP applies.</strong> Animals and plants are Double Layer C-energy Entities: two layers of C-energy Units, one creating the physical atoms of the body and a second, the C-body, which can generate independent thoughts of action (CTP-P1-016). A rock is Single Layer — one layer of C-energy Units thinking of being something in a physical domain (CTP-P1-015). That is what makes dead matter different from a live being. C-domain &amp; Animals (CTP-P1-032), C-domain &amp; Plants (CTP-P1-034) and Evolution &amp; Species (CTP-P1-044) are the published treatments.</p>
 <p class="ctpsci-more"><a href="/topics/nature-wildlife/">More in the Magazine: Nature &amp; Wildlife »</a></p>
+</div>
+
+<div class="ctpsci-acc" id="nbic">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">NBIC <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> NBIC — Nano, Bio, Information and Cognitive: the converging technologies.</p>
+<p><strong>How CTP applies.</strong> NBIC is a convergence frame from outside the science; the science has not published an NBIC treatment as such. The nearest published pieces are the DNA Experiment (CTP-P1-018), for the bio side, and the C-Domain Communicator™ (CTP-P1-024), for the information side.</p>
+<p class="ctpsci-more"><a href="/topics/nbic/">More in the Magazine: NBIC »</a></p>
 </div>
 
 <div class="ctpsci-acc" id="nde">
@@ -152,12 +240,36 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p class="ctpsci-more"><a href="/topics/physics-preprints/">More in the Magazine: Physics &amp; Preprints »</a></p>
 </div>
 
+<div class="ctpsci-acc" id="psychology">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Psychology &amp; Neuroscience <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Psychology and neuroscience — mind, brain, behaviour and how the two meet.</p>
+<p><strong>How CTP applies.</strong> Ego Mind (CTP-P1-042) and Higher Mind (CTP-P1-049) are the published treatments of how thinking is organised, and C4: The New Science of Our Thought and Thinking (CTP-P1-082) is the course text. In CTP, consciousness is fundamental, not a by-product of the brain: the units of the C-body that make thinking are C-energy Units (CTP-P1-001).</p>
+<p class="ctpsci-more"><a href="/topics/psychology-neuroscience/">More in the Magazine: Psychology &amp; Neuroscience »</a></p>
+</div>
+
+<div class="ctpsci-acc" id="robotics">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Robotics <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Robotics — machines that move, sense and act in the physical world.</p>
+<p><strong>How CTP applies.</strong> The science has not yet published an application to robotics as such. The nearest published device work is on moving physical objects — the P-Domain Objects Mover™ (CTP-P1-025) and Moving Physical Objects (CTP-P1-075).</p>
+<p class="ctpsci-more"><a href="/topics/robotics/">More in the Magazine: Robotics »</a></p>
+</div>
+
 <div class="ctpsci-acc" id="science">
 <button type="button" class="ctpsci-acc-head" aria-expanded="false">Science &amp; the Future <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
 <div class="ctpsci-acc-body hidden">
 <p><strong>The category.</strong> General science, futurism, deep tech and the shape of what's coming — the wider science story.</p>
 <p><strong>How CTP applies.</strong> The science itself is the shape of what's coming. Key CTP Discoveries (CTP-P1-072) and the C1–C8 course series set out the new science of our spiritual existence, of creation of events and conditions, of thought and thinking, of dreams, of species and civilizations, of the paranormal, and of higher self and aspects. The sequence is capital first, research second, craft third: capital is what produces the first proof, not what follows it.</p>
 <p class="ctpsci-more"><a href="/topics/science-future/">More in the Magazine: Science &amp; the Future »</a></p>
+</div>
+
+<div class="ctpsci-acc" id="software">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Software Developers <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Software developers — the people who write the code, and the craft of building software.</p>
+<p><strong>How CTP applies.</strong> The science has not yet published an application to this category — there is no Phase I article on software development. The closest published device work is the C-Domain Communicator™ (CTP-P1-024).</p>
+<p class="ctpsci-more"><a href="/topics/software-developers/">More in the Magazine: Software Developers »</a></p>
 </div>
 
 <div class="ctpsci-acc" id="space">
@@ -182,6 +294,14 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 <p><strong>The category.</strong> UFO and UAP sightings, disclosure, government records and the phenomena themselves — the evidence, as reported.</p>
 <p><strong>How CTP applies.</strong> The UAP record shows the hardware works; CTP supplies the science. Nimitz 2004 is the demonstration, not folklore. CTP Energy can explain UFO phenomena (CTP-P1-003): the CTP Energy Cycle™ and T-energy Units describe how thought in the C-domain translates into physical motion. The craft exist and someone has them; CTP has not built its own yet. Hardware is what capital builds.</p>
 <p class="ctpsci-more"><a href="/topics/ufos-uaps/">More in the Magazine: UFOs &amp; UAPs (CTPcraft) »</a></p>
+</div>
+
+<div class="ctpsci-acc" id="vr">
+<button type="button" class="ctpsci-acc-head" aria-expanded="false">Virtual Reality &amp; Augmented Reality <span class="ctpsci-caret" aria-hidden="true">▸</span></button>
+<div class="ctpsci-acc-body hidden">
+<p><strong>The category.</strong> Virtual reality and augmented reality — simulated worlds, and digital layers over the physical one.</p>
+<p><strong>How CTP applies.</strong> The science has not yet published an application to virtual or augmented reality as such. The nearest published treatments are of non-physical experience itself — C-domain Travel (CTP-P1-035) and Out of Body Experiences (CTP-P1-056).</p>
+<p class="ctpsci-more"><a href="/topics/virtual-reality-augmented-reality/">More in the Magazine: Virtual Reality &amp; Augmented Reality »</a></p>
 </div>
 
 <script>
@@ -213,6 +333,5 @@ Terms on this page follow the CTP lexicon — Drazen Premate's and Resofactor's 
 
 Drazen Premate, Phase I founding statement and articles, as published on the original CTP site: CTP-P1-001 (the science), CTP-P1-003 (CTP Energy explains psychic, UFO, ESP and other phenomena), CTP-P1-014 (CTP Energy Cycle™), CTP-P1-015 and CTP-P1-016 (Single and Double Layer C-energy Entities), CTP-P1-017 (ESP, clairvoyance, telepathy and UFOs), CTP-P1-018 (DNA Experiment), CTP-P1-020 (simple CTP experiments, C-body-mind), CTP-P1-021 (CTP Water Crystals Booth™), CTP-P1-022 (C-Energy Earth Disturbance Detector™), CTP-P1-023 (P-Body C-Energy Healer™), CTP-P1-024 (C-Domain Communicator™), CTP-P1-025 (P-Domain Objects Mover™), CTP-P1-026 (C-Body Separator™), CTP-P1-027 (CTP Gravity Control System™), CTP-P1-028 (C-Energy Frequency Modulator™), CTP-P1-031 (the C-body and the C-energy Cord), CTP-P1-032 (C-domain &amp; Animals), CTP-P1-034 (C-domain &amp; Plants), CTP-P1-035 (C-domain Travel), CTP-P1-036 (Civilizations), CTP-P1-037 (Concepts), CTP-P1-038 (clairvoyance), CTP-P1-041 (dreams), CTP-P1-042 (Ego Mind), CTP-P1-043 (ESP and telepathy), CTP-P1-044 (Evolution &amp; Species), CTP-P1-045 (Extreme Weather), CTP-P1-046 (Ghosts), CTP-P1-047 (Gods), CTP-P1-049 (Higher Mind), CTP-P1-050 (Higher Self), CTP-P1-054 (near-death experiences), CTP-P1-055 (No Time-No Space), CTP-P1-056 (Out of Body Experiences), CTP-P1-058 (Physical Domain V-Point), CTP-P1-060 (Physical Universe Expansion), CTP-P1-061 (Planet Earth Reactions), CTP-P1-063 (Pyramids &amp; C-energy), CTP-P1-065 (Spiritual Healing), CTP-P1-066 (Thoughts), CTP-P1-068 (Unified Field Theory), CTP-P1-069 (Water Crystals), CTP-P1-070 (Yoga &amp; Meditation), CTP-P1-071 (Auras), CTP-P1-073 (Crop Circles), CTP-P1-074 (Interstellar Travel), CTP-P1-076 (Other Civilizations), CTP-P1-080 (C2: The New Science of Our Spiritual Existence), CTP-P1-085 (C7: The New Science of Paranormal), CTP-P1-086 (C8: The Science of Higher Self and Aspects), CTP-P1-087 (the mission statement Q&amp;A: ESP, premonition, psychokinesis, déjà vu). Also: "CTPSci Sciences — A New Frontier in Consciousness and Post-Quantum CTP Energy", "Expanded Implications of CTP Energy Science", "CTP Must Be Understood and Evaluated on Its Own Terms", and the CTP Energy white paper. The Great Pyramid material is in "CTP: The Great Pyramid" and "CTP: The Great Pyramid Project Campus" in the CTP source corpus.
 
-NBIC has no entry here: the Magazine's NBIC topic (Nano, Bio, Information and Cognitive — the converging technologies) is not mirrored in CTPSci.
 
 For general contact: [info@ctp-energy.com](mailto:info@ctp-energy.com). For investors: [investors@ctp-energy.com](mailto:investors@ctp-energy.com). For media: [media@ctp-energy.com](mailto:media@ctp-energy.com).
