@@ -1,0 +1,22 @@
+{{ define "main" }}
+<div class="layout">
+{{ partial "sidebar-left.html" . }}
+<main class="col col-center">
+<section class="module" aria-label="{{ .Title }}">
+<div class="module-title">{{ .Title }}</div>
+<div class="module-body">{{ .Content }}</div>
+<div class="module-body">
+<div class="visions-grid">
+{{ range .Pages.ByWeight }}
+<a class="visions-card" href="{{ .RelPermalink }}">
+<img src="{{ .Params.thumb | default .Params.image }}" alt="{{ .Params.caption | default .Title }}" loading="lazy" width="512" height="768" />
+<span>{{ .Title }}</span>
+</a>
+{{ end }}
+</div>
+</div>
+</section>
+</main>
+{{ partial "sidebar-right.html" . }}
+</div>
+{{ end }}

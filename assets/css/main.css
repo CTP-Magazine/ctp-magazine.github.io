@@ -247,6 +247,13 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
       /* Syndicated bodies carry source HTML (e.g. NOAA Drupal fields) whose images have no size of their own — constrain them to the column. */
       .article-body img { display: block; max-width: 100%; height: auto; }
       .article-body figure, .article-body picture { max-width: 100%; }
+      /* Visions from C-domain — artwork article figure: left-aligned, text wraps. */
+      .article-body .visions-figure { float: left; width: 300px; max-width: 46%; margin: 4px 16px 10px 0; }
+      .article-body .visions-figure img { display: block; width: 100%; height: auto; }
+      .article-body .visions-figure figcaption { font-size: 12.5px; line-height: 1.5; color: var(--muted); margin-top: 6px; }
+      @media (max-width: 720px) {
+        .article-body .visions-figure { float: none; width: 100%; max-width: 340px; margin: 0 auto 12px; }
+      }
 
       /* ---------- Support CTP — GoFundMe ---------- */
       #support-ctp { scroll-margin-top: 52px; }
@@ -1566,6 +1573,7 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
       .art-slide{position:absolute; inset:0; margin:0; opacity:0; visibility:hidden; transition:opacity .55s ease, visibility 0s linear .55s}
       .art-slide.is-active{opacity:1; visibility:visible; transition:opacity .55s ease; z-index:1}
       .art-slide img{display:block; width:100%; height:100%; object-fit:cover; object-position:center center}
+      .art-slide a{display:block; width:100%; height:100%}
       /* Glyphs swap instantly — no fade/dissolve on this viewer (the fade stays for CE Entities only) */
       #glyphViewer .art-slide, #glyphViewer .art-slide.is-active{transition:none}
       .art-arrow{
@@ -1602,6 +1610,12 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
       @media (prefers-reduced-motion: reduce){
         .art-slide{transition:none}
       }
+      /* Visions from C-domain — gallery grid on the section page. */
+      .visions-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:12px}
+      .visions-card{display:block; line-height:0}
+      .visions-card img{display:block; width:100%; height:auto}
+      .visions-card span{display:block; line-height:1.4; padding:6px 2px 0; font-size:13px; color:var(--text)}
+      @media (max-width:720px){ .visions-grid{grid-template-columns:repeat(2,1fr)} }
       @media (max-width:720px){ .gallery{grid-template-columns:1fr;} }
     
 /* Long unbroken URLs must wrap on narrow screens, not run off the page. */
