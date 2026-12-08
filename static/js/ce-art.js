@@ -128,3 +128,54 @@
   showArt(Math.floor(Math.random()*slides.length),false);
   start();
 })();
+
+/* CTPSci Artwork — generic artwork rotator (glyphs today, any CTP artwork
+   later). Same house pattern as the Visions carousel above, minus captions
+   and dots: one square image at a time, prev/next arrows, "N / 68" counter,
+   auto-advance every 6s, pause on hover/focus, no auto-advance under
+   prefers-reduced-motion. */
+(function(){
+  var viewer=document.getElementById('glyphViewer');
+  if(!viewer) return;
+  var slides=[].slice.call(viewer.querySelectorAll('.art-slide'));
+  var countEl=document.getElementById('glyphCount');
+  var prevBtn=document.getElementById('glyphPrev');
+  var nextBtn=document.getElementById('glyphNext');
+  if(!slides.length) return;
+  var idx=0, timer=null;
+  var reduceMotion=false;
+  try{ reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){}
+  function loadSlide(sl){
+    var img=sl.querySelector('img');
+    if(!img) return;
+    if(img.getAttribute('src')) return;
+    if(img.dataset.src) img.src=img.dataset.src;
+  }
+  function show(n,manual){
+    idx=(n+slides.length)%slides.length;
+    loadSlide(slides[idx]);
+    slides.forEach(function(s,i){
+      var on=i===idx;
+      s.classList.toggle('is-active',on);
+      if(on){ s.removeAttribute('aria-hidden'); } else { s.setAttribute('aria-hidden','true'); }
+    });
+    if(countEl) countEl.textContent=(idx+1)+' / '+slides.length;
+    if(manual) restart();
+  }
+  function stop(){ if(timer){ clearInterval(timer); timer=null; } }
+  function start(){
+    stop();
+    if(reduceMotion || slides.length<2) return;
+    timer=setInterval(function(){ show(idx+1,false); },6000);
+  }
+  function restart(){ start(); }
+  if(prevBtn) prevBtn.addEventListener('click',function(){ show(idx-1,true); });
+  if(nextBtn) nextBtn.addEventListener('click',function(){ show(idx+1,true); });
+  viewer.addEventListener('mouseenter',stop);
+  viewer.addEventListener('mouseleave',start);
+  viewer.addEventListener('focusin',stop);
+  viewer.addEventListener('focusout',start);
+  document.addEventListener('visibilitychange',function(){ if(document.hidden){ stop(); } else { start(); } });
+  show(0,false);
+  start();
+})();
