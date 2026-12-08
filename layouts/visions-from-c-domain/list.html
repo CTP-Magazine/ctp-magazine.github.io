@@ -9,7 +9,7 @@
 <div class="visions-grid">
 {{ range .Pages.ByWeight }}
 <a class="visions-card" href="{{ .RelPermalink }}">
-<img src="{{ .Params.thumb | default .Params.image }}" alt="{{ .Params.caption | default .Title }}" loading="lazy" width="512" height="768" />
+<img src="{{ .Params.image }}" alt="{{ .Params.caption | default .Title }}" loading="lazy" width="512" height="768" />
 <span>{{ .Title }}</span>
 </a>
 {{ end }}
