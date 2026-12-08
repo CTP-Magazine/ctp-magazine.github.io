@@ -6,11 +6,15 @@ This book is the technical user manual for the whole site. It documents how each
 
 ## How to use this book
 
-Each chapter covers one system. Chapters 1–4 cover the core loop: what the Magazine is, how articles arrive, how images attach, and how articles, topics and the front page fit together. Chapter 5 accounts for all twenty topics. Chapters 6–8 cover the archive, sharing, and day-to-day operation. Chapters 9–10 cover the look of the site: themes, masthead, homepage and modules. Chapters 11–13 cover the rules that govern it: editorial policy, branding and legal, deployment. Chapter 14 lists the known gaps honestly.
+Each chapter covers one system. Chapters 1–4 cover the core loop: what the Magazine is, how articles arrive, how images attach, and how articles, topics and the front page fit together. Chapter 5 accounts for all thirty-four topics. Chapters 6–8 cover the archive, sharing, and day-to-day operation. Chapters 9–10 cover the look of the site: themes, masthead, homepage and modules. Chapters 11–13 cover the rules that govern it: editorial policy, branding and legal, deployment. Chapter 14 lists the known gaps honestly.
 
 ## A note on numbers
 
-Counts in this book were verified against the live site and the repo on December 6, 2026: 220 feeds, 758 articles on the live site, 708 with images. Counts move every twelve hours as the fetcher runs; the figures here are a dated snapshot, and each chapter says where to check the live number.
+Counts in this book were verified against the live site and the repo on December 8, 2026: 359 feeds, 1,073 articles on the live site, 932 with images. Counts move every twelve hours as the fetcher runs; the figures here are a dated snapshot, and each chapter says where to check the live number.
+
+## Screenshots
+
+Every walkthrough step in this book carries a screenshot of the screen it describes, taken December 6, 2026, desktop at 1280 pixels wide and phone at 390 pixels where the layout differs. The pictures live in the book's own folder (`docs/src/assets/screenshots/`), never hotlinked. Counts inside them — the article total in the status module, the story counts on the topics page — move every twelve hours, so each caption carries the date it was taken.
 
 ## The science in one paragraph
 

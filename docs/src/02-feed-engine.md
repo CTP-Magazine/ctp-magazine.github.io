@@ -1,6 +1,6 @@
 # The Feed Engine
 
-The feed engine is the program that runs the Magazine's newsroom. Its file is `tools/fetch-feeds.py`. It reads 220 verified RSS feeds, turns each new item into an article page, and runs every twelve hours. Nothing is typed by hand.
+The feed engine is the program that runs the Magazine's newsroom. Its file is `tools/fetch-feeds.py`. It reads 359 verified RSS feeds, turns each new item into an article page, and runs every twelve hours. Nothing is typed by hand.
 
 ## The cycle
 
@@ -35,7 +35,7 @@ The engine reads no picture information from the feeds at all — no enclosures,
 
 ## The fetch report
 
-Every run writes `data/fetch-report.json`: when the run happened, how many feeds ran, how many succeeded, how many failed, and the error for each failure. The Magazine Status module reads this file live for its Feeds count. The latest report at the time of writing (December 5, 19:12 UTC) reads: 220 feeds total, 207 succeeded, 13 failed, 621 pages written, 0 pages removed.
+Every run writes `data/fetch-report.json`: when the run happened, how many feeds ran, how many succeeded, how many failed, and the error for each failure. The Magazine Status module reads this file live for its Feeds count. The latest full report at the time of writing (December 5, 19:12 UTC) reads: 220 feeds total, 207 succeeded, 13 failed, 621 pages written, 0 pages removed. The feed list grew to 359 feeds on December 7, 2026; the live count is in the Magazine Status module.
 
 ## Feed health & failure handling
 

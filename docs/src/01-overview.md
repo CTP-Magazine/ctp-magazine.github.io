@@ -1,22 +1,22 @@
 # Overview
 
-CTP Magazine is the news portal of the CTPVerse. It curates space, consciousness, and the beyond from around the internet — daily, automatically, from 220 verified RSS feeds — and publishes them as a Hugo site on GitHub Pages at [ctp-magazine.github.io](https://ctp-magazine.github.io/).
+CTP Magazine is the news portal of the CTPVerse. It curates space, consciousness, and the beyond from around the internet — daily, automatically, from 359 verified RSS feeds — and publishes them as a Hugo site on GitHub Pages at [ctp-magazine.github.io](https://ctp-magazine.github.io/).
 
 ## What the site is
 
 - **A syndication portal, not a newsroom.** There is no staff and no original reporting desk. Every article arrives through the feed engine (Chapter 2), is illustrated by the image pipeline (Chapter 3), and is published as a page under `content/syndicated/`.
-- **Twenty topics.** Every article belongs to one of twenty topics, from Archaeology & Ancient History to UFOs & UAPs (CTPcraft). Chapter 5 accounts for all twenty.
+- **Thirty-four topics.** Every article belongs to one of thirty-four topics, from Amiga to Virtual Reality & Augmented Reality. Chapter 5 accounts for all thirty-four.
 - **The L-Files.** Alongside syndication, the Magazine carries the L-Files archive — Resofactor's LinkedIn archive, December 2021 to December 2026 — and the UFO feed. See Chapter 6.
 - **The CTP lens.** The Magazine's purpose is promoting the science and the terminology: defining the phenomena it covers — space, consciousness, near-death experiences, UFOs and UAPs — through Conscious Translational Physics. The CTPSci science section (Chapter 4) is the reference for that.
 
-## Numbers, verified December 6, 2026
+## Numbers, verified December 8, 2026
 
 | Measure | Count |
 |---|---|
-| Verified RSS feeds | 220 |
-| Articles on the live site | 758 |
-| Articles with images | 708 |
-| Topics | 20 |
+| Verified RSS feeds | 359 |
+| Articles on the live site | 1,073 |
+| Articles with images | 932 |
+| Topics | 34 |
 | L-Files posts live | 6,282 (Dec 2021 – Dec 2022) |
 | L-Files posts in the archive | 25,897 (Dec 2021 – Dec 2026) |
 | Fetch cycle | Every 12 hours |
@@ -29,9 +29,9 @@ Every feed belongs to one clearance class, which decides how much of its content
 
 | Class | Feeds | What the Magazine publishes |
 |---|---|---|
-| FULL TEXT | 30 | The full text, with attribution |
+| FULL TEXT | 44 | The full text, with attribution |
 | ABSTRACT + LINK | 8 | The abstract, plus a link |
-| EXCERPT + LINK | 182 | A short excerpt (capped at 200 words), plus a link |
+| EXCERPT + LINK | 307 | A short excerpt (capped at 200 words), plus a link |
 
 Commercial feeds go out as curated links only: headline, a line or two, and the link — never full commercial text. Public-domain and openly licensed feeds are free to publish in full, with attribution. The classes are enforced by the fetcher, not by convention. See Chapter 11 for the editorial policy behind them.
 

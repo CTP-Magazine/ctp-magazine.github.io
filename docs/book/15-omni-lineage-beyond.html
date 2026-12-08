@@ -4,12 +4,12 @@
         <!-- Book generated using mdBook -->
         <meta charset="UTF-8">
         <!-- Set the site theme before first paint (same key as the main site) -->
-        <script>(function(){try{var VALID=['ctp-phase-i','club-ctp-light','club-ctp-medium','club-ctp-medium-dark','club-ctp-dark','calamares','eos','eos-light','eos-medium','eos-medium-dark','eos-dark','space-cadet-light','space-cadet-medium','space-cadet-medium-dark','space-cadet-dark','founder','founder-light','founder-medium','founder-medium-dark','founder-dark','midnight-blue','midnight','ctpeteams','ctpenn','tecknotronic-psy','tecknotronic-matrix','ctpix','cdomain-light','cdomain-medium','cdomain-medium-dark','cdomain-dark','frey-light','frey-medium','frey-medium-dark','frey-dark','light','medium','dark','nuke-dark','matrix','amber','catppuccin','cerulean','synthwave','dracula','nord','cyberpunk','tokyonight','solarized','void-signal','plasma-field','cathode-green','deep-current','convergence','convergence-light','convergence-medium','convergence-medium-dark','convergence-dark','corporate','l-files-dark','l-files-white','l-files-ctp-light','l-files-ctp-medium','l-files-ctp-medium-dark','l-files-ctp-dark'];var m=/[?&]theme=([A-Za-z0-9-]+)/.exec(location.search);var t=m?decodeURIComponent(m[1]):null;if(!t||VALID.indexOf(t)===-1){t=localStorage.getItem('ctp-magazine-theme');}if(t&&VALID.indexOf(t)>-1){document.documentElement.setAttribute('data-theme',t);}else{document.documentElement.setAttribute('data-theme','eos');}}catch(e){}})();</script>
+        <script>(function(){try{var VALID=['ctp-phase-i','club-ctp-light','club-ctp-medium','club-ctp-medium-dark','club-ctp-dark','calamares','eos','eos-light','eos-medium','eos-medium-dark','eos-dark','space-cadet-light','space-cadet-medium','space-cadet-medium-dark','space-cadet-dark','founder','founder-light','founder-medium','founder-medium-dark','founder-dark','midnight-blue','midnight','ctpeteams','ctpeteams-ii','ctpenn','ctpenn-ii','tecknotronic-psy','tecknotronic-matrix','ctpix','cdomain-light','cdomain-medium','cdomain-medium-dark','cdomain-dark','frey-light','frey-medium','frey-medium-dark','frey-dark','light','medium','dark','nuke-dark','matrix','amber','catppuccin','cerulean','synthwave','dracula','nord','cyberpunk','tokyonight','solarized','void-signal','plasma-field','cathode-green','deep-current','convergence','convergence-light','convergence-medium','convergence-medium-dark','convergence-dark','corporate','l-files-dark','l-files-white','l-files-ctp-light','l-files-ctp-medium','l-files-ctp-medium-dark','l-files-ctp-dark'];var m=/[?&]theme=([A-Za-z0-9-]+)/.exec(location.search);var t=m?decodeURIComponent(m[1]):null;if(!t||VALID.indexOf(t)===-1){t=localStorage.getItem('ctp-magazine-theme');}if(t&&VALID.indexOf(t)>-1){document.documentElement.setAttribute('data-theme',t);}else{document.documentElement.setAttribute('data-theme','eos');}}catch(e){}})();</script>
         <title>OMNI Lineage &amp; Beyond - CTP Magazine — Technical User Manual</title>
 
 
         <!-- Custom HTML head -->
-        
+
         <meta name="description" content="Technical user manual for CTP Magazine, the CTPVerse news portal: the feed engine, the image pipeline, topics, and running the site.">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="theme-color" content="#ffffff">
@@ -68,6 +68,11 @@
         <div class="ctpcea-slide"><picture><source media="(max-width: 700px)" data-srcset="assets/ctpcea/ctpcea-10-800.jpg"><img data-src="assets/ctpcea/ctpcea-10.jpg" alt="" aria-hidden="true" loading="lazy"></picture></div>
         <button type="button" class="ctpcea-arrow ctpcea-prev" id="ctpceaPrev" aria-label="Previous">&lt;</button>
         <button type="button" class="ctpcea-arrow ctpcea-next" id="ctpceaNext" aria-label="Next">&gt;</button>
+        <div class="ctpcea-brand" aria-hidden="true">
+          <div class="ctpcea-brand-top">CTP</div>
+          <div class="ctpcea-brand-mid"><span class="ctpcea-brand-tm">TM</span><div class="ctpcea-brand-rule"></div></div>
+          <div class="ctpcea-brand-bot">MAGAZINE</div>
+        </div>
       </section>
       <nav class="topnav" aria-label="Main navigation">
         <div class="nav-links">
@@ -107,7 +112,9 @@
               <option value="midnight-blue">CTP Midnight Blue</option>
               <option value="midnight">CTP Midnight</option>
               <option value="ctpeteams">CTPETEAMS</option>
+              <option value="ctpeteams-ii">CTPETEAMS II</option>
               <option value="ctpenn">CTPENN</option>
+              <option value="ctpenn-ii">CTPENN II</option>
               <option value="tecknotronic-psy">CTP Tecknotronic Psy</option>
               <option value="tecknotronic-matrix">CTP Tecknotronic Matrix</option>
               <option value="ctpix">CTPIX</option>
@@ -210,7 +217,7 @@
 
         <nav id="sidebar" class="sidebar" aria-label="Table of contents">
             <div class="sidebar-scrollbox">
-                <ol class="chapter"><li class="chapter-item expanded affix "><a href="introduction.html">Introduction</a></li><li class="chapter-item expanded affix "><li class="part-title">The Manual</li><li class="chapter-item expanded "><a href="01-overview.html"><strong aria-hidden="true">1.</strong> Overview</a></li><li class="chapter-item expanded "><a href="02-feed-engine.html"><strong aria-hidden="true">2.</strong> The Feed Engine</a></li><li class="chapter-item expanded "><a href="03-image-pipeline.html"><strong aria-hidden="true">3.</strong> The Image Pipeline</a></li><li class="chapter-item expanded "><a href="04-articles-topics-front-page.html"><strong aria-hidden="true">4.</strong> Articles, Topics & the Front Page</a></li><li class="chapter-item expanded "><a href="05-the-20-topics.html"><strong aria-hidden="true">5.</strong> The 20 Topics</a></li><li class="chapter-item expanded "><a href="06-l-files-ufo-feed.html"><strong aria-hidden="true">6.</strong> L-Files & the UFO Feed</a></li><li class="chapter-item expanded "><a href="07-sharing-syndication.html"><strong aria-hidden="true">7.</strong> Sharing & Syndication</a></li><li class="chapter-item expanded "><a href="08-running-the-site.html"><strong aria-hidden="true">8.</strong> Running the Site</a></li><li class="chapter-item expanded "><a href="09-themes-masthead.html"><strong aria-hidden="true">9.</strong> Themes & Masthead</a></li><li class="chapter-item expanded "><a href="10-homepage-modules.html"><strong aria-hidden="true">10.</strong> Homepage & Modules</a></li><li class="chapter-item expanded "><a href="11-editorial-policy.html"><strong aria-hidden="true">11.</strong> Editorial Policy</a></li><li class="chapter-item expanded "><a href="12-branding-legal.html"><strong aria-hidden="true">12.</strong> Branding & Legal</a></li><li class="chapter-item expanded "><a href="13-deployment-repos.html"><strong aria-hidden="true">13.</strong> Deployment & Repos</a></li><li class="chapter-item expanded "><a href="14-known-gaps.html"><strong aria-hidden="true">14.</strong> Known Gaps</a></li><li class="chapter-item expanded "><a href="15-omni-lineage-beyond.html" class="active"><strong aria-hidden="true">15.</strong> OMNI Lineage & Beyond</a></li></ol>
+                <ol class="chapter"><li class="chapter-item expanded affix "><a href="introduction.html">Introduction</a></li><li class="chapter-item expanded affix "><li class="part-title">The Manual</li><li class="chapter-item expanded "><a href="01-overview.html"><strong aria-hidden="true">1.</strong> Overview</a></li><li class="chapter-item expanded "><a href="02-feed-engine.html"><strong aria-hidden="true">2.</strong> The Feed Engine</a></li><li class="chapter-item expanded "><a href="03-image-pipeline.html"><strong aria-hidden="true">3.</strong> The Image Pipeline</a></li><li class="chapter-item expanded "><a href="04-articles-topics-front-page.html"><strong aria-hidden="true">4.</strong> Articles, Topics &amp; the Front Page</a></li><li class="chapter-item expanded "><a href="05-the-34-topics.html"><strong aria-hidden="true">5.</strong> The 34 Topics</a></li><li class="chapter-item expanded "><a href="06-l-files-ufo-feed.html"><strong aria-hidden="true">6.</strong> L-Files &amp; the UFO Feed</a></li><li class="chapter-item expanded "><a href="07-sharing-syndication.html"><strong aria-hidden="true">7.</strong> Sharing &amp; Syndication</a></li><li class="chapter-item expanded "><a href="08-running-the-site.html"><strong aria-hidden="true">8.</strong> Running the Site</a></li><li class="chapter-item expanded "><a href="09-themes-masthead.html"><strong aria-hidden="true">9.</strong> Themes &amp; Masthead</a></li><li class="chapter-item expanded "><a href="10-homepage-modules.html"><strong aria-hidden="true">10.</strong> Homepage &amp; Modules</a></li><li class="chapter-item expanded "><a href="11-editorial-policy.html"><strong aria-hidden="true">11.</strong> Editorial Policy</a></li><li class="chapter-item expanded "><a href="12-branding-legal.html"><strong aria-hidden="true">12.</strong> Branding &amp; Legal</a></li><li class="chapter-item expanded "><a href="13-deployment-repos.html"><strong aria-hidden="true">13.</strong> Deployment &amp; Repos</a></li><li class="chapter-item expanded "><a href="14-known-gaps.html"><strong aria-hidden="true">14.</strong> Known Gaps</a></li><li class="chapter-item expanded "><a href="15-omni-lineage-beyond.html"><strong aria-hidden="true">15.</strong> OMNI Lineage &amp; Beyond</a></li></ol>
             </div>
             <div id="sidebar-resize-handle" class="sidebar-resize-handle">
                 <div class="sidebar-resize-indicator"></div>
@@ -241,7 +248,7 @@
 
         <div id="page-wrapper" class="page-wrapper">
             <div class="page">
-                                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar-hover-placeholder"></div>
                 <div id="menu-bar" class="menu-bar sticky">
                     <div class="left-buttons">
                         <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
@@ -304,8 +311,8 @@
 <p>The Magazine is the OMNI of the CTPVerse. OMNI's regular departments were: First Word, Communications, Forum, Earth / Life / Space / Mind, The Arts, Explorations, Continuum, feature articles, Fiction, Interview, Pictorials, Antimatter, Stars, Phenomena, Games, Last Word, Breakthroughs, UFO Update. This chapter records what the Magazine already parallels, what is still missing, how the missing sections are architected, and what the Magazine offers that OMNI never had.</p>
 <h2 id="what-we-already-parallel"><a class="header" href="#what-we-already-parallel">What we already parallel</a></h2>
 <div class="table-wrapper"><table><thead><tr><th>OMNI department</th><th>Magazine parallel</th></tr></thead><tbody>
-<tr><td>Continuum</td><td>The syndicated feed — 220 feeds, updating every 12 hours</td></tr>
-<tr><td>Earth / Life / Space / Mind</td><td>The 20 topics</td></tr>
+<tr><td>Continuum</td><td>The syndicated feed — 359 feeds, updating every 12 hours</td></tr>
+<tr><td>Earth / Life / Space / Mind</td><td>The 34 topics</td></tr>
 <tr><td>UFO Update</td><td>The UFO feed, plus the 8 tranches of live documents</td></tr>
 <tr><td>Phenomena</td><td>Paranormal &amp; Psychic</td></tr>
 <tr><td>Stars</td><td>Space &amp; Astronomy</td></tr>
@@ -327,7 +334,7 @@
 <ul>
 <li><strong>Static stays static.</strong> Anything that is an article — fiction, an interview, an editorial, a review, a photo essay, an opinion piece — is a Hugo page on the Magazine. No back end needed. Buildable now.</li>
 <li><strong>Social lives in Club CTP.</strong> Anything interactive — letters, debate, games discussion, comments — lives in the Club CTP app, never bolted onto the static site. The Magazine links to it; Club CTP links back.</li>
-<li><strong>One login.</strong> Club CTP is the shared back end for the whole CTPVerse. The Magazine's sign-in buttons (currently pseudo, <code>href="#"</code>) point at Club CTP auth when the back end lands. One login across every site.</li>
+<li><strong>One login — Club CTP is the auth.</strong> Club CTP is the authentication layer for the whole CTPVerse, not the back end. The Magazine's sign-in buttons (currently pseudo, <code>href="#"</code>) point at Club CTP auth when it lands. One login across every site. The sites will have their own back ends — the Magazine may grow its own, and that is the likely direction — with Club CTP carrying the auth, not the whole back end.</li>
 </ul>
 <h2 id="where-the-eight-sections-live"><a class="header" href="#where-the-eight-sections-live">Where the eight sections live</a></h2>
 <div class="table-wrapper"><table><thead><tr><th>Section</th><th>Type</th><th>Home</th><th>Sourcing</th></tr></thead><tbody>
@@ -348,11 +355,11 @@
 <li><strong>CTPETEAMS (work)</strong> — reached from Club CTP. The Magazine's editorial work runs here when it lands: fiction submissions, interview scheduling, review assignments, the editorial calendar. Teams of 2–3 or more.</li>
 <li><strong>CTPENN (people)</strong> — reached from Club CTP. The contributor network: finding interviewees, experts and writers through AI-enabled introductions, visual nodal networking.</li>
 </ul>
-<p>The loop: a reader finds the Magazine, joins Club CTP, discusses in the Readers group, and the people and the work flow into CTPENN and CTPETEAMS. The Magazine never grows its own back end — it stays a fast static site and lets Club CTP carry the social side.</p>
+<p>The loop: a reader finds the Magazine, joins Club CTP, discusses in the Readers group, and the people and the work flow into CTPENN and CTPETEAMS. The Magazine stays a fast static site and lets Club CTP carry the social side — but it may grow its own back end, and that is the likely direction. Club CTP is the auth; each site gets its own back end.</p>
 <h2 id="phases"><a class="header" href="#phases">Phases</a></h2>
 <ul>
 <li><strong>Phase 1 — now, no back end needed:</strong> Fiction, The Interview, First Word / Last Word, The Arts, Pictorials, Antimatter. Six Hugo sections, all Magazine-original content.</li>
-<li><strong>Phase 2 — when the Club CTP back end lands:</strong> Forum / Communications (Readers group live, selected letters published on the Magazine), Games interactivity (discussion + leaderboard in Club CTP).</li>
+<li><strong>Phase 2 — when Club CTP auth lands:</strong> Forum / Communications (Readers group live, selected letters published on the Magazine), Games interactivity (discussion + leaderboard in Club CTP).</li>
 <li><strong>Phase 3 — when CTPETEAMS and CTPENN are live:</strong> editorial workflow on CTPETEAMS, contributor network on CTPENN.</li>
 </ul>
 <h2 id="beyond-omni--what-we-offer-that-they-never-had"><a class="header" href="#beyond-omni--what-we-offer-that-they-never-had">Beyond OMNI — what we offer that they never had</a></h2>
@@ -360,7 +367,7 @@
 <li><strong>The science itself.</strong> OMNI covered fringe science as curiosity. The Magazine is the public face of a specific science — CTP — with a lineage, a terminology, and a program (capital first, research second, craft third). The CTPSci section doesn't just define the phenomena, it states what CTP contributes toward each one.</li>
 <li><strong>The archive.</strong> L-Files: 25,897 posts, Dec 2021–Dec 2026, a living archive of a real disclosure movement. OMNI had back issues; we have the whole record, searchable.</li>
 <li><strong>The live documents.</strong> 521 declassified files across 8 UFO tranches, plus the UFO feed updating every 12 hours. OMNI's "UFO Update" was a column; ours is the documents themselves.</li>
-<li><strong>The living portal.</strong> 220 feeds, 758 articles, updating every 12 hours. OMNI was monthly print; the Magazine is daily and alive.</li>
+<li><strong>The living portal.</strong> 359 feeds, 1,073 articles, updating every 12 hours. OMNI was monthly print; the Magazine is daily and alive.</li>
 <li><strong>The ecosystem.</strong> OMNI was one magazine. The Magazine is one node in 12 sites — including an operating system (CTP-EOS), a team platform (CTPETEAMS), a nodal network (CTPENN), and a membership hub (Club CTP).</li>
 <li><strong>The social spine.</strong> Membership tiers, a Readers group, teams, and AI-enabled introductions. OMNI's web version had forums; we have a social network with work and networking layers.</li>
 <li><strong>The manual and the Dev Record.</strong> A full technical user manual for the site, and a public record of how it is built. OMNI never showed its own workings.</li>

@@ -6,7 +6,7 @@ Three workflows run the Magazine, all in `.github/workflows/`:
 
 | Workflow | Schedule | Job |
 |---|---|---|
-| `fetch-feeds.yml` | `0 3,15 * * *` (03:00 and 15:00 UTC), plus `workflow_dispatch` | Fetch the 220 feeds, write new pages, attach images, regenerate `articles.json` |
+| `fetch-feeds.yml` | `0 3,15 * * *` (03:00 and 15:00 UTC), plus `workflow_dispatch` | Fetch the 359 feeds, write new pages, attach images, regenerate `articles.json` |
 | `aggregate.yml` | 00:00 and 12:00 UTC | The aggregate run the fetch schedule is offset from |
 | `hugo.yml` | On push to `main`, plus `workflow_dispatch` | Build the Hugo site and publish to GitHub Pages |
 

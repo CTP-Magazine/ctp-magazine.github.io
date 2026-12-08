@@ -4,13 +4,13 @@
         <!-- Book generated using mdBook -->
         <meta charset="UTF-8">
         <!-- Set the site theme before first paint (same key as the main site) -->
-        <script>(function(){try{var VALID=['ctp-phase-i','club-ctp-light','club-ctp-medium','club-ctp-medium-dark','club-ctp-dark','calamares','eos','eos-light','eos-medium','eos-medium-dark','eos-dark','space-cadet-light','space-cadet-medium','space-cadet-medium-dark','space-cadet-dark','founder','founder-light','founder-medium','founder-medium-dark','founder-dark','midnight-blue','midnight','ctpeteams','ctpenn','tecknotronic-psy','tecknotronic-matrix','ctpix','cdomain-light','cdomain-medium','cdomain-medium-dark','cdomain-dark','frey-light','frey-medium','frey-medium-dark','frey-dark','light','medium','dark','nuke-dark','matrix','amber','catppuccin','cerulean','synthwave','dracula','nord','cyberpunk','tokyonight','solarized','void-signal','plasma-field','cathode-green','deep-current','convergence','convergence-light','convergence-medium','convergence-medium-dark','convergence-dark','corporate','l-files-dark','l-files-white','l-files-ctp-light','l-files-ctp-medium','l-files-ctp-medium-dark','l-files-ctp-dark'];var m=/[?&]theme=([A-Za-z0-9-]+)/.exec(location.search);var t=m?decodeURIComponent(m[1]):null;if(!t||VALID.indexOf(t)===-1){t=localStorage.getItem('ctp-magazine-theme');}if(t&&VALID.indexOf(t)>-1){document.documentElement.setAttribute('data-theme',t);}else{document.documentElement.setAttribute('data-theme','eos');}}catch(e){}})();</script>
+        <script>(function(){try{var VALID=['ctp-phase-i','club-ctp-light','club-ctp-medium','club-ctp-medium-dark','club-ctp-dark','calamares','eos','eos-light','eos-medium','eos-medium-dark','eos-dark','space-cadet-light','space-cadet-medium','space-cadet-medium-dark','space-cadet-dark','founder','founder-light','founder-medium','founder-medium-dark','founder-dark','midnight-blue','midnight','ctpeteams','ctpeteams-ii','ctpenn','ctpenn-ii','tecknotronic-psy','tecknotronic-matrix','ctpix','cdomain-light','cdomain-medium','cdomain-medium-dark','cdomain-dark','frey-light','frey-medium','frey-medium-dark','frey-dark','light','medium','dark','nuke-dark','matrix','amber','catppuccin','cerulean','synthwave','dracula','nord','cyberpunk','tokyonight','solarized','void-signal','plasma-field','cathode-green','deep-current','convergence','convergence-light','convergence-medium','convergence-medium-dark','convergence-dark','corporate','l-files-dark','l-files-white','l-files-ctp-light','l-files-ctp-medium','l-files-ctp-medium-dark','l-files-ctp-dark'];var m=/[?&]theme=([A-Za-z0-9-]+)/.exec(location.search);var t=m?decodeURIComponent(m[1]):null;if(!t||VALID.indexOf(t)===-1){t=localStorage.getItem('ctp-magazine-theme');}if(t&&VALID.indexOf(t)>-1){document.documentElement.setAttribute('data-theme',t);}else{document.documentElement.setAttribute('data-theme','eos');}}catch(e){}})();</script>
         <title>CTP Magazine — Technical User Manual</title>
         <meta name="robots" content="noindex">
 
 
         <!-- Custom HTML head -->
-        
+
         <meta name="description" content="Technical user manual for CTP Magazine, the CTPVerse news portal: the feed engine, the image pipeline, topics, and running the site.">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="theme-color" content="#ffffff">
@@ -69,6 +69,11 @@
         <div class="ctpcea-slide"><picture><source media="(max-width: 700px)" data-srcset="assets/ctpcea/ctpcea-10-800.jpg"><img data-src="assets/ctpcea/ctpcea-10.jpg" alt="" aria-hidden="true" loading="lazy"></picture></div>
         <button type="button" class="ctpcea-arrow ctpcea-prev" id="ctpceaPrev" aria-label="Previous">&lt;</button>
         <button type="button" class="ctpcea-arrow ctpcea-next" id="ctpceaNext" aria-label="Next">&gt;</button>
+        <div class="ctpcea-brand" aria-hidden="true">
+          <div class="ctpcea-brand-top">CTP</div>
+          <div class="ctpcea-brand-mid"><span class="ctpcea-brand-tm">TM</span><div class="ctpcea-brand-rule"></div></div>
+          <div class="ctpcea-brand-bot">MAGAZINE</div>
+        </div>
       </section>
       <nav class="topnav" aria-label="Main navigation">
         <div class="nav-links">
@@ -108,7 +113,9 @@
               <option value="midnight-blue">CTP Midnight Blue</option>
               <option value="midnight">CTP Midnight</option>
               <option value="ctpeteams">CTPETEAMS</option>
+              <option value="ctpeteams-ii">CTPETEAMS II</option>
               <option value="ctpenn">CTPENN</option>
+              <option value="ctpenn-ii">CTPENN II</option>
               <option value="tecknotronic-psy">CTP Tecknotronic Psy</option>
               <option value="tecknotronic-matrix">CTP Tecknotronic Matrix</option>
               <option value="ctpix">CTPIX</option>
@@ -211,7 +218,7 @@
 
         <nav id="sidebar" class="sidebar" aria-label="Table of contents">
             <div class="sidebar-scrollbox">
-                <ol class="chapter"><li class="chapter-item expanded affix "><a href="introduction.html">Introduction</a></li><li class="chapter-item expanded affix "><li class="part-title">The Manual</li><li class="chapter-item expanded "><a href="01-overview.html"><strong aria-hidden="true">1.</strong> Overview</a></li><li class="chapter-item expanded "><a href="02-feed-engine.html"><strong aria-hidden="true">2.</strong> The Feed Engine</a></li><li class="chapter-item expanded "><a href="03-image-pipeline.html"><strong aria-hidden="true">3.</strong> The Image Pipeline</a></li><li class="chapter-item expanded "><a href="04-articles-topics-front-page.html"><strong aria-hidden="true">4.</strong> Articles, Topics & the Front Page</a></li><li class="chapter-item expanded "><a href="05-the-20-topics.html"><strong aria-hidden="true">5.</strong> The 20 Topics</a></li><li class="chapter-item expanded "><a href="06-l-files-ufo-feed.html"><strong aria-hidden="true">6.</strong> L-Files & the UFO Feed</a></li><li class="chapter-item expanded "><a href="07-sharing-syndication.html"><strong aria-hidden="true">7.</strong> Sharing & Syndication</a></li><li class="chapter-item expanded "><a href="08-running-the-site.html"><strong aria-hidden="true">8.</strong> Running the Site</a></li><li class="chapter-item expanded "><a href="09-themes-masthead.html"><strong aria-hidden="true">9.</strong> Themes & Masthead</a></li><li class="chapter-item expanded "><a href="10-homepage-modules.html"><strong aria-hidden="true">10.</strong> Homepage & Modules</a></li><li class="chapter-item expanded "><a href="11-editorial-policy.html"><strong aria-hidden="true">11.</strong> Editorial Policy</a></li><li class="chapter-item expanded "><a href="12-branding-legal.html"><strong aria-hidden="true">12.</strong> Branding & Legal</a></li><li class="chapter-item expanded "><a href="13-deployment-repos.html"><strong aria-hidden="true">13.</strong> Deployment & Repos</a></li><li class="chapter-item expanded "><a href="14-known-gaps.html"><strong aria-hidden="true">14.</strong> Known Gaps</a></li><li class="chapter-item expanded "><a href="15-omni-lineage-beyond.html"><strong aria-hidden="true">15.</strong> OMNI Lineage & Beyond</a></li></ol>
+                <ol class="chapter"><li class="chapter-item expanded affix "><a href="introduction.html">Introduction</a></li><li class="chapter-item expanded affix "><li class="part-title">The Manual</li><li class="chapter-item expanded "><a href="01-overview.html"><strong aria-hidden="true">1.</strong> Overview</a></li><li class="chapter-item expanded "><a href="02-feed-engine.html"><strong aria-hidden="true">2.</strong> The Feed Engine</a></li><li class="chapter-item expanded "><a href="03-image-pipeline.html"><strong aria-hidden="true">3.</strong> The Image Pipeline</a></li><li class="chapter-item expanded "><a href="04-articles-topics-front-page.html"><strong aria-hidden="true">4.</strong> Articles, Topics &amp; the Front Page</a></li><li class="chapter-item expanded "><a href="05-the-34-topics.html"><strong aria-hidden="true">5.</strong> The 34 Topics</a></li><li class="chapter-item expanded "><a href="06-l-files-ufo-feed.html"><strong aria-hidden="true">6.</strong> L-Files &amp; the UFO Feed</a></li><li class="chapter-item expanded "><a href="07-sharing-syndication.html"><strong aria-hidden="true">7.</strong> Sharing &amp; Syndication</a></li><li class="chapter-item expanded "><a href="08-running-the-site.html"><strong aria-hidden="true">8.</strong> Running the Site</a></li><li class="chapter-item expanded "><a href="09-themes-masthead.html"><strong aria-hidden="true">9.</strong> Themes &amp; Masthead</a></li><li class="chapter-item expanded "><a href="10-homepage-modules.html"><strong aria-hidden="true">10.</strong> Homepage &amp; Modules</a></li><li class="chapter-item expanded "><a href="11-editorial-policy.html"><strong aria-hidden="true">11.</strong> Editorial Policy</a></li><li class="chapter-item expanded "><a href="12-branding-legal.html"><strong aria-hidden="true">12.</strong> Branding &amp; Legal</a></li><li class="chapter-item expanded "><a href="13-deployment-repos.html"><strong aria-hidden="true">13.</strong> Deployment &amp; Repos</a></li><li class="chapter-item expanded "><a href="14-known-gaps.html"><strong aria-hidden="true">14.</strong> Known Gaps</a></li><li class="chapter-item expanded "><a href="15-omni-lineage-beyond.html"><strong aria-hidden="true">15.</strong> OMNI Lineage &amp; Beyond</a></li></ol>
             </div>
             <div id="sidebar-resize-handle" class="sidebar-resize-handle">
                 <div class="sidebar-resize-indicator"></div>
@@ -242,7 +249,7 @@
 
         <div id="page-wrapper" class="page-wrapper">
             <div class="page">
-                                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar-hover-placeholder"></div>
                 <div id="menu-bar" class="menu-bar sticky">
                     <div class="left-buttons">
                         <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
@@ -302,28 +309,28 @@
 <p>CTP Magazine is the news portal of the CTPVerse — an active news portal with no staff. It is run by automation: the feed engine fetches, the image pipeline illustrates, the relevance gate checks, and the workflows publish, on a twelve-hour cycle, every day.</p>
 <p>This book is the technical user manual for the whole site. It documents how each part works, where it lives in the repo, what it is allowed to do, and what is still missing — so that anyone operating the site, or picking it up later, can run it without guessing.</p>
 <h2 id="how-to-use-this-book"><a class="header" href="#how-to-use-this-book">How to use this book</a></h2>
-<p>Each chapter covers one system. Chapters 1–4 cover the core loop: what the Magazine is, how articles arrive, how images attach, and how articles, topics and the front page fit together. Chapter 5 accounts for all twenty topics. Chapters 6–8 cover the archive, sharing, and day-to-day operation. Chapters 9–10 cover the look of the site: themes, masthead, homepage and modules. Chapters 11–13 cover the rules that govern it: editorial policy, branding and legal, deployment. Chapter 14 lists the known gaps honestly.</p>
+<p>Each chapter covers one system. Chapters 1–4 cover the core loop: what the Magazine is, how articles arrive, how images attach, and how articles, topics and the front page fit together. Chapter 5 accounts for all thirty-four topics. Chapters 6–8 cover the archive, sharing, and day-to-day operation. Chapters 9–10 cover the look of the site: themes, masthead, homepage and modules. Chapters 11–13 cover the rules that govern it: editorial policy, branding and legal, deployment. Chapter 14 lists the known gaps honestly.</p>
 <h2 id="a-note-on-numbers"><a class="header" href="#a-note-on-numbers">A note on numbers</a></h2>
-<p>Counts in this book were verified against the live site and the repo on December 6, 2026: 220 feeds, 758 articles on the live site, 708 with images. Counts move every twelve hours as the fetcher runs; the figures here are a dated snapshot, and each chapter says where to check the live number.</p>
+<p>Counts in this book were verified against the live site and the repo on December 8, 2026: 359 feeds, 1,073 articles on the live site, 932 with images. Counts move every twelve hours as the fetcher runs; the figures here are a dated snapshot, and each chapter says where to check the live number.</p>
 <h2 id="screenshots"><a class="header" href="#screenshots">Screenshots</a></h2>
 <p>Every walkthrough step in this book carries a screenshot of the screen it describes, taken December 6, 2026, desktop at 1280 pixels wide and phone at 390 pixels where the layout differs. The pictures live in the book's own folder (<code>docs/src/assets/screenshots/</code>), never hotlinked. Counts inside them — the article total in the status module, the story counts on the topics page — move every twelve hours, so each caption carries the date it was taken.</p>
 <h2 id="the-science-in-one-paragraph"><a class="header" href="#the-science-in-one-paragraph">The science in one paragraph</a></h2>
 <p>CTP is Conscious Translational Physics — the science of the C-domain, the non-physical layer of reality behind the physical one, and of the two additional fundamental forces physics has not yet accounted for. The Magazine covers the C-domain topics from across the CTPVerse — space, consciousness, near-death experiences, UFOs and UAPs — read through that lens. The science itself lives at CTP-EOS and the CTPVerse Dashboard.</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="overview"><a class="header" href="#overview">Overview</a></h1>
-<p>CTP Magazine is the news portal of the CTPVerse. It curates space, consciousness, and the beyond from around the internet — daily, automatically, from 220 verified RSS feeds — and publishes them as a Hugo site on GitHub Pages at <a href="https://ctp-magazine.github.io/">ctp-magazine.github.io</a>.</p>
+<p>CTP Magazine is the news portal of the CTPVerse. It curates space, consciousness, and the beyond from around the internet — daily, automatically, from 359 verified RSS feeds — and publishes them as a Hugo site on GitHub Pages at <a href="https://ctp-magazine.github.io/">ctp-magazine.github.io</a>.</p>
 <h2 id="what-the-site-is"><a class="header" href="#what-the-site-is">What the site is</a></h2>
 <ul>
 <li><strong>A syndication portal, not a newsroom.</strong> There is no staff and no original reporting desk. Every article arrives through the feed engine (Chapter 2), is illustrated by the image pipeline (Chapter 3), and is published as a page under <code>content/syndicated/</code>.</li>
-<li><strong>Twenty topics.</strong> Every article belongs to one of twenty topics, from Archaeology &amp; Ancient History to UFOs &amp; UAPs (CTPcraft). Chapter 5 accounts for all twenty.</li>
+<li><strong>Thirty-four topics.</strong> Every article belongs to one of thirty-four topics, from Amiga to Virtual Reality &amp; Augmented Reality. Chapter 5 accounts for all thirty-four.</li>
 <li><strong>The L-Files.</strong> Alongside syndication, the Magazine carries the L-Files archive — Resofactor's LinkedIn archive, December 2021 to December 2026 — and the UFO feed. See Chapter 6.</li>
 <li><strong>The CTP lens.</strong> The Magazine's purpose is promoting the science and the terminology: defining the phenomena it covers — space, consciousness, near-death experiences, UFOs and UAPs — through Conscious Translational Physics. The CTPSci science section (Chapter 4) is the reference for that.</li>
 </ul>
-<h2 id="numbers-verified-december-6-2026"><a class="header" href="#numbers-verified-december-6-2026">Numbers, verified December 6, 2026</a></h2>
+<h2 id="numbers-verified-december-8-2026"><a class="header" href="#numbers-verified-december-8-2026">Numbers, verified December 8, 2026</a></h2>
 <div class="table-wrapper"><table><thead><tr><th>Measure</th><th>Count</th></tr></thead><tbody>
-<tr><td>Verified RSS feeds</td><td>220</td></tr>
-<tr><td>Articles on the live site</td><td>758</td></tr>
-<tr><td>Articles with images</td><td>708</td></tr>
-<tr><td>Topics</td><td>20</td></tr>
+<tr><td>Verified RSS feeds</td><td>359</td></tr>
+<tr><td>Articles on the live site</td><td>1,073</td></tr>
+<tr><td>Articles with images</td><td>932</td></tr>
+<tr><td>Topics</td><td>34</td></tr>
 <tr><td>L-Files posts live</td><td>6,282 (Dec 2021 – Dec 2022)</td></tr>
 <tr><td>L-Files posts in the archive</td><td>25,897 (Dec 2021 – Dec 2026)</td></tr>
 <tr><td>Fetch cycle</td><td>Every 12 hours</td></tr>
@@ -333,9 +340,9 @@
 <h2 id="clearance-classes"><a class="header" href="#clearance-classes">Clearance classes</a></h2>
 <p>Every feed belongs to one clearance class, which decides how much of its content the Magazine may publish:</p>
 <div class="table-wrapper"><table><thead><tr><th>Class</th><th>Feeds</th><th>What the Magazine publishes</th></tr></thead><tbody>
-<tr><td>FULL TEXT</td><td>30</td><td>The full text, with attribution</td></tr>
+<tr><td>FULL TEXT</td><td>44</td><td>The full text, with attribution</td></tr>
 <tr><td>ABSTRACT + LINK</td><td>8</td><td>The abstract, plus a link</td></tr>
-<tr><td>EXCERPT + LINK</td><td>182</td><td>A short excerpt (capped at 200 words), plus a link</td></tr>
+<tr><td>EXCERPT + LINK</td><td>307</td><td>A short excerpt (capped at 200 words), plus a link</td></tr>
 </tbody></table>
 </div>
 <p>Commercial feeds go out as curated links only: headline, a line or two, and the link — never full commercial text. Public-domain and openly licensed feeds are free to publish in full, with attribution. The classes are enforced by the fetcher, not by convention. See Chapter 11 for the editorial policy behind them.</p>
@@ -355,7 +362,7 @@
 <h2 id="what-this-book-does-not-cover"><a class="header" href="#what-this-book-does-not-cover">What this book does not cover</a></h2>
 <p>The Magazine is one of twelve CTPVerse sites. The operating system (CTP-EOS), the music portal (CTP Music), the networking site (CTPENN), the project tool (CTPETEAMS) and the rest have their own documentation. This book covers the Magazine only — and the shared pieces (themes, CTPCEA, the CTPVerse Sites rotator) only as they appear on the Magazine.</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="the-feed-engine"><a class="header" href="#the-feed-engine">The Feed Engine</a></h1>
-<p>The feed engine is the program that runs the Magazine's newsroom. Its file is <code>tools/fetch-feeds.py</code>. It reads 220 verified RSS feeds, turns each new item into an article page, and runs every twelve hours. Nothing is typed by hand.</p>
+<p>The feed engine is the program that runs the Magazine's newsroom. Its file is <code>tools/fetch-feeds.py</code>. It reads 359 verified RSS feeds, turns each new item into an article page, and runs every twelve hours. Nothing is typed by hand.</p>
 <h2 id="the-cycle"><a class="header" href="#the-cycle">The cycle</a></h2>
 <p>Each run does six things, in order:</p>
 <ol>
@@ -380,7 +387,7 @@
 </ul>
 <p>The engine reads no picture information from the feeds at all — no enclosures, no media tags. Every card image comes from the image pipeline's own search (Chapter 3), never from the feed.</p>
 <h2 id="the-fetch-report"><a class="header" href="#the-fetch-report">The fetch report</a></h2>
-<p>Every run writes <code>data/fetch-report.json</code>: when the run happened, how many feeds ran, how many succeeded, how many failed, and the error for each failure. The Magazine Status module reads this file live for its Feeds count. The latest report at the time of writing (December 5, 19:12 UTC) reads: 220 feeds total, 207 succeeded, 13 failed, 621 pages written, 0 pages removed.</p>
+<p>Every run writes <code>data/fetch-report.json</code>: when the run happened, how many feeds ran, how many succeeded, how many failed, and the error for each failure. The Magazine Status module reads this file live for its Feeds count. The latest full report at the time of writing (December 5, 19:12 UTC) reads: 220 feeds total, 207 succeeded, 13 failed, 621 pages written, 0 pages removed. The feed list grew to 359 feeds on December 7, 2026; the live count is in the Magazine Status module.</p>
 <h2 id="feed-health--failure-handling"><a class="header" href="#feed-health--failure-handling">Feed health &amp; failure handling</a></h2>
 <p>One bad feed never stops the run. That is the rule, written in the engine's own documentation: feeds that still error — blocked, not found, timed out, bad formatting, a web page instead of a feed — are failed but not fatal. They are skipped, logged, and their existing pages are left in place.</p>
 <p>Concretely:</p>
@@ -426,9 +433,9 @@
 <h2 id="the-licence-gate"><a class="header" href="#the-licence-gate">The licence gate</a></h2>
 <p>Public domain or CC0 only (Wikimedia Commons), NASA's own images as fallback; never AI images, never hotlinks. The December 6 amendment adds the feed-image fallback above, scoped to the syndication engines. The UFO feed stays cleared-only. Visible credit lines in the article text stay — that is best practice, and alt text or a mouse-over alone is not enough for CC-BY attribution.</p>
 <h2 id="the-log"><a class="header" href="#the-log">The log</a></h2>
-<p>Every decision lands in <code>tools/image-log.json</code> (438 entries as of December 6): successful attachments are reused, <code>no_match</code> and <code>download_failed</code> are never searched again, <code>skipped_by_cap</code> is tried again next run. Audit mode writes <code>tools/image-audit.json</code> — flags only, never strips.</p>
-<h2 id="numbers-verified-december-6-2026-1"><a class="header" href="#numbers-verified-december-6-2026-1">Numbers, verified December 6, 2026</a></h2>
-<p>758 articles on the live site, 708 with pictures (93.4%). 50 articles cannot be matched under the licence gate — 47 with no Commons match, 3 with truncated downloads — and are not re-run, by rule.</p>
+<p>Every decision lands in <code>tools/image-log.json</code> (528 entries as of December 8): successful attachments are reused, <code>no_match</code> and <code>download_failed</code> are never searched again, <code>skipped_by_cap</code> is tried again next run. Audit mode writes <code>tools/image-audit.json</code> — flags only, never strips.</p>
+<h2 id="numbers-verified-december-8-2026-1"><a class="header" href="#numbers-verified-december-8-2026-1">Numbers, verified December 8, 2026</a></h2>
+<p>1,073 articles on the live site, 932 with pictures (86.9%). 61 articles cannot be matched under the licence gate — 58 with no Commons match, 3 with truncated downloads — and are not re-run, by rule.</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="articles-topics--the-front-page"><a class="header" href="#articles-topics--the-front-page">Articles, Topics &amp; the Front Page</a></h1>
 <h2 id="articles"><a class="header" href="#articles">Articles</a></h2>
 <p>Every syndicated article is one page under <code>content/syndicated/</code>, named from its title plus a short hash of its source link (Chapter 2). Each page starts with a block of settings — title, date, publisher, which feed it came from, its topic, its clearance class, and its picture details. When the engine rewrites a page, it keeps every setting it did not itself write, so a hand-added field is never stripped by a rewrite.</p>
@@ -449,7 +456,7 @@
 <h2 id="latest"><a class="header" href="#latest">/latest/</a></h2>
 <p><code>/latest/</code> lists every syndicated page, newest first within each topic group, with the groups sorted largest-first. Each group is a module titled like "Space / Astronomy — N stories" with a full list of its items. There is no pagination on <code>/latest/</code> and no Show More control — verified by a search of the whole site. The only control is a List/Grid view toggle.</p>
 <p><img src="assets/screenshots/latest-desktop.jpg" alt="The /latest/ page on desktop: the List/Grid toggle, then the master list — &quot;LATEST ARTICLES — 760 STORIES&quot; — and the first group, &quot;AGGREGATOR &amp; TOPIC-SEARCH FEEDS — 230 STORIES&quot;, with every story listed in full. Screenshot taken December 6, 2026." /></p>
-<p><em>/latest/, desktop. The page lists every story in full — the master list of 760, then each topic group with its own count — and there is no Show More button anywhere; you scroll through the whole thing. The count says 760 here because the screenshot was taken from a local build with two articles not yet on the live site, which shows 758. Screenshot taken December 6, 2026.</em></p>
+<p><em>/latest/, desktop. The page lists every story in full — the master list of 760, then each topic group with its own count — and there is no Show More button anywhere; you scroll through the whole thing. The count says 760 here because the screenshot was taken December 6, 2026, from a local build; the live site now shows 1,073 stories. Screenshot taken December 6, 2026.</em></p>
 <p><img src="assets/screenshots/latest-mobile.jpg" alt="The /latest/ page on a phone: the same grouped modules stacked in one column. Screenshot taken December 6, 2026." /></p>
 <p><em>/latest/ on a phone (390 pixels wide). Same grouped modules, stacked in one column. Screenshot taken December 6, 2026.</em></p>
 <h2 id="the-front-page"><a class="header" href="#the-front-page">The front page</a></h2>
@@ -460,24 +467,20 @@
 <tr><td>Feeds</td><td>Live count from <code>data/fetch-report.json</code>; falls back to the value from the last build if the fetch fails</td></tr>
 <tr><td>Updates</td><td>"Articles updated every 12 hours"</td></tr>
 <tr><td>Articles</td><td>Live count from <code>articles.json</code> ("Loading…" until loaded)</td></tr>
-<tr><td>Coverage</td><td>All 20 topic names</td></tr>
+<tr><td>Coverage</td><td>All 34 topic names</td></tr>
 <tr><td>Publisher</td><td>"CTP Energy"</td></tr>
 </tbody></table>
 </div>
 <p>The Articles row is only as fresh as the served <code>articles.json</code> — see the weak link above.</p>
 <p><img src="assets/screenshots/status-module.jpg" alt="The Magazine Status module in the right sidebar: Feeds, Updates, Articles, Coverage and Publisher rows. Screenshot taken December 6, 2026." /></p>
-<p><em>The Magazine Status module. Feeds reads the live fetch report — the "129 verified RSS feeds" here is the offline fallback this render fell back to, because the report could not be fetched while the screenshot was taken; on a connected browser the row shows the live count, 220. Articles reads <code>articles.json</code> and shows 758. Coverage lists all 20 topics. Counts move every twelve hours, so this is a dated snapshot. Screenshot taken December 6, 2026.</em></p>
+<p><em>The Magazine Status module. Feeds reads the live fetch report — the "129 verified RSS feeds" here is the offline fallback this render fell back to, because the report could not be fetched while the screenshot was taken; on a connected browser the row shows the live count, 359. Articles reads <code>articles.json</code> and shows 1,073. Coverage lists all 34 topics. Counts move every twelve hours, so this is a dated snapshot. Screenshot taken December 6, 2026.</em></p>
 <h2 id="search--discovery"><a class="header" href="#search--discovery">Search &amp; discovery</a></h2>
 <p>Search runs in the reader's browser, in <code>static/js/articles.js</code>. The page downloads the served <code>articles.json</code> once, sorts the list newest-first, and draws the cards. Typing in the search box filters on every keystroke: a case-insensitive match on the article title only. The sidebar Topics menu and Tags cloud filter the same already-downloaded list by the article's topic — no new download. Two rules apply: in the All Topics view only, at most 4 arXiv preprint cards are shown (topic views are uncapped), and thumbnails appear only when the article carries a cleared picture. If the download fails, the list shows "The latest articles are loading — please refresh in a moment."</p>
 <h2 id="the-ctpsci-science-section"><a class="header" href="#the-ctpsci-science-section">The CTPSci science section</a></h2>
-<p>The Magazine's purpose is promoting the science and the terminology: defining the phenomena it covers through Conscious Translational Physics, and recording what CTP contributes to each. The live part of that today is the left sidebar module, "The Science · CTP Sci":</p>
-<blockquote>
-<p>CTP is Conscious Translational Physics — the science of the C-domain, the non-physical layer of reality behind the physical one, and of the two additional fundamental forces physics has not yet accounted for.</p>
-<p>CTP Magazine covers the C-domain topics from across the CTPVerse — space, consciousness, near-death experiences, UFOs and UAPs — read through that lens. The science itself lives at CTP-EOS and the CTPVerse Dashboard.</p>
-</blockquote>
-<p>The full CTPSci section page is in build at the time of writing, and its structure is decided: it mirrors the Magazine's 20 topics — one accordion entry per topic — except NBIC, which has no CTPSci entry. Nineteen entries in total. Each entry carries the topic's phenomena defined in lexicon terms, and what CTP contributes toward each one, following the accordion pattern already on the CTPVerse site (Phase I archive).</p>
+<p>The Magazine's purpose is promoting the science and the terminology: defining the phenomena it covers through Conscious Translational Physics, and recording what CTP contributes to each. The section is live at <code>/ctpsci/</code>: 34 accordion sections, one per topic in the same alphabetical order as the sidebar, including NBIC. Each section carries the topic's phenomena defined in lexicon terms, and what CTP contributes toward each one, following the accordion pattern already on the CTPVerse site (Phase I archive). Where the science has not yet published an application, the section says so plainly instead of inventing one.</p>
+<p>The page opens with a hero rotator — the three-orbs image, with the CTP Magazine lockup — built the same way as the homepage and topic rotators (Chapter 10). The left sidebar module is now "CTPSci &amp; C-domain Topics": 34 links in the form "CTP: Topic" pointing to the page's anchors. The <code>CTP:</code> prefix marks where CTP explains its own accounting exclusively; CTPSci topics are not part of the aggregate or syndication. The module above it in the sidebar is "Existing Paradigm" — the world-paradigm syndication, content from around the world that doesn't know about CTP.</p>
 <p><img src="assets/screenshots/ctpsci-sidebar.jpg" alt="The CTPSci sidebar module, &quot;The Science · CTP Sci&quot;, in the left sidebar of the homepage. Screenshot taken December 6, 2026." /></p>
-<p><em>The CTPSci module as it stands today — the left sidebar's "The Science · CTP Sci" box on the homepage. There is no accordion page to photograph yet: the full 19-entry section page is in build, and this module is the live form of the section until it lands. Screenshot taken December 6, 2026.</em></p>
+<p><em>The CTPSci sidebar module as it stood December 6, 2026 — "The Science · CTP Sci". The module is now "CTPSci &amp; C-domain Topics" with CTP:-prefixed links, and the full 34-section page at /ctpsci/ is live. Screenshot taken December 6, 2026.</em></p>
 <p>The terms come from the CTP lexicon, compiled from Resofactor's and Drazen Premate's published words; no term is paraphrased from a voice transcript and none is invented. The core terms:</p>
 <ul>
 <li><strong>CTP — Conscious Translational Physics.</strong> The science underneath space-time and its topographies; post-relativistic.</li>
@@ -489,63 +492,91 @@
 <li><strong>P-domain / P-energy.</strong> The physical world, and the atoms and physical energies C-energy Units appear as there.</li>
 </ul>
 <p>CTPSci is the science section. CTP-PSY is a separate thing — the music and psy portal site — and the two must not be confused.</p>
-<div style="break-before: page; page-break-before: always;"></div><h1 id="the-20-topics"><a class="header" href="#the-20-topics">The 20 Topics</a></h1>
-<p>The Magazine has twenty topics. Each one is a single file in <code>content/topics/</code> — a title, a description, and the rules for what belongs on its page — served at <code>/topics/&lt;slug&gt;/</code>.</p>
+<div style="break-before: page; page-break-before: always;"></div><h1 id="the-34-topics"><a class="header" href="#the-34-topics">The 34 Topics</a></h1>
+<p>The Magazine has thirty-four topics. Each one is a single file in <code>content/topics/</code> — a title, a description, and the rules for what belongs on its page — served at <code>/topics/&lt;slug&gt;/</code>.</p>
 <h2 id="how-a-topic-gets-its-articles"><a class="header" href="#how-a-topic-gets-its-articles">How a topic gets its articles</a></h2>
-<p>The feed list lives in <code>rss-feeds.md</code>: 24 sections, 220 feeds. When the engine writes an article, it stamps the article with a topic value taken from the feed's section. A topic page then shows:</p>
+<p>The feed list lives in <code>rss-feeds.md</code>: 27 sections, 359 feeds. When the engine writes an article, it stamps the article with a topic value taken from the feed's section. A topic page then shows:</p>
 <ul>
 <li><strong>Its own articles</strong> — every article carrying its topic value, and</li>
 <li><strong>Cross-pool articles</strong> — stories pulled in from the shared pools (the aggregator pool and the consciousness pool), but only from the feeds the page names, and</li>
 <li><strong>minus any excluded feeds.</strong></li>
 </ul>
 <p>Five pages use a topic value that differs from their address: Near-Death Experiences reads <code>consciousness</code>, Physics &amp; Preprints reads <code>physics</code>, Science &amp; the Future reads <code>general</code>, Space &amp; Astronomy reads <code>space</code>, UFOs &amp; UAPs (CTPcraft) reads <code>ufo</code>.</p>
-<p>The counts below are what a reader actually sees on each page, verified December 6, 2026 by replaying the page rules against the 760 articles on disk. The 20 pages together show 686 articles; the other 74 sit in the aggregator and general pools and are claimed by no page (Chapter 14).</p>
+<p>The counts below are what a reader actually sees on each page, verified December 8, 2026 against the live topics index. The 34 pages together show 1,023 articles; the other 50 sit in the aggregator and general pools and are claimed by no page (Chapter 14). The feed lists under each topic are the December 6 snapshot; the feed list grew to 359 feeds on December 7 (Chapter 2), so the counts are current and the feed lists are not exhaustive — <code>rss-feeds.md</code> is the current list.</p>
 <p><img src="assets/screenshots/topics-desktop.jpg" alt="The topics index page on desktop: the topic hero rotator, then one module per topic — &quot;ARCHAEOLOGY &amp; ANCIENT HISTORY — 29 STORIES&quot;, &quot;ARTS &amp; CULTURE — 18 STORIES&quot;, &quot;CONSCIOUSNESS — 69 STORIES&quot; — each with a one-line description and a &quot;Browse&quot; link. Screenshot taken December 6, 2026." /></p>
 <p><em>The topics index, desktop. Each module carries the topic's story count, a one-line description, and a link to the topic's own page. The counts here match the counts in this chapter — Archaeology 29, Arts &amp; Culture 18, Consciousness 69 — because both were verified against the same articles. Counts move every twelve hours. Screenshot taken December 6, 2026.</em></p>
 <p><img src="assets/screenshots/topics-mobile.jpg" alt="The topics index page on a phone: the same modules stacked in one column. Screenshot taken December 6, 2026." /></p>
 <p><em>The topics index on a phone (390 pixels wide). Same modules, stacked in one column. Screenshot taken December 6, 2026.</em></p>
 <h2 id="the-twenty"><a class="header" href="#the-twenty">The twenty</a></h2>
+<h3 id="amiga--0-articles"><a class="header" href="#amiga--0-articles">Amiga — 0 articles</a></h3>
+<p>The Amiga platform — active Amiga computing, Amiga history and the Amiga community, '80s-nostalgic nerd-elite computer history. No stories yet — the topic was added December 7, 2026 and its feeds are still being taken in.</p>
 <h3 id="archaeology--ancient-history--29-articles"><a class="header" href="#archaeology--ancient-history--29-articles">Archaeology &amp; Ancient History — 29 articles</a></h3>
 <p>Archaeology and ancient history — digs, discoveries and the deep human past. Its own feeds (5): Archaeology Magazine, ScienceDaily — Fossils &amp; Ruins, World History Encyclopedia, The Past, Biblical Archaeology Society. Plus aggregator stories from Google News — ancient civilizations and Google News — pyramids.</p>
 <h3 id="arts--culture--18-articles"><a class="header" href="#arts--culture--18-articles">Arts &amp; Culture — 18 articles</a></h3>
 <p>Arts and culture — art, music, books, film and the life of the imagination. Its own feeds (6): Open Culture, The Marginalian, Colossal, Atlas Obscura, Public Domain Review, Boing Boing. No cross-pool.</p>
-<h3 id="consciousness--69-articles"><a class="header" href="#consciousness--69-articles">Consciousness — 69 articles</a></h3>
+<h3 id="astrobiology--seti--0-articles"><a class="header" href="#astrobiology--seti--0-articles">Astrobiology &amp; SETI — 0 articles</a></h3>
+<p>The search for life beyond Earth — astrobiology, SETI and the question of whether we are alone. No stories yet — the topic was added December 7, 2026 and its feeds are still being taken in.</p>
+<h3 id="aviation--aerospace--0-articles"><a class="header" href="#aviation--aerospace--0-articles">Aviation &amp; Aerospace — 0 articles</a></h3>
+<p>Aviation and aerospace — aircraft, rockets and the machines that fly. No stories yet — the topic was added December 7, 2026 and its feeds are still being taken in.</p>
+<h3 id="computing--0-articles"><a class="header" href="#computing--0-articles">Computing — 0 articles</a></h3>
+<p>Computers, software and the machines we live with — general computing, as reported. No stories yet — the topic was added December 7, 2026 and its feeds are still being taken in.</p>
+<h3 id="consciousness--102-articles"><a class="header" href="#consciousness--102-articles">Consciousness — 102 articles</a></h3>
 <p>Consciousness science, mind and brain research, meditation, spirituality and the science beyond materialism. Near-death experiences have their own page. Its own feeds (21 across two sections): IANDS, Institute of Noetic Sciences, The Conversation — US, Aeon, PsyPost, ScienceDaily — Mind &amp; Brain, Frontiers in Science, PLOS ONE, Lion's Roar, Tricycle, Waking Times, In5D, Ram Dass, Essentia Foundation, Galileo Commission, Windbridge Research Center, Frontiers in Psychology — Consciousness Research, Frontiers in Human Neuroscience, Frontiers in Neuroscience, Neuroscience News, On Being. The two NDE organisation feeds (IANDS, Institute of Noetic Sciences) are excluded here — their stories go to the Near-Death Experiences page. The shared consciousness pool holds 75 articles; this page shows 69 of them.</p>
-<h3 id="contemporary-spirituality--57-articles"><a class="header" href="#contemporary-spirituality--57-articles">Contemporary Spirituality — 57 articles</a></h3>
+<h3 id="contemporary-spirituality--63-articles"><a class="header" href="#contemporary-spirituality--63-articles">Contemporary Spirituality — 63 articles</a></h3>
 <p>Spirituality and consciousness in the present day — practice, belief and the science beyond materialism. Its own feeds (3): Spirituality and Practice, Eckhart Tolle, Uplift Connect. Plus stories from the consciousness and aggregator pools, from Institute of Noetic Sciences, Lion's Roar, Tricycle, Waking Times, In5D, Ram Dass, Essentia Foundation, Galileo Commission, Windbridge Research Center, Frontiers in Psychology — Consciousness Research, Google News — spirituality, Google News — spiritual healing, and Bing News — spirituality. Only 9 articles carry this topic's own value; the other 48 come through the cross-pool.</p>
-<h3 id="energy--sustainability--19-articles"><a class="header" href="#energy--sustainability--19-articles">Energy &amp; Sustainability — 19 articles</a></h3>
+<h3 id="cryptocurrency--blockchain--0-articles"><a class="header" href="#cryptocurrency--blockchain--0-articles">Cryptocurrency &amp; Blockchain — 0 articles</a></h3>
+<p>Cryptocurrency and blockchain — digital money, decentralised ledgers and the crypto economy. No stories yet — the topic was added December 7, 2026 and its feeds are still being taken in.</p>
+<h3 id="cybersecurity--privacy--0-articles"><a class="header" href="#cybersecurity--privacy--0-articles">Cybersecurity &amp; Privacy — 0 articles</a></h3>
+<p>Cybersecurity and privacy — keeping systems safe and keeping personal data personal. No stories yet — the topic was added December 7, 2026 and its feeds are still being taken in.</p>
+<h3 id="energy--sustainability--25-articles"><a class="header" href="#energy--sustainability--25-articles">Energy &amp; Sustainability — 25 articles</a></h3>
 <p>Energy and sustainability — power, renewables and building a world that lasts. Its own feeds (6): US Department of Energy — main news, ScienceDaily — Matter &amp; Energy, CleanTechnica, Electrek, Renewable Energy World, PV Magazine. No cross-pool.</p>
-<h3 id="environment--climate--34-articles"><a class="header" href="#environment--climate--34-articles">Environment &amp; Climate — 34 articles</a></h3>
+<h3 id="environment--climate--49-articles"><a class="header" href="#environment--climate--49-articles">Environment &amp; Climate — 49 articles</a></h3>
 <p>The planet's climate and environment — Earth science, weather and the changing climate. Its own feeds (9): NASA Earth, NOAA — main news, Frontiers in Environmental Science, ScienceDaily — Earth &amp; Climate, The Guardian — Environment, Mongabay, Carbon Brief, Grist, Phys.org — Earth News. Plus aggregator stories from Google News — extreme weather.</p>
+<h3 id="film-tv--media--0-articles"><a class="header" href="#film-tv--media--0-articles">Film, TV &amp; Media — 0 articles</a></h3>
+<p>Film, television and media — what we watch and how it is made. No stories yet — the topic was added December 7, 2026 and its feeds are still being taken in.</p>
+<h3 id="gaming--0-articles"><a class="header" href="#gaming--0-articles">Gaming — 0 articles</a></h3>
+<p>Video games, game culture and game design — play, as reported. No stories yet — the topic was added December 7, 2026 and its feeds are still being taken in.</p>
 <h3 id="futurism--transhumanism--27-articles"><a class="header" href="#futurism--transhumanism--27-articles">Futurism &amp; Transhumanism — 27 articles</a></h3>
 <p>Futurism and transhumanism — the shape of what's coming and the future of the human. Its own feeds (4): IEET, Future of Life Institute, Wait But Why, Next Big Future. Plus stories from the general and aggregator pools, from Futurism, Singularity Hub, and Google News — interstellar travel.</p>
-<h3 id="health--wellness--11-articles"><a class="header" href="#health--wellness--11-articles">Health &amp; Wellness — 11 articles</a></h3>
+<h3 id="health--wellness--23-articles"><a class="header" href="#health--wellness--23-articles">Health &amp; Wellness — 23 articles</a></h3>
 <p>Physical health, fitness, nutrition, sleep and exercise — the body, as reported. Its own feeds (3): CDC Online Newsroom, Bing News — yoga, STAT News. No cross-pool.</p>
-<h3 id="mindfulness--38-articles"><a class="header" href="#mindfulness--38-articles">Mindfulness — 38 articles</a></h3>
+<h3 id="linux--open-source--63-articles"><a class="header" href="#linux--open-source--63-articles">Linux &amp; Open Source — 63 articles</a></h3>
+<p>Linux, open source software and the free software world — the open stack, as reported. Its own feeds (21): 16 distro news feeds plus 5 DistroWatch feeds, added December 7, 2026.</p>
+<h3 id="medicine--biotechnology--3-articles"><a class="header" href="#medicine--biotechnology--3-articles">Medicine &amp; Biotechnology — 3 articles</a></h3>
+<p>Medicine and biotechnology — healing, the human body and the biotech frontier. Its own feeds include Nature journals added December 7, 2026.</p>
+<h3 id="mindfulness--50-articles"><a class="header" href="#mindfulness--50-articles">Mindfulness — 50 articles</a></h3>
 <p>Meditation, awareness, stress, resilience and the psychology of well-being — the mind, as reported. Its own feeds (6): Bing News — meditation, Mindful.org, Calm Blog, Insight Timer Blog, Yoga Journal, Greater Good Science Center. Plus stories from the consciousness pool, from Frontiers in Psychology — Consciousness Research, Frontiers in Human Neuroscience, ScienceDaily — Mind &amp; Brain, and PsyPost.</p>
-<h3 id="nature--wildlife--6-articles"><a class="header" href="#nature--wildlife--6-articles">Nature &amp; Wildlife — 6 articles</a></h3>
+<h3 id="nature--wildlife--12-articles"><a class="header" href="#nature--wildlife--12-articles">Nature &amp; Wildlife — 12 articles</a></h3>
 <p>The living world — wildlife, ecosystems, animals and plants, as reported. Its own feeds (2): Frontiers in Ecology and Evolution, ScienceDaily — Plants &amp; Animals. No cross-pool.</p>
-<h3 id="nbic--24-articles"><a class="header" href="#nbic--24-articles">NBIC — 24 articles</a></h3>
+<h3 id="nbic--78-articles"><a class="header" href="#nbic--78-articles">NBIC — 78 articles</a></h3>
 <p>NBIC — Nano, Bio, Information and Cognitive: the converging technologies. Its own feeds (7): National Nanotechnology Initiative (NNI), Nanowerk, PLOS Computational Biology, PLOS Biology, Frontiers in Computational Neuroscience, Frontiers in Bioengineering and Biotechnology, Frontiers in Nanotechnology. No cross-pool — its feeds are dedicated to NBIC only.</p>
 <h3 id="near-death-experiences--6-articles"><a class="header" href="#near-death-experiences--6-articles">Near-Death Experiences — 6 articles</a></h3>
 <p>Near-death experiences, as reported by the two NDE organisations with live feeds — IANDS and the Institute of Noetic Sciences. This page has no topic value of its own: it is fed by feed filter only, pulling the IANDS and Institute of Noetic Sciences stories out of the shared consciousness pool (3 each). The 75 in the pool is not the NDE count; 6 is.</p>
-<h3 id="oceans--marine--21-articles"><a class="header" href="#oceans--marine--21-articles">Oceans &amp; Marine — 21 articles</a></h3>
+<h3 id="oceans--marine--33-articles"><a class="header" href="#oceans--marine--33-articles">Oceans &amp; Marine — 33 articles</a></h3>
 <p>Oceans and marine life — the seas, their creatures and the science of the deep. Its own feeds (6): Frontiers in Marine Science, Scripps Institution of Oceanography, MBARI, Hakai Magazine, Schmidt Ocean Institute, Deep Sea News. Plus stories from the environment-climate pool, from NOAA — main news.</p>
 <h3 id="paranormal--psychic--37-articles"><a class="header" href="#paranormal--psychic--37-articles">Paranormal &amp; Psychic — 37 articles</a></h3>
 <p>The paranormal and the psychic — clairvoyance, telepathy, out-of-body experience and the unexplained, as reported. This page has <strong>no dedicated feeds of its own</strong> — the two candidate feeds both fail (Paracast still returns 403; the Scientific and Medical Network feed returns a web page, not a feed). It lives entirely on the cross-pool: Institute of Noetic Sciences plus Google News searches for clairvoyance, premonition, telepathy, extrasensory perception, out of body experience, telekinesis, crop circles, and healing crystals.</p>
 <h3 id="philosophy--ethics--21-articles"><a class="header" href="#philosophy--ethics--21-articles">Philosophy &amp; Ethics — 21 articles</a></h3>
 <p>Philosophy and ethics — the big questions, argued in the open. Its own feeds (6): Philosophy Now, Daily Nous, 3 Quarks Daily, Stanford Encyclopedia of Philosophy, Internet Encyclopedia of Philosophy, Practical Ethics (Oxford). Plus stories from the consciousness pool, from Aeon.</p>
-<h3 id="physics--preprints--13-articles"><a class="header" href="#physics--preprints--13-articles">Physics &amp; Preprints — 13 articles</a></h3>
+<h3 id="physics--preprints--31-articles"><a class="header" href="#physics--preprints--31-articles">Physics &amp; Preprints — 31 articles</a></h3>
 <p>Physics preprints and research news — arXiv papers, Physics World, Fermilab, Nature Physics and the journals. Its own feeds (11 across two sections): arXiv — Astrophysics (all), arXiv — Cosmology &amp; Extragalactic, arXiv — Earth &amp; Planetary, arXiv — Physics (all), arXiv — Quantum Physics, Frontiers — Astronomy and Space Sciences, Physics World, Fermilab News, Nature Physics, arXiv — High Energy Physics, Theory, arXiv — General Physics. Several arXiv feeds were failing with 403 Forbidden in the latest run (Chapter 2).</p>
+<h3 id="psychology--neuroscience--9-articles"><a class="header" href="#psychology--neuroscience--9-articles">Psychology &amp; Neuroscience — 9 articles</a></h3>
+<p>Psychology and neuroscience — the mind, the brain and how they work. Its own feeds include Scientific Reports Psychology and Neuroscience, added December 7, 2026.</p>
+<h3 id="robotics--0-articles"><a class="header" href="#robotics--0-articles">Robotics — 0 articles</a></h3>
+<p>Robotics — machines that move, build and work alongside us. No stories yet — the topic was added December 7, 2026 and its feeds are still being taken in.</p>
 <h3 id="science--the-future--95-articles"><a class="header" href="#science--the-future--95-articles">Science &amp; the Future — 95 articles</a></h3>
 <p>General science, futurism, deep tech and the shape of what's coming — the wider science story. Its own feeds (25): Phys.org — all science, ScienceDaily — all, Science Magazine — News, Nature, Live Science, ScienceAlert, MIT Technology Review, Ars Technica — Science, Futurism, Singularity Hub, IEEE Spectrum, Wired — Science, SciTechDaily, Nautilus, Big Think, New Scientist, Quanta Magazine, BBC Science &amp; Environment, The Guardian — Science, Nature Communications, Scientific Reports, PNAS, Popular Science, Science News, Undark Magazine. No cross-pool. This is the largest topic on the site.</p>
-<h3 id="space--astronomy--77-articles"><a class="header" href="#space--astronomy--77-articles">Space &amp; Astronomy — 77 articles</a></h3>
+<h3 id="software-developers--0-articles"><a class="header" href="#software-developers--0-articles">Software Developers — 0 articles</a></h3>
+<p>Software development — programmers, code, tools and the craft of building software. No stories yet — the topic was added December 7, 2026 and its feeds are still being taken in.</p>
+<h3 id="space--astronomy--147-articles"><a class="header" href="#space--astronomy--147-articles">Space &amp; Astronomy — 147 articles</a></h3>
 <p>Spaceflight, astronomy, exoplanets, telescopes and the search for life beyond Earth — from NASA, ESA, ESO and the space press. Its own feeds (23 across two sections): NASA Breaking News, NASA Image of the Day, NASA — main news feed, NASA — International Space Station, NASA — Artemis, NASA — Technology, NASA Science — Photojournal, ESO News, Space.com, Universe Today, Phys.org — Space News, ScienceDaily — Space &amp; Time, Astronomy Magazine, SpaceNews, EarthSky, AmericaSpace, Space Daily, Spaceflight Now, NASA Watch, Teslarati, Everyday Astronaut, Space Policy Online, Astronomy Now. No cross-pool.</p>
-<h3 id="technology--ai--51-articles"><a class="header" href="#technology--ai--51-articles">Technology &amp; AI — 51 articles</a></h3>
+<h3 id="technology--ai--69-articles"><a class="header" href="#technology--ai--69-articles">Technology &amp; AI — 69 articles</a></h3>
 <p>Technology and artificial intelligence — computing, AI research and the machines we build. Its own feeds (12): arXiv — Computer Science, Artificial Intelligence (cs.AI), ScienceDaily — Computers &amp; Math, The Verge, TechCrunch, The Register, ZDNet, OpenAI Blog, Google DeepMind Blog, The Decoder, The Gradient, Frontiers in Robotics and AI, Frontiers in Computer Science. Plus stories from the general pool, from MIT Technology Review, Ars Technica — Science, IEEE Spectrum, and Wired — Science.</p>
-<h3 id="ufos--uaps--33-articles"><a class="header" href="#ufos--uaps--33-articles">UFOs &amp; UAPs (CTPcraft) — 33 articles</a></h3>
+<h3 id="ufos--uaps-ctpcraft--33-articles"><a class="header" href="#ufos--uaps-ctpcraft--33-articles">UFOs &amp; UAPs (CTPcraft) — 33 articles</a></h3>
 <p>UFO and UAP sightings, disclosure, government records and the phenomena themselves — the evidence, as reported. Its own feeds (9 across two sections): The Black Vault — Document Archive, Liberation Times, MUFON, UFO Sightings Daily, The War Zone, Open Minds, UFO Joe, The Sol Foundation, Exopolitics. No cross-pool.</p>
-<h2 id="two-mismatches-to-know-about"><a class="header" href="#two-mismatches-to-know-about">Two mismatches to know about</a></h2>
+<h3 id="virtual-reality--augmented-reality--0-articles"><a class="header" href="#virtual-reality--augmented-reality--0-articles">Virtual Reality &amp; Augmented Reality — 0 articles</a></h3>
+<p>Virtual reality and augmented reality — new worlds and new layers on this one. No stories yet — the topic was added December 7, 2026 and its feeds are still being taken in.</p>
+<h2 id="two-mismatches-to-know-about-two-mismatches-to-know-about"><a class="header" href="#two-mismatches-to-know-about-two-mismatches-to-know-about">Two mismatches to know about## Two mismatches to know about</a></h2>
 <ul>
 <li><code>rss-feeds.md</code> section 5 is headed "(17)" but its table holds 25 feed rows; the file's own summary confirms 25. The heading is stale.</li>
 <li>The feed list's prose names some aggregator feeds the topic pages do not actually use — Google News — archaeology and ancient history, further Futurism aggregators (transhumanism, longevity, cryonics, Mars/space colonization), and Google News — paranormal and psychic. The topic pages' feed filters do not include them, so those stories do not appear on those pages. The counts above follow the filters, which is what the site renders.</li>
@@ -585,19 +616,28 @@
 <li><strong>Clearance classes:</strong> full-text feeds (30) free with attribution; abstract-and-link feeds (8); excerpt-and-link feeds (182) headline plus a line, never full commercial text.</li>
 <li><strong>The relevance gate is a required part of the build</strong> (Chapter 3).</li>
 </ul>
-<p>The poster build is paused (<code>tools/linkedin-syndicate.py</code> and the allowlist file are not created). It resumes only on Resofactor's say-so and after API approval. The build stays generic — never tied to the CTPIDM app.</p>
+<p>The poster build is DONE as code only (Dec 7, 2026): <code>tools/linkedin-syndicate.py</code>
+plus <code>data/linkedin-allowlist.yaml</code> are in the repo. It runs in DRY-RUN by
+default and its live post is triple-gated — it refuses to post until the
+Community Management API approval lands AND Resofactor approves a test post
+AND an access token is configured. Nothing posts until then. The allowlist's
+10 feeds are PROVISIONAL picks (Resofactor's Dec 5 picks were never written
+down) and must be confirmed by him before anything posts. The workflow file
+(<code>.github/workflows/linkedin-syndicate.yml</code>) is written locally only — the
+GitHub token lacks workflow scope, so it goes in through the web UI (cafe step).
+The build stays generic — never tied to the CTPIDM app.</p>
 <h3 id="the-linkedin-app"><a class="header" href="#the-linkedin-app">The LinkedIn app</a></h3>
 <p>The Magazine has its own LinkedIn app, "CTP Magazine" (App ID 266843158, Client ID <code>784aicvuhbbtar</code>), separate from the CTPIDM "CTP Disclosure Meter" app (ID 266822190). The Community Management API access request was submitted December 5 at 13:15: legal name CTP Energy, LLC; website <code>https://ctp-magazine.github.io/</code>; address 13013 Seminole Blvd, Largo, FL 33778, USA; primary use case Direct Advertiser; other use cases Page management and Page analytics. No confirmation number, no timeframe. The watch cron (<code>linkedin-api-decision-watch</code>, every 2 hours) covers both apps; as of December 5, no decision email had arrived for either.</p>
 <h3 id="the-company-page"><a class="header" href="#the-company-page">The company page</a></h3>
 <p>The CTP Magazine LinkedIn company page is live at <code>linkedin.com/company/ctp-magazine/</code> (ID 147073573, industry Periodical Publishing), with logo, banner and a 1,973-character description live. It is a company page, not a Showcase page — so Magazine content can be syndicated via the API into the page and drive traffic and followers back to the Magazine.</p>
 <h2 id="downloadable-assets"><a class="header" href="#downloadable-assets">Downloadable assets</a></h2>
-<p>The downloadable-assets repo is live at <code>github.com/CTP-Magazine/downloadable-assets</code> (public). It holds 20 lane subfolders mirroring the Magazine's 20 topics, UFOs &amp; UAPs (CTPcraft) first, each with a README. The first asset is <code>ufos-uaps/ufos-around-the-world-cosmo-special-1974/</code> — an asset README, the cover, and three sample interior pages.</p>
+<p>The downloadable-assets repo is live at <code>github.com/CTP-Magazine/downloadable-assets</code> (public). It holds 20 lane subfolders mirroring the Magazine's original 20 topics, UFOs &amp; UAPs (CTPcraft) first, each with a README. The first asset is <code>ufos-uaps/ufos-around-the-world-cosmo-special-1974/</code> — an asset README, the cover, and three sample interior pages.</p>
 <p>Rights: "UFOs Around the World, Cosmo Special, 1974" is a commercial publication (Cosmo Publishing Co., Japan) under copyright — not public domain, not CC-BY. No public full scan of the 92 pages exists anywhere. The asset is excerpt and links only, stated plainly in the asset README. A full public posting of the 92 pages cannot be done on these rights findings.</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="running-the-site"><a class="header" href="#running-the-site">Running the Site</a></h1>
 <h2 id="the-workflows"><a class="header" href="#the-workflows">The workflows</a></h2>
 <p>Three workflows run the Magazine, all in <code>.github/workflows/</code>:</p>
 <div class="table-wrapper"><table><thead><tr><th>Workflow</th><th>Schedule</th><th>Job</th></tr></thead><tbody>
-<tr><td><code>fetch-feeds.yml</code></td><td><code>0 3,15 * * *</code> (03:00 and 15:00 UTC), plus <code>workflow_dispatch</code></td><td>Fetch the 220 feeds, write new pages, attach images, regenerate <code>articles.json</code></td></tr>
+<tr><td><code>fetch-feeds.yml</code></td><td><code>0 3,15 * * *</code> (03:00 and 15:00 UTC), plus <code>workflow_dispatch</code></td><td>Fetch the 359 feeds, write new pages, attach images, regenerate <code>articles.json</code></td></tr>
 <tr><td><code>aggregate.yml</code></td><td>00:00 and 12:00 UTC</td><td>The aggregate run the fetch schedule is offset from</td></tr>
 <tr><td><code>hugo.yml</code></td><td>On push to <code>main</code>, plus <code>workflow_dispatch</code></td><td>Build the Hugo site and publish to GitHub Pages</td></tr>
 </tbody></table>
@@ -674,24 +714,30 @@
 <p><img src="assets/screenshots/homepage-mobile.jpg" alt="The homepage on a phone: masthead, hero, navigation and the same modules stacked in one column. Screenshot taken December 6, 2026." /></p>
 <p><em>The homepage on a phone (390 pixels wide). The same page — masthead, hero, navigation and modules — stacked in one column, sidebars below the centre column. Nothing runs off the page. Screenshot taken December 6, 2026.</em></p>
 <h2 id="the-hero-rotator"><a class="header" href="#the-hero-rotator">The hero rotator</a></h2>
-<p>The homepage hero is a rotator built into <code>layouts/index.html</code> and driven by <code>static/js/hero.js</code>. Eight slides, in order:</p>
+<p>The homepage hero is a rotator built into <code>layouts/index.html</code> and driven by <code>static/js/hero.js</code>. Twelve slides, in order:</p>
 <div class="table-wrapper"><table><thead><tr><th>#</th><th>Image</th><th>Links to</th><th>Credit</th></tr></thead><tbody>
-<tr><td>1</td><td>Cosmo St. George disc</td><td><code>/topics/ufos-uaps/</code></td><td>Glowing disc near St. George · UFOs Around the World, Cosmo Special 1974 · Scans via @badtaste_books</td></tr>
-<tr><td>2</td><td>L-Files banner</td><td><code>/l-files/</code></td><td>The L-Files · The LinkedIn archive</td></tr>
-<tr><td>3</td><td>Gum 10 and Gum 11 nebulae</td><td>ESO (new tab)</td><td>ESO · CC BY 4.0</td></tr>
-<tr><td>4</td><td>The Helix Nebula</td><td>NASA/JPL (new tab)</td><td>NASA/JPL-Caltech · Public domain</td></tr>
-<tr><td>5</td><td>Andromeda Galaxy</td><td>NASA/JPL (new tab)</td><td>NASA/JPL-Caltech · Public domain</td></tr>
-<tr><td>6</td><td>Artemis I — Orion and the Moon</td><td>NASA (new tab)</td><td>NASA · Public domain</td></tr>
-<tr><td>7</td><td>Artemis I — Earth and Moon</td><td>NASA (new tab)</td><td>NASA · Public domain</td></tr>
-<tr><td>8</td><td>Aurora over Earth's limb, from the ISS</td><td>NASA (new tab)</td><td>NASA · Public domain</td></tr>
+<tr><td>1</td><td>Disc craft over palm trees (green-tinted)</td><td><code>/topics/ufos-uaps/</code></td><td>Disc craft over palm trees · Green-tinted capture</td></tr>
+<tr><td>2</td><td>Paperboy, 1976</td><td><code>/topics/ufos-uaps/</code></td><td>Paperboy, 1976 · Cigar-shaped UFO overhead · Artist's reconstruction · UFO Chronicles Podcast, Ep. 168</td></tr>
+<tr><td>3</td><td>Craft interior cabin</td><td>CTP Space Systems (new tab)</td><td>Craft interior cabin · CTP Space Systems</td></tr>
+<tr><td>4</td><td>Glowing disc near St. George</td><td><code>/topics/ufos-uaps/</code></td><td>Glowing disc near St. George · UFOs Around the World, Cosmo Special 1974 · Scans via @badtaste_books</td></tr>
+<tr><td>5</td><td>The L-Files</td><td><code>/l-files/</code></td><td>The L-Files · The LinkedIn archive</td></tr>
+<tr><td>6</td><td>Gum 10 and Gum 11 nebulae</td><td>ESO (new tab)</td><td>ESO · CC BY 4.0</td></tr>
+<tr><td>7</td><td>The Helix Nebula</td><td>NASA/JPL (new tab)</td><td>NASA/JPL-Caltech · Public domain</td></tr>
+<tr><td>8</td><td>Andromeda Galaxy</td><td>NASA/JPL (new tab)</td><td>NASA/JPL-Caltech · Public domain</td></tr>
+<tr><td>9</td><td>Artemis I — Orion and the Moon</td><td>NASA (new tab)</td><td>NASA · Public domain</td></tr>
+<tr><td>10</td><td>Artemis I — Earth and Moon</td><td>NASA (new tab)</td><td>NASA · Public domain</td></tr>
+<tr><td>11</td><td>Aurora over Earth's limb, from the ISS</td><td>NASA (new tab)</td><td>NASA · Public domain</td></tr>
+<tr><td>12</td><td>Triangles above Belgium</td><td><code>/topics/ufos-uaps/</code></td><td>Triangles above Belgium · The Belgian Wave, 1989–1990 · Artist's reconstruction</td></tr>
 </tbody></table>
 </div>
-<p>The Cosmo St. George red disc is the first slide (December 6). The L-Files banner moved to second; nothing was removed.</p>
+<p>The order changed December 7–8: the green disc and Paperboy went first, the cabin third, Cosmo fourth, the L-Files fifth, and the Belgian Wave twelfth. Nothing was removed.</p>
 <p>The slides dissolve into each other, moving to a random next slide every 11 seconds, pausing when the tab is hidden, and standing still for readers who prefer reduced motion. The homepage hero has no prev/next arrows — arrows belong to the topic rotator only.</p>
 <p>Every hero picture is a true 16:9 cover crop: 1920×1080, with an 800×450 version for phones. Slides that are not showing load nothing until their turn comes, so a phone on slow data does not download seven pictures it never sees. Hero pictures are never letterboxed — no black bars, no blurred fill. One wart: the width and height labels in <code>layouts/index.html</code> for slides 3–8 still carry the original source dimensions (for example 1920×1920 for the Helix), not the actual 1920×1080 file dimensions.</p>
 <h2 id="the-per-topic-hero-rotator"><a class="header" href="#the-per-topic-hero-rotator">The per-topic hero rotator</a></h2>
-<p>Each topic has its own hero, driven by <code>layouts/partials/topic-hero-rotator.html</code>. On a topic page only that topic's picture shows — a single slide, no arrows, no auto-advance. On the topics index (<code>/topics/</code>) all 20 show, starting on a random one, with prev/next arrows and the same 11-second auto-advance. Each slide links to its topic page; only the slide showing is clickable.</p>
-<p>Topic heroes live in <code>static/assets/topics/&lt;slug&gt;/</code> — one folder per topic, a <code>hero.jpg</code> and a smaller <code>hero-800.jpg</code> in each. All 20 folders have both files, every <code>hero.jpg</code> 1920×1080 and every <code>hero-800.jpg</code> 800×450. No text on the slides: no credit or caption overlaid, and the pictures carry no baked-in words, letters or symbols (Resofactor's rule, December 4).</p>
+<p>Each topic has its own hero, driven by <code>layouts/partials/topic-hero-rotator.html</code>. On a topic page only that topic's picture shows — a single slide, no arrows, no auto-advance. On the topics index (<code>/topics/</code>) all 34 show, starting on a random one, with prev/next arrows and the same 11-second auto-advance. Each slide links to its topic page; only the slide showing is clickable.</p>
+<p>Topic heroes live in <code>static/assets/topics/&lt;slug&gt;/</code> — one folder per topic, a <code>hero.jpg</code> and a smaller <code>hero-800.jpg</code> in each. All 34 folders have both files, every <code>hero.jpg</code> 1920×1080 and every <code>hero-800.jpg</code> 800×450. No text on the slides: no credit or caption overlaid, and the pictures carry no baked-in words, letters or symbols (Resofactor's rule, December 4).</p>
+<h2 id="the-topic-browser"><a class="header" href="#the-topic-browser">The topic browser</a></h2>
+<p>A "Browse the Topics" module sits below the hero rotator on the homepage (all 34 topics) and above the List/Grid toolbar on every topic page, under the static hero (33 cards, the current topic excluded). Cards are a topic hero thumbnail plus the topic name, linking to the topic page. Six visible on desktop, three on mobile, left and right arrows scroll one page, reader-driven, no auto-advance, arrows dim and disable at the ends. Built in <code>layouts/partials/topic-browser.html</code>, styled in <code>assets/css/main.css</code>. Added December 8, 2026.</p>
 <h2 id="banner-modules"><a class="header" href="#banner-modules">Banner modules</a></h2>
 <p>One line in the header only, the banner in the body, no body text. The banner spans the full module — no padding inside the module around the banner. The modules keep their normal gap between each other; banner modules are not attached to the module below. Headers use the Club CTP lettering (Tahoma 12px, letters spaced .07em).</p>
 <h2 id="ctp-ads-and-ctpverse-sites"><a class="header" href="#ctp-ads-and-ctpverse-sites">CTP Ads and CTPVerse Sites</a></h2>
@@ -703,10 +749,10 @@
 <p><strong>Left sidebar</strong> (<code>layouts/partials/sidebar-left.html</code>), in order:</p>
 <ol>
 <li><strong>CTP Magazine Organization</strong> — the org logo, linked to <code>github.com/CTP-Magazine</code>.</li>
-<li><strong>Main Menu</strong> — Home, Magazine Releases, Topics, About the Magazine, Syndicate With Us, Club CTP, Tags, Ecosystem, Dev Record.</li>
+<li><strong>Main Menu</strong> — Home, Magazine Releases, Topics, About the Magazine, Syndicate With Us, Club CTP, Tags, Site Manual, Ecosystem, Dev Record.</li>
 <li><strong>The L-Files / Memoirs of Drazen</strong> — shown only on <code>/l-files/</code> pages.</li>
-<li><strong>Topics</strong> — "All Topics" plus all 20 topics in alphabetical order.</li>
-<li><strong>The Science · CTP Sci</strong> — the science module (Chapter 4).</li>
+<li><strong>Existing Paradigm</strong> — "All Topics" plus all 34 topics in alphabetical order. Renamed December 8: this is the world-paradigm syndication — content from around the world that doesn't know about CTP.</li>
+<li><strong>CTPSci &amp; C-domain Topics</strong> — 34 links in the form "CTP: Topic" to the /ctpsci/ anchors (Chapter 4). Renamed December 8.</li>
 <li><strong>CTP Ads</strong> — the tall-banner rotator above.</li>
 <li><strong>CTPVerse Sites</strong> — the sites rotator above.</li>
 </ol>
@@ -715,7 +761,7 @@
 <li><strong>CTP Music</strong> — the laut.fm player with a station toggle.</li>
 <li><strong>Photo of the Edition</strong> — the aurora-over-Earth's-limb NASA photo.</li>
 <li><strong>Magazine Status</strong> — the live status table (Chapter 4).</li>
-<li><strong>Visions from C-domain</strong> — a carousel of 35 blue-chrome CE Entity artworks, with arrows, dots and an "Artwork N of 35" counter.</li>
+<li><strong>Visions from C-domain</strong> — a carousel of 35 blue-chrome CE Entity artworks, with arrows, dots and an "Artwork N of 35" counter. The module title links to the new <code>/visions-from-c-domain/</code> section, which lists the entity articles as a gallery; the first article is CE Entity 25. Only the CE-25 slide links to its article until the other 34 are written.</li>
 <li><strong>Tags</strong> — a hardcoded tag cloud: 6 topic links plus 7 keyword search tags that put the word into the title search box.</li>
 <li><strong>CTPVerse LinkedIn Pages</strong> — grouped links to about 25 LinkedIn company and showcase pages.</li>
 <li><strong>Club CTP</strong> — the membership explainer with the five tiers.</li>
@@ -850,8 +896,8 @@
 <p>The Magazine is the OMNI of the CTPVerse. OMNI's regular departments were: First Word, Communications, Forum, Earth / Life / Space / Mind, The Arts, Explorations, Continuum, feature articles, Fiction, Interview, Pictorials, Antimatter, Stars, Phenomena, Games, Last Word, Breakthroughs, UFO Update. This chapter records what the Magazine already parallels, what is still missing, how the missing sections are architected, and what the Magazine offers that OMNI never had.</p>
 <h2 id="what-we-already-parallel"><a class="header" href="#what-we-already-parallel">What we already parallel</a></h2>
 <div class="table-wrapper"><table><thead><tr><th>OMNI department</th><th>Magazine parallel</th></tr></thead><tbody>
-<tr><td>Continuum</td><td>The syndicated feed — 220 feeds, updating every 12 hours</td></tr>
-<tr><td>Earth / Life / Space / Mind</td><td>The 20 topics</td></tr>
+<tr><td>Continuum</td><td>The syndicated feed — 359 feeds, updating every 12 hours</td></tr>
+<tr><td>Earth / Life / Space / Mind</td><td>The 34 topics</td></tr>
 <tr><td>UFO Update</td><td>The UFO feed, plus the 8 tranches of live documents</td></tr>
 <tr><td>Phenomena</td><td>Paranormal &amp; Psychic</td></tr>
 <tr><td>Stars</td><td>Space &amp; Astronomy</td></tr>
@@ -873,7 +919,7 @@
 <ul>
 <li><strong>Static stays static.</strong> Anything that is an article — fiction, an interview, an editorial, a review, a photo essay, an opinion piece — is a Hugo page on the Magazine. No back end needed. Buildable now.</li>
 <li><strong>Social lives in Club CTP.</strong> Anything interactive — letters, debate, games discussion, comments — lives in the Club CTP app, never bolted onto the static site. The Magazine links to it; Club CTP links back.</li>
-<li><strong>One login.</strong> Club CTP is the shared back end for the whole CTPVerse. The Magazine's sign-in buttons (currently pseudo, <code>href="#"</code>) point at Club CTP auth when the back end lands. One login across every site.</li>
+<li><strong>One login — Club CTP is the auth.</strong> Club CTP is the authentication layer for the whole CTPVerse, not the back end. The Magazine's sign-in buttons (currently pseudo, <code>href="#"</code>) point at Club CTP auth when it lands. One login across every site. The sites will have their own back ends — the Magazine may grow its own, and that is the likely direction — with Club CTP carrying the auth, not the whole back end.</li>
 </ul>
 <h2 id="where-the-eight-sections-live"><a class="header" href="#where-the-eight-sections-live">Where the eight sections live</a></h2>
 <div class="table-wrapper"><table><thead><tr><th>Section</th><th>Type</th><th>Home</th><th>Sourcing</th></tr></thead><tbody>
@@ -894,11 +940,11 @@
 <li><strong>CTPETEAMS (work)</strong> — reached from Club CTP. The Magazine's editorial work runs here when it lands: fiction submissions, interview scheduling, review assignments, the editorial calendar. Teams of 2–3 or more.</li>
 <li><strong>CTPENN (people)</strong> — reached from Club CTP. The contributor network: finding interviewees, experts and writers through AI-enabled introductions, visual nodal networking.</li>
 </ul>
-<p>The loop: a reader finds the Magazine, joins Club CTP, discusses in the Readers group, and the people and the work flow into CTPENN and CTPETEAMS. The Magazine never grows its own back end — it stays a fast static site and lets Club CTP carry the social side.</p>
+<p>The loop: a reader finds the Magazine, joins Club CTP, discusses in the Readers group, and the people and the work flow into CTPENN and CTPETEAMS. The Magazine stays a fast static site and lets Club CTP carry the social side — but it may grow its own back end, and that is the likely direction. Club CTP is the auth; each site gets its own back end.</p>
 <h2 id="phases"><a class="header" href="#phases">Phases</a></h2>
 <ul>
 <li><strong>Phase 1 — now, no back end needed:</strong> Fiction, The Interview, First Word / Last Word, The Arts, Pictorials, Antimatter. Six Hugo sections, all Magazine-original content.</li>
-<li><strong>Phase 2 — when the Club CTP back end lands:</strong> Forum / Communications (Readers group live, selected letters published on the Magazine), Games interactivity (discussion + leaderboard in Club CTP).</li>
+<li><strong>Phase 2 — when Club CTP auth lands:</strong> Forum / Communications (Readers group live, selected letters published on the Magazine), Games interactivity (discussion + leaderboard in Club CTP).</li>
 <li><strong>Phase 3 — when CTPETEAMS and CTPENN are live:</strong> editorial workflow on CTPETEAMS, contributor network on CTPENN.</li>
 </ul>
 <h2 id="beyond-omni--what-we-offer-that-they-never-had"><a class="header" href="#beyond-omni--what-we-offer-that-they-never-had">Beyond OMNI — what we offer that they never had</a></h2>
@@ -906,7 +952,7 @@
 <li><strong>The science itself.</strong> OMNI covered fringe science as curiosity. The Magazine is the public face of a specific science — CTP — with a lineage, a terminology, and a program (capital first, research second, craft third). The CTPSci section doesn't just define the phenomena, it states what CTP contributes toward each one.</li>
 <li><strong>The archive.</strong> L-Files: 25,897 posts, Dec 2021–Dec 2026, a living archive of a real disclosure movement. OMNI had back issues; we have the whole record, searchable.</li>
 <li><strong>The live documents.</strong> 521 declassified files across 8 UFO tranches, plus the UFO feed updating every 12 hours. OMNI's "UFO Update" was a column; ours is the documents themselves.</li>
-<li><strong>The living portal.</strong> 220 feeds, 758 articles, updating every 12 hours. OMNI was monthly print; the Magazine is daily and alive.</li>
+<li><strong>The living portal.</strong> 359 feeds, 1,073 articles, updating every 12 hours. OMNI was monthly print; the Magazine is daily and alive.</li>
 <li><strong>The ecosystem.</strong> OMNI was one magazine. The Magazine is one node in 12 sites — including an operating system (CTP-EOS), a team platform (CTPETEAMS), a nodal network (CTPENN), and a membership hub (Club CTP).</li>
 <li><strong>The social spine.</strong> Membership tiers, a Readers group, teams, and AI-enabled introductions. OMNI's web version had forums; we have a social network with work and networking layers.</li>
 <li><strong>The manual and the Dev Record.</strong> A full technical user manual for the site, and a public record of how it is built. OMNI never showed its own workings.</li>

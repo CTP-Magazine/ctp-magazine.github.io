@@ -39,6 +39,6 @@ The CTP Magazine LinkedIn company page is live at `linkedin.com/company/ctp-maga
 
 ## Downloadable assets
 
-The downloadable-assets repo is live at `github.com/CTP-Magazine/downloadable-assets` (public). It holds 20 lane subfolders mirroring the Magazine's 20 topics, UFOs & UAPs (CTPcraft) first, each with a README. The first asset is `ufos-uaps/ufos-around-the-world-cosmo-special-1974/` — an asset README, the cover, and three sample interior pages.
+The downloadable-assets repo is live at `github.com/CTP-Magazine/downloadable-assets` (public). It holds 20 lane subfolders mirroring the Magazine's original 20 topics, UFOs & UAPs (CTPcraft) first, each with a README. The first asset is `ufos-uaps/ufos-around-the-world-cosmo-special-1974/` — an asset README, the cover, and three sample interior pages.
 
 Rights: "UFOs Around the World, Cosmo Special, 1974" is a commercial publication (Cosmo Publishing Co., Japan) under copyright — not public domain, not CC-BY. No public full scan of the 92 pages exists anywhere. The asset is excerpt and links only, stated plainly in the asset README. A full public posting of the 92 pages cannot be done on these rights findings.

@@ -6,8 +6,8 @@ The Magazine is the OMNI of the CTPVerse. OMNI's regular departments were: First
 
 | OMNI department | Magazine parallel |
 |---|---|
-| Continuum | The syndicated feed — 220 feeds, updating every 12 hours |
-| Earth / Life / Space / Mind | The 20 topics |
+| Continuum | The syndicated feed — 359 feeds, updating every 12 hours |
+| Earth / Life / Space / Mind | The 34 topics |
 | UFO Update | The UFO feed, plus the 8 tranches of live documents |
 | Phenomena | Paranormal & Psychic |
 | Stars | Space & Astronomy |
@@ -29,7 +29,7 @@ The CTPSci section is something OMNI never had: a science section that defines t
 
 - **Static stays static.** Anything that is an article — fiction, an interview, an editorial, a review, a photo essay, an opinion piece — is a Hugo page on the Magazine. No back end needed. Buildable now.
 - **Social lives in Club CTP.** Anything interactive — letters, debate, games discussion, comments — lives in the Club CTP app, never bolted onto the static site. The Magazine links to it; Club CTP links back.
-- **One login.** Club CTP is the shared back end for the whole CTPVerse. The Magazine's sign-in buttons (currently pseudo, `href="#"`) point at Club CTP auth when the back end lands. One login across every site.
+- **One login — Club CTP is the auth.** Club CTP is the authentication layer for the whole CTPVerse, not the back end. The Magazine's sign-in buttons (currently pseudo, `href="#"`) point at Club CTP auth when it lands. One login across every site. The sites will have their own back ends — the Magazine may grow its own, and that is the likely direction — with Club CTP carrying the auth, not the whole back end.
 
 ## Where the eight sections live
 
@@ -51,12 +51,12 @@ The CTPSci section is something OMNI never had: a science section that defines t
 - **CTPETEAMS (work)** — reached from Club CTP. The Magazine's editorial work runs here when it lands: fiction submissions, interview scheduling, review assignments, the editorial calendar. Teams of 2–3 or more.
 - **CTPENN (people)** — reached from Club CTP. The contributor network: finding interviewees, experts and writers through AI-enabled introductions, visual nodal networking.
 
-The loop: a reader finds the Magazine, joins Club CTP, discusses in the Readers group, and the people and the work flow into CTPENN and CTPETEAMS. The Magazine never grows its own back end — it stays a fast static site and lets Club CTP carry the social side.
+The loop: a reader finds the Magazine, joins Club CTP, discusses in the Readers group, and the people and the work flow into CTPENN and CTPETEAMS. The Magazine stays a fast static site and lets Club CTP carry the social side — but it may grow its own back end, and that is the likely direction. Club CTP is the auth; each site gets its own back end.
 
 ## Phases
 
 - **Phase 1 — now, no back end needed:** Fiction, The Interview, First Word / Last Word, The Arts, Pictorials, Antimatter. Six Hugo sections, all Magazine-original content.
-- **Phase 2 — when the Club CTP back end lands:** Forum / Communications (Readers group live, selected letters published on the Magazine), Games interactivity (discussion + leaderboard in Club CTP).
+- **Phase 2 — when Club CTP auth lands:** Forum / Communications (Readers group live, selected letters published on the Magazine), Games interactivity (discussion + leaderboard in Club CTP).
 - **Phase 3 — when CTPETEAMS and CTPENN are live:** editorial workflow on CTPETEAMS, contributor network on CTPENN.
 
 ## Beyond OMNI — what we offer that they never had
@@ -64,7 +64,7 @@ The loop: a reader finds the Magazine, joins Club CTP, discusses in the Readers 
 - **The science itself.** OMNI covered fringe science as curiosity. The Magazine is the public face of a specific science — CTP — with a lineage, a terminology, and a program (capital first, research second, craft third). The CTPSci section doesn't just define the phenomena, it states what CTP contributes toward each one.
 - **The archive.** L-Files: 25,897 posts, Dec 2021–Dec 2026, a living archive of a real disclosure movement. OMNI had back issues; we have the whole record, searchable.
 - **The live documents.** 521 declassified files across 8 UFO tranches, plus the UFO feed updating every 12 hours. OMNI's "UFO Update" was a column; ours is the documents themselves.
-- **The living portal.** 220 feeds, 758 articles, updating every 12 hours. OMNI was monthly print; the Magazine is daily and alive.
+- **The living portal.** 359 feeds, 1,073 articles, updating every 12 hours. OMNI was monthly print; the Magazine is daily and alive.
 - **The ecosystem.** OMNI was one magazine. The Magazine is one node in 12 sites — including an operating system (CTP-EOS), a team platform (CTPETEAMS), a nodal network (CTPENN), and a membership hub (Club CTP).
 - **The social spine.** Membership tiers, a Readers group, teams, and AI-enabled introductions. OMNI's web version had forums; we have a social network with work and networking layers.
 - **The manual and the Dev Record.** A full technical user manual for the site, and a public record of how it is built. OMNI never showed its own workings.

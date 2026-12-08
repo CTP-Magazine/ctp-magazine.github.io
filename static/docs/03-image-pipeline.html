@@ -9,7 +9,7 @@
 
 
         <!-- Custom HTML head -->
-        
+
         <meta name="description" content="Technical user manual for CTP Magazine, the CTPVerse news portal: the feed engine, the image pipeline, topics, and running the site.">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="theme-color" content="#ffffff">
@@ -217,7 +217,7 @@
 
         <nav id="sidebar" class="sidebar" aria-label="Table of contents">
             <div class="sidebar-scrollbox">
-                <ol class="chapter"><li class="chapter-item expanded affix "><a href="introduction.html">Introduction</a></li><li class="chapter-item expanded affix "><li class="part-title">The Manual</li><li class="chapter-item expanded "><a href="01-overview.html"><strong aria-hidden="true">1.</strong> Overview</a></li><li class="chapter-item expanded "><a href="02-feed-engine.html"><strong aria-hidden="true">2.</strong> The Feed Engine</a></li><li class="chapter-item expanded "><a href="03-image-pipeline.html" class="active"><strong aria-hidden="true">3.</strong> The Image Pipeline</a></li><li class="chapter-item expanded "><a href="04-articles-topics-front-page.html"><strong aria-hidden="true">4.</strong> Articles, Topics & the Front Page</a></li><li class="chapter-item expanded "><a href="05-the-20-topics.html"><strong aria-hidden="true">5.</strong> The 20 Topics</a></li><li class="chapter-item expanded "><a href="06-l-files-ufo-feed.html"><strong aria-hidden="true">6.</strong> L-Files & the UFO Feed</a></li><li class="chapter-item expanded "><a href="07-sharing-syndication.html"><strong aria-hidden="true">7.</strong> Sharing & Syndication</a></li><li class="chapter-item expanded "><a href="08-running-the-site.html"><strong aria-hidden="true">8.</strong> Running the Site</a></li><li class="chapter-item expanded "><a href="09-themes-masthead.html"><strong aria-hidden="true">9.</strong> Themes & Masthead</a></li><li class="chapter-item expanded "><a href="10-homepage-modules.html"><strong aria-hidden="true">10.</strong> Homepage & Modules</a></li><li class="chapter-item expanded "><a href="11-editorial-policy.html"><strong aria-hidden="true">11.</strong> Editorial Policy</a></li><li class="chapter-item expanded "><a href="12-branding-legal.html"><strong aria-hidden="true">12.</strong> Branding & Legal</a></li><li class="chapter-item expanded "><a href="13-deployment-repos.html"><strong aria-hidden="true">13.</strong> Deployment & Repos</a></li><li class="chapter-item expanded "><a href="14-known-gaps.html"><strong aria-hidden="true">14.</strong> Known Gaps</a></li><li class="chapter-item expanded "><a href="15-omni-lineage-beyond.html"><strong aria-hidden="true">15.</strong> OMNI Lineage & Beyond</a></li></ol>
+                <ol class="chapter"><li class="chapter-item expanded affix "><a href="introduction.html">Introduction</a></li><li class="chapter-item expanded affix "><li class="part-title">The Manual</li><li class="chapter-item expanded "><a href="01-overview.html"><strong aria-hidden="true">1.</strong> Overview</a></li><li class="chapter-item expanded "><a href="02-feed-engine.html"><strong aria-hidden="true">2.</strong> The Feed Engine</a></li><li class="chapter-item expanded "><a href="03-image-pipeline.html"><strong aria-hidden="true">3.</strong> The Image Pipeline</a></li><li class="chapter-item expanded "><a href="04-articles-topics-front-page.html"><strong aria-hidden="true">4.</strong> Articles, Topics &amp; the Front Page</a></li><li class="chapter-item expanded "><a href="05-the-34-topics.html"><strong aria-hidden="true">5.</strong> The 34 Topics</a></li><li class="chapter-item expanded "><a href="06-l-files-ufo-feed.html"><strong aria-hidden="true">6.</strong> L-Files &amp; the UFO Feed</a></li><li class="chapter-item expanded "><a href="07-sharing-syndication.html"><strong aria-hidden="true">7.</strong> Sharing &amp; Syndication</a></li><li class="chapter-item expanded "><a href="08-running-the-site.html"><strong aria-hidden="true">8.</strong> Running the Site</a></li><li class="chapter-item expanded "><a href="09-themes-masthead.html"><strong aria-hidden="true">9.</strong> Themes &amp; Masthead</a></li><li class="chapter-item expanded "><a href="10-homepage-modules.html"><strong aria-hidden="true">10.</strong> Homepage &amp; Modules</a></li><li class="chapter-item expanded "><a href="11-editorial-policy.html"><strong aria-hidden="true">11.</strong> Editorial Policy</a></li><li class="chapter-item expanded "><a href="12-branding-legal.html"><strong aria-hidden="true">12.</strong> Branding &amp; Legal</a></li><li class="chapter-item expanded "><a href="13-deployment-repos.html"><strong aria-hidden="true">13.</strong> Deployment &amp; Repos</a></li><li class="chapter-item expanded "><a href="14-known-gaps.html"><strong aria-hidden="true">14.</strong> Known Gaps</a></li><li class="chapter-item expanded "><a href="15-omni-lineage-beyond.html"><strong aria-hidden="true">15.</strong> OMNI Lineage &amp; Beyond</a></li></ol>
             </div>
             <div id="sidebar-resize-handle" class="sidebar-resize-handle">
                 <div class="sidebar-resize-indicator"></div>
@@ -248,7 +248,7 @@
 
         <div id="page-wrapper" class="page-wrapper">
             <div class="page">
-                                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar-hover-placeholder"></div>
                 <div id="menu-bar" class="menu-bar sticky">
                     <div class="left-buttons">
                         <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
@@ -340,9 +340,9 @@
 <h2 id="the-licence-gate"><a class="header" href="#the-licence-gate">The licence gate</a></h2>
 <p>Public domain or CC0 only (Wikimedia Commons), NASA's own images as fallback; never AI images, never hotlinks. The December 6 amendment adds the feed-image fallback above, scoped to the syndication engines. The UFO feed stays cleared-only. Visible credit lines in the article text stay — that is best practice, and alt text or a mouse-over alone is not enough for CC-BY attribution.</p>
 <h2 id="the-log"><a class="header" href="#the-log">The log</a></h2>
-<p>Every decision lands in <code>tools/image-log.json</code> (438 entries as of December 6): successful attachments are reused, <code>no_match</code> and <code>download_failed</code> are never searched again, <code>skipped_by_cap</code> is tried again next run. Audit mode writes <code>tools/image-audit.json</code> — flags only, never strips.</p>
-<h2 id="numbers-verified-december-6-2026"><a class="header" href="#numbers-verified-december-6-2026">Numbers, verified December 6, 2026</a></h2>
-<p>758 articles on the live site, 708 with pictures (93.4%). 50 articles cannot be matched under the licence gate — 47 with no Commons match, 3 with truncated downloads — and are not re-run, by rule.</p>
+<p>Every decision lands in <code>tools/image-log.json</code> (528 entries as of December 8): successful attachments are reused, <code>no_match</code> and <code>download_failed</code> are never searched again, <code>skipped_by_cap</code> is tried again next run. Audit mode writes <code>tools/image-audit.json</code> — flags only, never strips.</p>
+<h2 id="numbers-verified-december-8-2026"><a class="header" href="#numbers-verified-december-8-2026">Numbers, verified December 8, 2026</a></h2>
+<p>1,073 articles on the live site, 932 with pictures (86.9%). 61 articles cannot be matched under the licence gate — 58 with no Commons match, 3 with truncated downloads — and are not re-run, by rule.</p>
 
                     </main>
 

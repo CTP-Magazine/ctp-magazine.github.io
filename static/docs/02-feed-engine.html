@@ -9,7 +9,7 @@
 
 
         <!-- Custom HTML head -->
-        
+
         <meta name="description" content="Technical user manual for CTP Magazine, the CTPVerse news portal: the feed engine, the image pipeline, topics, and running the site.">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="theme-color" content="#ffffff">
@@ -217,7 +217,7 @@
 
         <nav id="sidebar" class="sidebar" aria-label="Table of contents">
             <div class="sidebar-scrollbox">
-                <ol class="chapter"><li class="chapter-item expanded affix "><a href="introduction.html">Introduction</a></li><li class="chapter-item expanded affix "><li class="part-title">The Manual</li><li class="chapter-item expanded "><a href="01-overview.html"><strong aria-hidden="true">1.</strong> Overview</a></li><li class="chapter-item expanded "><a href="02-feed-engine.html" class="active"><strong aria-hidden="true">2.</strong> The Feed Engine</a></li><li class="chapter-item expanded "><a href="03-image-pipeline.html"><strong aria-hidden="true">3.</strong> The Image Pipeline</a></li><li class="chapter-item expanded "><a href="04-articles-topics-front-page.html"><strong aria-hidden="true">4.</strong> Articles, Topics & the Front Page</a></li><li class="chapter-item expanded "><a href="05-the-20-topics.html"><strong aria-hidden="true">5.</strong> The 20 Topics</a></li><li class="chapter-item expanded "><a href="06-l-files-ufo-feed.html"><strong aria-hidden="true">6.</strong> L-Files & the UFO Feed</a></li><li class="chapter-item expanded "><a href="07-sharing-syndication.html"><strong aria-hidden="true">7.</strong> Sharing & Syndication</a></li><li class="chapter-item expanded "><a href="08-running-the-site.html"><strong aria-hidden="true">8.</strong> Running the Site</a></li><li class="chapter-item expanded "><a href="09-themes-masthead.html"><strong aria-hidden="true">9.</strong> Themes & Masthead</a></li><li class="chapter-item expanded "><a href="10-homepage-modules.html"><strong aria-hidden="true">10.</strong> Homepage & Modules</a></li><li class="chapter-item expanded "><a href="11-editorial-policy.html"><strong aria-hidden="true">11.</strong> Editorial Policy</a></li><li class="chapter-item expanded "><a href="12-branding-legal.html"><strong aria-hidden="true">12.</strong> Branding & Legal</a></li><li class="chapter-item expanded "><a href="13-deployment-repos.html"><strong aria-hidden="true">13.</strong> Deployment & Repos</a></li><li class="chapter-item expanded "><a href="14-known-gaps.html"><strong aria-hidden="true">14.</strong> Known Gaps</a></li><li class="chapter-item expanded "><a href="15-omni-lineage-beyond.html"><strong aria-hidden="true">15.</strong> OMNI Lineage & Beyond</a></li></ol>
+                <ol class="chapter"><li class="chapter-item expanded affix "><a href="introduction.html">Introduction</a></li><li class="chapter-item expanded affix "><li class="part-title">The Manual</li><li class="chapter-item expanded "><a href="01-overview.html"><strong aria-hidden="true">1.</strong> Overview</a></li><li class="chapter-item expanded "><a href="02-feed-engine.html"><strong aria-hidden="true">2.</strong> The Feed Engine</a></li><li class="chapter-item expanded "><a href="03-image-pipeline.html"><strong aria-hidden="true">3.</strong> The Image Pipeline</a></li><li class="chapter-item expanded "><a href="04-articles-topics-front-page.html"><strong aria-hidden="true">4.</strong> Articles, Topics &amp; the Front Page</a></li><li class="chapter-item expanded "><a href="05-the-34-topics.html"><strong aria-hidden="true">5.</strong> The 34 Topics</a></li><li class="chapter-item expanded "><a href="06-l-files-ufo-feed.html"><strong aria-hidden="true">6.</strong> L-Files &amp; the UFO Feed</a></li><li class="chapter-item expanded "><a href="07-sharing-syndication.html"><strong aria-hidden="true">7.</strong> Sharing &amp; Syndication</a></li><li class="chapter-item expanded "><a href="08-running-the-site.html"><strong aria-hidden="true">8.</strong> Running the Site</a></li><li class="chapter-item expanded "><a href="09-themes-masthead.html"><strong aria-hidden="true">9.</strong> Themes &amp; Masthead</a></li><li class="chapter-item expanded "><a href="10-homepage-modules.html"><strong aria-hidden="true">10.</strong> Homepage &amp; Modules</a></li><li class="chapter-item expanded "><a href="11-editorial-policy.html"><strong aria-hidden="true">11.</strong> Editorial Policy</a></li><li class="chapter-item expanded "><a href="12-branding-legal.html"><strong aria-hidden="true">12.</strong> Branding &amp; Legal</a></li><li class="chapter-item expanded "><a href="13-deployment-repos.html"><strong aria-hidden="true">13.</strong> Deployment &amp; Repos</a></li><li class="chapter-item expanded "><a href="14-known-gaps.html"><strong aria-hidden="true">14.</strong> Known Gaps</a></li><li class="chapter-item expanded "><a href="15-omni-lineage-beyond.html"><strong aria-hidden="true">15.</strong> OMNI Lineage &amp; Beyond</a></li></ol>
             </div>
             <div id="sidebar-resize-handle" class="sidebar-resize-handle">
                 <div class="sidebar-resize-indicator"></div>
@@ -248,7 +248,7 @@
 
         <div id="page-wrapper" class="page-wrapper">
             <div class="page">
-                                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar-hover-placeholder"></div>
                 <div id="menu-bar" class="menu-bar sticky">
                     <div class="left-buttons">
                         <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
@@ -308,7 +308,7 @@
                 <div id="content" class="content">
                     <main>
                         <h1 id="the-feed-engine"><a class="header" href="#the-feed-engine">The Feed Engine</a></h1>
-<p>The feed engine is the program that runs the Magazine's newsroom. Its file is <code>tools/fetch-feeds.py</code>. It reads 220 verified RSS feeds, turns each new item into an article page, and runs every twelve hours. Nothing is typed by hand.</p>
+<p>The feed engine is the program that runs the Magazine's newsroom. Its file is <code>tools/fetch-feeds.py</code>. It reads 359 verified RSS feeds, turns each new item into an article page, and runs every twelve hours. Nothing is typed by hand.</p>
 <h2 id="the-cycle"><a class="header" href="#the-cycle">The cycle</a></h2>
 <p>Each run does six things, in order:</p>
 <ol>
@@ -333,7 +333,7 @@
 </ul>
 <p>The engine reads no picture information from the feeds at all — no enclosures, no media tags. Every card image comes from the image pipeline's own search (Chapter 3), never from the feed.</p>
 <h2 id="the-fetch-report"><a class="header" href="#the-fetch-report">The fetch report</a></h2>
-<p>Every run writes <code>data/fetch-report.json</code>: when the run happened, how many feeds ran, how many succeeded, how many failed, and the error for each failure. The Magazine Status module reads this file live for its Feeds count. The latest report at the time of writing (December 5, 19:12 UTC) reads: 220 feeds total, 207 succeeded, 13 failed, 621 pages written, 0 pages removed.</p>
+<p>Every run writes <code>data/fetch-report.json</code>: when the run happened, how many feeds ran, how many succeeded, how many failed, and the error for each failure. The Magazine Status module reads this file live for its Feeds count. The latest full report at the time of writing (December 5, 19:12 UTC) reads: 220 feeds total, 207 succeeded, 13 failed, 621 pages written, 0 pages removed. The feed list grew to 359 feeds on December 7, 2026; the live count is in the Magazine Status module.</p>
 <h2 id="feed-health--failure-handling"><a class="header" href="#feed-health--failure-handling">Feed health &amp; failure handling</a></h2>
 <p>One bad feed never stops the run. That is the rule, written in the engine's own documentation: feeds that still error — blocked, not found, timed out, bad formatting, a web page instead of a feed — are failed but not fatal. They are skipped, logged, and their existing pages are left in place.</p>
 <p>Concretely:</p>

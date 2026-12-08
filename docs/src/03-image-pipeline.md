@@ -39,11 +39,11 @@ Whether those five are stripped is Resofactor's call. The audit flags; it never 
 
 **Feed-image fallback, last resort only.** When no freely usable image matches, the source feed's own picture may be used — the one the feed itself attached, or the first picture in the entry. It is downloaded, shrunk, stored in the repo, never hotlinked, credited visibly ("Image: Publisher — Source image, via Publisher"), and logged as a feed image. The cleared-first order stands: a feed picture never replaces or outranks a freely usable match, and the fallback never fires when the cleared search or the word checker errored. In audit mode, feed pictures are recorded as unscored, never weak.
 
-## Mobile versions: 800px and 400px (being added)
+## Mobile versions: 800px and 400px
 
-A phone on slow data should not download the full 1200px picture. Alongside each 1200px article image, the fetcher also writes an 800px mobile version and a 400px thumbnail version into the media repo — same base name, with `-800` / `-400` before the extension. The templates serve all three through `srcset`, so the browser picks the smallest file that fits the screen: the phone gets the small file automatically, the desktop gets the full one. The ~708 existing pictures get a one-off backfill to the same three sizes.
+A phone on slow data should not download the full 1200px picture. Alongside each 1200px article image, the fetcher also writes an 800px mobile version and a 400px thumbnail version into the media repo — same base name, with `-800` / `-400` before the extension. The templates serve all three through `srcset`, so the browser picks the smallest file that fits the screen: the phone gets the small file automatically, the desktop gets the full one. The one-off backfill for the existing pictures is done: the media repo holds 715 base images, 715 `-800` versions and 715 `-400` versions — every picture in all three sizes, verified December 6, 2026.
 
-This is being added by a companion build and is not live yet at the time of writing. The pattern is already on the site elsewhere: hero pictures ship 1920×1080 with an 800×450 mobile version, topic heroes ship `hero.jpg` with `hero-800.jpg`, and the CE Entity carousel ships 400px versions for phones.
+The pattern is already on the site elsewhere: hero pictures ship 1920×1080 with an 800×450 mobile version, topic heroes ship `hero.jpg` with `hero-800.jpg`, and the CE Entity carousel ships 400px versions for phones.
 
 ## The licence gate
 
@@ -51,8 +51,8 @@ Public domain or CC0 only (Wikimedia Commons), NASA's own images as fallback; ne
 
 ## The log
 
-Every decision lands in `tools/image-log.json` (438 entries as of December 6): successful attachments are reused, `no_match` and `download_failed` are never searched again, `skipped_by_cap` is tried again next run. Audit mode writes `tools/image-audit.json` — flags only, never strips.
+Every decision lands in `tools/image-log.json` (528 entries as of December 8): successful attachments are reused, `no_match` and `download_failed` are never searched again, `skipped_by_cap` is tried again next run. Audit mode writes `tools/image-audit.json` — flags only, never strips.
 
-## Numbers, verified December 6, 2026
+## Numbers, verified December 8, 2026
 
-758 articles on the live site, 708 with pictures (93.4%). 50 articles cannot be matched under the licence gate — 47 with no Commons match, 3 with truncated downloads — and are not re-run, by rule.
+1,073 articles on the live site, 932 with pictures (86.9%). 61 articles cannot be matched under the licence gate — 58 with no Commons match, 3 with truncated downloads — and are not re-run, by rule.
