@@ -3,6 +3,7 @@
 {{ partial "sidebar-left.html" . }}
 <main class="col col-center">
 {{ partial "topic-hero-rotator.html" (dict "site" .Site "anchor" .RelPermalink) }}
+{{ partial "topic-browser.html" (dict "site" .Site "exclude" .RelPermalink) }}
 <div class="topic-page" id="topic-page">
   <p class="topic-back"><a href="/topics/">&larr; All Topics</a></p>
   <div class="topic-toolbar" role="group" aria-label="Story view">

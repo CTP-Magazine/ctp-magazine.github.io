@@ -1,0 +1,5 @@
+# CTPSci hero rotator slides — one entry per asset. Add a new asset by
+# dropping its 16:9 crops in static/assets/ctpsci/ (<name>.jpg 1920x1080
+# + <name>-800.jpg 800x450) and adding one line here. No template change.
+- file: ctpsci-1
+  alt: "Three glowing orbs — white, blue and black — on a deep blue field"

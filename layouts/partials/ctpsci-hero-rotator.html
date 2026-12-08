@@ -1,0 +1,47 @@
+{{/* ctpsci-hero-rotator.html — CTPSci page hero rotator.
+     Same markup/JS as the homepage hero and the topic rotator
+     (hero.js: random start, random auto-advance every 11s, "< >" arrows
+     step one hero at a time in order), but for CTPSci-specific assets
+     from data/ctpsci-heroes.yaml — one entry per asset, no template
+     change to add more. Slides carry no link: this is the page's own
+     hero. First slide loads eager, the rest lazy via data-src.
+     The CTP Magazine lockup is the same .ctpcea-brand block as the
+     CTPCEA section (Orbitron CTP / TM rule / MAGAZINE, lower right);
+     CSS under .ctpsci-hero keeps it always visible here. Arrows use
+     theme variables (see .ctpsci-hero .hero-arrow in main.css) so they
+     follow the selected theme. Arrows render only with 2+ slides. */}}
+{{ $heroes := index .Site.Data "ctpsci-heroes" }}
+{{/* CTPSci assets live in the media repo (CTP-Magazine/ctp-magazine-images),
+     not the site repo — new site assets go to the media folder. Served from
+     https://ctp-magazine.github.io/ctp-magazine-images/images/ctpsci/ */}}
+{{ $media := "https://ctp-magazine.github.io/ctp-magazine-images/images/ctpsci" }}
+{{ if $heroes }}
+<figure class="hero ctpsci-hero" style="margin:0;">
+  <div class="hero-viewport" data-random-start="true">
+    {{ range $i, $h := $heroes }}
+    <figure class="hero-slide{{ if eq $i 0 }} is-active{{ end }}"{{ if ne $i 0 }} aria-hidden="true"{{ end }}>
+      {{ if eq $i 0 }}
+      <picture>
+        <source media="(max-width: 800px)" srcset="{{ $media }}/{{ $h.file }}-800.jpg">
+        <img src="{{ $media }}/{{ $h.file }}.jpg" srcset="{{ $media }}/{{ $h.file }}-800.jpg 800w, {{ $media }}/{{ $h.file }}.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="{{ $h.alt }}" width="1920" height="1080" />
+      </picture>
+      {{ else }}
+      <picture>
+        <source media="(max-width: 800px)" data-srcset="{{ $media }}/{{ $h.file }}-800.jpg">
+        <img data-src="{{ $media }}/{{ $h.file }}.jpg" data-srcset="{{ $media }}/{{ $h.file }}-800.jpg 800w, {{ $media }}/{{ $h.file }}.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="{{ $h.alt }}" width="1920" height="1080" />
+      </picture>
+      {{ end }}
+    </figure>
+    {{ end }}
+    {{ if gt (len $heroes) 1 }}
+    <button type="button" class="hero-arrow hero-prev" aria-label="Previous CTPSci hero">&#8249;</button>
+    <button type="button" class="hero-arrow hero-next" aria-label="Next CTPSci hero">&#8250;</button>
+    {{ end }}
+    <div class="ctpcea-brand" aria-hidden="true">
+      <div class="ctpcea-brand-top">CTP</div>
+      <div class="ctpcea-brand-mid"><span class="ctpcea-brand-tm">TM</span><div class="ctpcea-brand-rule"></div></div>
+      <div class="ctpcea-brand-bot">MAGAZINE</div>
+    </div>
+  </div>
+</figure>
+{{ end }}

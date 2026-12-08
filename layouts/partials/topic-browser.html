@@ -1,0 +1,51 @@
+{{/* topic-browser.html — left/right toggle browser through the topic sections.
+     A module of small topic cards (hero thumbnail + section name), six
+     visible at a time on desktop, three on mobile. The arrows scroll one
+     full page of cards; no auto-advance — the reader drives it.
+     Expects a dict:
+       site    — .Site
+       exclude — (optional) RelPermalink of the topic page this browser sits
+                 on; that topic is left out ("other topics" only).
+     Each card links to its topic page, same as the topic heroes. Images
+     reuse the per-topic hero-800.jpg files; nothing new is generated. */}}
+{{ $topics := sort (where .site.RegularPages "Params.topic_page" true) "Title" }}
+{{ $exclude := .exclude }}
+<section class="module topic-browser" aria-label="Browse the topics">
+  <div class="module-title">Browse the Topics</div>
+  <div class="module-body">
+    <div class="topic-browser-track" tabindex="0" aria-label="Topic sections">
+      {{ range $topics }}
+      {{ if ne .RelPermalink $exclude }}
+      <a class="topic-browser-card" href="{{ .RelPermalink }}">
+        <img src="/assets/topics/{{ .File.BaseFileName }}/hero-800.jpg" alt="" loading="lazy" width="800" height="450" />
+        <span class="topic-browser-name">{{ .Title }}</span>
+      </a>
+      {{ end }}
+      {{ end }}
+    </div>
+    <button type="button" class="hero-arrow hero-prev" aria-label="Previous topics">&#8249;</button>
+    <button type="button" class="hero-arrow hero-next" aria-label="Next topics">&#8250;</button>
+  </div>
+</section>
+<script>
+(function () {
+  var mods = document.querySelectorAll('.topic-browser');
+  mods.forEach(function (mod) {
+    var track = mod.querySelector('.topic-browser-track');
+    var prev = mod.querySelector('.hero-prev');
+    var next = mod.querySelector('.hero-next');
+    function update() {
+      var max = track.scrollWidth - track.clientWidth;
+      prev.disabled = track.scrollLeft <= 0;
+      next.disabled = track.scrollLeft >= max - 2;
+      prev.style.opacity = prev.disabled ? '.35' : '';
+      next.style.opacity = next.disabled ? '.35' : '';
+    }
+    prev.addEventListener('click', function () { track.scrollBy({ left: -track.clientWidth, behavior: 'smooth' }); });
+    next.addEventListener('click', function () { track.scrollBy({ left: track.clientWidth, behavior: 'smooth' }); });
+    track.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  });
+})();
+</script>

@@ -2,6 +2,7 @@
 <div class="layout">
 {{ partial "sidebar-left.html" . }}
 <main class="col col-center">
+{{ if eq .RelPermalink "/ctpsci/" }}{{ partial "ctpsci-hero-rotator.html" . }}{{ end }}
 <section class="module" aria-label="{{ .Title }}">
 <div class="module-title">{{ .Title }}</div>
 {{ if and (eq .Section "syndicated") .Params.image .Params.image_credit .Params.image_license .Params.image_source_url }}
