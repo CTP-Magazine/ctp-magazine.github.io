@@ -1,0 +1,20 @@
+---
+title: "C-Domain & REM"
+date: 2025-01-02T23:35:31-05:00
+permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7280728446979211265"
+hashtags: ["newscience", "postquantum", "newconsciousness", "consciousness", "consciousreality", "ctpsci"]
+c-domain-topics: ["CTP", "Neuroscience", "Music"]
+lane: "music"
+---
+
+C-DOMAIN & REM
+
+Rapid Eye Movement (REM) is part of our physical sleep that has been much talked about and still is the least understood by our physical science. REM is the most important part of our sleep.
+
+In all of our research and observations from C-domain REM has always meant that the spiritual or C-body of a person sleeping is out of their physical or P-body at that time – always, no exceptions ever observed.
+
+Our C-body needs to get out of the physical body every day-night and it does that during the sleep. During REM there is the greatest activity happening with the C-body in the C-domain where it can absorb information from many different realities and experience things that our P-body can never do in the physical domain.
+
+An enormous amount of input of images (relative to what we are used to in the physical domain) is processed by our C-body in C-domain during the REM and this is also emulated by our physical eyes in the same time as if our physical eyes are trying to track all of such C-domain images and information as well, thus creating the perceived rapid eye movement.
+
+\#newscience #postquantum #newconsciousness #consciousness #consciousreality #CTPSci
