@@ -4,11 +4,11 @@
 
 ## Summary
 
-- **Total verified feeds: 521** (129 + 91 added 2026-12-05 + 109 added 2026-12-07 + 3 Nature exceptions + 21 distro news + 5 Nature journals + APOD added 2026-12-07 + 143 added 2026-12-08 + 9 added 2026-12-08 UFO clean-20 + 10 added 2026-12-09 thin-topic top-up)
-- **Full text allowed: 83** — NASA (8 feeds, public domain), ESO (CC BY 4.0 press releases), The Conversation (CC BY-ND 4.0), Frontiers (13: Science, Astronomy & Space Sciences, Psychology — Consciousness Research, Human Neuroscience, Ecology and Evolution, Environmental Science, Marine Science, Neuroscience, Robotics and AI, Computer Science, Computational Neuroscience, Bioengineering and Biotechnology, Nanotechnology — all CC-BY), PLOS (3: ONE, Computational Biology, Biology — all CC-BY), CDC Online Newsroom (public domain), NOAA (public domain), US Department of Energy (public domain), National Nanotechnology Initiative (public domain), plus Quantum (CC-BY 4.0), NSF News (public domain), DARPA News (public domain), UK Space Agency (Open Government Licence), ESA Blogs / DESY / Symmetry / NRAO / NOIRLab (free reuse with credit), KFF Health News (CC BY-NC-ND 4.0), MIT News — AI (syndication with attribution line), Scientific Reports Psychology and Neuroscience (CC-BY 4.0), APOD cleared-credit items only (image-rights filter — see APOD note), plus 39 added 2026-12-08 — MDPI (Universe, Galaxies, Aerospace), Frontiers (Space Technologies, Physics, Medicine, Public Health, Immunology, Endocrinology, Pharmacology, Genetics, Psychiatry, Neurology, Psychology, Behavioral Neuroscience, Aging Neuroscience, Cellular Neuroscience, Systems Neuroscience, Molecular Neuroscience, Cognition, Integrative Neuroscience, Energy Research, Earth Science, Climate, Sustainability, Sustainable Cities, Ocean Sustainability), PLOS (Medicine, Neglected Tropical Diseases, Global Public Health, Climate, Sustainability and Transformation, Water), eLife (Neuroscience, Medicine), CISA Advisories, CISA News, NIST News, Science Advances (all CC-BY 4.0 unless noted US government public domain).
+- **Total verified feeds: 541** (129 + 91 added 2026-12-05 + 109 added 2026-12-07 + 3 Nature exceptions + 21 distro news + 5 Nature journals + APOD added 2026-12-07 + 143 added 2026-12-08 + 9 added 2026-12-08 UFO clean-20 + 10 added 2026-12-09 thin-topic top-up + 20 added 2026-12-09 round 2)
+- **Full text allowed: 84** — NASA (9 feeds, public domain), ESO (CC BY 4.0 press releases), The Conversation (CC BY-ND 4.0), Frontiers (13: Science, Astronomy & Space Sciences, Psychology — Consciousness Research, Human Neuroscience, Ecology and Evolution, Environmental Science, Marine Science, Neuroscience, Robotics and AI, Computer Science, Computational Neuroscience, Bioengineering and Biotechnology, Nanotechnology — all CC-BY), PLOS (3: ONE, Computational Biology, Biology — all CC-BY), CDC Online Newsroom (public domain), NOAA (public domain), US Department of Energy (public domain), National Nanotechnology Initiative (public domain), plus Quantum (CC-BY 4.0), NSF News (public domain), DARPA News (public domain), UK Space Agency (Open Government Licence), ESA Blogs / DESY / Symmetry / NRAO / NOIRLab (free reuse with credit), KFF Health News (CC BY-NC-ND 4.0), MIT News — AI (syndication with attribution line), Scientific Reports Psychology and Neuroscience (CC-BY 4.0), APOD cleared-credit items only (image-rights filter — see APOD note), plus 39 added 2026-12-08 — MDPI (Universe, Galaxies, Aerospace), Frontiers (Space Technologies, Physics, Medicine, Public Health, Immunology, Endocrinology, Pharmacology, Genetics, Psychiatry, Neurology, Psychology, Behavioral Neuroscience, Aging Neuroscience, Cellular Neuroscience, Systems Neuroscience, Molecular Neuroscience, Cognition, Integrative Neuroscience, Energy Research, Earth Science, Climate, Sustainability, Sustainable Cities, Ocean Sustainability), PLOS (Medicine, Neglected Tropical Diseases, Global Public Health, Climate, Sustainability and Transformation, Water), eLife (Neuroscience, Medicine), CISA Advisories, CISA News, NIST News, Science Advances (all CC-BY 4.0 unless noted US government public domain).
 - **Abstract + link: 11** — arXiv (title + abstract are CC0; full paper text only where that individual paper is CC-licensed, which is a minority), plus arXiv cs.CL, cs.RO, cs.CR added 2026-12-08.
-- **Excerpt + link only: 427** — all commercial news publishers and all aggregator feeds. Title + short excerpt + prominent link back to the source.
-- **Topic breakdown (by fetcher group):** Space / Astronomy 38 · UFO / UAP 24 · Consciousness / NDE / Mind / Spirituality 29 · Physics / Preprints 18 · General Science / Futurism / Deep Tech 34 · Aggregator & Topic-Search 56 · Health & Wellness 7 · Mindfulness 12 · Contemporary Spirituality 12 · Nature & Wildlife 7 · Environment & Climate 26 · Technology & AI 27 · Archaeology & Ancient History 11 · Paranormal & Psychic 6 dedicated (draws on §10 aggregators) · Energy & Sustainability 20 · Oceans & Marine 15 · Futurism & Transhumanism 9 · Philosophy & Ethics 11 · Arts & Culture 16 · NBIC 15 · Linux and Open Source 26 · Psychology & Neuroscience 18 · Medicine & Biotechnology 13 · Amiga 9 · Computing 10 · Software Developers 4 · Cybersecurity & Privacy 9 · Cryptocurrency & Blockchain 6 · Gaming 11 · Robotics 2 · Film, TV & Media 8 · Virtual Reality & Augmented Reality 3 · Astrobiology & SETI 2 · Aviation & Aerospace 7.
+- **Excerpt + link only: 446** — all commercial news publishers and all aggregator feeds. Title + short excerpt + prominent link back to the source.
+- **Topic breakdown (by fetcher group):** Space / Astronomy 38 · UFO / UAP 24 · Consciousness / NDE / Mind / Spirituality 29 · Physics / Preprints 18 · General Science / Futurism / Deep Tech 34 · Aggregator & Topic-Search 56 · Health & Wellness 7 · Mindfulness 12 · Contemporary Spirituality 12 · Nature & Wildlife 7 · Environment & Climate 26 · Technology & AI 27 · Archaeology & Ancient History 11 · Paranormal & Psychic 6 dedicated (draws on §10 aggregators) · Energy & Sustainability 20 · Oceans & Marine 15 · Futurism & Transhumanism 10 · Philosophy & Ethics 11 · Arts & Culture 16 · NBIC 15 · Linux and Open Source 26 · Psychology & Neuroscience 18 · Medicine & Biotechnology 13 · Amiga 9 · Computing 10 · Software Developers 5 · Cybersecurity & Privacy 12 · Cryptocurrency & Blockchain 9 · Gaming 12 · Robotics 4 · Film, TV & Media 11 · Virtual Reality & Augmented Reality 5 · Astrobiology & SETI 3 · Aviation & Aerospace 10.
 - **New sections (added 2026-12-04):** Health & Wellness 2 · Mindfulness 1 · Nature & Wildlife 1 · Environment & Climate 3 · Technology & AI 2 · Archaeology & Ancient History 1 · Energy & Sustainability 2 · Oceans & Marine 1 · Philosophy & Ethics 1 · Arts & Culture 1 · NBIC 2 · Contemporary Spirituality, Paranormal & Psychic and Futurism & Transhumanism have no dedicated new feed — they draw on existing feeds by topic filter.
 - **Added 2026-12-05:** 91 feeds — every section grew; Contemporary Spirituality and Futurism & Transhumanism got their first dedicated feeds (3 and 4). Paranormal & Psychic still has no dedicated publisher feed — it draws on the two new §10 aggregators (Google News — paranormal #163, Google News — psychic #164) by topic filter.
 - **Added 2026-12-07:** 109 feeds — every section grew; Paranormal & Psychic got its first dedicated publisher feeds (3).
@@ -19,6 +19,7 @@
 - **Added 2026-12-08 (feed booster):** 143 feeds — every one of the 34 topics searched, quality-governed (no doubtful, dead, thin or unclear-licence feed added to hit a number). Amiga gets its first 9 feeds (§28); 10 new sections (§§29–38) for Computing, Software Developers, Cybersecurity & Privacy, Cryptocurrency & Blockchain, Gaming, Robotics, Film/TV/Media, Virtual Reality & Augmented Reality, Astrobiology & SETI, Aviation & Aerospace; the thinnest topics filled out most — Medicine & Biotechnology 1 → 13 feeds, Psychology & Neuroscience 3 → 18, Environment & Climate 18 → 26, Technology & AI 22 → 27, Linux and Open Source 21 → 26. UFO / UAP found nothing new quality (the major sources are feed-dead); Consciousness, NDE, Contemporary Spirituality, Mindfulness and Paranormal & Psychic found nothing new quality either — all searched, all candidates failed verification (see the 2026-12-08 checked-but-not-included list). Total 502 — the 500 target met with quality intact.
 - **Added 2026-12-08 (UFO clean-20):** 9 feeds — Kevin Randle, The UFO Chronicles and seven podcast feeds (Astonishing Legends, WEAPONIZED, That UFO Podcast, Podcast UFO, Micah Hanks Program, American Alchemy, UFO Chronicles Podcast), all excerpt + link, all verified live with usable show-note descriptions. The Debrief re-checked: 410 Gone. Earthfiles, Ufology Research and The UFO Trail held as stale/dormant; Reality Check has no feed URL. Total 511.
 - **Added 2026-12-09 (thin-topic top-up):** 10 feeds — OM Times, Forever Conscious, Mystic Mamma, Cafe Astrology, Astrology Zone (Contemporary Spirituality), The Daily Grail, Spooky Isles, Sasquatch Chronicles (Paranormal & Psychic), Mindfulness Exercises, The Mindful Word (Mindfulness). All excerpt + link, all verified live with recent items. Held, not added: Rebelle Society, Spirit Science Central, New Dawn Magazine (gone quiet 5–6 weeks), One Green Planet (daily but mostly vegan recipes — wrong topic fit). Full check log in the candidates file (~/workspace/goals/ctp-magazine/hidden_files/feed-candidates-dec9.md). Total 521.
+- **Added 2026-12-09 (round 2):** 20 feeds — Robohub, Robotics Business Review (Robotics); Centauri Dreams (Astrobiology & SETI); MIXED, AR Insider (VR/AR); Hacker Noon (Software Developers); NASA Aeronautics (full text, US government public domain), FlightGlobal, AirlineGeeks (Aviation & Aerospace); SlashFilm, Den of Geek, TVLine (Film, TV & Media); SecurityWeek, Help Net Security, The Record (Cybersecurity & Privacy); The Defiant, Unchained, CryptoSlate (Cryptocurrency & Blockchain); GamesRadar (Gaming); LessWrong (Futurism & Transhumanism). All excerpt + link except NASA Aeronautics. All verified live with recent items. Two round-2 candidates were NOT added because they were already listed: Earth.com (#283) and Future of Life Institute (#205). Full check log in the candidates file (~/workspace/goals/ctp-magazine/hidden_files/feed-candidates-dec9-round2.md). Total 541.
 
 ## Clearance policy — every feed on this list is cleared
 
@@ -617,6 +618,7 @@ Futurism and transhumanism — the shape of what's coming and the future of the 
 | 316 | Alcor Life Extension Foundation | Alcor Life Extension Foundation | https://www.alcor.org/feed/ | **EXCERPT + LINK** — all rights reserved | Link back; credit Alcor | 2026-12-07 |
 | 317 | Cryonics Institute | Cryonics Institute | https://www.cryonics.org/feed/ | **EXCERPT + LINK** — all rights reserved | Link back; credit Cryonics Institute | 2026-12-07 |
 | 396 | Fight Aging! | Fight Aging! (Reason) | https://www.fightaging.org/feed/ | **EXCERPT + LINK** — all rights reserved | Link back; credit Fight Aging! | 2026-12-08 |
+| 543 | LessWrong | LessWrong | https://www.lesswrong.com/feed.xml | **EXCERPT + LINK** — all rights reserved | Link back; credit LessWrong | 2026-12-09 |
 
 ---
 
@@ -820,6 +822,7 @@ Software development — programmers, code, tools and the craft of building soft
 | 454 | InfoQ | InfoQ | https://feed.infoq.com/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit InfoQ | 2026-12-08 |
 | 455 | DZone | DZone | https://feeds.dzone.com/home | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit DZone | 2026-12-08 |
 | 456 | The New Stack | The New Stack | https://thenewstack.io/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit The New Stack | 2026-12-08 |
+| 529 | Hacker Noon | Hacker Noon | https://hackernoon.com/feed | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Hacker Noon | 2026-12-09 |
 
 ---
 
@@ -838,6 +841,9 @@ Cybersecurity and privacy — keeping systems safe and keeping personal data per
 | 463 | CISA Advisories | CISA / US Department of Homeland Security | https://www.cisa.gov/uscert/ncas/alerts.xml | **FULL TEXT** — US government work, public domain; low volume, advisories only | Credit CISA | 2026-12-08 |
 | 464 | CISA News | CISA / US Department of Homeland Security | https://www.cisa.gov/news.xml | **FULL TEXT** — US government work, public domain | Credit CISA | 2026-12-08 |
 | 465 | NIST News | NIST | https://www.nist.gov/news-events/news/rss.xml | **FULL TEXT** — US government work, public domain | Credit NIST | 2026-12-08 |
+| 536 | SecurityWeek | SecurityWeek | https://www.securityweek.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit SecurityWeek | 2026-12-09 |
+| 537 | Help Net Security | Help Net Security | https://www.helpnetsecurity.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Help Net Security | 2026-12-09 |
+| 538 | The Record | The Record | https://therecord.media/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit The Record | 2026-12-09 |
 
 ---
 
@@ -853,6 +859,9 @@ Cryptocurrency and blockchain — digital money, decentralised ledgers and the c
 | 469 | The Block | The Block | https://www.theblock.co/rss.xml | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit The Block | 2026-12-08 |
 | 470 | Bitcoin Magazine | Bitcoin Magazine | https://bitcoinmagazine.com/.rss/full/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Bitcoin Magazine | 2026-12-08 |
 | 471 | Ethereum Foundation Blog | Ethereum Foundation | https://blog.ethereum.org/feed.xml | **EXCERPT + LINK** — all rights reserved | Link back; credit Ethereum Foundation | 2026-12-08 |
+| 539 | The Defiant | The Defiant | https://thedefiant.io/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit The Defiant | 2026-12-09 |
+| 540 | Unchained | Unchained | https://unchainedcrypto.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Unchained | 2026-12-09 |
+| 541 | CryptoSlate | CryptoSlate | https://cryptoslate.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit CryptoSlate | 2026-12-09 |
 
 ---
 
@@ -873,6 +882,7 @@ Video games, game culture and game design — play, as reported. All excerpt + l
 | 480 | Push Square | Push Square | https://www.pushsquare.com/feeds/latest | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Push Square | 2026-12-08 |
 | 481 | GamingOnLinux | GamingOnLinux | https://www.gamingonlinux.com/article_rss.php | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit GamingOnLinux | 2026-12-08 |
 | 482 | Boiling Steam | Boiling Steam | https://boilingsteam.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Boiling Steam | 2026-12-08 |
+| 542 | GamesRadar | GamesRadar | https://www.gamesradar.com/feeds.xml | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit GamesRadar | 2026-12-09 |
 
 ---
 
@@ -884,6 +894,8 @@ Robotics — machines that move, build and work alongside us. All excerpt + link
 |---|------|-----------|---------|-------|-------------|---------|
 | 483 | The Robot Report | The Robot Report | https://www.therobotreport.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit The Robot Report | 2026-12-08 |
 | 484 | RoboticsTomorrow | RoboticsTomorrow | https://www.roboticstomorrow.com/rss/news | **EXCERPT + LINK** — commercial, all rights reserved; occasional vendor eBook/promo items | Link back; credit RoboticsTomorrow | 2026-12-08 |
+| 524 | Robohub | Robohub | https://robohub.org/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Robohub | 2026-12-09 |
+| 525 | Robotics Business Review | Robotics Business Review | https://www.roboticsbusinessreview.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Robotics Business Review | 2026-12-09 |
 
 ---
 
@@ -901,6 +913,9 @@ Film, television and media — what we watch and how it is made. All excerpt + l
 | 490 | Collider | Collider | https://collider.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Collider | 2026-12-08 |
 | 491 | Screen Rant | Screen Rant | https://screenrant.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Screen Rant | 2026-12-08 |
 | 492 | RogerEbert.com | RogerEbert.com | https://www.rogerebert.com/feed | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit RogerEbert.com | 2026-12-08 |
+| 533 | SlashFilm | SlashFilm | https://www.slashfilm.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit SlashFilm | 2026-12-09 |
+| 534 | Den of Geek | Den of Geek | https://www.denofgeek.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Den of Geek | 2026-12-09 |
+| 535 | TVLine | TVLine | https://tvline.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit TVLine | 2026-12-09 |
 
 ---
 
@@ -913,6 +928,8 @@ Virtual reality and augmented reality — new worlds and new layers on this one.
 | 493 | UploadVR | UploadVR | https://www.uploadvr.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit UploadVR | 2026-12-08 |
 | 494 | Road to VR | Road to VR | https://www.roadtovr.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Road to VR | 2026-12-08 |
 | 495 | The Ghost Howls | The Ghost Howls (SkarrredGhost) | https://skarredghost.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit The Ghost Howls | 2026-12-08 |
+| 527 | MIXED | MIXED | https://mixed-news.com/en/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit MIXED | 2026-12-09 |
+| 528 | AR Insider | AR Insider | https://arinsider.co/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit AR Insider | 2026-12-09 |
 
 ---
 
@@ -924,6 +941,7 @@ The search for life beyond Earth — astrobiology, SETI and the question of whet
 |---|------|-----------|---------|-------|-------------|---------|
 | 496 | Astrobiology Magazine | Astrobiology Web | https://astrobiology.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Astrobiology Magazine | 2026-12-08 |
 | 497 | Google News — exoplanets | Google News | https://news.google.com/rss/search?q=exoplanets&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77); no dedicated exoplanet publisher feed exists, so this is the justified aggregator case | Link to the original article; credit the original publisher | 2026-12-08 |
+| 526 | Centauri Dreams | Centauri Dreams | https://www.centauri-dreams.org/feed/ | **EXCERPT + LINK** — all rights reserved | Link back; credit Centauri Dreams | 2026-12-09 |
 
 ---
 
@@ -940,6 +958,9 @@ Aviation and aerospace — aircraft, rockets and the machines that fly. All exce
 | 502 | Flightradar24 Blog | Flightradar24 | https://www.flightradar24.com/blog/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Flightradar24 | 2026-12-08 |
 | 503 | MDPI Aerospace | MDPI | https://www.mdpi.com/rss/journal/aerospace | **FULL TEXT** — CC-BY 4.0 (MDPI articles are CC-BY) | Cite the authors and MDPI Aerospace as the original source | 2026-12-08 |
 | 504 | Defense News | Sightline Media | https://www.defensenews.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved; defense-wide, aerospace is one beat, not aviation-only | Link back; credit Defense News | 2026-12-08 |
+| 530 | NASA Aeronautics | NASA | https://www.nasa.gov/aeronautics/feed/ | **FULL TEXT** — US government public domain; credit NASA, do not imply endorsement | Credit NASA | 2026-12-09 |
+| 531 | FlightGlobal | FlightGlobal | https://www.flightglobal.com/rss | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit FlightGlobal | 2026-12-09 |
+| 532 | AirlineGeeks | AirlineGeeks | https://airlinegeeks.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit AirlineGeeks | 2026-12-09 |
 
 ---
 
