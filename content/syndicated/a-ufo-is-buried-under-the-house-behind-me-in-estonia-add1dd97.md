@@ -1,0 +1,17 @@
+---
+title: "A UFO Is Buried Under The House Behind Me In Estonia!"
+date: 2026-12-05T19:09:00+00:00
+publisher: "American Alchemy (Jesse Michels)"
+feed: "American Alchemy"
+topic: ufo
+class: "EXCERPT + LINK"
+original_url: "https://youtu.be/WRNngby7hk8"
+site: "https://rss.pdrl.fm/d763df/feeds.megaphone.fm/jessemichels/"
+teaser: "Our American Alchemist this week is Mart Sander, an award-winning Estonian filmmaker, bestselling author, musician, and Guinness World Record-holding actor. --------------------- You can support American Alchemy by signing up with our incredible sponsors below! Venice: Try the AI tool we use for …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://rss.pdrl.fm/d763df/feeds.megaphone.fm/jessemichels/">American Alchemy (Jesse Michels)</a> &middot; December 5, 2026 &middot; via American Alchemy</p>
+
+<p>Our American Alchemist this week is Mart Sander, an award-winning Estonian filmmaker, bestselling author, musician, and Guinness World Record-holding actor. --------------------- You can support American Alchemy by signing up with our incredible sponsors below! Venice: Try the AI tool we use for research and video animations. Use code americanalchemy for 20% off: https://venice.ai/americanalchemy Dose: New customers get 35% off their first month of a subscription with code JESSE: https://dosedaily.co/JESSE ZBiotics: Get 15% off your first order of Pre-Alcohol with code JESSE: https://zbiotics.com/jesse Join American Alchemy on Patreon for early access, ad-free episodes, exclusive footage, and extended interviews. Join as a Founder to get your name in the show’s end credits: https://www.patreon.com/JesseMichels --------------------- One of Estonia&#x27;s most recognizable media personalities, Sander holds a PhD in film and has spent years investigating one of Europe&#x27;s most extraordinary UFO mysteries: Object M. In 1969, his former English teacher and her husband discovered a mysterious metallic structure beneath their suburban home, sparking a Soviet investigation involving the KGB, military scientists, and psychic operatives. We explore reports of an alloy that may have been manufactured in space, alleged extraterrestrial occupants, failed retrieval attempts, mysterious deaths, and a specific sound frequency that could potentially awaken the …</p>
+
+<p class="synd-source">Originally published by <a href="https://rss.pdrl.fm/d763df/feeds.megaphone.fm/jessemichels/">American Alchemy (Jesse Michels)</a>. Read the full story at <a href="https://youtu.be/WRNngby7hk8">American Alchemy (Jesse Michels)</a>.</p>

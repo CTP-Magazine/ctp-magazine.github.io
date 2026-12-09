@@ -1,0 +1,17 @@
+---
+title: "Norway Report Shows ‘Considerable’ Ocean Floor Mineral Resources - Bloomberg.com"
+date: 2026-12-08T12:36:11+00:00
+publisher: "Google News"
+feed: "Google News — deep sea mining"
+topic: oceans-marine
+class: "EXCERPT + LINK"
+original_url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVdrMnNJZEdFUXR2SGFvRmVCR0xuVFJZZXdDSHBISVRrdUtET0hjZVo0R0JnYmxOMkUxSTJJV3A1ejlONzhKNFNNOVBoRUQwOWVxUXAtZnFFUTgxaXNXMUg4NUhhRUdSV2Z2cTFzVEw2LVpsaEhzam55c0tPNU43MUozRzJQamZ3Tk5qeThwRGw2eE1QbDk2VmZ2VXVEQ3ZsMDhsMEJKeTVEVjFQa3VNN1RVUQ?oc=5"
+site: "https://news.google.com/search?q=deep%20sea%20mining&hl=en-US&gl=US&ceid=US:en"
+teaser: "Norway Report Shows ‘Considerable’ Ocean Floor Mineral Resources Bloomberg.com"
+draft: false
+---
+<p class="synd-byline">From <a href="https://news.google.com/search?q=deep%20sea%20mining&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 8, 2026 &middot; via Google News — deep sea mining</p>
+
+<p>Norway Report Shows ‘Considerable’ Ocean Floor Mineral Resources Bloomberg.com</p>
+
+<p class="synd-source">Originally published by <a href="https://news.google.com/search?q=deep%20sea%20mining&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a>. Read the full story at <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVdrMnNJZEdFUXR2SGFvRmVCR0xuVFJZZXdDSHBISVRrdUtET0hjZVo0R0JnYmxOMkUxSTJJV3A1ejlONzhKNFNNOVBoRUQwOWVxUXAtZnFFUTgxaXNXMUg4NUhhRUdSV2Z2cTFzVEw2LVpsaEhzam55c0tPNU43MUozRzJQamZ3Tk5qeThwRGw2eE1QbDk2VmZ2VXVEQ3ZsMDhsMEJKeTVEVjFQa3VNN1RVUQ?oc=5">Google News</a>.</p>

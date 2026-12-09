@@ -1,0 +1,17 @@
+---
+title: "Ocean technology deployment in the Iberian-Atlantic: regional clusters, innovation and sustainability challenges"
+date: 2026-11-23T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Ocean Sustainability"
+topic: oceans-marine
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/focsu.2026.1920259"
+site: "https://www.frontiersin.org/journals/ocean-sustainability/"
+teaser: "IntroductionThe deployment of ocean technologies (OT) and testing infrastructures is increasingly important for sustainable Blue Economy (BE) development, yet integrated assessments of their spatial distribution, innovation capacity and policy context remain limited.MethodsWe combined an inventory …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/ocean-sustainability/">Frontiers Media</a> &middot; November 23, 2026 &middot; via Frontiers in Ocean Sustainability</p>
+
+IntroductionThe deployment of ocean technologies (OT) and testing infrastructures is increasingly important for sustainable Blue Economy (BE) development, yet integrated assessments of their spatial distribution, innovation capacity and policy context remain limited.MethodsWe combined an inventory of 71 OT deployments (1999–2025) in the Iberian-Atlantic with spatial and stakeholder analyses, K-means clustering and multidimensional scaling (MDS) of 13 indicators across 14 NUTS2 regions, and a review of 50 policy and R&D&I initiatives (1970–2026).ResultsThe OT landscape is spatially concentrated but technologically diverse, and dominated by offshore renewable energy. Four regional innovation profiles were identified (metropolitan, industrial-maritime, OT-specialized and emerging), showing that OT specialization is not solely related to economic scale. Policy initiatives influence OT through direct, enabling and indirect pathways.DiscussionThe findings highlight the importance of place-based innovation capacity, testing infrastructures and coordinated multi-scale governance for sustainable ocean innovation.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/ocean-sustainability/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/focsu.2026.1920259">Frontiers Media</a>.</p>

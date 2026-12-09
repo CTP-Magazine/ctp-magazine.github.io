@@ -620,6 +620,18 @@ def parse_feed_xml(data):
                                if find_child(e, 'title') is not None else '')
             link_el = find_child(e, 'link')
             link = (link_el.text or '').strip() if link_el is not None else ''
+            if not link:
+                # guid fallback (Dec 8, 2026): some feeds (e.g. ACube
+                # Systems) carry no <link> but a URL <guid>. Use it as
+                # the link only when it is a URL and not marked
+                # isPermaLink="false". A bare-UUID guid (e.g. WEAPONIZED)
+                # is not a link and stays unusable.
+                guid_el = find_child(e, 'guid')
+                if guid_el is not None:
+                    _g = (guid_el.text or '').strip()
+                    if _g.startswith(('http://', 'https://')) and \
+                            guid_el.get('isPermaLink', 'true').lower() != 'false':
+                        link = _g
             date_el = find_child(e, 'pubDate')
             if date_el is None:
                 date_el = find_child(e, 'date')

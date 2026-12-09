@@ -1,0 +1,17 @@
+---
+title: "S2 Ep44: The Girl...I see the Girl"
+date: 2026-12-08T21:00:00+00:00
+publisher: "Astonishing Legends"
+feed: "Astonishing Legends"
+topic: ufo
+class: "EXCERPT + LINK"
+original_url: "https://audioboom.com/posts/8989390"
+site: "https://audioboom.com/channels/"
+teaser: "In tonight’s dead letter, longtime listener James Koppert, a paranormal investigator and host of the Fortean News Podcast, sends us his son Charlie’s story from his family’s home on the North Yorkshire coast. As a little boy, Charlie would always run whenever he had to go upstairs to use the …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://audioboom.com/channels/">Astonishing Legends</a> &middot; December 8, 2026 &middot; via Astonishing Legends</p>
+
+<p>In tonight’s dead letter, longtime listener James Koppert, a paranormal investigator and host of the Fortean News Podcast, sends us his son Charlie’s story from his family’s home on the North Yorkshire coast. As a little boy, Charlie would always run whenever he had to go upstairs to use the bathroom in their house, and he even kept doing it when his dad asked him to stop because he was waking up his little sister. When James asked him why he was running, Charlie’s answer was not what he expected. Relevant Prior Episodes Ep 49: Monsters Among Us Astonishing Legends · Spotify · Apple Podcasts Ep 145: Brandon Massullo and The Ghost Studies Astonishing Legends · Spotify · Apple Podcasts Links and Further Reading Fortean News Podcast, hosted by James Koppert The Solway Spaceman photograph (David Clarke and Andy Roberts) Monsters Among Us by Linda S. Godfrey (Bookshop.org) The Rolling Stones, “Like a Rolling Stone” (1995 video directed by Michel Gondry), at IMVDb Pellegrino Ernetti and the Chronovisor (Wikipedia) Midnight Special (2016), reviewed at RogerEbert.com We’re looking for more stories! Send your Dead Letter to deadletteroffice@astonishinglegends.com !</p>
+
+<p class="synd-source">Originally published by <a href="https://audioboom.com/channels/">Astonishing Legends</a>. Read the full story at <a href="https://audioboom.com/posts/8989390">Astonishing Legends</a>.</p>

@@ -1,0 +1,17 @@
+---
+title: "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud"
+date: 2026-11-21T00:36:39+00:00
+publisher: "Krebs on Security"
+feed: "Krebs on Security"
+topic: cybersecurity-privacy
+class: "EXCERPT + LINK"
+original_url: "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/"
+site: "https://krebsonsecurity.com/"
+teaser: "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://krebsonsecurity.com/">Krebs on Security</a> &middot; November 21, 2026 &middot; via Krebs on Security</p>
+
+<p>The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use &quot;advanced cryptographic tools&quot; to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.</p>
+
+<p class="synd-source">Originally published by <a href="https://krebsonsecurity.com/">Krebs on Security</a>. Read the full story at <a href="https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/">Krebs on Security</a>.</p>

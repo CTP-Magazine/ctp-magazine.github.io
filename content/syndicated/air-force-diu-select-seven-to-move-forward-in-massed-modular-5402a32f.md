@@ -1,0 +1,17 @@
+---
+title: "Air Force, DIU select seven to move forward in Massed Modular Aircraft program"
+date: 2026-12-07T18:08:07+00:00
+publisher: "AIAA"
+feed: "Aerospace America"
+topic: space
+class: "EXCERPT + LINK"
+original_url: "https://aerospaceamerica.aiaa.org/air-force-diu-select-seven-to-move-forward-in-massed-modular-aircraft-program/"
+site: "https://aerospaceamerica.aiaa.org/"
+teaser: "The U.S. Air Force and Defense Innovation Unit on Saturday announced they’ve chosen seven companies to advance in the competition to build a next-generation replacement for the MQ-9 Reaper drone. The effort, dubbed MMA for Massed Modular Aircraft, is to focus on “long-range delivery of a …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://aerospaceamerica.aiaa.org/">AIAA</a> &middot; December 7, 2026 &middot; via Aerospace America</p>
+
+<p>The U.S. Air Force and Defense Innovation Unit on Saturday announced they’ve chosen seven companies to advance in the competition to build a next-generation replacement for the MQ-9 Reaper drone. The effort, dubbed MMA for Massed Modular Aircraft, is to focus on “long-range delivery of a 2,800-pound payload as its core design factor while simultaneously [...]</p>
+
+<p class="synd-source">Originally published by <a href="https://aerospaceamerica.aiaa.org/">AIAA</a>. Read the full story at <a href="https://aerospaceamerica.aiaa.org/air-force-diu-select-seven-to-move-forward-in-massed-modular-aircraft-program/">AIAA</a>.</p>

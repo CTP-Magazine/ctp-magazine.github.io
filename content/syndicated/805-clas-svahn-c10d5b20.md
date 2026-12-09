@@ -1,0 +1,17 @@
+---
+title: "805. Clas Svahn"
+date: 2026-12-04T02:00:03+00:00
+publisher: "Podcast UFO (Martin Willis)"
+feed: "Podcast UFO"
+topic: ufo
+class: "EXCERPT + LINK"
+original_url: "https://www.spreaker.com/episode/805-clas-svahn--76792830"
+site: "https://www.spreaker.com/show/5922140/episodes/"
+teaser: "Podcast UFO host Martin Willis sits down in person with veteran Swedish UFO researcher Clas Svahn for a fascinating discussion of Sweden's mysterious Ghost Rockets, first widely reported in 1946. Clas describes military investigations, eyewitness accounts of rocket-shaped objects disappearing into …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.spreaker.com/show/5922140/episodes/">Podcast UFO (Martin Willis)</a> &middot; December 4, 2026 &middot; via Podcast UFO</p>
+
+<p>Podcast UFO host Martin Willis sits down in person with veteran Swedish UFO researcher Clas Svahn for a fascinating discussion of Sweden&#x27;s mysterious Ghost Rockets, first widely reported in 1946. Clas describes military investigations, eyewitness accounts of rocket-shaped objects disappearing into Scandinavian lakes, and his own expeditions searching for physical evidence, including an intriguing underwater target in Lake Nammajaure. The conversation also explores the controversial Ängelholm UFO landing story, the reliability of eyewitness testimony, and the importance of separating genuine experiences from their interpretations. Clas discusses Archives for the Unexplained (AFU), its extraordinary collection of UFO records, and the Alan Godfrey police jacket preserved in the archives. An engaging look at UFO history, investigative research, and mysteries that remain unresolved decades later. SHOW NOTES CONTACT AND SUPPORT 👉 Join us on Patreon — Get ad-free podcast episodes (for any media player) for as little as $2/month: https://www.: .com/MartinWillisPodcastUFO 🧢 Podcast UFO Merch (Shirts, Hats &amp; More): https://tinyurl.com/mrybmnwb *Martin&#x27;s New TESLA Channel: https://www.youtube.com/@TeslaTakesTheWheel 📬 FREE Sign Up for Our Weekly Newsletter — Get updates on upcoming guests, blog posts, and more: http://eepurl.com/LPHKD 🌐 Our Website: https://podcastufo.com 📱 Follow us on Social Media: Twitter (X): https://x.com/PodcastUFO Facebook: https://www.facebook.com/PodcastUFO</p>
+
+<p class="synd-source">Originally published by <a href="https://www.spreaker.com/show/5922140/episodes/">Podcast UFO (Martin Willis)</a>. Read the full story at <a href="https://www.spreaker.com/episode/805-clas-svahn--76792830">Podcast UFO (Martin Willis)</a>.</p>

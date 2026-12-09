@@ -1,0 +1,17 @@
+---
+title: "A targeted bispecific TGFBR2 antagonist antibody demonstrates cell selectivity and enhanced potency on human fibroblasts"
+date: 2026-12-03T00:00:00+00:00
+publisher: "eLife"
+feed: "eLife — Medicine"
+topic: medicine-biotechnology
+class: "FULL TEXT"
+original_url: "https://elifesciences.org/articles/112654"
+site: "https://elifesciences.org/"
+teaser: "Beyond its critical roles in development and tissue homeostasis, TGFβ signaling promotes key aspects of cancer progression and is a primary driver of fibrosis. Although blocking TGFβ signaling has great therapeutic potential for cancer and fibrotic diseases such as idiopathic pulmonary fibrosis …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://elifesciences.org/">eLife</a> &middot; December 3, 2026 &middot; via eLife — Medicine</p>
+
+Beyond its critical roles in development and tissue homeostasis, TGFβ signaling promotes key aspects of cancer progression and is a primary driver of fibrosis. Although blocking TGFβ signaling has great therapeutic potential for cancer and fibrotic diseases such as idiopathic pulmonary fibrosis (IPF), preclinical and clinical studies revealed that non-specific alteration of the pathway can have severe adverse consequences; therefore, inhibiting TGFβ signaling in a cell-type-specific manner may avoid systemic toxic effects while preserving potential therapeutic effects. The parasitic helminth <i>Heligmosomoides polygyrus</i> has evolved cell-type-targeted modulators of TGFβ signaling. With insights from the development of other targeted signaling modulators and using the worm proteins as a guide, we sought to develop a human-fibroblast-targeted TGFBR2 antagonist. Here, we report mechanistic insights into the targeted worm TGFBR2 antagonist TGM6 and fusion proteins containing the TGM6 targeting domains. We created a bispecific antibody TGFBR2 antagonist that binds PDGFRA as a targeting receptor and demonstrates cell selectivity and enhanced potency in fibroblasts. Our findings suggest a viable path for developing targeted TGFβ signaling antagonists as therapeutics for cancer and tissue fibrosis.
+
+<p class="synd-source">Originally published by <a href="https://elifesciences.org/">eLife</a>. Read the original at <a href="https://elifesciences.org/articles/112654">eLife</a>.</p>

@@ -1,0 +1,17 @@
+---
+title: "Exosome therapy improves neurobehavioral outcomes and reduces brain injury after intracerebral hemorrhage: a systematic review and meta-analysis of preclinical studies"
+date: 2026-12-07T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Pharmacology"
+topic: medicine-biotechnology
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fphar.2026.1969288"
+site: "https://www.frontiersin.org/journals/pharmacology/"
+teaser: "Introduction Intracerebral hemorrhage (ICH) is a devastating form of stroke with limited treatment options. Exosome-based interventions have shown therapeutic potential in experimental ICH, but their overall efficacy and optimal treatment strategies remain unclear.MethodsWe systematically …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/pharmacology/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Pharmacology</p>
+
+Introduction Intracerebral hemorrhage (ICH) is a devastating form of stroke with limited treatment options. Exosome-based interventions have shown therapeutic potential in experimental ICH, but their overall efficacy and optimal treatment strategies remain unclear.MethodsWe systematically identified controlled in vivo studies of exosome therapy in preclinical ICH models and performed random-effects meta-analyses. The protocol was registered in PROSPERO (CRD420261343220). The primary outcomes were neurobehavioral scores in the acute, subacute, and chronic phases. Secondary outcomes included brain water content, hematoma volume, blood-brain barrier leakage, and malondialdehyde levels.ResultsTwenty-three studies were included. Exosome therapy significantly improved neurobehavioral outcomes in the acute (20 studies; Hedges' g = –1.38, 95% CI –1.83 to –0.93), subacute (17 studies; Hedges' g = –1.67, 95% CI –2.23 to –1.10), and chronic phases (7 studies; Hedges' g = –1.46, 95% CI –2.05 to –0.88). Exosome therapy also reduced brain water content, hematoma volume, blood‐brain barrier leakage, and malondialdehyde levels. Exploratory subgroup analyses suggested variations in treatment effects by administration timing, exosome source, and ICH induction method, although some estimates were based on few studies.ConclusionExosome therapy improved neurobehavioral and pathological outcomes in preclinical ICH models. Further studies using standardized experimental protocols are needed to clarify optimal treatment strategies and support clinical translation.Systematic Review Registrationhttps://www.crd.york.ac.uk/PROSPERO/view/CRD420261343220, identifier CRD420261343220.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/pharmacology/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fphar.2026.1969288">Frontiers Media</a>.</p>

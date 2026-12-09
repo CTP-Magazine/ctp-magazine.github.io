@@ -1,0 +1,17 @@
+---
+title: "Different sources of social support and academic achievement: the roles of behavioral engagement and emotion regulation"
+date: 2026-12-07T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Psychology"
+topic: psychology-neuroscience
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1948281"
+site: "https://www.frontiersin.org/journals/psychology/"
+teaser: "IntroductionGrounded in Social Cognitive Theory, this study examined how perceived teacher, family, and peer support are associated with university students’ academic achievement through behavioral engagement and whether emotion regulation moderates these associations.MethodsData were collected …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/psychology/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Psychology</p>
+
+IntroductionGrounded in Social Cognitive Theory, this study examined how perceived teacher, family, and peer support are associated with university students’ academic achievement through behavioral engagement and whether emotion regulation moderates these associations.MethodsData were collected from 416 undergraduate students from two universities in China using a three-wave time-lagged survey with one-month intervals. Structural equation modeling and PROCESS analyses were used to test the proposed relationships.ResultsResults showed that all three sources of perceived social support were positively associated with behavioral engagement, which was positively associated with academic achievement. Behavioral engagement significantly mediated the associations between teacher, family, and peer support and academic achievement. Teacher support also showed a significant direct association with academic achievement, whereas the direct associations of family and peer support were not significant. Emotion regulation significantly moderated the associations of teacher and family support with behavioral engagement, but not that of peer support.DiscussionThese findings clarify the source-specific roles of social support and highlight behavioral engagement and emotion regulation as important mechanisms linking social resources with academic outcomes.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/psychology/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1948281">Frontiers Media</a>.</p>
