@@ -4,11 +4,11 @@
 
 ## Summary
 
-- **Total verified feeds: 511** (129 + 91 added 2026-12-05 + 109 added 2026-12-07 + 3 Nature exceptions + 21 distro news + 5 Nature journals + APOD added 2026-12-07 + 143 added 2026-12-08 + 9 added 2026-12-08 UFO clean-20)
+- **Total verified feeds: 521** (129 + 91 added 2026-12-05 + 109 added 2026-12-07 + 3 Nature exceptions + 21 distro news + 5 Nature journals + APOD added 2026-12-07 + 143 added 2026-12-08 + 9 added 2026-12-08 UFO clean-20 + 10 added 2026-12-09 thin-topic top-up)
 - **Full text allowed: 83** — NASA (8 feeds, public domain), ESO (CC BY 4.0 press releases), The Conversation (CC BY-ND 4.0), Frontiers (13: Science, Astronomy & Space Sciences, Psychology — Consciousness Research, Human Neuroscience, Ecology and Evolution, Environmental Science, Marine Science, Neuroscience, Robotics and AI, Computer Science, Computational Neuroscience, Bioengineering and Biotechnology, Nanotechnology — all CC-BY), PLOS (3: ONE, Computational Biology, Biology — all CC-BY), CDC Online Newsroom (public domain), NOAA (public domain), US Department of Energy (public domain), National Nanotechnology Initiative (public domain), plus Quantum (CC-BY 4.0), NSF News (public domain), DARPA News (public domain), UK Space Agency (Open Government Licence), ESA Blogs / DESY / Symmetry / NRAO / NOIRLab (free reuse with credit), KFF Health News (CC BY-NC-ND 4.0), MIT News — AI (syndication with attribution line), Scientific Reports Psychology and Neuroscience (CC-BY 4.0), APOD cleared-credit items only (image-rights filter — see APOD note), plus 39 added 2026-12-08 — MDPI (Universe, Galaxies, Aerospace), Frontiers (Space Technologies, Physics, Medicine, Public Health, Immunology, Endocrinology, Pharmacology, Genetics, Psychiatry, Neurology, Psychology, Behavioral Neuroscience, Aging Neuroscience, Cellular Neuroscience, Systems Neuroscience, Molecular Neuroscience, Cognition, Integrative Neuroscience, Energy Research, Earth Science, Climate, Sustainability, Sustainable Cities, Ocean Sustainability), PLOS (Medicine, Neglected Tropical Diseases, Global Public Health, Climate, Sustainability and Transformation, Water), eLife (Neuroscience, Medicine), CISA Advisories, CISA News, NIST News, Science Advances (all CC-BY 4.0 unless noted US government public domain).
 - **Abstract + link: 11** — arXiv (title + abstract are CC0; full paper text only where that individual paper is CC-licensed, which is a minority), plus arXiv cs.CL, cs.RO, cs.CR added 2026-12-08.
-- **Excerpt + link only: 417** — all commercial news publishers and all aggregator feeds. Title + short excerpt + prominent link back to the source.
-- **Topic breakdown (by fetcher group):** Space / Astronomy 38 · UFO / UAP 24 · Consciousness / NDE / Mind / Spirituality 29 · Physics / Preprints 18 · General Science / Futurism / Deep Tech 34 · Aggregator & Topic-Search 56 · Health & Wellness 7 · Mindfulness 10 · Contemporary Spirituality 7 · Nature & Wildlife 7 · Environment & Climate 26 · Technology & AI 27 · Archaeology & Ancient History 11 · Paranormal & Psychic 3 dedicated (draws on §10 aggregators) · Energy & Sustainability 20 · Oceans & Marine 15 · Futurism & Transhumanism 9 · Philosophy & Ethics 11 · Arts & Culture 16 · NBIC 15 · Linux and Open Source 26 · Psychology & Neuroscience 18 · Medicine & Biotechnology 13 · Amiga 9 · Computing 10 · Software Developers 4 · Cybersecurity & Privacy 9 · Cryptocurrency & Blockchain 6 · Gaming 11 · Robotics 2 · Film, TV & Media 8 · Virtual Reality & Augmented Reality 3 · Astrobiology & SETI 2 · Aviation & Aerospace 7.
+- **Excerpt + link only: 427** — all commercial news publishers and all aggregator feeds. Title + short excerpt + prominent link back to the source.
+- **Topic breakdown (by fetcher group):** Space / Astronomy 38 · UFO / UAP 24 · Consciousness / NDE / Mind / Spirituality 29 · Physics / Preprints 18 · General Science / Futurism / Deep Tech 34 · Aggregator & Topic-Search 56 · Health & Wellness 7 · Mindfulness 12 · Contemporary Spirituality 12 · Nature & Wildlife 7 · Environment & Climate 26 · Technology & AI 27 · Archaeology & Ancient History 11 · Paranormal & Psychic 6 dedicated (draws on §10 aggregators) · Energy & Sustainability 20 · Oceans & Marine 15 · Futurism & Transhumanism 9 · Philosophy & Ethics 11 · Arts & Culture 16 · NBIC 15 · Linux and Open Source 26 · Psychology & Neuroscience 18 · Medicine & Biotechnology 13 · Amiga 9 · Computing 10 · Software Developers 4 · Cybersecurity & Privacy 9 · Cryptocurrency & Blockchain 6 · Gaming 11 · Robotics 2 · Film, TV & Media 8 · Virtual Reality & Augmented Reality 3 · Astrobiology & SETI 2 · Aviation & Aerospace 7.
 - **New sections (added 2026-12-04):** Health & Wellness 2 · Mindfulness 1 · Nature & Wildlife 1 · Environment & Climate 3 · Technology & AI 2 · Archaeology & Ancient History 1 · Energy & Sustainability 2 · Oceans & Marine 1 · Philosophy & Ethics 1 · Arts & Culture 1 · NBIC 2 · Contemporary Spirituality, Paranormal & Psychic and Futurism & Transhumanism have no dedicated new feed — they draw on existing feeds by topic filter.
 - **Added 2026-12-05:** 91 feeds — every section grew; Contemporary Spirituality and Futurism & Transhumanism got their first dedicated feeds (3 and 4). Paranormal & Psychic still has no dedicated publisher feed — it draws on the two new §10 aggregators (Google News — paranormal #163, Google News — psychic #164) by topic filter.
 - **Added 2026-12-07:** 109 feeds — every section grew; Paranormal & Psychic got its first dedicated publisher feeds (3).
@@ -18,6 +18,7 @@
 - **Added 2026-12-07 (APOD):** Astronomy Picture of the Day, filed under Space & Astronomy; the fetcher's image-rights filter keeps cleared-credit items only (NASA/ESA/agency, US government, public domain, or CC), dropping privately-held images. Extended 2026-12-07 to ALL NASA and agency feeds (NASA Breaking News, main news, ISS, Artemis, Technology, Photojournal, Earth, Image of the Day, ESA, ESO, NRAO, NOIRLab): the filter reads apod:copyright/apod:credit AND the credit labels inside item content (APOD "Credit & Copyright" table, NASA "Credit:" hero/caption labels), because the general NASA feeds carry no per-item rights element. When in doubt, the item is dropped.
 - **Added 2026-12-08 (feed booster):** 143 feeds — every one of the 34 topics searched, quality-governed (no doubtful, dead, thin or unclear-licence feed added to hit a number). Amiga gets its first 9 feeds (§28); 10 new sections (§§29–38) for Computing, Software Developers, Cybersecurity & Privacy, Cryptocurrency & Blockchain, Gaming, Robotics, Film/TV/Media, Virtual Reality & Augmented Reality, Astrobiology & SETI, Aviation & Aerospace; the thinnest topics filled out most — Medicine & Biotechnology 1 → 13 feeds, Psychology & Neuroscience 3 → 18, Environment & Climate 18 → 26, Technology & AI 22 → 27, Linux and Open Source 21 → 26. UFO / UAP found nothing new quality (the major sources are feed-dead); Consciousness, NDE, Contemporary Spirituality, Mindfulness and Paranormal & Psychic found nothing new quality either — all searched, all candidates failed verification (see the 2026-12-08 checked-but-not-included list). Total 502 — the 500 target met with quality intact.
 - **Added 2026-12-08 (UFO clean-20):** 9 feeds — Kevin Randle, The UFO Chronicles and seven podcast feeds (Astonishing Legends, WEAPONIZED, That UFO Podcast, Podcast UFO, Micah Hanks Program, American Alchemy, UFO Chronicles Podcast), all excerpt + link, all verified live with usable show-note descriptions. The Debrief re-checked: 410 Gone. Earthfiles, Ufology Research and The UFO Trail held as stale/dormant; Reality Check has no feed URL. Total 511.
+- **Added 2026-12-09 (thin-topic top-up):** 10 feeds — OM Times, Forever Conscious, Mystic Mamma, Cafe Astrology, Astrology Zone (Contemporary Spirituality), The Daily Grail, Spooky Isles, Sasquatch Chronicles (Paranormal & Psychic), Mindfulness Exercises, The Mindful Word (Mindfulness). All excerpt + link, all verified live with recent items. Held, not added: Rebelle Society, Spirit Science Central, New Dawn Magazine (gone quiet 5–6 weeks), One Green Planet (daily but mostly vegan recipes — wrong topic fit). Full check log in the candidates file (~/workspace/goals/ctp-magazine/hidden_files/feed-candidates-dec9.md). Total 521.
 
 ## Clearance policy — every feed on this list is cleared
 
@@ -400,6 +401,8 @@ Meditation, awareness, stress, resilience and the psychology of well-being — t
 | 264 | Tara Brach | Tara Brach | https://www.tarabrach.com/feed | **EXCERPT + LINK** — all rights reserved | Link back; credit Tara Brach | 2026-12-07 |
 | 265 | Zen Habits | Zen Habits (Leo Babauta) | https://zenhabits.net/feed/ | **EXCERPT + LINK** — all rights reserved | Link back; credit Zen Habits | 2026-12-07 |
 | 266 | Oxford Mindfulness Centre | Oxford Mindfulness Centre | https://www.oxfordmindfulness.org/feed | **EXCERPT + LINK** — all rights reserved | Link back; credit Oxford Mindfulness Centre | 2026-12-07 |
+| 514 | Mindfulness Exercises | Mindfulness Exercises | https://mindfulnessexercises.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Mindfulness Exercises | 2026-12-09 |
+| 515 | The Mindful Word | The Mindful Word | https://themindfulword.org/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit The Mindful Word | 2026-12-09 |
 
 ---
 
@@ -416,6 +419,11 @@ Spirituality and consciousness in the present day — practice, belief and the s
 | 268 | Science and Nonduality | Science and Nonduality (SAND) | https://www.scienceandnonduality.com/feed | **EXCERPT + LINK** — all rights reserved | Link back; credit SAND | 2026-12-07 |
 | 269 | Tiny Buddha | Tiny Buddha | https://www.tinybuddha.com/feed | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Tiny Buddha | 2026-12-07 |
 | 270 | Hinduism Today | Hinduism Today | https://www.hinduismtoday.com/feed | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Hinduism Today | 2026-12-07 |
+| 516 | OM Times | OM Times | https://omtimes.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit OM Times | 2026-12-09 |
+| 517 | Forever Conscious | Forever Conscious | https://foreverconscious.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Forever Conscious | 2026-12-09 |
+| 518 | Mystic Mamma | Mystic Mamma | https://www.mysticmamma.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Mystic Mamma | 2026-12-09 |
+| 519 | Cafe Astrology | Cafe Astrology | https://cafeastrology.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Cafe Astrology | 2026-12-09 |
+| 520 | Astrology Zone | Astrology Zone | https://astrologyzone.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Astrology Zone | 2026-12-09 |
 
 ---
 
@@ -535,6 +543,9 @@ The paranormal and the psychic — clairvoyance, telepathy, out-of-body experien
 | 299 | Psi Encyclopedia | Society for Psychical Research | https://psi-encyclopedia.spr.ac.uk/feed | **EXCERPT + LINK** — all rights reserved | Link back; credit Psi Encyclopedia | 2026-12-07 |
 | 300 | Public Parapsychology | Public Parapsychology | https://publicparapsychology.org/feed | **EXCERPT + LINK** — all rights reserved | Link back; credit Public Parapsychology | 2026-12-07 |
 | 301 | Parapsychology Foundation | Parapsychology Foundation | https://parapsychology.org/feed | **EXCERPT + LINK** — all rights reserved; stale, latest Jun 2024 | Link back; credit Parapsychology Foundation | 2026-12-07 |
+| 521 | The Daily Grail | The Daily Grail | https://dailygrail.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit The Daily Grail | 2026-12-09 |
+| 522 | Spooky Isles | Spooky Isles | https://www.spookyisles.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Spooky Isles | 2026-12-09 |
+| 523 | Sasquatch Chronicles | Sasquatch Chronicles | https://sasquatchchronicles.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Sasquatch Chronicles | 2026-12-09 |
 
 ---
 
@@ -1101,6 +1112,24 @@ Aviation and aerospace — aircraft, rockets and the machines that fly. All exce
 | Reality Check (Ross Coulthart, NewsNation) | No feed URL found anywhere; emailed on the address alone. Cannot be added as a feed. Held. |
 | SCU / NUFORC | Not in the clean 20 (held as organisations in the campaign); no working feed found on re-check. Skipped. |
 | Somewhere in the Skies (already listed #230) | Re-checked 2026-12-08: latest item 2025-08-08 is gambling spam ("Top 5 Online Slot Games") — the feed has gone dormant AND spam-polluted. Left listed for now; delisting is a separate decision. |
+
+### Checked 2026-12-09 (thin-topic top-up) but NOT included (and why)
+
+| Feed | Reason |
+|------|--------|
+| Rebelle Society (rebellesociety.com/feed/) | Burst posting: 9 items Oct 31, 1 Nov 1, then silence 5+ weeks. No steady cadence. Held. |
+| Spirit Science Central (spiritsciencecentral.com/feed/) | Roughly weekly Aug–Nov, but nothing in 5 weeks. Listicle-heavy. Held. |
+| New Dawn Magazine (newdawnmagazine.com/feed/) | Bursts (3 in 2 months), 6 weeks stale, conspiracy-leaning content. Held. |
+| One Green Planet (onegreenplanet.org/feed/) | Daily, 50 items, active — but most items are vegan recipes, not wildlife. Wrong topic fit. Held. |
+| Aeon, Psyche, 3 Quarks Daily, The Marginalian, STAT News, EarthSky | Verified fine but already listed (#26, #236, #209, #213, #165, #15). Not added twice. |
+| Wake Up World, The Numinous, Daily Stoic, Cryptomundo, Ghost Theory, DoYou, Meditation Magazine, Haunted Rooms, Dark Matter News, Science of Mind | Stale / dormant / barely posts (site closed July 2025; dormant since 2016; stale since 2023; 2 items in 2026). Held. |
+| HowandWhys | Feed carries only 2 items; sensational tabloid headlines. Held on quality. |
+| MindBodyGreen, Collective Evolution, Chopra, Daily OM, Sadhguru, Hay House, Sharon Salzberg, Yoga International, EkhartYoga, Spirit Rock, Thich Nhat Hanh Foundation, Dharma Seed, Waking Up Blog, Bigfoot Evidence, Squatchable, Week in Weird | 404 on the feed path tried. No working feed. |
+| Elephant Journal, On Being, The Mind Unleashed, InnerSelf, PositivePsychology.com, Treehugger | 500 / 520 / 503 / 403 / 402 — blocks automated fetch. Held. |
+| Biddy Tarot, Amy's Crypt, Phantoms and Monsters, Mindful Leader, Well+Good | Feed URL returns an HTML page, not XML. Held. |
+| Pema Chodron Foundation, Buddhistdoor Global, The Unexplained | Valid XML but 0 items (empty stub). Held. |
+| Shift Network, The Lineup, Insight Meditation Society, UCLA MARC, Mindful Schools, Paranormality Magazine | Connection drops — unverifiable. Held. |
+| Full check log | ~/workspace/goals/ctp-magazine/hidden_files/feed-candidates-dec9.md |
 
 ## Topics with NO dedicated feed — stated, not forced
 
