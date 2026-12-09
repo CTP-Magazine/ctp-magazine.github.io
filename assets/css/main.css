@@ -1641,7 +1641,7 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
       /* Visions from C-domain — gallery wall on the section page. */
       .visions-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin-top:12px}
       .visions-card{position:relative; display:block; line-height:0; overflow:hidden; background:#000; border:1px solid var(--border-soft)}
-      .visions-card img{display:block; width:100%; aspect-ratio:1/1; object-fit:cover}
+      .visions-card img{display:block; width:100%; height:auto; aspect-ratio:1/1; object-fit:cover}
       .visions-card span{position:absolute; left:0; right:0; bottom:0; display:block; line-height:1.4; padding:20px 10px 8px; font-size:13px; color:#fff; background:linear-gradient(to top, rgba(0,0,0,.85), rgba(0,0,0,0))}
       .visions-card:hover img{filter:brightness(1.08)}
       .visions-card:focus-visible{outline:2px solid #5ed4ff; outline-offset:2px}
