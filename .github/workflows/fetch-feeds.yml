@@ -36,7 +36,7 @@ jobs:
         run: |
           git config user.name "CTP Magazine feed fetcher"
           git config user.email "actions@github.com"
-          git add -A content/syndicated/ data/fetch-report.json
+          git add -A content/syndicated/ data/fetch-report.json tools/image-log.json
           if git diff --cached --quiet; then
             echo "No changes to syndicated pages — nothing to commit."
           else
