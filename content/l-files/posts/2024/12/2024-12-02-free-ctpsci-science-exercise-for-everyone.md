@@ -1,0 +1,50 @@
+---
+title: "Free CTPSci Science Exercise for Everyone..."
+date: 2024-12-02T04:40:53-05:00
+permalink: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7269208884098084864"
+hashtags: ["highermind", "consciousness", "consciousnessshift", "spiritualawakening", "spiritualgrowth", "ctp"]
+c-domain-topics: ["CTP", "Neuroscience"]
+lane: "general"
+---
+
+FREE CTPSci science exercise for everyone...
+
+========================
+
+🌌CTPSci Study Tips 101:🌌
+
+💡TIP 1:
+
+First, speak the phrase below out loud into the room to one's self.
+
+This is a good tip for one's Ego Mind C-energy Units to process the phrase.
+
+💡TIP 2:
+
+Second, 'think' the phrase to one's own self in one's own mind.
+
+This is a good tip for engaging one's #HigherMind more direct.
+
+💡TIP 3:
+
+Do this CTPSci exercises alone with one's self (often)
+
+Do this CTPSci exercises with a small gathering of friends (repeat)
+
+========================
+
+After a few months, note if one senses or feels any differences in one's mind. For the CTPSci science student... this may not occur immediately.
+
+If not? Continue these simple CTPSci exercises until one does. Simple.
+
+========================
+
+💡"My C-body is made of the non-physical C-energy Units.
+
+My mind is connected via C-energy to the C-domain"💡
+
+========================
+
+Many more of such FREE CTPSci C-exercises will become available on later CTP sites and web portals.
+
+\#consciousness #consciousnessshift #spiritualawakening #spiritualgrowth #CTP
