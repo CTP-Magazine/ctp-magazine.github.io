@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """CTP Magazine syndicated-news fetcher.
 
-Reads the cleared feed list from rss-feeds.md (sections 1-27), fetches
+Reads the cleared feed list from rss-feeds.md (sections 1-38), fetches
 each RSS/Atom feed, and generates one Hugo content page per syndicated
 item under content/syndicated/<slug>.md. Each page is rendered by the
 magazine's own single template, so the reader reads the story ON the
@@ -127,6 +127,17 @@ SECTION_GROUP = {
     25: ('linux-open-source', 'Linux and Open Source'),
     26: ('psychology-neuroscience', 'Psychology & Neuroscience'),
     27: ('medicine-biotechnology', 'Medicine & Biotechnology'),
+    28: ('amiga', 'Amiga'),
+    29: ('computing', 'Computing'),
+    30: ('software-developers', 'Software Developers'),
+    31: ('cybersecurity-privacy', 'Cybersecurity & Privacy'),
+    32: ('cryptocurrency-blockchain', 'Cryptocurrency & Blockchain'),
+    33: ('gaming', 'Gaming'),
+    34: ('robotics', 'Robotics'),
+    35: ('film-tv-media', 'Film, TV & Media'),
+    36: ('virtual-reality-augmented-reality', 'Virtual Reality & Augmented Reality'),
+    37: ('astrobiology-seti', 'Astrobiology & SETI'),
+    38: ('aviation-aerospace', 'Aviation & Aerospace'),
 }
 GROUP_ORDER = ['space', 'ufo', 'consciousness', 'physics', 'general', 'aggregator',
                'health-wellness', 'mindfulness', 'contemporary-spirituality',
@@ -134,7 +145,11 @@ GROUP_ORDER = ['space', 'ufo', 'consciousness', 'physics', 'general', 'aggregato
                'archaeology-ancient-history', 'paranormal-psychic',
                'energy-sustainability', 'oceans-marine', 'futurism-transhumanism',
                'philosophy-ethics', 'arts-culture', 'nbic', 'linux-open-source',
-               'psychology-neuroscience', 'medicine-biotechnology']
+               'psychology-neuroscience', 'medicine-biotechnology',
+               'amiga', 'computing', 'software-developers', 'cybersecurity-privacy',
+               'cryptocurrency-blockchain', 'gaming', 'robotics', 'film-tv-media',
+               'virtual-reality-augmented-reality', 'astrobiology-seti',
+               'aviation-aerospace']
 GROUP_TITLES = {
     'space': 'Space / Astronomy',
     'ufo': 'UFO / UAP',
@@ -159,6 +174,17 @@ GROUP_TITLES = {
     'linux-open-source': 'Linux and Open Source',
     'psychology-neuroscience': 'Psychology & Neuroscience',
     'medicine-biotechnology': 'Medicine & Biotechnology',
+    'amiga': 'Amiga',
+    'computing': 'Computing',
+    'software-developers': 'Software Developers',
+    'cybersecurity-privacy': 'Cybersecurity & Privacy',
+    'cryptocurrency-blockchain': 'Cryptocurrency & Blockchain',
+    'gaming': 'Gaming',
+    'robotics': 'Robotics',
+    'film-tv-media': 'Film, TV & Media',
+    'virtual-reality-augmented-reality': 'Virtual Reality & Augmented Reality',
+    'astrobiology-seti': 'Astrobiology & SETI',
+    'aviation-aerospace': 'Aviation & Aerospace',
 }
 SUB10 = {
     'Google News topic feeds': 'Google News',
@@ -193,7 +219,7 @@ def split_row(line):
 
 
 def parse_feed_list():
-    """Parse rss-feeds.md sections 1-10 into a list of feed dicts."""
+    """Parse rss-feeds.md sections 1-38 into a list of feed dicts."""
     text = open(SRC, encoding='utf-8').read()
     lines = text.split('\n')
     feeds = []
