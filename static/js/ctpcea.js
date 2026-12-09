@@ -1,5 +1,5 @@
 /* CTPCEA — CTP Conscious Energy Activator.
-   Random 10-second rotator over the 26 eye-slit strips, with "< >" arrows
+   Random 10-second rotator over the 24 eye-slit strips, with "< >" arrows
    and a four-mode cycle on the existing CTPCEA button (no dropdown, no new
    button): narrow slit (default, unchanged) -> half -> full -> close
    (tight eyes, right in your face) -> off -> narrow ...
