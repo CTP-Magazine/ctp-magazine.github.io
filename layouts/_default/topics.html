@@ -3,6 +3,7 @@
 {{ partial "sidebar-left.html" . }}
 <main class="col col-center">
 {{ partial "topic-hero-rotator.html" (dict "site" .Site "random_start" true) }}
+{{ partial "topic-browser.html" (dict "site" .Site) }}
 <div class="topics-dir" id="topics-dir">
   {{ .Content }}
   {{ $topics := sort (where .Site.RegularPages "Params.topic_page" true) "Title" }}
