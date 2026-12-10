@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-09T08:27:24.436549+00:00",
-  "date_checked": "2026-12-09",
-  "feeds_total": 511,
-  "feeds_succeeded": 494,
+  "generated": "2026-12-10T01:57:06.867853+00:00",
+  "date_checked": "2026-12-10",
+  "feeds_total": 543,
+  "feeds_succeeded": 527,
   "feeds_failed": [
     {
       "num": 17,
@@ -20,12 +20,6 @@
       "num": 32,
       "feed": "arXiv — Cosmology & Extragalactic (astro-ph.CO)",
       "url": "http://arxiv.org/rss/astro-ph.CO",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "num": 33,
-      "feed": "arXiv — Earth & Planetary (astro-ph.EP)",
-      "url": "http://arxiv.org/rss/astro-ph.EP",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
@@ -47,22 +41,16 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 76,
-      "feed": "arXiv — General Physics (physics.gen-ph)",
-      "url": "https://arxiv.org/rss/physics.gen-ph",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "num": 96,
+      "feed": "Bing News — spirituality",
+      "url": "https://www.bing.com/news/search?q=spirituality&format=rss",
+      "error": "ValueError: returned an HTML page, not a feed"
     },
     {
       "num": 139,
       "feed": "Undark Magazine",
       "url": "https://undark.org/feed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "num": 204,
-      "feed": "IEET",
-      "url": "https://ieet.org/feed",
-      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "num": 224,
@@ -95,171 +83,150 @@
       "error": "ValueError: returned an HTML page, not a feed"
     },
     {
-      "num": 383,
-      "feed": "arXiv — Computer Science, Cryptography and Security (cs.CR)",
-      "url": "https://arxiv.org/rss/cs.CR",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "num": 321,
+      "feed": "Erraticus",
+      "url": "https://erraticus.co/feed",
+      "error": "EOFError: Compressed file ended before the end-of-stream marker was reached"
     },
     {
-      "num": 439,
-      "feed": "WHDLoad",
-      "url": "https://whdload.de/news.xml",
+      "num": 386,
+      "feed": "The Cool Down",
+      "url": "https://www.thecooldown.com/feed/",
       "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "num": 531,
+      "feed": "FlightGlobal",
+      "url": "https://www.flightglobal.com/rss",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
-  "items_fetched": 8492,
-  "duplicates_removed": 160,
-  "near_duplicates_removed": 13,
+  "items_fetched": 8958,
+  "duplicates_removed": 194,
+  "near_duplicates_removed": 10,
   "near_duplicate_groups": [
     {
-      "kept_title": "Data centers can produce pollution that is detectable from space, MIT study finds",
-      "kept_feed": "MIT News — Artificial Intelligence",
-      "kept_link": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
-      "dropped_title": "Data centers can produce pollution that is detectable from space, MIT study finds - MIT News",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcUk5ZzUtWElMZVZKbnZVX0ZzWDEwaW5kUHc4MkRYeGkxTVRqRlQwNGJPNzkyQTVGcWFfNF91ajBrZGxQQnBkVm5iZVdSem83TzM2NWNPcUJVTzlfSUMta1A4R2NOVVhzTmZUQnZVVV9wbE5pTExwVnQzSjdSR05zcFlxQVVQbVFycWhoZGxnOFo?oc=5",
+      "kept_title": "Nationwide deer study could aid conservation, wildlife crime investigations and disease research",
+      "kept_feed": "Phys.org — all science",
+      "kept_link": "https://phys.org/news/2026-12-nationwide-deer-aid-wildlife-crime.html",
+      "dropped_title": "Nationwide deer study could aid conservation, wildlife crime investigations and disease research - Phys.org",
+      "dropped_feed": "Google News — wildlife",
+      "dropped_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jU0hPTHNuUW9vRW5zS1Q0dkZiQWpTeUhTS2R4ZzY2SnVIWGdYNnI1RjNKMVExNjNyQW5Wc0d0QWFBMUozSWJYaHA1TGxpTER1bzFPTjhFUjZqejE4Yi13N0FUNUg4eDVnd2dSbmZoVk1fRGFzODJuag?oc=5",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Ireland surpasses 9 GW of installed renewable power capacity - Enerdata",
+      "kept_title": "Why this super El Niño is raising new questions about our changing climate",
+      "kept_feed": "BBC Science & Environment",
+      "kept_link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+      "dropped_title": "Why this super El Niño is raising new questions about our changing climate - Yahoo",
+      "dropped_feed": "Google News — climate change",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX3A5d04wRlVoSkN6eGNyVG53Z01UWVUxSHNuUDhVMldTMEtrcjdJZmoyRDZlcm9Gci1zZElTQlFlNWFBWE1RelppZHoySE9uT0J5Qlh5NUllZlN4anoxaFlZUW05czFLcGs1TzlLNkgzRkFNT2tXLU5NWkI2aHFIY0Zn?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "King penguin genome offers insights into wildlife adaptation to climate change",
+      "kept_feed": "Phys.org — all science",
+      "kept_link": "https://phys.org/news/2026-12-king-penguin-genome-insights-wildlife.html",
+      "dropped_title": "King penguin genome offers insights into wildlife adaptation to climate change - Phys.org",
+      "dropped_feed": "Google News — wildlife",
+      "dropped_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wSGhDb2RQZVdJZkVqSTZ5T0RmRDU3TUZoNGx3OXBMRkdyUGhZSm9rYjlMY2NYUjM1NXZvcnJWSXlvQmROd0xHM2lZSUwxTkZfY1ZUdnl3Q2Y5Q1JyNHlXT1ZNTGJaenMydEl6aVJkdW1QN3JwZjhLb18xT3k?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Marine scientists warn El Niño could lead to mass wildlife die-offs along California coast as ocean warms - ABC30 Fresno",
+      "kept_feed": "Google News — wildlife",
+      "kept_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNllXV2FWWlhDZmRXUXJZWkFjQ0xrRkhtbmp0R3Q0c24xejhEWGNVT01lazFOd1BvUjdlRDBkclVfS1hJNnl2RUNiNElCaGQ2Tm5LS3lVRjEtV0JQSWxkQVBBU2s4Y1FZcjB2OEx3Y2pYNFVqN0FjUXN0X0Zrek1lWG5qQmdrVnJRQkhvZDZySHJnd01hSGJkYjdwZmZ3OHFuMzZ1NWFIRk5Tc0VqOVpGZ0lDU05MX3pBY29RWTFCUEhrX0XSAcgBQVVfeXFMUE0zYnVuTjNjZjlTaUhQdE9FbU1wNlhBdFhDOVJZM1hpREg1Snh1WXl4czNnWDcxc083N0ZxQ2h6eGpjZHYtTnNTOEx0ZGtMeFJVcjRQaXZLMHNuVWthZk95NlpxQm1KZnl6R1gxdWxXX0xfLXlMRXB4ZGZuMDhicm9SaFB1dlAzTFJILWZPN1Mzemd6SXBKZldTWkV3ZWFqTUFpak9tQ0RiSERDNy1lQklYaXNIb0hXN2RCYk9UakZwem1sQ184dG0?oc=5",
+      "dropped_title": "Wildlife rescuers race to save starving brown pelicans along Washington coast - FOX 13 Seattle",
+      "dropped_feed": "Google News — wildlife",
+      "dropped_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80bzhxU1FodXhhQUF4cHZHOFRvak5GeHdHenhHaV9rQXZlU202MFIxMlFUdjdJWTd4YlUtX2ZNQ0V4WXc1ZUQwalRhZVMyRHFVdUlKUWhJS2dqZ3NQcUpPYTAtQ1QzOUJHdWpQeUlBZ1dYSUZmbzNj0gF8QVVfeXFMTk1jdVJIek5GOG5TOUp3NVBCSWVsSzl4T2xsVXhlUW1OeVhfR0xUUHZ1dnl1US1yOFYxRDNJSThHaGh4SW9aQWFrNjhVMEtrazNwVDFtT1VfVUNpTS04cXU2XzM4SjJMOWRSajJtRk1XWjVzUEpLd3JZMmRxNA?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "New research into the future of renewable energy in rural Iowa - KGAN",
       "kept_feed": "Google News — renewable energy",
-      "kept_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR1NXSGpDTGlCXzBwT0M3TnNldnljandkYVBuV3dnV2pEc29jT3MwZmJYY1NHSkRra0UtS1NSVVFid1ROdVlJNzZKMnJCMTdKVk5lNkR0aVpoci1TUUZLYy1rNkNtTjJDX1NjR3MyWWMwWVZQd0Y2V3NIUWpLUXhCYnVpZ3hqZnJ6T0lEeEZacTBoSjFSc3NyS3hwdHVtR096dENBVEx3V2JpQ3hqYXJDaV91N2l6em1OSlE?oc=5",
-      "dropped_title": "Renewable energy capacity in Africa: Ethiopia passes Egypt - DNE Africa",
+      "kept_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeTNoZGFVanFlUUFrcWo4bzNfeHpWVnlFMGFoQlpmMndwTmEzQlQxR3RUT181QmV3OVYyMy1DUC1NM0NXS040aURSMjU1M0tlZXlNZW9MVUdJRk9nUUJvazlxemlyRzY2QzB5ejhhSnRtQzVaSE9qSXNTMUFpaDhsbDdtR1pIaVo5UVhGRVdUYXNRR25yWVJWSmpCYmFrcTlMRG5qQQ?oc=5",
+      "dropped_title": "New research into the future of renewable energy in rural Iowa - KGAN",
       "dropped_feed": "Google News — renewable energy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10SXppR2dodkpyWEVXY1lhbDRqblhtZHlVUzhxNGFiazNaWlRtUlBIQ0stZjV1OFFZX1ptQmZLZ2FQemcxS016NjdLRXRKVXo2OVctZXEwNExVaEluejFQLTZvaUJGSTlOQ01MUFdtaDIweEppZzNTZmxB?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Leo Horoscope for December 2026 - Page 4 of 6 - Susan Miller Astrology Zone",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXaHhRVWR2SFkzRl8wOFJqb2ctQnh4UG5LR0VjWFBrdmNqdWFWdW9KbmxpWkc1YVpkdDJIcTEzalBVMWYtcE94LTRyekZ6TmZNcjdPajFnVno1WGxiYUZvWTFON193ZllJdGgxbF9ZLU4xZDF2dUM3VEt3S25yVXc?oc=5",
-      "dropped_title": "Taurus Horoscope for December 2026 - Susan Miller Astrology Zone",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX1V2cER6d3Atb3hkMDIyamhDTHluNHNmWVg5NWlmSWRRZUt4QUhncTg4dEdmZEtiNks2RTRDbW16cFZfYjJNd29DTFFuQWFRZHNpeXduY1drejNRME1XMzdIem93YnE4a1lTWEZnV1E2M3kwZGxBUVpRLTAydlBkVXU5TQ?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "There is growing evidence that the AMOC is already weakening - New Scientist",
-      "kept_feed": "Google News — ocean",
-      "kept_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdkd5b0N5TDd2eDM0V1JlVUZES2QyeEc1NVFyYVBDbXFkVHZQRExqcUhlRUx1d3BMblpxUmg4UmxSQ1E0RUZQbnB6VkhaRjFzRl95ZzlzdERpS082S0JKX2NUSHNUU3lDM2hNaEpfTFp0VFFjQm1YNkFSWEZOUEdSbHdjRWVSc2E3ejY2T2JPQVVoTVVRd3pnbnBsQjNfRDNJMkF2TG9MQnNnQQ?oc=5",
-      "dropped_title": "There is growing evidence that the AMOC is already weakening",
-      "dropped_feed": "New Scientist",
-      "dropped_link": "https://www.newscientist.com/article/2596817-there-is-growing-evidence-that-the-amoc-is-already-weakening/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "dropped_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeXFoMEVXQkpWTEs1ZTRxemRTWFFmMzA3QnVvSEtrUW9Bc2JOZW5fWUZoZkV6UFV2UE5GaW1INDN6OGdWODZIdkFKcnZSa2dId3ZCM0llSC04VEtQNlpIVXJiUkFla3Zldlo5bVBVSXZmZmlCQ2o1OGFzWnU2cXlETWY3bDRxdGtsVDRZSXRONDFyajRXOWgtb0Fn?oc=5",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Leo Horoscope for December 2026 - Page 4 of 6 - Susan Miller Astrology Zone",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXaHhRVWR2SFkzRl8wOFJqb2ctQnh4UG5LR0VjWFBrdmNqdWFWdW9KbmxpWkc1YVpkdDJIcTEzalBVMWYtcE94LTRyekZ6TmZNcjdPajFnVno1WGxiYUZvWTFON193ZllJdGgxbF9ZLU4xZDF2dUM3VEt3S25yVXc?oc=5",
-      "dropped_title": "Cancer Horoscope for December 2026 - Susan Miller Astrology Zone",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc2VVOEFmS1llamt2MktiSk9xcGt3SVM0Q09ReTdSbURaUU12ejVWazJCNlFVaEREQ1F2T1FXd2JyZmliMFpGLUdDSHBGdWFwanlsYTVpSHpOLWJHRDJnSGRYWjFyZmZoTERIWEQ1bHYxTVYyM29Za202VGpXRGpic0NTTQ?oc=5",
-      "signal": "aggregator-event"
+      "kept_title": "Nearby Galaxies Present New Challenges for Dark Matter",
+      "kept_feed": "Universe Today",
+      "kept_link": "https://www.universetoday.com/articles/nearby-galaxies-present-new-challenges-for-dark-matter",
+      "dropped_title": "Nearby Galaxies Present New Challenges for Dark Matter - Universe Today",
+      "dropped_feed": "Google News — astronomy",
+      "dropped_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMEl2d2V4ZGRuQ3hXZkhHNjB3Z3FJZHA1SkducUlwSXljblJ4ZFJIa0l4RHJSZFkxWi1SUVVMNXpOQWRVVmdBUVlycERGcGlLNDFZVEZEcVZ5MlhxRDAyQi1maXljQW93QTZsZ1hZSnc3TnFLWHo0b1NISXNKQVJXQkdnODRfd1EtWjJURDQ0R3dJQmw1NTZfeQ?oc=5",
+      "signal": "title-similarity"
     },
     {
-      "kept_title": "Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin - CTPost",
+      "kept_title": "John Coltrane’s Fearsome Spiritual Journey - The New Yorker",
+      "kept_feed": "Google News — spirituality",
+      "kept_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcWxZOUFFWklqV2lYY2Y5OEdvN29IaHc3c3NSZGljbXM1bXhESlpzSUVqODJMSDhyM3RoQXRSV1BLUFdsSnVjWGYtQWpXd1dGWFVCdUJVdTFnWE9uaWtwXzI1YVNZT3pXdFJKVUxxQmYyUHJucVo0S0xvZnRQZG92Z3ktYlo0NmE3ZjR4OTNLanFPRjg?oc=5",
+      "dropped_title": "John Coltrane’s Fearsome Spiritual Journey",
+      "dropped_feed": "New Yorker — Culture",
+      "dropped_link": "https://www.newyorker.com/culture/the-front-row/john-coltranes-fearsome-spiritual-journey",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Unlocking a decade of data from fusion energy experiments with machine learning",
+      "kept_feed": "Phys.org — all science",
+      "kept_link": "https://phys.org/news/2026-12-decade-fusion-energy-machine.html",
+      "dropped_title": "Unlocking a decade of data from fusion energy experiments with machine learning - Phys.org",
+      "dropped_feed": "Google News — fusion energy",
+      "dropped_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkbjhQMng4YWhWcVZqZkl4QmhIWW1sdmY4SXlaZ21OX2hLLUQwQWx3MFpQT3pHRWtDdVd1QXJGSE0wdk55eFBJc3BEdXg5RlRLaVFPc2stRzV5WG5yNlJtUXNpclBmUXFUY2h4SXE0b0g?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Record greening, worsening ocean acidification. Here's what's in the 2026 Arctic Report Card - PBS",
       "kept_feed": "Google News — ocean",
-      "kept_link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaGtrSU92dnhxZHYzcFhWTEhvQzhHTXVyYzZZb2ZqbzFMaTNob0FFSk02TTZILTF2UG93TUphdHNvSUpFMi0wMC1JZzRVRzN2QnF2bFRIZGdaZjBxWmZUVnVETFZsNU5TQTFJVU1mVUt3eVRKMS1vNE10WXA2MFRpMURJQ3dfTUJldVRxd2V2REIyd2lJZHc?oc=5",
-      "dropped_title": "‘Corrosive’ waters: Ocean acidification reaches new extremes in the Arctic - Alaska's News Source",
+      "kept_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNjNIYzFVNEtsejN4RDFZbHdNZFlWX2RFTjNDRnNzSmFmTkxEYVNDcHpudy1CWUxPM2E0LVozNVR4LWNVQ0ZpVk9TdkliZEVYS0V4TDRYaGNvZ0ZBcEc1aGZyYllCNUlDbm1MLUhsYXE5dlV0VGpDVWtjS2t5NDVTdVR2TWJteFZfR0syeWlXSzRPM0NTeXZNV2c5VVdlZzZXLWpKN1o0dDdpdVVianBvY2dyVmstbWZsSjNNM0dkakNtLVU?oc=5",
+      "dropped_title": "The Arctic is becoming greener and more fire-prone while its ocean waters are increasingly acidic - AGU Newsroom",
       "dropped_feed": "Google News — ocean",
-      "dropped_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeVljNExBYlNpbkNtaUN2ZUNNT1pZOGxST0Y5Y3Q5R3dfanQwUjV0akM4R0VGOGVvLUF6Nng1ekpjUjZuUll1R0pLdFpVT3hid3VaNktpQm9mZlV2a1RTaTd4djI4WS14MXZmcjV5UWVkV3pqTFlXa2dYemFCdkpucmR3QUdubXM4Y1BEWHFBcTE1VTdRM2pUMm5lYUtYSGlQR1F6NnNKTF9KWlNfcHF30gHDAUFVX3lxTE4yNjBQZkJLMFJ3a2VkQnR5NGljeWNXNkZMWGQxVkZhZ0NaYjFnX251TDJJcHRiMUFnV0w4bGlYcTNsRlJWdE8wMEp1R1JhRkwzdl9nT2tMNjZjU1pDN09WUkg4Unh6Vmc3Q0ozYjBBS0RVOVhndk5uUmdVbUJLelhTTFNHSUJ2WDc3TEZkR3ctcWp2ZkM3WENDMTh2Z0o1bGlacFd1bzdGczF1WVRfaVF0NEVHRkVRV3hOZGFZN3J3YlBmMA?oc=5",
+      "dropped_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWVd6bXpyaDNtMFhDVXd2dDMwU3FtNE40NlBka3hIcHFnazh5OVpRXzlRbzh5VkJGYzBNYXk1cU9HVWF3MjlNclRuYVh2MFp6UE0tc1RZQnRSQkhNZDZXUkdrNF9uc0NEcU9Kc0NRcnpTdkRkVFhuWmNUX2RtYklESXhkZmRmcTg1akNfaXJWdVVzQUp6UmxyUjNua29hTU9HenhMWGtpeUdMRHFtQU5MMzYwVzFnNG10V1Q4QW42NmdDOS1YTm5qNXh0YTJwQQ?oc=5",
       "signal": "aggregator-event"
     },
     {
-      "kept_title": "JAKSON Green And Spirare Energy Form JV To Advance Green Hydrogen And Electrolyzer Manufacturing - SolarQuarter",
-      "kept_feed": "Google News — green hydrogen",
-      "kept_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjhrdmJoRFJDWUVZMi1lVTNtQUZMcjhOYzlaelJ0Zkk0bWRwWVBjN1JFRE1ZaU13a1U3UElhSzRWR1RQX09yNV9aa2JJWXdjZDhuRzBfd1F3UnZBanduWHRHcDdiRjlxZzFsS3ZjNGNqWC1oTm5pQ0g0RjBXeEtadVVVWWdDeDEzRWZwSlNNR3d3Rlk1N1RjV2lIclFKN0ptOE9nbUxOMUZRVmV6bHVjNnFzRFVkdG9CZ2hYZ2djaWRuV0V1dHo2YnM4QlIxUQ?oc=5",
-      "dropped_title": "SECI To Host Stakeholder Workshop On Green Hydrogen-Based Steel And HBI Development In India - SolarQuarter",
-      "dropped_feed": "Google News — green hydrogen",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONWVfWlFJcEdMNjgwa3p4aWoxclhldFNqZ19zcEhiYmtBSEIzR2lWaXdxb2NyV2Y3eG5jc3RFNHVlNE9lSHVURHdkZ3BnN291Q1dzMlRzcXlBWTk2enFURDdYVThiNkhuZW9YLWQwX1FvUmlnR2VqaXBrVTRpVWVTeW92aXVRM21XNkVMaVJLZm95cEZuOExyd3duS2w2MW5sUERydkwwNHJ1MmZfUGZTYXF3U2kza2tBQWVqS2xBcWkxeVZIZ01fcw?oc=5",
+      "kept_title": "How funny photos of wildlife can spur empathy for animals - NPR",
+      "kept_feed": "Google News — wildlife",
+      "kept_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa2N4ckxIQ0JvM2RsaWpzc1c3Y0xqdXpSSGM3MV82bFJuNWNmT3M0YWFfLVFiaVZKZGw3NDRncFFYTXVMUUhIaWJ6TFhTNmc5STJWSC15VDRvdWJxUTl2MGM4TG1fNzcwMGFBdjlLN00yRXFnenZCRlQybkl2bVVxT1E3aGdCSzN3MTNtVkpWRkM3ZmFocjctMndSTVNpcUc1NjVjRg?oc=5",
+      "dropped_title": "The Funniest Wildlife Photos of 2026 Have Been Revealed — See the Hilarious Winners - People.com",
+      "dropped_feed": "Google News — wildlife",
+      "dropped_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNXdxWmsyajFzRk5SVGdVTHB1RDlXQjZibW1Zd3FINF9JQjczYWFwUm8wS25waVZyVHJ0bUpNZW5vb2ZXcjBlQzl5anQzcEFKak5KUlVmX3ZUcXAtMmEtRzZfODRxSzMtWVgtdUp6RGtaR01YR1pCak9tQi1Ndmh1WVkxT3NkVDNYVkg1YWNMSlhSby1RSGdZZEUwNGFRUzVCVWU5V1NJZlVpcTdWamc?oc=5",
       "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Not IonQ. Not D-Wave. If I Could Buy and Hold Only 1 Quantum Computing Stock Through 2030, It Would Be This One - Yahoo Finance",
-      "kept_feed": "Google News — quantum computing",
-      "kept_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMjgydnJfWUVjZmFwQjUzN3pwRlZzOVBqSEVyRFE5MGc0TzlCb3lueWRBOVpwOHJIdGFNekJ6Nms4NDdPeEZBd0pRTWd5OENremZKVU42ZmlPNEJTR1ZualhZdXZTSGgtbk92U2U3NldLR1VZbDA3WVpZVkpFdFBXM0FIZ1h3ZDVwUGhrOQ?oc=5",
-      "dropped_title": "Not IonQ. Not D-Wave. If I Could Buy and Hold Only 1 Quantum Computing Stock Through 2030, It Would Be This One - The Motley Fool",
-      "dropped_feed": "Google News — quantum computing",
-      "dropped_link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUWFGYS04TmxEUlVVZzF6NWR6SnRZU3prblEyd3VDMlRVSEhwY09mQXZRQTdLQzQ3VzhmRjltaDZleE5GSUVTN25wQkxsV1pPWFB3cVdtcW8wRWJRUnN4Yk43S1VZUTBwSUVFT1ZtRTJRbmRzX0VodXUtRzBGM1lUaUlMNFhkZjJiMVRwdlR3WnJaeFVOZjZfNDFZY212bzd2b0FDX015T1FIUTRvTzIyeWRuUV9NbmI1T2JOSmM4RHJrTEtkMTJTbXZvUDlsRU16eWswUUhDNDhGYVROMmFVSzdXYjdQZw?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "University of Toronto Researchers Demonstrate Three-User Twin-Field QKD Network Over 127 Kilometers Without Active Phase Stabilization - Quantum Computing Report",
-      "kept_feed": "Google News — quantum computing",
-      "kept_link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNamxnOTFmRjE4VDY1Z2pJMWw2LWhtSm9IalZ4bTdxbG5jYjEtcGFvNDBfY1RvdENjU3hwNldQZi13RUI2bWUxSmxXRWlaXzR0czFra1NOQXJFczdXSmdRak5CRndGQngyNm9NX2plaEZwU01JejlwaFFPSXlCcm56VE51OFl6TC1qVTZ2OFV6S2RwdFUtWWVKVy00eVp5R3FwdGlMTmpLb0FPMnlTTXZiRklud0JFbXR5SW92RjNwZTJid2V3SnpxN2NtOXhVMkxNSVpaTFRPWE1yWjhyWkM4Skk5U3k5SHRmaVppR1I1bHptclVhWk5aLU5vZmNTN03SAYQCQVVfeXFMUHMtZ3JOeEZDSDNXU3J4ZUZsS3diTmdKNUxHXzBtU3NjaU5yMWxnTXFhbUtfX1ZLdDFyRWppaWpoUnVfREJLUFNYZ3RneUxEMWZsWHQ1UUpGdnRQWEd2M1EwQTA4VVRlbDFYSGZvVVh0bGZhbGdEQ3ZKRVE3cW5QQ1VLclFKYkU1bjZOZlhIVmJRMXUwQ0t0STk3MGtHUHBaSW9PVFlzSEwyZ0E4M3hXc3BWTlhMT1Y3bnBVWTJUdVcyRDBoMEE3SlByRVdQMUo3LVNVakVRcm83SDh5ZkNaeXVQdU14N0IzVzNPaFl1a1djb3k1YTgweGs5amZpZjFRc2lobzE?oc=5",
-      "dropped_title": "University of Toronto Researchers Demonstrate Three-User Twin-Field QKD Network Over 127 Kilometers Without Active Phase Stabilization",
-      "dropped_feed": "Quantum Computing Report",
-      "dropped_link": "https://quantumcomputingreport.com/university-of-toronto-researchers-demonstrate-three-user-twin-field-qkd-network-over-127-kilometers-without-active-phase-stabilization/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Simon Fraser, Waterloo, and McMaster Researchers Model Thin-Film Lithium Niobate Photonic Chip for Hybrid Quantum Networking - Quantum Computing Report",
-      "kept_feed": "Google News — quantum computing",
-      "kept_link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUEE5cnZ2RXNfZFMxQnFLSUx1eDNmSVd0WkttVTlmT2hlN0IybVRKdVBJTldkRG1KQ0RmRnRrMmNncUhsa1RMYXFCOWVYTG5UWXpFUHotcnFvTUYxbGVJV2dyUnRENmtabVVRQlA0cmZ1d29RYUFJcmJtMjBlbkxhSVZxdDhDbDlXUEdiTTBVaV9TVHlhaUVSTUtrR3p1bGN1QkEycTQya1JBYWY2ZDQ2UG5LajFRT0xDUUZTbndjSXdrcUlDRV9HUmFub0pTc0x3eF91c1AtemtXbThrNGQ1T3pwRHlpLVJSX1dQR2R4WdIB9AFBVV95cUxNbWJTUENwMXpJbzBhWGswZXhGNi0tV05uWDd2ckRWYk1rZUxtbWxnbGVWUC0zdllVUnJuQzM2UmdlSWY1U2NwTFpuRkJ3eW5ybGM1OTZaaFo1R0RKSlpsWl84OUtjRUlRN3ZPNDd1UlNoQkZCLTc3ZmtHSGtXaEZwY09kTHdFUnlxVUtMYXpnZWU3M09ja1luSUxSYVp6R3laZ2UxaWtsN3d5d1V3d19jUVpWT3hTajNVSE8xLVQ1Vks5WVJtTGNtVGdITWxYalpaZllsWG1WaUNoVTBVZl9CUlJya3gxMElVc05tamN5VG1FSzBh?oc=5",
-      "dropped_title": "Simon Fraser, Waterloo, and McMaster Researchers Model Thin-Film Lithium Niobate Photonic Chip for Hybrid Quantum Networking",
-      "dropped_feed": "Quantum Computing Report",
-      "dropped_link": "https://quantumcomputingreport.com/simon-fraser-waterloo-and-mcmaster-researchers-model-thin-film-lithium-niobate-photonic-chip-for-hybrid-quantum-networking/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "D-Wave Agrees to Acquire Defense Engineering Contractor Davidson Technologies to Expand U.S. National Security Business - Quantum Computing Report",
-      "kept_feed": "Google News — quantum computing",
-      "kept_link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdjdvcWZmVUx6WGxJYTJRdEZzTDFfWjJDVnFmTnl6d3B0aVB1MWMzUzRUSWpHdFZMLTh0MTI4Y21UTGJ4SFNfTllOSmVhejJnZ0o1MDNWQUFfZHlraHY5NURtOERJNXdMSXB0V0VxeVpXM3RPakRySlR3TWsxSmRxQm5EN3hCWEpzUmtCNXJRdWZtWk9icVE1enhvUk9jMi1YdTJWTnF0NTM2N2VYOVplbVp5d1dXampDVU50YmM5dDFlZ1MtamF2MnpHa0RMdmExRVF1RHNQRkNqQWhTUjVzb0pvc2VtcXBWc0HSAe8BQVVfeXFMTTRmdXlZbTdTSkNzTUtMRnNQWnE3U28yblVoRVA5bnNVMFlic0JxcDlnVlRxM1JoOVNCUEhpWFV5MHp2M0hqX3V1Tk05ZFhuTmxOMjV3UjRkUUdabmtqVzdHUFlPYXowY2pndmkxVDEwVDBnMHFCTDdQSUgxY3oyYi01N3ByV3BxNFdjdUlZZHRQQzhndWtRMUNuN1pocEtJQXBWNEtqTkpRcW14b1N5SEhRMVAzTFBTMDV6ZktKRkNoVnlGeG5XM0VZYlVNYkVmcWRnT1B5bGpnU3dvNlI0TW5jTE1MQVJnVFg0aU1zRUk?oc=5",
-      "dropped_title": "D-Wave Agrees to Acquire Defense Engineering Contractor Davidson Technologies to Expand U.S. National Security Business",
-      "dropped_feed": "Quantum Computing Report",
-      "dropped_link": "https://quantumcomputingreport.com/d-wave-agrees-to-acquire-defense-engineering-contractor-davidson-technologies-to-expand-u-s-national-security-business/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Reform UK plans to scrap renewable energy subsidies ‘could cause bills to rise by up to £400 a year’ - The Guardian",
-      "kept_feed": "Google News — renewable energy",
-      "kept_link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOFM2UzV2YTdVdHpDV0x5WkhleUJsaGxCSEVDVG93ZExkS1Mtc3ByYlhuWS1xNnZZVDlpaURNTmdXRGNVRjVPeG1NakhrWmhPNy1yTEtNTXVLbUNpclR6ZTlWcFVkOUhwVXphRDcwWGJSMURSVHdPOXBucTFXZjd3QWpnN0hyYnMxeHpBZ2hvOXBEV1pSY284clQtRWMxM1JYR0lGem1rSlIzZXFFQzRKb3NpYzI4VGl1QXNtUVdwcFptZGxyclM0Q2g5TlpjRkRGbmhkbDhIenI4dlBzekdMTHBacw?oc=5",
-      "dropped_title": "A CSIRO report is being used to claim renewable energy will increase power bills. What does it really say? - The Guardian",
-      "dropped_feed": "Google News — renewable energy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTTFtSklSVlN1Q0VEZ3NrNVhEaE4wdVZwa1V5WlQ0Q29kVHJZU1dQZ1BBT2ItT0J0Tk5yMGVQNDMxWEVLcXRtMEVlVlBIajlPUTVSX1prdTgwTjVNOTYzYk9aR3dmcmE2N1BBVDVaalNkcVpKWklYR002U0FZRHo4X24xODhsOGg1MUJYUVZGaHVGZTRiSFVWTUZRTjdwcjY4QnBCQ2FpMHprSGZvYnBVSWlIY00?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "‘NCIS: Origins’ Season 3 to Conclude with Cote De Pablo’s Return as Ziva David",
-      "kept_feed": "Variety",
-      "kept_link": "https://variety.com/2026/tv/news/ncis-origins-season-3-cote-de-pablos-return-ziva-1236969730/",
-      "dropped_title": "‘NCIS: Origins’ Recruits Cote de Pablo’s Ziva for Final Episodes of Season 3",
-      "dropped_feed": "The Wrap",
-      "dropped_link": "https://www.thewrap.com/creative-content/tv-shows/ncis-origins-ziva-cote-de-pablo-season-3-guest-star/",
-      "signal": "title-similarity"
     }
   ],
-  "articles_written": 287,
+  "articles_written": 290,
   "excerpt_over_limit": 0,
-  "images_logged": 118,
+  "images_logged": 193,
   "images_usable": 1,
   "images_hero_eligible": 1,
   "terms_breakdown": {
-    "full_text": 4,
-    "abstract": 96,
-    "excerpt": 187
+    "full_text": 2,
+    "abstract": 0,
+    "excerpt": 288
   },
   "topic_breakdown": {
     "Archaeology & Ancient History": 0,
     "Arts & Culture": 0,
     "Consciousness": 3,
-    "Contemporary Spirituality": 1,
+    "Contemporary Spirituality": 3,
     "Energy & Sustainability": 0,
-    "Environment & Climate": 0,
+    "Environment & Climate": 1,
     "Futurism & Transhumanism": 0,
     "Health & Wellness": 0,
     "Mindfulness": 0,
     "Nature & Wildlife": 0,
-    "NBIC": 7,
+    "NBIC": 0,
     "Near-Death Experiences": 0,
     "Oceans & Marine": 0,
-    "Paranormal & Psychic": 1,
+    "Paranormal & Psychic": 2,
     "Philosophy & Ethics": 0,
-    "Physics & Preprints": 25,
-    "Science & the Future": 219,
-    "Space & Astronomy": 6,
-    "Technology & AI": 25,
-    "UFOs & UAPs": 0
+    "Physics & Preprints": 0,
+    "Science & the Future": 266,
+    "Space & Astronomy": 14,
+    "Technology & AI": 0,
+    "UFOs & UAPs": 1
   },
   "articles_without_topic": 0
 }
