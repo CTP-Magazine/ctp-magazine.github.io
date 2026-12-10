@@ -162,7 +162,64 @@
         if (!t || !u) return;
         addEntry(gridVariant(img), '/syndicated/' + articleSlug(t, u) + '/', t, false);
       });
+      applyDailySet();
     }).catch(function () { /* hero-only pool keeps rotating */ });
+  }
+
+  /* ---------- daily set ---------- */
+  /* The grid opens with the same 9 hardcoded heroes on every load, so it
+     never looks fresh. Once the pool is in, swap all 9 cells to a
+     date-seeded daily set: the same 9 images for everyone all day, a
+     different 9 tomorrow. Seeded PRNG (mulberry32) so the set is
+     deterministic for the date. */
+  function dailySeed() {
+    var d = new Date();
+    return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate();
+  }
+  function mulberry32(a) {
+    return function () {
+      a |= 0; a = (a + 0x6D2B79F5) | 0;
+      var t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  var dailyApplied = false;
+  function applyDailySet() {
+    if (dailyApplied) return;
+    if (pool.length < cells.length) return;
+    dailyApplied = true;
+    var rand = mulberry32(dailySeed());
+    var shuffled = pool.slice();
+    for (var i = shuffled.length - 1; i > 0; i--) {
+      var j = Math.floor(rand() * (i + 1));
+      var tmp = shuffled[i]; shuffled[i] = shuffled[j]; shuffled[j] = tmp;
+    }
+    var picks = [];
+    var used = {};
+    for (var k = 0; k < shuffled.length && picks.length < cells.length; k++) {
+      var e = shuffled[k];
+      if (used[e.key]) continue;
+      used[e.key] = true;
+      picks.push(e);
+    }
+    if (picks.length < cells.length) return;
+    /* Preload all 9, then swap each cell once its image is in hand. */
+    picks.forEach(function (next, idx) {
+      var cell = cells[idx];
+      if (!cell) return;
+      reserved[next.key] = true;
+      var pre = new Image();
+      var done = false;
+      function go() {
+        if (done) return; done = true;
+        doSwap(cell, next);
+      }
+      pre.onload = go;
+      pre.onerror = function () { if (done) return; done = true; delete reserved[next.key]; };
+      setTimeout(go, 8000); /* don't wait forever on a slow image */
+      pre.src = next.src;
+    });
   }
 
   /* ---------- flip engine ---------- */
@@ -252,5 +309,8 @@
   });
   seedHeroPool();
   loadArticlePool();
+  /* Fallback: if articles.json is slow or fails, apply the daily set from
+     the hero pool instead of leaving the 9 hardcoded cells in place. */
+  setTimeout(applyDailySet, 10000);
   cells.forEach(function (cell) { schedule(cell); });
 })();
