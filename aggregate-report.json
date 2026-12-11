@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-10T01:57:06.867853+00:00",
-  "date_checked": "2026-12-10",
-  "feeds_total": 543,
-  "feeds_succeeded": 527,
+  "generated": "2026-12-11T04:58:56.079441+00:00",
+  "date_checked": "2026-12-11",
+  "feeds_total": 544,
+  "feeds_succeeded": 526,
   "feeds_failed": [
     {
       "num": 17,
@@ -11,15 +11,21 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 31,
-      "feed": "arXiv — Astrophysics (all)",
-      "url": "http://arxiv.org/rss/astro-ph",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
       "num": 32,
       "feed": "arXiv — Cosmology & Extragalactic (astro-ph.CO)",
       "url": "http://arxiv.org/rss/astro-ph.CO",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 33,
+      "feed": "arXiv — Earth & Planetary (astro-ph.EP)",
+      "url": "http://arxiv.org/rss/astro-ph.EP",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 34,
+      "feed": "arXiv — Physics (all)",
+      "url": "https://arxiv.org/rss/physics",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
@@ -41,10 +47,10 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 96,
-      "feed": "Bing News — spirituality",
-      "url": "https://www.bing.com/news/search?q=spirituality&format=rss",
-      "error": "ValueError: returned an HTML page, not a feed"
+      "num": 76,
+      "feed": "arXiv — General Physics (physics.gen-ph)",
+      "url": "https://arxiv.org/rss/physics.gen-ph",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "num": 139,
@@ -83,15 +89,15 @@
       "error": "ValueError: returned an HTML page, not a feed"
     },
     {
-      "num": 321,
-      "feed": "Erraticus",
-      "url": "https://erraticus.co/feed",
-      "error": "EOFError: Compressed file ended before the end-of-stream marker was reached"
+      "num": 382,
+      "feed": "arXiv — Computer Science, Robotics (cs.RO)",
+      "url": "https://arxiv.org/rss/cs.RO",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 386,
-      "feed": "The Cool Down",
-      "url": "https://www.thecooldown.com/feed/",
+      "num": 468,
+      "feed": "Decrypt",
+      "url": "https://decrypt.co/feed",
       "error": "TimeoutError: The read operation timed out"
     },
     {
@@ -99,120 +105,171 @@
       "feed": "FlightGlobal",
       "url": "https://www.flightglobal.com/rss",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 546,
+      "feed": "The ELF New Worlds Institute",
+      "url": "https://newworldsinstitute.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
-  "items_fetched": 8958,
-  "duplicates_removed": 194,
-  "near_duplicates_removed": 10,
+  "items_fetched": 8929,
+  "duplicates_removed": 197,
+  "near_duplicates_removed": 15,
   "near_duplicate_groups": [
     {
-      "kept_title": "Nationwide deer study could aid conservation, wildlife crime investigations and disease research",
-      "kept_feed": "Phys.org — all science",
-      "kept_link": "https://phys.org/news/2026-12-nationwide-deer-aid-wildlife-crime.html",
-      "dropped_title": "Nationwide deer study could aid conservation, wildlife crime investigations and disease research - Phys.org",
-      "dropped_feed": "Google News — wildlife",
-      "dropped_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jU0hPTHNuUW9vRW5zS1Q0dkZiQWpTeUhTS2R4ZzY2SnVIWGdYNnI1RjNKMVExNjNyQW5Wc0d0QWFBMUozSWJYaHA1TGxpTER1bzFPTjhFUjZqejE4Yi13N0FUNUg4eDVnd2dSbmZoVk1fRGFzODJuag?oc=5",
+      "kept_title": "'GTA 6' wins Game of the Year in near sweep at The Game Awards",
+      "kept_feed": "Polygon",
+      "kept_link": "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/",
+      "dropped_title": "GTA 6 Wins Game Of The Year At The Game Awards 2026",
+      "dropped_feed": "Screen Rant",
+      "dropped_link": "https://screenrant.com/the-game-awards-2026-winner-grand-theft-auto-6/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Why this super El Niño is raising new questions about our changing climate",
-      "kept_feed": "BBC Science & Environment",
-      "kept_link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-      "dropped_title": "Why this super El Niño is raising new questions about our changing climate - Yahoo",
-      "dropped_feed": "Google News — climate change",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX3A5d04wRlVoSkN6eGNyVG53Z01UWVUxSHNuUDhVMldTMEtrcjdJZmoyRDZlcm9Gci1zZElTQlFlNWFBWE1RelppZHoySE9uT0J5Qlh5NUllZlN4anoxaFlZUW05czFLcGs1TzlLNkgzRkFNT2tXLU5NWkI2aHFIY0Zn?oc=5",
+      "kept_title": "Resident Evil: Veronica is coming fall 2027",
+      "kept_feed": "PC Gamer",
+      "kept_link": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
+      "dropped_title": "Resident Evil Veronica is out fall 2027, Capcom confirms alongside a gorgeous, gruesome new trailer",
+      "dropped_feed": "GamesRadar",
+      "dropped_link": "https://www.gamesradar.com/games/resident-evil/resident-evil-veronica-is-out-fall-2027-capcom-confirms-alongside-a-gorgeous-gruesome-new-trailer/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "King penguin genome offers insights into wildlife adaptation to climate change",
-      "kept_feed": "Phys.org — all science",
-      "kept_link": "https://phys.org/news/2026-12-king-penguin-genome-insights-wildlife.html",
-      "dropped_title": "King penguin genome offers insights into wildlife adaptation to climate change - Phys.org",
-      "dropped_feed": "Google News — wildlife",
-      "dropped_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wSGhDb2RQZVdJZkVqSTZ5T0RmRDU3TUZoNGx3OXBMRkdyUGhZSm9rYjlMY2NYUjM1NXZvcnJWSXlvQmROd0xHM2lZSUwxTkZfY1ZUdnl3Q2Y5Q1JyNHlXT1ZNTGJaenMydEl6aVJkdW1QN3JwZjhLb18xT3k?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Marine scientists warn El Niño could lead to mass wildlife die-offs along California coast as ocean warms - ABC30 Fresno",
-      "kept_feed": "Google News — wildlife",
-      "kept_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNllXV2FWWlhDZmRXUXJZWkFjQ0xrRkhtbmp0R3Q0c24xejhEWGNVT01lazFOd1BvUjdlRDBkclVfS1hJNnl2RUNiNElCaGQ2Tm5LS3lVRjEtV0JQSWxkQVBBU2s4Y1FZcjB2OEx3Y2pYNFVqN0FjUXN0X0Zrek1lWG5qQmdrVnJRQkhvZDZySHJnd01hSGJkYjdwZmZ3OHFuMzZ1NWFIRk5Tc0VqOVpGZ0lDU05MX3pBY29RWTFCUEhrX0XSAcgBQVVfeXFMUE0zYnVuTjNjZjlTaUhQdE9FbU1wNlhBdFhDOVJZM1hpREg1Snh1WXl4czNnWDcxc083N0ZxQ2h6eGpjZHYtTnNTOEx0ZGtMeFJVcjRQaXZLMHNuVWthZk95NlpxQm1KZnl6R1gxdWxXX0xfLXlMRXB4ZGZuMDhicm9SaFB1dlAzTFJILWZPN1Mzemd6SXBKZldTWkV3ZWFqTUFpak9tQ0RiSERDNy1lQklYaXNIb0hXN2RCYk9UakZwem1sQ184dG0?oc=5",
-      "dropped_title": "Wildlife rescuers race to save starving brown pelicans along Washington coast - FOX 13 Seattle",
-      "dropped_feed": "Google News — wildlife",
-      "dropped_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80bzhxU1FodXhhQUF4cHZHOFRvak5GeHdHenhHaV9rQXZlU202MFIxMlFUdjdJWTd4YlUtX2ZNQ0V4WXc1ZUQwalRhZVMyRHFVdUlKUWhJS2dqZ3NQcUpPYTAtQ1QzOUJHdWpQeUlBZ1dYSUZmbzNj0gF8QVVfeXFMTk1jdVJIek5GOG5TOUp3NVBCSWVsSzl4T2xsVXhlUW1OeVhfR0xUUHZ1dnl1US1yOFYxRDNJSThHaGh4SW9aQWFrNjhVMEtrazNwVDFtT1VfVUNpTS04cXU2XzM4SjJMOWRSajJtRk1XWjVzUEpLd3JZMmRxNA?oc=5",
+      "kept_title": "Kevin O’Leary Predicts Quantum Computing Will Become ‘Major Part’ of Crypto Conversation in 2027: ‘I’d Su - Benzinga",
+      "kept_feed": "Google News — quantum computing",
+      "kept_link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOc08wRGFKeDF6MWU5UXF1eXAyNFgzb3h5OEtDc1lTVmdETDlVeW13dkFqWGVvaGZCZ0c1YlJzRHlqZkFxaEFnaE1JUmFPNEROc1ZEQ053V1BEUUZZbU1HWjdQVVd0T1J5cDJHQ3lsRGpSV19mdlZ4MlhsZDBnZlhyMk9uSms4Q2VGQ25VWE91dVlJNE5UYlVJcUl5SHY1cVFkX0dab0oxUWtQZ0FZSmhIR1NrN2QtZndsTExBSUhLUzVlZlpjdlJFZ093bEVaenNZOWNKM0tBYXpEVmVSa25wSHF5dmIxbVk4OUE?oc=5",
+      "dropped_title": "UI researchers are part of massive quantum computing research projects - The Daily Iowan",
+      "dropped_feed": "Google News — quantum computing",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMV96el84MEV4SjNPVFhZSmphZVdHVWVwaG1wYlpTdHpqc1l5djNsejlndi05OVZ2bzh3RkhCUUtYVm5tcTA5LWpjRXpFX3duS3NzOHMybk1GWHFldzRMdi1LbXNsT09UbUUxN1NmRl81M19xWUhkNkpELWM1U1lWSlNTRnh4cl91MnQyRnpDYmt6M0YycHVrd3UyaU5tLUg3a3g1ZnctY1k?oc=5",
       "signal": "aggregator-event"
     },
     {
-      "kept_title": "New research into the future of renewable energy in rural Iowa - KGAN",
-      "kept_feed": "Google News — renewable energy",
-      "kept_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeTNoZGFVanFlUUFrcWo4bzNfeHpWVnlFMGFoQlpmMndwTmEzQlQxR3RUT181QmV3OVYyMy1DUC1NM0NXS040aURSMjU1M0tlZXlNZW9MVUdJRk9nUUJvazlxemlyRzY2QzB5ejhhSnRtQzVaSE9qSXNTMUFpaDhsbDdtR1pIaVo5UVhGRVdUYXNRR25yWVJWSmpCYmFrcTlMRG5qQQ?oc=5",
-      "dropped_title": "New research into the future of renewable energy in rural Iowa - KGAN",
-      "dropped_feed": "Google News — renewable energy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeXFoMEVXQkpWTEs1ZTRxemRTWFFmMzA3QnVvSEtrUW9Bc2JOZW5fWUZoZkV6UFV2UE5GaW1INDN6OGdWODZIdkFKcnZSa2dId3ZCM0llSC04VEtQNlpIVXJiUkFla3Zldlo5bVBVSXZmZmlCQ2o1OGFzWnU2cXlETWY3bDRxdGtsVDRZSXRONDFyajRXOWgtb0Fn?oc=5",
+      "kept_title": "Indonesia rescue center to open new Bangka slow loris facility, urges review of ‘possibly extinct’ status - Mongabay",
+      "kept_feed": "Google News — endangered species",
+      "kept_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNal8xWV9wSFVoV1UxdTFjalFrX19mME1YeEdzYXRaLWtJbmVvWGxHejZHWEdHTzhZbHA1Nm11ZTk3U0RnVy01Unp0V05nZExtbU5HZHltckxZMnQzenVzejBCOHNyM2I0MFZZMVNGQkFWZk5Ya3RLQ2NJcDdKN0JwUDFic0dEQWJBZ1c2ZWFyYW10QURLdnVfd2xObFJsY3ZlbzRyMFdvd1RFekkwaUxzQTk2N1lSMlJvOEY3cFprZEhza1puaHpKSTJaZ2RMNmNJaG5z0gHYAUFVX3lxTFBrc0ptLTlnSk5uQXhHM0ZyOEpTNnZwMzlZbDI2MWpRLVpjYm1BYW14Q0FxQVRpd3dGd0F3cWJWUEZsVGlYYW8zS3lTRC1WQWdWMllRa1RsV0VCbGRsUjc2dGZCakhkZjF0eHpjcnRTR0FnX2E4R0lja1JQanQyQk9qWGphX01oSk1iN2FGaWlwb2RPNVF1VGNmN0RXRTdZczJ1X1A5U2ZHT1NmME8yLTBMQ0hmbU13azVmbERfVUpvdWs0SG1XeGxJRmNWWjJSWE5odmpPeTZiYw?oc=5",
+      "dropped_title": "Indonesia rescue center to open new Bangka slow loris facility, urges review of ‘possibly extinct’ status",
+      "dropped_feed": "Mongabay",
+      "dropped_link": "https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Nearby Galaxies Present New Challenges for Dark Matter",
-      "kept_feed": "Universe Today",
-      "kept_link": "https://www.universetoday.com/articles/nearby-galaxies-present-new-challenges-for-dark-matter",
-      "dropped_title": "Nearby Galaxies Present New Challenges for Dark Matter - Universe Today",
-      "dropped_feed": "Google News — astronomy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMEl2d2V4ZGRuQ3hXZkhHNjB3Z3FJZHA1SkducUlwSXljblJ4ZFJIa0l4RHJSZFkxWi1SUVVMNXpOQWRVVmdBUVlycERGcGlLNDFZVEZEcVZ5MlhxRDAyQi1maXljQW93QTZsZ1hZSnc3TnFLWHo0b1NISXNKQVJXQkdnODRfd1EtWjJURDQ0R3dJQmw1NTZfeQ?oc=5",
+      "kept_title": "Proposed federal listing would tag Blanding’s turtles as a threatened species - WGME",
+      "kept_feed": "Google News — endangered species",
+      "kept_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa3lUcFBTMnRBMUs0bUNseTJjUmFKc0hRakRyM1I1d2YtV3dmR2hHbEVVM2hfVjJYaUk1dWJ6OUhQZHV0OEtra1g4OGVHck9KbW9JTDh5VHd2Rmt6ckRNTUYtV1hxUmlsc1ZoZHVtWHJxX1p1SndyeG8xUUpsaXJ5b2F4bWp4dmk0TW9ZMXhKaTdtYmx3cXpQbjZTT3lUblRPMXhOQkR5S25VTEZJLUpjRFB3?oc=5",
+      "dropped_title": "Proposed federal listing would tag Blanding’s turtles as a threatened species - WGME",
+      "dropped_feed": "Google News — endangered species",
+      "dropped_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNURhYXg3cUtENGxXUU9oZll0al9ubTh5OGZCSHFWRzktTWtRQk1ZdzJzZGFwamNOWE1yd2ttMVVHUVJvU3F6d0h4QVNkQ1VBWW11V2doeDYzQVhHNGprYTNDa00wUUlZbUR0RnJWV3ZiZDgxQkUxNlJ4QUx4NzZCUko5MWdLTlIwUXFWM3ZBQzdUWkFWV0ZTeHhNWGNwVncwWFVqRTFKOA?oc=5",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "John Coltrane’s Fearsome Spiritual Journey - The New Yorker",
-      "kept_feed": "Google News — spirituality",
-      "kept_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcWxZOUFFWklqV2lYY2Y5OEdvN29IaHc3c3NSZGljbXM1bXhESlpzSUVqODJMSDhyM3RoQXRSV1BLUFdsSnVjWGYtQWpXd1dGWFVCdUJVdTFnWE9uaWtwXzI1YVNZT3pXdFJKVUxxQmYyUHJucVo0S0xvZnRQZG92Z3ktYlo0NmE3ZjR4OTNLanFPRjg?oc=5",
-      "dropped_title": "John Coltrane’s Fearsome Spiritual Journey",
-      "dropped_feed": "New Yorker — Culture",
-      "dropped_link": "https://www.newyorker.com/culture/the-front-row/john-coltranes-fearsome-spiritual-journey",
+      "kept_title": "Resident Evil: Veronica is coming fall 2027",
+      "kept_feed": "PC Gamer",
+      "kept_link": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
+      "dropped_title": "Resident Evil Veronica Slated for Fall 2027 in New Trailer",
+      "dropped_feed": "Push Square",
+      "dropped_link": "https://www.pushsquare.com/news/2026/12/resident-evil-veronica-slated-for-fall-2027-in-new-trailer",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Unlocking a decade of data from fusion energy experiments with machine learning",
+      "kept_title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+      "kept_feed": "The Verge",
+      "kept_link": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
+      "dropped_title": "Big Walk developer sounds off at The Game Awards: 'Free Palestine. Cancel your Game Pass subscription, boycott Xbox games'",
+      "dropped_feed": "PC Gamer",
+      "dropped_link": "https://www.pcgamer.com/games/puzzle/big-walk-developer-sounds-off-at-the-game-awards-free-palestine-cancel-your-game-pass-subscription-boycott-xbox-games/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Simpsons Hit and Run remaster is real and it's coming next year",
+      "kept_feed": "GamesRadar",
+      "kept_link": "https://www.gamesradar.com/games/racing/simpsons-hit-and-run-remaster-is-real-and-its-coming-next-year/",
+      "dropped_title": "The Simpsons: Hit & Run Remake Is Real, And It’s Out Next Year",
+      "dropped_feed": "Kotaku",
+      "dropped_link": "https://kotaku.com/the-simpsons-hit-run-remake-is-real-and-its-out-next-year-2001007073",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "The Simpsons Hit & Run Is Getting A Switch 2 Remaster In Summer 2027",
+      "kept_feed": "Nintendo Life",
+      "kept_link": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
+      "dropped_title": "The Simpsons: Hit And Run Returns In Summer 2027",
+      "dropped_feed": "GameSpot",
+      "dropped_link": "https://www.gamespot.com/articles/the-simpsons-hit-and-run-returns-in-summer-2027/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "The next Lord of the Rings game stars Legolas, and it's coming from Tomb Raider dev Crystal Dynamics",
+      "kept_feed": "GamesRadar",
+      "kept_link": "https://www.gamesradar.com/games/action/the-next-lord-of-the-rings-game-stars-legolas-and-its-coming-from-tomb-raider-studio-crystal-dynamics/",
+      "dropped_title": "Lord of the Rings: Legolas game announced, from Marvel's Avengers and Tomb Raider dev Crystal Dynamics",
+      "dropped_feed": "Eurogamer",
+      "dropped_link": "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Scientists identify unfamiliar seaweed species in San Diego waters",
       "kept_feed": "Phys.org — all science",
-      "kept_link": "https://phys.org/news/2026-12-decade-fusion-energy-machine.html",
-      "dropped_title": "Unlocking a decade of data from fusion energy experiments with machine learning - Phys.org",
-      "dropped_feed": "Google News — fusion energy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkbjhQMng4YWhWcVZqZkl4QmhIWW1sdmY4SXlaZ21OX2hLLUQwQWx3MFpQT3pHRWtDdVd1QXJGSE0wdk55eFBJc3BEdXg5RlRLaVFPc2stRzV5WG5yNlJtUXNpclBmUXFUY2h4SXE0b0g?oc=5",
+      "kept_link": "https://phys.org/news/2026-12-scientists-unfamiliar-seaweed-species-san.html",
+      "dropped_title": "Scientists identify unfamiliar seaweed species in San Diego waters - Phys.org",
+      "dropped_feed": "Google News — marine biology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYkFTWHZDWFVxNlZuREZ3NkVCZ0ZzY3FlVTI1Y0VaaGtVaWRNSHFFVnlFVGtla2NPZkpsSFVJb2U0SU5xVXJPMHFDVVVNampfUnZPblAxb0V4YV9jWUJqUTNBdjZoZ2MtMlVtVjA1cEFReU5FSTdvMEFqRTJXaXY5bUVn?oc=5",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Record greening, worsening ocean acidification. Here's what's in the 2026 Arctic Report Card - PBS",
-      "kept_feed": "Google News — ocean",
-      "kept_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNjNIYzFVNEtsejN4RDFZbHdNZFlWX2RFTjNDRnNzSmFmTkxEYVNDcHpudy1CWUxPM2E0LVozNVR4LWNVQ0ZpVk9TdkliZEVYS0V4TDRYaGNvZ0ZBcEc1aGZyYllCNUlDbm1MLUhsYXE5dlV0VGpDVWtjS2t5NDVTdVR2TWJteFZfR0syeWlXSzRPM0NTeXZNV2c5VVdlZzZXLWpKN1o0dDdpdVVianBvY2dyVmstbWZsSjNNM0dkakNtLVU?oc=5",
-      "dropped_title": "The Arctic is becoming greener and more fire-prone while its ocean waters are increasingly acidic - AGU Newsroom",
-      "dropped_feed": "Google News — ocean",
-      "dropped_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWVd6bXpyaDNtMFhDVXd2dDMwU3FtNE40NlBka3hIcHFnazh5OVpRXzlRbzh5VkJGYzBNYXk1cU9HVWF3MjlNclRuYVh2MFp6UE0tc1RZQnRSQkhNZDZXUkdrNF9uc0NEcU9Kc0NRcnpTdkRkVFhuWmNUX2RtYklESXhkZmRmcTg1akNfaXJWdVVzQUp6UmxyUjNua29hTU9HenhMWGtpeUdMRHFtQU5MMzYwVzFnNG10V1Q4QW42NmdDOS1YTm5qNXh0YTJwQQ?oc=5",
-      "signal": "aggregator-event"
+      "kept_title": "Resident Evil Veronica Locks In 'Fall' Release, Requiem 'Echoes Of Spencer DLC Out March",
+      "kept_feed": "Nintendo Life",
+      "kept_link": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-locks-in-fall-release-requiem-echoes-of-spencer-dlc-out-march",
+      "dropped_title": "Echoes of Spencer Is the Prequel DLC to Resident Evil Requiem, Out March 2027",
+      "dropped_feed": "Push Square",
+      "dropped_link": "https://www.pushsquare.com/news/2026/12/echoes-of-spencer-is-the-prequel-dlc-to-resident-evil-requiem-out-march-2027",
+      "signal": "title-similarity"
     },
     {
-      "kept_title": "How funny photos of wildlife can spur empathy for animals - NPR",
-      "kept_feed": "Google News — wildlife",
-      "kept_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa2N4ckxIQ0JvM2RsaWpzc1c3Y0xqdXpSSGM3MV82bFJuNWNmT3M0YWFfLVFiaVZKZGw3NDRncFFYTXVMUUhIaWJ6TFhTNmc5STJWSC15VDRvdWJxUTl2MGM4TG1fNzcwMGFBdjlLN00yRXFnenZCRlQybkl2bVVxT1E3aGdCSzN3MTNtVkpWRkM3ZmFocjctMndSTVNpcUc1NjVjRg?oc=5",
-      "dropped_title": "The Funniest Wildlife Photos of 2026 Have Been Revealed — See the Hilarious Winners - People.com",
-      "dropped_feed": "Google News — wildlife",
-      "dropped_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNXdxWmsyajFzRk5SVGdVTHB1RDlXQjZibW1Zd3FINF9JQjczYWFwUm8wS25waVZyVHJ0bUpNZW5vb2ZXcjBlQzl5anQzcEFKak5KUlVmX3ZUcXAtMmEtRzZfODRxSzMtWVgtdUp6RGtaR01YR1pCak9tQi1Ndmh1WVkxT3NkVDNYVkg1YWNMSlhSby1RSGdZZEUwNGFRUzVCVWU5V1NJZlVpcTdWamc?oc=5",
-      "signal": "aggregator-event"
+      "kept_title": "Resident Evil creator Shinji Mikami reveals his new horror game, Project Sanguis",
+      "kept_feed": "GamesRadar",
+      "kept_link": "https://www.gamesradar.com/games/horror/resident-evil-creator-shinji-mikami-reveals-his-new-horror-game-project-sanguis-is-one-of-3-games-in-development-at-unbound/",
+      "dropped_title": "Resident Evil Creator Shinji Mikami Reveals His Next Game, And Two More",
+      "dropped_feed": "GameSpot",
+      "dropped_link": "https://www.gamespot.com/articles/resident-evil-creator-shinji-mikami-reveals-his-next-game-and-two-more/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "The Simpsons Hit & Run Is Getting A Switch 2 Remaster In Summer 2027",
+      "kept_feed": "Nintendo Life",
+      "kept_link": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
+      "dropped_title": "The Simpsons: Hit & Run Remaster Is Real! Out on PS5 in Summer 2027",
+      "dropped_feed": "Push Square",
+      "dropped_link": "https://www.pushsquare.com/news/2026/12/the-simpsons-hit-and-run-remaster-is-real-out-on-ps5-in-summer-2027",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "FromSoftware returns to The Game Awards with a new release date for The Duskbloods",
+      "kept_feed": "GamesRadar",
+      "kept_link": "https://www.gamesradar.com/games/action/fromsoftware-returns-to-the-game-awards-with-a-new-release-date-for-the-duskbloods/",
+      "dropped_title": "FromSoftware's The Duskbloods finally gets a release date at The Game Awards 2026",
+      "dropped_feed": "Eurogamer",
+      "dropped_link": "https://www.eurogamer.net/the-duskbloods-switch-2-release-date-the-game-awards-2026",
+      "signal": "title-similarity"
     }
   ],
-  "articles_written": 290,
+  "articles_written": 285,
   "excerpt_over_limit": 0,
-  "images_logged": 193,
-  "images_usable": 1,
-  "images_hero_eligible": 1,
+  "images_logged": 215,
+  "images_usable": 0,
+  "images_hero_eligible": 0,
   "terms_breakdown": {
-    "full_text": 2,
+    "full_text": 0,
     "abstract": 0,
-    "excerpt": 288
+    "excerpt": 285
   },
   "topic_breakdown": {
     "Archaeology & Ancient History": 0,
     "Arts & Culture": 0,
-    "Consciousness": 3,
-    "Contemporary Spirituality": 3,
+    "Consciousness": 1,
+    "Contemporary Spirituality": 0,
     "Energy & Sustainability": 0,
-    "Environment & Climate": 1,
+    "Environment & Climate": 2,
     "Futurism & Transhumanism": 0,
     "Health & Wellness": 0,
     "Mindfulness": 0,
@@ -220,13 +277,13 @@
     "NBIC": 0,
     "Near-Death Experiences": 0,
     "Oceans & Marine": 0,
-    "Paranormal & Psychic": 2,
+    "Paranormal & Psychic": 0,
     "Philosophy & Ethics": 0,
     "Physics & Preprints": 0,
-    "Science & the Future": 266,
-    "Space & Astronomy": 14,
+    "Science & the Future": 274,
+    "Space & Astronomy": 8,
     "Technology & AI": 0,
-    "UFOs & UAPs": 1
+    "UFOs & UAPs": 0
   },
   "articles_without_topic": 0
 }
