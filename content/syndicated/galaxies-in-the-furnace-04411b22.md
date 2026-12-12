@@ -69,7 +69,7 @@ featured, along with a brief explanation written by a professional astronomer.
 <center>
 <b> Galaxies in the Furnace </b> <br>
 
-<b>Image Credit &
+<b>Image Credit &amp;
 <a href="https://science.nasa.gov/apod/about-apod/">Copyright</a>:</b>
 
 Image: NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)
@@ -79,7 +79,7 @@ Image: NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph
 
 <b> Explanation: </b>
 
-<strong>Explanation:</strong> An example of violence on a cosmic scale, enormous <a href="https://science.nasa.gov/universe/galaxies/types/#lenticular-galaxies">lenticular</a> galaxy NGC 1316 lies about 60 million light-years away <a href="https://earthsky.org/constellations/fornax-the-furnace-galaxy-hubble-ultra-deep-field/">toward Fornax</a>, the southern constellation of the Furnace. <a href="https://science.nasa.gov/asset/roman/fornax-a/">Captured here in exquisite detail</a> by the <a href="https://science.nasa.gov/mission/roman-space-telescope/">Nancy Grace Roman Space Telescope</a>, astronomers suspect the giant galaxy of colliding with smaller neighbor NGC 1317 just above and left of the large galaxy's center, and producing far flung <a href="https://science.nasa.gov/image-article/apod-2008-june-19-the-star-streams-of-ngc-5907/">star streams</a> in loops and shells. Light from their close encounter would <a href="http://chandra.harvard.edu/photo/cosmic_lookback.html">have reached Earth</a> some 100 million years ago. <a href="https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/">In the sharp Roman image</a><a>, the central regions of NGC 1316 and NGC 1317 appear separated by over 100,000 light-years. </a><a href="https://science.nasa.gov/asset/hubble/the-dusty-galaxy-ngc-1316/">Complex dust lanes</a> visible within also indicate that NGC 1316 is itself the result of a merger of galaxies in the distant past. Found on the outskirts of the <a href="http://www.atlasoftheuniverse.com/galgrps/for.html">Fornax galaxy cluster</a>, NGC 1316 is known as Fornax A. One of the visually brightest of the Fornax cluster galaxies it is one of the strongest and largest celestial radio sources with radio emission <a href="https://science.nasa.gov/image-article/apod-2005-june-28-the-giant-radio-lobes-of-fornax-a/">extending well beyond</a> this nearly one degree wide field-of-view. Brighter, foreground stars in the field are marked by Roman's characteristic <a href="https://shallowsky.com/blog/science/astro/roman-telescope-spider.html">12 spike diffraction</a> pattern.<br><br><strong>Tomorrow's picture: </strong>family portrait<br><br><a href="///Users/jtbonnel/Desktop/apodT/ap261210.html"></a>
+<strong>Explanation:</strong> An example of violence on a cosmic scale, enormous <a href="https://science.nasa.gov/universe/galaxies/types/#lenticular-galaxies">lenticular</a> galaxy NGC 1316 lies about 60 million light-years away <a href="https://earthsky.org/constellations/fornax-the-furnace-galaxy-hubble-ultra-deep-field/">toward Fornax</a>, the southern constellation of the Furnace. <a href="https://science.nasa.gov/asset/roman/fornax-a/">Captured here in exquisite detail</a> by the <a href="https://science.nasa.gov/mission/roman-space-telescope/">Nancy Grace Roman Space Telescope</a>, astronomers suspect the giant galaxy of colliding with smaller neighbor NGC 1317 just above and left of the large galaxy&#x27;s center, and producing far flung <a href="https://science.nasa.gov/image-article/apod-2008-june-19-the-star-streams-of-ngc-5907/">star streams</a> in loops and shells. Light from their close encounter would <a href="http://chandra.harvard.edu/photo/cosmic_lookback.html">have reached Earth</a> some 100 million years ago. <a href="https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/">In the sharp Roman image</a><a>, the central regions of NGC 1316 and NGC 1317 appear separated by over 100,000 light-years. </a><a href="https://science.nasa.gov/asset/hubble/the-dusty-galaxy-ngc-1316/">Complex dust lanes</a> visible within also indicate that NGC 1316 is itself the result of a merger of galaxies in the distant past. Found on the outskirts of the <a href="http://www.atlasoftheuniverse.com/galgrps/for.html">Fornax galaxy cluster</a>, NGC 1316 is known as Fornax A. One of the visually brightest of the Fornax cluster galaxies it is one of the strongest and largest celestial radio sources with radio emission <a href="https://science.nasa.gov/image-article/apod-2005-june-28-the-giant-radio-lobes-of-fornax-a/">extending well beyond</a> this nearly one degree wide field-of-view. Brighter, foreground stars in the field are marked by Roman&#x27;s characteristic <a href="https://shallowsky.com/blog/science/astro/roman-telescope-spider.html">12 spike diffraction</a> pattern.<br><br><strong>Tomorrow&#x27;s picture: </strong>family portrait<br><br><a href="///Users/jtbonnel/Desktop/apodT/ap261210.html"></a>
 <p> <center>
 
 
@@ -96,7 +96,7 @@ Image: NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph
 | &gt;
 
 <hr><p>
-<b> Authors & editors: </b>
+<b> Authors &amp; editors: </b>
 Jerry Bonnell, Cecilia Chirenti, Robert Nemiroff, Keighley Rockcliffe<br>
 <b>NASA Official: </b> Dana Bolles<a href="https://science.nasa.gov/apod/about-apod/">Specific rights apply</a>.<br>
 <a href="http://www.nasa.gov/about/highlights/HP_Privacy.html">NASA Web
@@ -105,7 +105,7 @@ Privacy Policy and Important Notices</a><br>
 <a href="http://astrophysics.gsfc.nasa.gov/">ASD</a> at
 <a href="http://www.nasa.gov/">NASA</a> /
 <a href="http://www.nasa.gov/centers/goddard/">GSFC</a>
-<br><b>&</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
+<br><b>&amp;</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
 </center>
 </body>
 </html>

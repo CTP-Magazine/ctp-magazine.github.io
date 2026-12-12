@@ -69,7 +69,7 @@ featured, along with a brief explanation written by a professional astronomer.
 <center>
 <b> Northern Mercury from BepiColombo </b> <br>
 
-<b>Image Credit &
+<b>Image Credit &amp;
 <a href="https://science.nasa.gov/apod/about-apod/">Copyright</a>:</b>
 
 <a href="https://www.esa.int/missions/about-us/directorates/science/bepicolombo">ESA/BepiColombo/MTM</a><br>License: <a href="https://creativecommons.org/licenses/by-sa/3.0/igo/">CC BY-SA 3.0 IGO</a>
@@ -79,10 +79,10 @@ featured, along with a brief explanation written by a professional astronomer.
 
 <b> Explanation: </b>
 
-<strong>Explanation:</strong> <a href="https://www.esa.int/media/mercury-s-shadowy-north-pole-revealed-by-m-cam-1">Mercury's shadowy north polar region</a> is captured in this spacecraft selfie. The image was taken by BepiColombo's Monitoring Camera 1 on 8 January 2025, during <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/top-three-images-from-bepicolombo-s-sixth-mercury-flyby">its sixth flyby</a> of the Solar System's innermost planet. Seen left of one of the spacecraft solar arrays are large craters along Mercury's terminator, the shadow boundary between planetary night and day. Located very near <a href="https://science.nasa.gov/image-article/apod-2012-december-1-northern-mercury/">Mercury's north pole itself</a>, the crater rim walls can cast permanent shadows on the crater floors. That creates some of the coldest places in the Solar System on the planet <a href="https://science.nasa.gov/mercury/">closest to the Sun</a>! On November 21, after an 8 year journey through the inner Solar System, <a href="https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge">the BepiColombo spacecraft</a> achieved orbit around Mercury. That makes it only the second <a href="https://science.nasa.gov/image-article/apod-2026-june-13-interplanetary-earth/">spacecraft from Earth</a> to do so, following the <a href="https://science.nasa.gov/mission/messenger/">MESSENGER mission</a> that reached Mercury orbit in 2011. This December, BepiColombo will release two separate Mercury orbiters to explore the <a href="https://www.smithsonianmag.com/science-nature/the-seven-most-amazing-discoveries-weve-made-by-exploring-mercury-180984109/">still enigmatic</a> world, ESA's <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/mercury-planetary-orbiter">Mercury Planetary Orbiter</a> and JAXA's <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/mercury-magnetospheric-orbiter-mio">Mercury Magnetospheric Orbiter</a>.<br><br><strong>Tomorrow's picture:</strong> MESSENGER's First Day
+<strong>Explanation:</strong> <a href="https://www.esa.int/media/mercury-s-shadowy-north-pole-revealed-by-m-cam-1">Mercury's shadowy north polar region</a> is captured in this spacecraft selfie. The image was taken by BepiColombo&#x27;s Monitoring Camera 1 on 8 January 2025, during <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/top-three-images-from-bepicolombo-s-sixth-mercury-flyby">its sixth flyby</a> of the Solar System&#x27;s innermost planet. Seen left of one of the spacecraft solar arrays are large craters along Mercury&#x27;s terminator, the shadow boundary between planetary night and day. Located very near <a href="https://science.nasa.gov/image-article/apod-2012-december-1-northern-mercury/">Mercury's north pole itself</a>, the crater rim walls can cast permanent shadows on the crater floors. That creates some of the coldest places in the Solar System on the planet <a href="https://science.nasa.gov/mercury/">closest to the Sun</a>! On November 21, after an 8 year journey through the inner Solar System, <a href="https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge">the BepiColombo spacecraft</a> achieved orbit around Mercury. That makes it only the second <a href="https://science.nasa.gov/image-article/apod-2026-june-13-interplanetary-earth/">spacecraft from Earth</a> to do so, following the <a href="https://science.nasa.gov/mission/messenger/">MESSENGER mission</a> that reached Mercury orbit in 2011. This December, BepiColombo will release two separate Mercury orbiters to explore the <a href="https://www.smithsonianmag.com/science-nature/the-seven-most-amazing-discoveries-weve-made-by-exploring-mercury-180984109/">still enigmatic</a> world, ESA&#x27;s <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/mercury-planetary-orbiter">Mercury Planetary Orbiter</a> and JAXA&#x27;s <a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/mercury-magnetospheric-orbiter-mio">Mercury Magnetospheric Orbiter</a>.<br><br><strong>Tomorrow&#x27;s picture:</strong> MESSENGER&#x27;s First Day
 <p> <center>
 
-<b> Tomorrow's picture: </b><a href="https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/">APOD: 2026 December 5 &#8211; MESSENGER&#8217;s First Day</a>
+<b> Tomorrow&#x27;s picture: </b><a href="https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/">APOD: 2026 December 5 &#8211; MESSENGER&#8217;s First Day</a>
 
 <p> <hr>
 <a href="https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/">&lt;</a>
@@ -97,7 +97,7 @@ featured, along with a brief explanation written by a professional astronomer.
 | <a href="https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/">&gt;</a>
 
 <hr><p>
-<b> Authors & editors: </b>
+<b> Authors &amp; editors: </b>
 Jerry Bonnell, Cecilia Chirenti, Robert Nemiroff, Keighley Rockcliffe<br>
 <b>NASA Official: </b> Dana Bolles<a href="https://science.nasa.gov/apod/about-apod/">Specific rights apply</a>.<br>
 <a href="http://www.nasa.gov/about/highlights/HP_Privacy.html">NASA Web
@@ -106,7 +106,7 @@ Privacy Policy and Important Notices</a><br>
 <a href="http://astrophysics.gsfc.nasa.gov/">ASD</a> at
 <a href="http://www.nasa.gov/">NASA</a> /
 <a href="http://www.nasa.gov/centers/goddard/">GSFC</a>
-<br><b>&</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
+<br><b>&amp;</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
 </center>
 </body>
 </html>

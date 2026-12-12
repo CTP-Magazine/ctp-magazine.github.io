@@ -25,7 +25,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment during Artemis II, established a Moon Base Program, and marked more than 25 years of continuous human presence on the International Space Station. NASA work done under her leadership has advanced humanity’s capabilities to live and work in deep space as the agency prepares for crewed missions to the lunar surface and eventually Mars.&nbsp;</p>
+<p class="wp-block-paragraph">Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment during Artemis II, established a Moon Base Program, and marked more than 25 years of continuous human presence on the International Space Station. NASA work done under her leadership has advanced humanity’s capabilities to live and work in deep space as the agency prepares for crewed missions to the lunar surface and eventually Mars. </p>
 
 
 
@@ -49,7 +49,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">As a science researcher, her work focused on physical processes in terrestrial and planetary volcanology, atmospheric transport and diffusion processes, and geologic mass movements. She also contributed to many NASA-sponsored Venus mission concept-formulation studies, serving as principal investigator for the DAVINCI (Deep Atmosphere Venus Investigation of Noble gases, Chemistry, and Imaging) mission until her move to headquarters.&nbsp;</p>
+<p class="wp-block-paragraph">As a science researcher, her work focused on physical processes in terrestrial and planetary volcanology, atmospheric transport and diffusion processes, and geologic mass movements. She also contributed to many NASA-sponsored Venus mission concept-formulation studies, serving as principal investigator for the DAVINCI (Deep Atmosphere Venus Investigation of Noble gases, Chemistry, and Imaging) mission until her move to headquarters. </p>
 
 
 
@@ -69,7 +69,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">George Alderman / Rachel Kraft<br>Headquarters, Washington<br>202-358-1600<br><a href="mailto:george.c.alderman@nasa.gov">george.c.alderman@nasa.gov</a> / <a href="mailto:rachel.c.kraft@nasa.gov">rachel.c.kraft@nasa.gov</a>&nbsp;</p>
+<p class="wp-block-paragraph">George Alderman / Rachel Kraft<br>Headquarters, Washington<br>202-358-1600<br><a href="mailto:george.c.alderman@nasa.gov">george.c.alderman@nasa.gov</a> / <a href="mailto:rachel.c.kraft@nasa.gov">rachel.c.kraft@nasa.gov</a> </p>
 
 
 <div id="" class="nasa-gb-align-full width-full maxw-full padding-x-3 padding-y-0 article_a hds-module hds-module-full alignfull wp-block-nasa-blocks-credits-and-details">

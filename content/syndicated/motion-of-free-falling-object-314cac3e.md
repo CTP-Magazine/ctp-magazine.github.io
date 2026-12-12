@@ -39,7 +39,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">An object that falls through a vacuum is subjected to only one external&nbsp;force,&nbsp;the gravitational force, expressed as the&nbsp;weight&nbsp;of the object. An object that is moving only because of the action of gravity is said to be&nbsp;<strong>free falling</strong>&nbsp;and its motion is described by Newton’s&nbsp;second law&nbsp;of motion. With algebra we can&nbsp;solve&nbsp;for the&nbsp;<strong>acceleration</strong>&nbsp;of a free falling object. The acceleration is constant and equal to the gravitational acceleration&nbsp;<strong>g</strong>&nbsp;which is 9.8 meters per square second at sea level on the Earth. The weight, size, and shape of the object are not a factor in describing a free fall. In a vacuum, a beach ball falls with the same acceleration as an airliner. Knowing the acceleration, we can&nbsp;determine&nbsp;the&nbsp;velocity and location&nbsp;of any free falling object at any time using the following equations.</p>
+<p class="wp-block-paragraph">An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be <strong>free falling</strong> and its motion is described by Newton’s second law of motion. With algebra we can solve for the <strong>acceleration</strong> of a free falling object. The acceleration is constant and equal to the gravitational acceleration <strong>g</strong> which is 9.8 meters per square second at sea level on the Earth. The weight, size, and shape of the object are not a factor in describing a free fall. In a vacuum, a beach ball falls with the same acceleration as an airliner. Knowing the acceleration, we can determine the velocity and location of any free falling object at any time using the following equations.</p>
 
 
 
@@ -51,7 +51,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">where&nbsp;<strong>a</strong>&nbsp;is the acceleration,&nbsp;<strong>V</strong>&nbsp;is the velocity, and&nbsp;<strong>X</strong>&nbsp;is the displacement from an initial location. If the object falls through the&nbsp;atmosphere,&nbsp;there is an additional&nbsp;drag force&nbsp;acting on the object and the&nbsp;physics&nbsp;involved with&nbsp;describing&nbsp;the motion of the object is more complex.</p>
+<p class="wp-block-paragraph">where <strong>a</strong> is the acceleration, <strong>V</strong> is the velocity, and <strong>X</strong> is the displacement from an initial location. If the object falls through the atmosphere, there is an additional drag force acting on the object and the physics involved with describing the motion of the object is more complex.</p>
 
 
 
@@ -75,7 +75,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">The remarkable observation that all free falling objects fall at the same rate was first proposed by&nbsp;<strong>Galileo,</strong>&nbsp;nearly 400 years ago. Galileo conducted experiments using a ball on an inclined plane to determine the relationship between the time and distance traveled. He found that the distance depended on the square of the time and that the velocity increased as the ball moved down the incline. The relationship was the same regardless of the mass of the ball used in the experiment. The story that Galileo demonstrated his findings by dropping two cannon balls off the Leaning Tower of Pisa is just a legend. However, if the experiment had been attempted, he would have observed that one ball hit before the other! Falling cannon balls are not actually free falling – they are subject to&nbsp;air resistance&nbsp;and would fall at different&nbsp;terminal velocities.</p>
+<p class="wp-block-paragraph">The remarkable observation that all free falling objects fall at the same rate was first proposed by <strong>Galileo,</strong> nearly 400 years ago. Galileo conducted experiments using a ball on an inclined plane to determine the relationship between the time and distance traveled. He found that the distance depended on the square of the time and that the velocity increased as the ball moved down the incline. The relationship was the same regardless of the mass of the ball used in the experiment. The story that Galileo demonstrated his findings by dropping two cannon balls off the Leaning Tower of Pisa is just a legend. However, if the experiment had been attempted, he would have observed that one ball hit before the other! Falling cannon balls are not actually free falling – they are subject to air resistance and would fall at different terminal velocities.</p>
 
 
 <div id="" class="nasa-gb-align-center nasa-button-link padding-y-1 padding-x-0 hds-module aligncenter wp-block-nasa-blocks-related-link">

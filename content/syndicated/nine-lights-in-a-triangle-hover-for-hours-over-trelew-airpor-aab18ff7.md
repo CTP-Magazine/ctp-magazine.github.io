@@ -18,7 +18,7 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.ufosightingsdaily.com/">UFO Sightings Daily</a> &middot; December 4, 2026 &middot; via UFO Sightings Daily</p>
 
-<p>100% authentic photos, above screenshot added sharpness only. Date of sighting: November 25, 2026, about 11:00 PM Location of sighting: Trelew, Argentina, near Almirante Zar Airport Source: https://www.elchubut.com.ar/trelew/2026-11-26-19-2-0-avistaron-presuntos-ovni-suspendidos-varias-horas-en-la-zona-del-aeropuerto-de-trelew Now this is an incredible one. On the night of November 25, 2026, a strange luminous object parked itself in the sky over Trelew, Argentina, right near the airport, and it stayed there for hours!</p>
+<p>100% authentic photos, above screenshot added sharpness only. Date of sighting: November 25, 2026, about 11:00 PM Location of sighting: Trelew, Argentina, near Almirante Zar Airport Source: <a href="https://www.elchubut.com.ar/trelew/2026-11-26-19-2-0-avistaron-presuntos-ovni-suspendidos-varias-horas-en-la-zona-del-aeropuerto-de-trelew" target="_blank" rel="noopener">https://www.elchubut.com.ar/trelew/2026-11-26-19-2-0-avistaron-presuntos-ovni-suspendidos-varias-horas-en-la-zona-del-aeropuerto-de-trelew</a> Now this is an incredible one. On the night of November 25, 2026, a strange luminous object parked itself in the sky over Trelew, Argentina, right near the airport, and it stayed there for hours!</p>
 
 <p>Look at the details in this report. A private security guard named Luis was working near the northern entrance to the city when his wife called him around 11 PM, she had just spotted something in the sky she had never seen before.</p>
 

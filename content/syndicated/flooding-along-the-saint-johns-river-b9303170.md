@@ -227,7 +227,7 @@ image_source_label: "Wikimedia Commons"
 </p></div>
 </p></div>
 </p></div>
-<h2 class="wp-block-heading">References &#038; Resources</h2>
+<h2 class="wp-block-heading">References &amp; Resources</h2>
 <ul class="wp-block-list">
 <li>NASA Disasters Program (2026, December) <a href="https://gis.earthdata.nasa.gov/portal/home/group.html?sortField=added&#038;sortOrder=desc&#038;id=79d233af7658438b97377da2d221f018#content" rel="noopener">Florida Flooding December 2026</a>. Accessed December 7, 2026.</li>
 <li>National Water Prediction Service (2026, December 7) <a href="https://water.noaa.gov/gauges/snff1#hg=official" rel="noopener">St. Johns River near Sanford</a>. Accessed December 7, 2026.</li>

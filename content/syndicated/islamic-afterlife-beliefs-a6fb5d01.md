@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.near-death.com/">Kevin Williams</a> &middot; November 14, 2026 &middot; via Near-Death Experiences and the Afterlife</p>
 
-<p>This site uses affiliate links to Amazon.com Books for which IANDS can earn an affiliate commission if you click on those links and make purchases through them. 1. Introduction to Islamic Afterlife Beliefs Islamic beliefs about the afterlife have developed over more than fourteen centuries, beginning with the revelations of the Qur&#x27;an in the 7th […]</p>
+<p>This site uses affiliate links to &lt;a href=&quot;<a href="https://Amazon.com&amp;quot" target="_blank" rel="noopener">https://Amazon.com&amp;quot</a>; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;<a href="https://Amazon.com" target="_blank" rel="noopener">Amazon.com</a>&lt;/a&gt; Books for which IANDS can earn an affiliate commission if you click on those links and make purchases through them. 1. Introduction to Islamic Afterlife Beliefs Islamic beliefs about the afterlife have developed over more than fourteen centuries, beginning with the revelations of the Qur&#x27;an in the 7th […]</p>
 
 <p class="synd-source">Originally published by <a href="https://www.near-death.com/">Kevin Williams</a>. Read the full story at <a href="https://near-death.com/islamic-afterlife-beliefs/">Kevin Williams</a>.</p>

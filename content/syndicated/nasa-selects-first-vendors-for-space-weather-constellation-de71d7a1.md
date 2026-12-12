@@ -49,7 +49,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">“This is a new way of doing NASA science,” said Nicki Rayl, deputy director of the Heliophysics Division at NASA Headquarters. “With commercial spacecraft and launch services, we can deliver more science faster and with considerable savings.”&nbsp;</p>
+<p class="wp-block-paragraph">“This is a new way of doing NASA science,” said Nicki Rayl, deputy director of the Heliophysics Division at NASA Headquarters. “With commercial spacecraft and launch services, we can deliver more science faster and with considerable savings.” </p>
 
 
 

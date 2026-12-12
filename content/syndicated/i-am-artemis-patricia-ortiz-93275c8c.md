@@ -67,7 +67,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">A native of Los Angeles, Ortiz earned a bachelor&#8217;s degree in aerospace engineering from the University of California San Diego in La Jolla, California, where she also competed in cross-country and track and field.</p>
+<p class="wp-block-paragraph">A native of Los Angeles, Ortiz earned a bachelor’s degree in aerospace engineering from the University of California San Diego in La Jolla, California, where she also competed in cross-country and track and field.</p>
 
 
 
@@ -115,7 +115,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">“The next Artemis missions are not only an opportunity for humans to return to the Moon, but also to establish the foundation for a sustained presence there,” Ortiz said. “The idea that NASA will help lead humanity’s long-term presence on the Moon is incredible to me. I can&#8217;t wait to support those future operations.”</p>
+<p class="wp-block-paragraph">“The next Artemis missions are not only an opportunity for humans to return to the Moon, but also to establish the foundation for a sustained presence there,” Ortiz said. “The idea that NASA will help lead humanity’s long-term presence on the Moon is incredible to me. I can’t wait to support those future operations.”</p>
 
 
 

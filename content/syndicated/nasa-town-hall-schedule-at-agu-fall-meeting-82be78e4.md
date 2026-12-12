@@ -27,7 +27,7 @@ image_source_label: "Wikimedia Commons"
 <tbody>
 <tr>
 <td>11:45 AM</td>
-<td><strong><strong><strong>Opening Plenary: From Earth to Space: NASA Science &#038; Roman Telescope First Look Observations</strong></strong></strong></td>
+<td><strong><strong><strong>Opening Plenary: From Earth to Space: NASA Science &amp; Roman Telescope First Look Observations</strong></strong></strong></td>
 <td>NASA Administrator Jared Isaacman [NASA HQ]</td>
 <td>158 – South MC</td>
 </tr>

@@ -35,7 +35,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">An object that&nbsp;<strong>falls through a vacuum</strong>&nbsp;is subjected to only one external&nbsp;force, the gravitational force, expressed as the&nbsp;weight&nbsp;of the object. The&nbsp;weight equation&nbsp;defines the weight&nbsp;<strong>W</strong>&nbsp;to be equal to the mass of the object&nbsp;<strong>m</strong>&nbsp;times the gravitational acceleration&nbsp;<strong>g</strong>:</p>
+<p class="wp-block-paragraph">An object that <strong>falls through a vacuum</strong> is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight <strong>W</strong> to be equal to the mass of the object <strong>m</strong> times the gravitational acceleration <strong>g</strong>:</p>
 
 
 
@@ -47,11 +47,11 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">the value of&nbsp;<strong>g</strong>&nbsp;is 9.8 meters per square second on the surface of the earth. The gravitational acceleration&nbsp;<strong>g</strong>&nbsp;decreases with the square of the distance from the center of the earth. But for many practical problems, we can assume this factor to be a constant. An object that moves because of the action of gravity alone is said to be&nbsp;<strong>free falling</strong>. If the object falls through the&nbsp;atmosphere,&nbsp;there is an additional&nbsp;drag force&nbsp;acting on the object and the&nbsp;physics&nbsp;involved with the motion of the object is more complex.</p>
+<p class="wp-block-paragraph">the value of <strong>g</strong> is 9.8 meters per square second on the surface of the earth. The gravitational acceleration <strong>g</strong> decreases with the square of the distance from the center of the earth. But for many practical problems, we can assume this factor to be a constant. An object that moves because of the action of gravity alone is said to be <strong>free falling</strong>. If the object falls through the atmosphere, there is an additional drag force acting on the object and the physics involved with the motion of the object is more complex.</p>
 
 
 
-<p class="wp-block-paragraph">The motion of any moving object is described by Newton’s&nbsp;second law of motion, force&nbsp;<strong>F</strong>&nbsp;equals mass&nbsp;<strong>m</strong>&nbsp;times acceleration&nbsp;<strong>a</strong>:</p>
+<p class="wp-block-paragraph">The motion of any moving object is described by Newton’s second law of motion, force <strong>F</strong> equals mass <strong>m</strong> times acceleration <strong>a</strong>:</p>
 
 
 
@@ -67,7 +67,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">For a free falling object, the&nbsp;<strong>net external force</strong>&nbsp;is just the weight of the object:</p>
+<p class="wp-block-paragraph">For a free falling object, the <strong>net external force</strong> is just the weight of the object:</p>
 
 
 
@@ -87,7 +87,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">The&nbsp;<strong>acceleration</strong>&nbsp;of the object equals the gravitational acceleration. The mass, size, and shape of the object are not a factor in describing the motion of the object. So all objects, regardless of size or shape or weight, free fall with the same acceleration. In a vacuum, a beach ball falls at the same rate as an airliner. Knowing the acceleration, we can&nbsp;determine&nbsp;the&nbsp;velocity and location&nbsp;of any free falling object at any time.</p>
+<p class="wp-block-paragraph">The <strong>acceleration</strong> of the object equals the gravitational acceleration. The mass, size, and shape of the object are not a factor in describing the motion of the object. So all objects, regardless of size or shape or weight, free fall with the same acceleration. In a vacuum, a beach ball falls at the same rate as an airliner. Knowing the acceleration, we can determine the velocity and location of any free falling object at any time.</p>
 
 
 
@@ -95,7 +95,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">The remarkable observation that all free falling objects fall with the same acceleration was first proposed by&nbsp;<strong>Galileo Galilei</strong>&nbsp;nearly 400 years ago. Galileo conducted experiments using a ball on an inclined plane to determine the relationship between the time and distance traveled. He found that the distance depended on the&nbsp;square of the time&nbsp;and that the velocity increased as the ball moved down the incline. The relationship was the same regardless of the mass of the ball used in the experiment. The experiment was successful because he was using a ball for the falling object and the friction between the ball and the plane was much smaller than the gravitational force. He also used a very shallow incline, so the velocity was small and the drag on the ball was very small compared to the gravitational force. (The story that Galileo demonstrated his findings by dropping two cannon balls off the Leaning Tower of Pisa is just a legend.)</p>
+<p class="wp-block-paragraph">The remarkable observation that all free falling objects fall with the same acceleration was first proposed by <strong>Galileo Galilei</strong> nearly 400 years ago. Galileo conducted experiments using a ball on an inclined plane to determine the relationship between the time and distance traveled. He found that the distance depended on the square of the time and that the velocity increased as the ball moved down the incline. The relationship was the same regardless of the mass of the ball used in the experiment. The experiment was successful because he was using a ball for the falling object and the friction between the ball and the plane was much smaller than the gravitational force. He also used a very shallow incline, so the velocity was small and the drag on the ball was very small compared to the gravitational force. (The story that Galileo demonstrated his findings by dropping two cannon balls off the Leaning Tower of Pisa is just a legend.)</p>
 
 
 <div id="" class="nasa-gb-align-center nasa-button-link padding-y-1 padding-x-0 hds-module aligncenter wp-block-nasa-blocks-related-link">

@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=telekinesis&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; October 21, 2026 &middot; via Google News — telekinesis</p>
 
-<p>Mind and body control - how to channel your &#x27;internal telekinesis&#x27; Patient.info</p>
+<p>Mind and body control - how to channel your &#x27;internal telekinesis&#x27; &lt;a href=&quot;<a href="https://Patient.info&amp;quot" target="_blank" rel="noopener">https://Patient.info&amp;quot</a>; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;<a href="https://Patient.info" target="_blank" rel="noopener">Patient.info</a>&lt;/a&gt;</p>
 
 <p class="synd-source">Originally published by <a href="https://news.google.com/search?q=telekinesis&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a>. Read the full story at <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2xPODk5d3E0ZE9nYzVDR25XYXNHN0Z0WmtvN3UyWWFGTy04dWRyTmNscUpxd2JLMWtTaEp4TFdLWmRZTzByWDIxVm9keXZpTFB2MTN4WDVQaENsOHlIdVdNMERQNDBod3VVeGI2MWZfcXRzcVhlUGkwemdCNXZfU3JoT1RVbGFzME9jdFkxaER0RkRuWmpMbmVlMVpSbnVMeTdLbzIzbWh4UQ?oc=5">Google News</a>.</p>

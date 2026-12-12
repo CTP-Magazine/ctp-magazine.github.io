@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=ancient%20civilizations&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 2, 2026 &middot; via Google News — ancient civilizations</p>
 
-<p>From Sumer to Homer: How Ancient Civilizations Imagined the Faces of Their Gods GreekReporter.com</p>
+<p>From Sumer to Homer: How Ancient Civilizations Imagined the Faces of Their Gods &lt;a href=&quot;<a href="https://GreekReporter.com&amp;quot" target="_blank" rel="noopener">https://GreekReporter.com&amp;quot</a>; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;<a href="https://GreekReporter.com" target="_blank" rel="noopener">GreekReporter.com</a>&lt;/a&gt;</p>
 
 <p class="synd-source">Originally published by <a href="https://news.google.com/search?q=ancient%20civilizations&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a>. Read the full story at <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBPNklBbGZIRTdQUDY3a2hCUU5URGZXcWdrYWtnWUg2SjBCWUV0MFVqMHJpZFNPdUNKR3dMNkNNUkwzcE1ZZlA3RGV5R001bUxLb1FkeHZ3TWo2cnBEOGxqc1lRV0VMb1UwQVJqYVc3Vl9BdDVrOGRkb01vRGZ0MGM?oc=5">Google News</a>.</p>

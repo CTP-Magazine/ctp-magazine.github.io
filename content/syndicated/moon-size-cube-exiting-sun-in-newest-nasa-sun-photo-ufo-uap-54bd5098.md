@@ -20,7 +20,7 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.ufosightingsdaily.com/">UFO Sightings Daily</a> &middot; December 7, 2026 &middot; via UFO Sightings Daily</p>
 
-<p>All original, only added lighting, deepening, sharpness. Date of discovery: Dec 6, 2026 Location of discovery: Earths sun Source photo: https://soho.nascom.nasa.gov/data/REPROCESSING/Completed/2026/eit171/20261206/20261206_1300_eit171_1024.jpg Hey all, I was looking over some sun photos today from NASA/SOHO indexes and came across one that was a bit off.</p>
+<p>All original, only added lighting, deepening, sharpness. Date of discovery: Dec 6, 2026 Location of discovery: Earths sun Source photo: <a href="https://soho.nascom.nasa.gov/data/REPROCESSING/Completed/2026/eit171/20261206/20261206_1300_eit171_1024.jpg" target="_blank" rel="noopener">https://soho.nascom.nasa.gov/data/REPROCESSING/Completed/2026/eit171/20261206/20261206_1300_eit171_1024.jpg</a> Hey all, I was looking over some sun photos today from NASA/SOHO indexes and came across one that was a bit off.</p>
 
 <p>This particular photo had a cube in it and I just couldn&#x27;t see the whole cube and wondered why? I took the photo, enlarged it and dropped it into my photo program Photoscape X on the mac. This helped zoom in where I discovered that its not over the sun, its inside the sun.</p>
 

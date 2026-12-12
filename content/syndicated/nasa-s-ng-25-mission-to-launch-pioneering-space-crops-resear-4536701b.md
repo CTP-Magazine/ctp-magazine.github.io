@@ -40,7 +40,7 @@ image_source_label: "Wikimedia Commons"
 <div id="about" class="hds-module hds-module-full alignfull wp-block-nasa-blocks-listicle" id="about">
 <div class="hds-listicle bg-spacesuit-white maxw-full width-full padding-0 color-mode-dark nasa-gb-align-full">
 <div class="hds-listicle-wrapper padding-y-4 padding-x-3">
-<h2 class="hds-listicle-heading">Biological &#038; Physical Sciences Division </h2>
+<h2 class="hds-listicle-heading">Biological &amp; Physical Sciences Division </h2>
 <div class="grid-row grid-gap-2">
 <div class="grid-col-12 listicle-layout-basic">
 <ul>

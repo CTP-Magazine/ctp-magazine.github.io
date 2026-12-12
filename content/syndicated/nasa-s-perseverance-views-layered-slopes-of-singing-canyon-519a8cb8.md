@@ -160,7 +160,7 @@ image_source_label: "Wikimedia Commons"
 </div>
 <p class="wp-block-paragraph">Figure A is a natural-color version of the mosaic, processed to show the landscape approximately as the human eye would see it.</p>
 <p class="wp-block-paragraph">NASA’s Jet Propulsion Laboratory, a division of Caltech in Pasadena, California, built and manages operations of the Perseverance Mars rover for the agency’s Science Mission Directorate in Washington. Arizona State University in Tempe leads the operations of the Mastcam-Z instrument, working in collaboration with Malin Space Science Systems in San Diego on the design, fabrication, testing, and operation of the cameras, and in consultation with the Niels Bohr Institute of the University of Copenhagen, which provided the camera calibration targets.</p>
-<p class="wp-block-paragraph">More information about Perseverance is available at https://science.nasa.gov/mission/mars-2020-perseverance/.</p>
+<p class="wp-block-paragraph">More information about Perseverance is available at <a href="https://science.nasa.gov/mission/mars-2020-perseverance/" target="_blank" rel="noopener">https://science.nasa.gov/mission/mars-2020-perseverance/</a>.</p>
 <div id="" class="hds-topic-cards nasa-gb-align-full maxw-full width-full padding-y-6 padding-x-3 color-mode-dark hds-module hds-module-full alignfull wp-block-nasa-blocks-topic-cards">
 <div class="grid-container grid-container-block-lg padding-x-0">
 <div class="grid-row flex-align-center margin-bottom-3">

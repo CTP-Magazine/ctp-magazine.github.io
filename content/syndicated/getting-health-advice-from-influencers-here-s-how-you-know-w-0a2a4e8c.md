@@ -22,7 +22,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p>&#8220; It costs money to see a doctor, right? It takes time,&#8221; she said. &#8220; And then maybe you get three, four questions answered. You get 15 minutes of time. Versus social media &#8212;  I have thousands of videos online answering all sorts of questions, and there&#8217;s thousands of doctors doing the same thing.&#8221;</p>
+<p>“ It costs money to see a doctor, right? It takes time,” she said. “ And then maybe you get three, four questions answered. You get 15 minutes of time. Versus social media —  I have thousands of videos online answering all sorts of questions, and there’s thousands of doctors doing the same thing.”</p>
 
 
 
@@ -30,7 +30,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p>&#8220;You might have a MD who&#8217;s got years of experience, and then you scroll to the next video and it&#8217;s a life coach who has sort of made up their own credentials and is offering their own advice,&#8221; said Dylan Scott, a reporter for Vox who&#8217;s covered <a href="https://www.vox.com/good-medicine-newsletter/487970/health-and-wellness-social-media-influencers-pew-report">the rise of medical influencers</a>. There&#8217;s no fast, foolproof way to vet medical info online, Scott said. But one easy first step?</p>
+<p>“You might have a MD who’s got years of experience, and then you scroll to the next video and it’s a life coach who has sort of made up their own credentials and is offering their own advice,” said Dylan Scott, a reporter for Vox who’s covered <a href="https://www.vox.com/good-medicine-newsletter/487970/health-and-wellness-social-media-influencers-pew-report">the rise of medical influencers</a>. There’s no fast, foolproof way to vet medical info online, Scott said. But one easy first step?</p>
 
 
 
@@ -39,12 +39,12 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p>Get in the habit of asking, &#8220;Who is telling me this information?&#8221;</p>
+<p>Get in the habit of asking, “Who is telling me this information?”</p>
 
 
 
 
-<p>&#8220; First and foremost, check the credentials,&#8221; he said. Click through the links in an influencer&#8217;s bio to evaluate their education and background. See whether they&#8217;re making money on specific products. &#8220;That, at least, will put you on the path of thinking about these things in a little more rigorous way,&#8221; Scott said.</p>
+<p>“ First and foremost, check the credentials,” he said. Click through the links in an influencer’s bio to evaluate their education and background. See whether they’re making money on specific products. “That, at least, will put you on the path of thinking about these things in a little more rigorous way,” Scott said.</p>
 
 
 
@@ -60,12 +60,12 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p><em>HealthQ is a health series from reporters Cara Anthony and Blake Farmer, approachable guides to an unapproachable healthcare system. It&#8217;s a collaboration between Nashville Public Radio and KFF Health News.</em></p>
+<p><em>HealthQ is a health series from reporters Cara Anthony and Blake Farmer, approachable guides to an unapproachable healthcare system. It’s a collaboration between Nashville Public Radio and KFF Health News.</em></p>
 
 
 
 </div>
-<p><em><a href="https://kffhealthnews.org/about-us">KFF Health News</a> is a national newsroom that produces in-depth journalism about health issues and is one of the core operating programs at KFF&#8212;an independent source of health policy research, polling, and journalism. Learn more about <a href="https://www.kff.org/about-us">KFF</a>.</em></p>
-<p>This <a target="_blank" href="https://kffhealthnews.org/health-industry/healthq-influencers-wellness-advice-risks-social-media-instagram-tiktok/">article</a> first appeared on <a target="_blank" href="https://kffhealthnews.org">KFF Health News</a> and is republished here under a <a target="_blank" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License</a>.&nbsp;</p>
+<p><em><a href="https://kffhealthnews.org/about-us">KFF Health News</a> is a national newsroom that produces in-depth journalism about health issues and is one of the core operating programs at KFF—an independent source of health policy research, polling, and journalism. Learn more about <a href="https://www.kff.org/about-us">KFF</a>.</em></p>
+<p>This <a target="_blank" href="https://kffhealthnews.org/health-industry/healthq-influencers-wellness-advice-risks-social-media-instagram-tiktok/">article</a> first appeared on <a target="_blank" href="https://kffhealthnews.org">KFF Health News</a> and is republished here under a <a target="_blank" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License</a>. </p>
 
 <p class="synd-source">Originally published by <a href="https://kffhealthnews.org/">KFF Health News</a>. Read the original at <a href="https://kffhealthnews.org/health-industry/healthq-influencers-wellness-advice-risks-social-media-instagram-tiktok/">KFF Health News</a>.</p>

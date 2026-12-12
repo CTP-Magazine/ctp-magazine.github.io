@@ -35,7 +35,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">An object that is falling through the&nbsp;atmosphere&nbsp;is subjected to two external&nbsp;forces.&nbsp;The first force is the gravitational force, expressed as the&nbsp;weight&nbsp;of the object, and the second force is the aerodynamic&nbsp;drag&nbsp;of the object. The&nbsp;weight equation&nbsp;defines the weight&nbsp;<strong>W</strong>&nbsp;to be equal to the mass&nbsp;<strong>m</strong>&nbsp;of the object times the gravitational acceleration&nbsp;<strong>g</strong>:</p>
+<p class="wp-block-paragraph">An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight <strong>W</strong> to be equal to the mass <strong>m</strong> of the object times the gravitational acceleration <strong>g</strong>:</p>
 
 
 
@@ -47,11 +47,11 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">The value of&nbsp;<strong>g</strong>&nbsp;is 9.8 meters per square second on the surface of the earth. The gravitational acceleration decreases with the square of the distance from the center of the earth. But for most practical problems in the atmosphere, we can assume this factor is constant. If the object were falling in a vacuum, this would be the only&nbsp;force&nbsp;acting on the object. But in the atmosphere, the motion of a falling object is opposed by the aerodynamic&nbsp;drag. The&nbsp;drag equation&nbsp;tells us that drag&nbsp;<strong>D</strong>&nbsp;is equal to a&nbsp;drag coefficient&nbsp;<strong>Cd</strong>&nbsp;times one half the air&nbsp;density&nbsp;<strong>rho (ρ)</strong>&nbsp;times the&nbsp;velocity&nbsp;<strong>V</strong>&nbsp;squared times a reference&nbsp;area&nbsp;<strong>A</strong>&nbsp;on which the drag coefficient is based:</p>
+<p class="wp-block-paragraph">The value of <strong>g</strong> is 9.8 meters per square second on the surface of the earth. The gravitational acceleration decreases with the square of the distance from the center of the earth. But for most practical problems in the atmosphere, we can assume this factor is constant. If the object were falling in a vacuum, this would be the only force acting on the object. But in the atmosphere, the motion of a falling object is opposed by the aerodynamic drag. The drag equation tells us that drag <strong>D</strong> is equal to a drag coefficient <strong>Cd</strong> times one half the air density <strong>rho (ρ)</strong> times the velocity <strong>V</strong> squared times a reference area <strong>A</strong> on which the drag coefficient is based:</p>
 
 
 
-<p class="wp-block-paragraph"><em>On the figure at the top, and in the equation below, the density is expressed by the Greek symbol “rho”. The symbol looks like a script “p”. This is the standard symbol used by aeronautical engineers.&nbsp;</em></p>
+<p class="wp-block-paragraph"><em>On the figure at the top, and in the equation below, the density is expressed by the Greek symbol “rho”. The symbol looks like a script “p”. This is the standard symbol used by aeronautical engineers. </em></p>
 
 
 
@@ -63,7 +63,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">The motion of any moving object can be described by Newton’s&nbsp;second law&nbsp;of motion, force&nbsp;<strong>F</strong>&nbsp;equals mass&nbsp;<strong>m</strong>&nbsp;times acceleration&nbsp;<strong>a</strong>:</p>
+<p class="wp-block-paragraph">The motion of any moving object can be described by Newton’s second law of motion, force <strong>F</strong> equals mass <strong>m</strong> times acceleration <strong>a</strong>:</p>
 
 
 
@@ -79,7 +79,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">Weight and drag are&nbsp;<strong>forces</strong>&nbsp;which are&nbsp;vector quantities. The&nbsp;<strong>net external force</strong>&nbsp;is then equal to the&nbsp;difference&nbsp;of the weight and the drag forces:</p>
+<p class="wp-block-paragraph">Weight and drag are <strong>forces</strong> which are vector quantities. The <strong>net external force</strong> is then equal to the difference of the weight and the drag forces:</p>
 
 
 
@@ -99,7 +99,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">The&nbsp;<strong>drag force</strong>&nbsp;depends on the square of the velocity. So as the body accelerates its velocity and the drag increase. It quickly reaches a point where the drag is exactly equal to the weight. When drag is equal to weight, there is&nbsp;<strong>no net external force</strong>&nbsp;on the object, and the acceleration becomes zero. The object then falls at a constant velocity as described by Newton’s&nbsp;first law&nbsp;of motion. The constant velocity is called the&nbsp;terminal velocity.</p>
+<p class="wp-block-paragraph">The <strong>drag force</strong> depends on the square of the velocity. So as the body accelerates its velocity and the drag increase. It quickly reaches a point where the drag is exactly equal to the weight. When drag is equal to weight, there is <strong>no net external force</strong> on the object, and the acceleration becomes zero. The object then falls at a constant velocity as described by Newton’s first law of motion. The constant velocity is called the terminal velocity.</p>
 
 
 <div id="" class="nasa-gb-align-center nasa-button-link padding-y-1 padding-x-0 hds-module aligncenter wp-block-nasa-blocks-related-link">

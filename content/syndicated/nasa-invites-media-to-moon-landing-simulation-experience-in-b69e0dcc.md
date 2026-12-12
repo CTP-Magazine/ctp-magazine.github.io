@@ -21,7 +21,7 @@ image_source_label: "Wikimedia Commons"
 <div id="" class="padding-top-5 padding-bottom-3 width-full maxw-full hds-module hds-module-full alignfull wp-block-nasa-blocks-article-intro"><div class="width-full maxw-full article-header"><div class="margin-bottom-2 width-full maxw-full"><p class="label carbon-60 margin-0 margin-bottom-3 padding-0">2 min read</p><h1 class="display-48 margin-bottom-2">Preparations for Next Moonwalk Simulations Underway (and Underwater)</h1></div></div></div>
 
 
-<p class="wp-block-paragraph">Members of the media are invited to tour a new lunar landing simulation at NASA’s Ames Research Center in California&#8217;s Silicon Valley on Thursday, Oct. 29, and Friday, Oct. 30.</p>
+<p class="wp-block-paragraph">Members of the media are invited to tour a new lunar landing simulation at NASA’s Ames Research Center in California’s Silicon Valley on Thursday, Oct. 29, and Friday, Oct. 30.</p>
 
 
 
@@ -37,7 +37,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">The landing simulation at Ames was developed by NASA&#8217;s Johnson Space Center in Houston and integrated into <a href="https://www.nasa.gov/centers-and-facilities/ames/nasa-upgrades-vertical-motion-simulator-for-modern-mission-needs/">the recently upgraded simulator flight deck</a>.</p>
+<p class="wp-block-paragraph">The landing simulation at Ames was developed by NASA’s Johnson Space Center in Houston and integrated into <a href="https://www.nasa.gov/centers-and-facilities/ames/nasa-upgrades-vertical-motion-simulator-for-modern-mission-needs/">the recently upgraded simulator flight deck</a>.</p>
 
 
 
@@ -45,7 +45,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="has-text-align-center wp-block-paragraph">For more information about NASA&#8217;s Artemis program, visit:</p>
+<p class="has-text-align-center wp-block-paragraph">For more information about NASA’s Artemis program, visit:</p>
 
 
 

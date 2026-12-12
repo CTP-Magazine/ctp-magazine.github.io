@@ -69,7 +69,7 @@ featured, along with a brief explanation written by a professional astronomer.
 <center>
 <b> NGC 4449: Small Galaxy, Big Impact </b> <br>
 
-<b>Image Credit &
+<b>Image Credit &amp;
 <a href="https://science.nasa.gov/apod/about-apod/">Copyright</a>:</b>
 
 NASA, ESA, A. Aloisi (STScI/ESA), and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration
@@ -79,10 +79,10 @@ NASA, ESA, A. Aloisi (STScI/ESA), and the Hubble Heritage (STScI/AURA)-ESA/Hubbl
 
 <b> Explanation: </b>
 
-<strong>Explanation:</strong> Don’t judge a galaxy by its size. Our home galaxy, the <a href="http://imagine.gsfc.nasa.gov/features/cosmic/milkyway_info.html">Milky Way</a>, is about 100,000 <a href="https://science.nasa.gov/exoplanets/what-is-a-light-year/">light years</a> across. This huge expanse of space contains hundreds of billions of stars! The smallest galaxies, called <a href="https://esahubble.org/wordbank/dwarf-galaxy/">dwarf galaxies</a>, are about 1/10th the size of the Milky Way and only contain a few billion stars. They are also the <a href="https://www.eso.org/public/blog/little-galaxies-big-mysteries/">most common type of galaxy</a> in the whole universe. <a href="https://science.nasa.gov/asset/hubble/dwarf-galaxy-ngc-4449/">Today’s image</a> shows one such dwarf galaxy, <a href="https://science.nasa.gov/image-article/apod-2017-july-14-ngc-4449-close-up-of-a-small-galaxy/">NGC 4449</a>, captured by the <a href="https://science.nasa.gov/mission/hubble/">Hubble Space Telescope</a>. NGC 4449 and similar dwarf galaxies are <a href="https://science.nasa.gov/missions/hubble/nasas-hubble-uncovers-case-of-missing-oxygen-in-nearby-dwarf-galaxies/">missing more oxygen</a> than models predict. This suggests their <a href="https://esahubble.org/wordbank/stellar-wind/">stellar winds</a> and <a href="https://spaceplace.nasa.gov/supernova/en/">supernovae</a> are surprisingly effective at <a href="https://tenor.com/dLL7CwmYnWj.gif">blowing away</a> oxygen and other heavy elements. Turns out these tiny galaxies may play a big role in spreading heavy elements — the building blocks of stars, planets, and life — throughout the universe!<br><br><strong>Tomorrow's picture:</strong> a date in Poland
+<strong>Explanation:</strong> Don’t judge a galaxy by its size. Our home galaxy, the <a href="http://imagine.gsfc.nasa.gov/features/cosmic/milkyway_info.html">Milky Way</a>, is about 100,000 <a href="https://science.nasa.gov/exoplanets/what-is-a-light-year/">light years</a> across. This huge expanse of space contains hundreds of billions of stars! The smallest galaxies, called <a href="https://esahubble.org/wordbank/dwarf-galaxy/">dwarf galaxies</a>, are about 1/10th the size of the Milky Way and only contain a few billion stars. They are also the <a href="https://www.eso.org/public/blog/little-galaxies-big-mysteries/">most common type of galaxy</a> in the whole universe. <a href="https://science.nasa.gov/asset/hubble/dwarf-galaxy-ngc-4449/">Today’s image</a> shows one such dwarf galaxy, <a href="https://science.nasa.gov/image-article/apod-2017-july-14-ngc-4449-close-up-of-a-small-galaxy/">NGC 4449</a>, captured by the <a href="https://science.nasa.gov/mission/hubble/">Hubble Space Telescope</a>. NGC 4449 and similar dwarf galaxies are <a href="https://science.nasa.gov/missions/hubble/nasas-hubble-uncovers-case-of-missing-oxygen-in-nearby-dwarf-galaxies/">missing more oxygen</a> than models predict. This suggests their <a href="https://esahubble.org/wordbank/stellar-wind/">stellar winds</a> and <a href="https://spaceplace.nasa.gov/supernova/en/">supernovae</a> are surprisingly effective at <a href="https://tenor.com/dLL7CwmYnWj.gif">blowing away</a> oxygen and other heavy elements. Turns out these tiny galaxies may play a big role in spreading heavy elements — the building blocks of stars, planets, and life — throughout the universe!<br><br><strong>Tomorrow&#x27;s picture:</strong> a date in Poland
 <p> <center>
 
-<b> Tomorrow's picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-november-12-moon-venus-and-spica-meet/">APOD: 2026 November 12 &#8211; Moon, Venus and Spica Meet</a>
+<b> Tomorrow&#x27;s picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-november-12-moon-venus-and-spica-meet/">APOD: 2026 November 12 &#8211; Moon, Venus and Spica Meet</a>
 
 <p> <hr>
 <a href="https://science.nasa.gov/image-article/apod-2026-november-10-saturn-behind-the-moon/">&lt;</a>
@@ -97,7 +97,7 @@ NASA, ESA, A. Aloisi (STScI/ESA), and the Hubble Heritage (STScI/AURA)-ESA/Hubbl
 | <a href="https://science.nasa.gov/image-article/apod-2026-november-12-moon-venus-and-spica-meet/">&gt;</a>
 
 <hr><p>
-<b> Authors & editors: </b>
+<b> Authors &amp; editors: </b>
 Keighley Rockcliffe, Robert Nemiroff, Jerry Bonnell, Cecilia Chirenti<br>
 <b>NASA Official: </b> Dana Bolles<a href="https://science.nasa.gov/apod/about-apod/">Specific rights apply</a>.<br>
 <a href="http://www.nasa.gov/about/highlights/HP_Privacy.html">NASA Web
@@ -106,7 +106,7 @@ Privacy Policy and Important Notices</a><br>
 <a href="http://astrophysics.gsfc.nasa.gov/">ASD</a> at
 <a href="http://www.nasa.gov/">NASA</a> /
 <a href="http://www.nasa.gov/centers/goddard/">GSFC</a>
-<br><b>&</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
+<br><b>&amp;</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
 </center>
 </body>
 </html>

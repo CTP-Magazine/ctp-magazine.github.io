@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.near-death.com/">Kevin Williams</a> &middot; November 15, 2026 &middot; via Near-Death Experiences and the Afterlife</p>
 
-<p>This site uses affiliate links to Amazon.com Books for which IANDS can earn an affiliate commission if you click on those links and make purchases through them. 1. Introduction to Hindu Afterlife Beliefs Hinduism possesses one of the world&#x27;s oldest and most sophisticated traditions concerning death, the soul, reincarnation, karma, liberation, and the ultimate destiny […]</p>
+<p>This site uses affiliate links to &lt;a href=&quot;<a href="https://Amazon.com&amp;quot" target="_blank" rel="noopener">https://Amazon.com&amp;quot</a>; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;<a href="https://Amazon.com" target="_blank" rel="noopener">Amazon.com</a>&lt;/a&gt; Books for which IANDS can earn an affiliate commission if you click on those links and make purchases through them. 1. Introduction to Hindu Afterlife Beliefs Hinduism possesses one of the world&#x27;s oldest and most sophisticated traditions concerning death, the soul, reincarnation, karma, liberation, and the ultimate destiny […]</p>
 
 <p class="synd-source">Originally published by <a href="https://www.near-death.com/">Kevin Williams</a>. Read the full story at <a href="https://near-death.com/hindu-afterlife-beliefs/">Kevin Williams</a>.</p>

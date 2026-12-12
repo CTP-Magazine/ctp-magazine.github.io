@@ -230,7 +230,7 @@ draft: false
 </p></div>
 </p></div>
 </p></div>
-<h2 class="wp-block-heading">References &#038; Resources</h2>
+<h2 class="wp-block-heading">References &amp; Resources</h2>
 <ul class="wp-block-list">
 <li>Capital Weather (2026, November 30) <a href="https://www.capitalweather.com/the-thanksgiving-noreaster-in-six-striking-visuals/" rel="noopener">The Thanksgiving Nor’easter in six striking visuals</a>. Accessed November 30, 2026.</li>
 <li>National Oceanic and Atmospheric Administration (2026, November 24) <a href="https://www.noaa.gov/news/thanksgiving-week-weather-potent-coastal-storms-rain-and-snow-to-impact-travel" rel="noopener">Thanksgiving week weather: Potent coastal storms, rain and snow to impact travel</a>. Accessed November 30, 2026.</li>

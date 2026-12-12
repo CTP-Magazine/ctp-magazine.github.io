@@ -68,7 +68,7 @@ featured, along with a brief explanation written by a professional astronomer.
 <center>
 <b> Gaia Discovers Thousands of Potential Exoplanets </b> <br>
 
-<b>Image Credit &
+<b>Image Credit &amp;
 <a href="https://science.nasa.gov/apod/about-apod/">Copyright</a>:</b>
 
 ESA/Gaia/DPAC; Acknowledgement: Patryk Kropacz (Adam Mickiewicz University, Poznań), Lukasz Wyrzykowski (Astronomical Observatory, University of Warsaw, Poland/NCBJ, Warsaw, Poland)
@@ -78,10 +78,10 @@ ESA/Gaia/DPAC; Acknowledgement: Patryk Kropacz (Adam Mickiewicz University, Pozn
 
 <b> Explanation: </b>
 
-<strong>Explanation:</strong> Has someone strung up holiday lights across the Milky Way? <a href="https://www.youtube.com/watch?v=St8x_6jH_lI">Today’s video</a> depicts 963 twinkling lights, each associated with a potential <a href="https://spaceplace.nasa.gov/all-about-exoplanets/en/">exoplanet</a> found by <a href="https://www.esa.int/">ESA</a>’s <a href="https://www.esa.int/missions/about-us/directorates/science/gaia">Gaia mission</a> using the <a href="https://sci.esa.int/web/gaia/-/58789-detecting-exoplanets-with-the-transit-method">transit method</a>. Each dot corresponds to a star system and each blink (exaggerated so we can see) corresponds to a planet passing in front of the star, blocking some of its light. The video is sped up to include 5.5 years of the mission. Over that time, <a href="https://www.cosmos.esa.int/web/gaia/dr4-exoplanets">Gaia revealed 9,600 potential planets</a> throughout the <a href="https://science.nasa.gov/image-article/apod-2026-april-19-eye-on-the-milky-way/">Milky Way</a> and the <a href="https://science.nasa.gov/image-article/apod-2024-october-2-the-large-magellanic-cloud-galaxy/">Magellanic Clouds</a>. The majority were discovered with the <a href="https://sci.esa.int/web/gaia/-/58788-detecting-exoplanets-with-astrometry">astrometry method</a>: the wobble of a star as it travels due to the gravitational pull of its planet(s). Only 6,500 exoplanets have been discovered using <a href="https://www.schoolsobservatory.org/learn/space/exoplanets/detection-methods">all detection methods</a> since the <a href="https://www.schoolsobservatory.org/learn/space/exoplanets/history">first exoplanet discovery</a> in 1992. With more and more exoplanet discoveries — from missions like <a href="https://science.nasa.gov/mission/tess/">TESS</a> and <a href="https://science.nasa.gov/mission/roman-space-telescope/exoplanets/">Roman</a> to <a href="https://science.nasa.gov/exoplanets/citizen-science/">backyard telescopes and enthusiastic citizen scientists</a> — we are understanding more about how our Solar System fits in and why Earth is currently the only known planet to host life.<br><br><strong>Tomorrow's picture:</strong> toward the galactic center
+<strong>Explanation:</strong> Has someone strung up holiday lights across the Milky Way? <a href="https://www.youtube.com/watch?v=St8x_6jH_lI">Today’s video</a> depicts 963 twinkling lights, each associated with a potential <a href="https://spaceplace.nasa.gov/all-about-exoplanets/en/">exoplanet</a> found by <a href="https://www.esa.int/">ESA</a>’s <a href="https://www.esa.int/missions/about-us/directorates/science/gaia">Gaia mission</a> using the <a href="https://sci.esa.int/web/gaia/-/58789-detecting-exoplanets-with-the-transit-method">transit method</a>. Each dot corresponds to a star system and each blink (exaggerated so we can see) corresponds to a planet passing in front of the star, blocking some of its light. The video is sped up to include 5.5 years of the mission. Over that time, <a href="https://www.cosmos.esa.int/web/gaia/dr4-exoplanets">Gaia revealed 9,600 potential planets</a> throughout the <a href="https://science.nasa.gov/image-article/apod-2026-april-19-eye-on-the-milky-way/">Milky Way</a> and the <a href="https://science.nasa.gov/image-article/apod-2024-october-2-the-large-magellanic-cloud-galaxy/">Magellanic Clouds</a>. The majority were discovered with the <a href="https://sci.esa.int/web/gaia/-/58788-detecting-exoplanets-with-astrometry">astrometry method</a>: the wobble of a star as it travels due to the gravitational pull of its planet(s). Only 6,500 exoplanets have been discovered using <a href="https://www.schoolsobservatory.org/learn/space/exoplanets/detection-methods">all detection methods</a> since the <a href="https://www.schoolsobservatory.org/learn/space/exoplanets/history">first exoplanet discovery</a> in 1992. With more and more exoplanet discoveries — from missions like <a href="https://science.nasa.gov/mission/tess/">TESS</a> and <a href="https://science.nasa.gov/mission/roman-space-telescope/exoplanets/">Roman</a> to <a href="https://science.nasa.gov/exoplanets/citizen-science/">backyard telescopes and enthusiastic citizen scientists</a> — we are understanding more about how our Solar System fits in and why Earth is currently the only known planet to host life.<br><br><strong>Tomorrow&#x27;s picture:</strong> toward the galactic center
 <p> <center>
 
-<b> Tomorrow's picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/">APOD: 2026 December 10 &#8211; Toward the Galactic Center Roman</a>
+<b> Tomorrow&#x27;s picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/">APOD: 2026 December 10 &#8211; Toward the Galactic Center Roman</a>
 
 <p> <hr>
 <a href="https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/">&lt;</a>
@@ -96,7 +96,7 @@ ESA/Gaia/DPAC; Acknowledgement: Patryk Kropacz (Adam Mickiewicz University, Pozn
 | <a href="https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/">&gt;</a>
 
 <hr><p>
-<b> Authors & editors: </b>
+<b> Authors &amp; editors: </b>
 Keighley Rockcliffe, Robert Nemiroff, Jerry Bonnell, Cecilia Chirenti<br>
 <b>NASA Official: </b> Dana Bolles<a href="https://science.nasa.gov/apod/about-apod/">Specific rights apply</a>.<br>
 <a href="http://www.nasa.gov/about/highlights/HP_Privacy.html">NASA Web
@@ -105,7 +105,7 @@ Privacy Policy and Important Notices</a><br>
 <a href="http://astrophysics.gsfc.nasa.gov/">ASD</a> at
 <a href="http://www.nasa.gov/">NASA</a> /
 <a href="http://www.nasa.gov/centers/goddard/">GSFC</a>
-<br><b>&</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
+<br><b>&amp;</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
 </center>
 </body>
 </html>

@@ -18,12 +18,12 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.ufosightingsdaily.com/">UFO Sightings Daily</a> &middot; December 8, 2026 &middot; via UFO Sightings Daily</p>
 
-<p>Date of sighting: Dec 1, 2026 Location of sighting: Popocatépetl, Mexico Source: X at https://x.com/webcamsdemexico/status/2128104921547301276 Watch this hot video of a glowing sphere recorded on night vision live cam of the famous Popocatepetl volcano in Mexico. It happened a few days ago and its just huge!</p>
+<p>Date of sighting: Dec 1, 2026 Location of sighting: Popocatépetl, Mexico Source: X at <a href="https://x.com/webcamsdemexico/status/2128104921547301276" target="_blank" rel="noopener">https://x.com/webcamsdemexico/status/2128104921547301276</a> Watch this hot video of a glowing sphere recorded on night vision live cam of the famous Popocatepetl volcano in Mexico. It happened a few days ago and its just huge!</p>
 
 <p>It moves slowly toward the volcano and seems to enter though a portal in the side of the mountain. UFOs are known to open doorways to underground alien bases and this volcano is famous for having such a base about 5km under the base of the volcano.</p>
 
 <p>Tell us your thoughts on this in the comments below please. Scott C. Waring - UFO Sightings Daily ¿Qué fue eso que desapareció detrás del #Popocatépetl anoche? 🌋👀 Un objeto luminoso cruzó el cielo y se perdió tras el #volcán.</p>
 
-<p>Hagan sus teorías 👇☄️🛸 Vista Altzomoni. Gracias #CENAPRED. https://t.co/wN3PuSX8dj https://t.co/BuPzfUS3DX — Webcams de México (@webcamsdemexico) December 2, 2026</p>
+<p>Hagan sus teorías 👇☄️🛸 Vista Altzomoni. Gracias #CENAPRED. <a href="https://t.co/wN3PuSX8dj" target="_blank" rel="noopener">https://t.co/wN3PuSX8dj</a> <a href="https://t.co/BuPzfUS3DX" target="_blank" rel="noopener">https://t.co/BuPzfUS3DX</a> — Webcams de México (<a href="https://twitter.com/webcamsdemexico" target="_blank" rel="noopener">@webcamsdemexico</a>) December 2, 2026</p>
 
 <p class="synd-source">Originally published by <a href="https://www.ufosightingsdaily.com/">UFO Sightings Daily</a>. Read the full story at <a href="https://www.ufosightingsdaily.com/2026/12/giant-glowing-orb-enters-side-of.html">UFO Sightings Daily</a>.</p>

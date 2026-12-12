@@ -16,7 +16,7 @@ draft: false
 
 
 
-<p>KFF Health News Midwest correspondent Cara Anthony discussed caregiving on WFAE&#8217;s <em>Charlotte Talks With Mike Collins</em> on Nov. 27. Anthony also discussed social stays in hospitals on St. Louis Public Radio&#8217;s <em>St. Louis on the Air</em> on Nov. 24.</p>
+<p>KFF Health News Midwest correspondent Cara Anthony discussed caregiving on WFAE’s <em>Charlotte Talks With Mike Collins</em> on Nov. 27. Anthony also discussed social stays in hospitals on St. Louis Public Radio’s <em>St. Louis on the Air</em> on Nov. 24.</p>
 
 
 
@@ -25,7 +25,7 @@ draft: false
 
 
 
-<li>Read and watch Anthony&#8217;s &#8220;<a href="https://kffhealthnews.org/aging/healthq-special-sandwich-generation-caregiving-fmla-early-onset-cancer/" data-type="link" data-id="https://kffhealthnews.org/aging/healthq-special-sandwich-generation-caregiving-fmla-early-onset-cancer/">HealthQ Special: Caregiving in the Sandwich Generation</a>,&#8221; co-reported with Nashville Public Radio&#8217;s Blake Farmer, Katherine Ruppelt, and Emily Siner.</li>
+<li>Read and watch Anthony’s “<a href="https://kffhealthnews.org/aging/healthq-special-sandwich-generation-caregiving-fmla-early-onset-cancer/" data-type="link" data-id="https://kffhealthnews.org/aging/healthq-special-sandwich-generation-caregiving-fmla-early-onset-cancer/">HealthQ Special: Caregiving in the Sandwich Generation</a>,” co-reported with Nashville Public Radio’s Blake Farmer, Katherine Ruppelt, and Emily Siner.</li>
 
 
 
@@ -33,7 +33,7 @@ draft: false
 
 
 
-<li>Read Anthony&#8217;s &#8220;<a href="https://kffhealthnews.org/public-health/hospital-boarding-social-stays-jaloni-teens-children-kids-guns-missouri-illinois/" data-type="link" data-id="https://kffhealthnews.org/public-health/hospital-boarding-social-stays-jaloni-teens-children-kids-guns-missouri-illinois/">Meet the Teen Who Called a Hospital Home</a>.&#8221;</li>
+<li>Read Anthony’s “<a href="https://kffhealthnews.org/public-health/hospital-boarding-social-stays-jaloni-teens-children-kids-guns-missouri-illinois/" data-type="link" data-id="https://kffhealthnews.org/public-health/hospital-boarding-social-stays-jaloni-teens-children-kids-guns-missouri-illinois/">Meet the Teen Who Called a Hospital Home</a>.”</li>
 </ul>
 
 
@@ -42,7 +42,7 @@ draft: false
 
 
 
-<p>KFF Health News chief Washington correspondent Julie Rovner discussed &#8220;Medicare for All&#8221; on WBUR&#8217;s <em>Here &amp; Now</em> on Nov. 27.</p>
+<p>KFF Health News chief Washington correspondent Julie Rovner discussed “Medicare for All” on WBUR’s <em>Here &amp; Now</em> on Nov. 27.</p>
 
 
 
@@ -56,7 +56,7 @@ draft: false
 
 
 
-<p>C&#233;line Gounder, KFF Health News&#8217; editor-at-large for public health, shared tips for avoiding lead exposure on CBS News 24/7&#8217;s <em>Mornings</em> and discussed the FDA&#8217;s revised definition of &#8220;ultra-processed food&#8221; on CBS News&#8217; <em>CBS Morning News</em>, both on Nov. 24.</p>
+<p>Céline Gounder, KFF Health News’ editor-at-large for public health, shared tips for avoiding lead exposure on CBS News 24/7’s <em>Mornings</em> and discussed the FDA’s revised definition of “ultra-processed food” on CBS News’ <em>CBS Morning News</em>, both on Nov. 24.</p>
 
 
 
@@ -74,7 +74,7 @@ draft: false
 
 
 
-<p>KFF Health News national public health correspondent Amy Maxmen discussed the resurgence of measles in the U.S. on WNYC&#8217;s <em>The Brian Lehrer Show</em> on Nov. 24.</p>
+<p>KFF Health News national public health correspondent Amy Maxmen discussed the resurgence of measles in the U.S. on WNYC’s <em>The Brian Lehrer Show</em> on Nov. 24.</p>
 
 
 
@@ -88,7 +88,7 @@ draft: false
 
 
 
-<p>KFF Health News Southern correspondent Sam Whitehead discussed open enrollment for Affordable Care Act marketplace plans on WUGA&#8217;s <em>The Georgia Health Report</em> on Nov. 20.</p>
+<p>KFF Health News Southern correspondent Sam Whitehead discussed open enrollment for Affordable Care Act marketplace plans on WUGA’s <em>The Georgia Health Report</em> on Nov. 20.</p>
 
 
 
@@ -101,7 +101,7 @@ draft: false
 <hr />
 
 
-<p><em><a href="https://kffhealthnews.org/about-us">KFF Health News</a> is a national newsroom that produces in-depth journalism about health issues and is one of the core operating programs at KFF&#8212;an independent source of health policy research, polling, and journalism. Learn more about <a href="https://www.kff.org/about-us">KFF</a>.</em></p>
-<p>This <a target="_blank" href="https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/">article</a> first appeared on <a target="_blank" href="https://kffhealthnews.org">KFF Health News</a> and is republished here under a <a target="_blank" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License</a>.&nbsp;</p>
+<p><em><a href="https://kffhealthnews.org/about-us">KFF Health News</a> is a national newsroom that produces in-depth journalism about health issues and is one of the core operating programs at KFF—an independent source of health policy research, polling, and journalism. Learn more about <a href="https://www.kff.org/about-us">KFF</a>.</em></p>
+<p>This <a target="_blank" href="https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/">article</a> first appeared on <a target="_blank" href="https://kffhealthnews.org">KFF Health News</a> and is republished here under a <a target="_blank" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License</a>. </p>
 
 <p class="synd-source">Originally published by <a href="https://kffhealthnews.org/">KFF Health News</a>. Read the original at <a href="https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/">KFF Health News</a>.</p>

@@ -15,7 +15,7 @@ draft: false
 <h2>Nanotechnology Through Time</h2>
 <p>Nanotechnology has roots dating back to the 4th century and has evolved significantly over time. These examples highlight key moments in its development.</p>
 <h3>Early Examples of Nanostructured Materials</h3>
-<p>Long before modern science, artisans developed techniques that unknowingly produced nanostructured materials. These examples highlight how early discoveries paved the way for today&#8217;s nanotechnology.</p>
+<p>Long before modern science, artisans developed techniques that unknowingly produced nanostructured materials. These examples highlight how early discoveries paved the way for today’s nanotechnology.</p>
 <div id="timeline" class="timeline-examples">
 <h3>Examples of Discoveries and Developments Enabling Nanotechnology</h3>
 <p>  <em>Nanotechnology has significantly evolved over the years. Here are a handful of examples of discoveries and advances that have enabled nanotechnology over time.</em></p>
@@ -76,25 +76,25 @@ draft: false
 <div class="timeline-content">
 <h2>1965</h2>
 <p>        <strong>Gordon Moore</strong>, Intel co-founder, described in <em>Electronics</em> magazine several trends he foresaw in electronics. Known as <strong>Moore’s Law</strong>, he observed the density of transistors on an integrated chip doubling every 12 months (later 24 months) and predicted ongoing shrinkage in chip sizes with increasing performance.</p>
-<p class="caption"><img loading="lazy" decoding="async" class="event-image" src="https://www.nano.gov/sites/default/files/mooreslawgraph-intel.jpg" alt="Moore's Law graph" width="314" height="366" target="_blank"/> Moore’s first public graph showing his vision of &#8220;<a title="Click to see more" href="/wp-content/uploads/2025/06/mooreslawgraph-intel-1.jpg" target="_blank" rel="noopener">cramming more components onto integrated circuits</a>&#8220;</p>
+<p class="caption"><img loading="lazy" decoding="async" class="event-image" src="https://www.nano.gov/sites/default/files/mooreslawgraph-intel.jpg" alt="Moore's Law graph" width="314" height="366" target="_blank"/> Moore’s first public graph showing his vision of “<a title="Click to see more" href="/wp-content/uploads/2025/06/mooreslawgraph-intel-1.jpg" target="_blank" rel="noopener">cramming more components onto integrated circuits</a>“</p>
 </p></div>
 </p></div>
 <div class="timeline-wrapper timeline-right">
 <div class="timeline-content">
 <h2>1974</h2>
-<p>        <strong>Norio Taniguchi</strong> of Tokyo Science University coined the <strong>term &#8220;nanotechnology&#8221;</strong> to describe precision machining of materials to within atomic-scale dimensional tolerances.
+<p>        <strong>Norio Taniguchi</strong> of Tokyo Science University coined the <strong>term “nanotechnology”</strong> to describe precision machining of materials to within atomic-scale dimensional tolerances.
 </div>
 </p></div>
 <div class="timeline-wrapper timeline-left">
 <div class="timeline-content">
 <h2>1981</h2>
-<p>        <strong>Gerd Binnig</strong> and <strong>Heinrich Rohrer</strong> at IBM&#8217;s Zurich lab invented the <strong>scanning tunneling microscope</strong>, allowing scientists to &#8220;see&#8221; (create direct spatial images of) individual atoms for the first time. Binnig and Rohrer won the Nobel Prize for this discovery in 1986.
+<p>        <strong>Gerd Binnig</strong> and <strong>Heinrich Rohrer</strong> at IBM’s Zurich lab invented the <strong>scanning tunneling microscope</strong>, allowing scientists to “see” (create direct spatial images of) individual atoms for the first time. Binnig and Rohrer won the Nobel Prize for this discovery in 1986.
 </div>
 </p></div>
 <div class="timeline-wrapper timeline-right">
 <div class="timeline-content">
 <h2>1981</h2>
-<p>        Russia&#8217;s <strong>Alexei Ekimov</strong> discovered nanocrystalline, semiconducting <strong>quantum dots in a glass matrix</strong> and conducted pioneering studies of their electronic and optical properties.
+<p>        Russia’s <strong>Alexei Ekimov</strong> discovered nanocrystalline, semiconducting <strong>quantum dots in a glass matrix</strong> and conducted pioneering studies of their electronic and optical properties.
 </div>
 </p></div>
 <div class="timeline-wrapper timeline-left">
@@ -125,7 +125,7 @@ draft: false
 <div class="timeline-wrapper timeline-left">
 <div class="timeline-content">
 <h2>1989</h2>
-<p>        <strong>Don Eigler</strong> and <strong>Erhard Schweizer</strong> at IBM&#8217;s Almaden Research Center <strong>manipulated 35 individual xenon atoms to spell out the IBM logo</strong>. This demonstration of the ability to precisely manipulate atoms ushered in the applied use of nanotechnology.</p>
+<p>        <strong>Don Eigler</strong> and <strong>Erhard Schweizer</strong> at IBM’s Almaden Research Center <strong>manipulated 35 individual xenon atoms to spell out the IBM logo</strong>. This demonstration of the ability to precisely manipulate atoms ushered in the applied use of nanotechnology.</p>
 <p class="caption"><img loading="lazy" decoding="async" class="event-image" src="/wp-content/uploads/2025/06/ibminxenon-ibmpresskit-s-1.jpg" alt="IBM logo atoms" width="288" height="142" /> IBM logo spelled using 35 xenon atoms manipulated by a scanning tunneling microscope</p>
 </p></div>
 </p></div>
@@ -140,7 +140,7 @@ draft: false
 <div class="timeline-content">
 <h2>1992</h2>
 <p>        <strong>C.T. Kresge</strong> and colleagues at Mobil Oil discovered the <strong>nanostructured catalytic materials MCM-41 and MCM-48</strong>, now used heavily in refining crude oil as well as for drug delivery, water delivery, water treatment, and other varied applications.</p>
-<p class="caption"><img loading="lazy" decoding="async" class="event-image" src="/wp-content/uploads/2025/06/mcm-41-lm-msu-s-1.jpg" alt="MCM-41 TEM Image 1" width="282" height="225" /><img loading="lazy" decoding="async" class="event-image" src="/wp-content/uploads/2025/06/mcm-41-orthoganal-msu-pauly-s-1.jpg" alt="MCM-41 TEM Image 2" width="233" height="225" /> MCM 41 is a &#8220;mesoporous molecular sieve&#8221; silica nanomaterial with a hexagonal or &#8220;honeycomb&#8221; arrangement of its straight cylindrical pores (courtesy of Thomas Pauly, Michigan State University)</p>
+<p class="caption"><img loading="lazy" decoding="async" class="event-image" src="/wp-content/uploads/2025/06/mcm-41-lm-msu-s-1.jpg" alt="MCM-41 TEM Image 1" width="282" height="225" /><img loading="lazy" decoding="async" class="event-image" src="/wp-content/uploads/2025/06/mcm-41-orthoganal-msu-pauly-s-1.jpg" alt="MCM-41 TEM Image 2" width="233" height="225" /> MCM 41 is a “mesoporous molecular sieve” silica nanomaterial with a hexagonal or “honeycomb” arrangement of its straight cylindrical pores (courtesy of Thomas Pauly, Michigan State University)</p>
 </p></div>
 </p></div>
 <div class="timeline-wrapper timeline-right">
@@ -164,7 +164,7 @@ draft: false
 <div class="timeline-wrapper timeline-left">
 <div class="timeline-content">
 <h2>1997</h2>
-<p>        Researchers at Cornell University made the world&#8217;s smallest guitar out of crystalline silicon. No larger than a single cell, this &#8220;nanoguitar&#8221; was 10 micrometers long, with six strings each about 50 nanometers, or 100 atoms, wide.
+<p>        Researchers at Cornell University made the world’s smallest guitar out of crystalline silicon. No larger than a single cell, this “nanoguitar” was 10 micrometers long, with six strings each about 50 nanometers, or 100 atoms, wide.
 </p></div>
 </p></div>
 <div class="timeline-wrapper timeline-right">
@@ -177,20 +177,20 @@ draft: false
 <div class="timeline-content">
 <h2>1999</h2>
 <p>        <strong>Cornell University researchers Wilson Ho</strong> and <strong>Hyojune Lee</strong> probed secrets of chemical bonding by <strong>assembling a molecule (iron carbonyl Fe(CO)<sub>2</sub>)</strong> from constituent components iron (Fe) and carbon monoxide (CO) with a scanning tunneling microscope.</p>
-<p class="caption"><img loading="lazy" decoding="async" class="event-image" src="/wp-content/uploads/2025/06/molecularassembly-ct-2-1.jpg" alt="Molecule assembly STM" width="384" height="406" /> The progression of steps using a scanning tunneling microscope tip to &#8220;assemble&#8221; an iron carbonyl molecule (courtesy, Wilson Ho, Science 285, 1719 (1999))</p>
+<p class="caption"><img loading="lazy" decoding="async" class="event-image" src="/wp-content/uploads/2025/06/molecularassembly-ct-2-1.jpg" alt="Molecule assembly STM" width="384" height="406" /> The progression of steps using a scanning tunneling microscope tip to “assemble” an iron carbonyl molecule (courtesy, Wilson Ho, Science 285, 1719 (1999))</p>
 </p></div>
 </p></div>
 <div class="timeline-wrapper timeline-right">
 <div class="timeline-content">
 <h2>1999</h2>
-<p>        <strong>Chad Mirkin</strong> at Northwestern University invented <strong>dip-pen nanolithography</strong> (DPN<sup>®</sup>), leading to manufacturable, reproducible &#8220;writing&#8221; of electronic circuits as well as patterning of biomaterials for cell biology research, nanoencryption, and other applications.</p>
+<p>        <strong>Chad Mirkin</strong> at Northwestern University invented <strong>dip-pen nanolithography</strong> (DPN<sup>®</sup>), leading to manufacturable, reproducible “writing” of electronic circuits as well as patterning of biomaterials for cell biology research, nanoencryption, and other applications.</p>
 <p class="caption"><img loading="lazy" decoding="async" class="event-image" src="/wp-content/uploads/2025/06/dpn_multi_matchstick_macro-nanoink2010-1.jpg" alt="Dip-pen nanolithography" width="288" height="206" /> Use of DPN to deposit biomaterials (©2010 Nanoink)</p>
 </p></div>
 </p></div>
 <div class="timeline-wrapper timeline-left">
 <div class="timeline-content">
 <h2>1999–early 2000s</h2>
-<p>        <strong>Consumer products</strong> making use of nanotechnology began appearing in the marketplace, including lightweight nanotechnology-enabled automobile bumpers that resist denting and scratching, golf balls that fly straighter, tennis rackets that are stiffer, baseball bats with better flex and &#8220;kick,&#8221; nano-silver antibacterial socks, clear sunscreens, wrinkle- and stain-resistant clothing, deep-penetrating therapeutic cosmetics, scratch-resistant glass coatings, faster-recharging batteries for cordless electric tools, and improved displays for televisions, cell phones, and digital cameras.
+<p>        <strong>Consumer products</strong> making use of nanotechnology began appearing in the marketplace, including lightweight nanotechnology-enabled automobile bumpers that resist denting and scratching, golf balls that fly straighter, tennis rackets that are stiffer, baseball bats with better flex and “kick,” nano-silver antibacterial socks, clear sunscreens, wrinkle- and stain-resistant clothing, deep-penetrating therapeutic cosmetics, scratch-resistant glass coatings, faster-recharging batteries for cordless electric tools, and improved displays for televisions, cell phones, and digital cameras.
 </div>
 </p></div>
 <div class="timeline-wrapper timeline-right">
@@ -235,7 +235,7 @@ draft: false
 <div class="timeline-content">
 <h2>2004</h2>
 <p>        Graphene, a single-atom-thick sheet of carbon atoms, was isolated and identified for the first time by Andre Geim and Konstantin Novoselov, both at the University of Manchester, United Kingdom, by repeatedly peeling layers from graphite using Scotch tape. Their work led to the 2010 Nobel Prize in Physics.</p>
-<p class="caption"><img loading="lazy" decoding="async" class="event-image" src="/wp-content/uploads/2025/06/2004-Graphene-Discovery-1-scaled.png" alt="" width="288" height="191" /> Credit: Gabriel Hildebrand &#8211; <a href="https://commons.wikimedia.org/w/index.php?curid=56583671" target="_blank" rel="noopener">Nobelmuseet</a></p>
+<p class="caption"><img loading="lazy" decoding="async" class="event-image" src="/wp-content/uploads/2025/06/2004-Graphene-Discovery-1-scaled.png" alt="" width="288" height="191" /> Credit: Gabriel Hildebrand – <a href="https://commons.wikimedia.org/w/index.php?curid=56583671" target="_blank" rel="noopener">Nobelmuseet</a></p>
 </p></div>
 </p></div>
 <div class="timeline-wrapper timeline-left">
@@ -247,7 +247,7 @@ draft: false
 <div class="timeline-wrapper timeline-right">
 <div class="timeline-content">
 <h2>2005</h2>
-<p>        <strong>Erik Winfree</strong> and <strong>Paul Rothemund</strong> from the California Institute of Technology developed theories for <strong>DNA-based computation</strong> and <strong>&#8220;algorithmic self-assembly&#8221;</strong> in which computations are embedded in the process of nanocrystal growth.
+<p>        <strong>Erik Winfree</strong> and <strong>Paul Rothemund</strong> from the California Institute of Technology developed theories for <strong>DNA-based computation</strong> and <strong>“algorithmic self-assembly”</strong> in which computations are embedded in the process of nanocrystal growth.
 </div>
 </p></div>
 <div class="timeline-wrapper timeline-left">
@@ -319,7 +319,7 @@ draft: false
 <div class="timeline-wrapper timeline-left">
 <div class="timeline-content">
 <h2>2016</h2>
-<p>        Scientists at the Connecticut Agricultural Experiment Station in New Haven, CT, conducted experiments to stimulate plant immunity to fight fungal infections by supplying nanoscale particles of essential micronutrients, such as copper, zinc, and manganese. (See the following story for additional details: <a title="Click to see more!" href="https://undark.org/2017/08/30/nanoscale-connecticut-agricultural-station/" auth="NotApplicable" linkindex="1" ogsc="" target="_blank">In Connecticut, a Nanoscale Agricultural Experiment With Global Potential</a>.) In 2024, the scientists launched a company, <a title="Click to see more!" href="https://urldefense.com/v3/__https:/convergent-bio.com/about__;!!EAPaXxOOW7smCwU!lMbzu-5w-ShA4bxpuAHzAGWnkTjEv9ITetRXmY0kGhmBl-MH7R2C7K_nA4YkZ30EMwP8ujIOXMuQqjZv8V1OqA$" data-auth="NotApplicable" data-linkindex="2" data-ogsc="" target="_blank">Convergent Bio</a>, whose mission is to “create new sustainable, clean agriculture systems which transform our food supply to be better, cleaner and healthier for people and the planet.&#8221;
+<p>        Scientists at the Connecticut Agricultural Experiment Station in New Haven, CT, conducted experiments to stimulate plant immunity to fight fungal infections by supplying nanoscale particles of essential micronutrients, such as copper, zinc, and manganese. (See the following story for additional details: <a title="Click to see more!" href="https://undark.org/2017/08/30/nanoscale-connecticut-agricultural-station/" auth="NotApplicable" linkindex="1" ogsc="" target="_blank">In Connecticut, a Nanoscale Agricultural Experiment With Global Potential</a>.) In 2024, the scientists launched a company, <a title="Click to see more!" href="https://urldefense.com/v3/__https:/convergent-bio.com/about__;!!EAPaXxOOW7smCwU!lMbzu-5w-ShA4bxpuAHzAGWnkTjEv9ITetRXmY0kGhmBl-MH7R2C7K_nA4YkZ30EMwP8ujIOXMuQqjZv8V1OqA$" data-auth="NotApplicable" data-linkindex="2" data-ogsc="" target="_blank">Convergent Bio</a>, whose mission is to “create new sustainable, clean agriculture systems which transform our food supply to be better, cleaner and healthier for people and the planet.”
 </div>
 </p></div>
 <div class="timeline-wrapper timeline-right">
@@ -350,7 +350,7 @@ draft: false
 <div class="timeline-wrapper timeline-right">
 <div class="timeline-content">
 <h2>2020</h2>
-<p>        Scientists at Rice University introduced a new process that can turn bulk quantities of just about any carbon source into graphene flakes. Called the &#8220;flash graphene&#8221; technique, it can convert coal, food waste, or plastic into graphene for a fraction of the cost used by other bulk graphene-producing methods. <a title="Click to see more!" href="https://news.rice.edu/news/2020/rice-lab-turns-trash-valuable-graphene-flash" target="_blank" rel="noopener" data-auth="NotApplicable" data-linkindex="4" data-ogsc="rgb(5, 99, 193)">Rice lab turns trash into valuable graphene in a flash</a></p>
+<p>        Scientists at Rice University introduced a new process that can turn bulk quantities of just about any carbon source into graphene flakes. Called the “flash graphene” technique, it can convert coal, food waste, or plastic into graphene for a fraction of the cost used by other bulk graphene-producing methods. <a title="Click to see more!" href="https://news.rice.edu/news/2020/rice-lab-turns-trash-valuable-graphene-flash" target="_blank" rel="noopener" data-auth="NotApplicable" data-linkindex="4" data-ogsc="rgb(5, 99, 193)">Rice lab turns trash into valuable graphene in a flash</a></p>
 <p class="caption"><img loading="lazy" decoding="async" class="event-image" src="/wp-content/uploads/2025/06/2020-Flash-Graphene-scaled.jpg" alt="2020" width="288" height="192" />Photo by Jeff Fitlow; Rice University</p>
 </p></div>
 </p></div>
@@ -390,7 +390,7 @@ draft: false
 <div class="timeline-wrapper timeline-right">
 <div class="timeline-content">
 <h2>2023</h2>
-<p>        Katalin Kariko and Drew Weissman win Nobel Prize in Physiology or Medicine &#8220;for their discoveries concerning nucleoside base modifications,&#8221; which led to the development of lipid nanoparticle-based mRNA vaccines against COVID-19. <a title="Click to see more!" href="https://web.archive.org/web/20260124205529/https://www.pennmedicine.org/news/news-releases/2023/october/katalin-kariko-and-drew-weissman-win-2023-nobel-prize-in-medicine" target="_blank" rel="noopener" auth="NotApplicable" linkindex="5" ogsc="">Katalin Karikó and Drew Weissman, Penn’s Historic mRNA Vaccine Research Team, Win 2023 Nobel Prize in Medicine</a></p>
+<p>        Katalin Kariko and Drew Weissman win Nobel Prize in Physiology or Medicine “for their discoveries concerning nucleoside base modifications,” which led to the development of lipid nanoparticle-based mRNA vaccines against COVID-19. <a title="Click to see more!" href="https://web.archive.org/web/20260124205529/https://www.pennmedicine.org/news/news-releases/2023/october/katalin-kariko-and-drew-weissman-win-2023-nobel-prize-in-medicine" target="_blank" rel="noopener" auth="NotApplicable" linkindex="5" ogsc="">Katalin Karikó and Drew Weissman, Penn’s Historic mRNA Vaccine Research Team, Win 2023 Nobel Prize in Medicine</a></p>
 <p class="caption"><img loading="lazy" decoding="async" class="event-image" src="/wp-content/uploads/2025/06/2023-Drew-Weissman-Katalin-Kariko.png" alt="2023" width="288" height="190" />Drew Weissman Katalin Kariko [Photo Credit: Peggy Peterson Photography for Penn Medicine]</p>
 </p></div>
 </p></div>

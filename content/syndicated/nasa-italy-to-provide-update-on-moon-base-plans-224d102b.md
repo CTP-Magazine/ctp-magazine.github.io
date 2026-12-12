@@ -30,7 +30,7 @@ image_source_label: "Wikimedia Commons"
 
 
 <ul class="wp-block-list">
-<li>11 a.m.: Isaacman and Ambassador of Italy to the United States Marco Peronaci will provide remarks highlighting NASA’s partnership with Italy to advance the agency&#8217;s Moon Base plans</li>
+<li>11 a.m.: Isaacman and Ambassador of Italy to the United States Marco Peronaci will provide remarks highlighting NASA’s partnership with Italy to advance the agency’s Moon Base plans</li>
 
 
 
@@ -71,7 +71,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">Camille Gallo / Elizabeth Shaw&nbsp;<br>Headquarters, Washington&nbsp;<br>202-358-1600&nbsp;<br><a href="mailto:camille.m.gallo@nasa.gov">camille.m.gallo@nasa.gov</a>&nbsp;/&nbsp;<a href="mailto:elizabeth.a.shaw@nasa.gov">elizabeth.a.shaw@nasa.gov</a>&nbsp;</p>
+<p class="wp-block-paragraph">Camille Gallo / Elizabeth Shaw <br>Headquarters, Washington <br>202-358-1600 <br><a href="mailto:camille.m.gallo@nasa.gov">camille.m.gallo@nasa.gov</a> / <a href="mailto:elizabeth.a.shaw@nasa.gov">elizabeth.a.shaw@nasa.gov</a> </p>
 
 
 <div id="" class="nasa-gb-align-full width-full maxw-full padding-x-3 padding-y-0 article_a hds-module hds-module-full alignfull wp-block-nasa-blocks-credits-and-details">

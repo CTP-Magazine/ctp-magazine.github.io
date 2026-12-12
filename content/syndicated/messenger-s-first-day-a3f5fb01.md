@@ -23,7 +23,7 @@ image_source_label: "NASA"
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title> APOD: 2026 December 5 - MESSENGER&#039;s First Day</title>
+<title> APOD: 2026 December 5 - MESSENGER&#x27;s First Day</title>
 <link rel="canonical" href="https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/">
 <!-- gsfc meta tags -->
 <meta name="orgcode" content="661">
@@ -67,9 +67,9 @@ featured, along with a brief explanation written by a professional astronomer.
 </center>
 
 <center>
-<b> MESSENGER&#039;s First Day </b> <br>
+<b> MESSENGER&#x27;s First Day </b> <br>
 
-<b>Image Credit &
+<b>Image Credit &amp;
 <a href="https://science.nasa.gov/apod/about-apod/">Copyright</a>:</b>
 
 <a href="http://www.nasa.gov/">NASA</a>/<a href="http://www.jhuapl.edu/">JHU APL</a>/<a href="http://www.ciw.edu/">CIW</a>
@@ -79,10 +79,10 @@ featured, along with a brief explanation written by a professional astronomer.
 
 <b> Explanation: </b>
 
-<strong>Explanation:</strong> One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth. <a href="https://www.universetoday.com/articles/length-of-day-on-mercury">On Mercury a solar day</a> is about 176 Earth days long and <a href="https://gazette.jhu.edu/2011/04/11/messenger-kicks-off-yearlong-campaign-of-mercury-science/">beginning in April 2011</a>, during its first Mercury solar day in orbit, the <a href="https://science.nasa.gov/mission/messenger/">MESSENGER spacecraft</a> imaged nearly the entire surface of the <a href="https://science.nasa.gov/solar-system/planets/">innermost planet</a>.   The image data was used to generate a global monochrome map at 250 meters per pixel resolution and a 1 kilometer per pixel resolution color map. Shown here are examples of both monochrome (left) and color maps. The mosaics were constructed from thousands <a href="https://science.nasa.gov/photojournal/galleries/pj-mercury/">of images</a> made under uniform lighting conditions, and centered along the planet's 75 degrees East longitude <a href="https://en.wikipedia.org/wiki/Hun_Kal_%28crater%29">meridian</a>. After more than 4 years in Mercury orbit, the MESSENGER spacecraft was <a href="https://science.nasa.gov/image-article/apod-2025-may-1-messenger-s-last-day-on-mercury/">targeted to impact</a> the surface on April 30, 2015. That marked the end of the first Mercury orbiter's <a href="https://messenger.jhuapl.edu/">pioneering exploration</a> of the rocky terrestrial world.<br><br><strong>Tomorrow's picture: </strong>Sunday's Childe
+<strong>Explanation:</strong> One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth. <a href="https://www.universetoday.com/articles/length-of-day-on-mercury">On Mercury a solar day</a> is about 176 Earth days long and <a href="https://gazette.jhu.edu/2011/04/11/messenger-kicks-off-yearlong-campaign-of-mercury-science/">beginning in April 2011</a>, during its first Mercury solar day in orbit, the <a href="https://science.nasa.gov/mission/messenger/">MESSENGER spacecraft</a> imaged nearly the entire surface of the <a href="https://science.nasa.gov/solar-system/planets/">innermost planet</a>.   The image data was used to generate a global monochrome map at 250 meters per pixel resolution and a 1 kilometer per pixel resolution color map. Shown here are examples of both monochrome (left) and color maps. The mosaics were constructed from thousands <a href="https://science.nasa.gov/photojournal/galleries/pj-mercury/">of images</a> made under uniform lighting conditions, and centered along the planet&#x27;s 75 degrees East longitude <a href="https://en.wikipedia.org/wiki/Hun_Kal_%28crater%29">meridian</a>. After more than 4 years in Mercury orbit, the MESSENGER spacecraft was <a href="https://science.nasa.gov/image-article/apod-2025-may-1-messenger-s-last-day-on-mercury/">targeted to impact</a> the surface on April 30, 2015. That marked the end of the first Mercury orbiter&#x27;s <a href="https://messenger.jhuapl.edu/">pioneering exploration</a> of the rocky terrestrial world.<br><br><strong>Tomorrow&#x27;s picture: </strong>Sunday&#x27;s Childe
 <p> <center>
 
-<b> Tomorrow's picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/">APOD: 2026 December 6: Parker: Sounds of the Solar Wind</a>
+<b> Tomorrow&#x27;s picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/">APOD: 2026 December 6: Parker: Sounds of the Solar Wind</a>
 
 <p> <hr>
 <a href="https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/">&lt;</a>
@@ -97,7 +97,7 @@ featured, along with a brief explanation written by a professional astronomer.
 | <a href="https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/">&gt;</a>
 
 <hr><p>
-<b> Authors & editors: </b>
+<b> Authors &amp; editors: </b>
 Jerry Bonnell, Cecilia Chirenti, Robert Nemiroff, Keighley Rockcliffe<br>
 <b>NASA Official: </b> Dana Bolles<a href="https://science.nasa.gov/apod/about-apod/">Specific rights apply</a>.<br>
 <a href="http://www.nasa.gov/about/highlights/HP_Privacy.html">NASA Web
@@ -106,7 +106,7 @@ Privacy Policy and Important Notices</a><br>
 <a href="http://astrophysics.gsfc.nasa.gov/">ASD</a> at
 <a href="http://www.nasa.gov/">NASA</a> /
 <a href="http://www.nasa.gov/centers/goddard/">GSFC</a>
-<br><b>&</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
+<br><b>&amp;</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
 </center>
 </body>
 </html>

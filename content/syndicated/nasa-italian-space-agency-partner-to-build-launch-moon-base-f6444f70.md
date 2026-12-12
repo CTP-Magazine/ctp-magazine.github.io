@@ -41,7 +41,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">Through the agreement for the Multi-Purpose Habitation module, ASI will design and develop the habitat, and NASA will integrate, launch, and deliver it to the lunar surface. U.S. and international astronauts can live in the habitat on the lunar surface for up to 30 days. As a result, NASA intends to provide ASI with two astronaut flight opportunities in support of future lunar surface missions, with timing determined through NASA&#8217;s established manifesting and crew assignment process.</p>
+<p class="wp-block-paragraph">Through the agreement for the Multi-Purpose Habitation module, ASI will design and develop the habitat, and NASA will integrate, launch, and deliver it to the lunar surface. U.S. and international astronauts can live in the habitat on the lunar surface for up to 30 days. As a result, NASA intends to provide ASI with two astronaut flight opportunities in support of future lunar surface missions, with timing determined through NASA’s established manifesting and crew assignment process.</p>
 
 
 
@@ -57,7 +57,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">International partnerships are essential to establishing a strong, sustainable lunar presence by the end of the decade and laying the groundwork for future human missions deeper into the solar system, including Mars.&nbsp;</p>
+<p class="wp-block-paragraph">International partnerships are essential to establishing a strong, sustainable lunar presence by the end of the decade and laying the groundwork for future human missions deeper into the solar system, including Mars. </p>
 
 
 
@@ -73,7 +73,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">Camille Gallo / Elizabeth Shaw&nbsp;&nbsp;<br>Headquarters, Washington&nbsp;<br>202-358-1600<br><a href="mailto:camille.m.gallo@nasa.gov">camille.m.gallo@nasa.gov</a>&nbsp;/&nbsp;<a href="mailto:elizabeth.a.shaw@nasa.gov">elizabeth.a.shaw@nasa.gov</a></p>
+<p class="wp-block-paragraph">Camille Gallo / Elizabeth Shaw  <br>Headquarters, Washington <br>202-358-1600<br><a href="mailto:camille.m.gallo@nasa.gov">camille.m.gallo@nasa.gov</a> / <a href="mailto:elizabeth.a.shaw@nasa.gov">elizabeth.a.shaw@nasa.gov</a></p>
 
 
 <div id="" class="nasa-gb-align-full width-full maxw-full padding-x-3 padding-y-0 article_a hds-module hds-module-full alignfull wp-block-nasa-blocks-credits-and-details">
