@@ -32,7 +32,7 @@ image_source_label: "Wikimedia Commons"
 <p>The design of Band 6v2 and the laboratory performance of the pre-production receiver, which follows the prototype tested on the sky, and of its SIS mixers are described in two open-access papers in <i>IEEE Transactions on Terahertz Science and Technology</i>:</p>
 <ul>
 <li aria-level="1"><a href="https://doi.org/10.1109/TTHZ.2026.3751970">A. Navarrini et al., &#8220;The ALMA Band 6v2 Preproduction Receiver,&#8221;</a> doi: 10.1109/TTHZ.2026.3751970</li>
-<li aria-level="1"><a href="https://doi.org/10.1109/TTHZ.2026.3754332">J. Lambert et al., &#8220;The Design and Performance of SIS Mixers for ALMA Band 6v2,</a>&#8221; doi: 10.1109/TTHZ.2026.3754332</li>
+<li aria-level="1"><a href="https://doi.org/10.1109/TTHZ.2026.3754332">J. Lambert et al., &#8220;The Design and Performance of SIS Mixers for ALMA Band 6v2,</a>” doi: 10.1109/TTHZ.2026.3754332</li>
 </ul>
 <p><b>About ALMA</b></p>
 <p>The Atacama Large Millimeter/submillimeter Array (ALMA), an international astronomy facility, is a partnership of the European Southern Observatory (ESO), the U.S. National Science Foundation (NSF) and the National Institutes of Natural Sciences (NINS) of Japan in cooperation with the Republic of Chile. ALMA is funded by ESO on behalf of its Member States, by NSF in cooperation with the National Research Council of Canada (NRC) and the National Science and Technology Council (NSTC) in Taiwan and by NINS in cooperation with the Academia Sinica (AS) in Taiwan and the Korea Astronomy and Space Science Institute (KASI).</p>

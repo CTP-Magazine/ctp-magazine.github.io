@@ -138,7 +138,7 @@ image_source_label: "Wikimedia Commons"
 </p></div>
 </p></div>
 </p></div>
-<h2 class="wp-block-heading">References &#038; Resources</h2>
+<h2 class="wp-block-heading">References &amp; Resources</h2>
 <ul class="wp-block-list">
 <li><em>The Guardian</em> (2026, December 10) <a href="https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean" rel="noopener">‘Insane’: unusually close ‘twin’ tropical storms straddle equator, sending cyclone experts into a spin</a>. Accessed December 10, 2026.</li>
 <li>India Meteorological Department (2026, December 10) <a href="https://mausam.imd.gov.in/backend/assets/cyclone_pdf/Tropical_cyclone_advisory_No_14_based_on_0300_UTC_of_10_12_2026.pdf" rel="noopener">Tropical Cyclone Advisory No. 14</a>. Accessed December 10, 2026.</li>

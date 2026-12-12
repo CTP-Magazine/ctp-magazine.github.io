@@ -127,7 +127,7 @@ image_source_label: "Wikimedia Commons"
 <p class="wp-block-paragraph">The close-up reveals impact breccia and melt textures across Mafotini’s rough, dusty surface, where angular light- and dark-toned rock fragments — called clasts — sit embedded within a finer-grained reddish-brown matrix. Impact breccias and melt-bearing rocks form when meteoroid or asteroid strikes shatter, heat, and fuse preexisting rock, welding broken fragments and solidified melt together.</p>
 <p class="wp-block-paragraph">Studying impact-altered rocks like Mafotini along the outer rim region of Jezero Crater helps scientists trace how ancient impacts reshaped the Martian crust and brought deep, ancient rocks to the surface.</p>
 <p class="wp-block-paragraph">NASA’s Jet Propulsion Laboratory, a division of Caltech in Pasadena, California, built and manages operations of the Perseverance Mars rover for the agency’s Science Mission Directorate in Washington. Malin Space Science Systems (MSSS) in San Diego provided the WATSON camera and operates it jointly with JPL.</p>
-<p class="wp-block-paragraph">More information about Perseverance is available at https://science.nasa.gov/mission/mars-2020-perseverance/.</p>
+<p class="wp-block-paragraph">More information about Perseverance is available at <a href="https://science.nasa.gov/mission/mars-2020-perseverance/" target="_blank" rel="noopener">https://science.nasa.gov/mission/mars-2020-perseverance/</a>.</p>
 <div id="" class="hds-topic-cards nasa-gb-align-full maxw-full width-full padding-y-6 padding-x-3 color-mode-dark hds-module hds-module-full alignfull wp-block-nasa-blocks-topic-cards">
 <div class="grid-container grid-container-block-lg padding-x-0">
 <div class="grid-row flex-align-center margin-bottom-3">

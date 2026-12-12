@@ -129,7 +129,7 @@ draft: false
 </p></div>
 </p></div>
 </p></div>
-<h2 class="wp-block-heading"><strong>References &#038; Resources</strong></h2>
+<h2 class="wp-block-heading"><strong>References &amp; Resources</strong></h2>
 <ul class="wp-block-list">
 <li><em>The Asahi Shimbun</em> (2026, October 30) <a href="https://www.asahi.com/ajw/articles/17010599" rel="noopener">Mount Fuji’s first snowcap arrives near-record late</a>. Accessed December 1, 2026.</li>
 <li>National Parks of Japan, <a href="https://www.japan.travel/national-parks/parks/minami-alps/" rel="noopener">Minami Alps National Park</a>. Accessed December 1, 2026.</li>

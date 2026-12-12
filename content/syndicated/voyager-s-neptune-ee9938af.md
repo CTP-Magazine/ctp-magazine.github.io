@@ -23,7 +23,7 @@ image_source_label: "Wikimedia Commons"
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title> APOD: 2026 November 21 - Voyager&#039;s Neptune</title>
+<title> APOD: 2026 November 21 - Voyager&#x27;s Neptune</title>
 <link rel="canonical" href="https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune/">
 <!-- gsfc meta tags -->
 <meta name="orgcode" content="661">
@@ -67,9 +67,9 @@ featured, along with a brief explanation written by a professional astronomer.
 </center>
 
 <center>
-<b> Voyager&#039;s Neptune </b> <br>
+<b> Voyager&#x27;s Neptune </b> <br>
 
-<b>Image Credit &
+<b>Image Credit &amp;
 <a href="https://science.nasa.gov/apod/about-apod/">Copyright</a>:</b>
 
 Assembly/Processing - <a href="http://www.rolfolsenastrophotography.com/">Rolf Olsen</a>,<br>Data - <a href="http://voyager.jpl.nasa.gov/">Voyager 2</a>, <a href="http://pds-rings.seti.org/voyager/iss/raw_images.html">NASA Planetary Data System</a>
@@ -79,10 +79,10 @@ Assembly/Processing - <a href="http://www.rolfolsenastrophotography.com/">Rolf O
 
 <b> Explanation: </b>
 
-<strong>Explanation:</strong> Cruising through the outer solar system, the Voyager 2 spacecraft made its closest <a href="https://www.nasa.gov/history/30-years-ago-voyager-2-explores-neptune/">approach to Neptune</a> on August 25, 1989, the only spacecraft to visit the most distant <a href="https://en.wikipedia.org/wiki/Ice_giant">ice giant planet</a>. Based on the images recorded during its close encounter and in the following days, <a href="https://www.rolfolsenastrophotography.com/Astrophotography/Solar-System/i-vjMHSxz">this inspired composited scene</a> covers the dim outer planet, largest <a href="https://science.nasa.gov/image-article/apod-2026-june-23-flying-past-neptunes-moon-triton/">moon Triton</a>, and faint system of rings. From just beyond Neptune's orbit, the interplanetary perspective looks back toward the Sun, capturing the planet and Triton as thin <a href="https://science.nasa.gov/apod/?date=130414">sunlit crescents</a>. <a href="https://science.nasa.gov/apod/?date=100808">Cirrus clouds</a> and a dark band circle Neptune's south polar region, with a cloudy vortex above the pole <a href="http://arxiv.org/abs/1003.3240">itself</a>. Parts of the <a href="http://en.wikipedia.org/wiki/Rings_of_Neptune">very faint ring system</a> along with the three bright ring arcs were first imaged by Voyager during the fly-by, though the faintest segments are modeled in this composited picture. Spanning 7.5 degrees, the background starfield is composed from sky survey data centered on the constellation Camelopardalis, corresponding to the outbound Voyager's view of the <a href="https://science.nasa.gov/neptune/">magnificent Neptunian system</a>. Still cruising in 2026, the Voyager 2 spacecraft is <a href="https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/">now in interstellar space</a>.<br><br><strong>Tomorrow's picture: </strong>swirling
+<strong>Explanation:</strong> Cruising through the outer solar system, the Voyager 2 spacecraft made its closest <a href="https://www.nasa.gov/history/30-years-ago-voyager-2-explores-neptune/">approach to Neptune</a> on August 25, 1989, the only spacecraft to visit the most distant <a href="https://en.wikipedia.org/wiki/Ice_giant">ice giant planet</a>. Based on the images recorded during its close encounter and in the following days, <a href="https://www.rolfolsenastrophotography.com/Astrophotography/Solar-System/i-vjMHSxz">this inspired composited scene</a> covers the dim outer planet, largest <a href="https://science.nasa.gov/image-article/apod-2026-june-23-flying-past-neptunes-moon-triton/">moon Triton</a>, and faint system of rings. From just beyond Neptune&#x27;s orbit, the interplanetary perspective looks back toward the Sun, capturing the planet and Triton as thin <a href="https://science.nasa.gov/apod/?date=130414">sunlit crescents</a>. <a href="https://science.nasa.gov/apod/?date=100808">Cirrus clouds</a> and a dark band circle Neptune&#x27;s south polar region, with a cloudy vortex above the pole <a href="http://arxiv.org/abs/1003.3240">itself</a>. Parts of the <a href="http://en.wikipedia.org/wiki/Rings_of_Neptune">very faint ring system</a> along with the three bright ring arcs were first imaged by Voyager during the fly-by, though the faintest segments are modeled in this composited picture. Spanning 7.5 degrees, the background starfield is composed from sky survey data centered on the constellation Camelopardalis, corresponding to the outbound Voyager&#x27;s view of the <a href="https://science.nasa.gov/neptune/">magnificent Neptunian system</a>. Still cruising in 2026, the Voyager 2 spacecraft is <a href="https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/">now in interstellar space</a>.<br><br><strong>Tomorrow&#x27;s picture: </strong>swirling
 <p> <center>
 
-<b> Tomorrow's picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-november-22-swirls-and-colors-on-jupiter-from-juno/">APOD: 2026 November 22 – Swirls and Colors on Jupiter from Juno</a>
+<b> Tomorrow&#x27;s picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-november-22-swirls-and-colors-on-jupiter-from-juno/">APOD: 2026 November 22 – Swirls and Colors on Jupiter from Juno</a>
 
 <p> <hr>
 <a href="https://science.nasa.gov/image-article/apod-2026-november-20-v-g-r/">&lt;</a>
@@ -97,7 +97,7 @@ Assembly/Processing - <a href="http://www.rolfolsenastrophotography.com/">Rolf O
 | <a href="https://science.nasa.gov/image-article/apod-2026-november-22-swirls-and-colors-on-jupiter-from-juno/">&gt;</a>
 
 <hr><p>
-<b> Authors & editors: </b>
+<b> Authors &amp; editors: </b>
 Jerry Bonnell, Cecilia Chirenti, Robert Nemiroff, Keighley Rockcliffe<br>
 <b>NASA Official: </b> Dana Bolles<a href="https://science.nasa.gov/apod/about-apod/">Specific rights apply</a>.<br>
 <a href="http://www.nasa.gov/about/highlights/HP_Privacy.html">NASA Web
@@ -106,7 +106,7 @@ Privacy Policy and Important Notices</a><br>
 <a href="http://astrophysics.gsfc.nasa.gov/">ASD</a> at
 <a href="http://www.nasa.gov/">NASA</a> /
 <a href="http://www.nasa.gov/centers/goddard/">GSFC</a>
-<br><b>&</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
+<br><b>&amp;</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
 </center>
 </body>
 </html>

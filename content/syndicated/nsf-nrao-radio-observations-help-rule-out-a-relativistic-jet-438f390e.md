@@ -24,10 +24,9 @@ image_source_label: "Wikimedia Commons"
 <p><span style="font-weight: 400;">The paper describes EP260321a/SN 2026gzf as a broad-lined Type Ic supernova with an unusually faint shock breakout. The findings point to a more varied range of ways that massive stars can end their lives than astronomers had previously recognized.</span></p>
 <p><span style="font-weight: 400;">The NSF NRAO radio observations were part of a broader worldwide campaign that followed the event from its earliest hours. Together with X-ray and optical measurements from other observatories, the radio data helped researchers better understand the explosion’s structure, the material around the star, and how the event unfolded.</span></p>
 <p><span style="font-weight: 400;">Read the full release from NOIRLab <a href="https://noirlab.edu/public/news/noirlab2619/">HERE</a> and at the link provided. </span></p>
-<p>&nbsp;</p>
-<p><b>About NRAO</b><span style="font-weight: 400;"><br />
+<p>  <b>About NRAO</b><span style="font-weight: 400;"><br />
 </span><span style="font-weight: 400;">The National Radio Astronomy Observatory is a facility of the U.S. National Science Foundation, operated under cooperative agreement by Associated Universities, Inc.</span></p>
-<p>&nbsp;</p>
+<p> </p>
 
 
 <p class="synd-source">Originally published by <a href="https://public.nrao.edu/news/">National Radio Astronomy Observatory</a>. Read the original at <a href="https://public.nrao.edu/news/ep260321a-supernova-explosion/">National Radio Astronomy Observatory</a>.</p>

@@ -22,7 +22,7 @@ image_source_label: "Wikimedia Commons"
 <div class="width-full maxw-full article-header">
 <div class="margin-bottom-2 width-full maxw-full">
 <p class="label carbon-60 margin-0 margin-bottom-3 padding-0">1 min read</p>
-<h1 class="display-48 margin-bottom-2">Pixels &#038; Parcels – Managing New Mexico’s Water with Landsat</h1>
+<h1 class="display-48 margin-bottom-2">Pixels &amp; Parcels – Managing New Mexico’s Water with Landsat</h1>
 </div>
 </div>
 </div>

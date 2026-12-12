@@ -69,7 +69,7 @@ featured, along with a brief explanation written by a professional astronomer.
 <center>
 <b> Toward the Galactic Center with Roman </b> <br>
 
-<b>Image Credit &
+<b>Image Credit &amp;
 <a href="https://science.nasa.gov/apod/about-apod/">Copyright</a>:</b>
 
 Image: <a href="https://www.nasa.gov/">NASA</a>, <a href="https://www.stsci.edu/home">STScI</a>, <a href="https://www.caltech.edu/">Caltech</a>/<a href="https://www.ipac.caltech.edu/">IPAC</a>; Image Processing: <a href="https://www.linkedin.com/in/alyssa-pagan-058170144">Alyssa Pagan</a> (<a href="https://www.stsci.edu/home">STScI</a>), <a href="https://jdepasquale.com/">Joseph DePasquale</a> (<a href="https://www.stsci.edu/home">STScI</a>), <a href="https://experts.caltech.edu/experts-list/robert-hurt">Robert Hurt</a> (<a href="https://www.caltech.edu/">Caltech</a>/<a href="https://www.ipac.caltech.edu/">IPAC</a>), <a href="https://www.stsci.edu/stsci-research/research-directory/dario-fadda">Dario Fadda</a> (<a href="https://www.stsci.edu/home">STScI</a>), <a href="https://www.linkedin.com/in/maximejrizzo">Maxime Rizzo</a> (<a href="https://www.nasa.gov/">NASA</a>-<a href="https://www.nasa.gov/goddard/">GSFC</a>)
@@ -79,10 +79,10 @@ Image: <a href="https://www.nasa.gov/">NASA</a>, <a href="https://www.stsci.edu/
 
 <b> Explanation: </b>
 
-<strong>Explanation:</strong> There are 300 million stars in the full resolution version of this <a href="https://science.nasa.gov/asset/roman/galactic-center/">image</a> from the <a href="https://science.nasa.gov/image-article/apod-2024-november-24-journey-to-the-center-of-the-galaxy/">Galactic Center</a>. It is one of the first seven images from <a href="https://www.nasa.gov/">NASA</a>'s <a href="https://science.nasa.gov/mission/roman-space-telescope/">Roman Space Telescope</a> <a href="https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/">released this week</a>. After its launch in <a href="https://science.nasa.gov/image-article/apod-2026-august-31-launch-of-the-roman-space-telescope/">August 30, 2026</a>, Roman completed its three-month <a href="https://science.nasa.gov/svs/roman-telescope-launch-and-orbit-at-l2/">journey</a> to L2, an <a href="https://solarsystem.nasa.gov/resources/754/what-is-a-lagrange-point/" target="_blank" rel="noreferrer noopener">Earth-Sun Lagrange point</a>. The <a href="https://science.nasa.gov/mission/roman-space-telescope/first-images/">first images</a>, obtained during its <a href="https://science.nasa.gov/missions/roman-space-telescope/roman-commissioning/">commissioning</a> phase, showcase its remarkable capabilities. For example, Roman will search for <a href="https://science.nasa.gov/exoplanets/">exoplanets</a> in two main ways. One is studying how detected stellar light is affected by a planet <a href="https://science.nasa.gov/mission/roman-space-telescope/transit-method/">transiting</a> in front of the star. Another is using a foreground star <a href="https://science.nasa.gov/mission/roman-space-telescope/microlensing/">as a lens</a> to magnify a more distant star, and looking for a planet signature in the lens. The best way to discover new planets is to survey many stars, and the Galactic Center is the most <a href="https://images.unsplash.com/photo-1583726933256-b2d42e86ead5">crowded</a> stellar field in the sky. One of Roman's <a href="https://science.nasa.gov/mission/roman-space-telescope/galactic-bulge-time-domain-survey/">programs</a> is to repeatedly image this field, where it is expected to discover around <a href="https://www.nasa.gov/missions/roman-space-telescope/nasas-roman-mission-predicted-to-find-100000-transiting-planets/">100 thousand new worlds</a>.<br><br><strong>Tomorrow's image:</strong> galaxies in the furnace
+<strong>Explanation:</strong> There are 300 million stars in the full resolution version of this <a href="https://science.nasa.gov/asset/roman/galactic-center/">image</a> from the <a href="https://science.nasa.gov/image-article/apod-2024-november-24-journey-to-the-center-of-the-galaxy/">Galactic Center</a>. It is one of the first seven images from <a href="https://www.nasa.gov/">NASA</a>&#x27;s <a href="https://science.nasa.gov/mission/roman-space-telescope/">Roman Space Telescope</a> <a href="https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/">released this week</a>. After its launch in <a href="https://science.nasa.gov/image-article/apod-2026-august-31-launch-of-the-roman-space-telescope/">August 30, 2026</a>, Roman completed its three-month <a href="https://science.nasa.gov/svs/roman-telescope-launch-and-orbit-at-l2/">journey</a> to L2, an <a href="https://solarsystem.nasa.gov/resources/754/what-is-a-lagrange-point/" target="_blank" rel="noreferrer noopener">Earth-Sun Lagrange point</a>. The <a href="https://science.nasa.gov/mission/roman-space-telescope/first-images/">first images</a>, obtained during its <a href="https://science.nasa.gov/missions/roman-space-telescope/roman-commissioning/">commissioning</a> phase, showcase its remarkable capabilities. For example, Roman will search for <a href="https://science.nasa.gov/exoplanets/">exoplanets</a> in two main ways. One is studying how detected stellar light is affected by a planet <a href="https://science.nasa.gov/mission/roman-space-telescope/transit-method/">transiting</a> in front of the star. Another is using a foreground star <a href="https://science.nasa.gov/mission/roman-space-telescope/microlensing/">as a lens</a> to magnify a more distant star, and looking for a planet signature in the lens. The best way to discover new planets is to survey many stars, and the Galactic Center is the most <a href="https://images.unsplash.com/photo-1583726933256-b2d42e86ead5">crowded</a> stellar field in the sky. One of Roman&#x27;s <a href="https://science.nasa.gov/mission/roman-space-telescope/galactic-bulge-time-domain-survey/">programs</a> is to repeatedly image this field, where it is expected to discover around <a href="https://www.nasa.gov/missions/roman-space-telescope/nasas-roman-mission-predicted-to-find-100000-transiting-planets/">100 thousand new worlds</a>.<br><br><strong>Tomorrow&#x27;s image:</strong> galaxies in the furnace
 <p> <center>
 
-<b> Tomorrow's picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/">APOD: 2026 December 11 &#8211; Galaxies in the Furnace</a>
+<b> Tomorrow&#x27;s picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/">APOD: 2026 December 11 &#8211; Galaxies in the Furnace</a>
 
 <p> <hr>
 <a href="https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/">&lt;</a>
@@ -97,7 +97,7 @@ Image: <a href="https://www.nasa.gov/">NASA</a>, <a href="https://www.stsci.edu/
 | <a href="https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/">&gt;</a>
 
 <hr><p>
-<b> Authors & editors: </b>
+<b> Authors &amp; editors: </b>
 Cecilia Chirenti, Robert Nemiroff, Jerry Bonnell, Keighley Rockcliffe<br>
 <b>NASA Official: </b> Dana Bolles<a href="https://science.nasa.gov/apod/about-apod/">Specific rights apply</a>.<br>
 <a href="http://www.nasa.gov/about/highlights/HP_Privacy.html">NASA Web
@@ -106,7 +106,7 @@ Privacy Policy and Important Notices</a><br>
 <a href="http://astrophysics.gsfc.nasa.gov/">ASD</a> at
 <a href="http://www.nasa.gov/">NASA</a> /
 <a href="http://www.nasa.gov/centers/goddard/">GSFC</a>
-<br><b>&</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
+<br><b>&amp;</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
 </center>
 </body>
 </html>

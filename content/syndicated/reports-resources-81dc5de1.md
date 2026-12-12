@@ -18,7 +18,7 @@ image_source_label: "National Nanotechnology Initiative / US government"
 ---
 <p class="synd-byline">From <a href="https://www.nano.gov/">National Nanotechnology Initiative / US government</a> &middot; July 7, 2025 &middot; via National Nanotechnology Initiative (NNI)</p>
 
-<h1 class="title page-title">REPORTS &#038; RESOURCES</h1>
+<h1 class="title page-title">REPORTS &amp; RESOURCES</h1>
 <p class="hero-text">
 The Federal agencies that participate in the National Nanotechnology Initiative (NNI) and the National Nanotechnology Coordination Office have developed a variety of resources to inform and engage with the broader community. Here, you will find a selection of these and other resources, which include publications, funding- and budget-related resources, as well as resources on particular topic areas (such as nanotechnology commercialization, NNI infrastructure, K–12 education, and the responsible development of nanotechnology).
 </p>
@@ -55,7 +55,7 @@ The Federal agencies that participate in the National Nanotechnology Initiative 
 <div class="col-md-6">
 <div class="ai-header">
 <div class="ai-heading">
-<h2 class="hero-title">PODCASTS &#038; VIDEOS</h2>
+<h2 class="hero-title">PODCASTS &amp; VIDEOS</h2>
 <p class="hero-subtitle">
 </p></div>
 </p></div>
@@ -151,7 +151,7 @@ The Federal agencies that participate in the National Nanotechnology Initiative 
 <div class="col-md-6">
 <div class="ai-header">
 <div class="ai-heading">
-<h2 class="hero-title">HEALTH &#038; SAFETY RESOURCES</h2>
+<h2 class="hero-title">HEALTH &amp; SAFETY RESOURCES</h2>
 <p class="hero-subtitle">
 </p></div>
 </p></div>

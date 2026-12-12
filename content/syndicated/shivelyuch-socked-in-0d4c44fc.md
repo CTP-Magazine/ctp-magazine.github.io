@@ -127,7 +127,7 @@ draft: false
 </p></div>
 </p></div>
 </p></div>
-<h2 class="wp-block-heading"><strong>References &#038; Resources</strong></h2>
+<h2 class="wp-block-heading"><strong>References &amp; Resources</strong></h2>
 <ul class="wp-block-list">
 <li>Global Volcanism Program (2026) <a href="https://volcano.si.edu/volcano.cfm?vn=300270" rel="noopener">Sheveluch</a>. Accessed November 25, 2026.</li>
 <li>Gorbach, N., <em>et al.</em> (2013) <a href="https://doi.org/10.1016/j.jvolgeores.2012.12.012" rel="noopener">Volcanic structure and composition of Old Shiveluch volcano, Kamchatka</a>. <em>Journal of Volcanology and Geothermal Research</em>, 263, 193-208.</li>

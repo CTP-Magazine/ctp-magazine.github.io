@@ -26,6 +26,6 @@ image_source_label: "Wikimedia Commons"
 
 <p>No significant effects were observed for the Functional Ambulation Category (FAC) and 6-Minute Walk Test (6MWT). GRADE rated the certainty of evidence as moderate for FMA-LE, BBS, and TUG and low for 10 mWT, FAC and 6MWT with downgrading mainly due to inconsistency, risk of bias and imprecision.ConclusionsEMG-supported rehabilitation interventions may improve lower-limb motor function, walking speed, postural balance and functional mobility after stroke.</p>
 
-<p>However, treatment effects appear to depend on the mode of sEMG applications. Further high-quality, dose-matched RCTs are needed to establish the effectiveness of different sEMG-supported interventions to guide clinical implementation.Systematic review registrationhttps://www.crd.york.ac.uk/PROSPERO/view/CRD420261280269.</p>
+<p>However, treatment effects appear to depend on the mode of sEMG applications. Further high-quality, dose-matched RCTs are needed to establish the effectiveness of different sEMG-supported interventions to guide clinical implementation.Systematic review registration<a href="https://www.crd.york.ac.uk/PROSPERO/view/CRD420261280269" target="_blank" rel="noopener">https://www.crd.york.ac.uk/PROSPERO/view/CRD420261280269</a>.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/human-neuroscience/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fnhum.2026.2016173">Frontiers Media</a>.</p>

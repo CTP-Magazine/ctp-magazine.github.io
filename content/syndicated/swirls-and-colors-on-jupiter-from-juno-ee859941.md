@@ -69,7 +69,7 @@ featured, along with a brief explanation written by a professional astronomer.
 <center>
 <b> Swirls and Colors on Jupiter from Juno </b> <br>
 
-<b>Image Credit &
+<b>Image Credit &amp;
 <a href="https://science.nasa.gov/apod/about-apod/">Copyright</a>:</b>
 
 <a href="https://www.nasa.gov/">NASA</a>, <a href="https://science.nasa.gov/mission/juno/">Juno</a>, <a href="http://www.swri.org/">SwRI</a>, <a href="http://www.msss.com/">MSSS</a>; <em>Processing &amp; <a href="https://creativecommons.org/licenses/by-nc/3.0/">License</a>:</em> <a href="http://www.planetary.org/explore/space-topics/space-imaging/profiles/matt-brealey.html">Matt Brealey</a>, <a href="https://www.flickr.com/photos/seandoran/">Seán Doran</a>
@@ -79,10 +79,10 @@ featured, along with a brief explanation written by a professional astronomer.
 
 <b> Explanation: </b>
 
-<strong>Explanation:</strong> What creates the colors in Jupiter's clouds? No one is sure. The thick atmosphere of <a href="https://science.nasa.gov/jupiter/">Jupiter</a> is mostly <a href="https://en.wikipedia.org/wiki/Hydrogen">hydrogen</a> and <a href="https://education.jlab.org/itselemental/ele002.html">helium</a>, elements which are colorless at the low temperatures of the <a href="https://en.wikipedia.org/wiki/Atmosphere_of_Jupiter">Jovian cloud tops</a>. Which trace molecules provide the colors remains a <a href="https://unsplash.com/photos/pomeranian-dog-wearing-glasses-with-tablet-gySMaocSdqs">topic of research</a>, although small amounts of <a href="https://en.wikipedia.org/wiki/Ammonium_hydrosulfide">ammonium hydrosulfide</a> are <a href="https://scixplorer.org/abs/2018Icar..302..418L/abstract">one leading candidate</a>. What is clear from the <a href="http://www.planetary.org/multimedia/space-images/jupiter/swirls-and-vortices.html">featured color-enhanced image</a> -- and many similar images -- is that lighter clouds are typically higher up than darker ones. Pictured, <a href="https://www.missionjuno.swri.edu/news/chaotic-clouds-of-jupiter">light clouds swirl</a> around <a href="https://science.nasa.gov/image-article/apod-2017-december-14-jupiter-diving/">reddish regions</a> toward the lower right, while they appear to cover over some darker domains on the upper right. The featured image was taken by the robotic <a href="https://www.missionjuno.swri.edu/spacecraft/juno-spacecraft">Juno spacecraft</a> in 2018 during its <a href="https://youtu.be/qV_2y-BLEr4">14th low pass over Jupiter</a>. <a href="https://en.wikipedia.org/wiki/Juno_(spacecraft)">Juno</a> continues in its looping elliptical orbit, <a href="https://science.nasa.gov/image-article/apod-2018-february-26-passing-jupiter/">swooping near the huge planet</a> every 33 days and exploring a slightly different sector each time around.<br><br><strong>Tomorrow's picture: </strong>emerging darkness
+<strong>Explanation:</strong> What creates the colors in Jupiter&#x27;s clouds? No one is sure. The thick atmosphere of <a href="https://science.nasa.gov/jupiter/">Jupiter</a> is mostly <a href="https://en.wikipedia.org/wiki/Hydrogen">hydrogen</a> and <a href="https://education.jlab.org/itselemental/ele002.html">helium</a>, elements which are colorless at the low temperatures of the <a href="https://en.wikipedia.org/wiki/Atmosphere_of_Jupiter">Jovian cloud tops</a>. Which trace molecules provide the colors remains a <a href="https://unsplash.com/photos/pomeranian-dog-wearing-glasses-with-tablet-gySMaocSdqs">topic of research</a>, although small amounts of <a href="https://en.wikipedia.org/wiki/Ammonium_hydrosulfide">ammonium hydrosulfide</a> are <a href="https://scixplorer.org/abs/2018Icar..302..418L/abstract">one leading candidate</a>. What is clear from the <a href="http://www.planetary.org/multimedia/space-images/jupiter/swirls-and-vortices.html">featured color-enhanced image</a> -- and many similar images -- is that lighter clouds are typically higher up than darker ones. Pictured, <a href="https://www.missionjuno.swri.edu/news/chaotic-clouds-of-jupiter">light clouds swirl</a> around <a href="https://science.nasa.gov/image-article/apod-2017-december-14-jupiter-diving/">reddish regions</a> toward the lower right, while they appear to cover over some darker domains on the upper right. The featured image was taken by the robotic <a href="https://www.missionjuno.swri.edu/spacecraft/juno-spacecraft">Juno spacecraft</a> in 2018 during its <a href="https://youtu.be/qV_2y-BLEr4">14th low pass over Jupiter</a>. <a href="https://en.wikipedia.org/wiki/Juno_(spacecraft)">Juno</a> continues in its looping elliptical orbit, <a href="https://science.nasa.gov/image-article/apod-2018-february-26-passing-jupiter/">swooping near the huge planet</a> every 33 days and exploring a slightly different sector each time around.<br><br><strong>Tomorrow&#x27;s picture: </strong>emerging darkness
 <p> <center>
 
-<b> Tomorrow's picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-november-23-the-emergence-of-dark-nebula-lynds-1251/">APOD: 2026 November 23 &#8211; The Emergence of Dark Nebula Lynds 1251</a>
+<b> Tomorrow&#x27;s picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-november-23-the-emergence-of-dark-nebula-lynds-1251/">APOD: 2026 November 23 &#8211; The Emergence of Dark Nebula Lynds 1251</a>
 
 <p> <hr>
 <a href="https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune/">&lt;</a>
@@ -97,7 +97,7 @@ featured, along with a brief explanation written by a professional astronomer.
 | <a href="https://science.nasa.gov/image-article/apod-2026-november-23-the-emergence-of-dark-nebula-lynds-1251/">&gt;</a>
 
 <hr><p>
-<b> Authors & editors: </b>
+<b> Authors &amp; editors: </b>
 Robert Nemiroff, Jerry Bonnell, Cecilia Chirenti, Keighley Rockcliffe<br>
 <b>NASA Official: </b> Dana Bolles<a href="https://science.nasa.gov/apod/about-apod/">Specific rights apply</a>.<br>
 <a href="http://www.nasa.gov/about/highlights/HP_Privacy.html">NASA Web
@@ -106,7 +106,7 @@ Privacy Policy and Important Notices</a><br>
 <a href="http://astrophysics.gsfc.nasa.gov/">ASD</a> at
 <a href="http://www.nasa.gov/">NASA</a> /
 <a href="http://www.nasa.gov/centers/goddard/">GSFC</a>
-<br><b>&</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
+<br><b>&amp;</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
 </center>
 </body>
 </html>

@@ -20,13 +20,13 @@ draft: false
 <td>#StopRansomware: SafePay Ransomware</td>
 </tr>
 <tr>
-<th>Original Publication&nbsp;</th>
+<th>Original Publication </th>
 <td>October 20, 2026</td>
 </tr>
 <tr>
 <th>Executive Summary</th>
 <td>
-<p>This advisory details recent activity by the SafePay ransomware group. SafePay actors have been highly active since August 2024, targeting businesses and critical infrastructure across North America, South America, Europe, and Australia. SafePay actors typically gain access to networks by stealing or guessing passwords, exploiting vulnerabilities in security systems, and using phishing tactics.&nbsp;</p>
+<p>This advisory details recent activity by the SafePay ransomware group. SafePay actors have been highly active since August 2024, targeting businesses and critical infrastructure across North America, South America, Europe, and Australia. SafePay actors typically gain access to networks by stealing or guessing passwords, exploiting vulnerabilities in security systems, and using phishing tactics. </p>
 <p>Once inside the network, SafePay actors establish control by creating new accounts or taking over existing ones. They then use legitimate system tools to move through the network, identify valuable files, and disable security protections to avoid detection. Next, they encrypt the victim’s files, making them inaccessible, and leave a ransom note demanding payment in cryptocurrency. This advisory urges organizations to follow recommended security measures to reduce the risk and impact of SafePay ransomware attacks.</p>
 </td>
 </tr>
@@ -56,7 +56,7 @@ draft: false
 <tr>
 <th>Indicators of Compromise</th>
 <td>
-<p>For a downloadable copy of indicators of compromise, see:&nbsp;</p>
+<p>For a downloadable copy of indicators of compromise, see: </p>
 <ul>
 <li><a href="https://www.cisa.gov/sites/default/files/2026-10/AA26-293A-stix.xml">AA26-293A STIX XML</a> (40 KB)</li>
 <li><a href="https://www.cisa.gov/sites/default/files/2026-10/AA26-293A-stix.json">AA26-293A STIX JSON</a> (38 KB)</li>
@@ -73,7 +73,7 @@ draft: false
 </tbody>
 </table>
 <h2><strong>Introduction</strong></h2>
-<p><strong>Note:</strong> This joint Cybersecurity Advisory is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors. These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) and indicators of compromise (IOCs) to help organizations protect against ransomware. Visit <a href="https://www.cisa.gov/stopransomware" title="Stopransomware.gov">stopransomware.gov</a> to see all #StopRansomware advisories and to learn more about other ransomware threats and no-cost resources.&nbsp;</p>
+<p><strong>Note:</strong> This joint Cybersecurity Advisory is part of an ongoing #StopRansomware effort to publish advisories for network defenders that detail various ransomware variants and ransomware threat actors. These #StopRansomware advisories include recently and historically observed tactics, techniques, and procedures (TTPs) and indicators of compromise (IOCs) to help organizations protect against ransomware. Visit <a href="https://www.cisa.gov/stopransomware" title="Stopransomware.gov">stopransomware.gov</a> to see all #StopRansomware advisories and to learn more about other ransomware threats and no-cost resources. </p>
 <p>The Federal Bureau of Investigation (FBI), Cybersecurity and Infrastructure Security Agency (CISA), United States Secret Service (USSS), Germany’s Landeskriminalamt Rheinland-Pfalz, the United Kingdom’s National Crime Agency, and the United Kingdom’s North West Regional Organised Crime Unit—hereafter referred to as the authoring agencies—are releasing this joint advisory to disseminate known SafePay ransomware TTPs and IOCs identified through FBI, USSS, and Landeskriminalamt Rheinland-Pfalz investigations as recently as August 2026.</p>
 <p>Since August 2024, SafePay ransomware group’s operations have affected a wide range of businesses and critical infrastructure in North America, South America, Europe, and Australia. SafePay ransomware was among the most active ransomware groups in 2026. The SafePay threat actors have impacted at least 600 separate victims from multiple critical infrastructure sectors.</p>
 <p>The authoring agencies encourage organizations to implement the recommendations in the <a href="#Mitigations"><strong>Mitigations</strong></a><strong> </strong>section of this advisory to reduce the likelihood and impact of SafePay ransomware incidents.</p>
@@ -121,7 +121,7 @@ draft: false
 <p>The FBI, USSS, and cybersecurity researchers observed SafePay threat actors obtaining initial access [<a href="https://attack.mitre.org/versions/v20/tactics/TA0001/" target="_blank" title="TA0001">TA0001</a>] to organizations through various means, including credential exposure, implementing brute force password attacks [<a href="https://attack.mitre.org/versions/v20/techniques/T1110/" target="_blank" title="T1110">T1110</a>], and exploiting virtual private network (VPN) access. SafePay threat actors use the IP addresses of the VPN provider “Mullvad” to attain initial access—specifically, SafePay threat actors use phished account profiles to access victim networks to exploit the following known Common Vulnerabilities and Exposures (CVEs) for edge device products:</p>
 <ul type="square">
 <li><a href="https://www.cve.org/CVERecord?id=CVE-2020-3259" target="_blank">CVE-2020-3259</a> [<a href="https://cwe.mitre.org/data/definitions/200.html" target="_blank">Common Weakness Enumeration (CWE)-200: Exposure of Sensitive Information to an Unauthorized Actor</a>]</li>
-<li><a href="https://www.cve.org/CVERecord?id=CVE-2023-20269" target="_blank">CVE-2023-20269</a> [<a href="https://cwe.mitre.org/data/definitions/288.html" target="_blank">CWE-288: Authentication Bypass Using an Alternate Path or Channel</a>]&nbsp;</li>
+<li><a href="https://www.cve.org/CVERecord?id=CVE-2023-20269" target="_blank">CVE-2023-20269</a> [<a href="https://cwe.mitre.org/data/definitions/288.html" target="_blank">CWE-288: Authentication Bypass Using an Alternate Path or Channel</a>] </li>
 </ul>
 <p>Additionally, the authoring agencies observed SafePay threat actors exploiting the following vulnerabilities across internet-exposed systems [<a href="https://attack.mitre.org/versions/v20/techniques/T1190/" target="_blank">T1190</a>] for initial access through automated scripts:</p>
 <ul type="square">
@@ -164,7 +164,7 @@ draft: false
 </tr>
 <tr>
 <td>PowerShell</td>
-<td>A cross-platform task automation solution used for various malicious activities, including command execution. It is composed of a command-line shell, a scripting language, and a configuration management framework—which runs on Windows, Linux, and macOS.&nbsp;</td>
+<td>A cross-platform task automation solution used for various malicious activities, including command execution. It is composed of a command-line shell, a scripting language, and a configuration management framework—which runs on Windows, Linux, and macOS. </td>
 </tr>
 <tr>
 <td>PsExec</td>
@@ -462,8 +462,8 @@ draft: false
 <li>WIN-DK18BI83M0S</li>
 <li>WIN-I1HRRJHCEIV</li>
 </ul>
-<h2><a id="MITRE"></a><strong>MITRE ATT&amp;CK Tactics and Techniques&nbsp;</strong></h2>
-<p>See <a href="#Table6"><strong>Table 6</strong></a> through <a href="#Table16"><strong>Table 16</strong></a><strong> </strong>for all referenced threat actor tactics and techniques in this advisory. For assistance with mapping malicious cyber activity to the MITRE ATT&amp;CK framework, see CISA and MITRE ATT&amp;CK’s <a href="https://www.cisa.gov/news-events/news/best-practices-mitre-attckr-mapping" title="Best Practices for MITRE ATT&amp;CK Mapping">Best Practices for MITRE ATT&amp;CK Mapping</a> and CISA’s <a href="https://github.com/cisagov/Decider/" target="_blank" title="Decider Tool">Decider Tool</a>.&nbsp;</p>
+<h2><a id="MITRE"></a><strong>MITRE ATT&amp;CK Tactics and Techniques </strong></h2>
+<p>See <a href="#Table6"><strong>Table 6</strong></a> through <a href="#Table16"><strong>Table 16</strong></a><strong> </strong>for all referenced threat actor tactics and techniques in this advisory. For assistance with mapping malicious cyber activity to the MITRE ATT&amp;CK framework, see CISA and MITRE ATT&amp;CK’s <a href="https://www.cisa.gov/news-events/news/best-practices-mitre-attckr-mapping" title="Best Practices for MITRE ATT&amp;CK Mapping">Best Practices for MITRE ATT&amp;CK Mapping</a> and CISA’s <a href="https://github.com/cisagov/Decider/" target="_blank" title="Decider Tool">Decider Tool</a>. </p>
 <table class="tablesaw tablesaw-stack" data-tablesaw-mode="stack" data-tablesaw-minimap>
 <caption><a id="Table6"></a><em><strong>Table 6. Initial Access</strong></em></caption>
 <thead>
@@ -502,7 +502,7 @@ draft: false
 <td>SafePay threat actors use PowerShell, an interactive command-line interface and scripting environment contained within Windows, to identify code within a targeted network.</td>
 </tr>
 <tr>
-<td>Command and Scripting Interpreter: Windows Command Shell&nbsp;</td>
+<td>Command and Scripting Interpreter: Windows Command Shell </td>
 <td><a href="https://attack.mitre.org/versions/v20/techniques/T1059/003/" target="_blank" title="T1059.003">T1059.003</a></td>
 <td>SafePay threat actors use the Windows command shell prompt to gain control of a component on a system that requires specific permissions depending on the command executed.</td>
 </tr>
@@ -546,7 +546,7 @@ draft: false
 </thead>
 <tbody>
 <tr>
-<td>Abuse Elevation Control Mechanism: Bypass User Account Control&nbsp;</td>
+<td>Abuse Elevation Control Mechanism: Bypass User Account Control </td>
 <td><a href="https://attack.mitre.org/versions/v20/techniques/T1548/002/" target="_blank" title="T1548.002">T1548.002</a></td>
 <td>SafePay threat actors use Windows UAC to elevate a program’s privileges and execute a task on an administrator-level permission scale.</td>
 </tr>
@@ -590,7 +590,7 @@ draft: false
 </thead>
 <tbody>
 <tr>
-<td>Disable or Modify Tools&nbsp;</td>
+<td>Disable or Modify Tools </td>
 <td><a href="https://attack.mitre.org/versions/v20/techniques/T1685/" target="_blank" title="T1685">T1685</a></td>
 <td>SafePay threat actors disable security features, modify or delete registry keys or configuration files to impair functionality, and disable updates such as security patches on a system or network.</td>
 </tr>
@@ -700,12 +700,12 @@ draft: false
 </thead>
 <tbody>
 <tr>
-<td>Data Encrypted for Impact&nbsp;</td>
+<td>Data Encrypted for Impact </td>
 <td><a href="https://attack.mitre.org/versions/v20/techniques/T1486/" target="_blank" title="T1486">T1486</a></td>
 <td>SafePay threat actors encrypt data on targeted systems to disrupt access to a particular system or network service. They then demand a ransom payment in exchange for a decryption key.</td>
 </tr>
 <tr>
-<td>Inhibit System Recovery&nbsp;</td>
+<td>Inhibit System Recovery </td>
 <td><a href="https://attack.mitre.org/versions/v20/techniques/T1490/" target="_blank" title="T1490">T1490</a></td>
 <td>SafePay threat actors disable services designed to assist in recovery of a corrupted system. In some cases, SafePay threat actors deleted all network-attached backups of company data.</td>
 </tr>
@@ -717,9 +717,9 @@ draft: false
 <li><strong>Determine which hosts were compromised and isolate them</strong> by quarantining or taking them offline.</li>
 <li><strong>Initiate threat hunting activities to scope the intrusion</strong>. Collect and review relevant artifacts, logs, and other data to identify threat actor TTPs, compromised devices and accounts, a timeline of activity, etc.</li>
 <li><strong>Report the suspected compromise</strong> to the FBI and other agencies as appropriate (if located within the U.K., report the compromise to <a href="https://www.reportfraud.police.uk/" target="_blank">Report Fraud</a> or <a href="https://www.police.uk/pu/contact-us/" target="_blank">local police force</a>) (see the <a href="#Reporting"><strong>Reporting</strong></a><strong> </strong>section for contact information).</li>
-<li><strong>Apply eviction countermeasures</strong>, including those listed below, to contain the incident and eradicate the threat actor from the network (<strong>Note:</strong> Start applying countermeasures after collecting enough threat hunting data to inform effective countermeasure selection; this will likely overlap with threat hunting activities).&nbsp;<br>
+<li><strong>Apply eviction countermeasures</strong>, including those listed below, to contain the incident and eradicate the threat actor from the network (<strong>Note:</strong> Start applying countermeasures after collecting enough threat hunting data to inform effective countermeasure selection; this will likely overlap with threat hunting activities). <br>
 <ol type="a">
-<li>Use CISA’s <a href="https://www.cisa.gov/eviction-strategies-tool?utm_source=&amp;utm_medium=CSAEviction" title="Eviction Strategies Tool">Eviction Strategies Tool</a> to assemble countermeasures for a systematic eviction plan—the tool comprises <strong>Playbook-NG</strong> (a web application) and <strong>COUN7ER</strong> (a database of post-compromise countermeasures mapped to adversary TTPs).&nbsp;<br>
+<li>Use CISA’s <a href="https://www.cisa.gov/eviction-strategies-tool?utm_source=&amp;utm_medium=CSAEviction" title="Eviction Strategies Tool">Eviction Strategies Tool</a> to assemble countermeasures for a systematic eviction plan—the tool comprises <strong>Playbook-NG</strong> (a web application) and <strong>COUN7ER</strong> (a database of post-compromise countermeasures mapped to adversary TTPs). <br>
 <ol type="i">
 <li>Use Playbook-NG and COUN7ER together to assemble a systematic eviction plan, or playbook, that leverages distinct countermeasures to contain and evict cyber threat actors. The playbook features a list of recommended response actions based on threat actor TTPs and includes each action’s intended outcome, preparatory steps, and associated risks. For more information, see CISA’s <a href="https://www.cisa.gov/resources-tools/resources/eviction-strategies-tool">Eviction Strategies Tool</a> fact sheet.</li>
 </ol>
@@ -763,7 +763,7 @@ draft: false
 <li><strong>Filter network traffic</strong> by preventing unknown or untrusted origins from accessing remote services on internal systems—this prevents threat actors from directly connecting to remote access services that they have established for persistence.</li>
 <li><strong>Review domain controllers, servers, workstations, and Active Directories</strong> for new, unactive and/or unrecognized accounts.</li>
 <li><strong>Disable unused ports</strong>.</li>
-<li><strong>Consider adding an email banner to emails received from outside of your organization.</strong>&nbsp;</li>
+<li><strong>Consider adding an email banner to emails received from outside of your organization.</strong> </li>
 <li><strong>Audit user accounts</strong> with administrative privileges and configure access controls according to the principle of least privilege [<a href="https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0#AdministratorsMaintainSeparateUserandPrivilegedAccounts3G" title="CPG 3.G">CPG 3.G</a>].</li>
 <li><strong>Implement time-based access for accounts set at the admin level and higher</strong>; for example, the Just-in-Time (JIT) access method provisions privileged access when needed and can support enforcement of the principle of least privilege (as well as the <a href="https://www.cisa.gov/resources-tools/resources/zero-trust-maturity-model">Zero Trust Maturity Model</a>).<br>
 <ul type="circle">
@@ -775,7 +775,7 @@ draft: false
 </ul>
 <p>These mitigations align with principles provided in the joint guide <a href="https://www.cisa.gov/resources-tools/resources/secure-by-design" title="Shifting the Balance of Cybersecurity Risk: Principles and Approaches for Secure by Design Software">Shifting the Balance of Cybersecurity Risk: Principles and Approaches for Secure by Design Software</a>. CISA urges software manufacturers to take ownership of improving the security outcomes of their customers by applying these and other secure by design tactics. By implementing secure by design tactics, software manufacturers can make their product lines secure “out of the box” without requiring customers to make additional configuration changes, purchasing product security add-in software and logs, monitoring, and making frequent security updates.</p>
 <h2><strong>Validate Security Controls</strong></h2>
-<p>In addition to applying mitigations, the authoring agencies recommend exercising, testing, and validating your organization's security program against the threat behaviors mapped to the MITRE ATT&amp;CK for Enterprise framework in this advisory.</p>
+<p>In addition to applying mitigations, the authoring agencies recommend exercising, testing, and validating your organization&#x27;s security program against the threat behaviors mapped to the MITRE ATT&amp;CK for Enterprise framework in this advisory.</p>
 <p>To get started:</p>
 <ol>
 <li>Select an ATT&amp;CK technique described in this advisory (see <a href="#Table6"><strong>Table 6</strong></a> to <a href="#Table16"><strong>Table 16</strong></a>).</li>
@@ -797,11 +797,11 @@ draft: false
 <li>CISA’s Cyber Security Evaluation Tool (CSET) provides a systematic, disciplined, and repeatable approach for evaluating an organization’s security posture; see <a href="https://www.cisa.gov/downloading-and-installing-cset" title="Downloading and Installing CSET">Downloading and Installing CSET</a> for step-by-step guidance to help your organization evaluate cybersecurity practices on your networks.</li>
 <li>CISA’s <a href="https://www.cisa.gov/resources-tools/services/ransomware-risk-assessment" title="Ransomware Risk Assessment">Ransomware Risk Assessment</a> helps assess an organization’s ability to counteract a ransomware infection.</li>
 <li>Department of Health and Human Services’ <a href="https://hhscyber.hhs.gov/cybersecurity-performance-goals.html" target="_blank" title="Cybersecurity Performance Goals">Cybersecurity Performance Goals</a> is a resource to help healthcare organizations implement high-impact cybersecurity practices.</li>
-<li>CISA’s <a href="https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk">Binding Operational Directive 26-04: Prioritizing Security Updates Based on Risk</a> and its <a href="https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk">implementation guidance</a>&nbsp;</li>
+<li>CISA’s <a href="https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk">Binding Operational Directive 26-04: Prioritizing Security Updates Based on Risk</a> and its <a href="https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk">implementation guidance</a> </li>
 <li>CISA’s <a href="https://www.cisa.gov/topics/industrial-control-systems/ci-fortify">CI Fortify: Strengthening Resilience Across Critical Infrastructure</a></li>
 <li>CISA’s <a href="https://www.cisa.gov/eviction-strategies-tool">Eviction Strategies Tool</a> enables incident response teams to quickly turn observed behaviors into remediation plans</li>
-<li>U.K.’s <a href="https://www.ncsc.gov.uk/" target="_blank">National Cyber Security Centre</a>&nbsp;</li>
-<li>U.K.’s <a href="https://www.nationalcrimeagency.gov.uk/what-we-do/crime-threats/cyber-crime" target="_blank">National Crime Agency</a>&nbsp;</li>
+<li>U.K.’s <a href="https://www.ncsc.gov.uk/" target="_blank">National Cyber Security Centre</a> </li>
+<li>U.K.’s <a href="https://www.nationalcrimeagency.gov.uk/what-we-do/crime-threats/cyber-crime" target="_blank">National Crime Agency</a> </li>
 </ul>
 <h2><a id="Reporting"></a><strong>Reporting</strong></h2>
 <p>Your organization has no obligation to respond or provide information to the FBI and other authoring agencies in response to this joint advisory. If, after reviewing the information provided, your organization decides to provide information to the FBI or other authoring agencies, reporting must be consistent with applicable state and federal laws.</p>

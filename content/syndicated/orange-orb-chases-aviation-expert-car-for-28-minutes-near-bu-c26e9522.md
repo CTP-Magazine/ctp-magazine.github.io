@@ -18,7 +18,7 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.ufosightingsdaily.com/">UFO Sightings Daily</a> &middot; December 5, 2026 &middot; via UFO Sightings Daily</p>
 
-<p>Computer generated image of eyewitness account. Date of sighting: November 3, 2026, 4:10 AM Location of sighting: Buckeye, Arizona, USA Source: https://nuforc.org/sighting/?id=202181 Now this is a wild one, guys! An aviation expert was driving the Phoenix bypass route toward San Diego, California in the early morning darkness of November 3, 2026, when a huge ball of light started chasing his car, and it stayed with him for 28 minutes!</p>
+<p>Computer generated image of eyewitness account. Date of sighting: November 3, 2026, 4:10 AM Location of sighting: Buckeye, Arizona, USA Source: <a href="https://nuforc.org/sighting/?id=202181" target="_blank" rel="noopener">https://nuforc.org/sighting/?id=202181</a> Now this is a wild one, guys! An aviation expert was driving the Phoenix bypass route toward San Diego, California in the early morning darkness of November 3, 2026, when a huge ball of light started chasing his car, and it stayed with him for 28 minutes!</p>
 
 <p>Look at the details in this report. He had just passed the Gila River Reservoir near Buckeye, Arizona when he spotted a big, bright light behind him in the rearview mirror. At first he thought it was a truck, but the light kept changing color from white to orange, and it was one single massive light, not two headlights.</p>
 

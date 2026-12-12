@@ -228,7 +228,7 @@ image_source_label: "Wikimedia Commons"
 </p></div>
 </p></div>
 </p></div>
-<h2 class="wp-block-heading"><strong>References &#038; Resources</strong></h2>
+<h2 class="wp-block-heading"><strong>References &amp; Resources</strong></h2>
 <ul class="wp-block-list">
 <li>Active NorCal (2026, November 14) <a href="https://www.activenorcal.com/first-major-sierra-storm-shuts-i-80-over-donner-summit-and-buries-carson-pass-in-a-foot-of-snow/#google_vignette" rel="noopener">First Major Sierra Storm Shuts I-80 Over Donner Summit and Buries Carson Pass in a Foot of Snow</a>. Accessed November 17, 2026.</li>
 <li>CapRadio (2026, November 13) <a href="https://www.capradio.org/articles/2026/11/13/first-major-rain-and-snowstorms-of-the-season-hit-northern-california/" rel="noopener">First major rain and snowstorms of the season hit Northern California</a>. Accessed November 17, 2026.</li>

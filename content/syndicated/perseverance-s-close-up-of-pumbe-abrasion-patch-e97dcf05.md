@@ -128,7 +128,7 @@ image_source_label: "Wikimedia Commons"
 <p class="wp-block-paragraph">Grinding into Pumbe revealed coarse, interlocking mineral crystals of gabbro — an igneous rock that forms when magma cools slowly beneath the surface, giving light- and dark-colored mineral grains time to grow large enough to see clearly in close-up imagery. Fine fractures cut across both the pale and reddish-brown crystals inside the abraded circle. </p>
 <p class="wp-block-paragraph">Studying coarse-grained rocks like gabbro along the outer rim region of Jezero Crater helps scientists reconstruct early Martian magmatic activity, ancient crustal history, and the rocks’ exposure to heat, impacts, or water over billions of years.</p>
 <p class="wp-block-paragraph">NASA’s Jet Propulsion Laboratory, a division of Caltech in Pasadena, California, built and manages operations of the Perseverance Mars rover for the agency’s Science Mission Directorate in Washington. Malin Space Science Systems (MSSS) in San Diego provided the WATSON camera and operates it jointly with JPL.</p>
-<p class="wp-block-paragraph">More information about Perseverance is available at https://science.nasa.gov/mission/mars-2020-perseverance/.</p>
+<p class="wp-block-paragraph">More information about Perseverance is available at <a href="https://science.nasa.gov/mission/mars-2020-perseverance/" target="_blank" rel="noopener">https://science.nasa.gov/mission/mars-2020-perseverance/</a>.</p>
 <div id="" class="hds-topic-cards nasa-gb-align-full maxw-full width-full padding-y-6 padding-x-3 color-mode-dark hds-module hds-module-full alignfull wp-block-nasa-blocks-topic-cards">
 <div class="grid-container grid-container-block-lg padding-x-0">
 <div class="grid-row flex-align-center margin-bottom-3">

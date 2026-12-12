@@ -68,20 +68,20 @@ featured, along with a brief explanation written by a professional astronomer.
 <center>
 <b> SPHEREx Seeing Through Dust </b> <br>
 
-<b>Image Credit &
+<b>Image Credit &amp;
 <a href="https://science.nasa.gov/apod/about-apod/">Copyright</a>:</b>
 
-Credit: NASA/JPL-Caltech SPHEREx; data from NASA/IPAC IRSA. Processing: The Bright Nobles (Muhammet Mücahit Soylu, Serdar Aydın, Furkan Küpeli), ChronosphereX (chronospherex.com).
+Credit: NASA/JPL-Caltech SPHEREx; data from NASA/IPAC IRSA. Processing: The Bright Nobles (Muhammet Mücahit Soylu, Serdar Aydın, Furkan Küpeli), ChronosphereX (<a href="https://chronospherex.com" target="_blank" rel="noopener">chronospherex.com</a>).
 </center>
 
 <p>
 
 <b> Explanation: </b>
 
-<strong>Explanation:</strong> What is blocking the center of the Milky Way? During its <a href="https://spaceplace.nasa.gov/galaxies-age/en/">13 billion years</a>, our Milky Way has collected a lot of dust. In contrast to the skin cells, dirt, pollen, and other debris that make up the dust behind your couch, <a href="https://science.nasa.gov/universe/stories/quick-reads/be-glad-you-dont-have-to-dust-in-space/">cosmic dust</a> is hundreds of times smaller and made of tiny compounds of oxygen, carbon, and other elements <a href="https://www.thesciencewriter.org/small-things-stories/cosmic-cycle-of-dust">released into space</a> when a <a href="https://science.nasa.gov/universe/stories/quick-reads/the-lives-times-and-deaths-of-stars/">star dies</a>. Today’s video shows <a href="https://science.nasa.gov/ems/07_infraredwaves/">infrared</a> light from the Milky Way’s center gathered by NASA’s <a href="https://science.nasa.gov/mission/spherex/">SPHEREx</a> satellite. Each <a href="https://science.nasa.gov/ems/04_energytoimage/">false color</a> in the video corresponds to the infrared color associated with the <a href="https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/wavelengths/">wavelength</a> shown in the top left. In the near-infrared, like 1.2 <a href="https://pa.msu.edu/machine-shop/mils-vs-microns.aspx">microns</a>, light gets absorbed and scatters off of dust particles. SPHEREx then sees the Galactic Center almost entirely blocked by <a href="https://science.nasa.gov/image-article/apod-2026-may-20-the-dark-wolf-nebula/">clouds of dust</a>. In the mid-infrared, though, light is able to pierce through the dust and reach SPHEREx. This is similar to, but not exactly, <a href="https://gml.noaa.gov/grad/about/redsky/">why sunsets are red</a>!<br><br><strong>Tomorrow's picture:</strong> a sandy view of the Milky Way
+<strong>Explanation:</strong> What is blocking the center of the Milky Way? During its <a href="https://spaceplace.nasa.gov/galaxies-age/en/">13 billion years</a>, our Milky Way has collected a lot of dust. In contrast to the skin cells, dirt, pollen, and other debris that make up the dust behind your couch, <a href="https://science.nasa.gov/universe/stories/quick-reads/be-glad-you-dont-have-to-dust-in-space/">cosmic dust</a> is hundreds of times smaller and made of tiny compounds of oxygen, carbon, and other elements <a href="https://www.thesciencewriter.org/small-things-stories/cosmic-cycle-of-dust">released into space</a> when a <a href="https://science.nasa.gov/universe/stories/quick-reads/the-lives-times-and-deaths-of-stars/">star dies</a>. Today’s video shows <a href="https://science.nasa.gov/ems/07_infraredwaves/">infrared</a> light from the Milky Way’s center gathered by NASA’s <a href="https://science.nasa.gov/mission/spherex/">SPHEREx</a> satellite. Each <a href="https://science.nasa.gov/ems/04_energytoimage/">false color</a> in the video corresponds to the infrared color associated with the <a href="https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/wavelengths/">wavelength</a> shown in the top left. In the near-infrared, like 1.2 <a href="https://pa.msu.edu/machine-shop/mils-vs-microns.aspx">microns</a>, light gets absorbed and scatters off of dust particles. SPHEREx then sees the Galactic Center almost entirely blocked by <a href="https://science.nasa.gov/image-article/apod-2026-may-20-the-dark-wolf-nebula/">clouds of dust</a>. In the mid-infrared, though, light is able to pierce through the dust and reach SPHEREx. This is similar to, but not exactly, <a href="https://gml.noaa.gov/grad/about/redsky/">why sunsets are red</a>!<br><br><strong>Tomorrow&#x27;s picture:</strong> a sandy view of the Milky Way
 <p> <center>
 
-<b> Tomorrow's picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/">APOD: 2026 November 26 &#8211; Eye in the Sky: The Milky Way over Lençóis</a>
+<b> Tomorrow&#x27;s picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/">APOD: 2026 November 26 &#8211; Eye in the Sky: The Milky Way over Lençóis</a>
 
 <p> <hr>
 <a href="https://science.nasa.gov/image-article/apod-2026-november-24-galaxies-battle-in-the-ngc-7771-group/">&lt;</a>
@@ -96,7 +96,7 @@ Credit: NASA/JPL-Caltech SPHEREx; data from NASA/IPAC IRSA. Processing: The Brig
 | <a href="https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/">&gt;</a>
 
 <hr><p>
-<b> Authors & editors: </b>
+<b> Authors &amp; editors: </b>
 Keighley Rockcliffe, Robert Nemiroff, Jerry Bonnell, Cecilia Chirenti<br>
 <b>NASA Official: </b> Dana Bolles<a href="https://science.nasa.gov/apod/about-apod/">Specific rights apply</a>.<br>
 <a href="http://www.nasa.gov/about/highlights/HP_Privacy.html">NASA Web
@@ -105,7 +105,7 @@ Privacy Policy and Important Notices</a><br>
 <a href="http://astrophysics.gsfc.nasa.gov/">ASD</a> at
 <a href="http://www.nasa.gov/">NASA</a> /
 <a href="http://www.nasa.gov/centers/goddard/">GSFC</a>
-<br><b>&</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
+<br><b>&amp;</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
 </center>
 </body>
 </html>

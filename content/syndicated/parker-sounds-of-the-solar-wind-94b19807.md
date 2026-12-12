@@ -68,7 +68,7 @@ featured, along with a brief explanation written by a professional astronomer.
 <center>
 <b> Parker: Sounds of the Solar Wind </b> <br>
 
-<b>Image Credit &
+<b>Image Credit &amp;
 <a href="https://science.nasa.gov/apod/about-apod/">Copyright</a>:</b>
 
 <a href="https://www.nasa.gov/">NASA</a>, <a href="https://www.jhuapl.edu/">JHUAPL</a>, <a href="https://www.nrl.navy.mil/">Naval Research Lab</a>, <a href="https://science.nasa.gov/mission/parker-solar-probe/">Parker Solar Probe</a>; <em>Processing: </em><a href="https://vimeo.com/user2675224">Avi Solomon</a>
@@ -78,10 +78,10 @@ featured, along with a brief explanation written by a professional astronomer.
 
 <b> Explanation: </b>
 
-<strong>Explanation:</strong> What does the solar wind sound like? A <a href="https://solarscience.msfc.nasa.gov/SolarWind.shtml">wind</a> of fast moving particles blows out from <a href="https://science.nasa.gov/sun/">our Sun</a>, and although <a href="https://www.sciencealert.com/sound-can-travel-through-space-after-all-but-we-can-t-hear-it">space transmits sound poorly</a>, particle impact and variable-field data from NASA's near-Sun <a href="http://parkersolarprobe.jhuapl.edu/">Parker Solar Probe</a> is being translated into <a href="https://science.nasa.gov/image-article/apod-2019-july-10-4000-exoplanets/">sound</a>. The disarming audio track of the featured video recounts several of <a href="https://www.jhuapl.edu/FeatureStory/200114">these reverberations</a>, including spooky-sounding <a href="https://en.wikipedia.org/wiki/Plasma_oscillation">plasma oscillations</a> (<a href="https://www.jhuapl.edu/Content/images/featurestory/20200114/psp_langmuir_waves.mp3">heard first</a>), hurricane-sounding <a href="https://en.wikipedia.org/wiki/Whistler_(radio)">whistler mode waves</a> (<a href="https://www.jhuapl.edu/Content/images/featurestory/20200114/psp_whistler_mode_waves_1.mp3">heard next</a>), and hard-to-describe dispersive chirping waves (<a href="https://www.jhuapl.edu/Content/images/featurestory/20200114/psp_dispersive_chirping_waves_2.mp3">heard last</a>). Also impressive is the video's time-lapse visual track which shows <a href="https://science.nasa.gov/image-article/apod-2019-december-9-looking-sideways-from-the-parker-solar-probe/">Parker's view</a> to the side of its sun shield, and where the planets <a href="https://science.nasa.gov/image-article/apod-2019-october-12-interplanetary-earth/">Earth</a>, <a href="https://science.nasa.gov/image-article/apod-2019-february-5-perijove-16-passing-jupiter/">Jupiter</a>, <a href="https://science.nasa.gov/image-article/apod-2017-july-23-mercury-as-revealed-by-messenger/">Mercury</a> and <a href="https://science.nasa.gov/venus/">Venus</a> appear in succession, interspersed with bursts of powerful <a href="https://en.wikipedia.org/wiki/Cosmic_ray">cosmic ray</a>s impacting the imager. The nature of the solar wind near Mercury is <a href="https://media.istockphoto.com/id/509119713/photo/weimaraner-with-head-cocked.jpg">surprisingly different</a> from near the Earth, and <a href="https://www.jhuapl.edu/FeatureStory/200114">much study</a> is underway to better understand the differences.<br><br><strong>Tomorrow's picture: </strong>Andromeda Deep
+<strong>Explanation:</strong> What does the solar wind sound like? A <a href="https://solarscience.msfc.nasa.gov/SolarWind.shtml">wind</a> of fast moving particles blows out from <a href="https://science.nasa.gov/sun/">our Sun</a>, and although <a href="https://www.sciencealert.com/sound-can-travel-through-space-after-all-but-we-can-t-hear-it">space transmits sound poorly</a>, particle impact and variable-field data from NASA&#x27;s near-Sun <a href="http://parkersolarprobe.jhuapl.edu/">Parker Solar Probe</a> is being translated into <a href="https://science.nasa.gov/image-article/apod-2019-july-10-4000-exoplanets/">sound</a>. The disarming audio track of the featured video recounts several of <a href="https://www.jhuapl.edu/FeatureStory/200114">these reverberations</a>, including spooky-sounding <a href="https://en.wikipedia.org/wiki/Plasma_oscillation">plasma oscillations</a> (<a href="https://www.jhuapl.edu/Content/images/featurestory/20200114/psp_langmuir_waves.mp3">heard first</a>), hurricane-sounding <a href="https://en.wikipedia.org/wiki/Whistler_(radio)">whistler mode waves</a> (<a href="https://www.jhuapl.edu/Content/images/featurestory/20200114/psp_whistler_mode_waves_1.mp3">heard next</a>), and hard-to-describe dispersive chirping waves (<a href="https://www.jhuapl.edu/Content/images/featurestory/20200114/psp_dispersive_chirping_waves_2.mp3">heard last</a>). Also impressive is the video&#x27;s time-lapse visual track which shows <a href="https://science.nasa.gov/image-article/apod-2019-december-9-looking-sideways-from-the-parker-solar-probe/">Parker's view</a> to the side of its sun shield, and where the planets <a href="https://science.nasa.gov/image-article/apod-2019-october-12-interplanetary-earth/">Earth</a>, <a href="https://science.nasa.gov/image-article/apod-2019-february-5-perijove-16-passing-jupiter/">Jupiter</a>, <a href="https://science.nasa.gov/image-article/apod-2017-july-23-mercury-as-revealed-by-messenger/">Mercury</a> and <a href="https://science.nasa.gov/venus/">Venus</a> appear in succession, interspersed with bursts of powerful <a href="https://en.wikipedia.org/wiki/Cosmic_ray">cosmic ray</a>s impacting the imager. The nature of the solar wind near Mercury is <a href="https://media.istockphoto.com/id/509119713/photo/weimaraner-with-head-cocked.jpg">surprisingly different</a> from near the Earth, and <a href="https://www.jhuapl.edu/FeatureStory/200114">much study</a> is underway to better understand the differences.<br><br><strong>Tomorrow&#x27;s picture: </strong>Andromeda Deep
 <p> <center>
 
-<b> Tomorrow's picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/">APOD: 2026 December 7 &#8211; Deep Andromeda</a>
+<b> Tomorrow&#x27;s picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/">APOD: 2026 December 7 &#8211; Deep Andromeda</a>
 
 <p> <hr>
 <a href="https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/">&lt;</a>
@@ -96,7 +96,7 @@ featured, along with a brief explanation written by a professional astronomer.
 | <a href="https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/">&gt;</a>
 
 <hr><p>
-<b> Authors & editors: </b>
+<b> Authors &amp; editors: </b>
 Robert Nemiroff, Jerry Bonnell, Cecilia Chirenti, Keighley Rockcliffe<br>
 <b>NASA Official: </b> Dana Bolles<a href="https://science.nasa.gov/apod/about-apod/">Specific rights apply</a>.<br>
 <a href="http://www.nasa.gov/about/highlights/HP_Privacy.html">NASA Web
@@ -105,7 +105,7 @@ Privacy Policy and Important Notices</a><br>
 <a href="http://astrophysics.gsfc.nasa.gov/">ASD</a> at
 <a href="http://www.nasa.gov/">NASA</a> /
 <a href="http://www.nasa.gov/centers/goddard/">GSFC</a>
-<br><b>&</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
+<br><b>&amp;</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
 </center>
 </body>
 </html>

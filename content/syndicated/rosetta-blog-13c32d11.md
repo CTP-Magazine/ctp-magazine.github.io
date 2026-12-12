@@ -18,7 +18,7 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://blogs.esa.int/">European Space Agency</a> &middot; December 12, 2013 &middot; via ESA Blogs</p>
 
-<p><!--:en-->Follow ESA&#8217;s mission to <a title="Rosetta blog" href="https://blogs.esa.int/rosetta" target="_blank">Comet 67P/Churyumov-Gerasimenko</a></p>
+<p><!--:en-->Follow ESA’s mission to <a title="Rosetta blog" href="https://blogs.esa.int/rosetta" target="_blank">Comet 67P/Churyumov-Gerasimenko</a></p>
 <p><!--:--></p>
 
 <p class="synd-source">Originally published by <a href="https://blogs.esa.int/">European Space Agency</a>. Read the original at <a href="https://blogs.esa.int/blog/2013/12/12/rosetta-blog/">European Space Agency</a>.</p>

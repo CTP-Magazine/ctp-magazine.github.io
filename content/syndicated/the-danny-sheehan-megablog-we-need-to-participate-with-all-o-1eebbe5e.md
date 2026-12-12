@@ -24,6 +24,6 @@ image_source_label: "Wikimedia Commons"
 
 <p>At 74,000 words, that was no small task. So, thank you! If you like what you see on my blog, Twitter and YouTube Channel and appreciate the time and effort, here are links to my Patreon, Pay Pal and Venmo.</p>
 
-<p>I appreciate any and all support. Without that support, I would struggle to do this as much as I do. ~~~ Patreon = https://www.patreon.com/ufojoe Pay Pal – ufojoe11@aol.com Venmo – www.venmo.com/u/ufojoe ~~~ Read Daniel Sheehan&#x27;s …</p>
+<p>I appreciate any and all support. Without that support, I would struggle to do this as much as I do. ~~~ Patreon = <a href="https://www.patreon.com/ufojoe" target="_blank" rel="noopener">https://www.patreon.com/ufojoe</a> Pay Pal – <a href="mailto:ufojoe11@aol.com">ufojoe11@aol.com</a> Venmo – <a href="https://www.venmo.com/u/ufojoe" target="_blank" rel="noopener">www.venmo.com/u/ufojoe</a> ~~~ Read Daniel Sheehan&#x27;s …</p>
 
 <p class="synd-source">Originally published by <a href="https://www.ufojoe.net/">UFO Joe</a>. Read the full story at <a href="https://www.ufojoe.net/sheehan-mega/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=the-danny-sheehan-megablog-we-need-to-participate-with-all-other-sentient-life-in-the-universe">UFO Joe</a>.</p>

@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=wildlife&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 3, 2026 &middot; via Google News — wildlife</p>
 
-<p>Watch: World&#x27;s largest wildlife crossing opens in California BBC Over a freeway near Los Angeles, animals can roam safely thanks to world&#x27;s largest wildlife crossing AP News The largest wildlife crossing in the world has opened; it cr… Kottke.org</p>
+<p>Watch: World&#x27;s largest wildlife crossing opens in California BBC Over a freeway near Los Angeles, animals can roam safely thanks to world&#x27;s largest wildlife crossing AP News The largest wildlife crossing in the world has opened; it cr… &lt;a href=&quot;<a href="https://Kottke.org&amp;quot" target="_blank" rel="noopener">https://Kottke.org&amp;quot</a>; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;<a href="https://Kottke.org" target="_blank" rel="noopener">Kottke.org</a>&lt;/a&gt;</p>
 
 <p class="synd-source">Originally published by <a href="https://news.google.com/search?q=wildlife&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a>. Read the full story at <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TX0tWeWFTN0VXbDhpY2Vya1AzeTVGQ3A4WDl0ZTQ5VzFMWVZDbEFfenhhUzNXSXdvMXFZRks0SU10SU43OE1YYm5HTWlvZGpDQzF4RHZZTjg?oc=5">Google News</a>.</p>

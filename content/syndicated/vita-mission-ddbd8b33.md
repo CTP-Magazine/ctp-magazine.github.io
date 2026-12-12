@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://blogs.esa.int/">European Space Agency</a> &middot; July 28, 2017 &middot; via ESA Blogs</p>
 
-<p>Covering ESA astronaut Paolo Nespoli&#x27;s &lt;a href=&quot;https://blogs.esa.int/VITAmission/&quot;&gt;Vita mission&lt;/a&gt; on the International Space Station</p>
+<p>Covering ESA astronaut Paolo Nespoli&#x27;s &lt;a href=&quot;&lt;a href=&quot;<a href="https://blogs.esa.int/VITAmission/&amp;quot;&amp;gt;Vita&amp;quot" target="_blank" rel="noopener">https://blogs.esa.int/VITAmission/&amp;quot;&amp;gt;Vita&amp;quot</a>; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;<a href="https://blogs.esa.int/VITAmission/&amp;quot;&amp;gt;Vita&amp;lt;/a&amp;gt" target="_blank" rel="noopener">https://blogs.esa.int/VITAmission/&amp;quot;&amp;gt;Vita&amp;lt;/a&amp;gt</a>; mission&lt;/a&gt; on the International Space Station</p>
 
 <p class="synd-source">Originally published by <a href="https://blogs.esa.int/">European Space Agency</a>. Read the original at <a href="https://blogs.esa.int/blog/2017/07/28/vita-mission/">European Space Agency</a>.</p>

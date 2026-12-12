@@ -171,10 +171,10 @@ image_source_label: "Wikimedia Commons"
 </p></div>
 </p></div>
 </p></div>
-<h2 class="wp-block-heading">References &#038; Resources </h2>
+<h2 class="wp-block-heading">References &amp; Resources </h2>
 <ul class="wp-block-list">
 <li>AccuWeather (2026, October 26) <a href="https://www.accuweather.com/en/hurricane/super-typhoon-in-fa-is-the-5th-typhoon-to-affect-the-mariana-islands-this-year/1951092" rel="noopener">Super Typhoon In-fa is the 5th typhoon to affect the Mariana Islands this year</a>. Accessed November 2, 2026.     </li>
-<li>Camargo, S. &#038; Sobel, A. (2005) <a href="https://doi.org/10.1175/JCLI3457.1" rel="noopener">Western North Pacific Tropical Cyclone Intensity and ENSO</a>. <em>Journal of Climate, </em>18(15), 2996–3006.</li>
+<li>Camargo, S. &amp; Sobel, A. (2005) <a href="https://doi.org/10.1175/JCLI3457.1" rel="noopener">Western North Pacific Tropical Cyclone Intensity and ENSO</a>. <em>Journal of Climate, </em>18(15), 2996–3006.</li>
 <li>Colorado State University (2026) <a href="https://tropical.atmos.colostate.edu/Realtime/index.php?loc=northwestpacific" rel="noopener">Real-Time Northwest Pacific Ocean Statistics by Storm for 2026</a>. Accessed November 2, 2026.</li>
 <li>DW (2026, September 23) <a href="https://www.dw.com/en/el-nino-explained-how-the-weather-pattern-affects-hurricanes-and-tropical-storms/a-79382511" rel="noopener">How El Nino is shaping tropical storms worldwide</a>. Accessed November 2, 2026.</li>
 <li>Fox Weather (2026, October 31) <a href="https://www.foxweather.com/extreme-weather/super-el-nino-monster-super-typhoon-western-pacific-2026" rel="noopener">Brewing Super El Niño helps support monster Super Typhoons across the Western Pacific</a>. Accessed November 2, 2026.</li>
@@ -183,7 +183,7 @@ image_source_label: "Wikimedia Commons"
 <li>KYUK (2026, October 28) <a href="https://www.kyuk.org/public-safety/2026-10-28/ex-typhoon-champi-tracks-toward-bristol-bay-impacts-expected-across-western-alaska" rel="noopener">Ex-typhoon Champi tracks toward Bristol Bay, impacts expected across Western Alaska</a>. Accessed November 2, 2026.</li>
 <li>National Weather Service (2026, October 30) <a href="https://forecast.weather.gov/product.php?format=txt&#038;glossary=1&#038;highlight=off&#038;issuedby=AFG&#038;product=AFD&#038;site=NWS&#038;version=7" rel="noopener">Northern Alaska Forecast Discussion</a>. Accessed November 2, 2026.</li>
 <li>National Weather Service (2026, October 29) <a href="https://beta.weather.gov/tools/afd/gum/111b185e-ac1d-4772-a3ad-73cc1fe09dc9/" rel="noopener">Marianas Synopsis</a>. Accessed November 2, 2026.</li>
-<li>Plumb &#038; Thoman (2025, November 13) <a href="https://uaf-accap.org/wp-content/uploads/2025/10/Typhoon-Halong-Webinar_Nov-2025.pdf" rel="noopener">Typhoon Halong hits Alaska</a>. Accessed November 2, 2026.</li>
+<li>Plumb &amp; Thoman (2025, November 13) <a href="https://uaf-accap.org/wp-content/uploads/2025/10/Typhoon-Halong-Webinar_Nov-2025.pdf" rel="noopener">Typhoon Halong hits Alaska</a>. Accessed November 2, 2026.</li>
 <li>Thoman, R. via Bluesky (2026, October 29) <a href="https://bsky.app/profile/alaskawx.bsky.social/post/3myzu2seao22f" rel="noopener">Ex-typhoon Champi into the SW Bering Sea Thu AM</a>. Accessed November 2, 2026.</li>
 </ul>
 <div id="" class="hds-content-lists-inner hds-module hds-module-full alignfull wp-block-nasa-blocks-content-lists">

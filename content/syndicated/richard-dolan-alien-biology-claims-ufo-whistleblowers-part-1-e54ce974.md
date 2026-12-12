@@ -16,6 +16,34 @@ draft: false
 
 <p>Richard also shares his assessment of whistleblower credibility, David Grusch, Eric Burlison, White Sands and the relationship between the FBI, intelligence agencies and UFO secrecy. We explore a central question running through the disclosure debate: how do we move from compelling testimony to independently verifiable evidence?</p>
 
-<p>Part 2 follows the Robert Bigelow story into AAWSAP, alleged attempts to obtain a recovered craft and the latest PURSUE files. Richards event tickets - https://sites.leadconnectorhq.com/preview/SMCHlQu6Mtwm8DhoIxJZ?notrack=true Members can access the complete extended interview, including additional discussion about AI and humanity&#x27;s future, plus the full listener Q&amp;A. 🔥 Support the show &amp; get bonus content: 🛸 YouTube Memberships: https://www.youtube.com/channel/UCHw9Lru3EcpRQyM7AI5TlmA/join 🛸 Patreon: https://www.patreon.com/c/ThatUFOPodcast 🛸 Apple Podcasts: https://podcasts.apple.com/gb/podcast/that-ufo-podcast/id1511121397 🛸 Spotify: https://open.spotify.com/show/7wnXUAQ3vwdsX1BoyaEvjZ 🛸 Buy Me a Coffee: https://www.buymeacoffee.com/ThatUFOPodcast 📲 Connect with the show: Twitter: @UFOUAPAM Facebook, Instagram &amp; YouTube: That UFO Podcast YouTube: YouTube.com/c/ThatUFOPodcast Email: UFOUAPAM@gmail.com All links: https://linktr.ee/ufouapam Official Website: ThatUFOPodcast.com 👍 Don&#x27;t forget …</p>
+<p>Part 2 follows the Robert Bigelow story into AAWSAP, alleged attempts to obtain a recovered craft and the latest PURSUE files. Richards event tickets - <a href="https://sites.leadconnectorhq.com/preview/SMCHlQu6Mtwm8DhoIxJZ?notrack=true" target="_blank" rel="noopener">https://sites.leadconnectorhq.com/preview/SMCHlQu6Mtwm8DhoIxJZ?notrack=true</a> Members can access the complete extended interview, including additional discussion about AI and humanity&#x27;s future, plus the full listener Q&amp;A. 🔥</p>
+
+<p>Support the show &amp; get bonus content:</p>
+
+<p>🛸 YouTube Memberships: <a href="https://www.youtube.com/channel/UCHw9Lru3EcpRQyM7AI5TlmA/join" target="_blank" rel="noopener">https://www.youtube.com/channel/UCHw9Lru3EcpRQyM7AI5TlmA/join</a></p>
+
+<p>🛸 Patreon: <a href="https://www.patreon.com/c/ThatUFOPodcast" target="_blank" rel="noopener">https://www.patreon.com/c/ThatUFOPodcast</a></p>
+
+<p>🛸 Apple Podcasts: <a href="https://podcasts.apple.com/gb/podcast/that-ufo-podcast/id1511121397" target="_blank" rel="noopener">https://podcasts.apple.com/gb/podcast/that-ufo-podcast/id1511121397</a></p>
+
+<p>🛸 Spotify: <a href="https://open.spotify.com/show/7wnXUAQ3vwdsX1BoyaEvjZ" target="_blank" rel="noopener">https://open.spotify.com/show/7wnXUAQ3vwdsX1BoyaEvjZ</a></p>
+
+<p>🛸 Buy Me a Coffee: <a href="https://www.buymeacoffee.com/ThatUFOPodcast" target="_blank" rel="noopener">https://www.buymeacoffee.com/ThatUFOPodcast</a></p>
+
+<p>📲 Connect with the show:</p>
+
+<p>Twitter: <a href="https://twitter.com/UFOUAPAM" target="_blank" rel="noopener">@UFOUAPAM</a></p>
+
+<p>Facebook, Instagram &amp; YouTube: That UFO Podcast</p>
+
+<p>YouTube: <a href="https://YouTube.com/c/ThatUFOPodcast" target="_blank" rel="noopener">YouTube.com/c/ThatUFOPodcast</a></p>
+
+<p>Email: <a href="mailto:UFOUAPAM@gmail.com">UFOUAPAM@gmail.com</a></p>
+
+<p>All links: <a href="https://linktr.ee/ufouapam" target="_blank" rel="noopener">https://linktr.ee/ufouapam</a></p>
+
+<p>Official Website: <a href="https://ThatUFOPodcast.com" target="_blank" rel="noopener">ThatUFOPodcast.com</a></p>
+
+<p>👍 Don&#x27;t forget …</p>
 
 <p class="synd-source">Originally published by <a href="https://audioboom.com/channels/">That UFO Podcast (Andy McGrillen)</a>. Read the full story at <a href="https://audioboom.com/posts/8989174">That UFO Podcast (Andy McGrillen)</a>.</p>

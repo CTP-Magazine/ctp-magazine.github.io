@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.spacepolicyonline.com/">Space Policy Online</a> &middot; November 29, 2026 &middot; via Space Policy Online</p>
 
-<p>Here is SpacePolicyOnline.com&#x27;s list of space policy events for the week of November 29-December 5, 2026 and any insight we can offer about them. The House and Senate are in […]</p>
+<p>Here is &lt;a href=&quot;<a href="https://SpacePolicyOnline.com&amp;quot" target="_blank" rel="noopener">https://SpacePolicyOnline.com&amp;quot</a>; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;<a href="https://SpacePolicyOnline.com" target="_blank" rel="noopener">SpacePolicyOnline.com</a>&lt;/a&gt;&#x27;s list of space policy events for the week of November 29-December 5, 2026 and any insight we can offer about them. The House and Senate are in […]</p>
 
 <p class="synd-source">Originally published by <a href="https://www.spacepolicyonline.com/">Space Policy Online</a>. Read the full story at <a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-november-29-december-5-2026/">Space Policy Online</a>.</p>

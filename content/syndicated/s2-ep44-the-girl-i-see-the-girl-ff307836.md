@@ -16,6 +16,6 @@ draft: false
 
 <p>When James asked him why he was running, Charlie&#x27;s answer was not what he expected. Relevant Prior Episodes Ep 49: Monsters Among Us Astonishing Legends · Spotify · Apple Podcasts Ep 145: Brandon Massullo and The Ghost Studies Astonishing Legends · Spotify · Apple Podcasts Links and Further Reading Fortean News Podcast, hosted by James Koppert The Solway Spaceman photograph (David Clarke and Andy Roberts) Monsters Among Us by Linda S.</p>
 
-<p>Godfrey (Bookshop.org) The Rolling Stones, &quot;Like a Rolling Stone&quot; (1995 video directed by Michel Gondry), at IMVDb Pellegrino Ernetti and the Chronovisor (Wikipedia) Midnight Special (2016), reviewed at RogerEbert.com We&#x27;re looking for more stories! Send your Dead Letter to deadletteroffice@astonishinglegends.com!</p>
+<p>Godfrey (<a href="https://Bookshop.org" target="_blank" rel="noopener">Bookshop.org</a>) The Rolling Stones, &quot;Like a Rolling Stone&quot; (1995 video directed by Michel Gondry), at IMVDb Pellegrino Ernetti and the Chronovisor (Wikipedia) Midnight Special (2016), reviewed at <a href="https://RogerEbert.com" target="_blank" rel="noopener">RogerEbert.com</a> We&#x27;re looking for more stories! Send your Dead Letter to <a href="mailto:deadletteroffice@astonishinglegends.com">deadletteroffice@astonishinglegends.com</a>!</p>
 
 <p class="synd-source">Originally published by <a href="https://audioboom.com/channels/">Astonishing Legends</a>. Read the full story at <a href="https://audioboom.com/posts/8989390">Astonishing Legends</a>.</p>

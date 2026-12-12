@@ -136,7 +136,7 @@ image_source_label: "Wikimedia Commons"
 </p></div>
 </p></div>
 </p></div>
-<h2 class="wp-block-heading">References &#038; Resources </h2>
+<h2 class="wp-block-heading">References &amp; Resources </h2>
 <ul class="wp-block-list">
 <li>CIMSS Satellite Blog (2026, November 17) <a href="https://cimss.ssec.wisc.edu/satellite-blog/archives/73018" rel="noopener">Rapid Intensification of Cyclone Xavier</a>. Accessed November 19, 2026.</li>
 <li>Colorado State University (2026) <a href="https://tropical.atmos.colostate.edu/Realtime/index.php?loc=southpacific" rel="noopener">Real-Time South Pacific Ocean Statistics by Storm for 2026/2027</a>. Accessed November 19, 2026.  </li>

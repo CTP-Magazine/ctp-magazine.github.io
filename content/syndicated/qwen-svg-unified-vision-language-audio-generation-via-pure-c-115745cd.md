@@ -26,6 +26,6 @@ image_source_label: "Wikimedia Commons"
 
 <p>To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code.</p>
 
-<p>Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG</p>
+<p>Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is <a href="https://github.com/QwenLM/Qwen-SVG" target="_blank" rel="noopener">https://github.com/QwenLM/Qwen-SVG</a></p>
 
 <p class="synd-source">Originally published by <a href="https://arxiv.org/">arXiv / Cornell</a>. This is the abstract only. Read the full paper at <a href="https://arxiv.org/abs/2612.15631">arXiv / Cornell</a>.</p>
