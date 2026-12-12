@@ -18,7 +18,7 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.ufosightingsdaily.com/">UFO Sightings Daily</a> &middot; December 9, 2026 &middot; via UFO Sightings Daily</p>
 
-<p>Date of discovery: Dec 8, 2026 Location of discovery: Mars Source photo: http://www.gigapan.com/gigapans/239699 I found a few important ancient artifacts that are proof of an intelligent civilization once existing on Mars. The things I found are mostly petrified, meaning fossilized…turned to stone that were surrounding them after millions of years.</p>
+<p>Date of discovery: Dec 8, 2026 Location of discovery: Mars Source photo: <a href="http://www.gigapan.com/gigapans/239699" target="_blank" rel="noopener">http://www.gigapan.com/gigapans/239699</a> I found a few important ancient artifacts that are proof of an intelligent civilization once existing on Mars. The things I found are mostly petrified, meaning fossilized…turned to stone that were surrounding them after millions of years.</p>
 
 <p>One of the most interesting finds was a foot with a sharp claw at its big toe area and heal, ankle and lower leg still attached. Also there is a person I believe to be a parent holding one or two children and not far away is a visible doorway fitting their size of a structure they once lived in.</p>
 

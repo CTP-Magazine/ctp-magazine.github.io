@@ -26,7 +26,7 @@ image_source_label: "Wikimedia Commons"
 <td>A Tale of Two SOCs: Insights From Two Red Team Assessments</td>
 </tr>
 <tr>
-<th>Original Publication&nbsp;</th>
+<th>Original Publication </th>
 <td><strong>August 25, 2026</strong></td>
 </tr>
 <tr>
@@ -86,10 +86,10 @@ image_source_label: "Wikimedia Commons"
 </div>
 </div>
 <h2><strong>Technical Details</strong></h2>
-<p><strong>Note:</strong> This advisory uses the <a href="https://attack.mitre.org/versions/v19/matrices/enterprise/" target="_blank" title="MITRE ATTACK Matrix for Enterprise">MITRE ATT&amp;CK<sup>®</sup> Matrix for Enterprise</a> framework, version 19.&nbsp;See the <a href="#MITRE"><strong>MITRE ATT&amp;CK Tactics and Techniques</strong></a> section of this advisory for a table of the red team’s activity mapped to MITRE ATT&amp;CK tactics and techniques.</p>
+<p><strong>Note:</strong> This advisory uses the <a href="https://attack.mitre.org/versions/v19/matrices/enterprise/" target="_blank" title="MITRE ATTACK Matrix for Enterprise">MITRE ATT&amp;CK<sup>®</sup> Matrix for Enterprise</a> framework, version 19. See the <a href="#MITRE"><strong>MITRE ATT&amp;CK Tactics and Techniques</strong></a> section of this advisory for a table of the red team’s activity mapped to MITRE ATT&amp;CK tactics and techniques.</p>
 <h3><strong>Overview</strong></h3>
 <p>CISA is authorized—upon request—to provide analyses, expertise, and other technical assistance to critical infrastructure owners and operators and to provide operational and timely technical assistance to federal and non-federal entities, with respect to cybersecurity risks (see generally 6 U.S.C. §§ 652[c][5], 659[c][6]). CISA conducted two concurrent red team assessments: one at a <a href="https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/government-services-facilities-sector">Government Services and Facilities Sector</a> organization (Organization A), and one at a <a href="https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/water-and-wastewater-sector">Water and Wastewater Systems Sector</a> organization (Organization B).</p>
-<p>During CISA’s red team assessments, the red team simulates malicious cyber operations to assess an organization’s threat detection and response capabilities. The red team attempts to gain and maintain persistent access to an organization’s enterprise network, avoid detection, evade defenses, and access SBSs (applications, data stores, or infrastructure components where compromise would materially impact the organization's operations, finances, or customer data) selected by the organization. For the assessments described in this advisory, the team also attempted to gain access to cloud resources and to demonstrate their ability to access Organization B’s OT systems without actually doing so.</p>
+<p>During CISA’s red team assessments, the red team simulates malicious cyber operations to assess an organization’s threat detection and response capabilities. The red team attempts to gain and maintain persistent access to an organization’s enterprise network, avoid detection, evade defenses, and access SBSs (applications, data stores, or infrastructure components where compromise would materially impact the organization&#x27;s operations, finances, or customer data) selected by the organization. For the assessments described in this advisory, the team also attempted to gain access to cloud resources and to demonstrate their ability to access Organization B’s OT systems without actually doing so.</p>
 <h3><strong>Organization A</strong></h3>
 <h4><strong>Red Team Cyber Threat Activity</strong></h4>
 <h5><em><strong>Initial Access and Active Directory Discovery</strong></em></h5>
@@ -180,10 +180,10 @@ image_source_label: "Wikimedia Commons"
 <p>They attempted to gain a C2 session on the server by dropping several payload files on the host and executing them. However, the callback never reached red team infrastructure because the host blocked outbound internet connections. The payload execution triggered an alert that led SOC staff to quarantine the host.</p>
 <h6>Microsoft Entra Systems</h6>
 <p>The red team attempted to access Organization B’s cloud-based Entra ID infrastructure to find a way to move from on-prem AD to the cloud. Organization B had a hybrid environment, and user credentials automatically synchronized between on-prem AD and cloud Entra ID. Given this, the red team looked for the on-prem server responsible for synchronization.</p>
-<p>Entra ID Connect (formerly Azure AD Connect) sets up an on-prem account with the prefix&nbsp;<code>MSOL_</code> to synchronize credentials with Entra ID. The red team used the open source tool ADConnectDump<a href="#Note4"><sup>4</sup></a><sup>&nbsp;</sup> to obtain cleartext credentials for the on-prem Microsoft Online (MSOL) account and the Entra ID account&nbsp;<code>Sync_[redacted]</code> [<a href="https://attack.mitre.org/versions/v19/techniques/T1003" target="_blank" title="T1003">T1003</a>]. With cleartext credentials for&nbsp;<code>Sync_[redacted]</code>, the red team logged into the Azure portal.&nbsp;<code>Sync_[redacted]</code> was not intended for interactive logins and, in this case, did not have multifactor authentication (MFA) enabled. However, the red team used this account to obtain access tokens for use with AzureHound and ROADrecon to gather Entra ID data for Organization B’s tenant.</p>
+<p>Entra ID Connect (formerly Azure AD Connect) sets up an on-prem account with the prefix <code>MSOL_</code> to synchronize credentials with Entra ID. The red team used the open source tool ADConnectDump<a href="#Note4"><sup>4</sup></a><sup> </sup> to obtain cleartext credentials for the on-prem Microsoft Online (MSOL) account and the Entra ID account <code>Sync_[redacted]</code> [<a href="https://attack.mitre.org/versions/v19/techniques/T1003" target="_blank" title="T1003">T1003</a>]. With cleartext credentials for <code>Sync_[redacted]</code>, the red team logged into the Azure portal. <code>Sync_[redacted]</code> was not intended for interactive logins and, in this case, did not have multifactor authentication (MFA) enabled. However, the red team used this account to obtain access tokens for use with AzureHound and ROADrecon to gather Entra ID data for Organization B’s tenant.</p>
 <p><strong>Note:</strong> The red team obtained cleartext MSOL credentials and logged into the Azure portal because MSOL accounts used to have a large number of permissions; Microsoft has since removed these permissions. See Microsoft’s <a href="https://techcommunity.microsoft.com/blog/microsoft-entra-blog/action-required-msonline-and-azuread-powershell-retirement---2025-info-and-resou/4364991" target="_blank" title="Action required: MSOnline and AzureAD PowerShell retirement - 2025 info and resources">Action required: MSOnline and AzureAD PowerShell retirement - 2025 info and resources</a> and <a href="https://techcommunity.microsoft.com/blog/microsoft-entra-blog/important-update-deprecation-of-azure-ad-powershell-and-msonline-powershell-modu/4094536" target="_blank" title="Important update: Deprecation of Azure AD PowerShell and MSOnline PowerShell modules">Important update: Deprecation of Azure AD PowerShell and MSOnline PowerShell modules</a> for more information.</p>
 <p>The interactive login from <code>Sync_[redacted]</code> triggered an automated alert from Microsoft, which sent the information to Organization B’s SOC staff, who then blocked the suspicious activity.</p>
-<p>The red team identified a computer account containing <code>AZURESSO</code> in its name, located in the on-prem AD environment. This account is part of the Seamless SSO implementation and allows users to use Kerberos tickets as the first step in authenticating to Entra ID. To abuse Seamless SSO, the red team acquired encrypted credentials of a target user via DCSync and then used the Rubeus “asktgs” module to request service tickets used for SSO. The red team imported the service tickets to their workstation and proxied their traffic through Organization B’s network using a SOCKS proxy. This allowed them to browse to https://portal[.]azure[.]com, while using legitimate Kerberos tickets, and the traffic appeared to originate from a trusted IP address.</p>
+<p>The red team identified a computer account containing <code>AZURESSO</code> in its name, located in the on-prem AD environment. This account is part of the Seamless SSO implementation and allows users to use Kerberos tickets as the first step in authenticating to Entra ID. To abuse Seamless SSO, the red team acquired encrypted credentials of a target user via DCSync and then used the Rubeus “asktgs” module to request service tickets used for SSO. The red team imported the service tickets to their workstation and proxied their traffic through Organization B’s network using a SOCKS proxy. This allowed them to browse to <a href="https://portal[.]azure[.]com" target="_blank" rel="noopener">https://portal[.]azure[.]com</a>, while using legitimate Kerberos tickets, and the traffic appeared to originate from a trusted IP address.</p>
 <p>This approach allowed the red team to gain access to Entra ID as any user synced to AD without the user’s cleartext password. However, they could only use Kerberos tickets for the first phase of the sign-in process. If a user was set up to use MFA, then Entra ID would prompt the red team for a second factor during the sign-in process. Therefore, the red team was only able to log into any Entra ID account that did not have MFA enabled, which seemed limited to service accounts. They reviewed the previously obtained Entra ID data and looked for applications that had excessive permissions and were accessible to AD-synced service accounts.</p>
 <p>The red team identified an application that had permission to read, write, and send emails for all users within Organization B’s tenant. The application was owned by an AD-Synced account that was disabled in AD. Using a compromised host in the on-prem environment, they re-enabled this account, DCSynced its credentials, and used the AES256 hash to request Kerberos tickets. The red team used the tickets to authenticate to Entra ID and were then able to add a client secret to the application. This gave them the ability to retrieve the emails of every user within Organization B’s environment from the public internet.</p>
 <h4><strong>Organization B’s Response</strong></h4>
@@ -294,7 +294,7 @@ image_source_label: "Wikimedia Commons"
 </li>
 </ul>
 <h2><a class="ck-anchor" id="MITRE"><strong>MITRE </strong></a><strong>ATT&amp;CK Tactics and Techniques</strong></h2>
-<p>See <a href="#Table2"><strong>Table 2</strong></a> to <a href="#Table11"><strong>Table 11</strong></a> for all referenced threat actor tactics and techniques in this advisory. &nbsp;For assistance with mapping malicious cyber activity to the MITRE ATT&amp;CK framework, see CISA and MITRE ATT&amp;CK’s <a href="https://www.cisa.gov/news-events/news/best-practices-mitre-attckr-mapping" title="Best Practices for MITRE ATT&amp;CK Mapping">Best Practices for MITRE ATT&amp;CK Mapping</a> and CISA’s <a href="https://github.com/cisagov/Decider/" target="_blank" title="Decider Tool">Decider Tool</a>.</p>
+<p>See <a href="#Table2"><strong>Table 2</strong></a> to <a href="#Table11"><strong>Table 11</strong></a> for all referenced threat actor tactics and techniques in this advisory.  For assistance with mapping malicious cyber activity to the MITRE ATT&amp;CK framework, see CISA and MITRE ATT&amp;CK’s <a href="https://www.cisa.gov/news-events/news/best-practices-mitre-attckr-mapping" title="Best Practices for MITRE ATT&amp;CK Mapping">Best Practices for MITRE ATT&amp;CK Mapping</a> and CISA’s <a href="https://github.com/cisagov/Decider/" target="_blank" title="Decider Tool">Decider Tool</a>.</p>
 <table class="tablesaw tablesaw-stack" data-tablesaw-mode="stack" data-tablesaw-minimap>
 <caption><a class="ck-anchor" id="Table2"><em><strong>Table 2</strong></em></a><em><strong>. Reconnaissance</strong></em></caption>
 <thead>
@@ -518,7 +518,7 @@ image_source_label: "Wikimedia Commons"
 <td><a href="https://attack.mitre.org/versions/v19/techniques/T1114/" target="_blank" title="T1114">T1114</a></td>
 <td>
 <p>The red team reviewed Organization A SOC staff cloud emails to see if SOC staff were aware of the compromise.</p>
-<p>The red team&nbsp;had the ability to retrieve the emails of every user within Organization B’s environment from the public internet.</p>
+<p>The red team had the ability to retrieve the emails of every user within Organization B’s environment from the public internet.</p>
 </td>
 </tr>
 <tr>
@@ -562,7 +562,7 @@ image_source_label: "Wikimedia Commons"
 <li><strong>Establish and continuously maintain a baseline of installed tools and software, account behavior, and network traffic</strong>.</li>
 <li><strong>Reduce alert noise</strong> by refining monitoring tools and alerting mechanisms to differentiate between typical administrative actions and potential threat behavior.<br>
 <ul type="circle">
-<li>For information on establishing a baseline and reducing alert noise, see CISA’s joint Guidance&nbsp;<a href="https://www.cisa.gov/resources-tools/resources/identifying-and-mitigating-living-land-techniques" title="Identifying and Mitigating Living Off the Land Techniques">Identifying and Mitigating Living Off the Land Techniques</a>.</li>
+<li>For information on establishing a baseline and reducing alert noise, see CISA’s joint Guidance <a href="https://www.cisa.gov/resources-tools/resources/identifying-and-mitigating-living-land-techniques" title="Identifying and Mitigating Living Off the Land Techniques">Identifying and Mitigating Living Off the Land Techniques</a>.</li>
 </ul>
 </li>
 </ul>
@@ -589,7 +589,7 @@ image_source_label: "Wikimedia Commons"
 <h3><strong>Enhance Cloud Security Controls</strong></h3>
 <p><strong>Note:</strong> While both organizations used Microsoft Entra ID and Organization B also used AWS, many of the techniques used by the red team are applicable across identity providers and cloud environments and not necessarily unique to Microsoft and AWS. CISA encourages all organizations using cloud environments to implement the recommendations below.</p>
 <ul type="square">
-<li><strong>Secure and monitor access/refresh tokens and&nbsp;establish and regularly review comprehensive procedures for detecting, remediating, and revoking access/refresh tokens</strong> in the event of a cloud compromise.<br>
+<li><strong>Secure and monitor access/refresh tokens and establish and regularly review comprehensive procedures for detecting, remediating, and revoking access/refresh tokens</strong> in the event of a cloud compromise.<br>
 <ul type="circle">
 <li>Implement automated token revocation and access reviews and conduct periodic incident response exercises to validate the effectiveness of these processes.</li>
 <li>Restrict access based on trusted network locations, device compliance, and risk signals (such as unusual activity or sign-in patterns).</li>
@@ -599,8 +599,8 @@ image_source_label: "Wikimedia Commons"
 </ul>
 </li>
 <li><strong>Identify and disable legacy accounts.</strong></li>
-<li><strong>Enable phishing-resistant MFA&nbsp;</strong>for all user, administrative, and privileged accounts in cloud platforms [<a href="https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0#ImplementMultifactorAuthentication3F" title="CPG 3.F">CPG 3.F</a>].</li>
-<li><strong>Protect keys and secrets by storing them securely&nbsp;</strong>and enforcing mandatory rotation schedules; apply cryptographic boundary controls to internal and third-party credentials.</li>
+<li><strong>Enable phishing-resistant MFA </strong>for all user, administrative, and privileged accounts in cloud platforms [<a href="https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0#ImplementMultifactorAuthentication3F" title="CPG 3.F">CPG 3.F</a>].</li>
+<li><strong>Protect keys and secrets by storing them securely </strong>and enforcing mandatory rotation schedules; apply cryptographic boundary controls to internal and third-party credentials.</li>
 <li><strong>Set up automated alerts for suspicious cloud application activity</strong>, such as abnormal API calls, and credential activity, such as login attempts from unusual locations.</li>
 <li><strong>Leverage user and entity behavior analytics</strong> to analyze and correlate activities across multiple data sources and identify unusual credential or token usage.</li>
 <li><strong>Continuously audit authentication and access logs</strong> for signs of replay or unauthorized access.</li>
@@ -651,7 +651,7 @@ image_source_label: "Wikimedia Commons"
 <li>Apply additional guidance from CISA’s joint Guidance <a href="https://www.cisa.gov/resources-tools/resources/detecting-and-mitigating-active-directory-compromises" title="Detecting and Mitigating Active Directory Compromises">Detecting and Mitigating Active Directory Compromises</a> (see Mitigating AD CS compromise, pages 15–16).</li>
 </ul>
 </li>
-<li><strong>Configure the MAQ to zero unless there is a specific operational need for non-administrative users to create computer accounts</strong>;&nbsp;this prevents standard user accounts from creating new machine accounts, reducing opportunities for malicious cyber actors to abuse this privilege.<br>
+<li><strong>Configure the MAQ to zero unless there is a specific operational need for non-administrative users to create computer accounts</strong>; this prevents standard user accounts from creating new machine accounts, reducing opportunities for malicious cyber actors to abuse this privilege.<br>
 <ul type="circle">
 <li>If some standard user accounts need to create computer accounts, set MAQ to the lowest possible value and restrict this capability to only users or groups with a business justification.</li>
 </ul>
@@ -664,7 +664,7 @@ image_source_label: "Wikimedia Commons"
 <li>Periodically audit credential stores and access logs for signs of misuse.</li>
 </ul>
 </li>
-<li><strong>Periodically audit AD permissions&nbsp;</strong>for misconfigurations and excessively privileged groups and accounts.<br>
+<li><strong>Periodically audit AD permissions </strong>for misconfigurations and excessively privileged groups and accounts.<br>
 <ul type="circle">
 <li>Implement the principle of least privilege [<a href="https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0#ImplementthePrinciplesofLeastPrivilege3H" title="CPG 3.H">CPG 3.H</a>].</li>
 <li>Grant standard user rights for standard user tasks such as email, web browsing, and using line-of-business applications.</li>
@@ -705,7 +705,7 @@ image_source_label: "Wikimedia Commons"
 <li>Implement change management solutions to track and restrict modifications to OT components.</li>
 </ul>
 <h2><strong>Validate Security Controls</strong></h2>
-<p>In addition to applying mitigations, CISA recommends exercising, testing, and validating your organization's security program against the threat behaviors mapped to the MITRE ATT&amp;CK Matrix for Enterprise framework in this advisory. CISA recommends testing your existing security controls inventory to assess how they perform against the ATT&amp;CK techniques described in this advisory.</p>
+<p>In addition to applying mitigations, CISA recommends exercising, testing, and validating your organization&#x27;s security program against the threat behaviors mapped to the MITRE ATT&amp;CK Matrix for Enterprise framework in this advisory. CISA recommends testing your existing security controls inventory to assess how they perform against the ATT&amp;CK techniques described in this advisory.</p>
 <p>To get started:</p>
 <ol>
 <li>Select an ATT&amp;CK technique described in this advisory (see <a href="#Table2"><strong>Table 2</strong></a> to <a href="#Table11"><strong>Table 11</strong></a>).</li>
@@ -735,8 +735,8 @@ image_source_label: "Wikimedia Commons"
 <h2><strong>Version History</strong></h2>
 <p><strong>August 25, 2026</strong>: Initial version.</p>
 <h2><strong>Notes</strong></h2>
-<p><a class="ck-anchor" id="Note1"><sup>1</sup></a> “SpecterOps&nbsp;/ Bloodhound,” GitHub, last modified July 15, 2026, <a href="https://github.com/SpecterOps/BloodHound" target="_blank">https://github.com/SpecterOps/BloodHound</a>.</p>
-<p><a class="ck-anchor" id="Note2"><sup>2</sup></a> “SpecterOps&nbsp;/&nbsp;AzureHound,” GitHub, last modified June 4, 2026, <a href="https://github.com/SpecterOps/AzureHound" target="_blank">https://github.com/SpecterOps/AzureHound</a>.</p>
+<p><a class="ck-anchor" id="Note1"><sup>1</sup></a> “SpecterOps / Bloodhound,” GitHub, last modified July 15, 2026, <a href="https://github.com/SpecterOps/BloodHound" target="_blank">https://github.com/SpecterOps/BloodHound</a>.</p>
+<p><a class="ck-anchor" id="Note2"><sup>2</sup></a> “SpecterOps / AzureHound,” GitHub, last modified June 4, 2026, <a href="https://github.com/SpecterOps/AzureHound" target="_blank">https://github.com/SpecterOps/AzureHound</a>.</p>
 <p><a class="ck-anchor" id="Note3"><sup>3</sup></a> “ROADrecon,” GitHub, <a href="https://github.com/dirkjanm/ROADtools/tree/master/roadrecon" target="_blank">https://github.com/dirkjanm/ROADtools/tree/master/roadrecon</a>.</p>
 <p><a class="ck-anchor" id="Note4"><sup>4</sup></a> “dirkjanm/adconnectdumb,” GitHub, last modified August 25, 2026, <a href="https://github.com/dirkjanm/adconnectdump" target="_blank">https://github.com/dirkjanm/adconnectdump</a>.</p>
 

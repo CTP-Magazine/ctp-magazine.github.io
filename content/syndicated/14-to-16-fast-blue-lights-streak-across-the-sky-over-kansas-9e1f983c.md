@@ -18,7 +18,7 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.ufosightingsdaily.com/">UFO Sightings Daily</a> &middot; December 4, 2026 &middot; via UFO Sightings Daily</p>
 
-<p>Above is an ai image to suggest what they saw. Date of sighting: November 19, 2026, 7:15 PM Location of sighting: Kansas City, Missouri, USA Source: https://nuforc.org/sighting/?id=202666 News source: https://101theeagle.com/blue-lights-over-kansas-city/ Guys this is unique, no photos or video, but still very important.</p>
+<p>Above is an ai image to suggest what they saw. Date of sighting: November 19, 2026, 7:15 PM Location of sighting: Kansas City, Missouri, USA Source: <a href="https://nuforc.org/sighting/?id=202666" target="_blank" rel="noopener">https://nuforc.org/sighting/?id=202666</a> News source: <a href="https://101theeagle.com/blue-lights-over-kansas-city/" target="_blank" rel="noopener">https://101theeagle.com/blue-lights-over-kansas-city/</a> Guys this is unique, no photos or video, but still very important.</p>
 
 <p>A witness in his backyard in southeast Kansas City, Missouri looked up on the evening of November 19, 2026, and saw not one, not two, but 14 to 16 fast blue lights streaking across the sky! Look at the details in this report.</p>
 

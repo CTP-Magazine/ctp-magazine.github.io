@@ -20,7 +20,7 @@ image_source_label: "Wikimedia Commons"
 
 <p>&quot;If we don&#x27;t know what it is, tell the American people we don&#x27;t know what it is. Don&#x27;t play these games.&quot; ~ Jay Stratton ~~~ &quot;We&#x27;re here to help get to the bottom of what in the world is going on.&quot; ~ Dr. Travis Taylor ~~~ If you like what you see on my blog, my Twitter and YouTube Channel and appreciate the time and effort, here are links to my Patreon, Pay Pal and Venmo.</p>
 
-<p>I appreciate any and all support. Without that support, I would struggle to do this as much as I do. ~~~ Patreon = https://www.patreon.com/ufojoe Pay Pal – ufojoe11@aol.com Venmo – www.venmo.com/u/ufojoe ~~~ The following is from the AlienCon conference in Pasadena, California.</p>
+<p>I appreciate any and all support. Without that support, I would struggle to do this as much as I do. ~~~ Patreon = <a href="https://www.patreon.com/ufojoe" target="_blank" rel="noopener">https://www.patreon.com/ufojoe</a> Pay Pal – <a href="mailto:ufojoe11@aol.com">ufojoe11@aol.com</a> Venmo – <a href="https://www.venmo.com/u/ufojoe" target="_blank" rel="noopener">www.venmo.com/u/ufojoe</a> ~~~ The following is from the AlienCon conference in Pasadena, California.</p>
 
 <p>This interview took place on March 5th, 2023. ~~~ George Knapp (GK): Well, this is a big one here. I&#x27;ve really been looking forward to this one for a long time, since I was asked to do it. I&#x27;ve just been thrilled by the opportunity to be here to talk to these two guys.</p>
 

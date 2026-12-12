@@ -18,7 +18,7 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.near-death.com/">Kevin Williams</a> &middot; November 18, 2026 &middot; via Near-Death Experiences and the Afterlife</p>
 
-<p>This site uses affiliate links to Amazon.com Books for which IANDS can earn an affiliate commission if you click on those links and make purchases through them. 1. Introduction to Buddhist Afterlife Beliefs Buddhism offers one of the world&#x27;s oldest and most detailed explanations of death, rebirth, consciousness, and the possibility of liberation from suffering.</p>
+<p>This site uses affiliate links to <a href="https://Amazon.com" target="_blank" rel="noopener">Amazon.com</a> Books for which IANDS can earn an affiliate commission if you click on those links and make purchases through them. 1. Introduction to Buddhist Afterlife Beliefs Buddhism offers one of the world&#x27;s oldest and most detailed explanations of death, rebirth, consciousness, and the possibility of liberation from suffering.</p>
 
 <p>[…]</p>
 

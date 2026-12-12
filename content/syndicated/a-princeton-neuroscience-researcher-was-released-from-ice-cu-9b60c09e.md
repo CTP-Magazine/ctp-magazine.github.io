@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=neuroscience&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — neuroscience</p>
 
-<p>A Princeton neuroscience researcher was released from ICE custody after public outcry Inquirer.com</p>
+<p>A Princeton neuroscience researcher was released from ICE custody after public outcry &lt;a href=&quot;<a href="https://Inquirer.com&amp;quot" target="_blank" rel="noopener">https://Inquirer.com&amp;quot</a>; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;<a href="https://Inquirer.com" target="_blank" rel="noopener">Inquirer.com</a>&lt;/a&gt;</p>
 
 <p class="synd-source">Originally published by <a href="https://news.google.com/search?q=neuroscience&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a>. Read the full story at <a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxQVW9IMmoxVjBTM0RlQkhFd1hpNzRrd2FmZGdscW9iZFN3V1hRTDBMYi11QkduX09YcHphRlJyS202MUlfR1FuSkdzRU1RSzRtVzU3bzFKRlY4dk0wZUVTSWctYmpQYXlXcDFyVHBqY3RyelBiczE5MExTRVRSam42WVBjVmFrSDUzdXc?oc=5">Google News</a>.</p>

@@ -69,7 +69,7 @@ featured, along with a brief explanation written by a professional astronomer.
 <center>
 <b> Apollo 17 VIP Site Anaglyph </b> <br>
 
-<b>Image Credit &
+<b>Image Credit &amp;
 <a href="https://science.nasa.gov/apod/about-apod/">Copyright</a>:</b>
 
 <a href="https://historycollection.jsc.nasa.gov/JSCHistoryPortal/history/oral_histories/CernanEA/cernanea.htm">Gene Cernan</a>, <a href="https://www.nasa.gov/mission_pages/apollo/index.html">Apollo 17</a>, <a href="https://www.nasa.gov/">NASA</a>; Anaglyph by <a href="https://www.hq.nasa.gov/office/pao/History/alsj/ErikvanM.html">Erik van Meijgaarden</a>
@@ -79,10 +79,10 @@ featured, along with a brief explanation written by a professional astronomer.
 
 <b> Explanation: </b>
 
-<strong>Explanation:</strong> Get out your red/blue glasses and check out this stereo scene from <a href="https://science.nasa.gov/apod/?date=171124">Taurus-Littrow</a> valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's <a href="https://science.nasa.gov/apod/?date=040605">Lunar Rover</a> in the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be able <a href="https://plus.nasa.gov/video/apollo-17-on-the-shoulders-of-giants-2/">to watch</a> the <a href="https://science.nasa.gov/apod/?date=191219">Lunar Module's</a> ascent stage liftoff via the rover's TV camera, this <a href="https://science.nasa.gov/resource/lro-apollo-17-landing-site-lithograph/">parking place</a> was also known as the VIP Site. <a href="https://www.nasa.gov/history/50-years-ago-apollo-17-heads-home-to-earth/">In December of 1972</a>, Apollo 17 astronauts Eugene Cernan and Harrison Schmitt spent about 75 hours on the Moon, while colleague Ronald Evans <a href="https://science.nasa.gov/apod/?date=221210">orbited overhead</a>. The crew returned with 110 kilograms of rock and soil samples, more than from any of the other lunar landing sites. Cernan and Schmitt are still the last <a href="https://www.nasa.gov/history/alsj-and-afj/">to walk (or drive)</a> on <a href="https://www.nasa.gov/moonbase/">the Moon</a>.<br><br><strong>Tomorrow's picture: </strong>dark cloud
+<strong>Explanation:</strong> Get out your red/blue glasses and check out this stereo scene from <a href="https://science.nasa.gov/apod/?date=171124">Taurus-Littrow</a> valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17&#x27;s <a href="https://science.nasa.gov/apod/?date=040605">Lunar Rover</a> in the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be able <a href="https://plus.nasa.gov/video/apollo-17-on-the-shoulders-of-giants-2/">to watch</a> the <a href="https://science.nasa.gov/apod/?date=191219">Lunar Module's</a> ascent stage liftoff via the rover&#x27;s TV camera, this <a href="https://science.nasa.gov/resource/lro-apollo-17-landing-site-lithograph/">parking place</a> was also known as the VIP Site. <a href="https://www.nasa.gov/history/50-years-ago-apollo-17-heads-home-to-earth/">In December of 1972</a>, Apollo 17 astronauts Eugene Cernan and Harrison Schmitt spent about 75 hours on the Moon, while colleague Ronald Evans <a href="https://science.nasa.gov/apod/?date=221210">orbited overhead</a>. The crew returned with 110 kilograms of rock and soil samples, more than from any of the other lunar landing sites. Cernan and Schmitt are still the last <a href="https://www.nasa.gov/history/alsj-and-afj/">to walk (or drive)</a> on <a href="https://www.nasa.gov/moonbase/">the Moon</a>.<br><br><strong>Tomorrow&#x27;s picture: </strong>dark cloud
 <p> <center>
 
-<b> Tomorrow's picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/">APOD: 2026 November 29 &#8211; Barnard 68: Dark Molecular Cloud</a>
+<b> Tomorrow&#x27;s picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/">APOD: 2026 November 29 &#8211; Barnard 68: Dark Molecular Cloud</a>
 
 <p> <hr>
 <a href="https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/">&lt;</a>
@@ -97,7 +97,7 @@ featured, along with a brief explanation written by a professional astronomer.
 | <a href="https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/">&gt;</a>
 
 <hr><p>
-<b> Authors & editors: </b>
+<b> Authors &amp; editors: </b>
 Jerry Bonnell, Cecilia Chirenti, Robert Nemiroff, Keighley Rockcliffe<br>
 <b>NASA Official: </b> Dana Bolles<a href="https://science.nasa.gov/apod/about-apod/">Specific rights apply</a>.<br>
 <a href="http://www.nasa.gov/about/highlights/HP_Privacy.html">NASA Web
@@ -106,7 +106,7 @@ Privacy Policy and Important Notices</a><br>
 <a href="http://astrophysics.gsfc.nasa.gov/">ASD</a> at
 <a href="http://www.nasa.gov/">NASA</a> /
 <a href="http://www.nasa.gov/centers/goddard/">GSFC</a>
-<br><b>&</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
+<br><b>&amp;</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
 </center>
 </body>
 </html>

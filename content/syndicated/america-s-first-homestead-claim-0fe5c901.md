@@ -150,7 +150,7 @@ image_source_label: "Wikimedia Commons"
 </p></div>
 </p></div>
 </p></div>
-<h2 class="wp-block-heading">References &#038; Resources </h2>
+<h2 class="wp-block-heading">References &amp; Resources </h2>
 <ul class="wp-block-list">
 <li>Earth to Sky (2026) <a href="https://earthtosky.org/" rel="noopener">Connecting the Wonders of Science With the Power of Place</a>. Accessed December 2, 2026.</li>
 <li>Homestead National Historical Park (2026) <a href="https://www.nps.gov/home/index.htm" rel="noopener">Homestead</a>. Accessed December 2, 2026.</li>

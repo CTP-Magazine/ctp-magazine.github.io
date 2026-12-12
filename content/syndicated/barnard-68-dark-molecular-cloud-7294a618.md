@@ -69,7 +69,7 @@ featured, along with a brief explanation written by a professional astronomer.
 <center>
 <b> Barnard 68: Dark Molecular Cloud </b> <br>
 
-<b>Image Credit &
+<b>Image Credit &amp;
 <a href="https://science.nasa.gov/apod/about-apod/">Copyright</a>:</b>
 
 <a href="https://www.eso.org/sci/facilities/paranal/instruments/fors.html">FORS Team</a>, <a href="http://www.eso.org/projects/vlt/">8.2-meter VLT Antu</a>, <a href="https://www.eso.org/">ESO</a>
@@ -79,10 +79,10 @@ featured, along with a brief explanation written by a professional astronomer.
 
 <b> Explanation: </b>
 
-<strong>Explanation:</strong> Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark <a href="https://en.wikipedia.org/wiki/Molecule">molecular</a> cloud. Here, a high concentration of <a href="https://science.nasa.gov/image-article/apod-2003-july-6-fractal-interstellar-dust-up-close/">dust</a> and <a href="https://science.nasa.gov/image-article/apod-1997-april-30-milky-way-molecule-map/">molecular gas</a> absorbs practically all the <a href="https://science.nasa.gov/ems/09_visiblelight">visible light</a> emitted from background stars. The eerily dark surroundings help make the interiors of <a href="https://youtu.be/YbdwTwB8jtc">molecular clouds</a> some of the coldest and most <a href="https://lh5.ggpht.com/__zoKJ77EvEc/TUunWxcWVlI/AAAAAAAAKyc/JW7UNzSdeS4/house-ellidaey5%5B2%5D.jpg">isolated place</a>s in the universe. One of the most notable of these <a href="https://en.wikipedia.org/wiki/Dark_nebula">dark absorption nebulae</a> is a cloud toward the constellation of the Snake Carrier (<a href="https://en.wikipedia.org/wiki/Ophiuchus">Ophiuchus</a>) known as <a href="https://en.wikipedia.org/wiki/Barnard_68">Barnard 68</a>, <a href="https://www.eso.org/public/news/eso0102/">pictured here</a>. That no stars are visible in the center indicates that <a href="https://en.wikipedia.org/wiki/Edward_Emerson_Barnard">Barnard</a> 68 is relatively nearby, with measurements placing it about 500 light-years away and half a <a href="http://starchild.gsfc.nasa.gov/docs/StarChild/questions/question19.html">light-year</a> across. It is <a href="https://i.ytimg.com/vi/9uuqXXT7VYo/hqdefault.jpg">not known</a> exactly how <a href="https://en.wikipedia.org/wiki/Molecular_cloud">molecular cloud</a>s like <a href="https://www.eso.org/public/videos/eso9934a/">Barnard 68</a> form, but it is known that these clouds are themselves <a href="https://science.nasa.gov/image-article/apod-2024-october-22-m16-pillars-of-star-creation/">likely places</a> for <a href="https://science.nasa.gov/universe/stars/">new stars to form</a>. In fact, <a href="https://scixplorer.org/abs/2009ApJ...695.1308B/abstract">Barnard 68</a> itself has <a href="http://www.universetoday.com/2009/06/09/astronomers-predict-birth-of-a-new-star/">been found</a> likely to collapse and form a new star system. It is possible to <a href="http://www.eso.org/public/news/eso9934/">look right through</a> the cloud in <a href="https://science.nasa.gov/ems/07_infraredwaves">infrared</a> light.<br><br><strong>Tomorrow's Picture:</strong> open space
+<strong>Explanation:</strong> Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark <a href="https://en.wikipedia.org/wiki/Molecule">molecular</a> cloud. Here, a high concentration of <a href="https://science.nasa.gov/image-article/apod-2003-july-6-fractal-interstellar-dust-up-close/">dust</a> and <a href="https://science.nasa.gov/image-article/apod-1997-april-30-milky-way-molecule-map/">molecular gas</a> absorbs practically all the <a href="https://science.nasa.gov/ems/09_visiblelight">visible light</a> emitted from background stars. The eerily dark surroundings help make the interiors of <a href="https://youtu.be/YbdwTwB8jtc">molecular clouds</a> some of the coldest and most <a href="https://lh5.ggpht.com/__zoKJ77EvEc/TUunWxcWVlI/AAAAAAAAKyc/JW7UNzSdeS4/house-ellidaey5%5B2%5D.jpg">isolated place</a>s in the universe. One of the most notable of these <a href="https://en.wikipedia.org/wiki/Dark_nebula">dark absorption nebulae</a> is a cloud toward the constellation of the Snake Carrier (<a href="https://en.wikipedia.org/wiki/Ophiuchus">Ophiuchus</a>) known as <a href="https://en.wikipedia.org/wiki/Barnard_68">Barnard 68</a>, <a href="https://www.eso.org/public/news/eso0102/">pictured here</a>. That no stars are visible in the center indicates that <a href="https://en.wikipedia.org/wiki/Edward_Emerson_Barnard">Barnard</a> 68 is relatively nearby, with measurements placing it about 500 light-years away and half a <a href="http://starchild.gsfc.nasa.gov/docs/StarChild/questions/question19.html">light-year</a> across. It is <a href="https://i.ytimg.com/vi/9uuqXXT7VYo/hqdefault.jpg">not known</a> exactly how <a href="https://en.wikipedia.org/wiki/Molecular_cloud">molecular cloud</a>s like <a href="https://www.eso.org/public/videos/eso9934a/">Barnard 68</a> form, but it is known that these clouds are themselves <a href="https://science.nasa.gov/image-article/apod-2024-october-22-m16-pillars-of-star-creation/">likely places</a> for <a href="https://science.nasa.gov/universe/stars/">new stars to form</a>. In fact, <a href="https://scixplorer.org/abs/2009ApJ...695.1308B/abstract">Barnard 68</a> itself has <a href="http://www.universetoday.com/2009/06/09/astronomers-predict-birth-of-a-new-star/">been found</a> likely to collapse and form a new star system. It is possible to <a href="http://www.eso.org/public/news/eso9934/">look right through</a> the cloud in <a href="https://science.nasa.gov/ems/07_infraredwaves">infrared</a> light.<br><br><strong>Tomorrow&#x27;s Picture:</strong> open space
 <p> <center>
 
-<b> Tomorrow's picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/">APOD: 2026 November 30 &#8211; Supermoon Before Star Cluster</a>
+<b> Tomorrow&#x27;s picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/">APOD: 2026 November 30 &#8211; Supermoon Before Star Cluster</a>
 
 <p> <hr>
 <a href="https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/">&lt;</a>
@@ -97,7 +97,7 @@ featured, along with a brief explanation written by a professional astronomer.
 | <a href="https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/">&gt;</a>
 
 <hr><p>
-<b> Authors & editors: </b>
+<b> Authors &amp; editors: </b>
 Robert Nemiroff, Jerry Bonnell, Cecilia Chirenti, Keighley Rockcliffe<br>
 <b>NASA Official: </b> Dana Bolles<a href="https://science.nasa.gov/apod/about-apod/">Specific rights apply</a>.<br>
 <a href="http://www.nasa.gov/about/highlights/HP_Privacy.html">NASA Web
@@ -106,7 +106,7 @@ Privacy Policy and Important Notices</a><br>
 <a href="http://astrophysics.gsfc.nasa.gov/">ASD</a> at
 <a href="http://www.nasa.gov/">NASA</a> /
 <a href="http://www.nasa.gov/centers/goddard/">GSFC</a>
-<br><b>&</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
+<br><b>&amp;</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
 </center>
 </body>
 </html>

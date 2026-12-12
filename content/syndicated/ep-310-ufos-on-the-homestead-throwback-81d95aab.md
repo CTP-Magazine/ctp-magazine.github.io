@@ -24,6 +24,6 @@ image_source_label: "Wikimedia Commons"
 
 <p>Next, we drop in to hear from Eric in Ohio. He has seen a craft move between clouds during the early evening hours back in September, on another occasion his whole family saw nine orb-shaped UFOs come into view and then disappear, one after another.</p>
 
-<p>There are also a few other things going on in and around his property. More information on this episode, including guest links and additional material, can be found on the UFO Chronicles Podcast website. MORE ON THIS EPISODE Visit the episode page for additional information, links and material: https://ufochroniclespodcast.com/ep-310-ufos-on-the-homestead/ SHARE YOUR ENCOUNTER …</p>
+<p>There are also a few other things going on in and around his property. More information on this episode, including guest links and additional material, can be found on the UFO Chronicles Podcast website. MORE ON THIS EPISODE Visit the episode page for additional information, links and material: <a href="https://ufochroniclespodcast.com/ep-310-ufos-on-the-homestead/" target="_blank" rel="noopener">https://ufochroniclespodcast.com/ep-310-ufos-on-the-homestead/</a> SHARE YOUR ENCOUNTER …</p>
 
 <p class="synd-source">Originally published by <a href="https://www.spreaker.com/show/3395068/episodes/">UFO Chronicles Podcast (Nik Hunter)</a>. Read the full story at <a href="https://www.spreaker.com/episode/ep-310-ufos-on-the-homestead-throwback--75531340">UFO Chronicles Podcast (Nik Hunter)</a>.</p>

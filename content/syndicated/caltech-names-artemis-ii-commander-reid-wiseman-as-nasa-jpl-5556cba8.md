@@ -67,7 +67,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">Matthew Segal<br>Jet Propulsion Laboratory, Pasadena, Calif.<br>818-354-8307<br><a href="mailto:matthew.j.segal@jpl.nasa.gov" target="_blank" rel="noreferrer noopener">matthew.j.segal@jpl.nasa.gov</a></p>
+<p class="wp-block-paragraph">Matthew Segal<br>Jet Propulsion Laboratory, Pasadena, Calif.<br>818-354-8307<br><a href="mailto:matthew.j.segal@jpl.nasa.gov">matthew.j.segal@jpl.nasa.gov</a></p>
 
 
 

@@ -19,7 +19,7 @@ image_source_label: "Wikimedia Commons"
 <p class="synd-byline">From <a href="https://www.noaa.gov/">NOAA</a> &middot; November 20, 2026 &middot; via NOAA — main news</p>
 
 <div class="c-field c-field--name-title c-field--type-string c-field--label-hidden">
-<div class="c-field__content"><div class="c-field__item">Charting the course on recreational fishing data: A message from NOAA's Laura Grimm</div></div></div>
+<div class="c-field__content"><div class="c-field__item">Charting the course on recreational fishing data: A message from NOAA&#x27;s Laura Grimm</div></div></div>
 
 
 

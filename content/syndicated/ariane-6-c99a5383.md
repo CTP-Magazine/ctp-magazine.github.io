@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://blogs.esa.int/">European Space Agency</a> &middot; December 3, 2018 &middot; via ESA Blogs</p>
 
-<p>News and updates about &lt;a href=&quot;https://blogs.esa.int/ariane6/&quot;&gt;Ariane 6&lt;/a&gt;.</p>
+<p>News and updates about &lt;a href=&quot;&lt;a href=&quot;<a href="https://blogs.esa.int/ariane6/&amp;quot;&amp;gt;Ariane&amp;quot" target="_blank" rel="noopener">https://blogs.esa.int/ariane6/&amp;quot;&amp;gt;Ariane&amp;quot</a>; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;<a href="https://blogs.esa.int/ariane6/&amp;quot;&amp;gt;Ariane&amp;lt;/a&amp;gt" target="_blank" rel="noopener">https://blogs.esa.int/ariane6/&amp;quot;&amp;gt;Ariane&amp;lt;/a&amp;gt</a>; 6&lt;/a&gt;.</p>
 
 <p class="synd-source">Originally published by <a href="https://blogs.esa.int/">European Space Agency</a>. Read the original at <a href="https://blogs.esa.int/blog/2018/12/03/ariane-6/">European Space Agency</a>.</p>

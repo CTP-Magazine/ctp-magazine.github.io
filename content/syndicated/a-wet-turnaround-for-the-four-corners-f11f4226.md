@@ -229,7 +229,7 @@ image_source_label: "Wikimedia Commons"
 </p></div>
 </p></div>
 </p></div>
-<h2 class="wp-block-heading">References &#038; Resources </h2>
+<h2 class="wp-block-heading">References &amp; Resources </h2>
 <ul class="wp-block-list">
 <li>AccuWeather (2026, November 10) <a href="https://www.accuweather.com/en/climate/floods-swept-through-the-drought-stricken-southwest-where-did-all-that-water-go/1956582" rel="noopener">Floods swept through the drought-stricken Southwest. Where did all that water go?</a> Accessed December 9, 2026.  </li>
 <li>Aspen Public Radio (2026, November 2) <a href="https://www.aspenpublicradio.org/environment/2026-11-02/el-nino-rains-bring-drought-relief-to-the-rocky-mountains-destructive-floods-to-the-four-corners" rel="noopener">El Niño rains bring drought relief to the Rocky Mountains, destructive floods to the Four Corners</a>. Accessed December 9, 2026.  </li>
@@ -243,7 +243,7 @@ image_source_label: "Wikimedia Commons"
 <li>NASA Earth Observatory (2012, September 12) <a href="https://science.nasa.gov/earth/earth-observatory/the-gravity-of-water/" rel="noopener">The Gravity of Water</a>. Accessed December 9, 2026.  </li>
 <li>National Integrated Drought Information System, <a href="https://www.drought.gov/data-maps-tools/groundwater-and-soil-moisture-conditions-grace-data-assimilation" rel="noopener">Groundwater and Soil Moisture Conditions from GRACE Data Assimilation</a>. Accessed December 9, 2026.  </li>
 <li>NOAA (2026, December 8) <a href="https://www.ncei.noaa.gov/news/national-climate-202611" rel="noopener">Monitoring U.S. Temperature and Precipitation in November 2026</a>. Accessed December 9, 2026.  </li>
-<li>Snow.news (2026, November 2) <a href="https://www.snow.news/p/four-corners-flooding" rel="noopener">From drought to deluge: disastrous Four Corners flooding</a>. Accessed December 9, 2026.<strong>  </strong></li>
+<li><a href="https://Snow.news" target="_blank" rel="noopener">Snow.news</a> (2026, November 2) <a href="https://www.snow.news/p/four-corners-flooding" rel="noopener">From drought to deluge: disastrous Four Corners flooding</a>. Accessed December 9, 2026.<strong>  </strong></li>
 <li>Weather West (2026, October 30) <a href="https://weatherwest.com/archives/44160" rel="noopener">As unusual low-latitude storm approaches SoCal and threatens serious Four Corners flood risk once again, record-warm and record-high ocean conditions persist along CA coast amid still-strengthening El Niño</a>. Accessed December 9, 2026.  </li>
 <li>Western Water Assessment (2026) <a href="https://wwa.colorado.edu/resources/intermountain-west-dashboard" rel="noopener">Intermountain West Dashboard</a>. Accessed December 9, 2026.  </li>
 </ul>

@@ -35,7 +35,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object&nbsp;translates, or changes&nbsp;<strong>location</strong>, from one point to another. And an object&nbsp;rotates, or changes its&nbsp;<strong>attitude</strong>. In general, the motion of any object involves both translation and rotation. The translations are in direct response to external&nbsp;forces. The rotations are in direct response to external&nbsp;torques&nbsp;or moments (twisting forces).</p>
+<p class="wp-block-paragraph">We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes <strong>location</strong>, from one point to another. And an object rotates, or changes its <strong>attitude</strong>. In general, the motion of any object involves both translation and rotation. The translations are in direct response to external forces. The rotations are in direct response to external torques or moments (twisting forces).</p>
 
 
 
@@ -43,7 +43,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">The motion of an&nbsp;aircraft&nbsp;is particularly complex because the rotations and translations are coupled together; a rotation affects the&nbsp;magnitude and direction&nbsp;of the aerodynamic forces which affects the translation. To understand and describe the motion of an aircraft, we usually try to break down the complex problem into a series of easier problems. We can, for instance, assume that the aircraft translates from one point to another as if all the mass of the aircraft were collected into a single point called the&nbsp;center of gravity.</p>
+<p class="wp-block-paragraph">The motion of an aircraft is particularly complex because the rotations and translations are coupled together; a rotation affects the magnitude and direction of the aerodynamic forces which affects the translation. To understand and describe the motion of an aircraft, we usually try to break down the complex problem into a series of easier problems. We can, for instance, assume that the aircraft translates from one point to another as if all the mass of the aircraft were collected into a single point called the center of gravity.</p>
 
 
 
@@ -51,7 +51,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">We can describe the motion of the center of gravity by using Newton’s&nbsp;laws of motion. There are four&nbsp;forces&nbsp;acting on the aircraft; the lift, drag, thrust, and weight. Depending on the relative magnitudes and directions of these forces, the aircraft&nbsp;climbs&nbsp;(increases in altitude), dives (decreases in altitude), or&nbsp;banks&nbsp;(rolls to one side and turns). The magnitude of the aerodynamic forces depends on the&nbsp;attitude&nbsp;of the aircraft during the translations. The attitude depends on the rotations about the center of gravity. A rotation is caused by a force being&nbsp;applied, at some distance from the center of gravity. When the aircraft is&nbsp;trimmed, rotations caused by several forces are balanced and the aircraft does not rotate.</p>
+<p class="wp-block-paragraph">We can describe the motion of the center of gravity by using Newton’s laws of motion. There are four forces acting on the aircraft; the lift, drag, thrust, and weight. Depending on the relative magnitudes and directions of these forces, the aircraft climbs (increases in altitude), dives (decreases in altitude), or banks (rolls to one side and turns). The magnitude of the aerodynamic forces depends on the attitude of the aircraft during the translations. The attitude depends on the rotations about the center of gravity. A rotation is caused by a force being applied, at some distance from the center of gravity. When the aircraft is trimmed, rotations caused by several forces are balanced and the aircraft does not rotate.</p>
 
 
 <div id="" class="nasa-gb-align-center nasa-button-link padding-y-1 padding-x-0 hds-module aligncenter wp-block-nasa-blocks-related-link">

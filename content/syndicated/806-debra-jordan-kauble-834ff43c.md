@@ -24,16 +24,24 @@ image_source_label: "Wikimedia Commons"
 
 <p>SHOW NOTES</p>
 
-<p>CONTACT AND SUPPORT 👉 Join us on Patreon — Get ad-free podcast episodes (for any media player) for as little as $2/month</p>
+<p>CONTACT AND SUPPORT</p>
 
-<p>🧢 Podcast UFO Merch (Shirts, Hats &amp; More): https://tinyurl.com/mrybmnwb *Martin&#x27;s New</p>
+<p>👉 Join us on Patreon — Get ad-free podcast episodes (for any media player) for as little as $2/month</p>
 
-<p>TESLA Channel: https://www.youtube.com/@TeslaTakesTheWheel</p>
+<p>🧢 Podcast UFO Merch (Shirts, Hats &amp; More): <a href="https://tinyurl.com/mrybmnwb" target="_blank" rel="noopener">https://tinyurl.com/mrybmnwb</a> *Martin&#x27;s New</p>
 
-<p>📬 FREE Sign Up for Our Weekly Newsletter — Get updates on upcoming guests, blog posts, and more: http://eepurl.com/LPHKD</p>
+<p>TESLA Channel: <a href="mailto:https://www.youtube.com/@TeslaTakesTheWheel">https://www.youtube.com/@TeslaTakesTheWheel</a></p>
 
-<p>🌐 Our Website: https://podcastufo.com</p>
+<p>📬 FREE</p>
 
-<p>📱 Follow us on Social Media: Twitter (X): https://x.com/PodcastUFO Facebook: https://www.facebook.com/PodcastUFO</p>
+<p>Sign Up for Our Weekly Newsletter — Get updates on upcoming guests, blog posts, and more: <a href="http://eepurl.com/LPHKD" target="_blank" rel="noopener">http://eepurl.com/LPHKD</a></p>
+
+<p>🌐 Our Website: <a href="https://podcastufo.com" target="_blank" rel="noopener">https://podcastufo.com</a></p>
+
+<p>📱 Follow us on Social Media: Twitter (X): <a href="https://x.com/PodcastUFO" target="_blank" rel="noopener">https://x.com/PodcastUFO</a></p>
+
+<p>Facebook: <a href="https://www" target="_blank" rel="noopener">https://www</a>.</p>
+
+<p><a href="https://facebook.com/PodcastUFO" target="_blank" rel="noopener">facebook.com/PodcastUFO</a></p>
 
 <p class="synd-source">Originally published by <a href="https://www.spreaker.com/show/5922140/episodes/">Podcast UFO (Martin Willis)</a>. Read the full story at <a href="https://www.spreaker.com/episode/806-debra-jordan-kauble--76900716">Podcast UFO (Martin Willis)</a>.</p>

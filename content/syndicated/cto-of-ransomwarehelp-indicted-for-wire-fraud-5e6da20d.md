@@ -12,6 +12,6 @@ draft: false
 ---
 <p class="synd-byline">From <a href="https://krebsonsecurity.com/">Krebs on Security</a> &middot; November 21, 2026 &middot; via Krebs on Security</p>
 
-<p>The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use &quot;advanced cryptographic tools&quot; to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.</p>
+<p>The chief technology officer and co-founder of &lt;a href=&quot;<a href="https://ransomwarehelp.com&amp;quot" target="_blank" rel="noopener">https://ransomwarehelp.com&amp;quot</a>; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;<a href="https://ransomwarehelp.com" target="_blank" rel="noopener">ransomwarehelp.com</a>&lt;/a&gt;, a six year old Florida business that claimed to use &quot;advanced cryptographic tools&quot; to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.</p>
 
 <p class="synd-source">Originally published by <a href="https://krebsonsecurity.com/">Krebs on Security</a>. Read the full story at <a href="https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/">Krebs on Security</a>.</p>

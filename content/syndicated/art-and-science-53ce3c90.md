@@ -12,6 +12,6 @@ draft: false
 ---
 <p class="synd-byline">From <a href="https://blogs.esa.int/">European Space Agency</a> &middot; February 27, 2017 &middot; via ESA Blogs</p>
 
-<p>News and updates about our &lt;a href=&quot;https://blogs.esa.int/artscience/&quot; target=&quot;_blank&quot;&gt;art-science&lt;/a&gt; initiatives.</p>
+<p>News and updates about our &lt;a href=&quot;&lt;a href=&quot;<a href="https://blogs.esa.int/artscience/&amp;quot;&amp;quot" target="_blank" rel="noopener">https://blogs.esa.int/artscience/&amp;quot;&amp;quot</a>; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;<a href="https://blogs.esa.int/artscience/&amp;quot;&amp;lt;/a&amp;gt" target="_blank" rel="noopener">https://blogs.esa.int/artscience/&amp;quot;&amp;lt;/a&amp;gt</a>;; target=&quot;_blank&quot;&gt;art-science&lt;/a&gt; initiatives.</p>
 
 <p class="synd-source">Originally published by <a href="https://blogs.esa.int/">European Space Agency</a>. Read the original at <a href="https://blogs.esa.int/blog/2017/02/27/art-and-science/">European Space Agency</a>.</p>

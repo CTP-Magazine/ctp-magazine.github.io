@@ -18,15 +18,15 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://kffhealthnews.org/">KFF Health News</a> &middot; December 9, 2026 &middot; via KFF Health News</p>
 
-<p>Sign-ups for Affordable Care Act plans on the federal healthcare.gov website have been bumpy so far this fall, with some consumers hitting stumbling blocks because of new requirements tied to the Trump administration&#8217;s anti-fraud efforts.</p>
+<p>Sign-ups for Affordable Care Act plans on the federal <a href="https://healthcare.gov" target="_blank" rel="noopener">healthcare.gov</a> website have been bumpy so far this fall, with some consumers hitting stumbling blocks because of new requirements tied to the Trump administration’s anti-fraud efforts.</p>
 
 
 
-<p>Nearly halfway through open enrollment, stiffer identity proofing standards put in place by the administration have left some consumers &#8220;abandoning the process altogether,&#8221; which could create a ripple effect throughout the economy, according to a <a href="https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/ABB_CMS_11-20-26.pdf">Nov. 20 letter</a> to the Centers for Medicare &amp; Medicaid Services from a conservative advocacy group, Americans for a Balanced Budget.</p>
+<p>Nearly halfway through open enrollment, stiffer identity proofing standards put in place by the administration have left some consumers “abandoning the process altogether,” which could create a ripple effect throughout the economy, according to a <a href="https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/ABB_CMS_11-20-26.pdf">Nov. 20 letter</a> to the Centers for Medicare &amp; Medicaid Services from a conservative advocacy group, Americans for a Balanced Budget.</p>
 
 
 
-<p>Meanwhile, Obamacare customers nationally are wrestling with <a href="https://www.kff.org/affordable-care-act/9-things-to-watch-for-the-2027-aca-open-enrollment-period/">rising premiums</a> and <a href="https://www.healthinsurance.org/blog/2027-aca-open-enrollment-whats-changing/">out-of-pocket costs</a> &#8212; an affordability concern that helped propel Democrats to their midterm election gains.</p>
+<p>Meanwhile, Obamacare customers nationally are wrestling with <a href="https://www.kff.org/affordable-care-act/9-things-to-watch-for-the-2027-aca-open-enrollment-period/">rising premiums</a> and <a href="https://www.healthinsurance.org/blog/2027-aca-open-enrollment-whats-changing/">out-of-pocket costs</a> — an affordability concern that helped propel Democrats to their midterm election gains.</p>
 
 
 
@@ -34,11 +34,11 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p>The new processes are &#8220;hurting Americans every day, those who are underserved, who may not have a computer, who may not have an iPhone, who may not have credit,&#8221; said Ronnell Nolan, president and CEO of Health Agents for America, a professional membership and advocacy group for insurance brokers. &#8220;Just because they are poor doesn&#8217;t mean they are fraudulent.&#8221;</p>
+<p>The new processes are “hurting Americans every day, those who are underserved, who may not have a computer, who may not have an iPhone, who may not have credit,” said Ronnell Nolan, president and CEO of Health Agents for America, a professional membership and advocacy group for insurance brokers. “Just because they are poor doesn’t mean they are fraudulent.”</p>
 
 
 
-<p>CMS, which administers Obamacare enrollment in 29 states that rely on the federal healthcare.gov system, has not yet released any data on how numbers compare with the sign-up season a year ago. It&#8217;s widely expected that the total number of people who sign up will decrease for the second year in a row.</p>
+<p>CMS, which administers Obamacare enrollment in 29 states that rely on the federal <a href="https://healthcare.gov" target="_blank" rel="noopener">healthcare.gov</a> system, has not yet released any data on how numbers compare with the sign-up season a year ago. It’s widely expected that the total number of people who sign up will decrease for the second year in a row.</p>
 
 
 
@@ -46,7 +46,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p>In 2025, Trump and the Republican-led Congress also refused to extend the more generous Obamacare subsidies enacted as part of Biden&#8217;s pandemic recovery program, effectively raising the price of coverage for millions of Americans. Democrats have vowed to send legislation restoring those subsidies to Trump when they take over Congress in January.</p>
+<p>In 2025, Trump and the Republican-led Congress also refused to extend the more generous Obamacare subsidies enacted as part of Biden’s pandemic recovery program, effectively raising the price of coverage for millions of Americans. Democrats have vowed to send legislation restoring those subsidies to Trump when they take over Congress in January.</p>
 
 
 
@@ -54,11 +54,11 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p>California and other states with their own ACA markets haven&#8217;t had to impose many of the security changes affecting the federal healthcare.gov website. Most already had more robust identity verification systems in place.</p>
+<p>California and other states with their own ACA markets haven’t had to impose many of the security changes affecting the federal <a href="https://healthcare.gov" target="_blank" rel="noopener">healthcare.gov</a> website. Most already had more robust identity verification systems in place.</p>
 
 
 
-<p>In a way, the federal marketplace is trying to catch up. A <a href="https://files.gao.gov/reports/GAO-26-108297/index.html#:~:text=GAO%20examined%20three%20selected%20state%2Dbased%20Marketplaces%20and%20found%20they%20have%20controls%20that%20go%20beyond%20those%20used%20by%20CMS%2C%20such%20as%20requiring%20one%2Dtime%20passcodes%20to%20verify%20consumer%20consent%20to%20agent%20or%20broker%20actions">Government Accountability Office report</a> in July said that the federal website, unlike some state websites, had &#8220;insufficient&#8221; controls for preventing unauthorized activity by insurance brokers.</p>
+<p>In a way, the federal marketplace is trying to catch up. A <a href="https://files.gao.gov/reports/GAO-26-108297/index.html#:~:text=GAO%20examined%20three%20selected%20state%2Dbased%20Marketplaces%20and%20found%20they%20have%20controls%20that%20go%20beyond%20those%20used%20by%20CMS%2C%20such%20as%20requiring%20one%2Dtime%20passcodes%20to%20verify%20consumer%20consent%20to%20agent%20or%20broker%20actions">Government Accountability Office report</a> in July said that the federal website, unlike some state websites, had “insufficient” controls for preventing unauthorized activity by insurance brokers.</p>
 
 
 
@@ -66,7 +66,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p>The <a href="https://www.cms.gov/marketplace/agents-brokers/files/ede-identity-proofing-agent-broker-authorization-faqs.pdf">new requirements</a> for this ACA sign-up period are needed, the administration said in August, to thwart &#8220;bad actors&#8221; and combat improper or unauthorized enrollments, sometimes by rogue sales agents.</p>
+<p>The <a href="https://www.cms.gov/marketplace/agents-brokers/files/ede-identity-proofing-agent-broker-authorization-faqs.pdf">new requirements</a> for this ACA sign-up period are needed, the administration said in August, to thwart “bad actors” and combat improper or unauthorized enrollments, sometimes by rogue sales agents.</p>
 
 
 
@@ -78,19 +78,19 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p>Answering questions the healthcare.gov system draws from the credit agency Experian can be challenging for some customers, such as those who pay cash for most things or are younger and don&#8217;t have much credit history, said Xonjenese Jacobs, an assistant professor at the University of South Florida&#8217;s College of Public Health and director of <a href="https://health.usf.edu/publichealth/research/chiles/fckaf/staff">Florida Covering Kids &amp; Families</a>, which provides free assistance for people enrolling in coverage.</p>
+<p>Answering questions the <a href="https://healthcare.gov" target="_blank" rel="noopener">healthcare.gov</a> system draws from the credit agency Experian can be challenging for some customers, such as those who pay cash for most things or are younger and don’t have much credit history, said Xonjenese Jacobs, an assistant professor at the University of South Florida’s College of Public Health and director of <a href="https://health.usf.edu/publichealth/research/chiles/fckaf/staff">Florida Covering Kids &amp; Families</a>, which provides free assistance for people enrolling in coverage.</p>
 
 
 
-<p>&#8220;It can delay people&#8217;s process in getting enrolled,&#8221; Jacobs said.</p>
+<p>“It can delay people’s process in getting enrolled,” Jacobs said.</p>
 
 
 
-<p>Agents say sign-ups that used to take half an hour are now an hour or more. Some consumers give up. Workers with jobs that don&#8217;t allow them to spend time in brokers&#8217; offices or on the phone might find the delays eat into their paychecks, said a <a href="https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/Broker-Letter.pdf">November letter</a> to CMS signed by 11 sales brokers.</p>
+<p>Agents say sign-ups that used to take half an hour are now an hour or more. Some consumers give up. Workers with jobs that don’t allow them to spend time in brokers’ offices or on the phone might find the delays eat into their paychecks, said a <a href="https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/Broker-Letter.pdf">November letter</a> to CMS signed by 11 sales brokers.</p>
 
 
 
-<p>&#8220;Finishing an application can mean giving up a shift and the pay that comes with it,&#8221; the brokers wrote.</p>
+<p>“Finishing an application can mean giving up a shift and the pay that comes with it,” the brokers wrote.</p>
 
 
 
@@ -98,19 +98,19 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p><a href="https://hispanicleadershipfund.org/">The Hispanic Leadership Fund</a>, a nonpartisan free-market advocacy organization, raised concerns <a href="https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/HispanicLeadershipFund_to-CMS_-OE-Extension_20Nov26.pdf">in another November letter</a> to CMS about the effect of delays on families seeking coverage: &#8220;Families who qualify for coverage should not lose the opportunity to enroll because of administrative hurdles they cannot overcome in time.&#8221;</p>
+<p><a href="https://hispanicleadershipfund.org/">The Hispanic Leadership Fund</a>, a nonpartisan free-market advocacy organization, raised concerns <a href="https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/HispanicLeadershipFund_to-CMS_-OE-Extension_20Nov26.pdf">in another November letter</a> to CMS about the effect of delays on families seeking coverage: “Families who qualify for coverage should not lose the opportunity to enroll because of administrative hurdles they cannot overcome in time.”</p>
 
 
 
-<p>Health insurers have weighed in through AHIP, the industry&#8217;s trade lobby.</p>
+<p>Health insurers have weighed in through AHIP, the industry’s trade lobby.</p>
 
 
 
-<p>&#8220;Extending open enrollment will help ensure eligible consumers can complete the enrollment process and get covered,&#8221; AHIP spokesperson Chris Bond said in an email to KFF Health News.</p>
+<p>“Extending open enrollment will help ensure eligible consumers can complete the enrollment process and get covered,” AHIP spokesperson Chris Bond said in an email to KFF Health News.</p>
 
 
 
-<p>The brokers and advocacy groups have asked CMS to extend the current Dec. 15 deadline to Dec. 31 for coverage that starts New Year&#8217;s Day and to move the final deadline for 2027 coverage from Jan. 15 to Jan. 30.</p>
+<p>The brokers and advocacy groups have asked CMS to extend the current Dec. 15 deadline to Dec. 31 for coverage that starts New Year’s Day and to move the final deadline for 2027 coverage from Jan. 15 to Jan. 30.</p>
 
 
 
@@ -130,15 +130,15 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p>Many analysts, <a href="https://www.cbo.gov/system/files/2026-07/62539-Health-Insurance.pdf">including the Congressional Budget Office</a>, expect ACA coverage nationwide to fall next year, possibly by several million people. Less generous subsidies and rising premiums remain strong factors, analysts say, but the administration&#8217;s anti-fraud efforts could also play a role, hampering not only improper enrollments but also legitimate enrollees who can&#8217;t navigate the new systems.</p>
+<p>Many analysts, <a href="https://www.cbo.gov/system/files/2026-07/62539-Health-Insurance.pdf">including the Congressional Budget Office</a>, expect ACA coverage nationwide to fall next year, possibly by several million people. Less generous subsidies and rising premiums remain strong factors, analysts say, but the administration’s anti-fraud efforts could also play a role, hampering not only improper enrollments but also legitimate enrollees who can’t navigate the new systems.</p>
 
 
 
-<p>&#8220;When eligible Americans lose access to affordable private coverage, more may ultimately turn to taxpayer-funded programs for healthcare assistance,&#8221; Americans for a Balanced Budget wrote in its letter. Those who become uninsured will still need medical care, with those costs, the letter said, &#8220;shifted across the healthcare system, driving up expenses for providers, state and local governments, and ultimately consumers and taxpayers.&#8221;</p>
+<p>“When eligible Americans lose access to affordable private coverage, more may ultimately turn to taxpayer-funded programs for healthcare assistance,” Americans for a Balanced Budget wrote in its letter. Those who become uninsured will still need medical care, with those costs, the letter said, “shifted across the healthcare system, driving up expenses for providers, state and local governments, and ultimately consumers and taxpayers.”</p>
 
 
 
-<p>While supportive of the administration&#8217;s overall goal to prevent fraudulent sign-ups, Nolan of Health Agents for America said the new requirements are causing so many delays that her own brokerage has been able to process renewals for only 30% of her existing clients so far. She&#8217;s scrambling to try to complete the rest before the enrollment period closes.</p>
+<p>While supportive of the administration’s overall goal to prevent fraudulent sign-ups, Nolan of Health Agents for America said the new requirements are causing so many delays that her own brokerage has been able to process renewals for only 30% of her existing clients so far. She’s scrambling to try to complete the rest before the enrollment period closes.</p>
 
 
 
@@ -150,7 +150,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p>The GOP&#8217;s One Big Beautiful Bill Act made many lawfully present immigrants ineligible for ACA subsidies beginning in 2027.</p>
+<p>The GOP’s One Big Beautiful Bill Act made many lawfully present immigrants ineligible for ACA subsidies beginning in 2027.</p>
 
 
 
@@ -158,15 +158,15 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p>But permanent residents &#8212; green-card holders &#8212; still qualify. So do Cuban and Haitian immigrants and those from several Pacific Island nations.</p>
+<p>But permanent residents — green-card holders — still qualify. So do Cuban and Haitian immigrants and those from several Pacific Island nations.</p>
 
 
 
-<p>But they must update their ACA information first &#8212; and that has proved difficult.</p>
+<p>But they must update their ACA information first — and that has proved difficult.</p>
 
 
 
-<p>Miami-Dade County Commissioner Ren&#233; Garcia, <a href="https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/garcialetter.pdf">in a Nov. 25 letter</a> to CMS, cited his concerns about Cuban and Haitian immigrants losing their coverage because of procedural challenges. The Republican, a former Florida state senator, wrote that &#8220;these are individuals who work, contribute to our economy, pay taxes, and follow the rules. They deserve a reasonable opportunity to complete the verification process.&#8221;</p>
+<p>Miami-Dade County Commissioner René Garcia, <a href="https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/garcialetter.pdf">in a Nov. 25 letter</a> to CMS, cited his concerns about Cuban and Haitian immigrants losing their coverage because of procedural challenges. The Republican, a former Florida state senator, wrote that “these are individuals who work, contribute to our economy, pay taxes, and follow the rules. They deserve a reasonable opportunity to complete the verification process.”</p>
 
 
 
@@ -181,7 +181,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p><em><a href="https://kffhealthnews.org/about-us">KFF Health News</a> is a national newsroom that produces in-depth journalism about health issues and is one of the core operating programs at KFF&#8212;an independent source of health policy research, polling, and journalism. Learn more about <a href="https://www.kff.org/about-us">KFF</a>.</em></p>
-<p>This <a target="_blank" href="https://kffhealthnews.org/insurance/obamacare-aca-marketplace-open-enrollment-new-rules-proof-identity/">article</a> first appeared on <a target="_blank" href="https://kffhealthnews.org">KFF Health News</a> and is republished here under a <a target="_blank" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License</a>.&nbsp;</p>
+<p><em><a href="https://kffhealthnews.org/about-us">KFF Health News</a> is a national newsroom that produces in-depth journalism about health issues and is one of the core operating programs at KFF—an independent source of health policy research, polling, and journalism. Learn more about <a href="https://www.kff.org/about-us">KFF</a>.</em></p>
+<p>This <a target="_blank" href="https://kffhealthnews.org/insurance/obamacare-aca-marketplace-open-enrollment-new-rules-proof-identity/">article</a> first appeared on <a target="_blank" href="https://kffhealthnews.org">KFF Health News</a> and is republished here under a <a target="_blank" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License</a>. </p>
 
 <p class="synd-source">Originally published by <a href="https://kffhealthnews.org/">KFF Health News</a>. Read the original at <a href="https://kffhealthnews.org/insurance/obamacare-aca-marketplace-open-enrollment-new-rules-proof-identity/">KFF Health News</a>.</p>

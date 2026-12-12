@@ -27,7 +27,7 @@ image_source_label: "Wikimedia Commons"
 <div id="" class="hds-media hds-module wp-block-image"><div class="margin-left-auto margin-right-auto nasa-block-align-inline"><div class="hds-media-wrapper margin-left-auto margin-right-auto"><figure class="hds-media-inner hds-cover-wrapper hds-media-ratio-fit "><a href="https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg"><img decoding="async" width="600" height="383" src="https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg?w=600" class="attachment-2048x2048 size-2048x2048" alt="Aircraft Motion - Newton&#039;s first law graphic showing thrust, airspeed and drag." style="transform: scale(1); transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;" block_context="nasa-block" loading="lazy" parallax_attr="" parallax_off="1" srcset="https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg 600w, https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg?resize=300,192 300w, https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg?resize=400,255 400w" sizes="auto, (max-width: 600px) 100vw, 600px" /></a></figure></div></div></div>
 
 
-<h4 class="wp-block-heading"><strong>Aircraft Motion –&nbsp;Newton&#8217;s First Law</strong></h4>
+<h4 class="wp-block-heading"><strong>Aircraft Motion – Newton’s First Law</strong></h4>
 
 
 
@@ -35,7 +35,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">Sir Isaac Newton first presented his three&nbsp;laws of motion&nbsp;in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the action of an external force. This is normally taken as the definition of&nbsp;<strong>inertia</strong>. The key point here is that if there is no net&nbsp;force&nbsp;resulting from unbalanced forces acting on an object (if all the external forces cancel each other out), then the object maintains a constant velocity. If that velocity is zero, then the object remains at rest. And if an additional external force is applied, the velocity changes because of the force.</p>
+<p class="wp-block-paragraph">Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the action of an external force. This is normally taken as the definition of <strong>inertia</strong>. The key point here is that if there is no net force resulting from unbalanced forces acting on an object (if all the external forces cancel each other out), then the object maintains a constant velocity. If that velocity is zero, then the object remains at rest. And if an additional external force is applied, the velocity changes because of the force.</p>
 
 
 
@@ -43,7 +43,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">An aircraft in flight is a particularly good example of the first law of motion. There are four major&nbsp;forces&nbsp;acting on an aircraft; lift, weight, thrust, and drag. If we consider the&nbsp;motion&nbsp;of an aircraft at a constant altitude, we can neglect the lift and weight. A&nbsp;cruising&nbsp;aircraft flies at a constant airspeed and the&nbsp;thrust&nbsp;exactly balances the&nbsp;drag&nbsp;of the aircraft. This is the first part cited in Newton’s first law; there is&nbsp;<strong>no net force</strong>&nbsp;on the airplane and it travels at a&nbsp;<strong>constant velocity</strong>&nbsp;in a straight line.</p>
+<p class="wp-block-paragraph">An aircraft in flight is a particularly good example of the first law of motion. There are four major forces acting on an aircraft; lift, weight, thrust, and drag. If we consider the motion of an aircraft at a constant altitude, we can neglect the lift and weight. A cruising aircraft flies at a constant airspeed and the thrust exactly balances the drag of the aircraft. This is the first part cited in Newton’s first law; there is <strong>no net force</strong> on the airplane and it travels at a <strong>constant velocity</strong> in a straight line.</p>
 
 
 
@@ -51,7 +51,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">Now if the pilot changes the thrust of the engine, the thrust and drag are no longer in balance. If the thrust is increased, the aircraft accelerates and the velocity increases. This is the second part sited in Newton’s first law; a net external force changes the velocity of the object. The&nbsp;drag&nbsp;of the aircraft depends on the square of the&nbsp;velocity.&nbsp;So the drag increases with increased velocity. Eventually, the new drag equals the new thrust level and at that point, the forces again balance out, and the acceleration stops. The airplane continues to fly at a new constant velocity that is higher than the initial velocity. We are again back to the first part of the law with the aircraft traveling at a constant velocity.</p>
+<p class="wp-block-paragraph">Now if the pilot changes the thrust of the engine, the thrust and drag are no longer in balance. If the thrust is increased, the aircraft accelerates and the velocity increases. This is the second part sited in Newton’s first law; a net external force changes the velocity of the object. The drag of the aircraft depends on the square of the velocity. So the drag increases with increased velocity. Eventually, the new drag equals the new thrust level and at that point, the forces again balance out, and the acceleration stops. The airplane continues to fly at a new constant velocity that is higher than the initial velocity. We are again back to the first part of the law with the aircraft traveling at a constant velocity.</p>
 
 
 
@@ -63,7 +63,7 @@ image_source_label: "Wikimedia Commons"
 
 
 
-<p class="wp-block-paragraph">It’s important to point out the role of engine&nbsp;thrust&nbsp;in this example. Thrust is used to&nbsp;<strong>accelerate</strong>&nbsp;the aircraft, to change its velocity, and thrust is used to&nbsp;<strong>balance the drag&nbsp;</strong>when the aircraft is cruising at a constant velocity. We normally think of only the first role – acceleration. For fighter planes high thrust is desirable. But some aircraft, like jet airliners, spend most of their existence in cruising flight balancing the drag. In that role engine efficiency (low fuel usage) is desirable. Depending on the mission of the aircraft, different&nbsp;types of engines&nbsp;are designed to provide high thrust or high efficiency.</p>
+<p class="wp-block-paragraph">It’s important to point out the role of engine thrust in this example. Thrust is used to <strong>accelerate</strong> the aircraft, to change its velocity, and thrust is used to <strong>balance the drag </strong>when the aircraft is cruising at a constant velocity. We normally think of only the first role – acceleration. For fighter planes high thrust is desirable. But some aircraft, like jet airliners, spend most of their existence in cruising flight balancing the drag. In that role engine efficiency (low fuel usage) is desirable. Depending on the mission of the aircraft, different types of engines are designed to provide high thrust or high efficiency.</p>
 
 
 <div id="" class="nasa-gb-align-center nasa-button-link padding-y-1 padding-x-0 hds-module aligncenter wp-block-nasa-blocks-related-link">

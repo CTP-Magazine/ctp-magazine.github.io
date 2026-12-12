@@ -69,7 +69,7 @@ featured, along with a brief explanation written by a professional astronomer.
 <center>
 <b> Asteroids Didymos and Dimorphos After Impact </b> <br>
 
-<b>Image Credit &
+<b>Image Credit &amp;
 <a href="https://science.nasa.gov/apod/about-apod/">Copyright</a>:</b>
 
 <a href="https://esa.int/">ESA</a>, <a href="https://www.heramission.space/">Hera mission</a>
@@ -79,10 +79,10 @@ featured, along with a brief explanation written by a professional astronomer.
 
 <b> Explanation: </b>
 
-<strong>Explanation:</strong> What happens to a small asteroid if you crash something into it? That is what <a href="https://www.nasa.gov/">NASA</a>'s <a href="https://science.nasa.gov/mission/dart/">DART mission</a> found out in 2022 when visiting the asteroid pair of <a href="https://science.nasa.gov/solar-system/asteroids/didymos/">Didymos</a> and its target moonlet <a href="https://science.nasa.gov/image-article/apod-2022-september-27-dart-impact-on-asteroid-dimorphos/">Dimorphos</a>. The goal was <a href="https://science.nasa.gov/planetary-defense/">planetary defense</a> -- to see if a potentially <a href="https://cneos.jpl.nasa.gov/about/neo_groups.html">hazardous asteroid</a> could be effectively deflected. Humanity learned that, indeed, <a href="https://www.annualreviews.org/content/journals/10.1146/annurev-earth-032524-125929">sometimes it can</a>. To find out more details of what happened, though, <a href="https://esa.int/">ESA</a> launched the <a href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-mission-overview">Hera mission</a>, which arrived in late October to image the <a href="https://science.nasa.gov/image-article/apod-2023-november-4-dinkinesh-moonrise/">asteroid pair</a>. In the <a href="https://www.esa.int/media/didymos-and-dimorphos-with-dart-impact-site-visible">featured Hera image</a>, the larger <a href="https://en.wikipedia.org/wiki/65803_Didymos">Didymos</a> looks just like it used to -- but <a href="https://science.nasa.gov/image-article/apod/apod-2025-july-28-collision-at-asteroid-dimorphos/">impacted Dimorphos</a>, on the upper left, does not. Close inspection shows that smaller <a href="https://en.wikipedia.org/wiki/Dimorphos">Dimorphos</a> now has a new <a href="https://science.nasa.gov/image-article/apod-2021-june-18-devil-horns-from-a-ring-of-fire/">flattened</a> region roughly the size of a stadium. This region will be closely studied to see how <a href="https://unsplash.com/photos/a-statue-of-a-cat-sits-atop-a-globe-Dj63VRk2SLM">future Earth-defense</a> impactors might be even better designed.<br><br><strong>Tomorrow's picture: </strong>a bell
+<strong>Explanation:</strong> What happens to a small asteroid if you crash something into it? That is what <a href="https://www.nasa.gov/">NASA</a>&#x27;s <a href="https://science.nasa.gov/mission/dart/">DART mission</a> found out in 2022 when visiting the asteroid pair of <a href="https://science.nasa.gov/solar-system/asteroids/didymos/">Didymos</a> and its target moonlet <a href="https://science.nasa.gov/image-article/apod-2022-september-27-dart-impact-on-asteroid-dimorphos/">Dimorphos</a>. The goal was <a href="https://science.nasa.gov/planetary-defense/">planetary defense</a> -- to see if a potentially <a href="https://cneos.jpl.nasa.gov/about/neo_groups.html">hazardous asteroid</a> could be effectively deflected. Humanity learned that, indeed, <a href="https://www.annualreviews.org/content/journals/10.1146/annurev-earth-032524-125929">sometimes it can</a>. To find out more details of what happened, though, <a href="https://esa.int/">ESA</a> launched the <a href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-mission-overview">Hera mission</a>, which arrived in late October to image the <a href="https://science.nasa.gov/image-article/apod-2023-november-4-dinkinesh-moonrise/">asteroid pair</a>. In the <a href="https://www.esa.int/media/didymos-and-dimorphos-with-dart-impact-site-visible">featured Hera image</a>, the larger <a href="https://en.wikipedia.org/wiki/65803_Didymos">Didymos</a> looks just like it used to -- but <a href="https://science.nasa.gov/image-article/apod/apod-2025-july-28-collision-at-asteroid-dimorphos/">impacted Dimorphos</a>, on the upper left, does not. Close inspection shows that smaller <a href="https://en.wikipedia.org/wiki/Dimorphos">Dimorphos</a> now has a new <a href="https://science.nasa.gov/image-article/apod-2021-june-18-devil-horns-from-a-ring-of-fire/">flattened</a> region roughly the size of a stadium. This region will be closely studied to see how <a href="https://unsplash.com/photos/a-statue-of-a-cat-sits-atop-a-globe-Dj63VRk2SLM">future Earth-defense</a> impactors might be even better designed.<br><br><strong>Tomorrow&#x27;s picture: </strong>a bell
 <p> <center>
 
-<b> Tomorrow's picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/">APOD: 2026 December 2 &#8211; The Curious Case of Abell 35</a>
+<b> Tomorrow&#x27;s picture: </b><a href="https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/">APOD: 2026 December 2 &#8211; The Curious Case of Abell 35</a>
 
 <p> <hr>
 <a href="https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/">&lt;</a>
@@ -97,7 +97,7 @@ featured, along with a brief explanation written by a professional astronomer.
 | <a href="https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/">&gt;</a>
 
 <hr><p>
-<b> Authors & editors: </b>
+<b> Authors &amp; editors: </b>
 Robert Nemiroff, Jerry Bonnell, Cecilia Chirenti, Keighley Rockcliffe<br>
 <b>NASA Official: </b> Dana Bolles<a href="https://science.nasa.gov/apod/about-apod/">Specific rights apply</a>.<br>
 <a href="http://www.nasa.gov/about/highlights/HP_Privacy.html">NASA Web
@@ -106,7 +106,7 @@ Privacy Policy and Important Notices</a><br>
 <a href="http://astrophysics.gsfc.nasa.gov/">ASD</a> at
 <a href="http://www.nasa.gov/">NASA</a> /
 <a href="http://www.nasa.gov/centers/goddard/">GSFC</a>
-<br><b>&</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
+<br><b>&amp;</b> <a href="http://www.mtu.edu/">Michigan Tech. U.</a><br>
 </center>
 </body>
 </html>

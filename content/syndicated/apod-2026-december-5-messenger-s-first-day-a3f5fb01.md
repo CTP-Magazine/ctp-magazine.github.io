@@ -66,7 +66,7 @@ image_source_label: "Wikimedia Commons"
 </div>
 </div>
 </div></div>
-<h1 class="display-48 margin-top-0 margin-bottom-3">MESSENGER&#8217;s First Day</h1>
+<h1 class="display-48 margin-top-0 margin-bottom-3">MESSENGER’s First Day</h1>
 <div class="grid-row media-detail-hero__content-row">
 <div class="grid-col-12 desktop:grid-col-6">
 <p class="p-md margin-0 media-detail-hero__description">
@@ -88,14 +88,14 @@ image_source_label: "Wikimedia Commons"
 <a href="http://www.nasa.gov/" rel="noopener">NASA</a>/<a href="http://www.jhuapl.edu/" rel="noopener">JHU APL</a>/<a href="http://www.ciw.edu/" rel="noopener">CIW</a>											</td>
 </tr>
 <tr class="media-detail-hero__meta-row">
-<th scope="row" class="label padding-y-1">Authors &#038; editors:</th>
+<th scope="row" class="label padding-y-1">Authors &amp; editors:</th>
 <td class="p-sm padding-y-1">
 												Jerry Bonnell, Cecilia Chirenti, Robert Nemiroff, Keighley Rockcliffe											</td>
 </tr>
 <tr class="media-detail-hero__meta-row">
 <th scope="row" class="label padding-y-1">A service of:</th>
 <td class="p-sm padding-y-1">
-<a href="https://science.gsfc.nasa.gov/astrophysics/" target="_blank" rel="noopener">ASD</a> at <a href="https://www.nasa.gov/" target="_blank" rel="noopener">NASA</a> / <a href="https://www.nasa.gov/centers/goddard/" target="_blank" rel="noopener">GSFC</a>,<br /><a href="https://science.nasa.gov/learn/about-science-activation/" target="_blank" rel="noopener">NASA Science Activation</a> &#038; <a href="https://www.mtu.edu/" target="_blank" rel="noopener">Michigan Tech. U.</a>											</td>
+<a href="https://science.gsfc.nasa.gov/astrophysics/" target="_blank" rel="noopener">ASD</a> at <a href="https://www.nasa.gov/" target="_blank" rel="noopener">NASA</a> / <a href="https://www.nasa.gov/centers/goddard/" target="_blank" rel="noopener">GSFC</a>,<br /><a href="https://science.nasa.gov/learn/about-science-activation/" target="_blank" rel="noopener">NASA Science Activation</a> &amp; <a href="https://www.mtu.edu/" target="_blank" rel="noopener">Michigan Tech. U.</a>											</td>
 </tr>
 </tbody>
 </table></div>

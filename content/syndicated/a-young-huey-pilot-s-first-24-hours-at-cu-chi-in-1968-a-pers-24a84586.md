@@ -20,6 +20,6 @@ image_source_label: "Wikimedia Commons"
 
 <p>I suppose, like everyone else in the world who has access to the Internet, I look for things that are of interest to me. That&#x27;s why, when I found a video called &quot;A Young Huey Pilot&#x27;s First 24 Hours at Cu Chi in 1968,&quot; I was interested because, well, I had been a young Huey pilot at Cu Chi.</p>
 
-<p>I knew that it had to be someone from the Hornets. Yeah, if you type 116 th Assault Helicopter Company into google, several videos come up. The link for the video is: https://www.youtube.com/watch?v=sG1tAu3aQ1M If that doesn&#x27;t work, just type in the name of the video from above, which, come to think of it, is now the title of this posting as well. I&#x27;ll let you al figure out the importance of this.</p>
+<p>I knew that it had to be someone from the Hornets. Yeah, if you type 116 th Assault Helicopter Company into google, several videos come up. The link for the video is: <a href="https://www.youtube.com/watch?v=sG1tAu3aQ1M" target="_blank" rel="noopener">https://www.youtube.com/watch?v=sG1tAu3aQ1M</a> If that doesn&#x27;t work, just type in the name of the video from above, which, come to think of it, is now the title of this posting as well. I&#x27;ll let you al figure out the importance of this.</p>
 
 <p class="synd-source">Originally published by <a href="https://kevinrandle.blogspot.com/">Kevin Randle</a>. Read the full story at <a href="https://kevinrandle.blogspot.com/2026/11/a-young-huey-pilots-first-24-hours-at.html">Kevin Randle</a>.</p>

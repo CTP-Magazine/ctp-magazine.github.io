@@ -136,7 +136,7 @@ image_source_label: "Wikimedia Commons"
 </p></div>
 </p></div>
 </p></div>
-<h2 class="wp-block-heading">References &#038; Resources</h2>
+<h2 class="wp-block-heading">References &amp; Resources</h2>
 <ul class="wp-block-list">
 <li>Chadwick, W. W., Jr., <em>et al</em>. (2005) <a href="https://doi.org/10.1016/j.jvolgeores.2004.11.032" rel="noopener">The submarine flanks of Anatahan Volcano, commonwealth of the Northern Mariana Islands</a>. <em>Journal of Volcanology and Geothermal Research</em>, 146(1-3), 8-25.</li>
 <li>McCormick, B., <em>et al</em>. (2015) <a href="https://doi.org/10.1002/2014JD022856" rel="noopener">Ten years of satellite observations reveal highly variable sulphur dioxide emissions at Anatahan Volcano, Mariana Islands</a>. <em>JGR Atmospheres</em>, 120(14), 7258-7282.</li>

@@ -30,6 +30,6 @@ image_source_label: "Wikimedia Commons"
 
 <p>Favorable findings were most consistent for sleep disorders, dysphagia, and cognitive impairment, although differences in interventions and comparators limit their interpretation. Seven SRs provided no extractable adverse-event information.ConclusionAcupuncture-related interventions may offer potential benefits for certain PD-NMS, particularly sleep disorders, dysphagia, and cognitive impairment.</p>
 
-<p>However, the limited quality of the supporting evidence and incomplete safety reporting preclude firm clinical recommendations. More rigorous primary trials and SRs are needed to establish their effectiveness and safety.Systematic review registrationhttps://www.crd.york.ac.uk/PROSPERO/, Identifier CRD420261290476.</p>
+<p>However, the limited quality of the supporting evidence and incomplete safety reporting preclude firm clinical recommendations. More rigorous primary trials and SRs are needed to establish their effectiveness and safety.Systematic review registration<a href="https://www.crd.york.ac.uk/PROSPERO/" target="_blank" rel="noopener">https://www.crd.york.ac.uk/PROSPERO/</a>, Identifier CRD420261290476.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/aging-neuroscience/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fnagi.2026.1972079">Frontiers Media</a>.</p>

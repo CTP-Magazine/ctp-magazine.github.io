@@ -88,14 +88,14 @@ image_source_label: "Wikimedia Commons"
 <a href="https://www.esa.int/missions/about-us/directorates/science/bepicolombo" rel="noopener">ESA/BepiColombo/MTM</a><br />License: <a href="https://creativecommons.org/licenses/by-sa/3.0/igo/" rel="noopener">CC BY-SA 3.0 IGO</a>											</td>
 </tr>
 <tr class="media-detail-hero__meta-row">
-<th scope="row" class="label padding-y-1">Authors &#038; editors:</th>
+<th scope="row" class="label padding-y-1">Authors &amp; editors:</th>
 <td class="p-sm padding-y-1">
 												Jerry Bonnell, Cecilia Chirenti, Robert Nemiroff, Keighley Rockcliffe											</td>
 </tr>
 <tr class="media-detail-hero__meta-row">
 <th scope="row" class="label padding-y-1">A service of:</th>
 <td class="p-sm padding-y-1">
-<a href="https://science.gsfc.nasa.gov/astrophysics/" target="_blank" rel="noopener">ASD</a> at <a href="https://www.nasa.gov/" target="_blank" rel="noopener">NASA</a> / <a href="https://www.nasa.gov/centers/goddard/" target="_blank" rel="noopener">GSFC</a>,<br /><a href="https://science.nasa.gov/learn/about-science-activation/" target="_blank" rel="noopener">NASA Science Activation</a> &#038; <a href="https://www.mtu.edu/" target="_blank" rel="noopener">Michigan Tech. U.</a>											</td>
+<a href="https://science.gsfc.nasa.gov/astrophysics/" target="_blank" rel="noopener">ASD</a> at <a href="https://www.nasa.gov/" target="_blank" rel="noopener">NASA</a> / <a href="https://www.nasa.gov/centers/goddard/" target="_blank" rel="noopener">GSFC</a>,<br /><a href="https://science.nasa.gov/learn/about-science-activation/" target="_blank" rel="noopener">NASA Science Activation</a> &amp; <a href="https://www.mtu.edu/" target="_blank" rel="noopener">Michigan Tech. U.</a>											</td>
 </tr>
 </tbody>
 </table></div>

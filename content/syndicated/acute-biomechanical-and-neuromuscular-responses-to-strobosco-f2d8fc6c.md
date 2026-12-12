@@ -20,6 +20,6 @@ draft: false
 
 <p>The increase in GRFx was no longer significant after correction (p = 0.096), and none of the muscle pre-activation differences remained significant.ConclusionAcute SV was associated with modest increases in GRFz and HJM during basketball crossover cutting. The muscle pre-activation findings are exploratory and do not establish a change in anticipatory neuromuscular activation.</p>
 
-<p>The practical relevance of the kinetic differences and the effects of repeated SV training require further study. If 3-Hz SV drills are introduced in practice, coaches may begin with predictable, lower-intensity cutting tasks and progress according to athlete tolerance.Clinical trial registrationhttp://www.chictr.org.cn/, identifier ChiCTR2500108470.</p>
+<p>The practical relevance of the kinetic differences and the effects of repeated SV training require further study. If 3-Hz SV drills are introduced in practice, coaches may begin with predictable, lower-intensity cutting tasks and progress according to athlete tolerance.Clinical trial registration<a href="http://www.chictr.org.cn/" target="_blank" rel="noopener">http://www.chictr.org.cn/</a>, identifier ChiCTR2500108470.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/neuroscience/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fnins.2026.1944037">Frontiers Media</a>.</p>

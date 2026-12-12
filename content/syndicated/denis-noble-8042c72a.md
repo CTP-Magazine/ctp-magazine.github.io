@@ -18,7 +18,7 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.consciousentities.com/">Conscious Entities (Peter Hankins)</a> &middot; November 1, 2026 &middot; via Conscious Entities</p>
 
-<p>https://iai.tv/video/consciousness-is-biologys-biggest-blunder I was interested to see a video on IAI in which Denis Noble, replacing another speaker, argues that the established view makes similar mistakes about both DNA and consciousness. Unfortunately you need a subscription to see the video, but I&#x27;ll try to give the gist very briefly.</p>
+<p><a href="https://iai.tv/video/consciousness-is-biologys-biggest-blunder" target="_blank" rel="noopener">https://iai.tv/video/consciousness-is-biologys-biggest-blunder</a> I was interested to see a video on IAI in which Denis Noble, replacing another speaker, argues that the established view makes similar mistakes about both DNA and consciousness. Unfortunately you need a subscription to see the video, but I&#x27;ll try to give the gist very briefly.</p>
 
 <p>On DNA Noble&#x27;s main target is what … More Denis Noble</p>
 

@@ -135,7 +135,7 @@ image_source_label: "Wikimedia Commons"
 </p></div>
 </p></div>
 </p></div>
-<h2 class="wp-block-heading">References &#038; Resources </h2>
+<h2 class="wp-block-heading">References &amp; Resources </h2>
 <ul class="wp-block-list">
 <li>American Meteorological Society (2026) <a href="https://glossary.ametsoc.org/wiki/alpenglow/" rel="noopener">Alpenglow</a>. Accessed November 25, 2026.</li>
 <li>Astronomy Picture of the Day (2013, April 6) <a href="https://science.nasa.gov/image-article/apod-2013-april-6-earth-at-twilight/" rel="noopener">Earth at Twilight</a>. Accessed November 25, 2026.</li>

@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=space&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — space</p>
 
-<p>As Russia and China expand their space weaponry, is Germany gearing up for a space war? DW.com</p>
+<p>As Russia and China expand their space weaponry, is Germany gearing up for a space war? &lt;a href=&quot;<a href="https://DW.com&amp;quot" target="_blank" rel="noopener">https://DW.com&amp;quot</a>; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;<a href="https://DW.com" target="_blank" rel="noopener">DW.com</a>&lt;/a&gt;</p>
 
 <p class="synd-source">Originally published by <a href="https://news.google.com/search?q=space&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a>. Read the full story at <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE05dUJRVWJ6cGRwZjl0dlFEcDB4NV90U1JhQ2dHUlBXRTVHN2VSR3hGQkFDU1hpS2d5a0IwZzlGb3V1OGVZdXFSMWhxa0lRREM3Q3lTTjBmdmY3OTZFS0RENmtIeVA0R29NN1lUZFFyeTBYNDlUUmpRSmpR0gF6QVVfeXFMUEMta0tZck44MWdmSEttY3JNb1pFM00yazNKTGJVTDJ6clpubDQtVE5MMUVYRjZVX2RCb2ZDTjc3aEc4emRsel9kQWZlQzhSS1JDNXgtNzI3THB1TkEyV2ZVSTZYenhUMUEwWldGb0h5VGxMLXR4NWFwM1E?oc=5">Google News</a>.</p>

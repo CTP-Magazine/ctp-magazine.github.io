@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=marine%20biology&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — marine biology</p>
 
-<p>Arctic zooplankton: Surviving the polar night beneath sea ice Phys.org</p>
+<p>Arctic zooplankton: Surviving the polar night beneath sea ice &lt;a href=&quot;<a href="https://Phys.org&amp;quot" target="_blank" rel="noopener">https://Phys.org&amp;quot</a>; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;<a href="https://Phys.org" target="_blank" rel="noopener">Phys.org</a>&lt;/a&gt;</p>
 
 <p class="synd-source">Originally published by <a href="https://news.google.com/search?q=marine%20biology&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a>. Read the full story at <a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxQVnpSdHcwcXpaRG9EU0puaGdRbzVHYzBGLWxxQTc5cHcyRDhGRTU0ZHZzQXBTdU5iWWZXd0tnWF9UU2dQT2U3MlRYQ2FmZVYzVF9pQjN4dUpnYXBBbHlIUXRUbThaeFVNZnBKNEJXTkI5eUdudGJVTXBDNE4zdmNJSg?oc=5">Google News</a>.</p>

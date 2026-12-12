@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.archaeology.org/">Archaeological Institute of America</a> &middot; December 4, 2026 &middot; via Archaeology Magazine</p>
 
-<p>SPEYER, GERMANY—Phys.org reports that Ivan Stepanov and Michael Brauns of the Curt-Engelhorn-Zentrum Archaeometry gGmbH have […]</p>
+<p>SPEYER, GERMANY—&lt;a href=&quot;<a href="https://Phys.org&amp;quot" target="_blank" rel="noopener">https://Phys.org&amp;quot</a>; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;<a href="https://Phys.org" target="_blank" rel="noopener">Phys.org</a>&lt;/a&gt; reports that Ivan Stepanov and Michael Brauns of the Curt-Engelhorn-Zentrum Archaeometry gGmbH have […]</p>
 
 <p class="synd-source">Originally published by <a href="https://www.archaeology.org/">Archaeological Institute of America</a>. Read the full story at <a href="https://archaeology.org/news/2026/12/04/celtic-iron-ingots-analyzed/">Archaeological Institute of America</a>.</p>

@@ -18,7 +18,7 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.ufosightingsdaily.com/">UFO Sightings Daily</a> &middot; December 5, 2026 &middot; via UFO Sightings Daily</p>
 
-<p>Computer generated photo of UFO event, no photo in report. Date of sighting: November 3, 2026, about 6:30 PM Location of sighting: Twentynine Palms, California, USA Source: https://nuforc.org/sighting/?id=202248 Now this is a huge one guys! A family of four was out in the Mojave Desert near Twentynine Palms, California on the evening of November 3, 2026, when an enormous UFO passed right over their heads, and all four of them watched it for three to five minutes!</p>
+<p>Computer generated photo of UFO event, no photo in report. Date of sighting: November 3, 2026, about 6:30 PM Location of sighting: Twentynine Palms, California, USA Source: <a href="https://nuforc.org/sighting/?id=202248" target="_blank" rel="noopener">https://nuforc.org/sighting/?id=202248</a> Now this is a huge one guys! A family of four was out in the Mojave Desert near Twentynine Palms, California on the evening of November 3, 2026, when an enormous UFO passed right over their heads, and all four of them watched it for three to five minutes!</p>
 
 <p>Look at the details in this report. Two of the family were sitting in the outdoor hot tub and the other two were in the swimming pool under an exceptionally clear, dark desert sky. Just before it appeared, the witness saw two unusual flashes of bright white light in the sky, like someone briefly switching on a powerful flashlight.</p>
 

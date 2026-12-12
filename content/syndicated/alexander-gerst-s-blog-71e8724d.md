@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://blogs.esa.int/">European Space Agency</a> &middot; February 26, 2014 &middot; via ESA Blogs</p>
 
-<p>Follow ESA astronaut &lt;a href=&quot;https://blogs.esa.int/alexander-gerst/&quot;&gt;Alexander Gerst&#x27;s Horizons mission&lt;/a&gt; to the International Space Station</p>
+<p>Follow ESA astronaut &lt;a href=&quot;&lt;a href=&quot;<a href="https://blogs.esa.int/alexander-gerst/&amp;quot;&amp;gt;Alexander&amp;quot" target="_blank" rel="noopener">https://blogs.esa.int/alexander-gerst/&amp;quot;&amp;gt;Alexander&amp;quot</a>; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;<a href="https://blogs.esa.int/alexander-gerst/&amp;quot;&amp;gt;Alexander&amp;lt;/a&amp;gt" target="_blank" rel="noopener">https://blogs.esa.int/alexander-gerst/&amp;quot;&amp;gt;Alexander&amp;lt;/a&amp;gt</a>; Gerst&#x27;s Horizons mission&lt;/a&gt; to the International Space Station</p>
 
 <p class="synd-source">Originally published by <a href="https://blogs.esa.int/">European Space Agency</a>. Read the original at <a href="https://blogs.esa.int/blog/2014/02/26/alexander-gersts-blog/">European Space Agency</a>.</p>

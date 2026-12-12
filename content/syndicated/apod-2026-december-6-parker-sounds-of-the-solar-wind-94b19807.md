@@ -87,14 +87,14 @@ image_source_label: "Wikimedia Commons"
 <a href="https://www.nasa.gov/" rel="noopener">NASA</a>, <a href="https://www.jhuapl.edu/" rel="noopener">JHUAPL</a>, <a href="https://www.nrl.navy.mil/" rel="noopener">Naval Research Lab</a>, <a href="https://science.nasa.gov/mission/parker-solar-probe/" rel="noopener">Parker Solar Probe</a>; <em>Processing: </em><a href="https://vimeo.com/user2675224" rel="noopener">Avi Solomon</a>											</td>
 </tr>
 <tr class="media-detail-hero__meta-row">
-<th scope="row" class="label padding-y-1">Authors &#038; editors:</th>
+<th scope="row" class="label padding-y-1">Authors &amp; editors:</th>
 <td class="p-sm padding-y-1">
 												Robert Nemiroff, Jerry Bonnell, Cecilia Chirenti, Keighley Rockcliffe											</td>
 </tr>
 <tr class="media-detail-hero__meta-row">
 <th scope="row" class="label padding-y-1">A service of:</th>
 <td class="p-sm padding-y-1">
-<a href="https://science.gsfc.nasa.gov/astrophysics/" target="_blank" rel="noopener">ASD</a> at <a href="https://www.nasa.gov/" target="_blank" rel="noopener">NASA</a> / <a href="https://www.nasa.gov/centers/goddard/" target="_blank" rel="noopener">GSFC</a>,<br /><a href="https://science.nasa.gov/learn/about-science-activation/" target="_blank" rel="noopener">NASA Science Activation</a> &#038; <a href="https://www.mtu.edu/" target="_blank" rel="noopener">Michigan Tech. U.</a>											</td>
+<a href="https://science.gsfc.nasa.gov/astrophysics/" target="_blank" rel="noopener">ASD</a> at <a href="https://www.nasa.gov/" target="_blank" rel="noopener">NASA</a> / <a href="https://www.nasa.gov/centers/goddard/" target="_blank" rel="noopener">GSFC</a>,<br /><a href="https://science.nasa.gov/learn/about-science-activation/" target="_blank" rel="noopener">NASA Science Activation</a> &amp; <a href="https://www.mtu.edu/" target="_blank" rel="noopener">Michigan Tech. U.</a>											</td>
 </tr>
 </tbody>
 </table></div>
