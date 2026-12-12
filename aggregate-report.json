@@ -1,13 +1,19 @@
 {
-  "generated": "2026-12-11T04:58:56.079441+00:00",
-  "date_checked": "2026-12-11",
-  "feeds_total": 544,
-  "feeds_succeeded": 526,
+  "generated": "2026-12-12T04:45:20.416761+00:00",
+  "date_checked": "2026-12-12",
+  "feeds_total": 624,
+  "feeds_succeeded": 550,
   "feeds_failed": [
     {
       "num": 17,
       "feed": "Space Daily",
       "url": "https://www.spacedaily.com/rss/",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 31,
+      "feed": "arXiv — Astrophysics (all)",
+      "url": "http://arxiv.org/rss/astro-ph",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
@@ -29,22 +35,10 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 35,
-      "feed": "arXiv — Quantum Physics (quant-ph)",
-      "url": "http://arxiv.org/rss/quant-ph",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
       "num": 57,
       "feed": "Everyday Astronaut",
       "url": "https://www.everydayastronaut.com/feed/",
       "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 75,
-      "feed": "arXiv — High Energy Physics, Theory (hep-th)",
-      "url": "http://arxiv.org/rss/hep-th",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "num": 76,
@@ -89,16 +83,10 @@
       "error": "ValueError: returned an HTML page, not a feed"
     },
     {
-      "num": 382,
-      "feed": "arXiv — Computer Science, Robotics (cs.RO)",
-      "url": "https://arxiv.org/rss/cs.RO",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "num": 468,
-      "feed": "Decrypt",
-      "url": "https://decrypt.co/feed",
-      "error": "TimeoutError: The read operation timed out"
+      "num": 294,
+      "feed": "Medievalists.net",
+      "url": "https://www.medievalists.net/feed/",
+      "error": "HTTPError: HTTP Error 400: Bad Request"
     },
     {
       "num": 531,
@@ -107,183 +95,495 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
+      "num": 545,
+      "feed": "Amigadex",
+      "url": "https://amigadex.com/news.rss",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
       "num": 546,
       "feed": "The ELF New Worlds Institute",
       "url": "https://newworldsinstitute.substack.com/feed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 547,
+      "feed": "Alien UFO Sightings",
+      "url": "https://alienufosightings.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 549,
+      "feed": "Cosmic Companion",
+      "url": "https://cosmiccompanion.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 550,
+      "feed": "Boring Astronomy",
+      "url": "https://boringastronomy.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 551,
+      "feed": "Forty Suns",
+      "url": "https://fortysuns.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 552,
+      "feed": "Pradeep's Space Newsletter",
+      "url": "https://pradx.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 553,
+      "feed": "Custodians of Disclosure",
+      "url": "https://custodianmatt.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 554,
+      "feed": "Political Saucer",
+      "url": "https://politicalsaucer.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 555,
+      "feed": "Kaney's Weird Files",
+      "url": "https://kaneysweirdfiles.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 556,
+      "feed": "Nick Cook's Rogue Icons",
+      "url": "https://nickcook.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 557,
+      "feed": "Bernard Baars",
+      "url": "https://bernardbaars.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 558,
+      "feed": "Pax Orbis",
+      "url": "https://paxorbis.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 559,
+      "feed": "Richard S. Kerr",
+      "url": "https://richardskerr.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 560,
+      "feed": "Brendan D. Murphy",
+      "url": "https://brendandmurphy.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 561,
+      "feed": "Are You Okay?",
+      "url": "https://lucymcbride.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 562,
+      "feed": "HealthHippieMD",
+      "url": "https://healthhippiemd.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 563,
+      "feed": "Nest Wellness",
+      "url": "https://nestwellness.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 564,
+      "feed": "The Green Nurse",
+      "url": "https://thegreennurse.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 565,
+      "feed": "Your Meditation",
+      "url": "https://yourmeditation.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 566,
+      "feed": "Dr. Tom Pollak",
+      "url": "https://drtompollak.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 567,
+      "feed": "Maia Duerr",
+      "url": "https://maiaduerr.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 568,
+      "feed": "Sasha Chapin",
+      "url": "https://sachachapin.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 569,
+      "feed": "HEATED",
+      "url": "https://heated.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 570,
+      "feed": "The Crucial Years",
+      "url": "https://billmckibben.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 572,
+      "feed": "Bright Spots",
+      "url": "https://brightspots.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 573,
+      "feed": "Green Central Banking",
+      "url": "https://greencentralbanking.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 574,
+      "feed": "One Useful Thing",
+      "url": "https://oneusefulthing.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 575,
+      "feed": "Import AI",
+      "url": "https://importai.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 576,
+      "feed": "Don't Worry About the Vase",
+      "url": "https://thezvi.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 579,
+      "feed": "ChinAI Newsletter",
+      "url": "https://chinai.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 580,
+      "feed": "Epoch AI",
+      "url": "https://epochai.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 581,
+      "feed": "Last Week in AI",
+      "url": "https://lastweekinai.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 584,
+      "feed": "John Hawks",
+      "url": "https://johnhawks.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 585,
+      "feed": "Academic Archaeologist",
+      "url": "https://academicarchaeologist.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 586,
+      "feed": "Southeast Asian Archaeology",
+      "url": "https://southeastasianarchaeology.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 587,
+      "feed": "Michael Tomasik",
+      "url": "https://michaeltomasik.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 588,
+      "feed": "Paul Seaburn",
+      "url": "https://paulseaburn.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 589,
+      "feed": "A Haunting We Will Go",
+      "url": "https://ahauntingwewillgo.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 591,
+      "feed": "Energy Expert Insights",
+      "url": "https://energyexpertinsights.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 592,
+      "feed": "Doomberg",
+      "url": "https://doomberg.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 593,
+      "feed": "Blue Tomorrow",
+      "url": "https://robverchick.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 594,
+      "feed": "Seaking Blue",
+      "url": "https://seakingblue.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 595,
+      "feed": "This Ocean Planet",
+      "url": "https://thisoceanplanet.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 596,
+      "feed": "Ocean Policy",
+      "url": "https://oceanpolicy.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 597,
+      "feed": "Cosmopolity",
+      "url": "https://cosmopolity.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 598,
+      "feed": "Astral Codex Ten",
+      "url": "https://astralcodexten.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 599,
+      "feed": "Intrinsic Perspective",
+      "url": "https://erikhoel.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 600,
+      "feed": "Figs in Winter",
+      "url": "https://figsinwinter.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 601,
+      "feed": "Classical Wisdom",
+      "url": "https://classicalwisdom.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 602,
+      "feed": "Gregory B. Sadler",
+      "url": "https://gregorybsadler.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 603,
+      "feed": "After Dinner Conversation",
+      "url": "https://afterdinnerconversation.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 604,
+      "feed": "Mini Philosophy",
+      "url": "https://miniphilosophy.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 605,
+      "feed": "Fake Noûs",
+      "url": "https://fakenous.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 606,
+      "feed": "Simply Neuroscience",
+      "url": "https://simplyneuroscience.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 607,
+      "feed": "BioMedWorks",
+      "url": "https://biomedworks.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 608,
+      "feed": "Cosmobiota",
+      "url": "https://cosmobiota.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 609,
+      "feed": "Bleeding Edge Biology",
+      "url": "https://bleedingedgebiology.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 610,
+      "feed": "Robert A. Sherwood",
+      "url": "https://robertasherwood.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
-  "items_fetched": 8929,
-  "duplicates_removed": 197,
-  "near_duplicates_removed": 15,
+  "items_fetched": 9389,
+  "duplicates_removed": 223,
+  "near_duplicates_removed": 11,
   "near_duplicate_groups": [
     {
-      "kept_title": "'GTA 6' wins Game of the Year in near sweep at The Game Awards",
-      "kept_feed": "Polygon",
-      "kept_link": "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/",
-      "dropped_title": "GTA 6 Wins Game Of The Year At The Game Awards 2026",
-      "dropped_feed": "Screen Rant",
-      "dropped_link": "https://screenrant.com/the-game-awards-2026-winner-grand-theft-auto-6/",
+      "kept_title": "Mapas mentales en texto plano para Cursor y Claude Code (sin MCP): formato .mind y ZipMind",
+      "kept_feed": "DEV.to",
+      "kept_link": "https://dev.to/zipmindio/mapas-mentales-en-texto-plano-para-cursor-y-claude-code-sin-mcp-formato-mind-y-zipmind-2ig",
+      "dropped_title": "Mapas mentais em texto puro para Cursor e Claude Code (sem MCP): formato .mind e ZipMind",
+      "dropped_feed": "DEV.to",
+      "dropped_link": "https://dev.to/zipmindio/mapas-mentais-em-texto-puro-para-cursor-e-claude-code-sem-mcp-formato-mind-e-zipmind-5ckd",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Resident Evil: Veronica is coming fall 2027",
-      "kept_feed": "PC Gamer",
-      "kept_link": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
-      "dropped_title": "Resident Evil Veronica is out fall 2027, Capcom confirms alongside a gorgeous, gruesome new trailer",
-      "dropped_feed": "GamesRadar",
-      "dropped_link": "https://www.gamesradar.com/games/resident-evil/resident-evil-veronica-is-out-fall-2027-capcom-confirms-alongside-a-gorgeous-gruesome-new-trailer/",
+      "kept_title": "Mapas mentales en texto plano para Cursor y Claude Code (sin MCP): formato .mind y ZipMind",
+      "kept_feed": "DEV.to",
+      "kept_link": "https://dev.to/zipmindio/mapas-mentales-en-texto-plano-para-cursor-y-claude-code-sin-mcp-formato-mind-y-zipmind-2ig",
+      "dropped_title": "Cursor・Claude Code と同じファイルを共有できる、MCP不要のプレーンテキストマインドマップ「ZipMind」",
+      "dropped_feed": "DEV.to",
+      "dropped_link": "https://dev.to/zipmindio/cursorclaude-code-totong-zihuairuwogong-you-dekiru-mcpbu-yao-nopurentekisutomaindomatupuzipmind-1389",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Kevin O’Leary Predicts Quantum Computing Will Become ‘Major Part’ of Crypto Conversation in 2027: ‘I’d Su - Benzinga",
+      "kept_title": "Live updates: Senate passes bill to avoid government shutdown",
+      "kept_feed": "The Hill",
+      "kept_link": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/",
+      "dropped_title": "Senate passes bill to avoid government shutdown hours before deadline",
+      "dropped_feed": "The Hill",
+      "dropped_link": "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "The Collective Cognition Approach to AI - Psychology Today",
+      "kept_feed": "Google News — consciousness",
+      "kept_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObUJ4NFBpS1AyR1RHX0lhRldaYi1Hd1pFdXNEVWdaUERpU0N4SVNBTHBIQ05xWndBZFUwUFVlRkg4UVJiSjhSR0VpR0g1RmZFN25tc1YwRDd6RGtYLTRMdVBod1RtVjQ3QnF0dzczbVFaVnE1al9JQnBNYTIyUHZNa1oyc2haaTlEdXdGLXdnb2Uxc1VfZ2xtanhjaXhwZ0FkT293WjZNRDNYS243aXJr?oc=5",
+      "dropped_title": "The Collective Cognition Approach to AI - Psychology Today",
+      "dropped_feed": "Google News — consciousness",
+      "dropped_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcWVUVkZPZHNvRThDZTlRekRPNVF2Ukd6cFZ5NWY3UFRYWUVfX096RmwtT2ZGZGk0QjBBZU1oYTJzdTZqTmhYV3RYUE5YQTFRNHVCRHNQdy1xajdZUlVlUHBDWkFVaWRnLWJNZE1DXzY4YTR4Q2UzVWc2TGtRRFlhMm0xSXdEQk5NSlViWTQwVVBfV3c2TXFfNXYxSVlpX2NWSGwzdkYyZ1Zmd2xvU2pR?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "The Collective Cognition Approach to AI - Psychology Today",
+      "kept_feed": "Google News — consciousness",
+      "kept_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObUJ4NFBpS1AyR1RHX0lhRldaYi1Hd1pFdXNEVWdaUERpU0N4SVNBTHBIQ05xWndBZFUwUFVlRkg4UVJiSjhSR0VpR0g1RmZFN25tc1YwRDd6RGtYLTRMdVBod1RtVjQ3QnF0dzczbVFaVnE1al9JQnBNYTIyUHZNa1oyc2haaTlEdXdGLXdnb2Uxc1VfZ2xtanhjaXhwZ0FkT293WjZNRDNYS243aXJr?oc=5",
+      "dropped_title": "The Collective Cognition Approach to AI - Psychology Today",
+      "dropped_feed": "Google News — consciousness science",
+      "dropped_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYXUxUlNwNE9ucU84MGJjY3FyY194cEwyZ0YzSUhoMjcwdnp0dnp1RmY1UEQ0c0d2b0pydW1vUmNkVmlrZGpBaV8tY0lNREs0TUt5LWNaem4tNl9vbWRBcUhfWmZBUWg3dnR0VG9xcGFrY2wtbkRfR2ZKLUMwd1QwUktmTUY4bTZFVHJuN2tZNVdVR3BLb1QxM3B3WHpwRVpLMmU4WEk4ZTB1WkwzWUQ0?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "The Collective Cognition Approach to AI - Psychology Today",
+      "kept_feed": "Google News — consciousness",
+      "kept_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObUJ4NFBpS1AyR1RHX0lhRldaYi1Hd1pFdXNEVWdaUERpU0N4SVNBTHBIQ05xWndBZFUwUFVlRkg4UVJiSjhSR0VpR0g1RmZFN25tc1YwRDd6RGtYLTRMdVBod1RtVjQ3QnF0dzczbVFaVnE1al9JQnBNYTIyUHZNa1oyc2haaTlEdXdGLXdnb2Uxc1VfZ2xtanhjaXhwZ0FkT293WjZNRDNYS243aXJr?oc=5",
+      "dropped_title": "The Collective Cognition Approach to AI",
+      "dropped_feed": "Psychology Today",
+      "dropped_link": "https://www.psychologytoday.com/us/blog/theory-of-consciousness/202612/the-collective-cognition-approach-to-ai",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Strange lights, 2,600-mph radar targets haunt newly released US military UFO files",
+      "kept_feed": "Interesting Engineering",
+      "kept_link": "https://interestingengineering.com/culture/us-releases-declassified-ufo-files-1952-sightings",
+      "dropped_title": "Strange lights, 2,600-mph radar targets haunt newly released US military UFO files - Interesting Engineering",
+      "dropped_feed": "Google News — unidentified flying object",
+      "dropped_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDlWUmM5d3RscXBGMlhHYUg5ZmF1SkRBekc3dENXd09RRXF6d0ZnNnliUEtpb0pQVnMtWkVJWHZ0WkRCM2V1RHV0Slc5U3huS1pDTXRsUEtOM2dVclItMjBVMnlSV0hXOFdIOFBRY0d6VEd1TlVRSGxLcVI4eDhzcDZjSnRfWkQyY1B6cTZlVS1sWjFhZG44?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "What comes next for the Space Development Agency",
+      "kept_feed": "SpaceNews",
+      "kept_link": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
+      "dropped_title": "What comes next for the Space Development Agency - SpaceNews",
+      "dropped_feed": "Google News — space",
+      "dropped_link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wRHJCSXc0RzFkcVU2ZjZONGR2YXlYc1k5MFNoVzNBbVpleG5DUDZ1RG4wWXFfekJkSFpCeUt5ODlnbFFkM0FxTHMydHcxVGQ3U2NGRTB5bDlBMkRxMXh6Q1czMjN0YUh0aVZrNlN0YTRxSUZGdm1LUTZORQ?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Alice & Bob, Quandela, and Quobly Advance to Phase 2 of France’s PROQCIMA Sovereign Quantum Computing Programme - Quantum Computing Report",
       "kept_feed": "Google News — quantum computing",
-      "kept_link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOc08wRGFKeDF6MWU5UXF1eXAyNFgzb3h5OEtDc1lTVmdETDlVeW13dkFqWGVvaGZCZ0c1YlJzRHlqZkFxaEFnaE1JUmFPNEROc1ZEQ053V1BEUUZZbU1HWjdQVVd0T1J5cDJHQ3lsRGpSV19mdlZ4MlhsZDBnZlhyMk9uSms4Q2VGQ25VWE91dVlJNE5UYlVJcUl5SHY1cVFkX0dab0oxUWtQZ0FZSmhIR1NrN2QtZndsTExBSUhLUzVlZlpjdlJFZ093bEVaenNZOWNKM0tBYXpEVmVSa25wSHF5dmIxbVk4OUE?oc=5",
-      "dropped_title": "UI researchers are part of massive quantum computing research projects - The Daily Iowan",
-      "dropped_feed": "Google News — quantum computing",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMV96el84MEV4SjNPVFhZSmphZVdHVWVwaG1wYlpTdHpqc1l5djNsejlndi05OVZ2bzh3RkhCUUtYVm5tcTA5LWpjRXpFX3duS3NzOHMybk1GWHFldzRMdi1LbXNsT09UbUUxN1NmRl81M19xWUhkNkpELWM1U1lWSlNTRnh4cl91MnQyRnpDYmt6M0YycHVrd3UyaU5tLUg3a3g1ZnctY1k?oc=5",
+      "kept_link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOazV2M1I1Z21jTGdLRF8tVERubnctTnhQSjRXWVN6TFVqcDd0YVFKdC01YVRESUNURDJtOEJXc3dkNC1VMnR1U2xYSkRNbnRlN2hoVzZqSGZtY2pXQTA2OXJsTDgzcXozbGFCNnlkOTgwbDRSak9BczVtQ1FtalF0MmF5ME13UFl2bFhrclphSHlXZXJ4Vmh0N0Nsd0hPbkdVZW15amxScmdLZ1p1VnNSdlg2Sk1uTkJzbWhmbkJNQmVqZ3J0NGdJUjlWUy0taHhwRU1rSXFCQ0xoQdIB3wFBVV95cUxPNkVlWC1BY0JoT3ZhdW9ZckQ3YnpwMkpPanFFWWJpdVJFNm1fRDhqV2VBSXd4N3JMLVYwemdGTDBLbHNVMUM3bW9TdW40ZmxYMlNVOXg3TU5UakwteDlEdjNGN2V2aWFjV1lUZzhiMUJIZkIzVFAwNWJKZk5lTS00c0NnX2JpcW5DRi11b0lsUWJuM2RmamRMZWROWGt2em5QVGRqT3RPU21SdVVMMDd0czBUNGJyZ29UV01hVjNpNUtGM21MU19aNVpOVUlNZ1FRM0ozR09hbEFkQmtueFV3?oc=5",
+      "dropped_title": "Alice & Bob, Quandela, and Quobly Advance to Phase 2 of France’s PROQCIMA Sovereign Quantum Computing Programme",
+      "dropped_feed": "Quantum Computing Report",
+      "dropped_link": "https://quantumcomputingreport.com/alice-bob-quandela-and-quobly-advance-to-phase-2-of-frances-proqcima-sovereign-quantum-computing-programme/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "EigenOrbit Introduces Outcome-Conditioned Tilted Resets to Improve Memory in Online Quantum Reservoir Computing - Quantum Computing Report",
+      "kept_feed": "Google News — quantum computing",
+      "kept_link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRnAwbzFVcEItaURaMk1aVWYtZlV5eXkyRFc2bU0zbl9teDhxRWszd2tWUFRZREwta0M1Mjl5dS1zYWt4ZHF6OTZVMjd1OGtXeHFjUnNtSkUycHdWOE9Db05pblp1RWZfTmpKMlVjMm5pOGttSHluY0pvX3pVck9IR1hOMVh6Sko3V2p6TFRjN2FSX2J1S0k3SVpVVW9tNjV5eE9IRnE5LXAxZlRDY3MyYmVURmVKdnVQeTNpUHBmcllEOFVtQnBQeHFaQ1NpcVozVEo3WFhBWjcxME5BMmpKb9IB5gFBVV95cUxOWHNFcmg5MDlWYjRmLWtLQnV6cXA0aFQzY0h6Q3d3RTVnRDliTC1Gc3d0LUpVS1dNNjUxUFRuaWxPS3NDcXBSdzNqMjdfVU13WTRYX3NCU2o5SUM5Q2t0NkRGczNqTWtlck5oeDJKakc2NGhjc1hkUGNBTmtyYzdjNm00azVsWDRFV2sxdW53YnpzTHZXdmRRb21jQ2F1RmxhUVVVZUxaa1pyenFHN3pwQXI1Z2V6SGE3R2VjeGpJM0R6NUxRcjRJa0xPTy1Wb1lVQVU0Tm5STnpnQWxWdXU1YWkwbTJsdw?oc=5",
+      "dropped_title": "EigenOrbit Introduces Outcome-Conditioned Tilted Resets to Improve Memory in Online Quantum Reservoir Computing",
+      "dropped_feed": "Quantum Computing Report",
+      "dropped_link": "https://quantumcomputingreport.com/eigenorbit-introduces-outcome-conditioned-tilted-resets-to-improve-memory-in-online-quantum-reservoir-computing/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Pisces Horoscope for December 2026 - Page 7 of 7 - Susan Miller Astrology Zone",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUXJLWDBMcV9WM0t6cFpHdXpWWmhMblJnSlg4REJUTzhkdDZ4aFZnT0lsVjBVZVcyS3RqUEl4LVBYY01SLWg5YjNPdEJTdldDcUFhZkg5eGtkOTJkNks0Xzd4WXlkUjI4UGVkaV91X0pOancwSzV2WlE1NVRQNnl2UFhycw?oc=5",
+      "dropped_title": "Daily Horoscope for December 12, 2026 - Hartford Courant",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLSC0wN3RtQ1g4WVlXc09ENlZCcExLajJDb01pcGlEMThoSy10NUw3V1Y2YWU4SWlCWjdVcU9vOEZqelF2YjFORzhCM0tpZkd5ZjVVX1R6dUFKcjhtREtsMk1mbHNHYmRmZHVCX1pHTUNxZ2dTdlE0ZnJSdFg?oc=5",
       "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Indonesia rescue center to open new Bangka slow loris facility, urges review of ‘possibly extinct’ status - Mongabay",
-      "kept_feed": "Google News — endangered species",
-      "kept_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNal8xWV9wSFVoV1UxdTFjalFrX19mME1YeEdzYXRaLWtJbmVvWGxHejZHWEdHTzhZbHA1Nm11ZTk3U0RnVy01Unp0V05nZExtbU5HZHltckxZMnQzenVzejBCOHNyM2I0MFZZMVNGQkFWZk5Ya3RLQ2NJcDdKN0JwUDFic0dEQWJBZ1c2ZWFyYW10QURLdnVfd2xObFJsY3ZlbzRyMFdvd1RFekkwaUxzQTk2N1lSMlJvOEY3cFprZEhza1puaHpKSTJaZ2RMNmNJaG5z0gHYAUFVX3lxTFBrc0ptLTlnSk5uQXhHM0ZyOEpTNnZwMzlZbDI2MWpRLVpjYm1BYW14Q0FxQVRpd3dGd0F3cWJWUEZsVGlYYW8zS3lTRC1WQWdWMllRa1RsV0VCbGRsUjc2dGZCakhkZjF0eHpjcnRTR0FnX2E4R0lja1JQanQyQk9qWGphX01oSk1iN2FGaWlwb2RPNVF1VGNmN0RXRTdZczJ1X1A5U2ZHT1NmME8yLTBMQ0hmbU13azVmbERfVUpvdWs0SG1XeGxJRmNWWjJSWE5odmpPeTZiYw?oc=5",
-      "dropped_title": "Indonesia rescue center to open new Bangka slow loris facility, urges review of ‘possibly extinct’ status",
-      "dropped_feed": "Mongabay",
-      "dropped_link": "https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Proposed federal listing would tag Blanding’s turtles as a threatened species - WGME",
-      "kept_feed": "Google News — endangered species",
-      "kept_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa3lUcFBTMnRBMUs0bUNseTJjUmFKc0hRakRyM1I1d2YtV3dmR2hHbEVVM2hfVjJYaUk1dWJ6OUhQZHV0OEtra1g4OGVHck9KbW9JTDh5VHd2Rmt6ckRNTUYtV1hxUmlsc1ZoZHVtWHJxX1p1SndyeG8xUUpsaXJ5b2F4bWp4dmk0TW9ZMXhKaTdtYmx3cXpQbjZTT3lUblRPMXhOQkR5S25VTEZJLUpjRFB3?oc=5",
-      "dropped_title": "Proposed federal listing would tag Blanding’s turtles as a threatened species - WGME",
-      "dropped_feed": "Google News — endangered species",
-      "dropped_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNURhYXg3cUtENGxXUU9oZll0al9ubTh5OGZCSHFWRzktTWtRQk1ZdzJzZGFwamNOWE1yd2ttMVVHUVJvU3F6d0h4QVNkQ1VBWW11V2doeDYzQVhHNGprYTNDa00wUUlZbUR0RnJWV3ZiZDgxQkUxNlJ4QUx4NzZCUko5MWdLTlIwUXFWM3ZBQzdUWkFWV0ZTeHhNWGNwVncwWFVqRTFKOA?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Resident Evil: Veronica is coming fall 2027",
-      "kept_feed": "PC Gamer",
-      "kept_link": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
-      "dropped_title": "Resident Evil Veronica Slated for Fall 2027 in New Trailer",
-      "dropped_feed": "Push Square",
-      "dropped_link": "https://www.pushsquare.com/news/2026/12/resident-evil-veronica-slated-for-fall-2027-in-new-trailer",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-      "kept_feed": "The Verge",
-      "kept_link": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-      "dropped_title": "Big Walk developer sounds off at The Game Awards: 'Free Palestine. Cancel your Game Pass subscription, boycott Xbox games'",
-      "dropped_feed": "PC Gamer",
-      "dropped_link": "https://www.pcgamer.com/games/puzzle/big-walk-developer-sounds-off-at-the-game-awards-free-palestine-cancel-your-game-pass-subscription-boycott-xbox-games/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Simpsons Hit and Run remaster is real and it's coming next year",
-      "kept_feed": "GamesRadar",
-      "kept_link": "https://www.gamesradar.com/games/racing/simpsons-hit-and-run-remaster-is-real-and-its-coming-next-year/",
-      "dropped_title": "The Simpsons: Hit & Run Remake Is Real, And It’s Out Next Year",
-      "dropped_feed": "Kotaku",
-      "dropped_link": "https://kotaku.com/the-simpsons-hit-run-remake-is-real-and-its-out-next-year-2001007073",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "The Simpsons Hit & Run Is Getting A Switch 2 Remaster In Summer 2027",
-      "kept_feed": "Nintendo Life",
-      "kept_link": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
-      "dropped_title": "The Simpsons: Hit And Run Returns In Summer 2027",
-      "dropped_feed": "GameSpot",
-      "dropped_link": "https://www.gamespot.com/articles/the-simpsons-hit-and-run-returns-in-summer-2027/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "The next Lord of the Rings game stars Legolas, and it's coming from Tomb Raider dev Crystal Dynamics",
-      "kept_feed": "GamesRadar",
-      "kept_link": "https://www.gamesradar.com/games/action/the-next-lord-of-the-rings-game-stars-legolas-and-its-coming-from-tomb-raider-studio-crystal-dynamics/",
-      "dropped_title": "Lord of the Rings: Legolas game announced, from Marvel's Avengers and Tomb Raider dev Crystal Dynamics",
-      "dropped_feed": "Eurogamer",
-      "dropped_link": "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Scientists identify unfamiliar seaweed species in San Diego waters",
-      "kept_feed": "Phys.org — all science",
-      "kept_link": "https://phys.org/news/2026-12-scientists-unfamiliar-seaweed-species-san.html",
-      "dropped_title": "Scientists identify unfamiliar seaweed species in San Diego waters - Phys.org",
-      "dropped_feed": "Google News — marine biology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYkFTWHZDWFVxNlZuREZ3NkVCZ0ZzY3FlVTI1Y0VaaGtVaWRNSHFFVnlFVGtla2NPZkpsSFVJb2U0SU5xVXJPMHFDVVVNampfUnZPblAxb0V4YV9jWUJqUTNBdjZoZ2MtMlVtVjA1cEFReU5FSTdvMEFqRTJXaXY5bUVn?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Resident Evil Veronica Locks In 'Fall' Release, Requiem 'Echoes Of Spencer DLC Out March",
-      "kept_feed": "Nintendo Life",
-      "kept_link": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-locks-in-fall-release-requiem-echoes-of-spencer-dlc-out-march",
-      "dropped_title": "Echoes of Spencer Is the Prequel DLC to Resident Evil Requiem, Out March 2027",
-      "dropped_feed": "Push Square",
-      "dropped_link": "https://www.pushsquare.com/news/2026/12/echoes-of-spencer-is-the-prequel-dlc-to-resident-evil-requiem-out-march-2027",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Resident Evil creator Shinji Mikami reveals his new horror game, Project Sanguis",
-      "kept_feed": "GamesRadar",
-      "kept_link": "https://www.gamesradar.com/games/horror/resident-evil-creator-shinji-mikami-reveals-his-new-horror-game-project-sanguis-is-one-of-3-games-in-development-at-unbound/",
-      "dropped_title": "Resident Evil Creator Shinji Mikami Reveals His Next Game, And Two More",
-      "dropped_feed": "GameSpot",
-      "dropped_link": "https://www.gamespot.com/articles/resident-evil-creator-shinji-mikami-reveals-his-next-game-and-two-more/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "The Simpsons Hit & Run Is Getting A Switch 2 Remaster In Summer 2027",
-      "kept_feed": "Nintendo Life",
-      "kept_link": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
-      "dropped_title": "The Simpsons: Hit & Run Remaster Is Real! Out on PS5 in Summer 2027",
-      "dropped_feed": "Push Square",
-      "dropped_link": "https://www.pushsquare.com/news/2026/12/the-simpsons-hit-and-run-remaster-is-real-out-on-ps5-in-summer-2027",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "FromSoftware returns to The Game Awards with a new release date for The Duskbloods",
-      "kept_feed": "GamesRadar",
-      "kept_link": "https://www.gamesradar.com/games/action/fromsoftware-returns-to-the-game-awards-with-a-new-release-date-for-the-duskbloods/",
-      "dropped_title": "FromSoftware's The Duskbloods finally gets a release date at The Game Awards 2026",
-      "dropped_feed": "Eurogamer",
-      "dropped_link": "https://www.eurogamer.net/the-duskbloods-switch-2-release-date-the-game-awards-2026",
-      "signal": "title-similarity"
     }
   ],
-  "articles_written": 285,
+  "articles_written": 289,
   "excerpt_over_limit": 0,
-  "images_logged": 215,
+  "images_logged": 184,
   "images_usable": 0,
   "images_hero_eligible": 0,
   "terms_breakdown": {
-    "full_text": 0,
+    "full_text": 2,
     "abstract": 0,
-    "excerpt": 285
+    "excerpt": 287
   },
   "topic_breakdown": {
-    "Archaeology & Ancient History": 0,
+    "Archaeology & Ancient History": 1,
     "Arts & Culture": 0,
-    "Consciousness": 1,
-    "Contemporary Spirituality": 0,
+    "Consciousness": 7,
+    "Contemporary Spirituality": 1,
     "Energy & Sustainability": 0,
-    "Environment & Climate": 2,
+    "Environment & Climate": 3,
     "Futurism & Transhumanism": 0,
     "Health & Wellness": 0,
     "Mindfulness": 0,
     "Nature & Wildlife": 0,
     "NBIC": 0,
-    "Near-Death Experiences": 0,
+    "Near-Death Experiences": 1,
     "Oceans & Marine": 0,
     "Paranormal & Psychic": 0,
     "Philosophy & Ethics": 0,
     "Physics & Preprints": 0,
-    "Science & the Future": 274,
-    "Space & Astronomy": 8,
+    "Science & the Future": 264,
+    "Space & Astronomy": 7,
     "Technology & AI": 0,
-    "UFOs & UAPs": 0
+    "UFOs & UAPs": 5
   },
   "articles_without_topic": 0
 }
