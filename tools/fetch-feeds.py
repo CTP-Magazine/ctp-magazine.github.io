@@ -370,6 +370,13 @@ PROMO_MARKERS = (
     'Sign Up for our Weekly Newsletter',
     'Follow us on Social Media',
     'CONTACT AND SUPPORT',
+    'Support the show',
+    'Support this show',
+    'Support the podcast',
+    'Support us',
+    'Connect with the show',
+    'Connect with us',
+    'Follow the show',
 )
 
 # Words that end with a period but do not end a sentence.
@@ -658,12 +665,30 @@ def _promo_paras(promo_chunks):
 
 def html_to_paragraphs(html):
     """Convert an RSS description/content HTML string into
-    (desc_paragraphs, promo_paragraphs). Block boundaries become
-    paragraph separators before tags are stripped, so the structure
-    survives; each block is then split into readable paragraphs."""
+    (desc_paragraphs, promo_paragraphs). Block boundaries (<p>, <br>,
+    <li>, headings, ...) become paragraph separators before tags are
+    stripped, so the XML paragraph/break structure survives; source
+    <a href> anchors are kept as placeholder tokens and restored as
+    clickable links by paragraphs_to_html. Each block is then split
+    into readable paragraphs."""
     if not html:
         return [], []
     s = html
+    # Keep source anchors: stash <a href="HREF">TEXT</a> as a token
+    # before any tag stripping, so the link survives the cleanup.
+    # When the link text is the URL itself the token is just the URL
+    # (auto_link re-links it); otherwise the token keeps the text.
+    def _stash_anchor(m):
+        href = _html.unescape(m.group(1) or m.group(2) or '').strip()
+        text = re.sub(r'<[^>]+>', '', m.group(3) or '').strip()
+        text = _html.unescape(text)
+        if not href:
+            return text
+        if text == href or text.rstrip('/') == href.rstrip('/'):
+            return href
+        return _store_anchor(href, text)
+    s = re.sub(r'<a\s[^>]*href=(?:"([^"]+)"|\'([^\']+)\')[^>]*>'
+               r'(.*?)</a>', _stash_anchor, s, flags=re.I | re.S)
     s = re.sub(r'</?(?:p|div|li|h[1-6]|blockquote|tr|ul|ol|section|'
                r'article|table|br)\b[^>]*>', '\x00', s, flags=re.I)
     s = re.sub(r'<[^>]+>', ' ', s)
@@ -717,9 +742,148 @@ def truncate_paragraphs(paras, max_words=None, max_chars=None):
     return list(paras)
 
 
+# Characters that can trail a URL in prose but are not part of it.
+_URL_TAIL = '.,;:!?)\'"’”]}>'
+
+# An anchor restored from the source feed. Stored as a placeholder
+# token while the paragraph text is cleaned/split, then rendered back
+# as a real link. _ANCHOR_TOKENS maps token -> (href, text).
+_ANCHOR_TOKENS = {}
+_ANCHOR_RE = re.compile(r'\x02(\d+)\x02')
+
+
+def _store_anchor(href, text):
+    """Store a source-feed anchor, return its placeholder token."""
+    idx = len(_ANCHOR_TOKENS)
+    _ANCHOR_TOKENS[idx] = (href, text)
+    return '\x02%d\x02' % idx
+
+
+def _restore_anchors(escaped):
+    """Replace anchor placeholder tokens in escaped HTML with real
+    <a> tags (target _blank, rel noopener for web links; plain for
+    mailto:/tel:). The link text is escaped on restore."""
+    def _rep(m):
+        href, text = _ANCHOR_TOKENS.get(int(m.group(1)), ('', ''))
+        if not href:
+            return ''
+        if href.lower().startswith(('mailto:', 'tel:')):
+            return ('<a href="%s">%s</a>'
+                    % (_html.escape(href, quote=True),
+                       _html.escape(text)))
+        return ('<a href="%s" target="_blank" rel="noopener">%s</a>'
+                % (_html.escape(href, quote=True),
+                   _html.escape(text)))
+    return _ANCHOR_RE.sub(_rep, escaped)
+
+
+def auto_link(text):
+    """Turn plain-text URLs, @handles and emails in already-escaped
+    HTML into clickable links that open in a new window. Bare URLs
+    and www. links get target=_blank rel=noopener; @handles link to
+    their X/Twitter profile; emails become mailto: links. Trailing
+    punctuation is kept outside the link. Text already inside an
+    <a> tag is left alone."""
+    # Split on existing <a>...</a> so we never link inside one.
+    parts = re.split(r'(<a\b[^>]*>.*?</a>)', text, flags=re.I | re.S)
+    out = []
+    # One pass: emails, full URLs, www. links, bare domains and
+    # @handles are all matched by a single regex and replaced by one
+    # function, so a link created for one match is never re-scanned
+    # by a later step (no nested anchors).
+    _BARE_TLDS = ('com|org|net|io|co|ai|fm|tv|me|us|uk|de|fr|gg|to|'
+                  'cc|ly|app|dev|xyz|info|biz|online|site|blog|news|'
+                  'media|audio|video|edu|gov|mil|int|eu|au|ca|nz|za|'
+                  'in|jp|kr|br|mx|nl|se|no|dk|fi|ch|at|be|es|it|pt|'
+                  'pl|ru|ua|tr|il|eg|ng|ke|gh|ph|id|vn|th|my|sg|hk|'
+                  'tw|cn')
+    _LINK_RE = re.compile(
+        r'(?<![\w.])[\w.+-]+@[\w-]+\.[\w.]{2,}'  # email
+        r'|https?://[^\s<>"\']+'                  # full URL
+        r'|www\.[^\s<>"\']+'                       # www. link
+        # Bare domain: 2+ char label, dot, known TLD, optional path.
+        # Single-letter segments (U.S., e.g., i.e.) never match.
+        r'|(?<![\w/@.\-])[A-Za-z0-9][A-Za-z0-9\-]{1,}\.'
+        r'(?:' + _BARE_TLDS + r')(?:/[^\s<>"\']*)?'
+        r'|(?<![\w/@])@[A-Za-z0-9_]{1,15}\b')     # @handle
+
+    def _link(m):
+        token = m.group(0)
+        if '@' in token and not token.startswith('@'):
+            # Email (has @ but does not start with it).
+            return '<a href="mailto:%s">%s</a>' % (token, token)
+        if token.startswith('@'):
+            handle = token[1:]
+            return ('<a href="https://twitter.com/%s" target="_blank" '
+                    'rel="noopener">@%s</a>' % (handle, handle))
+        # A URL of some shape: strip trailing punctuation.
+        url = token
+        tail = ''
+        while url and url[-1] in _URL_TAIL:
+            tail = url[-1] + tail
+            url = url[:-1]
+        if not url:
+            return token
+        href = url if url.startswith(('http://', 'https://')) \
+            else 'https://' + url
+        return ('<a href="%s" target="_blank" rel="noopener">%s</a>%s'
+                % (_html.escape(href, quote=True),
+                   _html.escape(url), tail))
+
+    for part in parts:
+        if part.lower().startswith('<a'):
+            out.append(part)
+            continue
+        part = _LINK_RE.sub(_link, part)
+        # Restore any source-feed anchor tokens stashed in this text.
+        part = _restore_anchors(part)
+        out.append(part)
+    return ''.join(out)
+
+
+def linkify_html(html_text):
+    """Auto-link bare URLs, @handles and emails inside an HTML
+    fragment, touching only text nodes: tags, attributes and existing
+    <a> links are left alone. Web links open in a new window."""
+    parts = re.split(r'(<[^>]+>)', html_text)
+    out = []
+    in_anchor = False
+    for part in parts:
+        if part.startswith('<'):
+            if re.match(r'<a\b', part, re.I):
+                in_anchor = True
+                # mailto:/tel: links never open in a new window:
+                # strip target/rel from them if a previous pass added it.
+                if re.search(r'href\s*=\s*["\'](?:mailto|tel):',
+                             part, re.I):
+                    part = re.sub(r'\s+target\s*=\s*["\'][^"\']*["\']',
+                                  '', part, flags=re.I)
+                    part = re.sub(r'\s+rel\s*=\s*["\'][^"\']*["\']',
+                                  '', part, flags=re.I)
+            elif re.match(r'</a\s*>', part, re.I):
+                in_anchor = False
+            out.append(part)
+            continue
+        if in_anchor:
+            out.append(part)
+            continue
+        # Text nodes may already carry entities (&#x27;, &amp;):
+        # unescape to raw text, then re-escape so nothing double-encodes.
+        out.append(auto_link(_html.escape(_html.unescape(part))))
+    return ''.join(out)
+
+
 def paragraphs_to_html(paras):
-    """One <p>...</p> per paragraph, each HTML-escaped."""
-    return '\n\n'.join('<p>' + _html.escape(p) + '</p>' for p in paras)
+    """One <p>...</p> per paragraph, HTML-escaped, with bare URLs,
+    @handles and emails turned into clickable links that open in a
+    new window, and source-feed anchors restored."""
+    html_paras = []
+    for p in paras:
+        esc = _html.escape(p)
+        esc = _restore_anchors(esc)
+        esc = auto_link(esc)
+        html_paras.append('<p>' + esc + '</p>')
+    return '\n\n'.join(html_paras)
 
 
 def plain_teaser(text, max_chars=300):

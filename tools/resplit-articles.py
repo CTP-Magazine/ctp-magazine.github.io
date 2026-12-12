@@ -55,6 +55,8 @@ _strip_boilerplate_tail = _ff._strip_boilerplate_tail
 group_paragraphs = _ff.group_paragraphs
 PROMO_MARKERS = _ff.PROMO_MARKERS
 plain_teaser = _ff.plain_teaser
+auto_link = _ff.auto_link
+linkify_html = _ff.linkify_html
 
 # Extra markers used only to split items *inside* an already-identified
 # promo block (never to find where the promo starts).
@@ -62,6 +64,15 @@ _PROMO_ITEM_MARKERS = PROMO_MARKERS + (
     'Our Website',
     'Merch',
     'TESLA Channel',
+    'Twitter:',
+    'Facebook',
+    'Instagram',
+    'YouTube:',
+    'Email:',
+    'All links:',
+    'Official Website:',
+    'Website:',
+    'Subscribe',
 )
 
 # Emojis that lead show-notes items. Splitting before one puts the
@@ -109,16 +120,24 @@ def _split_promo_paras(promo_text):
         if m.start(1) > 0:
             points.add(m.start(1))
     points = sorted(p for p in points if 0 < p < len(promo_text))
-    # Drop any split point that sits within ~25 chars after an earlier
-    # one: an item-leading emoji is usually followed almost immediately
-    # by its label/marker (e.g. "👉 Join us on Patreon", "🧢 Podcast
-    # UFO Merch"). Keeping both points would leave a fragment chunk
-    # (a lone emoji, or "📬 FREE") between them; the earlier point
-    # already starts the item, so it alone is the split.
+    # Drop a split point that sits within ~25 chars after an earlier
+    # one ONLY when the text between them is not a complete item: an
+    # item-leading emoji is usually followed almost immediately by its
+    # label/marker (e.g. "👉 Join us on Patreon", "🧢 Podcast UFO
+    # Merch"). Keeping both points would leave a fragment chunk (a
+    # lone emoji, or "📬 FREE") between them; the earlier point already
+    # starts the item, so it alone is the split. But a short complete
+    # item ("Email: <link>") between the points is a real item and
+    # keeps its split.
     merged = []
     for p in points:
         if merged and p - merged[-1] < 25:
-            continue
+            between = promo_text[merged[-1]:p]
+            has_link = bool(re.search(
+                r'https?://\S|www\.\S|[\w.+-]+@[\w-]+\.[\w.]{2,}|'
+                r'@[\w]{1,15}\b|\x02\d+\x02', between))
+            if not has_link:
+                continue
         merged.append(p)
     points = merged
     chunks = []
@@ -127,6 +146,12 @@ def _split_promo_paras(promo_text):
         chunks.append(promo_text[prev:p])
         prev = p
     chunks.append(promo_text[prev:])
+    # A leading chunk that is only an emoji / punctuation (e.g. '📲'
+    # split off from '📲 Connect with the show') is not a paragraph:
+    # glue it onto the next chunk.
+    if (len(chunks) > 1 and clean_text(chunks[0])
+            and not re.search(r'[A-Za-z0-9]', clean_text(chunks[0]))):
+        chunks = [chunks[0] + chunks[1]] + chunks[2:]
     paras = []
     for c in chunks:
         c = clean_text(c)
@@ -251,12 +276,98 @@ def _fix_double_encoded_entities(html_text):
     return s
 
 
+def _split_promo_in_paras(inner):
+    """Split any <p> block that carries a show-notes/promo marker
+    mid-paragraph (e.g. a discussion sentence glued to a 'Support the
+    show' link dump). The description part stays one paragraph; the
+    promo part is split into one paragraph per item. Returns
+    (new_inner, split_count). Paragraphs without a mid-paragraph
+    marker are left untouched."""
+    out = []
+    splits = 0
+    for m in re.finditer(r'<p>(.*?)</p>', inner, re.S):
+        block = m.group(1)
+        # Keep any existing links: stash <a href> as anchor tokens so
+        # the URL survives the split (descriptive link text keeps its
+        # href); auto_link restores the tokens to real links later.
+        def _keep_anchor(am):
+            href = _html.unescape(am.group(1) or am.group(2) or '').strip()
+            text = re.sub(r'<[^>]+>', '', am.group(3) or '').strip()
+            text = _html.unescape(text)
+            if not href:
+                return text
+            if text == href or text.rstrip('/') == href.rstrip('/'):
+                return href
+            return _ff._store_anchor(href, text)
+        block_kept = re.sub(
+            r'<a\s[^>]*href=(?:"([^"]+)"|\'([^\']+)\')[^>]*>'
+            r'(.*?)</a>', _keep_anchor, block, flags=re.I | re.S)
+        raw = _html.unescape(re.sub(r'<[^>]+>', ' ', block_kept))
+        desc_text, promo_text = _split_promo_flat(raw)
+        if promo_text:
+            promo_paras = _split_promo_paras(promo_text)
+            if not promo_paras:
+                out.append(m.group(0))
+                continue
+            splits += 1
+            new_block = '<p>' + _html.escape(desc_text) + '</p>'
+            for pp in promo_paras:
+                new_block += '\n\n<p>' + _html.escape(pp) + '</p>'
+            out.append(new_block)
+            continue
+        # No mid-paragraph promo marker. The whole paragraph may still
+        # BE promo: either it starts with a promo marker ('📲 Connect
+        # with the show: ...') or it is an item dump ('YouTube: ...
+        # Email: ... All links: ...'). Split it into one paragraph per
+        # item, but only when it really is a link dump: 2+ item
+        # markers AND 2+ link-like tokens (URL/email/@handle). A normal
+        # discussion paragraph rarely has both.
+        low = raw.lower()
+        starts_promo = any(
+            0 <= low.find(m.lower()) <= 30 for m in PROMO_MARKERS)
+        n_items = sum(1 for m in _PROMO_ITEM_MARKERS
+                      if m.lower() in low)
+        # Count links: stashed anchor tokens count as links (their
+        # URLs were replaced by tokens above), plus any bare URLs,
+        # emails, @handles and bare domains still in the text.
+        n_links = len(re.findall(r'\x02\d+\x02', raw)) + len(re.findall(
+            r'https?://\S+|www\.\S+|[\w.+-]+@[\w-]+\.[\w.]{2,}|'
+            r'(?<![\w/@])@[A-Za-z0-9_]{1,15}\b|'
+            r'[A-Za-z0-9][A-Za-z0-9\-]{1,}\.(?:com|org|net|io|co|fm|tv|me)'
+            r'(?:/[^\s]*)?', raw))
+        if not (starts_promo or (n_items >= 2 and n_links >= 2)):
+            out.append(m.group(0))
+            continue
+        promo_paras = _split_promo_paras(raw)
+        if len(promo_paras) <= 1:
+            out.append(m.group(0))
+            continue
+        splits += 1
+        out.append('\n\n'.join(
+            '<p>' + _html.escape(pp) + '</p>' for pp in promo_paras))
+    if not splits:
+        return inner, 0
+    # Rebuild: replace each original <p>...</p> with its new form.
+    # (Non-<p> content between blocks is preserved by position.)
+    parts = re.split(r'(<p>.*?</p>)', inner, flags=re.S)
+    it = iter(out)
+    rebuilt = []
+    for part in parts:
+        if re.match(r'<p>.*?</p>$', part, re.S):
+            rebuilt.append(next(it))
+        else:
+            rebuilt.append(part)
+    return ''.join(rebuilt), splits
+
+
 def _process_structured(path, text, fm, body, byline_m, source_m, inner):
     """Handle a page whose body already has paragraph structure
     (multiple plain <p> tags, or attributed <p> tags from Google Docs /
-    WordPress HTML). Do not re-split; only strip boilerplate trailer
-    paragraphs (and trailer fragments from mixed paragraphs) and clean
-    the teaser. Returns (status, detail)."""
+    WordPress HTML). Do not re-split whole paragraphs; only strip
+    boilerplate trailer paragraphs (and trailer fragments from mixed
+    paragraphs), split a promo/show-notes block out of a paragraph
+    that glued it to discussion text, link bare URLs/@handles/emails,
+    and clean the teaser. Returns (status, detail)."""
     new_inner, removed, trimmed = _strip_boilerplate_blocks(inner)
     # Decode double-encoded entities in the structured body (academic
     # abstracts carry '&amp;amp;ndash;' etc., which render as literal
@@ -264,8 +375,33 @@ def _process_structured(path, text, fm, body, byline_m, source_m, inner):
     fixed_inner = _fix_double_encoded_entities(new_inner)
     entities_fixed = fixed_inner != new_inner
     new_inner = fixed_inner
+    # Split a promo block out of any paragraph that glued it to the
+    # discussion (podcast show-notes dumps are the classic case).
+    new_inner, promo_splits = _split_promo_in_paras(new_inner)
+    # A paragraph that is only an emoji / punctuation (a stray '📲'
+    # split off from its line) is not a paragraph: glue it onto the
+    # next paragraph.
+    def _merge_lone_emoji(m):
+        emoji = m.group(1)
+        nxt = m.group(2)
+        return '<p>' + emoji + ' ' + nxt + '</p>'
+    new_inner, n_emoji = re.subn(
+        r'<p>([^<]*?)</p>\s*<p>(.*?)</p>',
+        lambda m: (_merge_lone_emoji(m)
+                   if m.group(1).strip()
+                   and not re.search(r'[A-Za-z0-9]',
+                                     _html.unescape(m.group(1)))
+                   else m.group(0)),
+        new_inner, flags=re.S)
+    # Make bare URLs, @handles and emails in the body clickable
+    # (open in a new window). Existing <a> tags are left alone.
+    linked_inner = linkify_html(new_inner)
+    links_added = linked_inner != new_inner
+    new_inner = linked_inner
     new_fm, teaser_changed, _ = _clean_teaser_in_fm(fm)
-    if removed == 0 and trimmed == 0 and not teaser_changed and not entities_fixed:
+    if (removed == 0 and trimmed == 0 and not teaser_changed
+            and not entities_fixed and promo_splits == 0
+            and not links_added):
         return 'unchanged', 'already clean'
     new_body = (body[:byline_m.start()] + byline_m.group(0)
                 + new_inner + source_m.group(0) + body[source_m.end():])
@@ -274,6 +410,10 @@ def _process_structured(path, text, fm, body, byline_m, source_m, inner):
     detail = '%d boilerplate paras removed, %d trimmed' % (removed, trimmed)
     if entities_fixed:
         detail += ' + entities fixed'
+    if promo_splits:
+        detail += ' + %d promo paras split' % promo_splits
+    if links_added:
+        detail += ' + links added'
     if teaser_changed:
         detail += ' + teaser cleaned'
     return 'changed', detail
@@ -315,6 +455,17 @@ def process_file(path):
                                    byline_m, source_m, inner)
     if len(body_ms) == 1:
         bm = body_ms[0]
+        # Mixed body: one <p> plus a plain-text block outside it
+        # (academic abstracts carry the abstract as bare text). The
+        # single-<p> path would only re-split the <p> and leave the
+        # plain-text block untouched, so its URLs would never become
+        # links. Route the whole inner through the structured pass,
+        # which links every URL in it.
+        outside = inner[:bm.start()] + inner[bm.end():]
+        outside_text = re.sub(r'<[^>]+>', '', outside).strip()
+        if len(outside_text) > 50:
+            return _process_structured(path, text, fm, body,
+                                       byline_m, source_m, inner)
         raw = _html.unescape(bm.group(0)[3:-4])  # strip <p>...</p>
         replace_span = (bm.start(), bm.end())
         old_html = bm.group(0)
@@ -361,7 +512,7 @@ def process_file(path):
             detail2 += ' + teaser cleaned'
         return 'changed', detail2
     new_body_html = '\n\n'.join(
-        '<p>' + _html.escape(p) + '</p>' for p in new_paras)
+        '<p>' + auto_link(_html.escape(p)) + '</p>' for p in new_paras)
     changed = new_body_html != old_html
 
     # Clean the teaser front-matter field the same way.
