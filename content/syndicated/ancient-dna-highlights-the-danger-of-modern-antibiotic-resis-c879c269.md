@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZdno0cXlQSVVz
 site: "https://news.google.com/search?q=ancient%20DNA&hl=en-US&gl=US&ceid=US:en"
 teaser: "Ancient DNA highlights the danger of modern antibiotic resistance Phys.org"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ancient-dna-highlights-the-danger-of-modern-antibiotic-resis-c879c269/Antibiotic-resistance-th.jpg"
+image_credit: "Wykis (File:Antibiotic_resistance.svg) for the original author."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAntibiotic_resistance-th.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=ancient%20DNA&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 3, 2026 &middot; via Google News — ancient DNA</p>
 

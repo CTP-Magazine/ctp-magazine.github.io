@@ -9,6 +9,12 @@ original_url: "https://audioboom.com/posts/8989990"
 site: "https://audioboom.com/channels/"
 teaser: "Jake Barber's claims about alleged non-human materials and human testing are extraordinary. But are we getting closer to answers, or deeper into competing stories? I'm joined by Pavel from Psicoactivo to unpack Barber's latest announcement, Jay Stratton and Dan Farah's AMA, and the growing debate …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/alien-materials-ufo-gatekeepers-who-controls-disclosure-cdd1cdc7/Alien-Abduction.jpg"
+image_credit: "Robystarm07"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAlien_Abduction.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://audioboom.com/channels/">That UFO Podcast (Andy McGrillen)</a> &middot; December 8, 2026 &middot; via That UFO Podcast</p>
 

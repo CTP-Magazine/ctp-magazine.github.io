@@ -9,6 +9,12 @@ original_url: "https://amigaworld.net/modules/news/article.php?storyid=9329"
 site: "https://amigaworld.net/modules/newsfeed/news_rss.php/"
 teaser: "Welcome back to your Amiga home, Lester! You've come full circle. Another World was born on the Amiga in 1991. Then it was ported to a number of different platforms. The latest Another World - 20th Anniversary Edition was released on PC. While many computers came and went, the circle closes on the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/another-world-20th-anniversary-edition-for-aga-rtg-99ed7b6e/The-Protomen-20th-Anniversary-Concert-Eastside-Bowl-07-cropped-.jpg"
+image_credit: "Freshlyhooked"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AThe_Protomen_20th_Anniversary_Concert_-_Eastside_Bowl_07_%28cropped%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://amigaworld.net/modules/newsfeed/news_rss.php/">AmigaWorld</a> &middot; November 20, 2026 &middot; via AmigaWorld</p>
 

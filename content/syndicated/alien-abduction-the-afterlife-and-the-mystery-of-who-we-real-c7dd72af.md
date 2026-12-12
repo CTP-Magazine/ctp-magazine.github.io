@@ -9,6 +9,12 @@ original_url: "https://unknowncountry.com/dreamland/alien-abduction-the-afterlif
 site: "https://unknowncountry.com/"
 teaser: "What if the close encounter experience is about something far more profound than extraterrestrial visitation? What if it involves the very nature of the human soul and our relationship to life and death?"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/alien-abduction-the-afterlife-and-the-mystery-of-who-we-real-c7dd72af/Alien-Abduction.jpg"
+image_credit: "Robystarm07"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAlien_Abduction.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 
 <p class="synd-byline">From <a href="https://unknowncountry.com/">Whitley Strieber's Unknown Country</a> &middot; December 11, 2026 &middot; via Unknown Country</p>

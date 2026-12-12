@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR3l4U0s3NW9C
 site: "https://news.google.com/search?q=ancient%20DNA&hl=en-US&gl=US&ceid=US:en"
 teaser: "Ancient DNA From an Extinct Bird Unlocks a 20-Million-Year-Old Evolutionary Mystery SciTechDaily"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ancient-dna-from-an-extinct-bird-unlocks-a-20-million-year-o-58b68a4f/Extinct-birds-Plate-36-BHL38665793.jpg"
+image_credit: "Rothschild, Lionel Walter Rothschild"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AExtinct_birds_%28Plate_36%29_BHL38665793.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=ancient%20DNA&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 8, 2026 &middot; via Google News — ancient DNA</p>
 

@@ -9,6 +9,12 @@ original_url: "https://thenewstack.io/anthropic-agent-identity-wag/"
 site: "https://thenewstack.io/"
 teaser: "Revoking a compromised API key can take an entire fleet of AI agents offline when they share credentials to access"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/anthropic-wants-to-kill-shared-api-keys-and-give-ai-agents-t-8d2320f3/Sextus-Pompey-wants-to-kill-Cicero.jpg"
+image_credit: "Unknown authorUnknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASextus_Pompey_wants_to_kill_Cicero.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://thenewstack.io/">The New Stack</a> &middot; December 8, 2026 &middot; via The New Stack</p>
 

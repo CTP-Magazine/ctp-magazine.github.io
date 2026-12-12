@@ -9,6 +9,12 @@ original_url: "https://www.indieretronews.com/2026/12/alex-kidd-in-miracle-world
 site: "https://www.indieretronews.com/"
 teaser: ""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/alex-kidd-in-miracle-world-40-year-edition-a-modernized-pc-v-4043f6ac/Alex-Kidd-series-logo.jpg"
+image_credit: "Sega"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAlex_Kidd_series_logo.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.indieretronews.com/">Indie Retro News</a> &middot; December 8, 2026 &middot; via Indie Retro News</p>
 

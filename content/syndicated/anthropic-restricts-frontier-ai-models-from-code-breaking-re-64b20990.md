@@ -9,6 +9,12 @@ original_url: "https://cointelegraph.com/news/claudes-frontier-ai-models-now-res
 site: "https://cointelegraph.com/"
 teaser: "The restrictions also apply to vetted cybersecurity professionals and come days after Anthropic and OpenAI pledged to strengthen safeguards across their commercial and internal models."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/anthropic-restricts-frontier-ai-models-from-code-breaking-re-64b20990/Dynatech-Frontier-model-FE-test-system.jpg"
+image_credit: "Edward S. Kolesar and Colette M. de la Barre"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ADynatech_Frontier_model_FE_test_system.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://cointelegraph.com/">Cointelegraph</a> &middot; December 9, 2026 &middot; via Cointelegraph</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.lesswrong.com/posts/ea43zomAe5zFCbsEN/alignment-train
 site: "https://www.lesswrong.com/"
 teaser: "Post-training phases such as SFT and RLVR can erode the benefits of earlier alignment training phases, such as alignment midtraining. Building on work by Nutter and Roytburg et al., this post explores the idea of performing similar alignment training in a way that can't be eroded, via grafting. …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/alignment-training-via-grafting-avoids-post-training-erosion-48425602/Fire-Control-Alignment-Test-Training-8942152-.jpg"
+image_credit: "U.S. Army 28PAD by Sgt. Christopher Smith"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFire_Control_Alignment_Test_Training_%288942152%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.lesswrong.com/">LessWrong</a> &middot; December 9, 2026 &middot; via LessWrong</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fnmol.2026.1994472"
 site: "https://www.frontiersin.org/journals/molecular-neuroscience/"
 teaser: "The Developmental Origins of Health and Disease (DOHaD) framework explains how prenatal and early postnatal exposures can programme long-term disease vulnerability, but it does not fully capture the cumulative physiological consequences of repeated stress across the life course. This narrative …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/allostatic-load-and-the-developmental-origins-of-health-and-a7a98365/Working-through-laboratory-tests-toward-the-prevention-of-disease-Canton-Hospita.jpg"
+image_credit: "Canton Hospital, Canton, China."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AWorking_through_laboratory_tests_toward_the_prevention_of_disease_-_Canton_Hospital_%28page_6_crop%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/molecular-neuroscience/">Frontiers Media</a> &middot; December 2, 2026 &middot; via Frontiers in Molecular Neuroscience</p>
 

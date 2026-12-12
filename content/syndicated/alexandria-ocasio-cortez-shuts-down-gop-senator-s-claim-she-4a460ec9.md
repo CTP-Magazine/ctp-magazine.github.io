@@ -9,6 +9,12 @@ original_url: "https://www.thewrap.com/media-platforms/politics/alexandria-ocasi
 site: "https://www.thewrap.com/"
 teaser: "\"What's funny about that is Bernie Moreno voted for my geothermal permitting bill just last week,\" AOC claps back"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/alexandria-ocasio-cortez-shuts-down-gop-senator-s-claim-she-4a460ec9/Alexandria-Ocasio-Cortez-Official-Portrait.jpg"
+image_credit: "Franmarie Metzler; U.S. House Office of Photography"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAlexandria_Ocasio-Cortez_Official_Portrait.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.thewrap.com/">The Wrap</a> &middot; December 9, 2026 &middot; via The Wrap</p>
 
