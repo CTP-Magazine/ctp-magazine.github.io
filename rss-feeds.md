@@ -4,11 +4,11 @@
 
 ## Summary
 
-- **Total verified feeds: 608** (129 + 91 added 2026-12-05 + 109 added 2026-12-07 + 3 Nature exceptions + 21 distro news + 5 Nature journals + APOD added 2026-12-07 + 143 added 2026-12-08 + 9 added 2026-12-08 UFO clean-20 + 10 added 2026-12-09 thin-topic top-up + 20 added 2026-12-09 round 2 + 2 added 2026-12-09 Amiga + 1 added 2026-12-10 + 2 added 2026-12-11 + 58 added 2026-12-11 (Substack) + 4 added 2026-12-11 (Substack, held feeds approved)
+- **Total verified feeds: 624** (129 + 91 added 2026-12-05 + 109 added 2026-12-07 + 3 Nature exceptions + 21 distro news + 5 Nature journals + APOD added 2026-12-07 + 143 added 2026-12-08 + 9 added 2026-12-08 UFO clean-20 + 10 added 2026-12-09 thin-topic top-up + 20 added 2026-12-09 round 2 + 2 added 2026-12-09 Amiga + 1 added 2026-12-10 + 2 added 2026-12-11 + 58 added 2026-12-11 (Substack) + 4 added 2026-12-11 (Substack, held feeds approved) + 16 added 2026-12-11 (gravitational-well round)
 - **Full text allowed: 84** — NASA (9 feeds, public domain), ESO (CC BY 4.0 press releases), The Conversation (CC BY-ND 4.0), Frontiers (13: Science, Astronomy & Space Sciences, Psychology — Consciousness Research, Human Neuroscience, Ecology and Evolution, Environmental Science, Marine Science, Neuroscience, Robotics and AI, Computer Science, Computational Neuroscience, Bioengineering and Biotechnology, Nanotechnology — all CC-BY), PLOS (3: ONE, Computational Biology, Biology — all CC-BY), CDC Online Newsroom (public domain), NOAA (public domain), US Department of Energy (public domain), National Nanotechnology Initiative (public domain), plus Quantum (CC-BY 4.0), NSF News (public domain), DARPA News (public domain), UK Space Agency (Open Government Licence), ESA Blogs / DESY / Symmetry / NRAO / NOIRLab (free reuse with credit), KFF Health News (CC BY-NC-ND 4.0), MIT News — AI (syndication with attribution line), Scientific Reports Psychology and Neuroscience (CC-BY 4.0), APOD cleared-credit items only (image-rights filter — see APOD note), plus 39 added 2026-12-08 — MDPI (Universe, Galaxies, Aerospace), Frontiers (Space Technologies, Physics, Medicine, Public Health, Immunology, Endocrinology, Pharmacology, Genetics, Psychiatry, Neurology, Psychology, Behavioral Neuroscience, Aging Neuroscience, Cellular Neuroscience, Systems Neuroscience, Molecular Neuroscience, Cognition, Integrative Neuroscience, Energy Research, Earth Science, Climate, Sustainability, Sustainable Cities, Ocean Sustainability), PLOS (Medicine, Neglected Tropical Diseases, Global Public Health, Climate, Sustainability and Transformation, Water), eLife (Neuroscience, Medicine), CISA Advisories, CISA News, NIST News, Science Advances (all CC-BY 4.0 unless noted US government public domain).
 - **Abstract + link: 11** — arXiv (title + abstract are CC0; full paper text only where that individual paper is CC-licensed, which is a minority), plus arXiv cs.CL, cs.RO, cs.CR added 2026-12-08.
-- **Excerpt + link only: 513** — all commercial news publishers and all aggregator feeds. Title + short excerpt + prominent link back to the source.
-- **Topic breakdown (by fetcher group):** Space / Astronomy 43 · UFO / UAP 30 · Consciousness / NDE / Mind / Spirituality 32 · Physics / Preprints 18 · General Science / Futurism / Deep Tech 35 · Aggregator & Topic-Search 56 · Health & Wellness 11 · Mindfulness 12 · Contemporary Spirituality 16 · Nature & Wildlife 7 · Environment & Climate 31 · Technology & AI 37 · Archaeology & Ancient History 15 · Paranormal & Psychic 8 dedicated (draws on §10 aggregators) · Energy & Sustainability 23 · Oceans & Marine 19 · Futurism & Transhumanism 11 · Philosophy & Ethics 19 · Arts & Culture 16 · NBIC 15 · Linux and Open Source 26 · Psychology & Neuroscience 19 · Medicine & Biotechnology 14 · Amiga 11 · Computing 10 · Software Developers 5 · Cybersecurity & Privacy 12 · Cryptocurrency & Blockchain 9 · Gaming 12 · Robotics 4 · Film, TV & Media 11 · Virtual Reality & Augmented Reality 5 · Astrobiology & SETI 6 · Aviation & Aerospace 10.
+- **Excerpt + link only: 529** — all commercial news publishers and all aggregator feeds. Title + short excerpt + prominent link back to the source.
+- **Topic breakdown (by fetcher group):** Space / Astronomy 43 · UFO / UAP 30 · Consciousness / NDE / Mind / Spirituality 32 · Physics / Preprints 18 · General Science / Futurism / Deep Tech 35 · Aggregator & Topic-Search 56 · Health & Wellness 11 · Mindfulness 12 · Contemporary Spirituality 16 · Nature & Wildlife 7 · Environment & Climate 31 · Technology & AI 37 · Archaeology & Ancient History 15 · Paranormal & Psychic 9 dedicated (draws on §10 aggregators) · Energy & Sustainability 23 · Oceans & Marine 19 · Futurism & Transhumanism 11 · Philosophy & Ethics 19 · Arts & Culture 16 · NBIC 15 · Linux and Open Source 26 · Psychology & Neuroscience 19 · Medicine & Biotechnology 15 · Amiga 11 · Computing 16 · Software Developers 6 · Cybersecurity & Privacy 15 · Cryptocurrency & Blockchain 9 · Gaming 13 · Robotics 5 · Film, TV & Media 11 · Virtual Reality & Augmented Reality 5 · Astrobiology & SETI 6 · Aviation & Aerospace 12.
 - **New sections (added 2026-12-04):** Health & Wellness 2 · Mindfulness 1 · Nature & Wildlife 1 · Environment & Climate 3 · Technology & AI 2 · Archaeology & Ancient History 1 · Energy & Sustainability 2 · Oceans & Marine 1 · Philosophy & Ethics 1 · Arts & Culture 1 · NBIC 2 · Contemporary Spirituality, Paranormal & Psychic and Futurism & Transhumanism have no dedicated new feed — they draw on existing feeds by topic filter.
 - **Added 2026-12-05:** 91 feeds — every section grew; Contemporary Spirituality and Futurism & Transhumanism got their first dedicated feeds (3 and 4). Paranormal & Psychic still has no dedicated publisher feed — it draws on the two new §10 aggregators (Google News — paranormal #163, Google News — psychic #164) by topic filter.
 - **Added 2026-12-07:** 109 feeds — every section grew; Paranormal & Psychic got its first dedicated publisher feeds (3).
@@ -25,6 +25,7 @@
 - **Added 2026-12-11:** 1 feed — Alien UFO Sightings (Substack, https://alienufosightings.substack.com/feed), filed under UFO / UAP (§7). Excerpt + link only, verified live with recent items (20 items, latest 2026-12-11 — "The UFO Disclosure Act Just Died in Congress"). Total 545.
 - **Added 2026-12-11:** 1 feed — Whitley Strieber's Unknown Country (https://unknowncountry.com/feed/), filed under UFO / UAP (§7). Excerpt + link only (all rights reserved, Walker & Collier, Inc.; no syndication licence found — terms page 404, footer © 2026). Verified live with recent items (10 items, latest 2026-12-11 — "Pentagon Releases Ninth Tranche of Declassified UAP Files"). Total 546.
 - **Added 2026-12-11:** 62 feeds — Substack publications across 16 topics, all excerpt + link only (all rights reserved, no syndication licence found), all verified live with recent items. Richard S. Kerr filed under General Science (§5) as a generalist, not a specific topic. Total 608.
+- **Added 2026-12-11:** 16 feeds — gravitational-well round (thin-topic top-up 2): Ars Technica, Tom's Hardware, Wired, CNET, Engadget, How-To Geek (Computing); The Hacker News, Graham Cluley, Troy Hunt (Cybersecurity & Privacy); GameSpot mashup (Gaming); TechRepublic Robotics (Robotics); The Air Current, AeroTime (Aviation & Aerospace); JAMA (Medicine & Biotechnology); LogRocket Blog (Software Developers); The Skeptic (Paranormal & Psychic). All excerpt + link only, all verified live with items in the last 90 days, terms checked per feed. Total 624.
 
 ## Clearance policy — every feed on this list is cleared
 
@@ -596,6 +597,7 @@ The paranormal and the psychic — clairvoyance, telepathy, out-of-body experien
 | 523 | Sasquatch Chronicles | Sasquatch Chronicles | https://sasquatchchronicles.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Sasquatch Chronicles | 2026-12-09 |
 | 588 | Paul Seaburn | Paul Seaburn | https://paulseaburn.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); paranormal (latest 2026-12-11) | Link back; credit Paul Seaburn | 2026-12-11 |
 | 589 | A Haunting We Will Go | S.L. Stallings | https://ahauntingwewillgo.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); paranormal/hauntings (latest 2026-11-24) | Link back; credit A Haunting We Will Go | 2026-12-11 |
+| 611 | The Skeptic | The Skeptic (UK) | https://www.skeptic.org.uk/feed/ | **EXCERPT + LINK** — terms page found, no syndication licence stated (safe default); skeptical/paranormal (latest 2026-12-11) | Link back; credit The Skeptic | 2026-12-11 |
 
 ---
 
@@ -839,6 +841,7 @@ Medicine and biotechnology — clinical research, biomedical science, biotech.
 | 432 | ScienceDaily — Health & Medicine | ScienceDaily LLC | https://www.sciencedaily.com/rss/health_medicine.xml | **EXCERPT + LINK** — headlines + summaries only, no more than the RSS feed provides, with link (see ScienceDaily rule above) | Link to ScienceDaily article; mention ScienceDaily as source | 2026-12-08 |
 | 433 | Nature Methods | Nature Portfolio | https://www.nature.com/nmeth.rss | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Nature Methods | 2026-12-08 |
 | 607 | BioMedWorks | BioMedWorks | https://biomedworks.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); biomedical engineering (latest 2026-12-06) | Link back; credit BioMedWorks | 2026-12-11 |
+| 612 | JAMA | JAMA Network (American Medical Association) | https://jamanetwork.com/rss/site_3/67.xml | **EXCERPT + LINK** — commercial, all rights reserved (safe default; terms unreachable 403); medicine (latest 2026-12-08) | Link back; credit JAMA | 2026-12-11 |
 
 ---
 
@@ -878,6 +881,12 @@ General computing — developer platforms, programming, hardware and the machine
 | 450 | Martin Fowler | Martin Fowler | https://martinfowler.com/feed.atom | **EXCERPT + LINK** — all rights reserved | Link back; credit Martin Fowler | 2026-12-08 |
 | 451 | Coding Horror | Coding Horror (Jeff Atwood) | https://blog.codinghorror.com/rss/ | **EXCERPT + LINK** — all rights reserved; infrequent poster | Link back; credit Coding Horror | 2026-12-08 |
 | 452 | MIT News — Computing | MIT News | https://news.mit.edu/rss/topic/computers | **EXCERPT + LINK** — all rights reserved | Link back; credit MIT News | 2026-12-08 |
+| 613 | Ars Technica | Ars Technica (Condé Nast) | https://arstechnica.com/feed | **EXCERPT + LINK** — commercial, all rights reserved; main site feed (science topic feed already listed) (latest 2026-12-11) | Link back; credit Ars Technica | 2026-12-11 |
+| 614 | Tom's Hardware | Tom's Hardware (Future plc) | https://www.tomshardware.com/feeds/all | **EXCERPT + LINK** — commercial, all rights reserved (safe default) (latest 2026-12-11) | Link back; credit Tom's Hardware | 2026-12-11 |
+| 615 | Wired | Wired (Condé Nast) | https://www.wired.com/feed/rss | **EXCERPT + LINK** — commercial, all rights reserved; main site feed (science category feed already listed) (latest 2026-12-11) | Link back; credit Wired | 2026-12-11 |
+| 616 | CNET | CNET (Ziff Davis) | https://www.cnet.com/rss/news | **EXCERPT + LINK** — commercial, all rights reserved (latest 2026-12-11) | Link back; credit CNET | 2026-12-11 |
+| 617 | Engadget | Engadget (Static Media) | https://www.engadget.com/rss.xml | **EXCERPT + LINK** — commercial, all rights reserved (latest 2026-12-11) | Link back; credit Engadget | 2026-12-11 |
+| 618 | How-To Geek | How-To Geek (Static Media) | https://www.howtogeek.com/feed/ | **EXCERPT + LINK** — terms allow extracts/quotes with credit + link (latest 2026-12-12) | Link back; credit How-To Geek | 2026-12-11 |
 
 ---
 
@@ -892,6 +901,7 @@ Software development — programmers, code, tools and the craft of building soft
 | 455 | DZone | DZone | https://feeds.dzone.com/home | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit DZone | 2026-12-08 |
 | 456 | The New Stack | The New Stack | https://thenewstack.io/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit The New Stack | 2026-12-08 |
 | 529 | Hacker Noon | Hacker Noon | https://hackernoon.com/feed | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Hacker Noon | 2026-12-09 |
+| 619 | LogRocket Blog | LogRocket | https://blog.logrocket.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved (safe default); developer blog (latest 2026-11-12) | Link back; credit LogRocket Blog | 2026-12-11 |
 
 ---
 
@@ -913,6 +923,9 @@ Cybersecurity and privacy — keeping systems safe and keeping personal data per
 | 536 | SecurityWeek | SecurityWeek | https://www.securityweek.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit SecurityWeek | 2026-12-09 |
 | 537 | Help Net Security | Help Net Security | https://www.helpnetsecurity.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Help Net Security | 2026-12-09 |
 | 538 | The Record | The Record | https://therecord.media/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit The Record | 2026-12-09 |
+| 620 | The Hacker News | The Hacker News | https://thehackernews.com/feeds/posts/default | **EXCERPT + LINK** — commercial, all rights reserved (latest 2026-12-11) | Link back; credit The Hacker News | 2026-12-11 |
+| 621 | Graham Cluley | Graham Cluley | https://grahamcluley.com/feed/ | **EXCERPT + LINK** — all rights reserved; security blog (latest 2026-12-10) | Link back; credit Graham Cluley | 2026-12-11 |
+| 622 | Troy Hunt | Troy Hunt | https://www.troyhunt.com/feed/ | **EXCERPT + LINK** — all rights reserved (safe default); security/data breaches (latest 2026-12-08) | Link back; credit Troy Hunt | 2026-12-11 |
 
 ---
 
@@ -952,6 +965,7 @@ Video games, game culture and game design — play, as reported. All excerpt + l
 | 481 | GamingOnLinux | GamingOnLinux | https://www.gamingonlinux.com/article_rss.php | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit GamingOnLinux | 2026-12-08 |
 | 482 | Boiling Steam | Boiling Steam | https://boilingsteam.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Boiling Steam | 2026-12-08 |
 | 542 | GamesRadar | GamesRadar | https://www.gamesradar.com/feeds.xml | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit GamesRadar | 2026-12-09 |
+| 623 | GameSpot | GameSpot (Fandom) | https://www.gamespot.com/feeds/mashup/ | **EXCERPT + LINK** — commercial, all rights reserved (safe default; terms unreachable 403); mashup feed, news feed already listed (latest 2026-12-12) | Link back; credit GameSpot | 2026-12-11 |
 
 ---
 
@@ -965,6 +979,7 @@ Robotics — machines that move, build and work alongside us. All excerpt + link
 | 484 | RoboticsTomorrow | RoboticsTomorrow | https://www.roboticstomorrow.com/rss/news | **EXCERPT + LINK** — commercial, all rights reserved; occasional vendor eBook/promo items | Link back; credit RoboticsTomorrow | 2026-12-08 |
 | 524 | Robohub | Robohub | https://robohub.org/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Robohub | 2026-12-09 |
 | 525 | Robotics Business Review | Robotics Business Review | https://www.roboticsbusinessreview.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Robotics Business Review | 2026-12-09 |
+| 624 | TechRepublic — Robotics | TechRepublic (TechnologyAdvice) | https://www.techrepublic.com/rssfeeds/topic/robotics/ | **EXCERPT + LINK** — commercial, all rights reserved; robotics topic feed (latest 2026-12-11) | Link back; credit TechRepublic | 2026-12-11 |
 
 ---
 
@@ -1033,6 +1048,8 @@ Aviation and aerospace — aircraft, rockets and the machines that fly. All exce
 | 530 | NASA Aeronautics | NASA | https://www.nasa.gov/aeronautics/feed/ | **FULL TEXT** — US government public domain; credit NASA, do not imply endorsement | Credit NASA | 2026-12-09 |
 | 531 | FlightGlobal | FlightGlobal | https://www.flightglobal.com/rss | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit FlightGlobal | 2026-12-09 |
 | 532 | AirlineGeeks | AirlineGeeks | https://airlinegeeks.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit AirlineGeeks | 2026-12-09 |
+| 625 | The Air Current | The Air Current | https://theaircurrent.com/feed/ | **EXCERPT + LINK** — all rights reserved; aviation (latest 2026-12-09) | Link back; credit The Air Current | 2026-12-11 |
+| 626 | AeroTime | AeroTime | https://www.aerotime.aero/feed | **EXCERPT + LINK** — terms forbid republication without permission (latest 2026-12-11) | Link back; credit AeroTime | 2026-12-11 |
 
 ---
 
@@ -1223,6 +1240,25 @@ Aviation and aerospace — aircraft, rockets and the machines that fly. All exce
 | Pema Chodron Foundation, Buddhistdoor Global, The Unexplained | Valid XML but 0 items (empty stub). Held. |
 | Shift Network, The Lineup, Insight Meditation Society, UCLA MARC, Mindful Schools, Paranormality Magazine | Connection drops — unverifiable. Held. |
 | Full check log | ~/workspace/goals/ctp-magazine/hidden_files/feed-candidates-dec9.md |
+
+### Checked 2026-12-11 (gravitational-well round) but NOT included (and why)
+| Feed | Reason |
+| Sky & Telescope, NASA SpaceFlight, IFLScience, Smithsonian Magazine, The Paracast, Symmetry Magazine, Starts With a Bang, APS Physics, EurekAlert, NIH News Releases, The Debrief | 403/410/404 as before — re-checked in prior rounds, still unreachable or dead. Not re-added. |
+| Wait But Why (waitbutwhy.com/feed) | Valid RSS but latest item 2025-11-25 — stale, fails the 90-day rule. |
+| Threatpost (threatpost.com/feed) | Valid RSS but latest item 2022-08-31 — the site is dormant. |
+| IEET (ieet.org/feed) | Valid RSS but latest item 2024-04-27 — stale, fails the 90-day rule. |
+| CoinDesk (coindesk.com/arc/outboundfeeds/rss/) | 429 rate-limited on two checks — feed exists but could not be verified; retry later. |
+| Lifespan-style IncompleteRead: Lion's Roar, CSS-Tricks, Universe Today | Feed fetch fails with IncompleteRead — the fetcher cannot consume them; would fail every run. |
+| Singularity Hub (singularityhub.com/feed) | Returns application/rss+xml content-type but malformed XML — the parser rejects it. Retry later. |
+| Skeptical Inquirer, Mysterious Universe, Fortean Times | Feed URL returns an HTML page, not a feed. |
+| SETI Institute, The Planetary Society, Audubon, BBC Wildlife, IGN, AINonline, UFOs and Nukes, The Nature Conservancy, TechRadar, DZone, Empire, Aviation Week, Robotics Tomorrow, VRScout | 404 on the feed path tried. |
+| NPR Health, The New Stack, The Lancet, SitePoint | 403 — server blocks automated checks. |
+| WWF, Haunted Magazine, BMJ, The Ghost Howls, VRFocus | Connection dropped (RemoteDisconnected) on repeated checks. |
+| Sophos Naked Security | Timed out. |
+| UFO Evidence (ufoevidence.org/feed) | Connection dropped (RemoteDisconnected). |
+| NEJM (nejm.org eTOC feed) | Returns XML but 0 items parse — unusable as a feed. |
+| Bitcoin Magazine /feed, InfoQ /feed, The Block /feed | URL variants of feeds already listed (bitcoinmagazine.com/.rss/full/, feed.infoq.com/, theblock.co/rss.xml) — same publisher feed, not added twice. |
+| Ars Technica main feed, Wired main feed, GameSpot mashup feed | ADDED (#613, #615, #623) — broader than the already-listed topic feeds (Ars science, Wired science, GameSpot news); the fetcher dedups by link so no duplicate pages. |
 
 ## Topics with NO dedicated feed — stated, not forced
 
