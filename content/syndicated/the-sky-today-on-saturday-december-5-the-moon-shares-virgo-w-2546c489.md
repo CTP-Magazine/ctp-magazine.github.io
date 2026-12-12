@@ -7,7 +7,7 @@ topic: space
 class: "EXCERPT + LINK"
 original_url: "https://www.astronomy.com/observing/the-sky-today-saturday-december-5-2026/"
 site: "https://www.astronomy.com/"
-teaser: "Looking for a sky event this week? Check out our full Sky This Week column. December 4: Elliptical galaxy NGC 7426 Venus remains a bright morning star, rising some 3.5 hours before dawn in eastern Virgo, about 7.7° east of the Maiden’s luminary, Spica. The Moon passes 7° south of Venus at 6 A.M. …"
+teaser: "Looking for a sky event this week? Check out our full Sky This Week column. December 4: Elliptical galaxy NGC 7426 Venus remains a bright morning star, rising some 3.5 hours before dawn in eastern Virgo, about 7.7° east of the Maiden's luminary, Spica. The Moon passes 7° south of Venus at 6 A.M. …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-sky-today-on-saturday-december-5-the-moon-shares-virgo-w-2546c489/Musica-delicia-nostra-sed-suavior-illa-est-Cantitet-in-juvenum-si-quoqs-Virgo-ch.jpg"
 image_credit: "Heyden, Johann van der. Illustrateur"
@@ -18,6 +18,8 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.astronomy.com/">Astronomy (Kalmbach)</a> &middot; December 5, 2026 &middot; via Astronomy Magazine</p>
 
-<p>Looking for a sky event this week? Check out our full Sky This Week column. December 4: Elliptical galaxy NGC 7426 Venus remains a bright morning star, rising some 3.5 hours before dawn in eastern Virgo, about 7.7° east of the Maiden’s luminary, Spica. The Moon passes 7° south of Venus at 6 A.M. EST, setting up Continue reading &quot;The Sky Today on Saturday, December 5: The Moon shares Virgo with Venus&quot; The post The Sky Today on Saturday, December 5: The Moon shares Virgo with Venus appeared first on Astronomy Magazine .</p>
+<p>Looking for a sky event this week? Check out our full Sky This Week column. December 4: Elliptical galaxy NGC 7426 Venus remains a bright morning star, rising some 3.5 hours before dawn in eastern Virgo, about 7.7° east of the Maiden&#x27;s luminary, Spica.</p>
+
+<p>The Moon passes 7° south of Venus at 6 A.M. EST, setting up</p>
 
 <p class="synd-source">Originally published by <a href="https://www.astronomy.com/">Astronomy (Kalmbach)</a>. Read the full story at <a href="https://www.astronomy.com/observing/the-sky-today-saturday-december-5-2026/">Astronomy (Kalmbach)</a>.</p>

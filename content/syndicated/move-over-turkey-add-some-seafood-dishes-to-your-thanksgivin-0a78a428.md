@@ -48,7 +48,7 @@ image_source_label: "Wikimedia Commons"
 
 
 <div class="c-field c-field--name-field-file-caption-formatted c-field--type-text-long c-field--label-hidden">
-<div class="c-field__content"><div class="c-field__item"><p>Perhaps some baked oysters and other easy seafood dishes can become part of your Thanksgiving tradition? <span class="credit">(Image credit: Heather Soulen/NOAA Fisheries)</span></p></div></div></div>
+<div class="c-field__content"><div class="c-field__item"><p>Perhaps some baked oysters and other easy seafood dishes can become part of your Thanksgiving tradition? &lt;span class=&quot;credit&quot;&gt;(Image credit: Heather Soulen/NOAA Fisheries)&lt;/span&gt;</p></div></div></div>
 </div>
 <div class="image-download"><a class="image-download-link" href="https://www.noaa.gov/media/image_download/8d8b21a0-0944-4c28-8a5d-492c50b71b22">Download Image</a></div>
 </div>

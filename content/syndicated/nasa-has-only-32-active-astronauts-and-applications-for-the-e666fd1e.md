@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.spacedaily.com/">SpaceDaily</a> &middot; December 2, 2026 &middot; via Space Daily</p>
 
-<p>NASA opened the vacancy on November 7 and stops taking applications at 11:59 p.m. Eastern on Thursday, December 3. The last call drew more than 8,000 applications and 10 were selected, and the corps has shrunk since 2021, when it had 44 flight-ready astronauts. The post NASA has only 32 active astronauts, and applications for the next class, who NASA says could live and work at its planned Moon Base, close on December 3 appeared first on Space Daily .</p>
+<p>NASA opened the vacancy on November 7 and stops taking applications at 11:59 p.m. Eastern on Thursday, December 3. The last call drew more than 8,000 applications and 10 were selected, and the corps has shrunk since 2021, when it had 44 flight-ready astronauts.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.spacedaily.com/">SpaceDaily</a>. Read the full story at <a href="https://spacedaily.com/nasa-astronaut-applications-2026-moon-base/">SpaceDaily</a>.</p>

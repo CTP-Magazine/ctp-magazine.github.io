@@ -12,6 +12,6 @@ draft: false
 ---
 <p class="synd-byline">From <a href="https://aerospaceamerica.aiaa.org/">AIAA</a> &middot; December 4, 2026 &middot; via Aerospace America</p>
 
-<p>The Griffin-1 mission to the moon, scheduled for launch in January, is set to include a number of firsts, like the largest commercial payload ever sent to the lunar surface and the first U.S. rover to traverse the lunar surface since Apollo. Griffin-1, which NASA also refers to as Moon Base II, is the latest [...]</p>
+<p>The Griffin-1 mission to the moon, scheduled for launch in January, is set to include a number of firsts, like the largest commercial payload ever sent to the lunar surface and the first U.S. rover to traverse the lunar surface since Apollo. Griffin-1, which NASA also refers to as Moon Base II, is the latest […]</p>
 
 <p class="synd-source">Originally published by <a href="https://aerospaceamerica.aiaa.org/">AIAA</a>. Read the full story at <a href="https://aerospaceamerica.aiaa.org/voyagers-griffin-1-set-to-mark-largest-commercial-lunar-payload-first-u-s-lunar-rover-in-decades/">AIAA</a>.</p>

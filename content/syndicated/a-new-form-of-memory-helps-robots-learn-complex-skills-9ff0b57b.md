@@ -7,7 +7,7 @@ topic: technology-ai
 class: "FULL TEXT"
 original_url: "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
 site: "https://news.mit.edu/"
-teaser: "If “to err is human,” you could say robots are superhuman. They’re more error-prone than we are, even when tasked with things like home and factory chores that we might consider easy. One reason for these mistakes is that robots struggle to extract relevant details from the past and act on them in …"
+teaser: "If \"to err is human,\" you could say robots are superhuman. They're more error-prone than we are, even when tasked with things like home and factory chores that we might consider easy. One reason for these mistakes is that robots struggle to extract relevant details from the past and act on them in …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-new-form-of-memory-helps-robots-learn-complex-skills-9ff0b57b/Khandaker-Abdul-Muktadir-at-BGMEA-Complex-industrial-employment-and-skills-devel.jpg"
 image_credit: "Press Information Department"

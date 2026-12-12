@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.nsf.gov/">US National Science Foundation</a> &middot; December 7, 2026 &middot; via NSF News</p>
 
-The U.S. National Science Foundation today announced the NSF Accelerated Bachelor's to PhD (NSF AccelPhD) program. This pilot initiative will support innovative bachelor's-to-doctorate pathways that enable students to earn both degrees in six years…
+<p>The U.S. National Science Foundation today announced the NSF Accelerated Bachelor&#x27;s to PhD (NSF AccelPhD) program. This pilot initiative will support innovative bachelor&#x27;s-to-doctorate pathways that enable students to earn both degrees in six years…</p>
 
 <p class="synd-source">Originally published by <a href="https://www.nsf.gov/">US National Science Foundation</a>. Read the original at <a href="https://www.nsf.gov/news/nsf-launches-accelerated-bachelors-phd-program-fast-track">US National Science Foundation</a>.</p>

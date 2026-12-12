@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://noirlab.edu/public/news/">NSF NOIRLab</a> &middot; December 1, 2026 &middot; via NOIRLab News</p>
 
-The night sky holds far more than our eyes can see. Stars emerge inside clouds of dust, stellar explosions leave behind extraordinary remnants, and colliding galaxies trigger new generations of stars. Using previously unreleased images from NSF NOIRLab, funded by the U.S. National Science Foundation, Exploring the Hidden Universe invites students, educators, and curious explorers to discover these cosmic stories through the many different types of light that reach us from space.
+<p>The night sky holds far more than our eyes can see. Stars emerge inside clouds of dust, stellar explosions leave behind extraordinary remnants, and colliding galaxies trigger new generations of stars. Using previously unreleased images from NSF NOIRLab, funded by the U.S. National Science Foundation, Exploring the Hidden Universe invites students, educators, and curious explorers to discover these cosmic stories through the many different types of light that reach us from space.</p>
 
 <p class="synd-source">Originally published by <a href="https://noirlab.edu/public/news/">NSF NOIRLab</a>. Read the original at <a href="http://noirlab.edu/public/news/noirlab2630/">NSF NOIRLab</a>.</p>

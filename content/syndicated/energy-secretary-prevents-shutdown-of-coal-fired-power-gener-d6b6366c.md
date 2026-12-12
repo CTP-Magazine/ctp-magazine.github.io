@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.energy.gov/">US Department of Energy</a> &middot; December 1, 2026 &middot; via US Department of Energy — main news</p>
 
-Emergency order addresses grid reliability concerns and reduces the risk and costs of blackouts.
+<p>Emergency order addresses grid reliability concerns and reduces the risk and costs of blackouts.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.energy.gov/">US Department of Energy</a>. Read the original at <a href="https://www.energy.gov/articles/energy-secretary-prevents-shutdown-coal-fired-power-generation-florida">US Department of Energy</a>.</p>

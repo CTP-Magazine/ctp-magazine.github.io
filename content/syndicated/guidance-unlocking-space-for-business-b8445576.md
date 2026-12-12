@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a> &middot; December 8, 2026 &middot; via UK Space Agency</p>
 
-Unlocking Space for Business is a UK Space Agency programme supporting companies to deliver operational, customer and environmental benefits through the use of innovative satellite data and services.
+<p>Unlocking Space for Business is a UK Space Agency programme supporting companies to deliver operational, customer and environmental benefits through the use of innovative satellite data and services.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a>. Read the original at <a href="https://www.gov.uk/government/publications/unlocking-space-for-business">UK Space Agency</a>.</p>

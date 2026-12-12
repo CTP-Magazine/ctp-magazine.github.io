@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a> &middot; November 30, 2026 &middot; via UK Space Agency</p>
 
-Unlocking Space for Investment is a UK Space Agency programme to drive private investment and growth in the UK space sector, and to boost economic prosperity.
+<p>Unlocking Space for Investment is a UK Space Agency programme to drive private investment and growth in the UK space sector, and to boost economic prosperity.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a>. Read the original at <a href="https://www.gov.uk/government/publications/unlocking-space-for-investment">UK Space Agency</a>.</p>

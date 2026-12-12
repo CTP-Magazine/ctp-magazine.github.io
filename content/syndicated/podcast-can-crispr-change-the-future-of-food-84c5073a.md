@@ -7,11 +7,11 @@ topic: nbic
 class: "FULL TEXT"
 original_url: "https://www.nsf.gov/news/podcast-can-crispr-change-future-food"
 site: "https://www.nsf.gov/"
-teaser: "U.S. National Science Foundation-supported researcher Yiping Qi discusses the development of a CRISPR-combo system and how his lab is using it to transform perennial crops..."
+teaser: "U.S. National Science Foundation-supported researcher Yiping Qi discusses the development of a CRISPR-combo system and how his lab is using it to transform perennial crops…"
 draft: false
 ---
 <p class="synd-byline">From <a href="https://www.nsf.gov/">US National Science Foundation</a> &middot; November 30, 2026 &middot; via NSF News</p>
 
-U.S. National Science Foundation-supported researcher Yiping Qi discusses the development of a CRISPR-combo system and how his lab is using it to transform perennial crops...
+<p>U.S. National Science Foundation-supported researcher Yiping Qi discusses the development of a CRISPR-combo system and how his lab is using it to transform perennial crops…</p>
 
 <p class="synd-source">Originally published by <a href="https://www.nsf.gov/">US National Science Foundation</a>. Read the original at <a href="https://www.nsf.gov/news/podcast-can-crispr-change-future-food">US National Science Foundation</a>.</p>

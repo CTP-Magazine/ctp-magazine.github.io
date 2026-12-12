@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://blogs.esa.int/blog/2013/12/12/rocket-science-blog/"
 site: "https://blogs.esa.int/"
-teaser: "What’s happening at ESA’s Operations Centre"
+teaser: "What's happening at ESA's Operations Centre"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/rocket-science-blog-9b834e5e/Lambda-rocket-at-National-Museum-of-Nature-and-Science-4.jpg"
 image_credit: "Syced"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://blogs.esa.int/">European Space Agency</a> &middot; December 12, 2013 &middot; via ESA Blogs</p>
 
-<p><!--:en-->What&#8217;s happening at ESA&#8217;s Operations Centre<!--:--></p>
+<p>&lt;!--:en--&gt;What&#x27;s happening at ESA&#x27;s Operations Centre&lt;!--:--&gt;</p>
 
 <p class="synd-source">Originally published by <a href="https://blogs.esa.int/">European Space Agency</a>. Read the original at <a href="https://blogs.esa.int/blog/2013/12/12/rocket-science-blog/">European Space Agency</a>.</p>

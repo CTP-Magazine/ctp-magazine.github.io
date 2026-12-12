@@ -12,6 +12,8 @@ draft: false
 ---
 <p class="synd-byline">From <a href="https://feed.infoq.com/">InfoQ</a> &middot; December 8, 2026 &middot; via InfoQ</p>
 
-<p>Google has enhanced its browser-based Android development environment, Google AI Studio, to enable generating production-ready Kotlin Android apps featuring data persistence, user authentication, and AI capabilities. Based on a user&#x27;s prompt, the Google AI Studio build agent generates clean, idiomatic Kotlin code and configures the necessary Google services. By Sergio De Simone</p>
+<p>Google has enhanced its browser-based Android development environment, Google AI Studio, to enable generating production-ready Kotlin Android apps featuring data persistence, user authentication, and AI capabilities. Based on a user&#x27;s prompt, the Google AI Studio build agent generates clean, idiomatic Kotlin code and configures the necessary Google services.</p>
+
+<p>By Sergio De Simone</p>
 
 <p class="synd-source">Originally published by <a href="https://feed.infoq.com/">InfoQ</a>. Read the full story at <a href="https://www.infoq.com/news/2026/12/google-ai-studio-full-stack-apps/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</a>.</p>

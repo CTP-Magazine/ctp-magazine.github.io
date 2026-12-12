@@ -7,7 +7,7 @@ topic: ufo
 class: "EXCERPT + LINK"
 original_url: "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-218"
 site: "https://www.twz.com/"
-teaser: "The AI came for us... That's how it all began... The post Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week appeared first on TWZ ."
+teaser: "The AI came for us… That's how it all began…"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/bunker-talk-let-s-talk-about-all-the-things-we-did-and-didn-dffd280c/The-Woman-Who-Did-BL-012627g8-both-covers-and-spine-Beardsley.jpg"
 image_credit: "Wikimedia Commons contributor"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.twz.com/">The War Zone (Recurrent)</a> &middot; December 4, 2026 &middot; via The War Zone</p>
 
-<p>The AI came for us... That&#x27;s how it all began... The post Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week appeared first on TWZ .</p>
+<p>The AI came for us… That&#x27;s how it all began…</p>
 
 <p class="synd-source">Originally published by <a href="https://www.twz.com/">The War Zone (Recurrent)</a>. Read the full story at <a href="https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-218">The War Zone (Recurrent)</a>.</p>

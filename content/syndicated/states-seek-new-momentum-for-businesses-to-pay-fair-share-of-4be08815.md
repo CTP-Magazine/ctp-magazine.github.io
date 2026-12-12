@@ -7,7 +7,7 @@ topic: health-wellness
 class: "FULL TEXT"
 original_url: "https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/"
 site: "https://kffhealthnews.org/"
-teaser: "California may become the latest state to take a shot at penalizing companies with large numbers of workers enrolled in Medicaid as it tries to mitigate cuts from Republicans’ One Big Beautiful Bill Act. Gov.-elect Xavier Becerra, a Democrat who led the Department of Health and Human Services under …"
+teaser: "California may become the latest state to take a shot at penalizing companies with large numbers of workers enrolled in Medicaid as it tries to mitigate cuts from Republicans' One Big Beautiful Bill Act. Gov.-elect Xavier Becerra, a Democrat who led the Department of Health and Human Services under …"
 draft: false
 ---
 <p class="synd-byline">From <a href="https://kffhealthnews.org/">KFF Health News</a> &middot; December 7, 2026 &middot; via KFF Health News</p>

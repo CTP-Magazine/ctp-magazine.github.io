@@ -7,7 +7,7 @@ topic: consciousness
 class: "FULL TEXT"
 original_url: "https://theconversation.com/israel-looks-set-for-a-new-prime-minister-but-the-big-election-story-is-still-the-sidelining-of-arabs-298099"
 site: "https://theconversation.com/us/"
-teaser: "New Prime Minister Gadi Eisenkot arrives to vote at a polling station during Israel's general elections on Oct. 27, 2026. Amir Levy/Getty Images More than a month after Israel’s first elections since the outbreak of war in Gaza in 2023, drawn-out coalition talks have finally produced a breakthrough …"
+teaser: "New Prime Minister Gadi Eisenkot arrives to vote at a polling station during Israel's general elections on Oct. 27, 2026. Amir Levy/Getty Images More than a month after Israel's first elections since the outbreak of war in Gaza in 2023, drawn-out coalition talks have finally produced a breakthrough …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/israel-looks-set-for-a-new-prime-minister-but-the-big-electi-06a5f330/Photograph-of-Tables-Decorated-with-Sculptures-by-Artist-Malcolm-Moran-Set-Up-in.jpg"
 image_credit: "Unknown authorUnknown author or not provided"

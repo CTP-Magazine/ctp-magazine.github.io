@@ -18,6 +18,8 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://noirlab.edu/public/news/">NSF NOIRLab</a> &middot; September 8, 2026 &middot; via NOIRLab News</p>
 
-An international team of astronomers has discovered the most distant progenitor to a galaxy supercluster ever. The discovery supports existing theories of how galaxy clusters evolve, and reveals how they are connected to the larger cosmic web. The study relies largely on data from the ODIN survey, conducted with the U.S. Department of Energy-fabricated Dark Energy Camera on the U.S. National Science Foundation Víctor M. Blanco 4-meter Telescope in Chile.
+<p>An international team of astronomers has discovered the most distant progenitor to a galaxy supercluster ever. The discovery supports existing theories of how galaxy clusters evolve, and reveals how they are connected to the larger cosmic web. The study relies largely on data from the ODIN survey, conducted with the U.S. Department of Energy-fabricated Dark Energy Camera on the U.S. National Science Foundation Víctor M.</p>
+
+<p>Blanco 4-meter Telescope in Chile.</p>
 
 <p class="synd-source">Originally published by <a href="https://noirlab.edu/public/news/">NSF NOIRLab</a>. Read the original at <a href="http://noirlab.edu/public/news/noirlab2622/">NSF NOIRLab</a>.</p>

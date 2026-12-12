@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/"
 site: "https://www.nasa.gov/"
-teaser: "Photo of Dr. Lori Glaze Credit: NASA Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight …"
+teaser: "Photo of Dr. Lori Glaze Credit: NASA Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA's human spaceflight …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-73369351/NASA-human-computers-1981-staff-photo-Katherine-Peddrew-on-left.jpg"
 image_credit: "NASA"

@@ -7,7 +7,7 @@ topic: environment-climate
 class: "FULL TEXT"
 original_url: "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/"
 site: "https://www.nasa.gov/earth/"
-teaser: "Earth Observatory Science Earth Observatory Nor’easter Churns Atlantic… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections …"
+teaser: "Earth Observatory Science Earth Observatory Nor'easter Churns Atlantic… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections …"
 draft: false
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/earth/">NASA</a> &middot; December 1, 2026 &middot; via NASA Earth</p>

@@ -12,6 +12,6 @@ draft: false
 ---
 <p class="synd-byline">From <a href="https://www.energy.gov/">US Department of Energy</a> &middot; November 19, 2026 &middot; via US Department of Energy — main news</p>
 
-Statement on the strategic importance of transatlantic energy cooperation in advancing national security, economic prosperity, industrial competitiveness, and access to affordable, reliable energy.
+<p>Statement on the strategic importance of transatlantic energy cooperation in advancing national security, economic prosperity, industrial competitiveness, and access to affordable, reliable energy.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.energy.gov/">US Department of Energy</a>. Read the original at <a href="https://www.energy.gov/articles/joint-statement-us-energy-secretary-chris-wright-and-polish-energy-minister-milosz-motyka">US Department of Energy</a>.</p>

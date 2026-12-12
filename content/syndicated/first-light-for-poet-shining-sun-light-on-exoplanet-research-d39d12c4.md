@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.eso.org/public/news/">European Southern Observatory</a> &middot; April 9, 2026 &middot; via ESO News</p>
 
-The Paranal solar ESPRESSO Telescope (PoET), installed at the European Southern Observatory&#39;s (ESO&#39;s) Paranal site in Chile, has made its first observations. The telescope will work with ESO&#39;s ESPRESSO instrument to study the Sun in detail. Described as a solar telescope for planet hunters, PoET aims to understand how the variation in the light from stars like the Sun can mask the presence of planets orbiting them, helping us in our search for worlds outside the Solar System.
+<p>The Paranal solar ESPRESSO Telescope (PoET), installed at the European Southern Observatory&#x27;s (ESO&#x27;s) Paranal site in Chile, has made its first observations. The telescope will work with ESO&#x27;s ESPRESSO instrument to study the Sun in detail. Described as a solar telescope for planet hunters, PoET aims to understand how the variation in the light from stars like the Sun can mask the presence of planets orbiting them, helping us in our search for worlds outside the Solar System.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.eso.org/public/news/">European Southern Observatory</a>. Read the original at <a href="https://www.eso.org/public/news/eso2605/">European Southern Observatory</a>.</p>

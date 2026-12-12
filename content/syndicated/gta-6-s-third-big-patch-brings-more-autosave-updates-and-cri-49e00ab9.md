@@ -7,11 +7,11 @@ topic: gaming
 class: "EXCERPT + LINK"
 original_url: "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes"
 site: "https://www.eurogamer.net/"
-teaser: "Rockstar just released a new Grand Theft Auto 6 patch to address even more auto save bugs, and crucially, tackle several progress blockers in some of the game's biggest missions. Read more"
+teaser: "Rockstar just released a new Grand Theft Auto 6 patch to address even more auto save bugs, and crucially, tackle several progress blockers in some of the game's biggest missions."
 draft: false
 ---
 <p class="synd-byline">From <a href="https://www.eurogamer.net/">Eurogamer</a> &middot; December 8, 2026 &middot; via Eurogamer</p>
 
-<p>Rockstar just released a new Grand Theft Auto 6 patch to address even more auto save bugs, and crucially, tackle several progress blockers in some of the game&#x27;s biggest missions. Read more</p>
+<p>Rockstar just released a new Grand Theft Auto 6 patch to address even more auto save bugs, and crucially, tackle several progress blockers in some of the game&#x27;s biggest missions.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.eurogamer.net/">Eurogamer</a>. Read the full story at <a href="https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes">Eurogamer</a>.</p>

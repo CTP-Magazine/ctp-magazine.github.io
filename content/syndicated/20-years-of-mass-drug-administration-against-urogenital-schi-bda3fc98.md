@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/plosntds/article?id=10.1371/journal.pnt
 site: "https://journals.plos.org/plosntds/"
 teaser: "by Stefanie Knopp, Norbert J. van Dijk, Naomi C. Ndum, Tom Pennance, Mohammed N. Ali, Khamis R. Suleiman, Matthew Denwood, Saleh Juma, Shaali M. Ame, Aidan M. Emery, Bonnie L. Webster, Luc E. Coffeng, Said M. Ali Background On the Zanzibar islands, Tanzania, mass drug administration (MDA) with …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/20-years-of-mass-drug-administration-against-urogenital-schi-bda3fc98/Pacific-Partnership-2023-Medical-Staff-Participate-in-Lymphatic-Filariasis-Mass-.jpg"
+image_credit: "U.S. Navy photo by Petty Officer 2nd Class Deirdre Marsac"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APacific_Partnership_2023_Medical_Staff_Participate_in_Lymphatic_Filariasis_Mass_Drug_Administration_Event_%288029057%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/plosntds/">PLOS</a> &middot; December 7, 2026 &middot; via PLOS Neglected Tropical Diseases</p>
 

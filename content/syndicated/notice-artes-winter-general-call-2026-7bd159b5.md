@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a> &middot; December 4, 2026 &middot; via UK Space Agency</p>
 
-Call for Applications: UK National Delegate support for the UK Space Agency  Advanced Research in Telecommunications Systems Winter General Call 2026
+<p>Call for Applications: UK National Delegate support for the UK Space Agency Advanced Research in Telecommunications Systems Winter General Call 2026</p>
 
 <p class="synd-source">Originally published by <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a>. Read the original at <a href="https://www.gov.uk/government/publications/artes-winter-general-call-2026">UK Space Agency</a>.</p>

@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://www.nasa.gov/image-article/artemis-iii-sls-core-stage-joins-boosters-at-kennedy/"
 site: "https://www.nasa.gov/missions/artemis/"
-teaser: "The SLS (Space Launch System) core stage is lifted from the transfer aisle of the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Thursday, Oct. 22, 2026. NASA/Sean Cannon The SLS (Space Launch System) core stage is lifted from the transfer aisle of the Vehicle Assembly …"
+teaser: "The SLS (Space Launch System) core stage is lifted from the transfer aisle of the Vehicle Assembly Building at NASA's Kennedy Space Center in Florida on Thursday, Oct. 22, 2026. NASA/Sean Cannon The SLS (Space Launch System) core stage is lifted from the transfer aisle of the Vehicle Assembly …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/artemis-iii-sls-core-stage-joins-boosters-at-kennedy-47cde176/Artemis-III-SLS-Core-Stage-Integration-KSC-20261026-PH-FMX01-0004-.jpg"
 image_credit: "NASA Kennedy Space Center / NASA/Frank Michaux"

@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a> &middot; December 4, 2026 &middot; via UK Space Agency</p>
 
-Details on open funding opportunities from the UK Space Agency, the space sector, academic, education and community partners.
+<p>Details on open funding opportunities from the UK Space Agency, the space sector, academic, education and community partners.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a>. Read the original at <a href="https://www.gov.uk/guidance/apply-for-funding-academic-community-and-educational">UK Space Agency</a>.</p>

@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://science.nasa.gov/earth/earth-observatory/the-pacifics-busy-storm-season/"
 site: "https://www.nasa.gov/technology/"
-teaser: "Earth Observatory Science Earth Observatory The Pacific’s Busy Storm Season Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content …"
+teaser: "Earth Observatory Science Earth Observatory The Pacific's Busy Storm Season Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-pacific-s-busy-storm-season-f52119c7/The-Pacific-s-Busy-Storm-Season-1507343-storminfa-tmo-20261030-.jpg"
 image_credit: "NASA"

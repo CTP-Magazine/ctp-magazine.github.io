@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/">NASA</a> &middot; December 3, 2026 &middot; via NASA Image of the Day</p>
 
-In 2026, two additional International Space Station Roll-Out Solar Arrays (IROSAs) were deployed, increasing power for research and operations by more than 160kW.
+<p>In 2026, two additional International Space Station Roll-Out Solar Arrays (IROSAs) were deployed, increasing power for research and operations by more than 160kW.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.nasa.gov/">NASA</a>. Read the original at <a href="https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/">NASA</a>.</p>

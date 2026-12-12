@@ -7,11 +7,11 @@ topic: cryptocurrency-blockchain
 class: "EXCERPT + LINK"
 original_url: "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop"
 site: "https://decrypt.co/"
-teaser: "Google’s latest image model introduces editable layers, precise color and typography controls, and more as the AI image generation race shifts toward professional design and editing."
+teaser: "Google's latest image model introduces editable layers, precise color and typography controls, and more as the AI image generation race shifts toward professional design and editing."
 draft: false
 ---
 <p class="synd-byline">From <a href="https://decrypt.co/">Decrypt</a> &middot; December 8, 2026 &middot; via Decrypt</p>
 
-<p>Google’s latest image model introduces editable layers, precise color and typography controls, and more as the AI image generation race shifts toward professional design and editing.</p>
+<p>Google&#x27;s latest image model introduces editable layers, precise color and typography controls, and more as the AI image generation race shifts toward professional design and editing.</p>
 
 <p class="synd-source">Originally published by <a href="https://decrypt.co/">Decrypt</a>. Read the full story at <a href="https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop">Decrypt</a>.</p>

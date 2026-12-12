@@ -7,7 +7,7 @@ topic: nbic
 class: "FULL TEXT"
 original_url: "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014999"
 site: "https://journals.plos.org/ploscompbiol/"
-teaser: "by Sander van Bree, Malin Styrnal, Martin N. Hebart Noise ceilings estimated from a dataset’s split-half reliability offer a powerful way to quantify how much variance a model can in principle explain given the noise in the dataset, allowing researchers to assess model performance relative to an …"
+teaser: "by Sander van Bree, Malin Styrnal, Martin N. Hebart Noise ceilings estimated from a dataset's split-half reliability offer a powerful way to quantify how much variance a model can in principle explain given the noise in the dataset, allowing researchers to assess model performance relative to an …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-much-variance-does-your-model-explain-a-clarifying-note-520e951f/Rebuilding-Zion-Lodge-after-fire-of-January-28-1966-walls-and-ceilings-of-much-o.jpg"
 image_credit: "Carl E. Jepson"

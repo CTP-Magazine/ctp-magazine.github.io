@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://blogs.esa.int/blog/2013/12/12/luca-parmitanos-blog/"
 site: "https://blogs.esa.int/"
-teaser: "Follow ESA astronaut Luca Parmitano’s Beyond mission to the International Space Station"
+teaser: "Follow ESA astronaut Luca Parmitano's Beyond mission to the International Space Station"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/luca-parmitano-s-blog-71109170/ISS-Expedition-36-Luca-Parmitano-performs-experiment.jpg"
 image_credit: "NASA"

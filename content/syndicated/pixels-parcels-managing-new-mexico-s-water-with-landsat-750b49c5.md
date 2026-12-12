@@ -7,7 +7,7 @@ topic: environment-climate
 class: "FULL TEXT"
 original_url: "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/"
 site: "https://www.nasa.gov/earth/"
-teaser: "1 min read Pixels & Parcels – Managing New Mexico’s Water with Landsat Earth (ESD) Earth Explore Explore Earth Science Agriculture Air Quality Climate Change Drought Freshwater Life on Earth Severe Storms Snow and Ice The Global Ocean The Ozone Hole Science at Work Earth Science at Work Technology …"
+teaser: "1 min read Pixels & Parcels – Managing New Mexico's Water with Landsat Earth (ESD) Earth Explore Explore Earth Science Agriculture Air Quality Climate Change Drought Freshwater Life on Earth Severe Storms Snow and Ice The Global Ocean The Ozone Hole Science at Work Earth Science at Work Technology …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/pixels-parcels-managing-new-mexico-s-water-with-landsat-750b49c5/Pixels-Parcels-Managing-New-Mexico-s-Water-with-Landsat-SVS15122-.jpg"
 image_credit: "NASA's Scientific Visualization Studio - eMITS/Chris Burns"

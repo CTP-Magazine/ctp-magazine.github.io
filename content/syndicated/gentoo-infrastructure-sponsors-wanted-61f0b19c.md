@@ -18,6 +18,12 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.gentoo.org/">Gentoo</a> &middot; October 7, 2026 &middot; via Gentoo</p>
 
-<p>EDIT 2026/10/18: To speed up the process, please include critical details in your initial email to infra@gentoo.org. The Gentoo Infra team have received offers with poor connectivity or lacking public IPs, and we strive to be good neighbor in any sponsored environment. Gentoo Linux is made possible by many community donations and sponsors, together with the enthusiastic work of our developers. Unfortunately, this year several long-running sponsors were unable to continue their prior support, and at the moment we are looking for replacements. Are you or your organization interested in supporting Gentoo via an infrastructure sponsorship? There are many ways to do that, ranging from providing rack space or servers in a data center to donating server hardware; details and typical arrangements are described on a wiki page of the Infrastructure project. Partnerships with organizations aligning with Gentoo’s goals are strongly preferred. We can be reached at infra@gentoo.org. Please help us continue to provide the best source-based Linux distribution ever!</p>
+<p>EDIT 2026/10/18: To speed up the process, please include critical details in your initial email to infra@gentoo.org. The Gentoo Infra team have received offers with poor connectivity or lacking public IPs, and we strive to be good neighbor in any sponsored environment.</p>
+
+<p>Gentoo Linux is made possible by many community donations and sponsors, together with the enthusiastic work of our developers. Unfortunately, this year several long-running sponsors were unable to continue their prior support, and at the moment we are looking for replacements.</p>
+
+<p>Are you or your organization interested in supporting Gentoo via an infrastructure sponsorship? There are many ways to do that, ranging from providing rack space or servers in a data center to donating server hardware; details and typical arrangements are described on a wiki page of the Infrastructure project.</p>
+
+<p>Partnerships with organizations aligning with Gentoo&#x27;s goals are strongly preferred. We can be reached at infra@gentoo.org. Please help us continue to provide the best source-based Linux distribution ever!</p>
 
 <p class="synd-source">Originally published by <a href="https://www.gentoo.org/">Gentoo</a>. Read the full story at <a href="https://www.gentoo.org/news/2026/10/07/infrastructure-sponsors-wanted.html">Gentoo</a>.</p>

@@ -9,6 +9,12 @@ original_url: "https://changelog.com/podcast/692"
 site: "https://changelog.com/"
 teaser: "MG, founder and CEO of WorkOS, is back to talk about leading a company through what DHH called a seminal moment in computing. He explains Atlas, the AI coworker WorkOS built for itself and then launched, why agents will soon choose and sign up for your tech stack, and why this moment feels closer …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-seminal-moment-in-computing-1cd82e46/Seminal-vesicle.jpg"
+image_credit: "Jpogi at  Wikipedia"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASeminal_vesicle.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://changelog.com/">The Changelog</a> &middot; November 20, 2026 &middot; via The Changelog</p>
 

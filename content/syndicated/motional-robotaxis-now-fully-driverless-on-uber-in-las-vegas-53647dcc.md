@@ -7,7 +7,7 @@ topic: energy-sustainability
 class: "EXCERPT + LINK"
 original_url: "https://cleantechnica.com/2026/12/05/motional-robotaxis-now-fully-driverless-on-uber-in-las-vegas/"
 site: "https://cleantechnica.com/"
-teaser: "Hyundai Motor Group-backed Motional now serves Uber customers with driverless vehicles. Uber customers can ride between hundreds of destinations, including designated pick-up points on the Las Vegas Strip and curbside service in the city’s thriving Downtown district, as well as other popular …"
+teaser: "Hyundai Motor Group-backed Motional now serves Uber customers with driverless vehicles. Uber customers can ride between hundreds of destinations, including designated pick-up points on the Las Vegas Strip and curbside service in the city's thriving Downtown district, as well as other popular …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/motional-robotaxis-now-fully-driverless-on-uber-in-las-vegas-53647dcc/090-THE-FEUDAL-SYSTEM-WAS-NOW-FULLY-ESTABLISHED.jpg"
 image_credit: "Edgar Wilson \"Bill\" Nye"
@@ -18,6 +18,8 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://cleantechnica.com/">CleanTechnica</a> &middot; December 5, 2026 &middot; via CleanTechnica</p>
 
-<p>Hyundai Motor Group-backed Motional now serves Uber customers with driverless vehicles. Uber customers can ride between hundreds of destinations, including designated pick-up points on the Las Vegas Strip and curbside service in the city’s thriving Downtown district, as well as other popular shopping, entertainment, and dining areas Riders enjoy control ... [continued] The post Motional Robotaxis Now Fully Driverless on Uber in Las Vegas appeared first on CleanTechnica .</p>
+<p>Hyundai Motor Group-backed Motional now serves Uber customers with driverless vehicles. Uber customers can ride between hundreds of destinations, including designated pick-up points on the Las Vegas Strip and curbside service in the city&#x27;s thriving Downtown district, as well as other popular shopping, entertainment, and dining areas Riders enjoy control …</p>
+
+<p>[continued]</p>
 
 <p class="synd-source">Originally published by <a href="https://cleantechnica.com/">CleanTechnica</a>. Read the full story at <a href="https://cleantechnica.com/2026/12/05/motional-robotaxis-now-fully-driverless-on-uber-in-las-vegas/">CleanTechnica</a>.</p>

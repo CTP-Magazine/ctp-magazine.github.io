@@ -7,7 +7,7 @@ topic: general
 class: "EXCERPT + LINK"
 original_url: "https://futurism.com/future-society/mole-people-nyc"
 site: "https://futurism.com/"
-teaser: "\"We go into the sewer and look for valuables.\" The post Mole People in New York City Sewers Are Reportedly Searching for Precious Metal appeared first on Futurism ."
+teaser: "\"We go into the sewer and look for valuables.\""
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/mole-people-in-new-york-city-sewers-are-reportedly-searching-926736af/Miff-Mole-Nick-s-Tavern-New-York-N.Y.-ca.-June-1946-William-P.-Gottlieb-06171-.jpg"
 image_credit: "William P. Gottlieb"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://futurism.com/">Futurism (Recurrent)</a> &middot; December 5, 2026 &middot; via Futurism</p>
 
-<p>&quot;We go into the sewer and look for valuables.&quot; The post Mole People in New York City Sewers Are Reportedly Searching for Precious Metal appeared first on Futurism .</p>
+<p>&quot;We go into the sewer and look for valuables.&quot;</p>
 
 <p class="synd-source">Originally published by <a href="https://futurism.com/">Futurism (Recurrent)</a>. Read the full story at <a href="https://futurism.com/future-society/mole-people-nyc">Futurism (Recurrent)</a>.</p>

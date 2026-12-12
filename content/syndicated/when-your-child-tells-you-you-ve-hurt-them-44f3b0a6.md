@@ -7,7 +7,7 @@ topic: mindfulness
 class: "EXCERPT + LINK"
 original_url: "https://www.mindful.org/when-your-child-tells-you-youve-hurt-them/"
 site: "https://www.mindful.org/"
-teaser: "How mindfulness can help parents stay present through shame, defensiveness, and grief. The post When Your Child Tells You You’ve Hurt Them appeared first on Mindful ."
+teaser: "How mindfulness can help parents stay present through shame, defensiveness, and grief."
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/when-your-child-tells-you-you-ve-hurt-them-44f3b0a6/MULKY-SQUARE-YOUNGSTERS-SHOW-OFF-THEIR-TATTOOS-EVERYBODY-HAS-THEM.-IT-DON-T-HURT.jpg"
 image_credit: "Kenneth Paik"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.mindful.org/">Mindful.org</a> &middot; December 5, 2026 &middot; via Mindful.org</p>
 
-<p>How mindfulness can help parents stay present through shame, defensiveness, and grief. The post When Your Child Tells You You’ve Hurt Them appeared first on Mindful .</p>
+<p>How mindfulness can help parents stay present through shame, defensiveness, and grief.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.mindful.org/">Mindful.org</a>. Read the full story at <a href="https://www.mindful.org/when-your-child-tells-you-youve-hurt-them/">Mindful.org</a>.</p>

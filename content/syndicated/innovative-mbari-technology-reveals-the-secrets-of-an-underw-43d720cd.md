@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.mbari.org/">Monterey Bay Aquarium Research Institute</a> &middot; December 3, 2026 &middot; via MBARI</p>
 
-<p>MBARI researchers recently completed a two-week expedition with the National Research Council of Italy aboard the research vessel Gaia Blu to study the Kolumbo volcano offshore of Santorini. The post Innovative MBARI technology reveals the secrets of an underwater volcano in Greece appeared first on MBARI .</p>
+<p>MBARI researchers recently completed a two-week expedition with the National Research Council of Italy aboard the research vessel Gaia Blu to study the Kolumbo volcano offshore of Santorini.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.mbari.org/">Monterey Bay Aquarium Research Institute</a>. Read the full story at <a href="https://www.mbari.org/news/innovative-mbari-technology-reveals-the-secrets-of-an-underwater-volcano-in-greece/">Monterey Bay Aquarium Research Institute</a>.</p>

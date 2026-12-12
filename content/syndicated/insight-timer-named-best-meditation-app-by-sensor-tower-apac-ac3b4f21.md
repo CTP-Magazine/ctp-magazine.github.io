@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://insighttimer.com/blog/">Insight Timer</a> &middot; March 6, 2026 &middot; via Insight Timer Blog</p>
 
-<p>Sensor Tower has recognized Insight Timer as the Best Meditation App in its 2025 APAC Awards. Insight Timer ranked as the top APAC-origin meditation app in global charts. Sensor Tower evaluated apps across the APAC region for exceptional creativity and impact in their respective categories. Sensor Tower identified Insight Timer as a leading meditation andContinue reading → The post Insight Timer Named Best Meditation App by Sensor Tower APAC Awards 2025 appeared first on Insight Timer Blog .</p>
+<p>Sensor Tower has recognized Insight Timer as the Best Meditation App in its 2025 APAC Awards. Insight Timer ranked as the top APAC-origin meditation app in global charts. Sensor Tower evaluated apps across the APAC region for exceptional creativity and impact in their respective categories. Sensor Tower identified Insight Timer as a leading meditation andContinue reading →</p>
 
 <p class="synd-source">Originally published by <a href="https://insighttimer.com/blog/">Insight Timer</a>. Read the full story at <a href="https://insighttimer.com/blog/insight-timer-named-best-meditation-app-by-sensor-tower-apac-awards-2025/">Insight Timer</a>.</p>

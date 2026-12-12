@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a> &middot; December 4, 2026 &middot; via UK Space Agency</p>
 
-This independent review, led by Frazer-Nash Consultancy Ltd., was commissioned by the UK Space Agency in 2025 to explore the capabilities of the UK space sector in the In-Situ Resource Utilisation (ISRU) technology field.
+<p>This independent review, led by Frazer-Nash Consultancy Ltd., was commissioned by the UK Space Agency in 2025 to explore the capabilities of the UK space sector in the In-Situ Resource Utilisation (ISRU) technology field.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a>. Read the original at <a href="https://www.gov.uk/government/publications/uk-in-situ-resource-utilisation-isru-technology-review">UK Space Agency</a>.</p>

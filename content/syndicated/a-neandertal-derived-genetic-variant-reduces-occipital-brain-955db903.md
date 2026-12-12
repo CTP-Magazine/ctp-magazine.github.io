@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.pnas.org/">National Academy of Sciences</a> &middot; November 16, 2026 &middot; via PNAS</p>
 
-<p>Proceedings of the National Academy of Sciences, Volume 123, Issue 48, December 2026. SignificanceA segment of DNA inherited from Neandertals upstream of the geneDAAM1is associated with a reduction of occipital lobe volume by approximately 0.85 cm³ per copy in present-day humans. It is also associated with a reduction in schizophrenia ...</p>
+<p>Proceedings of the National Academy of Sciences, Volume 123, Issue 48, December 2026. SignificanceA segment of DNA inherited from Neandertals upstream of the geneDAAM1is associated with a reduction of occipital lobe volume by approximately 0.85 cm³ per copy in present-day humans. It is also associated with a reduction in schizophrenia …</p>
 
 <p class="synd-source">Originally published by <a href="https://www.pnas.org/">National Academy of Sciences</a>. Read the full story at <a href="https://www.pnas.org/doi/abs/10.1073/pnas.2624837123?af=R">National Academy of Sciences</a>.</p>

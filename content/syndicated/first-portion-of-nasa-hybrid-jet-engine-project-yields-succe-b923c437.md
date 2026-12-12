@@ -7,7 +7,7 @@ topic: aviation-aerospace
 class: "FULL TEXT"
 original_url: "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/"
 site: "https://www.nasa.gov/aeronautics/"
-teaser: "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) Hybrid Thermally Efficient Core (HyTEC) project team members gather for a group photo in front of the hangar at NASA’s Glenn Research Center in Cleveland in 2025. NASA/Jordan Cochran For years, NASA has worked with …"
+teaser: "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) Hybrid Thermally Efficient Core (HyTEC) project team members gather for a group photo in front of the hangar at NASA's Glenn Research Center in Cleveland in 2025. NASA/Jordan Cochran For years, NASA has worked with …"
 draft: false
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/aeronautics/">NASA</a> &middot; December 3, 2026 &middot; via NASA Aeronautics</p>

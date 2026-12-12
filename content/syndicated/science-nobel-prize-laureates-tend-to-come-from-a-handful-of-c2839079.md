@@ -7,7 +7,7 @@ topic: consciousness
 class: "FULL TEXT"
 original_url: "https://theconversation.com/science-nobel-prize-laureates-tend-to-come-from-a-handful-of-countries-how-the-nomination-process-works-may-be-partly-why-298433"
 site: "https://theconversation.com/us/"
-teaser: "Nobel nominators have tended to look close to home for prizeworthy research. David McNew/AFP via Getty Images The 2026 Nobel Prizes will be presented on Dec. 10, marking the 125th anniversary of the first Nobel awards ceremony. This year’s laureates in physics , chemistry and physiology or medicine …"
+teaser: "Nobel nominators have tended to look close to home for prizeworthy research. David McNew/AFP via Getty Images The 2026 Nobel Prizes will be presented on Dec. 10, marking the 125th anniversary of the first Nobel awards ceremony. This year's laureates in physics, chemistry and physiology or medicine …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/science-nobel-prize-laureates-tend-to-come-from-a-handful-of-c2839079/Dala-Lama-nomination-process-according-to-a-Geographic-French-book-of-1876.jpg"
 image_credit: "L Grégoire - Géographie Générale - 1878 - Editions Garnier Frères"

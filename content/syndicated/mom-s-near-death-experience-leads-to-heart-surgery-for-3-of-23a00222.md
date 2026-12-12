@@ -7,7 +7,7 @@ topic: aggregator
 class: "EXCERPT + LINK"
 original_url: "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2NzU0FkN2NCa0d3N1J6d3YyNlV1X1VTVTNzMW9rUVhXUFJPQks4WE5ralI5YjlxOG1sN1VkTGFLU1V0TEhGNC1fTmNKUGZ4VW1ZNUFPemZCei1PcTVGSUtSNHpMQ3FlSnBmQjRZbldWaXVETmQxSGpmSDQ1dXAyWmV4bDJSZHZ4Sk1mLVctLWM5eGFXbGxWSHdrVWo3V2tR?oc=5"
 site: "https://news.google.com/search?q=near-death%20experience&hl=en-US&gl=US&ceid=US:en"
-teaser: "Mom’s Near-Death Experience Leads to Heart Surgery for 3 of Her Children People.com"
+teaser: "Mom's Near-Death Experience Leads to Heart Surgery for 3 of Her Children People.com"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/mom-s-near-death-experience-leads-to-heart-surgery-for-3-of-23a00222/Near-Death-Experience-Illustration.jpg"
 image_credit: "Jesse Krauß"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=near-death%20experience&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 5, 2026 &middot; via Google News — near-death experience</p>
 
-<p>Mom’s Near-Death Experience Leads to Heart Surgery for 3 of Her Children People.com</p>
+<p>Mom&#x27;s Near-Death Experience Leads to Heart Surgery for 3 of Her Children People.com</p>
 
 <p class="synd-source">Originally published by <a href="https://news.google.com/search?q=near-death%20experience&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a>. Read the full story at <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2NzU0FkN2NCa0d3N1J6d3YyNlV1X1VTVTNzMW9rUVhXUFJPQks4WE5ralI5YjlxOG1sN1VkTGFLU1V0TEhGNC1fTmNKUGZ4VW1ZNUFPemZCei1PcTVGSUtSNHpMQ3FlSnBmQjRZbldWaXVETmQxSGpmSDQ1dXAyWmV4bDJSZHZ4Sk1mLVctLWM5eGFXbGxWSHdrVWo3V2tR?oc=5">Google News</a>.</p>

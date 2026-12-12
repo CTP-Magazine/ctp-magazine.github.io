@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://scitechdaily.com/">SciTechDaily</a> &middot; December 5, 2026 &middot; via SciTechDaily</p>
 
-<p>New research suggests that the formation of the Gulf of California was influenced by powerful geological forces thousands of miles away. The geological forces that helped tear Baja California away from mainland Mexico nearly 12 million years ago may have originated on the other side of the Pacific Ocean. New research suggests that tectonic activity [...]</p>
+<p>New research suggests that the formation of the Gulf of California was influenced by powerful geological forces thousands of miles away. The geological forces that helped tear Baja California away from mainland Mexico nearly 12 million years ago may have originated on the other side of the Pacific Ocean. New research suggests that tectonic activity […]</p>
 
 <p class="synd-source">Originally published by <a href="https://scitechdaily.com/">SciTechDaily</a>. Read the full story at <a href="https://scitechdaily.com/powerful-forces-thousands-of-miles-away-may-have-torn-baja-california-from-mexico/">SciTechDaily</a>.</p>

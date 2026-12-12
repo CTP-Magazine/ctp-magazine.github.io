@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://tools.cdc.gov/podcasts/feed.asp/">CDC / US Department of Health and Human Services</a> &middot; November 17, 2026 &middot; via CDC Online Newsroom</p>
 
-Learn how CDC and partners plan to stop measles outbreaks and restore U.S. elimination status.
+<p>Learn how CDC and partners plan to stop measles outbreaks and restore U.S. elimination status.</p>
 
 <p class="synd-source">Originally published by <a href="https://tools.cdc.gov/podcasts/feed.asp/">CDC / US Department of Health and Human Services</a>. Read the original at <a href="https://tools.cdc.gov/podcasts/download.asp?m=132608&amp;c=766843">CDC / US Department of Health and Human Services</a>.</p>

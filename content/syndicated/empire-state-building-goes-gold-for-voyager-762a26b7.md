@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/">NASA</a> &middot; November 18, 2026 &middot; via NASA Image of the Day</p>
 
-The Empire State Building is seen illuminated in gold to celebrate NASA's Voyager 1 spacecraft as it is about to pass one light-day away from Earth, a distance reached by no other human-made object, Tuesday, Nov. 17, 2026, in New York City.
+<p>The Empire State Building is seen illuminated in gold to celebrate NASA&#x27;s Voyager 1 spacecraft as it is about to pass one light-day away from Earth, a distance reached by no other human-made object, Tuesday, Nov. 17, 2026, in New York City.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.nasa.gov/">NASA</a>. Read the original at <a href="https://www.nasa.gov/image-detail/nasas-voyager-1-spacecraft-light-day/">NASA</a>.</p>

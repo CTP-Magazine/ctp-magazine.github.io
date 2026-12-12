@@ -7,11 +7,11 @@ topic: software-developers
 class: "EXCERPT + LINK"
 original_url: "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai"
 site: "https://newsletter.pragmaticengineer.com/"
-teaser: "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products."
+teaser: "Ramp's CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products."
 draft: false
 ---
 <p class="synd-byline">From <a href="https://newsletter.pragmaticengineer.com/">The Pragmatic Engineer</a> &middot; December 2, 2026 &middot; via The Pragmatic Engineer</p>
 
-<p>Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.</p>
+<p>Ramp&#x27;s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.</p>
 
 <p class="synd-source">Originally published by <a href="https://newsletter.pragmaticengineer.com/">The Pragmatic Engineer</a>. Read the full story at <a href="https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai">The Pragmatic Engineer</a>.</p>

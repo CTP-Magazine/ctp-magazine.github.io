@@ -7,7 +7,7 @@ topic: consciousness
 class: "FULL TEXT"
 original_url: "https://theconversation.com/colorados-2025-domestic-violence-fatality-report-points-to-persistent-gaps-in-keeping-guns-out-of-high-risk-homes-297231"
 site: "https://theconversation.com/us/"
-teaser: "Murder-suicides are a small portion of overall suicides but account for more than 10% of total intimate partner violence-involved suicides. PBNJ Productions/Royalty Free via Getty Images For the first time in the eight years since data has been collected , more perpetrators of domestic violence …"
+teaser: "Murder-suicides are a small portion of overall suicides but account for more than 10% of total intimate partner violence-involved suicides. PBNJ Productions/Royalty Free via Getty Images For the first time in the eight years since data has been collected, more perpetrators of domestic violence …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/colorado-s-2025-domestic-violence-fatality-report-points-to-1633f956/MCCS-Okinawa-hosts-Karaoke-night-to-kick-off-Domestic-Violence-Awareness-Month-2.jpg"
 image_credit: "U.S. Marine Corps photo by Cpl. Thomas Sheng"
@@ -86,7 +86,7 @@ image_source_label: "Wikimedia Commons"
 
 <p><em>The <a href="https://988lifeline.org/">988 Suicide &amp; Crisis Lifeline</a> is available 24/7 for anyone experiencing mental health struggles.</em></p>
 
-<p><em>Read more of our stories about <a href="https://theconversation.com/us/boulder-colorado-news">Colorado</a>.</em></p> 
+ 
 <p class="fine-print"><em><span>Kaitlyn M. Sims receives funding from the Arnold Ventures Foundation, the Institute for Humane Studies, and the Wisconsin Department of Children and Families.</span></em></p>
 
 <p class="synd-source">Originally published by <a href="https://theconversation.com/us/">The Conversation</a>. Read the original at <a href="https://theconversation.com/colorados-2025-domestic-violence-fatality-report-points-to-persistent-gaps-in-keeping-guns-out-of-high-risk-homes-297231">The Conversation</a>.</p>

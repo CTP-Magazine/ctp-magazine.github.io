@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://blogs.esa.int/blog/2018/04/18/spaceport/"
 site: "https://blogs.esa.int/"
-teaser: "Activities at Europe’s Spaceport (also known as Guiana Space Centre or CSG), in Kourou, French Guiana"
+teaser: "Activities at Europe's Spaceport (also known as Guiana Space Centre or CSG), in Kourou, French Guiana"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/spaceport-0e2bedd8/Spaceports-in-OsmAnd.jpg"
 image_credit: "Dulliman"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://blogs.esa.int/">European Space Agency</a> &middot; April 18, 2018 &middot; via ESA Blogs</p>
 
-<p>Activities at Europe’s <a href="https://blogs.esa.int/spaceport/">Spaceport</a> (also known as Guiana Space Centre or CSG), in Kourou, French Guiana</p>
+<p>Activities at Europe&#x27;s &lt;a href=&quot;https://blogs.esa.int/spaceport/&quot;&gt;Spaceport&lt;/a&gt; (also known as Guiana Space Centre or CSG), in Kourou, French Guiana</p>
 
 <p class="synd-source">Originally published by <a href="https://blogs.esa.int/">European Space Agency</a>. Read the original at <a href="https://blogs.esa.int/blog/2018/04/18/spaceport/">European Space Agency</a>.</p>

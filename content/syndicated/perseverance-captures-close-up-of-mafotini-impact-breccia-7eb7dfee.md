@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/"
 site: "https://www.nasa.gov/"
-teaser: "2 Min Read Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia PIA26832 Credits: NASA/JPL-Caltech/MSSS/P. Barr Photojournal Navigation Science Photojournal Perseverance Captures Close-Up… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads …"
+teaser: "2 Min Read Perseverance Captures Close-Up of 'Mafotini' Impact Breccia PIA26832 Credits: NASA/JPL-Caltech/MSSS/P. Barr Photojournal Navigation Science Photojournal Perseverance Captures Close-Up… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/perseverance-captures-close-up-of-mafotini-impact-breccia-7eb7dfee/NASA-s-Perseverance-Captures-Panorama-at-Arbot-PIA26753-figB-.jpg"
 image_credit: "NASA/JPL-Caltech/ASU/MSSS"

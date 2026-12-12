@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a> &middot; November 30, 2026 &middot; via UK Space Agency</p>
 
-This report was issued in November 2026 and covers the time period 1 October 2026 to 31 October 2026 inclusive.
+<p>This report was issued in November 2026 and covers the time period 1 October 2026 to 31 October 2026 inclusive.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a>. Read the original at <a href="https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-october-2026">UK Space Agency</a>.</p>

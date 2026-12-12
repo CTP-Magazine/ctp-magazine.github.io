@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/"
 site: "https://www.nasa.gov/"
-teaser: "A brilliant galaxy featuring a galactic bar takes centre stage in today’s ESA/Hubble Picture of the Month. This galaxy is called NGC 4394, and it’s located in the constellation Coma Berenices (Berenice's Hair)."
+teaser: "A brilliant galaxy featuring a galactic bar takes centre stage in today's ESA/Hubble Picture of the Month. This galaxy is called NGC 4394, and it's located in the constellation Coma Berenices (Berenice's Hair)."
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/hubble-studies-galaxy-similar-to-milky-way-293a0d1c/Center-of-the-Milky-Way-Galaxy-IV-Composite.jpg"
 image_credit: "NASA/JPL-Caltech/ESA/CXC/STScI"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/">NASA</a> &middot; November 30, 2026 &middot; via NASA Image of the Day</p>
 
-A brilliant galaxy featuring a galactic bar takes centre stage in today’s ESA/Hubble Picture of the Month. This galaxy is called NGC 4394, and it’s located in the constellation Coma Berenices (Berenice's Hair).
+<p>A brilliant galaxy featuring a galactic bar takes centre stage in today&#x27;s ESA/Hubble Picture of the Month. This galaxy is called NGC 4394, and it&#x27;s located in the constellation Coma Berenices (Berenice&#x27;s Hair).</p>
 
 <p class="synd-source">Originally published by <a href="https://www.nasa.gov/">NASA</a>. Read the original at <a href="https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/">NASA</a>.</p>

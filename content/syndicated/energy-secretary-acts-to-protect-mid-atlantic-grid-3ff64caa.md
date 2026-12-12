@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.energy.gov/">US Department of Energy</a> &middot; November 18, 2026 &middot; via US Department of Energy — main news</p>
 
-Secretary Wright issues emergency order to stabilize the mid-Atlantic grid and minimize the risk of energy shortfalls in 13 states and the District of Columbia.
+<p>Secretary Wright issues emergency order to stabilize the mid-Atlantic grid and minimize the risk of energy shortfalls in 13 states and the District of Columbia.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.energy.gov/">US Department of Energy</a>. Read the original at <a href="https://www.energy.gov/articles/energy-secretary-acts-protect-mid-atlantic-grid-0">US Department of Energy</a>.</p>

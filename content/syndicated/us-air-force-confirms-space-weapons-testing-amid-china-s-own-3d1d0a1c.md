@@ -7,11 +7,11 @@ topic: aviation-aerospace
 class: "EXCERPT + LINK"
 original_url: "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/"
 site: "https://www.defensenews.com/"
-teaser: "Air Force Secretary Troy Meink confirmed that the U.S. began testing weapons in space, arguing the need for access to “probably one of the largest economic zones there is.”"
+teaser: "Air Force Secretary Troy Meink confirmed that the U.S. began testing weapons in space, arguing the need for access to \"probably one of the largest economic zones there is.\""
 draft: false
 ---
 <p class="synd-byline">From <a href="https://www.defensenews.com/">Sightline Media</a> &middot; December 8, 2026 &middot; via Defense News</p>
 
-<p>Air Force Secretary Troy Meink confirmed that the U.S. began testing weapons in space, arguing the need for access to “probably one of the largest economic zones there is.”</p>
+<p>Air Force Secretary Troy Meink confirmed that the U.S. began testing weapons in space, arguing the need for access to &quot;probably one of the largest economic zones there is.&quot;</p>
 
 <p class="synd-source">Originally published by <a href="https://www.defensenews.com/">Sightline Media</a>. Read the full story at <a href="https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/">Sightline Media</a>.</p>

@@ -7,11 +7,11 @@ topic: aggregator
 class: "EXCERPT + LINK"
 original_url: "https://news.google.com/rss/articles/CBMijgFBVV95cUxOalg1M1MtOFhDRjBZSmNHUkczOE9tOV9WZ2RpeDhYSmJwVW82cFgyNHpFV1pNanpFdnpIQ0tBZ2ZhOFduOExqZFFrTjJBWmpaWGlaTkZfMUVEQzgxVnV4MFVfcks2VUp4cUZXbm9uZDAyemdVTWZBYTRwZWhlM3FUZE5HZi1zWUp6M002TXJB?oc=5"
 site: "https://news.google.com/search?q=premonition&hl=en-US&gl=US&ceid=US:en"
-teaser: "‘Premonition’ TV Series Based On Sandra Bullock Film In Works At ABC From ‘Clarice’ Showrunner Elizabeth Klaviter Deadline"
+teaser: "'Premonition' TV Series Based On Sandra Bullock Film In Works At ABC From 'Clarice' Showrunner Elizabeth Klaviter Deadline"
 draft: false
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=premonition&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — premonition</p>
 
-<p>‘Premonition’ TV Series Based On Sandra Bullock Film In Works At ABC From ‘Clarice’ Showrunner Elizabeth Klaviter Deadline</p>
+<p>&#x27;Premonition&#x27; TV Series Based On Sandra Bullock Film In Works At ABC From &#x27;Clarice&#x27; Showrunner Elizabeth Klaviter Deadline</p>
 
 <p class="synd-source">Originally published by <a href="https://news.google.com/search?q=premonition&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a>. Read the full story at <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOalg1M1MtOFhDRjBZSmNHUkczOE9tOV9WZ2RpeDhYSmJwVW82cFgyNHpFV1pNanpFdnpIQ0tBZ2ZhOFduOExqZFFrTjJBWmpaWGlaTkZfMUVEQzgxVnV4MFVfcks2VUp4cUZXbm9uZDAyemdVTWZBYTRwZWhlM3FUZE5HZi1zWUp6M002TXJB?oc=5">Google News</a>.</p>

@@ -7,11 +7,11 @@ topic: gaming
 class: "EXCERPT + LINK"
 original_url: "https://www.gamingonlinux.com/2026/12/dxvk-3-2-1-brings-improvements-for-dawn-of-war-4-dayz-warhammer-40k-darktide-and-more/"
 site: "https://www.gamingonlinux.com/article_rss.php/"
-teaser: "DXVK is the Vulkan-based translation layer for Direct3D 8/9/10/11 which Valve's Proton uses, and the 3.2.1 release is out now. Read the full article on GamingOnLinux ."
+teaser: "DXVK is the Vulkan-based translation layer for Direct3D 8/9/10/11 which Valve's Proton uses, and the 3.2.1 release is out now."
 draft: false
 ---
 <p class="synd-byline">From <a href="https://www.gamingonlinux.com/article_rss.php/">GamingOnLinux</a> &middot; December 8, 2026 &middot; via GamingOnLinux</p>
 
-<p>DXVK is the Vulkan-based translation layer for Direct3D 8/9/10/11 which Valve&#x27;s Proton uses, and the 3.2.1 release is out now. Read the full article on GamingOnLinux .</p>
+<p>DXVK is the Vulkan-based translation layer for Direct3D 8/9/10/11 which Valve&#x27;s Proton uses, and the 3.2.1 release is out now.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.gamingonlinux.com/article_rss.php/">GamingOnLinux</a>. Read the full story at <a href="https://www.gamingonlinux.com/2026/12/dxvk-3-2-1-brings-improvements-for-dawn-of-war-4-dayz-warhammer-40k-darktide-and-more/">GamingOnLinux</a>.</p>

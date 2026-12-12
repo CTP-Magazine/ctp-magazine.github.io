@@ -50,6 +50,6 @@ image_source_label: "Wikimedia Commons"
 <div style="margin-top:2em; clear:both;">
 This is just a snapshot of the activities that happened during National Nanotechnology Day. Follow <a href="https://x.com/hashtag/NationalNanoDay" title="#NationalNanoDay">#NationalNanoDay</a> and <a href="https://x.com/hashtag/NationalNanoDay" title="#NationalNanotechnologyDay">#NationalNanotechnologyDay</a> hashtags for more.
 </div>
-<p>The post <a href="https://www.nano.gov/nnd2025activities/">National Nanotechnology Day 2025 Activities</a> appeared first on <a href="https://www.nano.gov">National Nanotechnology Coordination Office (NNCO)</a>.</p>
+
 
 <p class="synd-source">Originally published by <a href="https://www.nano.gov/">National Nanotechnology Initiative / US government</a>. Read the original at <a href="https://www.nano.gov/nnd2025activities/">National Nanotechnology Initiative / US government</a>.</p>

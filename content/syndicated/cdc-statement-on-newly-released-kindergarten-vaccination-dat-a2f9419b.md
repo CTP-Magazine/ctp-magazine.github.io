@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://tools.cdc.gov/podcasts/feed.asp/">CDC / US Department of Health and Human Services</a> &middot; August 17, 2026 &middot; via CDC Online Newsroom</p>
 
-CDC data show kindergarten vaccination rates remain high, with a slight 0.1% decline in coverage.
+<p>CDC data show kindergarten vaccination rates remain high, with a slight 0.1% decline in coverage.</p>
 
 <p class="synd-source">Originally published by <a href="https://tools.cdc.gov/podcasts/feed.asp/">CDC / US Department of Health and Human Services</a>. Read the original at <a href="https://tools.cdc.gov/podcasts/download.asp?m=132608&amp;c=766260">CDC / US Department of Health and Human Services</a>.</p>

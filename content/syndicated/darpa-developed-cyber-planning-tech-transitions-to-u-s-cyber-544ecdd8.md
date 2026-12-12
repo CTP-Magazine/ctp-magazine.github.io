@@ -12,6 +12,6 @@ draft: false
 ---
 <p class="synd-byline">From <a href="https://www.darpa.mil/">DARPA</a> &middot; December 3, 2026 &middot; via DARPA News</p>
 
-DARPA kicks off Promethean Clay to pursue a new class of energy storage devices.
+<p>DARPA kicks off Promethean Clay to pursue a new class of energy storage devices.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.darpa.mil/">DARPA</a>. Read the original at <a href="https://www.darpa.mil/news/2026/ipto">DARPA</a>.</p>

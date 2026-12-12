@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://blogs.esa.int/blog/2013/12/12/rosetta-blog/"
 site: "https://blogs.esa.int/"
-teaser: "Follow ESA’s mission to Comet 67P/Churyumov-Gerasimenko"
+teaser: "Follow ESA's mission to Comet 67P/Churyumov-Gerasimenko"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/rosetta-blog-13c32d11/Rosetta.jpg"
 image_credit: "User:IanShazell"

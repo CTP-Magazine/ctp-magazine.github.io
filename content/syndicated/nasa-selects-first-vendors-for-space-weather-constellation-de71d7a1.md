@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/"
 site: "https://www.nasa.gov/"
-teaser: "Credit: NASA The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, …"
+teaser: "Credit: NASA The first vendors to work with NASA's reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-selects-first-vendors-for-space-weather-constellation-de71d7a1/Nasa-constellation-program-for-moon-mission.jpg"
 image_credit: "NASA"

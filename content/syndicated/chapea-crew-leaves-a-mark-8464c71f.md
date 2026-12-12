@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/">NASA</a> &middot; November 10, 2026 &middot; via NASA Image of the Day</p>
 
-Photos of the CHAPEA Mission 2 crew are arranged around a boot print in the simulated Martian sand outside their habitat.
+<p>Photos of the CHAPEA Mission 2 crew are arranged around a boot print in the simulated Martian sand outside their habitat.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.nasa.gov/">NASA</a>. Read the original at <a href="https://www.nasa.gov/image-detail/photos-from-chapea-mission-2-arranged-around-boot-print/">NASA</a>.</p>

@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/"
 site: "https://www.nasa.gov/"
-teaser: "2 Min Read NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region PIA26834 Credits: NASA/JPL-Caltech/ASU/MSSS/L. Duflot Photojournal Navigation Science Photojournal NASA’s Perseverance Views… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads NASA’s …"
+teaser: "2 Min Read NASA's Perseverance Views Boulder-Strewn 'Idubi' Region PIA26834 Credits: NASA/JPL-Caltech/ASU/MSSS/L. Duflot Photojournal Navigation Science Photojournal NASA's Perseverance Views… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads NASA's …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-s-perseverance-views-boulder-strewn-idubi-region-a01cbf39/Perseverance-Views-Jezero-Boulder-Field-PIA25963-.jpg"
 image_credit: "NASA Jet Propulsion Laboratory"

@@ -7,7 +7,7 @@ topic: environment-climate
 class: "FULL TEXT"
 original_url: "https://www.noaa.gov/acquisition-grants/protech/news/protechnology-innovation-showcase-from-surface-of-sun-to-depths-of-ocean-use-cases-in-display-and"
 site: "https://www.noaa.gov/"
-teaser: "ProTechnology Innovation Showcase: From the surface of the sun to the depths of the ocean\" – Use Cases in the Display and Communication of Complex NOAA Scientific Data November 23, 2026 A very successful ProTechnology Innovation Showcase was held on November 18, 2026, featuring “Use Cases in the …"
+teaser: "ProTechnology Innovation Showcase: From the surface of the sun to the depths of the ocean\" – Use Cases in the Display and Communication of Complex NOAA Scientific Data November 23, 2026 A very successful ProTechnology Innovation Showcase was held on November 18, 2026, featuring \"Use Cases in the …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/protechnology-innovation-showcase-from-the-surface-of-the-su-116a74e1/Surface-of-the-sun-context.jpg"
 image_credit: "National Science Foundation"

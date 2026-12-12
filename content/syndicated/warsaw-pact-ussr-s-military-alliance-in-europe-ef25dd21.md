@@ -18,6 +18,8 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.worldhistory.org/">World History Encyclopedia</a> &middot; December 4, 2026 &middot; via World History Encyclopedia</p>
 
-<p>The Warsaw Pact (aka Warsaw Treaty Organization) was a military alliance created in 1955. The organization was essentially the USSR&#x27;s response to the creation of NATO by the United States, Canada, and ten other Western European states in 1949. With Europe already divided into two quite different ideological, political, and economic camps, the two organizations were intended to ensure collective defence for their members. Unlike NATO, where membership was voluntary and obligations were flexible, the Warsaw Pact became a non-military tool to exert greater Soviet control over member states. The Warsaw Pact ended in 1991, the same year that the USSR collapsed.</p>
+<p>The Warsaw Pact (aka Warsaw Treaty Organization) was a military alliance created in 1955. The organization was essentially the USSR&#x27;s response to the creation of NATO by the United States, Canada, and ten other Western European states in 1949. With Europe already divided into two quite different ideological, political, and economic camps, the two organizations were intended to ensure collective defence for their members.</p>
+
+<p>Unlike NATO, where membership was voluntary and obligations were flexible, the Warsaw Pact became a non-military tool to exert greater Soviet control over member states. The Warsaw Pact ended in 1991, the same year that the USSR collapsed.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.worldhistory.org/">World History Encyclopedia</a>. Read the full story at <a href="https://www.worldhistory.org/Warsaw_Pact/">World History Encyclopedia</a>.</p>

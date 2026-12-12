@@ -7,7 +7,7 @@ topic: nbic
 class: "FULL TEXT"
 original_url: "https://www.nsf.gov/news/podcast-tiny-robots-could-revolutionize-medicine"
 site: "https://www.nsf.gov/"
-teaser: "Sambeeta Das discusses her work developing micro robotics for a variety of biomedical applications including treating blood clots, medicine delivery, and cellular patterning..."
+teaser: "Sambeeta Das discusses her work developing micro robotics for a variety of biomedical applications including treating blood clots, medicine delivery, and cellular patterning…"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/podcast-tiny-robots-could-revolutionize-medicine-2b7ee0fc/Podcast-cover-art-placeholder-image.jpg"
 image_credit: "CalibantheFormidable"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.nsf.gov/">US National Science Foundation</a> &middot; November 23, 2026 &middot; via NSF News</p>
 
-Sambeeta Das discusses her work developing micro robotics for a variety of biomedical applications including treating blood clots, medicine delivery, and cellular patterning...
+<p>Sambeeta Das discusses her work developing micro robotics for a variety of biomedical applications including treating blood clots, medicine delivery, and cellular patterning…</p>
 
 <p class="synd-source">Originally published by <a href="https://www.nsf.gov/">US National Science Foundation</a>. Read the original at <a href="https://www.nsf.gov/news/podcast-tiny-robots-could-revolutionize-medicine">US National Science Foundation</a>.</p>

@@ -48,7 +48,7 @@ image_source_label: "Wikimedia Commons"
 
 
 <div class="c-field c-field--name-field-file-caption-formatted c-field--type-text-long c-field--label-hidden">
-<div class="c-field__content"><div class="c-field__item"><p>Marine heatwaves can drive up strandings of sea lions by disrupting their prey, increasing harmful algal blooms, and driving up strandings and mortality. <span class="credit">(Image credit: NOAA Monterey Bay National Marine Sanctuary)</span></p></div></div></div>
+<div class="c-field__content"><div class="c-field__item"><p>Marine heatwaves can drive up strandings of sea lions by disrupting their prey, increasing harmful algal blooms, and driving up strandings and mortality. &lt;span class=&quot;credit&quot;&gt;(Image credit: NOAA Monterey Bay National Marine Sanctuary)&lt;/span&gt;</p></div></div></div>
 </div>
 <div class="image-download"><a class="image-download-link" href="https://www.noaa.gov/media/image_download/c6fa3681-f33f-41ba-908c-deb2f3ad52ef">Download Image</a></div>
 </div>

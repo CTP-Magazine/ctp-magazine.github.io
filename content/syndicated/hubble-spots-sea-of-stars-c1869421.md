@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/">NASA</a> &middot; December 1, 2026 &middot; via NASA Image of the Day</p>
 
-Teeming with stars in a rainbow of colors, this NASA Hubble Space Telescope image will help researchers interpret future Nancy Grace Roman Space Telescope data of the same region.
+<p>Teeming with stars in a rainbow of colors, this NASA Hubble Space Telescope image will help researchers interpret future Nancy Grace Roman Space Telescope data of the same region.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.nasa.gov/">NASA</a>. Read the original at <a href="https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/">NASA</a>.</p>

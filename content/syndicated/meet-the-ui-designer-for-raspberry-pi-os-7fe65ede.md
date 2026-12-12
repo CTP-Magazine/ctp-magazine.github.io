@@ -7,7 +7,7 @@ topic: linux-open-source
 class: "EXCERPT + LINK"
 original_url: "https://www.raspberrypi.com/news/meet-the-ui-designer-for-raspberry-pi-os/"
 site: "https://www.raspberrypi.com/news/"
-teaser: "Simon Long, the UI designer for Raspberry Pi OS, has been involved pretty much since the beginning. The post Meet the UI designer for Raspberry Pi OS appeared first on Raspberry Pi ."
+teaser: "Simon Long, the UI designer for Raspberry Pi OS, has been involved pretty much since the beginning."
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/meet-the-ui-designer-for-raspberry-pi-os-7fe65ede/Rianta-s-Designer-lehenga-Bridal-wear-Wedding-wear-Riantas-sumanjima.jpg"
 image_credit: "Rianta's"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.raspberrypi.com/news/">Raspberry Pi</a> &middot; December 4, 2026 &middot; via Raspberry Pi</p>
 
-<p>Simon Long, the UI designer for Raspberry Pi OS, has been involved pretty much since the beginning. The post Meet the UI designer for Raspberry Pi OS appeared first on Raspberry Pi .</p>
+<p>Simon Long, the UI designer for Raspberry Pi OS, has been involved pretty much since the beginning.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.raspberrypi.com/news/">Raspberry Pi</a>. Read the full story at <a href="https://www.raspberrypi.com/news/meet-the-ui-designer-for-raspberry-pi-os/">Raspberry Pi</a>.</p>

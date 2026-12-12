@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.eso.org/public/news/">European Southern Observatory</a> &middot; November 26, 2026 &middot; via ESO News</p>
 
-On 25 November, the Federal Communications Commission (FCC), a US federal agency, announced that it has authorised SpaceX to deploy a constellation of one million satellites for data centres in space.
+<p>On 25 November, the Federal Communications Commission (FCC), a US federal agency, announced that it has authorised SpaceX to deploy a constellation of one million satellites for data centres in space.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.eso.org/public/news/">European Southern Observatory</a>. Read the original at <a href="https://www.eso.org/public/news/eso2614/">European Southern Observatory</a>.</p>

@@ -7,7 +7,7 @@ topic: environment-climate
 class: "FULL TEXT"
 original_url: "https://www.noaa.gov/news/10-unusual-sights-captured-by-noaas-goes-r-series-satellites-ext"
 site: "https://www.noaa.gov/"
-teaser: "10 unusual sights captured by NOAA’s GOES-R satellites GOES-17 image of the moon rising over the northeast edge of Earth on March 6, 2020 (Image credit: NOAA/CIRA) Download Image December 4, 2026 Satellites satellite images geostationary satellite (GOES) 0 Off"
+teaser: "10 unusual sights captured by NOAA's GOES-R satellites GOES-17 image of the moon rising over the northeast edge of Earth on March 6, 2020 (Image credit: NOAA/CIRA) Download Image December 4, 2026 Satellites satellite images geostationary satellite (GOES) 0 Off"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/10-unusual-sights-captured-by-noaa-s-goes-r-satellites-b5612b4f/NOAA-Satellites-29832073925-.jpg"
 image_credit: "NOAASatellites"
@@ -45,7 +45,7 @@ image_source_label: "Wikimedia Commons"
 
 
 <div class="c-field c-field--name-field-file-caption-formatted c-field--type-text-long c-field--label-hidden">
-<div class="c-field__content"><div class="c-field__item"><p>GOES-17 image of the moon rising over the northeast edge of Earth on March 6, 2020 <span class="credit">(Image credit: NOAA/CIRA)</span></p></div></div></div>
+<div class="c-field__content"><div class="c-field__item"><p>GOES-17 image of the moon rising over the northeast edge of Earth on March 6, 2020 &lt;span class=&quot;credit&quot;&gt;(Image credit: NOAA/CIRA)&lt;/span&gt;</p></div></div></div>
 </div>
 <div class="image-download"><a class="image-download-link" href="https://www.noaa.gov/media/image_download/d4470151-292b-4ac3-9c19-fab5a587da39">Download Image</a></div>
 </div>

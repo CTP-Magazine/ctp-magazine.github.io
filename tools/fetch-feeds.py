@@ -354,6 +354,386 @@ def truncate_chars(text, max_chars):
     return text[:max_chars].rsplit(' ', 1)[0] + ' …'
 
 
+# --- Readable-article helpers (Dec 11, 2026) ---
+# RSS descriptions used to be flattened by strip_html() into one
+# collapsed string, so every syndicated page rendered as a single wall
+# of text. These helpers rebuild readable paragraphs from feed HTML
+# and clean the spewed RSS garbage (bad spacing, WordPress boilerplate,
+# broken URLs, mixed quotes) so no article goes out unreadable.
+# The same cleanup is mirrored in tools/resplit-articles.py, which
+# re-processes the existing pages.
+
+PROMO_MARKERS = (
+    'SHOW NOTES',
+    'Join us on Patreon',
+    'Sign Up for Our Weekly Newsletter',
+    'Sign Up for our Weekly Newsletter',
+    'Follow us on Social Media',
+    'CONTACT AND SUPPORT',
+)
+
+# Words that end with a period but do not end a sentence.
+_ABBREV = frozenset([
+    'u.s.', 'u.k.', 'dr.', 'mr.', 'mrs.', 'ms.', 'st.', 'jr.', 'sr.',
+    'vs.', 'etc.', 'e.g.', 'i.e.', 'inc.', 'ltd.', 'co.', 'no.', 'fig.',
+    'approx.', 'dept.', 'est.', 'jan.', 'feb.', 'mar.', 'apr.', 'jun.',
+    'jul.', 'aug.', 'sep.', 'sept.', 'oct.', 'nov.', 'dec.', 'col.',
+    'sgt.', 'capt.', 'lt.', 'rev.', 'prof.', 'sen.', 'gov.', 'mt.',
+    'ft.', 'ave.', 'blvd.', 'rd.', 'gen.',
+])
+
+_URL_RE = re.compile(r'https?://\S+|www\.\S+')
+
+# A URL token whose domain segment was lost in the feed, e.g.
+# "https://www.: .com/MartinWillisPodcastUFO" (the raw Spreaker feed
+# itself carries the mangled anchor text). Drop the token rather than
+# publish it mangled; never invent a replacement URL.
+_BROKEN_URL_RE = re.compile(
+    r'(?:[:\u2014\u2013]\s+)?'
+    r'(?:https?://[^\s]*[:.]\s+\.[a-z]{2,}(?:/[^\s]*)?'
+    r'|https?://\s+\.[a-z]{2,}(?:/[^\s]*)?)',
+    re.I)
+
+
+def clean_text(text):
+    """Clean spewed RSS text: entities, spacing, quotes, ellipsis,
+    broken URL tokens. Does not change wording or meaning."""
+    if not text:
+        return ''
+    s = text
+    for _ in range(3):
+        new = _html.unescape(s)
+        if new == s:
+            break
+        s = new
+    s = s.replace('\xa0', ' ').replace('\ufffd', '')
+    s = (s.replace('\u2018', "'").replace('\u2019', "'")
+          .replace('\u201c', '"').replace('\u201d', '"'))
+    s = re.sub(r'(?:\.{3,}|\u2026)(?:\s*(?:\.{3,}|\u2026))*', '\u2026', s)
+    s = _BROKEN_URL_RE.sub('', s)
+    s = re.sub(r'\s+([,;:?!])', r'\1', s)
+    # A period, but not when it starts a decimal: "or .2 light years"
+    # keeps its space, while "word ." loses it.
+    s = re.sub(r'\s+\.(?!\d)', r'.', s)
+    s = re.sub(r'([(\\[{])\s+', r'\1', s)
+    s = re.sub(r'\s+([)\\]}])', r'\1', s)
+    # Spaces *inside* double quotes only: after an opening quote and
+    # before a closing quote. (The naive '"\s+' / '\s+"' strips the
+    # space *outside* the quotes and glues words to them.)
+    if s.count('"') >= 2 and s.count('"') % 2 == 0:
+        s = re.sub(r'(^|\s)"\s+([A-Za-z0-9])', r'\1"\2', s)
+        s = re.sub(r'([A-Za-z0-9])\s+"(?=\s|$|[.,:;?!])', r'\1"', s)
+    s = re.sub(r'\s+', ' ', s).strip()
+    return s
+
+
+def split_sentences(text):
+    """Split plain text into sentences. Protects URLs and common
+    abbreviations so 'U.S.', 'Dr.', 'e.g.' and '3.5' do not split."""
+    if not text:
+        return []
+    urls = []
+
+    def _stash(m):
+        urls.append(m.group(0))
+        return '\x00%d\x00' % (len(urls) - 1)
+
+    guarded = _URL_RE.sub(_stash, text)
+    parts = []
+    start = 0
+    # A sentence may end with a closing quote right after the terminal
+    # punctuation ("...planet.' The post..."), so the quote is part of
+    # the sentence-ending group; without it the split is missed and a
+    # boilerplate trailer stays glued to the real sentence.
+    for m in re.finditer(r'([.!?\u2026]+[\'\"\u201d\u2019]?)\s+'
+                         r'(?=[A-Z0-9"\u201c\u2018(\[])', guarded):
+        before = guarded[:m.start(1)]
+        word = re.search(r'([A-Za-z][A-Za-z.]*)$', before)
+        if word and (word.group(1) + m.group(1)[0]).lower() in _ABBREV:
+            continue
+        parts.append(guarded[start:m.end(1)])
+        start = m.end()
+    parts.append(guarded[start:])
+    out = []
+    for p in parts:
+        p = p.strip()
+        if not p:
+            continue
+        p = re.sub(r'\x00(\d+)\x00',
+                   lambda m: urls[int(m.group(1))], p)
+        out.append(p)
+    return out
+
+
+def _is_boilerplate(sentence):
+    """WordPress/feed trailer lines: 'The post X appeared first on Y.'
+    and 'Read more at...' / 'Continue reading...' trailers. The
+    Magazine adds its own source link, so these carry no content.
+    A 'Continued' / 'Continue reading ...' fragment glued to the
+    front of the 'The post...' trailer is boilerplate too."""
+    s = sentence.strip()
+    if re.match(r'appeared first on\b', s, re.I):
+        # Orphaned tail of a boilerplate trailer whose title contained
+        # periods ("The post Mini Brains. They Came Back. appeared
+        # first on SingularityHub."): the title's periods split the
+        # trailer across sentences, leaving this fragment behind.
+        return True
+    if 'appeared first on' in s.lower():
+        m = re.search(r'\b(?:the|this)\s+(?:post|article|story)\b', s, re.I)
+        if m:
+            before = s[:m.start()].strip()
+            if (not before
+                    or re.match(r'^(?:continued|continue reading\b.*)$',
+                                before, re.I | re.S)):
+                return True
+    if re.match(r'(?:read more(?:\s+at)?|continue reading|'
+                r'read the full\s+(?:story|article|paper)|'
+                r'click here to\s+(?:read|continue))\b', s, re.I):
+        return True
+    return False
+
+
+# A sentence fragment ends on a word that cannot end a thought:
+# a preposition, conjunction, article, or a comma/colon/dash.
+# (A trailing "[...]" is NOT dangling: it is the feed's honest
+# truncation marker, so a fragment ending in it is kept.)
+_DANGLING_END_RE = re.compile(
+    r'(?:[,;:\u2014\u2013-]|\b(?:to|and|or|but|the|a|an|of|in|on|for|'
+    r'with|at|by|from|as|is|was|are|were|be|been|has|have|had|it|its|'
+    r'this|that|these|those|he|she|they|we|you|i|continued?))\s*$', re.I)
+
+
+def _strip_trailer_fragment(sentence):
+    """Cut a boilerplate trailer fragment off a sentence that mixes
+    real content with a trailer ('...reflected back to Continue
+    reading "Title" The post Title appeared first on Site.').
+    Returns (text, drop_whole): text is the sentence with the trailer
+    removed; drop_whole is True when the remaining fragment dangles
+    (the feed cut the sentence mid-thought), so the whole sentence
+    should go rather than leave a dangling fragment."""
+    s = sentence
+    m = re.search(
+        r'\bcontinue reading\b|'
+        r'\b(?:the|this)\s+(?:post|article|story)\b[^.]*?'
+        r'appeared first on', s, re.I)
+    if not m:
+        return s, False
+    before = s[:m.start()].strip()
+    if not before:
+        return '', True
+    if 'appeared first on' not in s[m.start():].lower():
+        return s, False
+    # The part before the trailer is only a link fragment ("More →",
+    # "Read More", "Continued", "[continued]", "Continue reading
+    # ..."): there is no real content in this sentence, so drop it.
+    if re.match(r'^(?:\s*(?:read\s+)?more\s*(?:\u2192|&rarr;|>|»|›)?\s*'
+                r'|continued?|\[continued\]|\(continued\)|'
+                r'continue reading\b.*)$', before, re.I | re.S):
+        return '', True
+    if _DANGLING_END_RE.search(before):
+        return '', True
+    return before, False
+
+
+def _drop_boilerplate_sentences(sentences):
+    """Drop boilerplate sentences and strip trailer fragments from
+    sentences that mix real content with a trailer. Returns the
+    cleaned sentence list."""
+    out = []
+    for s in sentences:
+        if _is_boilerplate(s):
+            continue
+        s2, drop = _strip_trailer_fragment(s)
+        if drop or not s2:
+            continue
+        out.append(s2)
+    return out
+
+
+# Markers where a boilerplate trailer can start inside a paragraph.
+_BOILERPLATE_MARKER_RE = re.compile(
+    r'More\s*(?:\u2192|&rarr;|>)|Continue reading|Continued|'
+    r'(?:The|This)\s+(?:post|article|story)\b', re.I)
+
+
+def _boilerplate_start(text):
+    """Position where a boilerplate trailer starts in plain text (or
+    inner HTML), or None. The trailer starts at the earliest marker
+    ('More →', 'Continue reading', 'Continued', 'The post', ...) that
+    is followed by 'appeared first on' later in the text."""
+    low = text.lower()
+    if 'appeared first on' not in low:
+        return None
+    for m in _BOILERPLATE_MARKER_RE.finditer(text):
+        if 'appeared first on' in low[m.start():]:
+            return m.start()
+    return None
+
+
+def _strip_boilerplate_tail(text):
+    """Remove a trailing boilerplate trailer from plain text. Used
+    where a title's internal periods split the trailer across
+    sentences, so sentence-level filtering leaves the 'The post
+    [Title].' part behind: cut everything from the trailer's start
+    marker to the end. Returns the truncated text."""
+    start = _boilerplate_start(text)
+    if start is None:
+        return text
+    return text[:start].rstrip()
+
+
+def group_paragraphs(sentences, min_words=40, max_words=80, max_sents=4):
+    """Group sentences into paragraphs of 2-4 sentences, ~40-80 words.
+    A trailing single sentence is merged into the previous paragraph
+    unless it is a short standalone line (heading/link)."""
+    paras = []
+    cur = []
+    cur_words = 0
+    for s in sentences:
+        w = len(s.split())
+        cur.append(s)
+        cur_words += w
+        if len(cur) >= 2 and cur_words >= min_words:
+            paras.append(' '.join(cur))
+            cur, cur_words = [], 0
+        elif len(cur) >= max_sents or cur_words >= max_words:
+            paras.append(' '.join(cur))
+            cur, cur_words = [], 0
+    if cur:
+        if len(cur) == 1 and paras and len(cur[0].split()) > 6:
+            paras[-1] = paras[-1] + ' ' + cur[0]
+        else:
+            paras.append(' '.join(cur))
+    return paras
+
+
+def _chunk_to_paras(chunk):
+    """One cleaned HTML chunk -> readable paragraphs (boilerplate out).
+    A title with internal periods splits the boilerplate trailer
+    across sentences, so cut it at the text level first."""
+    chunk = _strip_boilerplate_tail(chunk)
+    sents = _drop_boilerplate_sentences(split_sentences(chunk))
+    if not sents:
+        return []
+    return group_paragraphs(sents)
+
+
+def _find_promo_split(chunks):
+    """Return (desc_chunks, promo_chunks). The promo/show-notes block
+    starts at the first chunk containing a promo marker, provided at
+    least ~20 words of description precede it. A marker mid-chunk
+    splits that chunk at the marker."""
+    words_before = 0
+    for i, c in enumerate(chunks):
+        low = c.lower()
+        hit = None
+        for m in PROMO_MARKERS:
+            j = low.find(m.lower())
+            if j != -1 and (hit is None or j < hit[0]):
+                hit = (j, m)
+        if hit is not None and words_before >= 20:
+            j = hit[0]
+            before, after = c[:j].strip(), c[j:].strip()
+            # A 1-word lead-in (usually a stray emoji) is dropped;
+            # real description text is kept.
+            desc = chunks[:i] + ([before] if len(before.split()) >= 2 else [])
+            promo = ([after] if after else []) + chunks[i + 1:]
+            return desc, promo
+        words_before += len(c.split())
+    return chunks, []
+
+
+def _promo_paras(promo_chunks):
+    """Promo/show-notes chunks -> paragraphs. Each chunk is its own
+    paragraph (they are already separated by feed breaks); a very long
+    chunk is split by sentences."""
+    paras = []
+    for c in promo_chunks:
+        if len(c.split()) > 80:
+            paras.extend(_chunk_to_paras(c))
+        else:
+            paras.append(c)
+    return paras
+
+
+def html_to_paragraphs(html):
+    """Convert an RSS description/content HTML string into
+    (desc_paragraphs, promo_paragraphs). Block boundaries become
+    paragraph separators before tags are stripped, so the structure
+    survives; each block is then split into readable paragraphs."""
+    if not html:
+        return [], []
+    s = html
+    s = re.sub(r'</?(?:p|div|li|h[1-6]|blockquote|tr|ul|ol|section|'
+               r'article|table|br)\b[^>]*>', '\x00', s, flags=re.I)
+    s = re.sub(r'<[^>]+>', ' ', s)
+    chunks = []
+    for c in s.split('\x00'):
+        c_clean = clean_text(c)
+        if not c_clean:
+            # Chunk vanished in cleaning. If it was only a broken URL,
+            # the ':' / '—' on the previous chunk that introduced it is
+            # a dangling separator now, so strip it too.
+            if _BROKEN_URL_RE.search(c) and chunks:
+                chunks[-1] = re.sub(r'\s*[:\u2014\u2013]\s*$', '', chunks[-1])
+            continue
+        chunks.append(c_clean)
+    if not chunks:
+        return [], []
+    desc_chunks, promo_chunks = _find_promo_split(chunks)
+    desc_paras = []
+    for c in desc_chunks:
+        desc_paras.extend(_chunk_to_paras(c))
+    return desc_paras, _promo_paras(promo_chunks)
+
+
+def truncate_paragraphs(paras, max_words=None, max_chars=None):
+    """Truncate a paragraph list by words or chars. Whole paragraphs
+    only: a paragraph that would cross the limit is dropped (unless it
+    is the first, which is cut at a word boundary + ' …')."""
+    if max_words is not None:
+        out, total = [], 0
+        for p in paras:
+            w = len(p.split())
+            if total + w <= max_words:
+                out.append(p)
+                total += w
+                continue
+            if not out:
+                out.append(' '.join(p.split()[:max_words]) + ' \u2026')
+            break
+        return out
+    if max_chars is not None:
+        out, total = [], 0
+        for p in paras:
+            if total + len(p) <= max_chars:
+                out.append(p)
+                total += len(p)
+                continue
+            if not out:
+                out.append(p[:max_chars].rsplit(' ', 1)[0] + ' \u2026')
+            break
+        return out
+    return list(paras)
+
+
+def paragraphs_to_html(paras):
+    """One <p>...</p> per paragraph, each HTML-escaped."""
+    return '\n\n'.join('<p>' + _html.escape(p) + '</p>' for p in paras)
+
+
+def plain_teaser(text, max_chars=300):
+    """Plain-text teaser: cleaned, boilerplate sentences dropped,
+    truncated to max_chars at a word boundary."""
+    t = clean_text(text)
+    sents = _drop_boilerplate_sentences(split_sentences(t))
+    t = ' '.join(sents)
+    # A title with internal periods splits the trailer across
+    # sentences; cut anything still trailing from its start marker.
+    t = _strip_boilerplate_tail(t)
+    return truncate_chars(t, max_chars)
+
+
 def parse_date(raw):
     """Parse an RSS (RFC 2822) or Atom (ISO 8601) date to ISO string."""
     if not raw:
@@ -737,21 +1117,23 @@ def item_body_and_teaser(item, feed):
     if cls == 'FULL TEXT':
         body_text = sanitize_html(full_html or desc_html, keep_images)
         if not strip_html(body_text):
-            body_text = '<p>' + _html.escape(strip_html(desc_html)) + '</p>'
-        teaser = truncate_chars(strip_html(body_text), 300)
+            desc_paras, promo_paras = html_to_paragraphs(desc_html or full_html)
+            body_text = paragraphs_to_html(desc_paras + promo_paras)
+        teaser = plain_teaser(strip_html(body_text))
         read_line = (f'Read the original at '
                      f'<a href="{_html.escape(original)}">{_html.escape(publisher)}</a>.')
     elif cls == 'ABSTRACT + LINK':
-        abstract = strip_html(desc_html or full_html)
-        abstract = abstract[:2000]
-        body_text = '<p>' + _html.escape(abstract) + '</p>' if abstract else ''
-        teaser = truncate_chars(abstract, 300)
+        desc_paras, promo_paras = html_to_paragraphs(desc_html or full_html)
+        desc_trunc = truncate_paragraphs(desc_paras, max_chars=2000)
+        body_text = paragraphs_to_html(desc_trunc + promo_paras)
+        teaser = plain_teaser(' '.join(desc_trunc))
         read_line = (f'This is the abstract only. Read the full paper at '
                      f'<a href="{_html.escape(original)}">{_html.escape(publisher)}</a>.')
     else:  # EXCERPT + LINK — short excerpt only, never full text.
-        excerpt = truncate_words(strip_html(desc_html or full_html), 200)
-        body_text = '<p>' + _html.escape(excerpt) + '</p>' if excerpt else ''
-        teaser = truncate_chars(excerpt, 300)
+        desc_paras, promo_paras = html_to_paragraphs(desc_html or full_html)
+        desc_trunc = truncate_paragraphs(desc_paras, max_words=200)
+        body_text = paragraphs_to_html(desc_trunc + promo_paras)
+        teaser = plain_teaser(' '.join(desc_trunc))
         read_line = (f'Read the full story at '
                      f'<a href="{_html.escape(original)}">{_html.escape(publisher)}</a>.')
     byline = (f'<p class="synd-byline">From '

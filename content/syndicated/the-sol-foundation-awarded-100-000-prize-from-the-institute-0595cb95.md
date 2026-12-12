@@ -7,7 +7,7 @@ topic: ufo
 class: "EXCERPT + LINK"
 original_url: "https://thesolfoundation.org/the-sol-foundation-awarded-100000-prize-from-the-institute-of-noetic-sciences-for-research-on-uap-and-consciousness/"
 site: "https://thesolfoundation.org/"
-teaser: "The Sol Foundation is pleased to announce that the team of anthropologist Peter Skafish, neuroscientist Brian Lord, and systems engineer David Hooper are the recipients of the 2026 Linda G. O’Bryant Prize for Noetic Sciences [...]"
+teaser: "The Sol Foundation is pleased to announce that the team of anthropologist Peter Skafish, neuroscientist Brian Lord, and systems engineer David Hooper are the recipients of the 2026 Linda G. O'Bryant Prize for Noetic Sciences […]"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-sol-foundation-awarded-100-000-prize-from-the-institute-0595cb95/SOLS-Foundation-Logo.jpg"
 image_credit: "Danutcha"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://thesolfoundation.org/">The Sol Foundation</a> &middot; October 29, 2026 &middot; via The Sol Foundation</p>
 
-<p>The Sol Foundation is pleased to announce that the team of anthropologist Peter Skafish, neuroscientist Brian Lord, and systems engineer David Hooper are the recipients of the 2026 Linda G. O’Bryant Prize for Noetic Sciences [...]</p>
+<p>The Sol Foundation is pleased to announce that the team of anthropologist Peter Skafish, neuroscientist Brian Lord, and systems engineer David Hooper are the recipients of the 2026 Linda G. O&#x27;Bryant Prize for Noetic Sciences […]</p>
 
 <p class="synd-source">Originally published by <a href="https://thesolfoundation.org/">The Sol Foundation</a>. Read the full story at <a href="https://thesolfoundation.org/the-sol-foundation-awarded-100000-prize-from-the-institute-of-noetic-sciences-for-research-on-uap-and-consciousness/">The Sol Foundation</a>.</p>

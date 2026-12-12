@@ -9,6 +9,12 @@ original_url: "https://www.mdpi.com/2226-4310/13/12/1159"
 site: "https://www.mdpi.com/"
 teaser: "Aerospace, Vol. 13, Pages 1159: Limited-Sample Aerodynamic Prediction of Flying-Wing Aircraft Using Tabular Data Aerospace doi: 10.3390/aerospace13121159 Authors: Li Zheng Xiaojia Zhao Yuchao Gong Rapid and accurate aerodynamic prediction with limited data is crucial for configuration selection and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/aerospace-vol-13-pages-1159-limited-sample-aerodynamic-predi-00438770/Aerospace-Data-Facility-Colorado.jpg"
+image_credit: "National Reconnaissance Office"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAerospace_Data_Facility-Colorado.PNG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.mdpi.com/">MDPI</a> &middot; December 8, 2026 &middot; via MDPI Aerospace</p>
 

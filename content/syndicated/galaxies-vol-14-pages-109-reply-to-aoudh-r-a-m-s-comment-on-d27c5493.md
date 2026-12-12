@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://www.mdpi.com/2075-4434/14/6/109"
 site: "https://www.mdpi.com/"
-teaser: "Galaxies, Vol. 14, Pages 109: Reply to Aoudh, R.A.M.S. Comment on &ldquo;Almurr, E.; Assaf, J.C. Finite-Range Scalar&ndash;Tensor Gravity: Constraints from Cosmology and Galaxy Dynamics. Galaxies&nbsp;2026, 14, 7&rdquo; Galaxies doi: 10.3390/galaxies14060109 Authors: Elie Almurr Jean Claude Assaf …"
+teaser: "Galaxies, Vol. 14, Pages 109: Reply to Aoudh, R.A.M.S. Comment on \"Almurr, E.; Assaf, J.C. Finite-Range Scalar–Tensor Gravity: Constraints from Cosmology and Galaxy Dynamics. Galaxies 2026, 14, 7\" Galaxies doi: 10.3390/galaxies14060109 Authors: Elie Almurr Jean Claude Assaf …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/galaxies-vol-14-pages-109-reply-to-aoudh-r-a-m-s-comment-on-d27c5493/The-Tacoma-Times-Vol.-1-No.-114-Saturday-April-30-1904-page-4-.jpg"
 image_credit: "The Tacoma Times"

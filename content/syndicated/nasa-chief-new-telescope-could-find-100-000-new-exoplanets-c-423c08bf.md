@@ -7,11 +7,11 @@ topic: astrobiology-seti
 class: "EXCERPT + LINK"
 original_url: "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0l0WnlMU05KVGY0ZXp2T2JIOG5ZLTRGQWZxSEowXy1PQkhjOU9neWprZkFSM1FpTG10c3ZYNC1hc18zSV9KcndqaUpZRnZSdmtnYndFZU5JNWdSU0k4SUlONGN1SlhuNW1pUEV5elhmOW1Xa05iM1ZuNnZXNkVlbEo5U1YwTi1pNTJiMzlWTkNBVEhD?oc=5"
 site: "https://news.google.com/search?q=exoplanets&hl=en-US&gl=US&ceid=US:en"
-teaser: "NASA chief: New telescope could find ‘100,000 new exoplanets’ CNN"
+teaser: "NASA chief: New telescope could find '100,000 new exoplanets' CNN"
 draft: false
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=exoplanets&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 8, 2026 &middot; via Google News — exoplanets</p>
 
-<p>NASA chief: New telescope could find ‘100,000 new exoplanets’ CNN</p>
+<p>NASA chief: New telescope could find &#x27;100,000 new exoplanets&#x27; CNN</p>
 
 <p class="synd-source">Originally published by <a href="https://news.google.com/search?q=exoplanets&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a>. Read the full story at <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0l0WnlMU05KVGY0ZXp2T2JIOG5ZLTRGQWZxSEowXy1PQkhjOU9neWprZkFSM1FpTG10c3ZYNC1hc18zSV9KcndqaUpZRnZSdmtnYndFZU5JNWdSU0k4SUlONGN1SlhuNW1pUEV5elhmOW1Xa05iM1ZuNnZXNkVlbEo5U1YwTi1pNTJiMzlWTkNBVEhD?oc=5">Google News</a>.</p>

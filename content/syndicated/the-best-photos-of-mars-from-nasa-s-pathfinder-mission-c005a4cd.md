@@ -7,7 +7,7 @@ topic: general
 class: "EXCERPT + LINK"
 original_url: "https://nautil.us/the-best-photos-of-mars-taken-during-the-pathfinder-mission-1287336/"
 site: "https://nautil.us/"
-teaser: "On the mission’s 30th anniversary The post The Best Photos of Mars from NASA’s Pathfinder Mission appeared first on Nautilus ."
+teaser: "On the mission's 30th anniversary"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-best-photos-of-mars-from-nasa-s-pathfinder-mission-c005a4cd/Mars-Pathfinder-Panorama-USGS-NASA-420376775-.jpg"
 image_credit: "pingnews.com"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://nautil.us/">Nautilus</a> &middot; December 4, 2026 &middot; via Nautilus</p>
 
-<p>On the mission’s 30th anniversary The post The Best Photos of Mars from NASA’s Pathfinder Mission appeared first on Nautilus .</p>
+<p>On the mission&#x27;s 30th anniversary</p>
 
 <p class="synd-source">Originally published by <a href="https://nautil.us/">Nautilus</a>. Read the full story at <a href="https://nautil.us/the-best-photos-of-mars-taken-during-the-pathfinder-mission-1287336/">Nautilus</a>.</p>

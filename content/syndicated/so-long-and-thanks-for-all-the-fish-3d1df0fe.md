@@ -7,7 +7,7 @@ topic: oceans-marine
 class: "EXCERPT + LINK"
 original_url: "https://hakaimagazine.com/article-short/so-long-and-thanks-for-all-the-fish/"
 site: "https://hakaimagazine.com/"
-teaser: "We started Hakai Magazine over 10 years ago because the ocean and its coastlines needed a voice. No other outlet was exclusively covering issues at the interface of sea and land—or of the marine world in general. After all these ..."
+teaser: "We started Hakai Magazine over 10 years ago because the ocean and its coastlines needed a voice. No other outlet was exclusively covering issues at the interface of sea and land—or of the marine world in general. After all these …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/so-long-and-thanks-for-all-the-fish-3d1df0fe/The-head-monk-at-Orphans-Village-Long-Thanh-thanks-the-CO-120th-Aviation-Company.jpg"
 image_credit: "De Santa"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://hakaimagazine.com/">Hakai Institute</a> &middot; December 27, 2024 &middot; via Hakai Magazine</p>
 
-<p>We started Hakai Magazine over 10 years ago because the ocean and its coastlines needed a voice. No other outlet was exclusively covering issues at the interface of sea and land—or of the marine world in general. After all these ...</p>
+<p>We started Hakai Magazine over 10 years ago because the ocean and its coastlines needed a voice. No other outlet was exclusively covering issues at the interface of sea and land—or of the marine world in general. After all these …</p>
 
 <p class="synd-source">Originally published by <a href="https://hakaimagazine.com/">Hakai Institute</a>. Read the full story at <a href="https://hakaimagazine.com/article-short/so-long-and-thanks-for-all-the-fish/">Hakai Institute</a>.</p>

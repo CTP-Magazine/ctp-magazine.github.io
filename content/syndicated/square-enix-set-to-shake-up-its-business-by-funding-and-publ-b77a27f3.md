@@ -12,6 +12,6 @@ draft: false
 ---
 <p class="synd-byline">From <a href="https://www.pushsquare.com/">Push Square</a> &middot; December 9, 2026 &middot; via Push Square</p>
 
-<p>The Collective relaunches. Does &#x27;Square Enix Collective&#x27; ring any bells? Created all the way back in 2014, this initiative saw the company invest in various studios outside of Japan, and publish some smaller titles. From the outside looking in, this side of the business didn&#x27;t really have legs, and only a select few projects, like 2022&#x27;s PowerWash Simulator , have stood out over the years, with the publisher acting as a key partner. Read the full article on pushsquare.com</p>
+<p>The Collective relaunches. Does &#x27;Square Enix Collective&#x27; ring any bells? Created all the way back in 2014, this initiative saw the company invest in various studios outside of Japan, and publish some smaller titles. From the outside looking in, this side of the business didn&#x27;t really have legs, and only a select few projects, like 2022&#x27;s PowerWash Simulator, have stood out over the years, with the publisher acting as a key partner.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.pushsquare.com/">Push Square</a>. Read the full story at <a href="https://www.pushsquare.com/news/2026/12/square-enix-set-to-shake-up-its-business-by-funding-and-publishing-non-japanese-games">Push Square</a>.</p>

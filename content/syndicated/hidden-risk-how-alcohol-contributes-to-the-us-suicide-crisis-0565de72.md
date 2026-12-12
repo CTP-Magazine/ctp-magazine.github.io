@@ -7,7 +7,7 @@ topic: health-wellness
 class: "FULL TEXT"
 original_url: "https://kffhealthnews.org/mental-health/suicide-prevention-alcohol-eleven-minutes/"
 site: "https://kffhealthnews.org/"
-teaser: "If you or someone you know may be experiencing a mental health crisis, contact the 988 Suicide & Crisis Lifeline by dialing or texting “988.” The last time Adriana Pentz saw her brother Luc-John Pentz was in 2017, at a family celebration for their sister and her new baby. The event brought up sweet …"
+teaser: "If you or someone you know may be experiencing a mental health crisis, contact the 988 Suicide & Crisis Lifeline by dialing or texting \"988.\" The last time Adriana Pentz saw her brother Luc-John Pentz was in 2017, at a family celebration for their sister and her new baby. The event brought up sweet …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/hidden-risk-how-alcohol-contributes-to-the-us-suicide-crisis-0565de72/The-Hidden-Scar.jpg"
 image_credit: "World Film Company"

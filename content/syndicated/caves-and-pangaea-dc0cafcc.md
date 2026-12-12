@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://blogs.esa.int/blog/2013/12/12/caves-blog/"
 site: "https://blogs.esa.int/"
-teaser: "News from the astronauts and the teams behind CAVES – ESA’s underground training course"
+teaser: "News from the astronauts and the teams behind CAVES – ESA's underground training course"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/caves-and-pangaea-dc0cafcc/Pangaea-cockpit-Port-du-Chateau-Brest-2020.jpg"
 image_credit: "PtiBzh"

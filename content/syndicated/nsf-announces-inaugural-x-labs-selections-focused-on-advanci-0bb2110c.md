@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.nsf.gov/">US National Science Foundation</a> &middot; December 7, 2026 &middot; via NSF News</p>
 
-The U.S. National Science Foundation announced its intention to select seven teams to receive NSF X-Labs Phase 0 awards in the Scientific Instrumentation for Sensing and Imaging topic, the first of five 2026–2027 topics for this initiative. The…
+<p>The U.S. National Science Foundation announced its intention to select seven teams to receive NSF X-Labs Phase 0 awards in the Scientific Instrumentation for Sensing and Imaging topic, the first of five 2026–2027 topics for this initiative. The…</p>
 
 <p class="synd-source">Originally published by <a href="https://www.nsf.gov/">US National Science Foundation</a>. Read the original at <a href="https://www.nsf.gov/news/nsf-announces-inaugural-x-labs-selections-focused-advancing">US National Science Foundation</a>.</p>

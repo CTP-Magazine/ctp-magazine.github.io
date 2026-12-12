@@ -7,7 +7,7 @@ topic: philosophy-ethics
 class: "EXCERPT + LINK"
 original_url: "https://iep.utm.edu/severino/"
 site: "https://iep.utm.edu/"
-teaser: "Emanuele Severino (1929–2020) Severino’s system rejects both epistemic relativism and metaphysical transcendence, uniting logic and phenomenology within a single eternalist framework. Against the entire trajectory of Western thought, Severino promoted the Parmenidean claim that being is and cannot …"
+teaser: "Emanuele Severino (1929–2020) Severino's system rejects both epistemic relativism and metaphysical transcendence, uniting logic and phenomenology within a single eternalist framework. Against the entire trajectory of Western thought, Severino promoted the Parmenidean claim that being is and cannot …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/severino-emanuele-e2fd850b/Rodolfo-Severino-Jr.jpg"
 image_credit: "Howie Severino, posted by DFA Phillipines"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://iep.utm.edu/">Internet Encyclopedia of Philosophy</a> &middot; November 1, 2026 &middot; via Internet Encyclopedia of Philosophy</p>
 
-<p>Emanuele Severino (1929–2020) Severino’s system rejects both epistemic relativism and metaphysical transcendence, uniting logic and phenomenology within a single eternalist framework. Against the entire trajectory of Western thought, Severino promoted the Parmenidean claim that being is and cannot not be. Emphasizing the self-evidence of the appearing of becoming, the history of the West consists, according … Continue reading Severino, Emanuele →</p>
+<p>Emanuele Severino (1929–2020) Severino&#x27;s system rejects both epistemic relativism and metaphysical transcendence, uniting logic and phenomenology within a single eternalist framework. Against the entire trajectory of Western thought, Severino promoted the Parmenidean claim that being is and cannot not be. Emphasizing the self-evidence of the appearing of becoming, the history of the West consists, according …</p>
 
 <p class="synd-source">Originally published by <a href="https://iep.utm.edu/">Internet Encyclopedia of Philosophy</a>. Read the full story at <a href="https://iep.utm.edu/severino/">Internet Encyclopedia of Philosophy</a>.</p>

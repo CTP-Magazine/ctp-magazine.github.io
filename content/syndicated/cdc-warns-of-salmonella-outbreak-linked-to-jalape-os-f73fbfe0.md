@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://tools.cdc.gov/podcasts/feed.asp/">CDC / US Department of Health and Human Services</a> &middot; August 5, 2026 &middot; via CDC Online Newsroom</p>
 
-A CDC food safety alert regarding a multistate outbreak of <em>Salmonella </em>linked to jalapeños
+<p>A CDC food safety alert regarding a multistate outbreak of Salmonella linked to jalapeños</p>
 
 <p class="synd-source">Originally published by <a href="https://tools.cdc.gov/podcasts/feed.asp/">CDC / US Department of Health and Human Services</a>. Read the original at <a href="https://tools.cdc.gov/podcasts/download.asp?m=132608&amp;c=766165">CDC / US Department of Health and Human Services</a>.</p>

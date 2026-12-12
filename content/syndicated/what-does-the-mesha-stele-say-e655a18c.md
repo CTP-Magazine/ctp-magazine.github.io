@@ -7,7 +7,7 @@ topic: archaeology-ancient-history
 class: "EXCERPT + LINK"
 original_url: "https://www.biblicalarchaeology.org/daily/biblical-artifacts/inscriptions/what-does-the-mesha-stele-say/"
 site: "https://www.biblicalarchaeology.org/"
-teaser: "The Mesha Stele details the victories of King Mesha of Moab over the kingdoms of Israel and Judah. It was found at Dibon, the capital […] The post What Does the Mesha Stele Say? appeared first on Biblical Archaeology Society ."
+teaser: "The Mesha Stele details the victories of King Mesha of Moab over the kingdoms of Israel and Judah."
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/what-does-the-mesha-stele-say-e655a18c/Mesha-stele-Louvre-AO-5066-details-with-the-word-JHWH.jpg"
 image_credit: "Tangopaso"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.biblicalarchaeology.org/">Biblical Archaeology Society</a> &middot; December 3, 2026 &middot; via Biblical Archaeology Society</p>
 
-<p>The Mesha Stele details the victories of King Mesha of Moab over the kingdoms of Israel and Judah. It was found at Dibon, the capital […] The post What Does the Mesha Stele Say? appeared first on Biblical Archaeology Society .</p>
+<p>The Mesha Stele details the victories of King Mesha of Moab over the kingdoms of Israel and Judah.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.biblicalarchaeology.org/">Biblical Archaeology Society</a>. Read the full story at <a href="https://www.biblicalarchaeology.org/daily/biblical-artifacts/inscriptions/what-does-the-mesha-stele-say/">Biblical Archaeology Society</a>.</p>

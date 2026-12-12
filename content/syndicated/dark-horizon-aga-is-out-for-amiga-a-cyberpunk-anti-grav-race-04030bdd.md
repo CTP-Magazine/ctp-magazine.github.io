@@ -12,6 +12,8 @@ draft: false
 ---
 <p class="synd-byline">From <a href="https://amitopia.com/">Amitopia</a> &middot; October 20, 2026 &middot; via Amitopia</p>
 
-<p>Emiko invites you to an epic racer for Amiga. It&#x27;s just out and its our duty to invite you to this futuristic racer! Get it now, if your AGA Amiga is upgraded. The Amiga AGA scene is getting another injection of neon and speed. Developer deroybe has released Dark Horizon AGA, a new futuristic racing […] The post Dark Horizon AGA is out for Amiga! A cyberpunk anti-grav racer! appeared first on Amitopia 2 .</p>
+<p>Emiko invites you to an epic racer for Amiga. It&#x27;s just out and its our duty to invite you to this futuristic racer! Get it now, if your AGA Amiga is upgraded. The Amiga AGA scene is getting another injection of neon and speed.</p>
+
+<p>Developer deroybe has released Dark Horizon AGA, a new futuristic racing […]</p>
 
 <p class="synd-source">Originally published by <a href="https://amitopia.com/">Amitopia</a>. Read the full story at <a href="https://amitopia.com/dark-horizon-aga-is-out-for-amiga-a-cyberpunk-anti-grav-racer/">Amitopia</a>.</p>

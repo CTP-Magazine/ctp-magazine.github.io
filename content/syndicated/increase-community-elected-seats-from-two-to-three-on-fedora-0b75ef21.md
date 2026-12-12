@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://communityblog.fedoraproject.org/">Fedora Community Blog</a> &middot; December 7, 2026 &middot; via Fedora Community Blog</p>
 
-<p>Starting from the Fedora Linux 46 election, the Fedora Council would like to increase its community elected seats from two to three. An initial discussion has taken place which indicated that the community would largely be in favour of this change. We will now follow the policy change policy in order to ratify this decision, […] The post Increase Community Elected Seats from Two to Three on Fedora Council appeared first on Fedora Community Blog .</p>
+<p>Starting from the Fedora Linux 46 election, the Fedora Council would like to increase its community elected seats from two to three. An initial discussion has taken place which indicated that the community would largely be in favour of this change.</p>
 
 <p class="synd-source">Originally published by <a href="https://communityblog.fedoraproject.org/">Fedora Community Blog</a>. Read the full story at <a href="https://communityblog.fedoraproject.org/increase-community-elected-seats-from-two-to-three-on-fedora-council/">Fedora Community Blog</a>.</p>

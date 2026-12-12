@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.eso.org/public/news/">European Southern Observatory</a> &middot; July 6, 2026 &middot; via ESO News</p>
 
-Astronomers have used the European Southern Observatory&#39;s Very Large Telescope (ESO&#39;s VLT) to study the composition of 3I/ATLAS, the brightest interstellar object ever seen, in detail. By measuring specific chemical fingerprints — the first observations of this kind for a comet that formed outside the Solar System — they found that 3I/ATLAS likely originated in the outskirts of an old star system. The findings shine new light on the formation history of this comet, indicating that it may be much older than the Sun.
+<p>Astronomers have used the European Southern Observatory&#x27;s Very Large Telescope (ESO&#x27;s VLT) to study the composition of 3I/ATLAS, the brightest interstellar object ever seen, in detail. By measuring specific chemical fingerprints — the first observations of this kind for a comet that formed outside the Solar System — they found that 3I/ATLAS likely originated in the outskirts of an old star system. The findings shine new light on the formation history of this comet, indicating that it may be much older than the Sun.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.eso.org/public/news/">European Southern Observatory</a>. Read the original at <a href="https://www.eso.org/public/news/eso2608/">European Southern Observatory</a>.</p>

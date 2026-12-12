@@ -51,7 +51,6 @@ image_source_label: "Wikimedia Commons"
 <p><a href="https://www.aanda.org/articles/aa/full_html/2026/10/aa58734-25/aa58734-25.html">Jeong, Lee, Jørgensen et al. “Discovery of a class I methanol maser transition and its association with acetaldehyde” 2026, A&amp;A, 714, A54. DOI 10.1051/0004-6361/202558734</a></p>
 <p>&nbsp;</p>
 <p><a href="https://www.aanda.org/articles/aa/full_html/2026/10/aa59642-26/aa59642-26.html">Belloche, Spezzano, Coutens et al. “VII. First interstellar detection of fully deuterated methanol” 2026, A&amp;A, 714, A55. DOI 10.1051/0004-6361/202659642</a></p>
-<p></div></div>
-<p>The post <a href="https://public.nrao.edu/news/cosmic-cocktail-alma-compass/">Cosmic Cocktail: Exotic Methanol Discovered in Planet-Building Zones</a> appeared first on <a href="https://public.nrao.edu">National Radio Astronomy Observatory</a>.</p>
+
 
 <p class="synd-source">Originally published by <a href="https://public.nrao.edu/news/">National Radio Astronomy Observatory</a>. Read the original at <a href="https://public.nrao.edu/news/cosmic-cocktail-alma-compass/">National Radio Astronomy Observatory</a>.</p>

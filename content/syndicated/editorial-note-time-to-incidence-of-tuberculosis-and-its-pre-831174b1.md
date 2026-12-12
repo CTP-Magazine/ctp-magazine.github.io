@@ -12,6 +12,6 @@ draft: false
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/globalpublichealth/">PLOS</a> &middot; December 7, 2026 &middot; via PLOS Global Public Health</p>
 
-<p>by The PLOS Global Public Health Editors </p>
+<p>by The PLOS Global Public Health Editors</p>
 
 <p class="synd-source">Originally published by <a href="https://journals.plos.org/globalpublichealth/">PLOS</a>. Read the original at <a href="https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0007704">PLOS</a>.</p>

@@ -1,0 +1,23 @@
+---
+title: "Marco Rubio on UAPs - From Senate Inquiry to 'It’s Classified'"
+date: 2026-08-22T16:38:40.673000+00:00
+publisher: "The UFO Chronicles (Frank Warren)"
+feed: "The UFO Chronicles"
+topic: ufo
+class: "EXCERPT + LINK"
+original_url: "https://www.theufochronicles.com/2026/08/marco-rubio-on-uaps-from-senate-inquiry.html"
+site: "https://www.theufochronicles.com/"
+teaser: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://www.theufochronicles.com/2026/08/marco-rubio-on-uaps-from-senate-inquiry.html\" }, \"headline\": \"Marco Rubio on UAPs - From Senate Inquiry to 'It's Classified'\", \"description\": \"Marco …"
+draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/marco-rubio-on-uaps-from-senate-inquiry-to-it-s-classified-7211718b/Official-portrait-of-Secretary-Marco-Rubio.jpg"
+image_credit: "U.S. Department of State"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AOfficial_portrait_of_Secretary_Marco_Rubio.jpg"
+image_source_label: "Wikimedia Commons"
+
+---
+<p class="synd-byline">From <a href="https://www.theufochronicles.com/">The UFO Chronicles (Frank Warren)</a> &middot; August 22, 2026 &middot; via The UFO Chronicles</p>
+
+<p>{&quot;@context&quot;: &quot;https://schema.org&quot;, &quot;@type&quot;: &quot;Article&quot;, &quot;mainEntityOfPage&quot;: {&quot;@type&quot;: &quot;WebPage&quot;, &quot;@id&quot;: &quot;https://www.theufochronicles.com/2026/08/marco-rubio-on-uaps-from-senate-inquiry.html&quot; }, &quot;headline&quot;: &quot;Marco Rubio on UAPs - From Senate Inquiry to &#x27;It&#x27;s Classified&#x27;&quot;, &quot;description&quot;: &quot;Marco Rubio&#x27;s evolving UAP stance, military sightings,</p>
+
+<p class="synd-source">Originally published by <a href="https://www.theufochronicles.com/">The UFO Chronicles (Frank Warren)</a>. Read the full story at <a href="https://www.theufochronicles.com/2026/08/marco-rubio-on-uaps-from-senate-inquiry.html">The UFO Chronicles (Frank Warren)</a>.</p>

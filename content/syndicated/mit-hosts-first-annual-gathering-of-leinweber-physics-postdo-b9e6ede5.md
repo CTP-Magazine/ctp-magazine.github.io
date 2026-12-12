@@ -7,7 +7,7 @@ topic: technology-ai
 class: "FULL TEXT"
 original_url: "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208"
 site: "https://news.mit.edu/"
-teaser: "Postdocs from nine Leinweber institutes around the country gathered at MIT Oct. 21-23, for the first annual meeting of the current cohort of Leinweber physics postdoctoral fellows. Over the three days, the 20 Leinweber Fellows shared ideas, explored one another’s research, and began building …"
+teaser: "Postdocs from nine Leinweber institutes around the country gathered at MIT Oct. 21-23, for the first annual meeting of the current cohort of Leinweber physics postdoctoral fellows. Over the three days, the 20 Leinweber Fellows shared ideas, explored one another's research, and began building …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/mit-hosts-first-annual-gathering-of-leinweber-physics-postdo-b9e6ede5/USAG-Ansbach-hosted-the-annual-Abend-mit-Freunden-Spring-Social-8259523-.jpg"
 image_credit: "U.S. Army photo by Jonathan Bell"

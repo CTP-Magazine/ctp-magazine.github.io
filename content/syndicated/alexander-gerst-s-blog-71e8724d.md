@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://blogs.esa.int/blog/2014/02/26/alexander-gersts-blog/"
 site: "https://blogs.esa.int/"
-teaser: "Follow ESA astronaut Alexander Gerst’s Horizons mission to the International Space Station"
+teaser: "Follow ESA astronaut Alexander Gerst's Horizons mission to the International Space Station"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/alexander-gerst-s-blog-71e8724d/Alexander-Gerst-official-portrait-in-2017.jpg"
 image_credit: "NASA/Bill Stafford, Josh Valcarcel and Norah Moran"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://blogs.esa.int/">European Space Agency</a> &middot; February 26, 2014 &middot; via ESA Blogs</p>
 
-<p>Follow ESA astronaut <a href="https://blogs.esa.int/alexander-gerst/">Alexander Gerst’s Horizons mission</a> to the International Space Station</p>
+<p>Follow ESA astronaut &lt;a href=&quot;https://blogs.esa.int/alexander-gerst/&quot;&gt;Alexander Gerst&#x27;s Horizons mission&lt;/a&gt; to the International Space Station</p>
 
 <p class="synd-source">Originally published by <a href="https://blogs.esa.int/">European Space Agency</a>. Read the original at <a href="https://blogs.esa.int/blog/2014/02/26/alexander-gersts-blog/">European Space Agency</a>.</p>

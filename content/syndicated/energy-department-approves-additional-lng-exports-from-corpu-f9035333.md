@@ -7,7 +7,7 @@ topic: energy-sustainability
 class: "FULL TEXT"
 original_url: "https://www.energy.gov/articles/energy-department-approves-additional-lng-exports-corpus-christi-lng"
 site: "https://www.energy.gov/"
-teaser: "The U.S. Department of Energy (DOE) authorized a 15.45% increase in exports at Cheniere Energy’s Corpus Christi Liquefaction (CCL) facility in Texas."
+teaser: "The U.S. Department of Energy (DOE) authorized a 15.45% increase in exports at Cheniere Energy's Corpus Christi Liquefaction (CCL) facility in Texas."
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/energy-department-approves-additional-lng-exports-from-corpu-f9035333/Department-of-Energy-bilateral-meeting-with-Ukraine-on-February-10-2022-01-.jpg"
 image_credit: "U.S. Department of Energy"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.energy.gov/">US Department of Energy</a> &middot; December 1, 2026 &middot; via US Department of Energy — main news</p>
 
-The U.S. Department of Energy (DOE) authorized a 15.45% increase in exports at Cheniere Energy’s Corpus Christi Liquefaction (CCL) facility in Texas.
+<p>The U.S. Department of Energy (DOE) authorized a 15.45% increase in exports at Cheniere Energy&#x27;s Corpus Christi Liquefaction (CCL) facility in Texas.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.energy.gov/">US Department of Energy</a>. Read the original at <a href="https://www.energy.gov/articles/energy-department-approves-additional-lng-exports-corpus-christi-lng">US Department of Energy</a>.</p>

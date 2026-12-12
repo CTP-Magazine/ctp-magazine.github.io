@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://tools.cdc.gov/podcasts/feed.asp/">CDC / US Department of Health and Human Services</a> &middot; September 10, 2026 &middot; via CDC Online Newsroom</p>
 
-CDC Statement on Increases in Recent Animal Rabies Activity and Associated Human Exposures
+<p>CDC Statement on Increases in Recent Animal Rabies Activity and Associated Human Exposures</p>
 
 <p class="synd-source">Originally published by <a href="https://tools.cdc.gov/podcasts/feed.asp/">CDC / US Department of Health and Human Services</a>. Read the original at <a href="https://tools.cdc.gov/podcasts/download.asp?m=132608&amp;c=766411">CDC / US Department of Health and Human Services</a>.</p>

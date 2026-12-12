@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://tools.cdc.gov/podcasts/feed.asp/">CDC / US Department of Health and Human Services</a> &middot; July 19, 2026 &middot; via CDC Online Newsroom</p>
 
-The FIFA World Cup 2026™  brought 48 teams and millions of fans to 16 North American cities.
+<p>The FIFA World Cup 2026™ brought 48 teams and millions of fans to 16 North American cities.</p>
 
 <p class="synd-source">Originally published by <a href="https://tools.cdc.gov/podcasts/feed.asp/">CDC / US Department of Health and Human Services</a>. Read the original at <a href="https://tools.cdc.gov/podcasts/download.asp?m=132608&amp;c=766045">CDC / US Department of Health and Human Services</a>.</p>

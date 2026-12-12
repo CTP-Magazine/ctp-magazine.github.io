@@ -7,11 +7,11 @@ topic: astrobiology-seti
 class: "EXCERPT + LINK"
 original_url: "https://www.centauri-dreams.org/2026/11/27/musings-on-fusion-runways-for-interstellar-travel/"
 site: "https://www.centauri-dreams.org/"
-teaser: "Creating a ‘runway’ of fusion materials to accelerate a spacecraft as it leaves the Solar System is an idea with roots that go back into the 1970s. Greg Matloff and Al Jackson both contributed to the concept in that era, and Jordin Kare, a physicist, aerospace engineer and consultant on sail …"
+teaser: "Creating a 'runway' of fusion materials to accelerate a spacecraft as it leaves the Solar System is an idea with roots that go back into the 1970s. Greg Matloff and Al Jackson both contributed to the concept in that era, and Jordin Kare, a physicist, aerospace engineer and consultant on sail …"
 draft: false
 ---
 <p class="synd-byline">From <a href="https://www.centauri-dreams.org/">Centauri Dreams</a> &middot; November 27, 2026 &middot; via Centauri Dreams</p>
 
-<p>Creating a ‘runway’ of fusion materials to accelerate a spacecraft as it leaves the Solar System is an idea with roots that go back into the 1970s. Greg Matloff and Al Jackson both contributed to the concept in that era, and Jordin Kare, a physicist, aerospace engineer and consultant on sail concepts, told me that […]</p>
+<p>Creating a &#x27;runway&#x27; of fusion materials to accelerate a spacecraft as it leaves the Solar System is an idea with roots that go back into the 1970s. Greg Matloff and Al Jackson both contributed to the concept in that era, and Jordin Kare, a physicist, aerospace engineer and consultant on sail concepts, told me that […]</p>
 
 <p class="synd-source">Originally published by <a href="https://www.centauri-dreams.org/">Centauri Dreams</a>. Read the full story at <a href="https://www.centauri-dreams.org/2026/11/27/musings-on-fusion-runways-for-interstellar-travel/">Centauri Dreams</a>.</p>

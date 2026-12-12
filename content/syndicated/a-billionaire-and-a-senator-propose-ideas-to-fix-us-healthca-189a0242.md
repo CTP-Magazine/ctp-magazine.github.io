@@ -9,6 +9,12 @@ original_url: "https://kffhealthnews.org/health-care-costs/mark-cuban-andy-kim-h
 site: "https://kffhealthnews.org/"
 teaser: "Entrepreneur Mark Cuban wants to break up giant healthcare companies. New Jersey Sen. Andy Kim sits on the Health, Education, Labor and Pensions Committee. He calls for universal healthcare for everyone under 26 years old. Julie Rovner has been asking experts how they would tackle the biggest …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-billionaire-and-a-senator-propose-ideas-to-fix-us-healthca-189a0242/Billionaire-wealth.jpg"
+image_credit: "Wikideas1"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABillionaire_wealth.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://kffhealthnews.org/">KFF Health News</a> &middot; December 4, 2026 &middot; via KFF Health News</p>
 

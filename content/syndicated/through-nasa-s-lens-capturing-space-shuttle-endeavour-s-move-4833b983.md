@@ -7,7 +7,7 @@ topic: aviation-aerospace
 class: "FULL TEXT"
 original_url: "https://www.nasa.gov/centers-and-facilities/armstrong/through-nasas-lens-capturing-space-shuttle-endeavours-move-to-la/"
 site: "https://www.nasa.gov/aeronautics/"
-teaser: "3 Min Read Through NASA’s Lens: Capturing Space Shuttle Endeavour’s Move to LA A spectacular sight as NASA’s Shuttle Carrier Aircraft with space shuttle Endeavour atop soars over the Golden Gate Bridge. Credits: NASA/Carla Thomas As a new exhibit opens showcasing NASA’s space shuttle Endeavour, …"
+teaser: "3 Min Read Through NASA's Lens: Capturing Space Shuttle Endeavour's Move to LA A spectacular sight as NASA's Shuttle Carrier Aircraft with space shuttle Endeavour atop soars over the Golden Gate Bridge. Credits: NASA/Carla Thomas As a new exhibit opens showcasing NASA's space shuttle Endeavour, …"
 draft: false
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/aeronautics/">NASA</a> &middot; November 12, 2026 &middot; via NASA Aeronautics</p>

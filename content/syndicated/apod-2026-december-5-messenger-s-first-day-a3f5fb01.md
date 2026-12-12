@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/"
 site: "https://www.nasa.gov/"
-teaser: "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation …"
+teaser: "APOD Science APOD APOD: 2026 December 5 –… Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/apod-2026-december-5-messenger-s-first-day-a3f5fb01/Christian-Messenger-Bonham-Tex.-Vol.-4-No.-50-Ed.-1-Wednesday-December-25-1878-D.jpg"
 image_credit: "Burnett, Thomas R"

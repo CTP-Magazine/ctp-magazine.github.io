@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
 site: "https://www.nasa.gov/"
-teaser: "Credit: NASA NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, …"
+teaser: "Credit: NASA NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency's delegation, led by NASA Administrator Jared Isaacman, …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-italy-to-provide-update-on-moon-base-plans-224d102b/Rome-Italy-Flickr-NASA-Goddard-Photo-and-Video.jpg"
 image_credit: "NASA Goddard Space Flight Center from Greenbelt, MD, USA"

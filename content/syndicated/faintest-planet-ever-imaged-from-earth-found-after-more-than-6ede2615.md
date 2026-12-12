@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.eso.org/public/news/">European Southern Observatory</a> &middot; July 15, 2026 &middot; via ESO News</p>
 
-A team of astronomers have discovered a third planet orbiting the star Beta Pictoris. The new planet, Beta Pictoris d, is 100 times fainter than Beta Pictoris b — the first planet discovered in the same system — and is among the lightest exoplanets ever to be imaged from the ground. After spotting the planet using the European Southern Observatory’s Very Large Telescope (ESO’s VLT), the team found it had been hiding in archive observations spanning more than a decade.
+<p>A team of astronomers have discovered a third planet orbiting the star Beta Pictoris. The new planet, Beta Pictoris d, is 100 times fainter than Beta Pictoris b — the first planet discovered in the same system — and is among the lightest exoplanets ever to be imaged from the ground. After spotting the planet using the European Southern Observatory&#x27;s Very Large Telescope (ESO&#x27;s VLT), the team found it had been hiding in archive observations spanning more than a decade.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.eso.org/public/news/">European Southern Observatory</a>. Read the original at <a href="https://www.eso.org/public/news/eso2609/">European Southern Observatory</a>.</p>

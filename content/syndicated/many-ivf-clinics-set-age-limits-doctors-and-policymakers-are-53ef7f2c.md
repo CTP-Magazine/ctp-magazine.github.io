@@ -7,7 +7,7 @@ topic: health-wellness
 class: "FULL TEXT"
 original_url: "https://kffhealthnews.org/health-industry/ivf-clinics-age-limits-doctors-policymakers-push-back/"
 site: "https://kffhealthnews.org/"
-teaser: "Megan Mannix and her husband had spent years trying to have a baby. Then the New York couple got unwelcome news from their fertility doctor: Their best hope was in vitro fertilization — but they’d have to find a new clinic if they wanted to pursue it. Mannix described herself as a “double unwanted …"
+teaser: "Megan Mannix and her husband had spent years trying to have a baby. Then the New York couple got unwelcome news from their fertility doctor: Their best hope was in vitro fertilization — but they'd have to find a new clinic if they wanted to pursue it. Mannix described herself as a \"double unwanted …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/many-ivf-clinics-set-age-limits-doctors-and-policymakers-are-53ef7f2c/Pushing-Back-Rioters-8234950-.jpg"
 image_credit: "U.S. Army photo by Spc. Donovon Lynch"

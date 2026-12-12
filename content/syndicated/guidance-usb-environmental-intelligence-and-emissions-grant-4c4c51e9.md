@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a> &middot; December 8, 2026 &middot; via UK Space Agency</p>
 
-The UK Space Agency invites proposals for the Unlocking Space for Business: Environmental Intelligence and Emissions Grant Call
+<p>The UK Space Agency invites proposals for the Unlocking Space for Business: Environmental Intelligence and Emissions Grant Call</p>
 
 <p class="synd-source">Originally published by <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a>. Read the original at <a href="https://www.gov.uk/government/publications/usb-environmental-intelligence-and-emissions-grant-call">UK Space Agency</a>.</p>

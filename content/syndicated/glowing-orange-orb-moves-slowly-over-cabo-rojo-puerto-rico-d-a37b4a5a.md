@@ -18,6 +18,10 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.ufosightingsdaily.com/">UFO Sightings Daily</a> &middot; December 4, 2026 &middot; via UFO Sightings Daily</p>
 
-<p>Date of sighting: December 2, 2026 Location of sighting: Cabo Rojo, Puerto Rico Source: ABC News / TikTok https://www.tiktok.com/@abcnews/video/7715245180168768799 A huge glowing orange orb was caught on camera hanging in the night sky over Cabo Rojo, Puerto Rico, and it is not behaving like anything ordinary. The orb burns bright orange, round and solid, and it moves slow....far too slow for a plane, far too steady for a flare. It drifts across the dark sky as if it is intelligently controlled, holding its shape and its glow the whole time. This is a real craft, filmed in the open, and the witness caught it live at the time on camera. Scott C. Waring - UFO Sightings Daily Eyewitness states: The orb moves slow across the sky, as if it is intelligently controlled.</p>
+<p>Date of sighting: December 2, 2026 Location of sighting: Cabo Rojo, Puerto Rico Source: ABC News / TikTok https://www.tiktok.com/@abcnews/video/7715245180168768799 A huge glowing orange orb was caught on camera hanging in the night sky over Cabo Rojo, Puerto Rico, and it is not behaving like anything ordinary. The orb burns bright orange, round and solid, and it moves slow…far too slow for a plane, far too steady for a flare.</p>
+
+<p>It drifts across the dark sky as if it is intelligently controlled, holding its shape and its glow the whole time. This is a real craft, filmed in the open, and the witness caught it live at the time on camera.</p>
+
+<p>Scott C. Waring - UFO Sightings Daily Eyewitness states: The orb moves slow across the sky, as if it is intelligently controlled.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.ufosightingsdaily.com/">UFO Sightings Daily</a>. Read the full story at <a href="https://www.ufosightingsdaily.com/2026/12/glowing-orange-orb-moves-slowly-over.html">UFO Sightings Daily</a>.</p>

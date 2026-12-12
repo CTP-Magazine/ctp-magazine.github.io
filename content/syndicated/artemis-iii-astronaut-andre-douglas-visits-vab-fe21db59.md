@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/"
 site: "https://www.nasa.gov/missions/artemis/"
-teaser: "NASA/Kim Shiflett NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25 engines will power the SLS …"
+teaser: "NASA/Kim Shiflett NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA's Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25 engines will power the SLS …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/artemis-iii-astronaut-andre-douglas-visits-vab-fe21db59/NASA-astronaut-Andre-Douglas-ESA-European-Space-Agency-astronaut-Luca-Parmitano-.jpg"
 image_credit: "NASA/Robert Markowitz"

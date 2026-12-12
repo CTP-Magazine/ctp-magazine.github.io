@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://public.nrao.edu/news/flaring-dwarf-star-duo-vlba/"
 site: "https://public.nrao.edu/news/"
-teaser: "Astronomers have measured the orbit, masses, and distance of a pair of small, active stars with extraordinary precision, using the U.S. National Science Foundation’s Very Long Baseline Array (NSF VLBA), operated by the U.S. National Science Foundation National Radio Astronomy Observatory (NSF …"
+teaser: "Astronomers have measured the orbit, masses, and distance of a pair of small, active stars with extraordinary precision, using the U.S. National Science Foundation's Very Long Baseline Array (NSF VLBA), operated by the U.S. National Science Foundation National Radio Astronomy Observatory (NSF …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/astronomers-track-a-flaring-dwarf-star-duo-with-exceptional-a6244d2a/NRL-Astronomers-Track-New-Stellar-Phenomenon-7921679-.jpg"
 image_credit: "U.S. Navy NRL by U.S. Naval Research Laboratory"
@@ -33,6 +33,6 @@ image_source_label: "Wikimedia Commons"
 <p>The study demonstrates the power of very long baseline interferometry, or VLBI, a technique that combines radio telescopes separated by large distances to make extremely precise measurements of an astronomical object&#8217;s position. The same technique can be used to look for the tiny motion of a star caused by an orbiting planet. As a planet travels around its star, its gravity causes the star to move slightly in response, creating a small “reflex” motion. Measuring that motion can reveal the presence of a planet. The researchers say that future radio facilities, including the Next Generation Very Large Array (ngVLA) and the Square Kilometre Array (SKA) could make these types of measurements possible for many more stars. Such observations could help astronomers distinguish between the effects of binary companions and planets orbiting nearby stars. “And in the future, we hope to make measurements precise enough to detect planets in orbit around such radio-loud dwarfs,” said Huib van Langevelde, JIVE chief scientist and Leiden Observatory professor. “We think that when the ngVLA and the SKA become part of the VLBI network, we can do even more precise measurements, for many more, more distant stars.”</p>
 <h4>About the NSF NRAO</h4>
 <p>The NSF National Radio Astronomy Observatory is a facility of the U.S. National Science Foundation, operated under cooperative agreement by Associated Universities, Inc.</p>
-<p>The post <a href="https://public.nrao.edu/news/flaring-dwarf-star-duo-vlba/">Astronomers Track a Flaring Dwarf-Star Duo with Exceptional Precision</a> appeared first on <a href="https://public.nrao.edu">National Radio Astronomy Observatory</a>.</p>
+
 
 <p class="synd-source">Originally published by <a href="https://public.nrao.edu/news/">National Radio Astronomy Observatory</a>. Read the original at <a href="https://public.nrao.edu/news/flaring-dwarf-star-duo-vlba/">National Radio Astronomy Observatory</a>.</p>

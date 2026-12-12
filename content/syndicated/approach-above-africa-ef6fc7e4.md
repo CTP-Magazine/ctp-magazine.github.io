@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/">NASA</a> &middot; December 2, 2026 &middot; via NASA Image of the Day</p>
 
-The Progress 97 cargo spacecraft approaches the International Space Station on Nov. 26.
+<p>The Progress 97 cargo spacecraft approaches the International Space Station on Nov. 26.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.nasa.gov/">NASA</a>. Read the original at <a href="https://www.nasa.gov/image-detail/iss075e0279522/">NASA</a>.</p>

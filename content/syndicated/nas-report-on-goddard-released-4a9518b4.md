@@ -7,7 +7,7 @@ topic: space
 class: "EXCERPT + LINK"
 original_url: "https://nasawatch.com/2026/12/04/nas-report-on-goddard-released/"
 site: "https://nasawatch.com/"
-teaser: "Keith’s note: the National Academies has released a congressionally requested report on the status of NASA Goddard. NASA has a lot of work to do with regard to bringing Goddard […] The post NAS Report On Goddard Released appeared first on NASA Watch ."
+teaser: "Keith's note: the National Academies has released a congressionally requested report on the status of NASA Goddard."
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nas-report-on-goddard-released-4a9518b4/Massive-X-Class-Flare-Released-on-June-6-full-disk-Flickr-NASA-Goddard-Photo-and.jpg"
 image_credit: "NASA Goddard Space Flight Center from Greenbelt, MD, USA"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://nasawatch.com/">NASA Watch</a> &middot; December 4, 2026 &middot; via NASA Watch</p>
 
-<p>Keith’s note: the National Academies has released a congressionally requested report on the status of NASA Goddard. NASA has a lot of work to do with regard to bringing Goddard […] The post NAS Report On Goddard Released appeared first on NASA Watch .</p>
+<p>Keith&#x27;s note: the National Academies has released a congressionally requested report on the status of NASA Goddard.</p>
 
 <p class="synd-source">Originally published by <a href="https://nasawatch.com/">NASA Watch</a>. Read the full story at <a href="https://nasawatch.com/2026/12/04/nas-report-on-goddard-released/">NASA Watch</a>.</p>

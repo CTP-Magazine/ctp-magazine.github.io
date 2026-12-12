@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://www.nasa.gov/centers-and-facilities/armstrong/nasa-navigation-experiment-shows-promise-for-planetary-landings/"
 site: "https://www.nasa.gov/technology/"
-teaser: "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) An Alta-X drone flies an advanced guidance and navigation system known as the Safe and Precise Landing – Integrated Capabilities Evolution (SPLICE) experiment near NASA’s Armstrong Flight Research Center in Edwards, …"
+teaser: "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) An Alta-X drone flies an advanced guidance and navigation system known as the Safe and Precise Landing – Integrated Capabilities Evolution (SPLICE) experiment near NASA's Armstrong Flight Research Center in Edwards, …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-navigation-experiment-shows-promise-for-planetary-landi-5997bee1/An-Alta-X-drone-flies-an-advanced-guidance-and-navigation-system-known-as-the-Sa.jpg"
 image_credit: "NASA Armstrong Flight Research Center / NASA/Ryan Kline"

@@ -7,7 +7,7 @@ topic: linux-open-source
 class: "EXCERPT + LINK"
 original_url: "https://blog.linuxmint.com/?p=5120"
 site: "https://blog.linuxmint.com/"
-teaser: "This is the BETA release for Linux Mint 27 “Adrien”. Linux Mint 27 is a long term support release which will be supported until 2031. It comes with updated software and brings refinements and many new features to make your desktop even more comfortable to use. New features: This new version of …"
+teaser: "This is the BETA release for Linux Mint 27 \"Adrien\". Linux Mint 27 is a long term support release which will be supported until 2031. It comes with updated software and brings refinements and many new features to make your desktop even more comfortable to use. New features: This new version of …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/linux-mint-27-adrien-beta-release-ab947876/Windows-1.0-Beta-Release-Win100-034.jpg"
 image_credit: "OS: Microsoft Windows
@@ -19,6 +19,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://blog.linuxmint.com/">Linux Mint</a> &middot; November 27, 2026 &middot; via Linux Mint</p>
 
-<p>This is the BETA release for Linux Mint 27 “Adrien”. Linux Mint 27 is a long term support release which will be supported until 2031. It comes with updated software and brings refinements and many new features to make your desktop even more comfortable to use. New features: This new version of Linux Mint contains […]</p>
+<p>This is the BETA release for Linux Mint 27 &quot;Adrien&quot;. Linux Mint 27 is a long term support release which will be supported until 2031. It comes with updated software and brings refinements and many new features to make your desktop even more comfortable to use. New features: This new version of Linux Mint contains […]</p>
 
 <p class="synd-source">Originally published by <a href="https://blog.linuxmint.com/">Linux Mint</a>. Read the full story at <a href="https://blog.linuxmint.com/?p=5120">Linux Mint</a>.</p>

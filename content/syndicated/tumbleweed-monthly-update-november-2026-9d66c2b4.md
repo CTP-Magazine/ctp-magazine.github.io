@@ -18,6 +18,8 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://news.opensuse.org/">openSUSE</a> &middot; December 3, 2026 &middot; via openSUSE</p>
 
-<p>As openSUSE Tumbleweed rolls through the shortened days of Fall, the month brought a steady stream of desktop releases, storage work and security fixes to this rolling release. November was a busy month for both features and fixes as 23 snapshots landed throughout the month. KDE Gear 26.08.3 and the...</p>
+<p>As openSUSE Tumbleweed rolls through the shortened days of Fall, the month brought a steady stream of desktop releases, storage work and security fixes to this rolling release. November was a busy month for both features and fixes as 23 snapshots landed throughout the month.</p>
+
+<p>KDE Gear 26.08.3 and the…</p>
 
 <p class="synd-source">Originally published by <a href="https://news.opensuse.org/">openSUSE</a>. Read the full story at <a href="https://news.opensuse.org/2026/12/03/tw-monthly-update-november/">openSUSE</a>.</p>

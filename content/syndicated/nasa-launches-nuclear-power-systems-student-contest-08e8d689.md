@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://science.nasa.gov/centers-and-facilities/glenn/nasa-launches-nuclear-power-systems-student-contest/"
 site: "https://www.nasa.gov/technology/"
-teaser: "The thematics for the 2026-2027 Radioisotope Power Systems Power to Explore Student Challenge Credit: NASA / David Lam NASA’s Power to Explore Student Challenge kicked off Tuesday, Nov. 17. The science, engineering, technology, and mathematics (STEM) challenge invites kindergarten through 12th …"
+teaser: "The thematics for the 2026-2027 Radioisotope Power Systems Power to Explore Student Challenge Credit: NASA / David Lam NASA's Power to Explore Student Challenge kicked off Tuesday, Nov. 17. The science, engineering, technology, and mathematics (STEM) challenge invites kindergarten through 12th …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-launches-nuclear-power-systems-student-contest-08e8d689/NASA-launches-DCOTSS-Science-Flights-20.jpg"
 image_credit: "NASA/Lauren Hughes"

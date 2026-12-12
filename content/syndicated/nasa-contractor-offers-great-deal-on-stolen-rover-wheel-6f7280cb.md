@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://boingboing.net/">Boing Boing</a> &middot; December 4, 2026 &middot; via Boing Boing</p>
 
-<p>NASA&#x27;s Office of Inspector General has identified a contractor who stole a $40,000 rover part and offered it for sale on Facebook Marketplace at a steep discount. Christopher Garcia walked off with a wheel from NASA&#x27;s Volatiles Investigating Polar Exploration Rover (VIPER) and listed it on Facebook Marketplace for $ 2,000. — Read the rest The post NASA contractor offers great deal on stolen rover wheel appeared first on Boing Boing .</p>
+<p>NASA&#x27;s Office of Inspector General has identified a contractor who stole a $40,000 rover part and offered it for sale on Facebook Marketplace at a steep discount. Christopher Garcia walked off with a wheel from NASA&#x27;s Volatiles Investigating Polar Exploration Rover (VIPER) and listed it on Facebook Marketplace for $ 2,000. — Read the rest</p>
 
 <p class="synd-source">Originally published by <a href="https://boingboing.net/">Boing Boing</a>. Read the full story at <a href="https://boingboing.net/2026/12/04/stolen-nasa-viper-rover-wheel-facebook-marketplace.html">Boing Boing</a>.</p>

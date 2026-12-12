@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/"
 site: "https://www.nasa.gov/missions/artemis/"
-teaser: "4 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) In an update on Oct. 23, NASA Administrator Jared Isaacman and other agency leaders shared the agency’s path to returning Americans to the lunar surface in 2028. Agency leadership provided updates on the previously …"
+teaser: "4 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) In an update on Oct. 23, NASA Administrator Jared Isaacman and other agency leaders shared the agency's path to returning Americans to the lunar surface in 2028. Agency leadership provided updates on the previously …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-shares-plans-to-accelerate-artemis-return-to-moon-a9f458c3/NASA-astronaut-shares-his-story-with-Airmen-4436169-.jpg"
 image_credit: "U.S. Air Force photo by Senior Airman Madison Champine"

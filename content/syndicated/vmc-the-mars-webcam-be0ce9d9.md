@@ -12,6 +12,6 @@ draft: false
 ---
 <p class="synd-byline">From <a href="https://blogs.esa.int/">European Space Agency</a> &middot; December 12, 2013 &middot; via ESA Blogs</p>
 
-<p><!--:en-->An ordinary camera in an extraordinary place!<!--:--></p>
+<p>&lt;!--:en--&gt;An ordinary camera in an extraordinary place!&lt;!--:--&gt;</p>
 
 <p class="synd-source">Originally published by <a href="https://blogs.esa.int/">European Space Agency</a>. Read the original at <a href="https://blogs.esa.int/blog/2013/12/12/vmc-the-mars-webcam/">European Space Agency</a>.</p>

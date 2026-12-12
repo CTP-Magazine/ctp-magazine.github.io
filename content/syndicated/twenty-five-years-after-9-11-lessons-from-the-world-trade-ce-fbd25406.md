@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://tools.cdc.gov/podcasts/feed.asp/">CDC / US Department of Health and Human Services</a> &middot; September 10, 2026 &middot; via CDC Online Newsroom</p>
 
-Paper examines 9/11-related health outcomes and lessons learned since the disaster.
+<p>Paper examines 9/11-related health outcomes and lessons learned since the disaster.</p>
 
 <p class="synd-source">Originally published by <a href="https://tools.cdc.gov/podcasts/feed.asp/">CDC / US Department of Health and Human Services</a>. Read the original at <a href="https://tools.cdc.gov/podcasts/download.asp?m=132608&amp;c=766407">CDC / US Department of Health and Human Services</a>.</p>

@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://science.nasa.gov/science-research/science-enabling-technology/technology-highlights/nasas-casals-instrument-bridges-gaps-in-3d-maps-of-earths-surface/"
 site: "https://www.nasa.gov/technology/"
-teaser: "Explore This Section Overview Technology Programs Technology Highlights Workshops and Events Publications From orbit, today’s space-based laser instruments measure Earth’s forests and terrain one narrow line at a time. Between those lines are enormous gaps that include millions of acres of land …"
+teaser: "Explore This Section Overview Technology Programs Technology Highlights Workshops and Events Publications From orbit, today's space-based laser instruments measure Earth's forests and terrain one narrow line at a time. Between those lines are enormous gaps that include millions of acres of land …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-s-casals-instrument-bridges-gaps-in-3d-maps-of-earth-s-4ec20d5a/NASA-s-Perseverance-Mars-Rover-Surveys-Crocodile-Bridge-PIA26699-figD-.jpg"
 image_credit: "NASA/JPL-Caltech/ASU/MSSS"

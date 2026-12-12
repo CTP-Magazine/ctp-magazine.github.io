@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "http://noirlab.edu/public/news/noirlab2624/"
 site: "https://noirlab.edu/public/news/"
-teaser: "The Gemini North telescope located on Maunakea in Hawai‘i has revealed the most detailed view yet of Pa 30, the likely remnant of the historic supernova seen in the year 1181. The new observations reveal that its famous “firework” filaments are not smooth streaks, but chains of tiny knots."
+teaser: "The Gemini North telescope located on Maunakea in Hawai'i has revealed the most detailed view yet of Pa 30, the likely remnant of the historic supernova seen in the year 1181. The new observations reveal that its famous \"firework\" filaments are not smooth streaks, but chains of tiny knots."
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/photo-release-gemini-north-reveals-pearl-like-knots-in-the-r-2af3b751/Witnessed-BTS-photo.jpg"
 image_credit: "Dgoodie21"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://noirlab.edu/public/news/">NSF NOIRLab</a> &middot; October 6, 2026 &middot; via NOIRLab News</p>
 
-The Gemini North telescope located on Maunakea in Hawai‘i has revealed the most detailed view yet of Pa 30, the likely remnant of the historic supernova seen in the year 1181. The new observations reveal that its famous “firework” filaments are not smooth streaks, but chains of tiny knots.
+<p>The Gemini North telescope located on Maunakea in Hawai&#x27;i has revealed the most detailed view yet of Pa 30, the likely remnant of the historic supernova seen in the year 1181. The new observations reveal that its famous &quot;firework&quot; filaments are not smooth streaks, but chains of tiny knots.</p>
 
 <p class="synd-source">Originally published by <a href="https://noirlab.edu/public/news/">NSF NOIRLab</a>. Read the original at <a href="http://noirlab.edu/public/news/noirlab2624/">NSF NOIRLab</a>.</p>

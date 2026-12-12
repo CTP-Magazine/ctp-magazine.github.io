@@ -28,6 +28,6 @@ image_source_label: "Wikimedia Commons"
 <p><b>About NRAO</b><span style="font-weight: 400;"><br />
 </span><span style="font-weight: 400;">The National Radio Astronomy Observatory is a facility of the U.S. National Science Foundation, operated under cooperative agreement by Associated Universities, Inc.</span></p>
 <p>&nbsp;</p>
-<p>The post <a href="https://public.nrao.edu/news/ep260321a-supernova-explosion/">NSF NRAO radio observations help rule out a relativistic jet in rare stellar explosion</a> appeared first on <a href="https://public.nrao.edu">National Radio Astronomy Observatory</a>.</p>
+
 
 <p class="synd-source">Originally published by <a href="https://public.nrao.edu/news/">National Radio Astronomy Observatory</a>. Read the original at <a href="https://public.nrao.edu/news/ep260321a-supernova-explosion/">National Radio Astronomy Observatory</a>.</p>

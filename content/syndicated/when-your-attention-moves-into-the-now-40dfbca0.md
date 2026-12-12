@@ -7,7 +7,7 @@ topic: contemporary-spirituality
 class: "EXCERPT + LINK"
 original_url: "https://eckharttolle.com/when-your-attention-moves-into-the-now/"
 site: "https://eckharttolle.com/"
-teaser: "When you are present, when your attention is fully in the Now, Presence will flow into and transform what you do. There will be a quality and power in it. The post When your attention moves into the Now… appeared first on Eckhart Tolle | Official Site - Spiritual Teachings and Tools For Personal …"
+teaser: "When you are present, when your attention is fully in the Now, Presence will flow into and transform what you do. There will be a quality and power in it."
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/when-your-attention-moves-into-the-now-40dfbca0/Attention-...-Canadian-Grenadier-Guards-now-recruiting-LCCN2005696932.jpg"
 image_credit: "Artist Posters"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://eckharttolle.com/">Eckhart Tolle</a> &middot; September 23, 2022 &middot; via Eckhart Tolle</p>
 
-<p>When you are present, when your attention is fully in the Now, Presence will flow into and transform what you do. There will be a quality and power in it. The post When your attention moves into the Now… appeared first on Eckhart Tolle | Official Site - Spiritual Teachings and Tools For Personal Growth and Happiness .</p>
+<p>When you are present, when your attention is fully in the Now, Presence will flow into and transform what you do. There will be a quality and power in it.</p>
 
 <p class="synd-source">Originally published by <a href="https://eckharttolle.com/">Eckhart Tolle</a>. Read the full story at <a href="https://eckharttolle.com/when-your-attention-moves-into-the-now/">Eckhart Tolle</a>.</p>

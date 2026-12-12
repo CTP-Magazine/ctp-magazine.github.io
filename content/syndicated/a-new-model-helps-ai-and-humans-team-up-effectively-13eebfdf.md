@@ -7,7 +7,7 @@ topic: technology-ai
 class: "FULL TEXT"
 original_url: "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
 site: "https://news.mit.edu/"
-teaser: "Even the most capable AI assistant won’t improve the accuracy of a human decision-maker if the human doesn’t realize the AI is telling them something they already know. In fact, this misunderstanding can hurt the team’s performance. That’s a key finding from a new MIT study that explored how humans …"
+teaser: "Even the most capable AI assistant won't improve the accuracy of a human decision-maker if the human doesn't realize the AI is telling them something they already know. In fact, this misunderstanding can hurt the team's performance. That's a key finding from a new MIT study that explored how humans …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-new-model-helps-ai-and-humans-team-up-effectively-13eebfdf/Human-Givens-therapeutic-model.jpg"
 image_credit: "Snowpeek"

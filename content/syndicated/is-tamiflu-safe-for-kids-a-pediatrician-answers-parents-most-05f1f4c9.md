@@ -7,7 +7,7 @@ topic: consciousness
 class: "FULL TEXT"
 original_url: "https://theconversation.com/is-tamiflu-safe-for-kids-a-pediatrician-answers-parents-most-common-questions-298102"
 site: "https://theconversation.com/us/"
-teaser: "Tamiflu decreases the length of a bout of flu, and children as young as 2 weeks old can take it. Fajrul Islam/Moment via Getty Images Flu cases spiked earlier than usual in 2026, and families are going to their doctor with lots of questions about Tamiflu. It’s a safe and widely used flu antiviral …"
+teaser: "Tamiflu decreases the length of a bout of flu, and children as young as 2 weeks old can take it. Fajrul Islam/Moment via Getty Images Flu cases spiked earlier than usual in 2026, and families are going to their doctor with lots of questions about Tamiflu. It's a safe and widely used flu antiviral …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/is-tamiflu-safe-for-kids-a-pediatrician-answers-parents-most-05f1f4c9/Booklets-of-questions-Common-Test-for-University-Admissions-2023-.jpg"
 image_credit: "Uxptr"

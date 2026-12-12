@@ -7,7 +7,7 @@ topic: philosophy-ethics
 class: "EXCERPT + LINK"
 original_url: "https://iep.utm.edu/socratic-method/"
 site: "https://iep.utm.edu/"
-teaser: "The Socratic Method According to Socrates, the unexamined life is not worth living. This claim rings familiar to many. But what does it mean? Don’t people who spend their time caring for the poor live worthwhile lives? Is it not better to do good things than to think about them? Socrates’ motto …"
+teaser: "The Socratic Method According to Socrates, the unexamined life is not worth living. This claim rings familiar to many. But what does it mean? Don't people who spend their time caring for the poor live worthwhile lives? Is it not better to do good things than to think about them? Socrates' motto …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/socratic-method-595480b4/Socratic-black-logo.jpg"
 image_credit: "Socratic"
@@ -18,6 +18,8 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://iep.utm.edu/">Internet Encyclopedia of Philosophy</a> &middot; October 22, 2026 &middot; via Internet Encyclopedia of Philosophy</p>
 
-<p>The Socratic Method According to Socrates, the unexamined life is not worth living. This claim rings familiar to many. But what does it mean? Don’t people who spend their time caring for the poor live worthwhile lives? Is it not better to do good things than to think about them? Socrates’ motto seems obvious and … Continue reading Socratic Method →</p>
+<p>The Socratic Method According to Socrates, the unexamined life is not worth living. This claim rings familiar to many. But what does it mean? Don&#x27;t people who spend their time caring for the poor live worthwhile lives?</p>
+
+<p>Is it not better to do good things than to think about them? Socrates&#x27; motto seems obvious and …</p>
 
 <p class="synd-source">Originally published by <a href="https://iep.utm.edu/">Internet Encyclopedia of Philosophy</a>. Read the full story at <a href="https://iep.utm.edu/socratic-method/">Internet Encyclopedia of Philosophy</a>.</p>

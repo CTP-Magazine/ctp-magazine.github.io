@@ -7,7 +7,7 @@ topic: consciousness
 class: "FULL TEXT"
 original_url: "https://theconversation.com/magee-womens-hospital-nurses-plan-to-picket-in-pittsburgh-over-a-hard-question-how-many-patients-is-too-many-298550"
 site: "https://theconversation.com/us/"
-teaser: "UPMC Magee-Womens nurses plan first-ever picket over delayed labor negotiations. SEIU Healthcare PA Nurses at UPMC Magee-Womens Hospital in Pittsburgh have announced plans to hold an informational picket on Dec. 17 . It would be the first picket since the hospital opened in 1911. The nurses …"
+teaser: "UPMC Magee-Womens nurses plan first-ever picket over delayed labor negotiations. SEIU Healthcare PA Nurses at UPMC Magee-Womens Hospital in Pittsburgh have announced plans to hold an informational picket on Dec. 17. It would be the first picket since the hospital opened in 1911. The nurses …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/magee-womens-hospital-nurses-plan-to-picket-in-pittsburgh-ov-5b52c3b6/Vinca-Catharanthus-bed-Magee-Womens-Hospital-2021-08-12.jpg"
 image_credit: "Cbaile19"

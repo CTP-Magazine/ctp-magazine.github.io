@@ -7,7 +7,7 @@ topic: consciousness
 class: "FULL TEXT"
 original_url: "https://theconversation.com/e-scooters-may-soon-be-legal-in-pennsylvania-pittsburghs-intersections-arent-ready-296641"
 site: "https://theconversation.com/us/"
-teaser: "E-scooters can slip between bike lanes, roads and sidewalks, adding new risks at intersections where riders, drivers and pedestrians cross paths. picture alliance collection via Getty Images You can buy an electric scooter in Pennsylvania, but you can’t legally ride it on a public street, sidewalk …"
+teaser: "E-scooters can slip between bike lanes, roads and sidewalks, adding new risks at intersections where riders, drivers and pedestrians cross paths. picture alliance collection via Getty Images You can buy an electric scooter in Pennsylvania, but you can't legally ride it on a public street, sidewalk …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/e-scooters-may-soon-be-legal-in-pennsylvania-pittsburgh-s-in-af5074c2/Thaddeus-M.-Fowler-Pittsburgh-Pennsylvania-1902.jpg"
 image_credit: "Thaddeus Mortimer Fowler / Adam Cuerden"
@@ -108,7 +108,7 @@ image_source_label: "Wikimedia Commons"
 
 <p>The rise of e-bikes and e-scooters offers cities an opportunity. These devices can make short trips easier and reduce the number of cars on the road. But their benefits depend on whether the surrounding streets are designed appropriately to allow people traveling at different speeds, in different ways, to share the city safely.</p>
 
-<p><em>Read more of our stories about <a href="https://theconversation.com/us/pittsburgh-news">Pittsburgh and Pennsylvania</a>.</em></p> 
+ 
 <p class="fine-print"><em><span>Vikash V. Gayah does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment.</span></em></p>
 
 <p class="synd-source">Originally published by <a href="https://theconversation.com/us/">The Conversation</a>. Read the original at <a href="https://theconversation.com/e-scooters-may-soon-be-legal-in-pennsylvania-pittsburghs-intersections-arent-ready-296641">The Conversation</a>.</p>

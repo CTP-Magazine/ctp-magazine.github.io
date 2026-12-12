@@ -9,6 +9,12 @@ original_url: "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-co
 site: "https://feeds.feedburner.com/TheHackersNews/"
 teaser: "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/531-websites-try-to-trick-ai-coding-agents-into-handing-over-ef913254/Screenshot-of-GSS-Data-Explorer-Website.jpg"
+image_credit: "Rcragun"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AScreenshot_of_GSS_Data_Explorer_Website.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://feeds.feedburner.com/TheHackersNews/">The Hacker News</a> &middot; December 8, 2026 &middot; via The Hacker News</p>
 

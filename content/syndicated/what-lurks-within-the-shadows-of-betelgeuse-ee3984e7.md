@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://public.nrao.edu/news/what-lurks-within-the-shadows-of-betelgeuse/"
 site: "https://public.nrao.edu/news/"
-teaser: "The well-known star Betelgeuse has a mysterious houseguest — and it’s shaking the rafters, rattling the pipes, and slamming the cupboards. (Metaphorically speaking.) It’s causing enough subtle atmospheric disturbance that it might as well be making ghost noises. Who’s to blame? New data suggests …"
+teaser: "The well-known star Betelgeuse has a mysterious houseguest — and it's shaking the rafters, rattling the pipes, and slamming the cupboards. (Metaphorically speaking.) It's causing enough subtle atmospheric disturbance that it might as well be making ghost noises. Who's to blame? New data suggests …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/what-lurks-within-the-shadows-of-betelgeuse-ee3984e7/Betelgeuse-30036871174-.jpg"
 image_credit: "Giuseppe Donatiello"
@@ -38,6 +38,6 @@ image_source_label: "Wikimedia Commons"
 <h4><b>About ALMA</b></h4>
 <p><span style="font-weight: 400;">The Atacama Large Millimeter/submillimeter Array (ALMA), an international astronomy facility, is a partnership of the European Southern Observatory (ESO), the U.S. National Science Foundation (NSF) and the National Institutes of Natural Sciences (NINS) of Japan in cooperation with the Republic of Chile. ALMA is funded by ESO on behalf of its Member States, by NSF in cooperation with the National Research Council of Canada (NRC) and the National Science and Technology Council (NSTC) in Taiwan and by NINS in cooperation with the Academia Sinica (AS) in Taiwan and the Korea Astronomy and Space Science Institute (KASI).</span></p>
 <p><span style="font-weight: 400;">ALMA construction and operations are led by ESO on behalf of its Member States; by the National Radio Astronomy Observatory (NRAO), managed by Associated Universities, Inc. (AUI), on behalf of North America; and by the National Astronomical Observatory of Japan (NAOJ) on behalf of East Asia. The Joint ALMA Observatory (JAO) provides the unified leadership and management of the construction, commissioning and operation of ALMA.</span></p>
-<p>The post <a href="https://public.nrao.edu/news/what-lurks-within-the-shadows-of-betelgeuse/">What Lurks Within the Shadows of Betelgeuse?</a> appeared first on <a href="https://public.nrao.edu">National Radio Astronomy Observatory</a>.</p>
+
 
 <p class="synd-source">Originally published by <a href="https://public.nrao.edu/news/">National Radio Astronomy Observatory</a>. Read the original at <a href="https://public.nrao.edu/news/what-lurks-within-the-shadows-of-betelgeuse/">National Radio Astronomy Observatory</a>.</p>

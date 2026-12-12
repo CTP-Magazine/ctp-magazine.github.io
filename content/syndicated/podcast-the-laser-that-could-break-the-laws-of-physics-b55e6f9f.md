@@ -12,6 +12,6 @@ draft: false
 ---
 <p class="synd-byline">From <a href="https://www.nsf.gov/">US National Science Foundation</a> &middot; November 2, 2026 &middot; via NSF News</p>
 
-U.S. National Science Foundation-supported researcher Jonathan Zuegel discusses the future of high-powered laser research in the United States, the ambitious NSF Optical Parametric Amplifier Line (NSF OPAL) laser facility. NSF OPAL is designed to…
+<p>U.S. National Science Foundation-supported researcher Jonathan Zuegel discusses the future of high-powered laser research in the United States, the ambitious NSF Optical Parametric Amplifier Line (NSF OPAL) laser facility. NSF OPAL is designed to…</p>
 
 <p class="synd-source">Originally published by <a href="https://www.nsf.gov/">US National Science Foundation</a>. Read the original at <a href="https://www.nsf.gov/news/podcast-laser-could-break-laws-physics">US National Science Foundation</a>.</p>

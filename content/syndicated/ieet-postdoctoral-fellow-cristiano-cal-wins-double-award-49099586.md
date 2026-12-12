@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://ieet.org/">Institute for Ethics and Emerging Technologies</a> &middot; June 20, 2023 &middot; via IEET</p>
 
-<p>[fsn_row][fsn_column width=&quot;12&quot;][fsn_text] IEET Postdoctoral Fellow at the University of Turin, Cristiano Calì, has been awarded a double prize from the AAPF (Professional Association of Philosophic Practice), a non-profit organization that promotes the application of philosophy and critical thinking in everyday life. It is aimed at professionals, social workers, teachers, students and others who are interested [...]</p>
+<p>[fsn_row][fsn_column width=&quot;12&quot;][fsn_text] IEET Postdoctoral Fellow at the University of Turin, Cristiano Calì, has been awarded a double prize from the AAPF (Professional Association of Philosophic Practice), a non-profit organization that promotes the application of philosophy and critical thinking in everyday life. It is aimed at professionals, social workers, teachers, students and others who are interested […]</p>
 
 <p class="synd-source">Originally published by <a href="https://ieet.org/">Institute for Ethics and Emerging Technologies</a>. Read the full story at <a href="https://ieet.org/ieet-postdoctoral-fellow-cristiano-cali-wins-double-award/">Institute for Ethics and Emerging Technologies</a>.</p>

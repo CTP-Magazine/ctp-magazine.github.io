@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a> &middot; December 1, 2026 &middot; via UK Space Agency</p>
 
-The UK Space Agency invites outline proposals for the next Space Clusters Infrastructure Fund (SCIF 2).
+<p>The UK Space Agency invites outline proposals for the next Space Clusters Infrastructure Fund (SCIF 2).</p>
 
 <p class="synd-source">Originally published by <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a>. Read the original at <a href="https://www.gov.uk/government/publications/call-for-outline-proposals-space-clusters-infrastructure-fund">UK Space Agency</a>.</p>

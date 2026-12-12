@@ -7,7 +7,7 @@ topic: consciousness
 class: "FULL TEXT"
 original_url: "https://theconversation.com/portal-fantasies-that-whisk-fans-away-to-fantasy-universes-like-the-magicians-nephew-offer-more-than-escapism-they-make-readers-see-the-real-world-in-a-different-light-294237"
 site: "https://theconversation.com/us/"
-teaser: "Like other portal fantasies, 'The Chronicles of Narnia' invites children into a made-up world that has lessons of their own. David Bedell/Wikimedia Commons , CC BY-SA One of the most anticipated movies of 2027 is “ The Magician’s Nephew ,” the latest offering from filmmaker Greta Gerwig. The …"
+teaser: "Like other portal fantasies, 'The Chronicles of Narnia' invites children into a made-up world that has lessons of their own. David Bedell/Wikimedia Commons, CC BY-SA One of the most anticipated movies of 2027 is \"The Magician's Nephew,\" the latest offering from filmmaker Greta Gerwig. The …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/portal-fantasies-that-whisk-fans-away-to-fantasy-universes-l-8ef9590f/Claude-Monet-The-Portal-of-Rouen-Cathedral-in-Morning-Light-1894-Getty-Center-20.jpg"
 image_credit: "Claude Monet"

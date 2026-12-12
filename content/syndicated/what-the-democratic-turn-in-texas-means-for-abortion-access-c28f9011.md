@@ -7,7 +7,7 @@ topic: health-wellness
 class: "FULL TEXT"
 original_url: "https://kffhealthnews.org/elections/texas-abortion-midterms-democratic-sweep-hinojosa-johnson-legislature/"
 site: "https://kffhealthnews.org/"
-teaser: "When the Texas governor’s race was called for Democrat Gina Hinojosa, supporters at her election-night watch party in Austin erupted. They screamed for a full minute, and Ava Marchant started crying with happiness. Marchant threw her arms around family members, tears smearing her mascara. “I’m …"
+teaser: "When the Texas governor's race was called for Democrat Gina Hinojosa, supporters at her election-night watch party in Austin erupted. They screamed for a full minute, and Ava Marchant started crying with happiness. Marchant threw her arms around family members, tears smearing her mascara. \"I'm …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/what-the-democratic-turn-in-texas-means-for-abortion-access-c28f9011/Mean-annual-changes-in-U.S.-abortion-rates-by-administration-1974-2018-CDC.jpg"
 image_credit: "Thiesen"

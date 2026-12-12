@@ -7,7 +7,7 @@ topic: environment-climate
 class: "EXCERPT + LINK"
 original_url: "https://www.sciencedaily.com/releases/2026/11/261129014718.htm"
 site: "https://www.sciencedaily.com/"
-teaser: "Earth’s soil is a vast, interconnected planetary system worth an estimated $325 trillion, yet it lacks the international protections given to the oceans and atmosphere. Scientists are pushing for a landmark global treaty to protect this overlooked resource as widespread degradation threatens …"
+teaser: "Earth's soil is a vast, interconnected planetary system worth an estimated $325 trillion, yet it lacks the international protections given to the oceans and atmosphere. Scientists are pushing for a landmark global treaty to protect this overlooked resource as widespread degradation threatens …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/earth-s-soil-is-worth-325-trillion-but-we-re-treating-it-lik-99a4a700/Treating-people-like-people-one-Guardian-s-perspective-on-coaching-8327249-.jpg"
 image_credit: "U.S. Space Force photo by Emily Peacock"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.sciencedaily.com/">ScienceDaily LLC</a> &middot; December 2, 2026 &middot; via ScienceDaily — Earth &amp; Climate</p>
 
-<p>Earth’s soil is a vast, interconnected planetary system worth an estimated $325 trillion, yet it lacks the international protections given to the oceans and atmosphere. Scientists are pushing for a landmark global treaty to protect this overlooked resource as widespread degradation threatens ecosystems, food security, and the global economy.</p>
+<p>Earth&#x27;s soil is a vast, interconnected planetary system worth an estimated $325 trillion, yet it lacks the international protections given to the oceans and atmosphere. Scientists are pushing for a landmark global treaty to protect this overlooked resource as widespread degradation threatens ecosystems, food security, and the global economy.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.sciencedaily.com/">ScienceDaily LLC</a>. Read the full story at <a href="https://www.sciencedaily.com/releases/2026/11/261129014718.htm">ScienceDaily LLC</a>.</p>

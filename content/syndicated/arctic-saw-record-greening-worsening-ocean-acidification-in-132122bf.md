@@ -7,7 +7,7 @@ topic: consciousness
 class: "FULL TEXT"
 original_url: "https://theconversation.com/arctic-saw-record-greening-worsening-ocean-acidification-in-2026-including-first-extensively-corrosive-ocean-basin-295593"
 site: "https://theconversation.com/us/"
-teaser: "Iñupiat whalers in Utqiaġvik, Alaska, rely on shorefast sea ice, the sea ice attached to the coast. Matthew Druckenmiller The pace of Earth’s warming has increased in recent years, and there’s no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of …"
+teaser: "Iñupiat whalers in Utqiaġvik, Alaska, rely on shorefast sea ice, the sea ice attached to the coast. Matthew Druckenmiller The pace of Earth's warming has increased in recent years, and there's no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/arctic-saw-record-greening-worsening-ocean-acidification-in-132122bf/Arctic-Sappers-SAW-down-targets-140423-F-LX370-127.jpg"
 image_credit: "Justin Connaher"

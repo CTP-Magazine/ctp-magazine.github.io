@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a> &middot; December 4, 2026 &middot; via UK Space Agency</p>
 
-The Arrangement is intended to set out a number of high-level principles to clarify the handling of international responsibility of the states that are participants to the Arrangement. It is designed to complement international law, and does not set out provisions which are contrary to the UN space treaties.
+<p>The Arrangement is intended to set out a number of high-level principles to clarify the handling of international responsibility of the states that are participants to the Arrangement. It is designed to complement international law, and does not set out provisions which are contrary to the UN space treaties.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a>. Read the original at <a href="https://www.gov.uk/government/news/high-level-summary-of-the-arrangement-between-new-zealand-and-the-united-kingdom-to-enable-in-orbit-servicing-and-active-debris-removal-operations">UK Space Agency</a>.</p>

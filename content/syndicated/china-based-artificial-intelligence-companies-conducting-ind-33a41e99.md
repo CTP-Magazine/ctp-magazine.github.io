@@ -7,7 +7,7 @@ topic: cybersecurity-privacy
 class: "FULL TEXT"
 original_url: "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a"
 site: "https://www.cisa.gov/uscert/ncas/"
-teaser: "Executive summary China-based artificial intelligence (AI) companies are conducting systematic extraction of proprietary functionalities and capabilities of U.S. AI companies’ models through industrial-scale knowledge distillation campaigns that form the core—not merely a supplement—of their AI …"
+teaser: "Executive summary China-based artificial intelligence (AI) companies are conducting systematic extraction of proprietary functionalities and capabilities of U.S. AI companies' models through industrial-scale knowledge distillation campaigns that form the core—not merely a supplement—of their AI …"
 draft: false
 ---
 <p class="synd-byline">From <a href="https://www.cisa.gov/uscert/ncas/">CISA / US Department of Homeland Security</a> &middot; September 4, 2026 &middot; via CISA Advisories</p>

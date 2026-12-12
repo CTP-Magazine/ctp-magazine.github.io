@@ -7,7 +7,7 @@ topic: space
 class: "EXCERPT + LINK"
 original_url: "https://www.teslarati.com/tesla-expands-austin-robotaxi-geofence-to-include-major-suburbs/"
 site: "https://www.teslarati.com/"
-teaser: "Tesla has once again expanded its geofence for the Robotaxi platform in Austin, Texas, which now spans 690 square miles. On December 2, Tesla revealed a new a map of Austin, Texas, stating, “Getting even bigger in Austin,” illustrating a substantial enlargement of the service’s operational …"
+teaser: "Tesla has once again expanded its geofence for the Robotaxi platform in Austin, Texas, which now spans 690 square miles. On December 2, Tesla revealed a new a map of Austin, Texas, stating, \"Getting even bigger in Austin,\" illustrating a substantial enlargement of the service's operational …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/tesla-expands-austin-robotaxi-geofence-to-include-major-subu-441b956d/Nikola-Tesla-with-his-equipment-Wellcome-M0014782-restoration2.jpg"
 image_credit: "Wikimedia Commons contributor"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.teslarati.com/">Teslarati</a> &middot; December 4, 2026 &middot; via Teslarati</p>
 
-<p>Tesla has once again expanded its geofence for the Robotaxi platform in Austin, Texas, which now spans 690 square miles. On December 2, Tesla revealed a new a map of Austin, Texas, stating, “Getting even bigger in Austin,” illustrating a substantial enlargement of the service’s operational geofence. Measurements place the new area at 690.1 square […] The post Tesla expands Austin Robotaxi geofence to include major suburbs appeared first on TESLARATI .</p>
+<p>Tesla has once again expanded its geofence for the Robotaxi platform in Austin, Texas, which now spans 690 square miles. On December 2, Tesla revealed a new a map of Austin, Texas, stating, &quot;Getting even bigger in Austin,&quot; illustrating a substantial enlargement of the service&#x27;s operational geofence.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.teslarati.com/">Teslarati</a>. Read the full story at <a href="https://www.teslarati.com/tesla-expands-austin-robotaxi-geofence-to-include-major-suburbs/">Teslarati</a>.</p>

@@ -7,7 +7,7 @@ topic: general
 class: "EXCERPT + LINK"
 original_url: "https://futurism.com/future-society/explosion-reported-russian-nuclear-weapons-facility"
 site: "https://futurism.com/"
-teaser: "The \"abnormal situation\" occurred at the birthplace of the Soviet atomic bomb. The post Explosion Reported at Russian Nuclear Weapons Facility appeared first on Futurism ."
+teaser: "The \"abnormal situation\" occurred at the birthplace of the Soviet atomic bomb."
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/explosion-reported-at-russian-nuclear-weapons-facility-d8fe37c5/Signals-from-the-negotiations-can-be-called-positive-but-they-do-not-silence-the.jpg"
 image_credit: "President Of Ukraine from Україна"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://futurism.com/">Futurism (Recurrent)</a> &middot; December 4, 2026 &middot; via Futurism</p>
 
-<p>The &quot;abnormal situation&quot; occurred at the birthplace of the Soviet atomic bomb. The post Explosion Reported at Russian Nuclear Weapons Facility appeared first on Futurism .</p>
+<p>The &quot;abnormal situation&quot; occurred at the birthplace of the Soviet atomic bomb.</p>
 
 <p class="synd-source">Originally published by <a href="https://futurism.com/">Futurism (Recurrent)</a>. Read the full story at <a href="https://futurism.com/future-society/explosion-reported-russian-nuclear-weapons-facility">Futurism (Recurrent)</a>.</p>

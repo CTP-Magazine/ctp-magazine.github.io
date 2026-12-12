@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
 site: "https://www.nasa.gov/"
-teaser: "4 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) NASA’s Orion spacecraft captures the Moon and the Earth in one frame during the Artemis II crew’s deep space journey on the sixth day of the mission. Credit: NASA As NASA prepares for future Artemis missions and a …"
+teaser: "4 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) NASA's Orion spacecraft captures the Moon and the Earth in one frame during the Artemis II crew's deep space journey on the sixth day of the mission. Credit: NASA As NASA prepares for future Artemis missions and a …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-volunteers-tracked-artemis-ii-could-help-future-mission-bf36fb2e/Volunteers-Help-ESA-NASA-Mission-to-Discover-5-000-Comets-SVS14552-SOHO5000-stil.jpg"
 image_credit: "NASA's Scientific Visualization Studio - null"

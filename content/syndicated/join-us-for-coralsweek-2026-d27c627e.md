@@ -49,7 +49,7 @@ draft: false
 
 
 <div class="c-field c-field--name-field-file-caption-formatted c-field--type-text-long c-field--label-hidden">
-<div class="c-field__content"><div class="c-field__item"><p>A group of parrotfish swim over a healthy coral reef at Wake Atoll in the western Pacific Ocean. <span class="credit">(Image credit: NOAA Pacific Islands Fisheries Science Center)</span></p></div></div></div>
+<div class="c-field__content"><div class="c-field__item"><p>A group of parrotfish swim over a healthy coral reef at Wake Atoll in the western Pacific Ocean. &lt;span class=&quot;credit&quot;&gt;(Image credit: NOAA Pacific Islands Fisheries Science Center)&lt;/span&gt;</p></div></div></div>
 </div>
 <div class="image-download"><a class="image-download-link" href="https://www.noaa.gov/media/image_download/9651c2df-54a2-4c2a-9ac8-0f32ec17d24d">Download Image</a></div>
 </div>

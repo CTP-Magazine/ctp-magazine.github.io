@@ -7,7 +7,7 @@ topic: space
 class: "EXCERPT + LINK"
 original_url: "https://www.teslarati.com/tesla-robovan-diner-supercharger/"
 site: "https://www.teslarati.com/"
-teaser: "Tesla built a Robovan style mobile diner. Elon Musk named it. It's headed to Superchargers. The post Tesla’s Robovan Diner is coming to Superchargers, with one big catch appeared first on TESLARATI ."
+teaser: "Tesla built a Robovan style mobile diner. Elon Musk named it. It's headed to Superchargers."
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/tesla-s-robovan-diner-is-coming-to-superchargers-with-one-bi-ab835d4e/Nikola-Tesla-with-his-equipment-Wellcome-M0014782-restoration2.jpg"
 image_credit: "Wikimedia Commons contributor"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.teslarati.com/">Teslarati</a> &middot; December 5, 2026 &middot; via Teslarati</p>
 
-<p>Tesla built a Robovan style mobile diner. Elon Musk named it. It&#x27;s headed to Superchargers. The post Tesla’s Robovan Diner is coming to Superchargers, with one big catch appeared first on TESLARATI .</p>
+<p>Tesla built a Robovan style mobile diner. Elon Musk named it. It&#x27;s headed to Superchargers.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.teslarati.com/">Teslarati</a>. Read the full story at <a href="https://www.teslarati.com/tesla-robovan-diner-supercharger/">Teslarati</a>.</p>

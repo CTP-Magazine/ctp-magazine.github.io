@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.energy.gov/">US Department of Energy</a> &middot; November 14, 2026 &middot; via US Department of Energy — main news</p>
 
-Emergency order keeps reliable, clean coal generation available and reduces energy costs for Americans.
+<p>Emergency order keeps reliable, clean coal generation available and reduces energy costs for Americans.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.energy.gov/">US Department of Energy</a>. Read the original at <a href="https://www.energy.gov/articles/energy-secretary-keeps-critical-coal-fired-generation-operational-ahead-winter-midwest">US Department of Energy</a>.</p>

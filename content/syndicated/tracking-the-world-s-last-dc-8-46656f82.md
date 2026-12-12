@@ -12,6 +12,6 @@ draft: false
 ---
 <p class="synd-byline">From <a href="https://www.flightradar24.com/blog/">Flightradar24</a> &middot; December 7, 2026 &middot; via Flightradar24 Blog</p>
 
-<p>The end of an era is approaching: only a single Douglas DC-8 remains in active service worldwide. Based at Miami International Airport and operated by a Peruvian carrier, the four-engine jetliner was built nearly six decades ago, having previously flown for Air Canada, DHL, and ASTAR Air Cargo. Douglas In the post-World War II era, […] The post Tracking the world’s last DC-8 appeared first on Flightradar24 Blog .</p>
+<p>The end of an era is approaching: only a single Douglas DC-8 remains in active service worldwide. Based at Miami International Airport and operated by a Peruvian carrier, the four-engine jetliner was built nearly six decades ago, having previously flown for Air Canada, DHL, and ASTAR Air Cargo.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.flightradar24.com/blog/">Flightradar24</a>. Read the full story at <a href="https://www.flightradar24.com/blog/aviation-news/tracking-the-worlds-last-dc-8/">Flightradar24</a>.</p>

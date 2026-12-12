@@ -7,11 +7,11 @@ topic: arts-culture
 class: "EXCERPT + LINK"
 original_url: "https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html"
 site: "https://rss.nytimes.com/services/xml/rss/nyt/"
-teaser: "The president’s Truth Social post imagines the building wrapped in tiered colonnades of Corinthian columns, making a mockery of classical architecture."
+teaser: "The president's Truth Social post imagines the building wrapped in tiered colonnades of Corinthian columns, making a mockery of classical architecture."
 draft: false
 ---
 <p class="synd-byline">From <a href="https://rss.nytimes.com/services/xml/rss/nyt/">New York Times</a> &middot; December 8, 2026 &middot; via NYT Arts</p>
 
-<p>The president’s Truth Social post imagines the building wrapped in tiered colonnades of Corinthian columns, making a mockery of classical architecture.</p>
+<p>The president&#x27;s Truth Social post imagines the building wrapped in tiered colonnades of Corinthian columns, making a mockery of classical architecture.</p>
 
 <p class="synd-source">Originally published by <a href="https://rss.nytimes.com/services/xml/rss/nyt/">New York Times</a>. Read the full story at <a href="https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html">New York Times</a>.</p>

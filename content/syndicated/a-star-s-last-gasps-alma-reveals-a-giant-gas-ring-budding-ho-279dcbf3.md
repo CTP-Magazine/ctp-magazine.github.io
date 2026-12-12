@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://public.nrao.edu/news/a-stars-last-gasps/"
 site: "https://public.nrao.edu/news/"
-teaser: "Stars like our Sun don’t die quietly. In their final act, they swell into red giants, shed their outer layers into space, and leave behind a glowing, often strikingly sculpted cloud of gas called a planetary nebula. That transformation is thought to take only a few thousand years, a blink in the …"
+teaser: "Stars like our Sun don't die quietly. In their final act, they swell into red giants, shed their outer layers into space, and leave behind a glowing, often strikingly sculpted cloud of gas called a planetary nebula. That transformation is thought to take only a few thousand years, a blink in the …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-star-s-last-gasps-alma-reveals-a-giant-gas-ring-budding-ho-279dcbf3/Stars-Sprinkles-cupcake-last-weekend-of-summer-celebration-.jpg"
 image_credit: "Alexis Doine"
@@ -40,6 +40,6 @@ image_source_label: "Wikimedia Commons"
 <p><b>About ALMA</b></p>
 <p><span style="font-weight: 400;">The Atacama Large Millimeter/submillimeter Array (ALMA), an international astronomy facility, is a partnership of the European Southern Observatory (ESO), the U.S. National Science Foundation (NSF) and the National Institutes of Natural Sciences (NINS) of Japan in cooperation with the Republic of Chile. ALMA is funded by ESO on behalf of its Member States, by NSF in cooperation with the National Research Council of Canada (NRC) and the National Science and Technology Council (NSTC) in Taiwan and by NINS in cooperation with the Academia Sinica (AS) in Taiwan and the Korea Astronomy and Space Science Institute (KASI).</span></p>
 <p><span style="font-weight: 400;">ALMA construction and operations are led by ESO on behalf of its Member States; by the National Radio Astronomy Observatory (NRAO), managed by Associated Universities, Inc. (AUI), on behalf of North America; and by the National Astronomical Observatory of Japan (NAOJ) on behalf of East Asia. The Joint ALMA Observatory (JAO) provides the unified leadership and management of the construction, commissioning and operation of ALMA.</span></p>
-<p>The post <a href="https://public.nrao.edu/news/a-stars-last-gasps/">A Star’s Last Gasps: ALMA Reveals a Giant Gas Ring &#038; Budding Hourglass Around a Star in Transition</a> appeared first on <a href="https://public.nrao.edu">National Radio Astronomy Observatory</a>.</p>
+
 
 <p class="synd-source">Originally published by <a href="https://public.nrao.edu/news/">National Radio Astronomy Observatory</a>. Read the original at <a href="https://public.nrao.edu/news/a-stars-last-gasps/">National Radio Astronomy Observatory</a>.</p>

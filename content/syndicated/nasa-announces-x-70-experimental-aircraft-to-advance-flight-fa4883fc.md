@@ -7,7 +7,7 @@ topic: aviation-aerospace
 class: "FULL TEXT"
 original_url: "https://www.nasa.gov/news-release/nasa-announces-x-70-experimental-aircraft-to-advance-flight-research/"
 site: "https://www.nasa.gov/aeronautics/"
-teaser: "Generated image of NASA’s new X-70 Fractal experimental aircraft, a crewed, rapidly reconfigurable research platform for advanced aviation technologies. On Wednesday, NASA unveiled its newest experimental aircraft, the X-70 Fractal, during the UP.Summit at the agency’s Kennedy Space Center in …"
+teaser: "Generated image of NASA's new X-70 Fractal experimental aircraft, a crewed, rapidly reconfigurable research platform for advanced aviation technologies. On Wednesday, NASA unveiled its newest experimental aircraft, the X-70 Fractal, during the UP.Summit at the agency's Kennedy Space Center in …"
 draft: false
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/aeronautics/">NASA</a> &middot; November 5, 2026 &middot; via NASA Aeronautics</p>

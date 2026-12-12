@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/"
 site: "https://www.nasa.gov/"
-teaser: "2 Min Read NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’ PIA26835 Credits: NASA/JPL-Caltech/ASU/MSSS/L. Mehall Photojournal Navigation Science Photojournal NASA’s Perseverance Views… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads NASA’s …"
+teaser: "2 Min Read NASA's Perseverance Views Layered Slopes of 'Singing Canyon' PIA26835 Credits: NASA/JPL-Caltech/ASU/MSSS/L. Mehall Photojournal Navigation Science Photojournal NASA's Perseverance Views… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads NASA's …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-s-perseverance-views-layered-slopes-of-singing-canyon-519a8cb8/NASA-s-Perseverance-Rover-Provides-Sweeping-View-of-Broom-Point-PIA26755-.jpg"
 image_credit: "NASA/JPL-Caltech/ASU/MSSS"

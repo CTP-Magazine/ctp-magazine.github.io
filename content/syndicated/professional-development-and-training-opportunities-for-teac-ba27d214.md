@@ -57,6 +57,6 @@ draft: false
 </div>
 </div>
 </section>
-<p>The post <a href="https://www.nano.gov/opportunities-for-teachers/">Professional Development and Training Opportunities for Teachers</a> appeared first on <a href="https://www.nano.gov">National Nanotechnology Coordination Office (NNCO)</a>.</p>
+
 
 <p class="synd-source">Originally published by <a href="https://www.nano.gov/">National Nanotechnology Initiative / US government</a>. Read the original at <a href="https://www.nano.gov/opportunities-for-teachers/">National Nanotechnology Initiative / US government</a>.</p>

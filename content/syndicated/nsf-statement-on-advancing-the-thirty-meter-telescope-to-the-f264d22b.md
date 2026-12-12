@@ -12,6 +12,6 @@ draft: false
 ---
 <p class="synd-byline">From <a href="https://www.nsf.gov/">US National Science Foundation</a> &middot; December 2, 2026 &middot; via NSF News</p>
 
-The U.S. National Science Foundation (NSF) has informed the Thirty-Meter Telescope International Organization (TIO) that the Thirty-Meter Telescope (TMT) project will advance to the Final Design Phase of the NSF Major Facility Design Stage process…
+<p>The U.S. National Science Foundation (NSF) has informed the Thirty-Meter Telescope International Organization (TIO) that the Thirty-Meter Telescope (TMT) project will advance to the Final Design Phase of the NSF Major Facility Design Stage process…</p>
 
 <p class="synd-source">Originally published by <a href="https://www.nsf.gov/">US National Science Foundation</a>. Read the original at <a href="https://www.nsf.gov/news/nsf-statement-advancing-thirty-meter-telescope-final-design">US National Science Foundation</a>.</p>

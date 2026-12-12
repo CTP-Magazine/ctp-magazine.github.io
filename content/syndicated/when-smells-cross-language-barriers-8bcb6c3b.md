@@ -7,7 +7,7 @@ topic: general
 class: "EXCERPT + LINK"
 original_url: "https://nautil.us/when-smells-cross-language-barriers-1287361/"
 site: "https://nautil.us/"
-teaser: "Across cultures, our words for scents share common features The post When Smells Cross Language Barriers appeared first on Nautilus ."
+teaser: "Across cultures, our words for scents share common features"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/when-smells-cross-language-barriers-8bcb6c3b/Breaking-Language-Barriers-5639559-.jpg"
 image_credit: "U.S. Army 124MPAD by Spc. Tori Miller"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://nautil.us/">Nautilus</a> &middot; December 4, 2026 &middot; via Nautilus</p>
 
-<p>Across cultures, our words for scents share common features The post When Smells Cross Language Barriers appeared first on Nautilus .</p>
+<p>Across cultures, our words for scents share common features</p>
 
 <p class="synd-source">Originally published by <a href="https://nautil.us/">Nautilus</a>. Read the full story at <a href="https://nautil.us/when-smells-cross-language-barriers-1287361/">Nautilus</a>.</p>

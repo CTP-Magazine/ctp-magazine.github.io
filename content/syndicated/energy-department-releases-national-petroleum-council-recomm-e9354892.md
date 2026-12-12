@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.energy.gov/">US Department of Energy</a> &middot; December 7, 2026 &middot; via US Department of Energy — main news</p>
 
-New reports provide recommendations to improve energy reliability and expand water recycling and beneficial reuse.
+<p>New reports provide recommendations to improve energy reliability and expand water recycling and beneficial reuse.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.energy.gov/">US Department of Energy</a>. Read the original at <a href="https://www.energy.gov/articles/energy-department-releases-national-petroleum-council-recommendations-improve-natural-gas">US Department of Energy</a>.</p>

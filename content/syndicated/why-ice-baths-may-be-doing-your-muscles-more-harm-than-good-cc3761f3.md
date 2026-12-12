@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://scitechdaily.com/">SciTechDaily</a> &middot; December 4, 2026 &middot; via SciTechDaily</p>
 
-<p>An extensive review of ice baths suggests that feeling recovered sooner after exercise does not necessarily mean your body is getting more out of training. An ice bath may be just what an athlete needs before another competition the following day. For someone lifting weights to build muscle, however, taking one after every workout could [...]</p>
+<p>An extensive review of ice baths suggests that feeling recovered sooner after exercise does not necessarily mean your body is getting more out of training. An ice bath may be just what an athlete needs before another competition the following day. For someone lifting weights to build muscle, however, taking one after every workout could […]</p>
 
 <p class="synd-source">Originally published by <a href="https://scitechdaily.com/">SciTechDaily</a>. Read the full story at <a href="https://scitechdaily.com/why-ice-baths-may-be-doing-your-muscles-more-harm-than-good/">SciTechDaily</a>.</p>

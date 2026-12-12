@@ -48,7 +48,7 @@ image_source_label: "Wikimedia Commons"
 
 
 <div class="c-field c-field--name-field-file-caption-formatted c-field--type-text-long c-field--label-hidden">
-<div class="c-field__content"><div class="c-field__item"><p>People recreational fishing from a small ocean boat in Florida Keys National Marine Sanctuary. <span class="credit">(Image credit: NOAA)</span></p></div></div></div>
+<div class="c-field__content"><div class="c-field__item"><p>People recreational fishing from a small ocean boat in Florida Keys National Marine Sanctuary. &lt;span class=&quot;credit&quot;&gt;(Image credit: NOAA)&lt;/span&gt;</p></div></div></div>
 </div>
 <div class="image-download"><a class="image-download-link" href="https://www.noaa.gov/media/image_download/9fd07e22-e32f-49e0-a7eb-ebf75e502338">Download Image</a></div>
 </div>

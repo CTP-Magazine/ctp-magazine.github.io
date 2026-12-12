@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a> &middot; December 4, 2026 &middot; via UK Space Agency</p>
 
-Due to the unique nature of Rendezvous and Proximity Operations (RPO) missions, where space objects are intentionally positioned close to each other or physically interact, there are further liability implications arising from such missions.
+<p>Due to the unique nature of Rendezvous and Proximity Operations (RPO) missions, where space objects are intentionally positioned close to each other or physically interact, there are further liability implications arising from such missions.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a>. Read the original at <a href="https://www.gov.uk/government/publications/technical-framework-on-further-detail-on-liability-and-insurance-considerations-for-rendezvous-and-proximity-operations-missions">UK Space Agency</a>.</p>

@@ -7,7 +7,7 @@ topic: arts-culture
 class: "EXCERPT + LINK"
 original_url: "https://publicdomainreview.org/essay/bickering-buildings"
 site: "https://publicdomainreview.org/"
-teaser: "The churches of Athens had much to say in 1854, when an anonymous author staged a squabble between them in newsprint. Nikos Magouliotis eavesdrops on this chatter, finding personified anxieties about Greek architectural identity, foreign influence, and the newly formed nation’s relation to its past."
+teaser: "The churches of Athens had much to say in 1854, when an anonymous author staged a squabble between them in newsprint. Nikos Magouliotis eavesdrops on this chatter, finding personified anxieties about Greek architectural identity, foreign influence, and the newly formed nation's relation to its past."
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/bickering-buildings-a-dialogue-between-the-churches-of-athen-612d4704/HKU-Pokfulam-compus-Main-Library-Building-art-black-brozne-culpture-Dialogue-by-.jpg"
 image_credit: "Haihongu KWAM LaunEC 800"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://publicdomainreview.org/">Public Domain Review</a> &middot; November 24, 2026 &middot; via Public Domain Review</p>
 
-<p>The churches of Athens had much to say in 1854, when an anonymous author staged a squabble between them in newsprint. Nikos Magouliotis eavesdrops on this chatter, finding personified anxieties about Greek architectural identity, foreign influence, and the newly formed nation’s relation to its past.</p>
+<p>The churches of Athens had much to say in 1854, when an anonymous author staged a squabble between them in newsprint. Nikos Magouliotis eavesdrops on this chatter, finding personified anxieties about Greek architectural identity, foreign influence, and the newly formed nation&#x27;s relation to its past.</p>
 
 <p class="synd-source">Originally published by <a href="https://publicdomainreview.org/">Public Domain Review</a>. Read the full story at <a href="https://publicdomainreview.org/essay/bickering-buildings">Public Domain Review</a>.</p>

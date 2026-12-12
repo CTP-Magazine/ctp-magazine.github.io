@@ -9,6 +9,12 @@ original_url: "https://www.mdpi.com/2226-4310/13/12/1158"
 site: "https://www.mdpi.com/"
 teaser: "Aerospace, Vol. 13, Pages 1158: Numerical Simulation of Three-Dimensional Surface Icing Characteristics Under Mixed-Phase Conditions of Ice Crystals and Supercooled Droplets Aerospace doi: 10.3390/aerospace13121158 Authors: Zhengzhi Wang Fanze Dong Yaoru Qian Aircraft icing poses a severe threat to …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/aerospace-vol-13-pages-1158-numerical-simulation-of-three-di-bdba1d15/The-Tacoma-Times-Vol.-1-No.-114-Saturday-April-30-1904-page-4-.jpg"
+image_credit: "The Tacoma Times"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AThe_Tacoma_Times%2C_Vol._1%2C_No._114_Saturday%2C_April_30%2C_1904_%28page_4%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.mdpi.com/">MDPI</a> &middot; December 8, 2026 &middot; via MDPI Aerospace</p>
 

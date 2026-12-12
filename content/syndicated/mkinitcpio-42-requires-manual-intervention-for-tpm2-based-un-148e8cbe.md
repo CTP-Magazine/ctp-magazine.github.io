@@ -7,11 +7,13 @@ topic: linux-open-source
 class: "EXCERPT + LINK"
 original_url: "https://archlinux.org/news/mkinitcpio-42-requires-manual-intervention-for-tpm2-based-unlocking-of-luks-devices/"
 site: "https://archlinux.org/"
-teaser: "Starting with package version 42-1 , the mkinitcpio systemd hook now includes systemd-pcrosseparator.service (as intended by systemd v261 ). This affects the measurements of PCR values 0-7 , 9 and 12-14 . If you configured the systemd hook and unlock LUKS partitions, that depend on these values, …"
+teaser: "Starting with package version 42-1, the mkinitcpio systemd hook now includes systemd-pcrosseparator.service (as intended by systemd v261 ). This affects the measurements of PCR values 0-7, 9 and 12-14. If you configured the systemd hook and unlock LUKS partitions, that depend on these values, …"
 draft: false
 ---
 <p class="synd-byline">From <a href="https://archlinux.org/">Arch Linux</a> &middot; September 22, 2026 &middot; via Arch Linux</p>
 
-<p>Starting with package version 42-1 , the mkinitcpio systemd hook now includes systemd-pcrosseparator.service (as intended by systemd v261 ). This affects the measurements of PCR values 0-7 , 9 and 12-14 . If you configured the systemd hook and unlock LUKS partitions, that depend on these values, you need to re-enroll the TPM2 in use. For guidance, please refer to systemd-cryptenroll(1) , or the ArchWiki article on systemd-cryptenroll , when using pinned values. Refer to systemd-pcrlock(8) , when relying on custom policies and a disabled systemd-pcrlock-make-policy.service .</p>
+<p>Starting with package version 42-1, the mkinitcpio systemd hook now includes systemd-pcrosseparator.service (as intended by systemd v261 ). This affects the measurements of PCR values 0-7, 9 and 12-14. If you configured the systemd hook and unlock LUKS partitions, that depend on these values, you need to re-enroll the TPM2 in use.</p>
+
+<p>For guidance, please refer to systemd-cryptenroll(1), or the ArchWiki article on systemd-cryptenroll, when using pinned values. Refer to systemd-pcrlock(8), when relying on custom policies and a disabled systemd-pcrlock-make-policy.service.</p>
 
 <p class="synd-source">Originally published by <a href="https://archlinux.org/">Arch Linux</a>. Read the full story at <a href="https://archlinux.org/news/mkinitcpio-42-requires-manual-intervention-for-tpm2-based-unlocking-of-luks-devices/">Arch Linux</a>.</p>

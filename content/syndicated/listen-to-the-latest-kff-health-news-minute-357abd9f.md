@@ -7,7 +7,7 @@ topic: health-wellness
 class: "FULL TEXT"
 original_url: "https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/"
 site: "https://kffhealthnews.org/"
-teaser: "The KFF Health News Minute is available every Thursday via direct download or the RSS feed . Dec. 3 Arielle Zionts [arr-ee-ELL ZY-ence] reads the week’s news: Waiting could be the key to getting the most out of your Social Security retirement benefits. Plus, moving to a new state can come with big …"
+teaser: "The KFF Health News Minute is available every Thursday via direct download or the RSS feed. Dec. 3 Arielle Zionts [arr-ee-ELL ZY-ence] reads the week's news: Waiting could be the key to getting the most out of your Social Security retirement benefits. Plus, moving to a new state can come with big …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/listen-to-the-latest-kff-health-news-minute-357abd9f/Kamala-Harris-Last-minute-changes-Republicans-are-suggesting-would-eliminate-the.jpg"
 image_credit: "Office of Senator Kamala Harris"

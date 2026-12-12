@@ -7,7 +7,7 @@ topic: technology-ai
 class: "FULL TEXT"
 original_url: "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130"
 site: "https://news.mit.edu/"
-teaser: "“We are in the middle of a computing revolution that is going to transform the practice of science and engineering in the United States and the world,” said Darío Gil SM ’00, PhD ’03, U.S. Under Secretary for Science at the U.S. Department of Energy, during the 2026 Nano Summit, hosted by MIT.nano. …"
+teaser: "\"We are in the middle of a computing revolution that is going to transform the practice of science and engineering in the United States and the world,\" said Darío Gil SM '00, PhD '03, U.S. Under Secretary for Science at the U.S. Department of Energy, during the 2026 Nano Summit, hosted by MIT.nano. …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/at-mit-dar-o-gil-sm-00-phd-03-says-we-are-in-the-middle-of-a-6e9ad12c/Dar-o-Gil-portrait.jpg"
 image_credit: "U.S. Department of Energy"

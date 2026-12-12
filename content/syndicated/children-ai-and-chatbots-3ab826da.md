@@ -7,7 +7,7 @@ topic: technology-ai
 class: "FULL TEXT"
 original_url: "https://news.mit.edu/2026/children-ai-and-chatbots-1201"
 site: "https://news.mit.edu/"
-teaser: "The recent Arthur Miller Lecture on Science and Ethics focused on advances in children's toys with artificial intelligence capabilities and the implications for childhood and society. “Artificial Companions: What AI Toys Mean for the Future of Childhood,” held Monday, Oct. 26, in the MIT Welcome …"
+teaser: "The recent Arthur Miller Lecture on Science and Ethics focused on advances in children's toys with artificial intelligence capabilities and the implications for childhood and society. \"Artificial Companions: What AI Toys Mean for the Future of Childhood,\" held Monday, Oct. 26, in the MIT Welcome …"
 draft: false
 ---
 <p class="synd-byline">From <a href="https://news.mit.edu/">MIT News</a> &middot; December 1, 2026 &middot; via MIT News — Artificial Intelligence</p>

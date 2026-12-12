@@ -12,6 +12,6 @@ draft: false
 ---
 <p class="synd-byline">From <a href="https://www.energy.gov/">US Department of Energy</a> &middot; November 19, 2026 &middot; via US Department of Energy — main news</p>
 
-Joint Declaration of the Ministers for Energy of the Visegrad Group Countries and the Secretary of Energy of the United States of America
+<p>Joint Declaration of the Ministers for Energy of the Visegrad Group Countries and the Secretary of Energy of the United States of America</p>
 
 <p class="synd-source">Originally published by <a href="https://www.energy.gov/">US Department of Energy</a>. Read the original at <a href="https://www.energy.gov/articles/joint-statement-united-states-and-baltic-countries-following-2026-baltic-31-energy">US Department of Energy</a>.</p>

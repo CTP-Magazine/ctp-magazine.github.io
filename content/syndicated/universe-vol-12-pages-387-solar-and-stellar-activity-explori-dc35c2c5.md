@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://www.mdpi.com/2218-1997/12/12/387"
 site: "https://www.mdpi.com/"
-teaser: "Universe, Vol. 12, Pages 387: Solar and Stellar Activity: Exploring the Cosmic Nexus Universe doi: 10.3390/universe12120387 Authors: Emese Forgács-Dajka The Sun has been an object of human curiosity and scientific interest for thousands of years. [...]"
+teaser: "Universe, Vol. 12, Pages 387: Solar and Stellar Activity: Exploring the Cosmic Nexus Universe doi: 10.3390/universe12120387 Authors: Emese Forgács-Dajka The Sun has been an object of human curiosity and scientific interest for thousands of years. […]"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/universe-vol-12-pages-387-solar-and-stellar-activity-explori-dc35c2c5/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives.jpg"
 image_credit: "Editor Hans Stefan Santesson"

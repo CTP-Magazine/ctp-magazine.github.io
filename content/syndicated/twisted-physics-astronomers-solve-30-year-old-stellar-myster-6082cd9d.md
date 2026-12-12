@@ -34,6 +34,6 @@ image_source_label: "Wikimedia Commons"
 <p>The Atacama Large Millimeter/submillimeter Array (ALMA), an international partnership of the European Southern Observatory (ESO), the U.S. National Science Foundation (NSF), and the National Institutes of Natural Sciences (NINS) of Japan, together with NRC (Canada), NSTC (Taiwan), ASIAA (Taiwan), and KASI (Republic of Korea), in cooperation with the Republic of Chile, is located on the Chajnantor plateau in northern Chile. ALMA is operated by ESO, the Associated Universities, Inc./National Radio Astronomy Observatory (AUI/NRAO), and the National Astronomical Observatory of Japan (NAOJ).</p>
 <p><b>About NRAO</b></p>
 <p>The National Radio Astronomy Observatory is a facility of the U.S. National Science Foundation, operated under cooperative agreement by Associated Universities, Inc.</p>
-<p>The post <a href="https://public.nrao.edu/news/twisted-physics-astronomers-solve-30-year-old-stellar-mystery/">Twisted Physics: Astronomers Solve 30-Year-Old Stellar Mystery</a> appeared first on <a href="https://public.nrao.edu">National Radio Astronomy Observatory</a>.</p>
+
 
 <p class="synd-source">Originally published by <a href="https://public.nrao.edu/news/">National Radio Astronomy Observatory</a>. Read the original at <a href="https://public.nrao.edu/news/twisted-physics-astronomers-solve-30-year-old-stellar-mystery/">National Radio Astronomy Observatory</a>.</p>

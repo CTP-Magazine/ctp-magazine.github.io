@@ -12,6 +12,6 @@ draft: false
 ---
 <p class="synd-byline">From <a href="https://www.darpa.mil/">DARPA</a> &middot; November 25, 2026 &middot; via DARPA News</p>
 
-New MXO performers each awarded $500,000 for short-term, exploratory efforts.
+<p>New MXO performers each awarded $500,000 for short-term, exploratory efforts.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.darpa.mil/">DARPA</a>. Read the original at <a href="https://www.darpa.mil/news/2026/darpa-awards-teams-mxo-pitch-day">DARPA</a>.</p>

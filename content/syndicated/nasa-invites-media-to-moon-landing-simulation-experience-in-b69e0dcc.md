@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://www.nasa.gov/news-release/nasa-invites-media-to-moon-landing-simulation-experience-in-california/"
 site: "https://www.nasa.gov/missions/artemis/"
-teaser: "2 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) Members of the media are invited to tour a new lunar landing simulation at NASA’s Ames Research Center in California’s Silicon Valley on Thursday, Oct. 29, and Friday, Oct. 30. Using a combination of in-house and …"
+teaser: "2 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) Members of the media are invited to tour a new lunar landing simulation at NASA's Ames Research Center in California's Silicon Valley on Thursday, Oct. 29, and Friday, Oct. 30. Using a combination of in-house and …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-invites-media-to-moon-landing-simulation-experience-in-b69e0dcc/Mike-Thompson-visits-Experience-Napa-Valley-Napa-California-February-25-2020-03.jpg"
 image_credit: "Mike Thompson"

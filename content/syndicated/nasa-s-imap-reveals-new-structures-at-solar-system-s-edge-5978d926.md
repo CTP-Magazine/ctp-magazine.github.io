@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
 site: "https://www.nasa.gov/"
-teaser: "Summary Early results from NASA’s IMAP mission to chart the heliosphere, the protective shield surrounding our home in space, reveal new insights into the shape of the heliosphere and the structures that fill it. One new structure called the “filament” suggests the edges of the heliosphere are …"
+teaser: "Summary Early results from NASA's IMAP mission to chart the heliosphere, the protective shield surrounding our home in space, reveal new insights into the shape of the heliosphere and the structures that fill it. One new structure called the \"filament\" suggests the edges of the heliosphere are …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-s-imap-reveals-new-structures-at-solar-system-s-edge-5978d926/Filament-Structure-Found-at-Solar-System-s-Edge-with-NASA-s-IMAP-SVS5693-11-13-2.jpg"
 image_credit: "NASA's Scientific Visualization Studio - ADNET Systems, Inc./AJ Christensen, eMITS/Lacey Young, eMITS/Joy Ng, eMITS/Mara Johnson-Groh, University of Alabama Huntsville/Eric Zirnstein, The University of Waikato/Jacob Heerikhuisen"

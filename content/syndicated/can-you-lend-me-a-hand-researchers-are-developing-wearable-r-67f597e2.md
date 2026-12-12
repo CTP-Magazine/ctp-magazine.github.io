@@ -7,11 +7,13 @@ topic: robotics
 class: "EXCERPT + LINK"
 original_url: "https://robohub.org/can-you-lend-me-a-hand-researchers-are-developing-wearable-robotic-limbs/"
 site: "https://robohub.org/"
-teaser: "Image taken from Cambridge University YouTube video. By Alessia Noccaro, Newcastle University How many times have you asked someone to hold open a door while carrying something, or fumbled with your front-door keys with your arms full of shopping? Wouldn’t it be great if you could give yourself the …"
+teaser: "Image taken from Cambridge University YouTube video. By Alessia Noccaro, Newcastle University How many times have you asked someone to hold open a door while carrying something, or fumbled with your front-door keys with your arms full of shopping? Wouldn't it be great if you could give yourself the …"
 draft: false
 ---
 <p class="synd-byline">From <a href="https://robohub.org/">Robohub</a> &middot; December 9, 2026 &middot; via Robohub</p>
 
-<p>Image taken from Cambridge University YouTube video. By Alessia Noccaro, Newcastle University How many times have you asked someone to hold open a door while carrying something, or fumbled with your front-door keys with your arms full of shopping? Wouldn’t it be great if you could give yourself the extra hand you need? This is […]</p>
+<p>Image taken from Cambridge University YouTube video. By Alessia Noccaro, Newcastle University How many times have you asked someone to hold open a door while carrying something, or fumbled with your front-door keys with your arms full of shopping? Wouldn&#x27;t it be great if you could give yourself the extra hand you need?</p>
+
+<p>This is […]</p>
 
 <p class="synd-source">Originally published by <a href="https://robohub.org/">Robohub</a>. Read the full story at <a href="https://robohub.org/can-you-lend-me-a-hand-researchers-are-developing-wearable-robotic-limbs/">Robohub</a>.</p>

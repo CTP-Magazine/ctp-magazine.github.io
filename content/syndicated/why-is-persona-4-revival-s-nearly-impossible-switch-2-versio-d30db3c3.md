@@ -7,11 +7,11 @@ topic: gaming
 class: "EXCERPT + LINK"
 original_url: "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal"
 site: "https://www.eurogamer.net/"
-teaser: "Persona 4 Revival lands on Xbox, PlayStation and PC early next year, but Nintendo Switch 2 players are going to have to wait a little bit longer before they can get their hands on the game. Why? It seems like it's all down to a bit of fog. Read more"
+teaser: "Persona 4 Revival lands on Xbox, PlayStation and PC early next year, but Nintendo Switch 2 players are going to have to wait a little bit longer before they can get their hands on the game. Why? It seems like it's all down to a bit of fog."
 draft: false
 ---
 <p class="synd-byline">From <a href="https://www.eurogamer.net/">Eurogamer</a> &middot; December 8, 2026 &middot; via Eurogamer</p>
 
-<p>Persona 4 Revival lands on Xbox, PlayStation and PC early next year, but Nintendo Switch 2 players are going to have to wait a little bit longer before they can get their hands on the game. Why? It seems like it&#x27;s all down to a bit of fog. Read more</p>
+<p>Persona 4 Revival lands on Xbox, PlayStation and PC early next year, but Nintendo Switch 2 players are going to have to wait a little bit longer before they can get their hands on the game. Why? It seems like it&#x27;s all down to a bit of fog.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.eurogamer.net/">Eurogamer</a>. Read the full story at <a href="https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal">Eurogamer</a>.</p>

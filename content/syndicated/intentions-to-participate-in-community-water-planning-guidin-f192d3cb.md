@@ -7,7 +7,7 @@ topic: environment-climate
 class: "FULL TEXT"
 original_url: "https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0001097"
 site: "https://journals.plos.org/climate/"
-teaser: "by Kristen D. Landreville, Caitlin M. Ryan, Corrine N. Knapp, Rebecca Witinok-Huber Like many Intermountain West environments in the US, Wyoming’s water resources and climate are changing, producing higher risks of flood, drought, wildfire, and extreme heat. While only four out of ten of Wyoming’s …"
+teaser: "by Kristen D. Landreville, Caitlin M. Ryan, Corrine N. Knapp, Rebecca Witinok-Huber Like many Intermountain West environments in the US, Wyoming's water resources and climate are changing, producing higher risks of flood, drought, wildfire, and extreme heat. While only four out of ten of Wyoming's …"
 draft: false
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/climate/">PLOS</a> &middot; December 3, 2026 &middot; via PLOS Climate</p>

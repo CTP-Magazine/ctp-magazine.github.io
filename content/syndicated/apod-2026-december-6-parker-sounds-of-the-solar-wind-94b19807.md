@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/"
 site: "https://www.nasa.gov/"
-teaser: "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief …"
+teaser: "APOD Science APOD APOD: 2026 December 6: Parker:… Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/apod-2026-december-6-parker-sounds-of-the-solar-wind-94b19807/The-Day-the-Solar-Wind-Disappeared-from-Mars-SVS14477-MAVEN-Solar-Wind-Disappear.jpg"
 image_credit: "NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Dan Gallagher, ADNET Systems, Inc./Aaron E. Lepsch, USRA/Kel Elkins, NASA/GSFC/Greg Shirah, Global Science and Technology, Inc./Cindy Starr, University of Colorado Boulder/Willow Reed, NASA/GSFC/Nancy Neal-Jones, University of Iowa/Jasper Halekas, University of Colorado Boulder/Skylar Shaver, University of California, Berkeley/Abigail Azari, UCLA/Yingjuan Ma, University of California, Berkeley/Shannon Curry, KBR Wyle Services, LLC/Walt Feimer, KBR Wyle Services, LLC/Chris Meaney, KBR Wyle Services, LLC/Jonathan North, LPI/John Blackwell, KBR Wyle Services, LLC/Kim Dongjae"

@@ -7,7 +7,7 @@ topic: health-wellness
 class: "FULL TEXT"
 original_url: "https://kffhealthnews.org/medicaid/shaquille-oneal-medicaid-eligibility-work-requirements-contract-piggybacking-missouri/"
 site: "https://kffhealthnews.org/"
-teaser: "In January 2025, Shaquille O’Neal sat behind a desk that was not his usual one on TV, where millions watch him deliver hot takes on basketball. On this day, O’Neal, wearing a gray suit and a grin, posed for pictures at the Missouri governor’s stately desk. His feet, fitted in size 22 white …"
+teaser: "In January 2025, Shaquille O'Neal sat behind a desk that was not his usual one on TV, where millions watch him deliver hot takes on basketball. On this day, O'Neal, wearing a gray suit and a grin, posed for pictures at the Missouri governor's stately desk. His feet, fitted in size 22 white …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-shaq-s-company-piggybacked-onto-a-16m-medicaid-contract-3d49e2d8/An-Audit-Report-on-the-Department-of-Health-s-Medicaid-Contract-with-the-Nationa.jpg"
 image_credit: "Texas. Office of the State Auditor; Alwin, Lawrence F"

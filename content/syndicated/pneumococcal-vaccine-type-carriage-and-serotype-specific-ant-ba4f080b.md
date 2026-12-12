@@ -7,7 +7,7 @@ topic: medicine-biotechnology
 class: "FULL TEXT"
 original_url: "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005127"
 site: "https://journals.plos.org/plosmedicine/"
-teaser: "by Akuzike Kalizang’oma, Todd D. Swarthout, Mike N. Chisema, Gift Kawalazira, Roseline Nyirenda, Edwin Bulla, Farouck Bonomali, Comfort Brown, Lyona Kalua, Charles B. Nkhata, Ken Malisita, Thandie Mwalukomo, Charles Mwansambo, Ana Ibarz-Pavon, Stephen B. Gordon, James Chirombo, Emma Pearce, Brenda …"
+teaser: "by Akuzike Kalizang'oma, Todd D. Swarthout, Mike N. Chisema, Gift Kawalazira, Roseline Nyirenda, Edwin Bulla, Farouck Bonomali, Comfort Brown, Lyona Kalua, Charles B. Nkhata, Ken Malisita, Thandie Mwalukomo, Charles Mwansambo, Ana Ibarz-Pavon, Stephen B. Gordon, James Chirombo, Emma Pearce, Brenda …"
 draft: false
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/plosmedicine/">PLOS</a> &middot; December 7, 2026 &middot; via PLOS Medicine</p>

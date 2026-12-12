@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://tools.cdc.gov/podcasts/feed.asp/">CDC / US Department of Health and Human Services</a> &middot; August 21, 2026 &middot; via CDC Online Newsroom</p>
 
-CDC warns of a multistate Salmonella and E. coli outbreak linked to recalled alfalfa sprout product.
+<p>CDC warns of a multistate Salmonella and E. coli outbreak linked to recalled alfalfa sprout product.</p>
 
 <p class="synd-source">Originally published by <a href="https://tools.cdc.gov/podcasts/feed.asp/">CDC / US Department of Health and Human Services</a>. Read the original at <a href="https://tools.cdc.gov/podcasts/download.asp?m=132608&amp;c=766293">CDC / US Department of Health and Human Services</a>.</p>

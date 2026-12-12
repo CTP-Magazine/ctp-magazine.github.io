@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/"
 site: "https://www.nasa.gov/missions/artemis/"
-teaser: "3 Min Read I Am Artemis: Patricia Ortiz Patricia Ortiz stands in front of a mural at NASA’s Armstrong Flight Research Center in Edwards, California, depicting the progress of NASA aviation and space exportation. Credits: NASA/Carla Escamilla When the Orion capsule reentered Earth’s atmosphere …"
+teaser: "3 Min Read I Am Artemis: Patricia Ortiz Patricia Ortiz stands in front of a mural at NASA's Armstrong Flight Research Center in Edwards, California, depicting the progress of NASA aviation and space exportation. Credits: NASA/Carla Escamilla When the Orion capsule reentered Earth's atmosphere …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/i-am-artemis-patricia-ortiz-93275c8c/Patricia-Ortiz-Raptor-Monitoring-8043884724-.jpg"
 image_credit: "Arches National Park"

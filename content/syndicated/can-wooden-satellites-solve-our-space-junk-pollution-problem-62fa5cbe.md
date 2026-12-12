@@ -7,7 +7,7 @@ topic: space
 class: "EXCERPT + LINK"
 original_url: "https://earthsky.org/space/wooden-satellites-space-junk-pollution-test/"
 site: "https://earthsky.org/"
-teaser: "Could wooden satellites solve the space junk pollution issue? Scientists are testing wood at the ISS to see if it could replace aluminum in satellites. The post Can wooden satellites solve our space junk pollution problem? first appeared on EarthSky ."
+teaser: "Could wooden satellites solve the space junk pollution issue? Scientists are testing wood at the ISS to see if it could replace aluminum in satellites. The post Can wooden satellites solve our space junk pollution problem? first appeared on EarthSky."
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/can-wooden-satellites-solve-our-space-junk-pollution-problem-62fa5cbe/Like-a-sunset-but-with-stars.-Light-pollution-is-a-world-problem.-ForcedPerspect.jpg"
 image_credit: "Petr Hykš from Czech republic"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://earthsky.org/">EarthSky</a> &middot; December 4, 2026 &middot; via EarthSky</p>
 
-<p>Could wooden satellites solve the space junk pollution issue? Scientists are testing wood at the ISS to see if it could replace aluminum in satellites. The post Can wooden satellites solve our space junk pollution problem? first appeared on EarthSky .</p>
+<p>Could wooden satellites solve the space junk pollution issue? Scientists are testing wood at the ISS to see if it could replace aluminum in satellites. The post Can wooden satellites solve our space junk pollution problem? first appeared on EarthSky.</p>
 
 <p class="synd-source">Originally published by <a href="https://earthsky.org/">EarthSky</a>. Read the full story at <a href="https://earthsky.org/space/wooden-satellites-space-junk-pollution-test/">EarthSky</a>.</p>

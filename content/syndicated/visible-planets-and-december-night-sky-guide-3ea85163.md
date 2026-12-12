@@ -7,7 +7,7 @@ topic: space
 class: "EXCERPT + LINK"
 original_url: "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/"
 site: "https://earthsky.org/"
-teaser: "Visible planets and night sky guide: Before dawn, look for Mercury, Venus, Mars and Jupiter. And get ready for the Geminid meteors - see video tips here! The post Visible planets and December night sky guide first appeared on EarthSky ."
+teaser: "Visible planets and night sky guide: Before dawn, look for Mercury, Venus, Mars and Jupiter. And get ready for the Geminid meteors - see video tips here! The post Visible planets and December night sky guide first appeared on EarthSky."
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/visible-planets-and-december-night-sky-guide-3ea85163/Saturn-s-rings-in-visible-light-and-radio.jpg"
 image_credit: "NASA / JPL / Space Science Institute"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://earthsky.org/">EarthSky</a> &middot; December 5, 2026 &middot; via EarthSky</p>
 
-<p>Visible planets and night sky guide: Before dawn, look for Mercury, Venus, Mars and Jupiter. And get ready for the Geminid meteors - see video tips here! The post Visible planets and December night sky guide first appeared on EarthSky .</p>
+<p>Visible planets and night sky guide: Before dawn, look for Mercury, Venus, Mars and Jupiter. And get ready for the Geminid meteors - see video tips here! The post Visible planets and December night sky guide first appeared on EarthSky.</p>
 
 <p class="synd-source">Originally published by <a href="https://earthsky.org/">EarthSky</a>. Read the full story at <a href="https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/">EarthSky</a>.</p>

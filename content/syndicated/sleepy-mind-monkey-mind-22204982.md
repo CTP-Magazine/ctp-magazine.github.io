@@ -7,7 +7,7 @@ topic: consciousness
 class: "EXCERPT + LINK"
 original_url: "https://www.lionsroar.com/sleepy-mind-monkey-mind-2/"
 site: "https://www.lionsroar.com/"
-teaser: "Anita Feng, teacher for the Blue Heron Zen Community in Seattle, helps a practitioner navigate the path between drowsiness and daydreaming. The post Sleepy Mind, Monkey Mind? appeared first on Lion’s Roar ."
+teaser: "Anita Feng, teacher for the Blue Heron Zen Community in Seattle, helps a practitioner navigate the path between drowsiness and daydreaming."
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/sleepy-mind-monkey-mind-22204982/Sleepy-Hollow-1.jpg"
 image_credit: "Mx. Granger"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.lionsroar.com/">Lion&#x27;s Roar (Shambhala Sun Foundation)</a> &middot; December 2, 2026 &middot; via Lion&#x27;s Roar</p>
 
-<p>Anita Feng, teacher for the Blue Heron Zen Community in Seattle, helps a practitioner navigate the path between drowsiness and daydreaming. The post Sleepy Mind, Monkey Mind? appeared first on Lion’s Roar .</p>
+<p>Anita Feng, teacher for the Blue Heron Zen Community in Seattle, helps a practitioner navigate the path between drowsiness and daydreaming.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.lionsroar.com/">Lion&#x27;s Roar (Shambhala Sun Foundation)</a>. Read the full story at <a href="https://www.lionsroar.com/sleepy-mind-monkey-mind-2/">Lion&#x27;s Roar (Shambhala Sun Foundation)</a>.</p>

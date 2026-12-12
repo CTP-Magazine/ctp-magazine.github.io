@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://public.nrao.edu/news/gomez-hamburger-giant-planet-formation-alma/"
 site: "https://public.nrao.edu/news/"
-teaser: "Do cosmic hamburgers hold the secret ingredients. . .for planets ? This one sure does! Astronomers using the Atacama Large Millimeter/submillimeter Array (ALMA) were surprised to discover the very earliest phases of giant planet formation between the dense layers of gas and dust in the “Gomez’s …"
+teaser: "Do cosmic hamburgers hold the secret ingredients…for planets? This one sure does! Astronomers using the Atacama Large Millimeter/submillimeter Array (ALMA) were surprised to discover the very earliest phases of giant planet formation between the dense layers of gas and dust in the \"Gomez's …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/cosmic-hamburger-has-the-secret-ingredients-for-giant-planet-d091d63d/A-Cosmic-Hamburger-opo0219a-.jpg"
 image_credit: "NASA/ESA and The Hubble Heritage Team (STScI/AURA)"
@@ -34,6 +34,6 @@ image_source_label: "Wikimedia Commons"
 <p><b>About ALMA</b></p>
 <p><span style="font-weight: 400;">The Atacama Large Millimeter/submillimeter Array (ALMA), an international astronomy facility, is a partnership of the European Southern Observatory (ESO), the U.S. National Science Foundation (NSF) and the National Institutes of Natural Sciences (NINS) of Japan in cooperation with the Republic of Chile. ALMA is funded by ESO on behalf of its Member States, by NSF in cooperation with the National Research Council of Canada (NRC) and the National Science and Technology Council (NSTC) in Taiwan and by NINS in cooperation with the Academia Sinica (AS) in Taiwan and the Korea Astronomy and Space Science Institute (KASI).</span></p>
 <p><span style="font-weight: 400;">ALMA construction and operations are led by ESO on behalf of its Member States; by the National Radio Astronomy Observatory (NRAO), managed by Associated Universities, Inc. (AUI), on behalf of North America; and by the National Astronomical Observatory of Japan (NAOJ) on behalf of East Asia. The Joint ALMA Observatory (JAO) provides the unified leadership and management of the construction, commissioning and operation of ALMA.</span></p>
-<p>The post <a href="https://public.nrao.edu/news/gomez-hamburger-giant-planet-formation-alma/">Cosmic “Hamburger” Has the Secret Ingredients (For Giant Planet Formation, That Is)</a> appeared first on <a href="https://public.nrao.edu">National Radio Astronomy Observatory</a>.</p>
+
 
 <p class="synd-source">Originally published by <a href="https://public.nrao.edu/news/">National Radio Astronomy Observatory</a>. Read the original at <a href="https://public.nrao.edu/news/gomez-hamburger-giant-planet-formation-alma/">National Radio Astronomy Observatory</a>.</p>

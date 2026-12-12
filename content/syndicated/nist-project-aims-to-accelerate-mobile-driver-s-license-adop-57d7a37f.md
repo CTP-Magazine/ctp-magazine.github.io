@@ -7,11 +7,11 @@ topic: cybersecurity-privacy
 class: "FULL TEXT"
 original_url: "https://www.nist.gov/news-events/news/2026/11/nist-project-aims-accelerate-mobile-drivers-license-adoption"
 site: "https://www.nist.gov/news-events/news/"
-teaser: "Mobile driver’s licenses could help U.S. citizens do business more securely, but there are few ways to use them — an issue the project is designed to help address."
+teaser: "Mobile driver's licenses could help U.S. citizens do business more securely, but there are few ways to use them — an issue the project is designed to help address."
 draft: false
 ---
 <p class="synd-byline">From <a href="https://www.nist.gov/news-events/news/">NIST</a> &middot; November 19, 2026 &middot; via NIST News</p>
 
-Mobile driver’s licenses could help U.S. citizens do business more securely, but there are few ways to use them — an issue the project is designed to help address.
+<p>Mobile driver&#x27;s licenses could help U.S. citizens do business more securely, but there are few ways to use them — an issue the project is designed to help address.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.nist.gov/news-events/news/">NIST</a>. Read the original at <a href="https://www.nist.gov/news-events/news/2026/11/nist-project-aims-accelerate-mobile-drivers-license-adoption">NIST</a>.</p>

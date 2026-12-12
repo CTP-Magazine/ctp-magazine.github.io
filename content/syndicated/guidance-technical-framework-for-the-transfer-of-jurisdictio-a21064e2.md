@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://www.gov.uk/government/publications/technical-framework-for-the-transfer-of-jurisdiction-and-control-of-space-objects-involving-uk-entities"
 site: "https://www.gov.uk/government/organisations/"
-teaser: "The purpose of this framework is to provide clarity to operators and regulators on the UK’s approach for the handling of the transfer of jurisdiction and control of a space object either to or from UK jurisdiction."
+teaser: "The purpose of this framework is to provide clarity to operators and regulators on the UK's approach for the handling of the transfer of jurisdiction and control of a space object either to or from UK jurisdiction."
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/guidance-technical-framework-for-the-transfer-of-jurisdictio-a21064e2/Technical-Working-Group-Meeting-on-Bangladesh-Qualification-Framework-Dhaka-2019.jpg"
 image_credit: "Press Information Department"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a> &middot; December 4, 2026 &middot; via UK Space Agency</p>
 
-The purpose of this framework is to provide clarity to operators and regulators on the UK’s approach for the handling of the transfer of jurisdiction and control of a space object either to or from UK jurisdiction.
+<p>The purpose of this framework is to provide clarity to operators and regulators on the UK&#x27;s approach for the handling of the transfer of jurisdiction and control of a space object either to or from UK jurisdiction.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a>. Read the original at <a href="https://www.gov.uk/government/publications/technical-framework-for-the-transfer-of-jurisdiction-and-control-of-space-objects-involving-uk-entities">UK Space Agency</a>.</p>

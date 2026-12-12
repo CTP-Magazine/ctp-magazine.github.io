@@ -18,6 +18,8 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://plato.stanford.edu/">Stanford Encyclopedia of Philosophy</a> &middot; December 5, 2026 &middot; via Stanford Encyclopedia of Philosophy</p>
 
-<p>[Revised entry by Patrick Rysiew on December 4, 2026. Changes to: Main text, Bibliography, notes.html] Naturalism in epistemology, as elsewhere, has a long history. But it is only relatively recently that it has gone by just that name and received so much focused attention. As in other areas of philosophy, questions concerning naturalism&#x27;s merits are central to recent epistemological debate. While many epistemological theories and positions are agreed by all to exemplify, or to run counter to, naturalistic epistemology (NE), it is difficult to characterize precisely, since &quot;naturalism&quot; is used to refer to a range...</p>
+<p>[Revised entry by Patrick Rysiew on December 4, 2026. Changes to: Main text, Bibliography, notes.html] Naturalism in epistemology, as elsewhere, has a long history. But it is only relatively recently that it has gone by just that name and received so much focused attention.</p>
+
+<p>As in other areas of philosophy, questions concerning naturalism&#x27;s merits are central to recent epistemological debate. While many epistemological theories and positions are agreed by all to exemplify, or to run counter to, naturalistic epistemology (NE), it is difficult to characterize precisely, since &quot;naturalism&quot; is used to refer to a range…</p>
 
 <p class="synd-source">Originally published by <a href="https://plato.stanford.edu/">Stanford Encyclopedia of Philosophy</a>. Read the full story at <a href="https://plato.stanford.edu/entries/epistemology-naturalized/">Stanford Encyclopedia of Philosophy</a>.</p>

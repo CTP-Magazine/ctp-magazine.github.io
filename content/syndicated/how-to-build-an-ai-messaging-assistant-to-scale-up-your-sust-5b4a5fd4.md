@@ -7,11 +7,11 @@ topic: energy-sustainability
 class: "EXCERPT + LINK"
 original_url: "https://trellis.net/article/build-ai-messaging-assistant-scale-five-steps/"
 site: "https://trellis.net/"
-teaser: "A five-step guide to building a sustainability messaging assistant using the AI tools your company already has. The post How to build an AI messaging assistant to scale up your sustainability expertise appeared first on Trellis ."
+teaser: "A five-step guide to building a sustainability messaging assistant using the AI tools your company already has."
 draft: false
 ---
 <p class="synd-byline">From <a href="https://trellis.net/">Trellis</a> &middot; December 8, 2026 &middot; via Trellis (GreenBiz)</p>
 
-<p>A five-step guide to building a sustainability messaging assistant using the AI tools your company already has. The post How to build an AI messaging assistant to scale up your sustainability expertise appeared first on Trellis .</p>
+<p>A five-step guide to building a sustainability messaging assistant using the AI tools your company already has.</p>
 
 <p class="synd-source">Originally published by <a href="https://trellis.net/">Trellis</a>. Read the full story at <a href="https://trellis.net/article/build-ai-messaging-assistant-scale-five-steps/">Trellis</a>.</p>

@@ -42,7 +42,7 @@ draft: false
 
 
 <div class="c-field c-field--name-field-file-caption-formatted c-field--type-text-long c-field--label-hidden">
-<div class="c-field__content"><div class="c-field__item"><p>An aerial view of a car driving on a winding mountain road inside a colorful autumn forest. (stock image) <span class="credit">(Image credit: rusm/Getty Images)</span></p></div></div></div>
+<div class="c-field__content"><div class="c-field__item"><p>An aerial view of a car driving on a winding mountain road inside a colorful autumn forest. (stock image) &lt;span class=&quot;credit&quot;&gt;(Image credit: rusm/Getty Images)&lt;/span&gt;</p></div></div></div>
 </div>
 </div>
 </figcaption>

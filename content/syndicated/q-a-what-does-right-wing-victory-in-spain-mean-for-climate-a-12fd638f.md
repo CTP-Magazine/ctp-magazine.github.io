@@ -7,7 +7,7 @@ topic: environment-climate
 class: "EXCERPT + LINK"
 original_url: "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy"
 site: "https://www.carbonbrief.org/"
-teaser: "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by… The post Q&A: What does right-wing victory in Spain mean for climate and energy? appeared first on Carbon Brief ."
+teaser: "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by…"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/q-a-what-does-right-wing-victory-in-spain-mean-for-climate-a-12fd638f/White-House-Leadership-Summit-on-Women-Climate-and-Energy-Pic-5-.jpg"
 image_credit: "ENERGY.GOV"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.carbonbrief.org/">Carbon Brief</a> &middot; November 30, 2026 &middot; via Carbon Brief</p>
 
-<p>After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by… The post Q&amp;A: What does right-wing victory in Spain mean for climate and energy? appeared first on Carbon Brief .</p>
+<p>After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by…</p>
 
 <p class="synd-source">Originally published by <a href="https://www.carbonbrief.org/">Carbon Brief</a>. Read the full story at <a href="https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy">Carbon Brief</a>.</p>

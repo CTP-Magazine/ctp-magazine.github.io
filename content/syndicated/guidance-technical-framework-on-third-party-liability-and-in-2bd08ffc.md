@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a> &middot; December 4, 2026 &middot; via UK Space Agency</p>
 
-The purpose of this technical framework is to provide clarity to operators and the regulator on the policy framework on third-party liability (TPL) and insurance requirements for space operations and procurement of launch licences.
+<p>The purpose of this technical framework is to provide clarity to operators and the regulator on the policy framework on third-party liability (TPL) and insurance requirements for space operations and procurement of launch licences.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a>. Read the original at <a href="https://www.gov.uk/government/publications/technical-framework-on-third-party-liability-and-insurance-policy-for-space-operations-and-procurement-of-launch-licences">UK Space Agency</a>.</p>

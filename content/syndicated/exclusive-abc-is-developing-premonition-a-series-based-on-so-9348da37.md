@@ -7,11 +7,11 @@ topic: aggregator
 class: "EXCERPT + LINK"
 original_url: "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdW9MRFp6OFFoc0JnRFJQM3QyTEw3NUZEYlRPR0tpMEtJUEVPRzRENGRmcEJZX1ByODlqRm02S1BRQzVJX2R4OFN0dHF4YWZmclFYeFdFMUJiQlNQYWh6VmJFdGwwbnVpV0MxSElSeUd2MGc0LXdJUDQyaWVXREVYcmpUaFROdFlBWmNIdlFwalRJTzlydGJBSXRBX0Z5cTdXb0VmLWlWa1RNbzNva0huUkx6Y3ZScUpJODJFMkVsanBpaGUxZFRObTc3b1BLa2JSS1NBZQ?oc=5"
 site: "https://news.google.com/search?q=premonition&hl=en-US&gl=US&ceid=US:en"
-teaser: "EXCLUSIVE: ABC is developing ‘Premonition,’ a series based on Sony’s 2007 supernatural thriller starring Sandra Bullock, from writer/executive producer Elizabeth Klaviter Read more details here: https://deadline.com/2026/12/premonition-tv-series-abc-eliza Facebook"
+teaser: "EXCLUSIVE: ABC is developing 'Premonition,' a series based on Sony's 2007 supernatural thriller starring Sandra Bullock, from writer/executive producer Elizabeth Klaviter Read more details here: https://deadline.com/2026/12/premonition-tv-series-abc-eliza Facebook"
 draft: false
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=premonition&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 4, 2026 &middot; via Google News — premonition</p>
 
-<p>EXCLUSIVE: ABC is developing ‘Premonition,’ a series based on Sony’s 2007 supernatural thriller starring Sandra Bullock, from writer/executive producer Elizabeth Klaviter Read more details here: https://deadline.com/2026/12/premonition-tv-series-abc-eliza Facebook</p>
+<p>EXCLUSIVE: ABC is developing &#x27;Premonition,&#x27; a series based on Sony&#x27;s 2007 supernatural thriller starring Sandra Bullock, from writer/executive producer Elizabeth Klaviter Read more details here: https://deadline.com/2026/12/premonition-tv-series-abc-eliza Facebook</p>
 
 <p class="synd-source">Originally published by <a href="https://news.google.com/search?q=premonition&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a>. Read the full story at <a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdW9MRFp6OFFoc0JnRFJQM3QyTEw3NUZEYlRPR0tpMEtJUEVPRzRENGRmcEJZX1ByODlqRm02S1BRQzVJX2R4OFN0dHF4YWZmclFYeFdFMUJiQlNQYWh6VmJFdGwwbnVpV0MxSElSeUd2MGc0LXdJUDQyaWVXREVYcmpUaFROdFlBWmNIdlFwalRJTzlydGJBSXRBX0Z5cTdXb0VmLWlWa1RNbzNva0huUkx6Y3ZScUpJODJFMkVsanBpaGUxZFRObTc3b1BLa2JSS1NBZQ?oc=5">Google News</a>.</p>

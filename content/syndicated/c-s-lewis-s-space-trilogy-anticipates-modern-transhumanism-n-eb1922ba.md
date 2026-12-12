@@ -7,7 +7,7 @@ topic: aggregator
 class: "EXCERPT + LINK"
 original_url: "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tczdfaDJnR0VUZ3gxeWpIWi1ldVlMdm9hZW9paDZKUEVRTTJNdjNieUlNbkQteDd6bXRLSFJZWFBjZE9rbG4td2pZZTZPMGhZUUVFX0ZmVEdUNTgwMFFudnBsYklPZw?oc=5"
 site: "https://news.google.com/search?q=transhumanism&hl=en-US&gl=US&ceid=US:en"
-teaser: "C. S. Lewis’s Space Trilogy Anticipates Modern Transhumanism National Review"
+teaser: "C. S. Lewis's Space Trilogy Anticipates Modern Transhumanism National Review"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/c-s-lewis-s-space-trilogy-anticipates-modern-transhumanism-n-eb1922ba/Covers-to-Lewis-s-Atlas-comprising-the-counties-of-Ireland-and-a-general-map-of-.jpg"
 image_credit: "Lewis, Samuel, 1782-1865"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=transhumanism&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; November 29, 2026 &middot; via Google News — transhumanism</p>
 
-<p>C. S. Lewis’s Space Trilogy Anticipates Modern Transhumanism National Review</p>
+<p>C. S. Lewis&#x27;s Space Trilogy Anticipates Modern Transhumanism National Review</p>
 
 <p class="synd-source">Originally published by <a href="https://news.google.com/search?q=transhumanism&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a>. Read the full story at <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tczdfaDJnR0VUZ3gxeWpIWi1ldVlMdm9hZW9paDZKUEVRTTJNdjNieUlNbkQteDd6bXRLSFJZWFBjZE9rbG4td2pZZTZPMGhZUUVFX0ZmVEdUNTgwMFFudnBsYklPZw?oc=5">Google News</a>.</p>

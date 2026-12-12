@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://insighttimer.com/blog/">Insight Timer</a> &middot; October 21, 2025 &middot; via Insight Timer Blog</p>
 
-<p>In therapy, boundaries are often viewed through the lens of clients, with much attention given to teaching clients to set and respect limits—but the truth is that many therapists working in the mental health field need boundaries just as much. Without clear boundaries, the line between personal and professional life can blur quickly. Over time,Continue reading → The post Therapist Boundaries: How to Protect Your Well-Being and Strengthen Client Care appeared first on Insight Timer Blog .</p>
+<p>In therapy, boundaries are often viewed through the lens of clients, with much attention given to teaching clients to set and respect limits—but the truth is that many therapists working in the mental health field need boundaries just as much. Without clear boundaries, the line between personal and professional life can blur quickly.</p>
 
 <p class="synd-source">Originally published by <a href="https://insighttimer.com/blog/">Insight Timer</a>. Read the full story at <a href="https://insighttimer.com/blog/therapist-boundaries/">Insight Timer</a>.</p>

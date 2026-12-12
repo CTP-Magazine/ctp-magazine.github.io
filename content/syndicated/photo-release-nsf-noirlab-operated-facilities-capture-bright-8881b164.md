@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://noirlab.edu/public/news/">NSF NOIRLab</a> &middot; November 12, 2026 &middot; via NOIRLab News</p>
 
-Newly discovered supernova SN 2026ahvu in the nearby spiral galaxy NGC 1433 bedazzles new images from the Dark Energy Camera and the International Gemini Observatory. Caught early and still approaching its expected maximum brightness, SN 2026ahvu gives astronomers a valuable opportunity to study a stellar explosion as it unfolds. NSF NOIRLab is coordinating observations across the facilities it operates, working with its partners to maximize scientific return, and inviting other observatories to join the effort.
+<p>Newly discovered supernova SN 2026ahvu in the nearby spiral galaxy NGC 1433 bedazzles new images from the Dark Energy Camera and the International Gemini Observatory. Caught early and still approaching its expected maximum brightness, SN 2026ahvu gives astronomers a valuable opportunity to study a stellar explosion as it unfolds. NSF NOIRLab is coordinating observations across the facilities it operates, working with its partners to maximize scientific return, and inviting other observatories to join the effort.</p>
 
 <p class="synd-source">Originally published by <a href="https://noirlab.edu/public/news/">NSF NOIRLab</a>. Read the original at <a href="http://noirlab.edu/public/news/noirlab2628/">NSF NOIRLab</a>.</p>

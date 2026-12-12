@@ -7,7 +7,7 @@ topic: health-wellness
 class: "FULL TEXT"
 original_url: "https://kffhealthnews.org/health-industry/healthq-influencers-wellness-advice-risks-social-media-instagram-tiktok/"
 site: "https://kffhealthnews.org/"
-teaser: "Vicki Chan, an ophthalmologist from California, knows that most of her followers on Instagram and TikTok will watch her videos more often than they see a doctor in person. “ It costs money to see a doctor, right? It takes time,” she said. “ And then maybe you get three, four questions answered. You …"
+teaser: "Vicki Chan, an ophthalmologist from California, knows that most of her followers on Instagram and TikTok will watch her videos more often than they see a doctor in person. \" It costs money to see a doctor, right? It takes time,\" she said. \" And then maybe you get three, four questions answered. You …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/getting-health-advice-from-influencers-here-s-how-you-know-w-0a2a4e8c/Expecting-Get-the-right-advice-from-the-right-sources-your-doctor-or-health-bure.jpg"
 image_credit: "Work Projects Administration Poster Collection"

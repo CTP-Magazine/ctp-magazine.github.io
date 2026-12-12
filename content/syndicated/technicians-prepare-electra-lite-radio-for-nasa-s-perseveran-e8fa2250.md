@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/"
 site: "https://www.nasa.gov/"
-teaser: "2 Min Read Technicians Prepare Electra-Lite Radio for NASA’s Perseverance PIA26820 Credits: NASA/JPL-Caltech Photojournal Navigation Science Photojournal Technicians Prepare… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads Technicians Prepare Electra-Lite …"
+teaser: "2 Min Read Technicians Prepare Electra-Lite Radio for NASA's Perseverance PIA26820 Credits: NASA/JPL-Caltech Photojournal Navigation Science Photojournal Technicians Prepare… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads Technicians Prepare Electra-Lite …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/technicians-prepare-electra-lite-radio-for-nasa-s-perseveran-e8fa2250/Technicians-Prepare-Electra-Lite-Radio-for-NASA-s-Perseverance-PIA26820-.jpg"
 image_credit: "NASA/JPL-Caltech"

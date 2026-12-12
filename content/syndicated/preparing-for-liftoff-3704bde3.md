@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://blogs.esa.int/">European Space Agency</a> &middot; December 12, 2013 &middot; via ESA Blogs</p>
 
-<p><!--:en-->Follow Earth observation launch campaigns<!--:--></p>
+<p>&lt;!--:en--&gt;Follow Earth observation launch campaigns&lt;!--:--&gt;</p>
 
 <p class="synd-source">Originally published by <a href="https://blogs.esa.int/">European Space Agency</a>. Read the original at <a href="https://blogs.esa.int/blog/2013/12/12/preparing-for-liftoff/">European Space Agency</a>.</p>

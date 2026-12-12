@@ -18,6 +18,8 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://distrowatch.com/news/">DistroWatch</a> &middot; December 7, 2026 &middot; via DistroWatch — Latest distributions</p>
 
-<p>Pulsar OS is a Linux distribution that seeks to imitate the functionality and appearance of Apple&#x27;s MacOS. It is available in two variants - either as a cutting-edge, rolling-release edition based on Arch Linux, or as a well-tested, fixed-release flavour based on Debian&#x27;s &quot;Stable&quot; branch. Both use a highly-customised GNOME desktop and offer a choice of two boot managers - GRUB and rEFInd. Some of the other features of Pulsar OS include the ability to restore sessions between reboots, integration of an artificial intelligence assistant called Sayri, a Nautilus file browser with the look-and-feel of Finder, and a universal package manager.</p>
+<p>Pulsar OS is a Linux distribution that seeks to imitate the functionality and appearance of Apple&#x27;s MacOS. It is available in two variants - either as a cutting-edge, rolling-release edition based on Arch Linux, or as a well-tested, fixed-release flavour based on Debian&#x27;s &quot;Stable&quot; branch.</p>
+
+<p>Both use a highly-customised GNOME desktop and offer a choice of two boot managers - GRUB and rEFInd. Some of the other features of Pulsar OS include the ability to restore sessions between reboots, integration of an artificial intelligence assistant called Sayri, a Nautilus file browser with the look-and-feel of Finder, and a universal package manager.</p>
 
 <p class="synd-source">Originally published by <a href="https://distrowatch.com/news/">DistroWatch</a>. Read the full story at <a href="https://distrowatch.com/pulsar">DistroWatch</a>.</p>

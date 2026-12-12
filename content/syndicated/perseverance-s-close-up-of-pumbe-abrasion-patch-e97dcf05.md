@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/"
 site: "https://www.nasa.gov/"
-teaser: "2 Min Read Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch PIA26831 Credits: NASA/JPL-Caltech/MSSS/P. Barr Photojournal Navigation Science Photojournal Perseverance’s Close-Up of… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads Perseverance’s Close-Up …"
+teaser: "2 Min Read Perseverance's Close-Up of 'Pumbe' Abrasion Patch PIA26831 Credits: NASA/JPL-Caltech/MSSS/P. Barr Photojournal Navigation Science Photojournal Perseverance's Close-Up of… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads Perseverance's Close-Up …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/perseverance-s-close-up-of-pumbe-abrasion-patch-e97dcf05/Organics-Within-Garde-Abrasion-Patch-sol-207-PIA25042-.jpg"
 image_credit: "NASA/JPL-Caltech/MSSS/LANL/PhotonSys"

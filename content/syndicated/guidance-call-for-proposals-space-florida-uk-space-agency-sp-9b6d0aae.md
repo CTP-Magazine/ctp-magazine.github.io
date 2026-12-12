@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a> &middot; November 30, 2026 &middot; via UK Space Agency</p>
 
-The UK Space Agency and Space Florida call aims to stimulate collaborative innovation between UK and Florida space organisations, accelerating the development and commercialisation of cutting-edge space technologies.
+<p>The UK Space Agency and Space Florida call aims to stimulate collaborative innovation between UK and Florida space organisations, accelerating the development and commercialisation of cutting-edge space technologies.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a>. Read the original at <a href="https://www.gov.uk/government/publications/call-for-proposals-space-florida-uk-space-agency-space-innovation-partnership">UK Space Agency</a>.</p>

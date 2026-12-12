@@ -12,6 +12,6 @@ draft: false
 ---
 <p class="synd-byline">From <a href="https://www.desmog.com/">DeSmog</a> &middot; November 27, 2026 &middot; via DeSmog</p>
 
-<p>Citizens battling a data center in Georgia are within reach of victory after a judge ordered a referendum on the proposed project, following almost two years of grassroots organizing and a five-month petition campaign to put the data center on the ballot. The referendum, scheduled on Jan. 12, 2027, will offer a choice to reverse Project […] The post Georgia County to Hold Landmark Vote on Overturning Data Center Mega-Project appeared first on DeSmog .</p>
+<p>Citizens battling a data center in Georgia are within reach of victory after a judge ordered a referendum on the proposed project, following almost two years of grassroots organizing and a five-month petition campaign to put the data center on the ballot.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.desmog.com/">DeSmog</a>. Read the full story at <a href="https://www.desmog.com/2026/11/27/georgia-county-to-hold-landmark-vote-on-overturning-data-center-mega-project/">DeSmog</a>.</p>

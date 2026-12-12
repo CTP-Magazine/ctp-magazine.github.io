@@ -7,7 +7,7 @@ topic: nbic
 class: "FULL TEXT"
 original_url: "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004109"
 site: "https://journals.plos.org/plosbiology/"
-teaser: "by Benjamin V. Ineichen, Pia Härvelid, Mia Schuster, Camille Glaus, Kerstin N. Vokinger, Malcolm R. Macleod Animal experiments are often justified by their potential to benefit human health. This implies that animal testing for a drug’s approved indication should decline after regulatory approval. …"
+teaser: "by Benjamin V. Ineichen, Pia Härvelid, Mia Schuster, Camille Glaus, Kerstin N. Vokinger, Malcolm R. Macleod Animal experiments are often justified by their potential to benefit human health. This implies that animal testing for a drug's approved indication should decline after regulatory approval. …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/efficacy-testing-in-animals-continues-long-after-drugs-have-0d3cfbb4/YCA-Bait-Testing-Efficacy-Trial-at-Johnston-Atoll-NWR.jpg"
 image_credit: "Robert Peck"

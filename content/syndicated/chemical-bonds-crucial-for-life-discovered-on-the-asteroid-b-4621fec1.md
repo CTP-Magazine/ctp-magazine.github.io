@@ -7,7 +7,7 @@ topic: general
 class: "EXCERPT + LINK"
 original_url: "https://nautil.us/chemical-bonds-crucial-for-life-discovered-on-the-asteroid-bennu-1287381/"
 site: "https://nautil.us/"
-teaser: "An exciting discovery from samples returned in 2023 The post Chemical Bonds Crucial for Life Discovered on the Asteroid Bennu appeared first on Nautilus ."
+teaser: "An exciting discovery from samples returned in 2023"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/chemical-bonds-crucial-for-life-discovered-on-the-asteroid-b-4621fec1/X-ray-computed-tomography-XCT-scans-of-asteroid-Bennu.jpg"
 image_credit: "NASA/Scott Eckley"
@@ -18,6 +18,6 @@ image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://nautil.us/">Nautilus</a> &middot; December 5, 2026 &middot; via Nautilus</p>
 
-<p>An exciting discovery from samples returned in 2023 The post Chemical Bonds Crucial for Life Discovered on the Asteroid Bennu appeared first on Nautilus .</p>
+<p>An exciting discovery from samples returned in 2023</p>
 
 <p class="synd-source">Originally published by <a href="https://nautil.us/">Nautilus</a>. Read the full story at <a href="https://nautil.us/chemical-bonds-crucial-for-life-discovered-on-the-asteroid-bennu-1287381/">Nautilus</a>.</p>

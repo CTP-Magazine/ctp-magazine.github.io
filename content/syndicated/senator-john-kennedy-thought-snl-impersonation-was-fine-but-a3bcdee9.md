@@ -12,6 +12,8 @@ draft: false
 ---
 <p class="synd-byline">From <a href="https://deadline.com/">Deadline</a> &middot; December 9, 2026 &middot; via Deadline</p>
 
-<p>Louisiana Senator John Kennedy went viral last week for his questioning of Nvidia CEO Jensen Huang, and Saturday Night Live took aim at the hearing during its cold open. Andrew Dismukes impersonated Kennedy in the late-night sketch show, which also featured Kate McKinnon as Sen. Elizabeth Warren and Bowen Yang as Huang. “I didn’t see […]</p>
+<p>Louisiana Senator John Kennedy went viral last week for his questioning of Nvidia CEO Jensen Huang, and Saturday Night Live took aim at the hearing during its cold open. Andrew Dismukes impersonated Kennedy in the late-night sketch show, which also featured Kate McKinnon as Sen. Elizabeth Warren and Bowen Yang as Huang.</p>
+
+<p>&quot;I didn&#x27;t see […]</p>
 
 <p class="synd-source">Originally published by <a href="https://deadline.com/">Deadline</a>. Read the full story at <a href="https://deadline.com/2026/12/senator-john-kennedy-snl-impersonation-reaction-1237245143/">Deadline</a>.</p>

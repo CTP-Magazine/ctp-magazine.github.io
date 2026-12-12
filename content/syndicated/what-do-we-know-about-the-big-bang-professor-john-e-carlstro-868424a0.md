@@ -7,7 +7,7 @@ topic: space
 class: "FULL TEXT"
 original_url: "https://public.nrao.edu/news/what-do-we-know-about-the-big-bang-professor-john-e-carlstrom-tells-all-in-2026-nsf-nrao-jansky-lectures/"
 site: "https://public.nrao.edu/news/"
-teaser: "The U.S. National Science Foundation National Radio Astronomy Observatory (NSF NRAO) has awarded the 2026 Karl G. Jansky Lectureship to Professor John E. Carlstrom . Carlstrom is an astrophysicist who studies the oldest light in the Universe. His work helps answer some of science’s biggest …"
+teaser: "The U.S. National Science Foundation National Radio Astronomy Observatory (NSF NRAO) has awarded the 2026 Karl G. Jansky Lectureship to Professor John E. Carlstrom. Carlstrom is an astrophysicist who studies the oldest light in the Universe. His work helps answer some of science's biggest …"
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/what-do-we-know-about-the-big-bang-professor-john-e-carlstro-868424a0/Know-Thyself-Lectures-on-Phrenology-by-Dr.-J.-P.-M-Lean.jpg"
 image_credit: "Samuel Robert Wells"
@@ -34,6 +34,6 @@ image_source_label: "Wikimedia Commons"
 <p><b>About the NSF NRAO</b></p>
 <p>The NSF National Radio Astronomy Observatory (NSF NRAO) is a facility of the U.S. National Science Foundation, operated under cooperative agreement by Associated Universities, Inc.</p>
 <p>&nbsp;</p>
-<p>The post <a href="https://public.nrao.edu/news/what-do-we-know-about-the-big-bang-professor-john-e-carlstrom-tells-all-in-2026-nsf-nrao-jansky-lectures/">“What Do We Know About the Big Bang?” Professor John E. Carlstrom Tells All in 2026 NSF NRAO Jansky Lectures</a> appeared first on <a href="https://public.nrao.edu">National Radio Astronomy Observatory</a>.</p>
+
 
 <p class="synd-source">Originally published by <a href="https://public.nrao.edu/news/">National Radio Astronomy Observatory</a>. Read the original at <a href="https://public.nrao.edu/news/what-do-we-know-about-the-big-bang-professor-john-e-carlstrom-tells-all-in-2026-nsf-nrao-jansky-lectures/">National Radio Astronomy Observatory</a>.</p>
