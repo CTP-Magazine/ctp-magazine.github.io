@@ -4,11 +4,11 @@
 
 ## Summary
 
-- **Total verified feeds: 544** (129 + 91 added 2026-12-05 + 109 added 2026-12-07 + 3 Nature exceptions + 21 distro news + 5 Nature journals + APOD added 2026-12-07 + 143 added 2026-12-08 + 9 added 2026-12-08 UFO clean-20 + 10 added 2026-12-09 thin-topic top-up + 20 added 2026-12-09 round 2 + 2 added 2026-12-09 Amiga + 1 added 2026-12-10)
+- **Total verified feeds: 608** (129 + 91 added 2026-12-05 + 109 added 2026-12-07 + 3 Nature exceptions + 21 distro news + 5 Nature journals + APOD added 2026-12-07 + 143 added 2026-12-08 + 9 added 2026-12-08 UFO clean-20 + 10 added 2026-12-09 thin-topic top-up + 20 added 2026-12-09 round 2 + 2 added 2026-12-09 Amiga + 1 added 2026-12-10 + 2 added 2026-12-11 + 58 added 2026-12-11 (Substack) + 4 added 2026-12-11 (Substack, held feeds approved)
 - **Full text allowed: 84** — NASA (9 feeds, public domain), ESO (CC BY 4.0 press releases), The Conversation (CC BY-ND 4.0), Frontiers (13: Science, Astronomy & Space Sciences, Psychology — Consciousness Research, Human Neuroscience, Ecology and Evolution, Environmental Science, Marine Science, Neuroscience, Robotics and AI, Computer Science, Computational Neuroscience, Bioengineering and Biotechnology, Nanotechnology — all CC-BY), PLOS (3: ONE, Computational Biology, Biology — all CC-BY), CDC Online Newsroom (public domain), NOAA (public domain), US Department of Energy (public domain), National Nanotechnology Initiative (public domain), plus Quantum (CC-BY 4.0), NSF News (public domain), DARPA News (public domain), UK Space Agency (Open Government Licence), ESA Blogs / DESY / Symmetry / NRAO / NOIRLab (free reuse with credit), KFF Health News (CC BY-NC-ND 4.0), MIT News — AI (syndication with attribution line), Scientific Reports Psychology and Neuroscience (CC-BY 4.0), APOD cleared-credit items only (image-rights filter — see APOD note), plus 39 added 2026-12-08 — MDPI (Universe, Galaxies, Aerospace), Frontiers (Space Technologies, Physics, Medicine, Public Health, Immunology, Endocrinology, Pharmacology, Genetics, Psychiatry, Neurology, Psychology, Behavioral Neuroscience, Aging Neuroscience, Cellular Neuroscience, Systems Neuroscience, Molecular Neuroscience, Cognition, Integrative Neuroscience, Energy Research, Earth Science, Climate, Sustainability, Sustainable Cities, Ocean Sustainability), PLOS (Medicine, Neglected Tropical Diseases, Global Public Health, Climate, Sustainability and Transformation, Water), eLife (Neuroscience, Medicine), CISA Advisories, CISA News, NIST News, Science Advances (all CC-BY 4.0 unless noted US government public domain).
 - **Abstract + link: 11** — arXiv (title + abstract are CC0; full paper text only where that individual paper is CC-licensed, which is a minority), plus arXiv cs.CL, cs.RO, cs.CR added 2026-12-08.
-- **Excerpt + link only: 449** — all commercial news publishers and all aggregator feeds. Title + short excerpt + prominent link back to the source.
-- **Topic breakdown (by fetcher group):** Space / Astronomy 39 · UFO / UAP 24 · Consciousness / NDE / Mind / Spirituality 29 · Physics / Preprints 18 · General Science / Futurism / Deep Tech 34 · Aggregator & Topic-Search 56 · Health & Wellness 7 · Mindfulness 12 · Contemporary Spirituality 12 · Nature & Wildlife 7 · Environment & Climate 26 · Technology & AI 27 · Archaeology & Ancient History 11 · Paranormal & Psychic 6 dedicated (draws on §10 aggregators) · Energy & Sustainability 20 · Oceans & Marine 15 · Futurism & Transhumanism 10 · Philosophy & Ethics 11 · Arts & Culture 16 · NBIC 15 · Linux and Open Source 26 · Psychology & Neuroscience 18 · Medicine & Biotechnology 13 · Amiga 11 · Computing 10 · Software Developers 5 · Cybersecurity & Privacy 12 · Cryptocurrency & Blockchain 9 · Gaming 12 · Robotics 4 · Film, TV & Media 11 · Virtual Reality & Augmented Reality 5 · Astrobiology & SETI 3 · Aviation & Aerospace 10.
+- **Excerpt + link only: 513** — all commercial news publishers and all aggregator feeds. Title + short excerpt + prominent link back to the source.
+- **Topic breakdown (by fetcher group):** Space / Astronomy 43 · UFO / UAP 30 · Consciousness / NDE / Mind / Spirituality 32 · Physics / Preprints 18 · General Science / Futurism / Deep Tech 35 · Aggregator & Topic-Search 56 · Health & Wellness 11 · Mindfulness 12 · Contemporary Spirituality 16 · Nature & Wildlife 7 · Environment & Climate 31 · Technology & AI 37 · Archaeology & Ancient History 15 · Paranormal & Psychic 8 dedicated (draws on §10 aggregators) · Energy & Sustainability 23 · Oceans & Marine 19 · Futurism & Transhumanism 11 · Philosophy & Ethics 19 · Arts & Culture 16 · NBIC 15 · Linux and Open Source 26 · Psychology & Neuroscience 19 · Medicine & Biotechnology 14 · Amiga 11 · Computing 10 · Software Developers 5 · Cybersecurity & Privacy 12 · Cryptocurrency & Blockchain 9 · Gaming 12 · Robotics 4 · Film, TV & Media 11 · Virtual Reality & Augmented Reality 5 · Astrobiology & SETI 6 · Aviation & Aerospace 10.
 - **New sections (added 2026-12-04):** Health & Wellness 2 · Mindfulness 1 · Nature & Wildlife 1 · Environment & Climate 3 · Technology & AI 2 · Archaeology & Ancient History 1 · Energy & Sustainability 2 · Oceans & Marine 1 · Philosophy & Ethics 1 · Arts & Culture 1 · NBIC 2 · Contemporary Spirituality, Paranormal & Psychic and Futurism & Transhumanism have no dedicated new feed — they draw on existing feeds by topic filter.
 - **Added 2026-12-05:** 91 feeds — every section grew; Contemporary Spirituality and Futurism & Transhumanism got their first dedicated feeds (3 and 4). Paranormal & Psychic still has no dedicated publisher feed — it draws on the two new §10 aggregators (Google News — paranormal #163, Google News — psychic #164) by topic filter.
 - **Added 2026-12-07:** 109 feeds — every section grew; Paranormal & Psychic got its first dedicated publisher feeds (3).
@@ -22,6 +22,9 @@
 - **Added 2026-12-09 (round 2):** 20 feeds — Robohub, Robotics Business Review (Robotics); Centauri Dreams (Astrobiology & SETI); MIXED, AR Insider (VR/AR); Hacker Noon (Software Developers); NASA Aeronautics (full text, US government public domain), FlightGlobal, AirlineGeeks (Aviation & Aerospace); SlashFilm, Den of Geek, TVLine (Film, TV & Media); SecurityWeek, Help Net Security, The Record (Cybersecurity & Privacy); The Defiant, Unchained, CryptoSlate (Cryptocurrency & Blockchain); GamesRadar (Gaming); LessWrong (Futurism & Transhumanism). All excerpt + link except NASA Aeronautics. All verified live with recent items. Two round-2 candidates were NOT added because they were already listed: Earth.com (#283) and Future of Life Institute (#205). Full check log in the candidates file (~/workspace/goals/ctp-magazine/hidden_files/feed-candidates-dec9-round2.md). Total 541.
 - **Added 2026-12-09 (Amiga):** 2 feeds — AmigaBlogs (community aggregator of ~39 Amiga blogs, https://amigablogs.net/rss.xml), Amigadex (Amiga search engine news feed, https://amigadex.com/news.rss). All excerpt + link, all verified live with recent items (AmigaBlogs 10 items latest 2026-12-09; Amigadex 50 items latest 2026-12-09). Total 543.
 - **Added 2026-12-10:** 1 feed — The ELF New Worlds Institute (EarthLight Foundation, https://newworldsinstitute.substack.com/feed), filed under Space / Astronomy (§6). Excerpt + link only, verified live with recent items (7 items, latest 2026-12-10). Total 544.
+- **Added 2026-12-11:** 1 feed — Alien UFO Sightings (Substack, https://alienufosightings.substack.com/feed), filed under UFO / UAP (§7). Excerpt + link only, verified live with recent items (20 items, latest 2026-12-11 — "The UFO Disclosure Act Just Died in Congress"). Total 545.
+- **Added 2026-12-11:** 1 feed — Whitley Strieber's Unknown Country (https://unknowncountry.com/feed/), filed under UFO / UAP (§7). Excerpt + link only (all rights reserved, Walker & Collier, Inc.; no syndication licence found — terms page 404, footer © 2026). Verified live with recent items (10 items, latest 2026-12-11 — "Pentagon Releases Ninth Tranche of Declassified UAP Files"). Total 546.
+- **Added 2026-12-11:** 62 feeds — Substack publications across 16 topics, all excerpt + link only (all rights reserved, no syndication licence found), all verified live with recent items. Richard S. Kerr filed under General Science (§5) as a generalist, not a specific topic. Total 608.
 
 ## Clearance policy — every feed on this list is cleared
 
@@ -222,6 +225,7 @@ All excerpt + link only. No full-text source in this section.
 | 256 | Gizmodo | Gizmodo | https://gizmodo.com/rss | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Gizmodo | 2026-12-07 |
 | 257 | ZME Science | ZME Science | https://www.zmescience.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit ZME Science | 2026-12-07 |
 | 258 | Skeptiko | Skeptiko | https://www.skeptiko.com/feed | **EXCERPT + LINK** — commercial, all rights reserved; archive feed, latest episode Dec 2024 | Link back; credit Skeptiko | 2026-12-07 |
+| 559 | Richard S. Kerr | Richard S. Kerr | https://richardskerr.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); generalist essays — consciousness, politics, music, memoir (latest 2026-12-11); filed under General Science as a generalist, not a specific topic | Link back; credit Richard S. Kerr | 2026-12-11 |
 
 ---
 
@@ -236,6 +240,10 @@ All excerpt + link only. No full-text source in this section.
 | 58 | Space Policy Online | Space Policy Online | https://www.spacepolicyonline.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved (safe default) | Link back; credit Space Policy Online | 2026-11-19 |
 | 140 | Astronomy Now | Astronomy Now | https://astronomynow.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved (safe default) | Link back; credit Astronomy Now | 2026-12-05 |
 | 546 | The ELF New Worlds Institute | EarthLight Foundation | https://newworldsinstitute.substack.com/feed | **EXCERPT + LINK** — all rights reserved | Link back; credit New Worlds Institute | 2026-12-10 |
+| 549 | Cosmic Companion | Cosmic Companion | https://cosmiccompanion.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); space news (latest 2026-12-04) | Link back; credit Cosmic Companion | 2026-12-11 |
+| 550 | Boring Astronomy | Boring Astronomy | https://boringastronomy.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); astronomy (latest 2026-12-01) | Link back; credit Boring Astronomy | 2026-12-11 |
+| 551 | Forty Suns | Forty Suns | https://fortysuns.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); space (latest 2026-12-11) | Link back; credit Forty Suns | 2026-12-11 |
+| 552 | Pradeep's Space Newsletter | Pradeep's Space Newsletter | https://pradx.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); space (latest 2026-12-10) | Link back; credit Pradeep's Space Newsletter | 2026-12-11 |
 
 ---
 
@@ -247,6 +255,12 @@ All excerpt + link only. No full-text source in this section.
 | 60 | UFO Joe | UFO Joe | https://www.ufojoe.net/feed/ | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit UFO Joe | 2026-11-19 |
 | 61 | The Sol Foundation | The Sol Foundation | https://thesolfoundation.org/feed/ | **EXCERPT + LINK** — all rights reserved (safe default); UAP research nonprofit | Link back; credit The Sol Foundation | 2026-11-19 |
 | 141 | Exopolitics | Exopolitics | https://exopolitics.org/feed | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit Exopolitics | 2026-12-05 |
+| 547 | Alien UFO Sightings | Alien UFO Sightings (Substack) | https://alienufosightings.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); UAP disclosure, active daily (20 items, latest 2026-12-11) | Link back; credit Alien UFO Sightings | 2026-12-11 |
+| 548 | Whitley Strieber's Unknown Country | Whitley Strieber's Unknown Country (Walker & Collier, Inc.) | https://unknowncountry.com/feed/ | **EXCERPT + LINK** — all rights reserved (© 2026 Walker & Collier, Inc.; no syndication licence found, terms page 404); UFO/UAP, abduction, consciousness (10 items, latest 2026-12-11 — "Pentagon Releases Ninth Tranche of Declassified UAP Files") | Link back; credit Whitley Strieber's Unknown Country | 2026-12-11 |
+| 553 | Custodians of Disclosure | Custodians of Disclosure | https://custodianmatt.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); UFO disclosure (latest 2026-12-05) | Link back; credit Custodians of Disclosure | 2026-12-11 |
+| 554 | Political Saucer | Political Saucer | https://politicalsaucer.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); UFO/UAP (latest 2026-12-08) | Link back; credit Political Saucer | 2026-12-11 |
+| 555 | Kaney's Weird Files | Kaney's Weird Files | https://kaneysweirdfiles.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); UFO/paranormal (latest 2026-12-01) | Link back; credit Kaney's Weird Files | 2026-12-11 |
+| 556 | Nick Cook's Rogue Icons | Nick Cook | https://nickcook.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); UFO/UAP (latest 2026-12-11) | Link back; credit Nick Cook's Rogue Icons | 2026-12-11 |
 
 ---
 
@@ -267,6 +281,9 @@ All excerpt + link only. No full-text source in this section.
 | 142 | Frontiers in Neuroscience | Frontiers Media | https://www.frontiersin.org/journals/neuroscience/rss | **FULL TEXT** — CC-BY 4.0 (see #29) | Attribute the authors and cite Frontiers as the original publisher | 2026-12-05 |
 | 143 | Neuroscience News | Neuroscience News | https://neurosciencenews.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved (safe default); re-checked 2026-12-05 — was 520 on 2026-11-19, live now | Link back; credit Neuroscience News | 2026-12-05 |
 | 144 | On Being | On Being | https://onbeing.org/feed | **EXCERPT + LINK** — all rights reserved (safe default) | Link back; credit On Being | 2026-12-05 |
+| 557 | Bernard Baars | Bernard Baars | https://bernardbaars.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); consciousness — attention, hypnosis, absorption (latest 2026-12-06) | Link back; credit Bernard Baars | 2026-12-11 |
+| 558 | Pax Orbis | Pax Orbis | https://paxorbis.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); consciousness/reality, COCOON model (latest 2026-12-02) | Link back; credit Pax Orbis | 2026-12-11 |
+| 560 | Brendan D. Murphy | Brendan D. Murphy | https://brendandmurphy.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); afterlife, reincarnation, soul trap (latest 2026-11-06) | Link back; credit Brendan D. Murphy | 2026-12-11 |
 
 ---
 
@@ -386,6 +403,10 @@ Physical health, fitness, nutrition, sleep and exercise — the body. The CDC On
 | 260 | KFF Health News | KFF Health News | https://kffhealthnews.org/feed/ | **FULL TEXT** — CC BY-NC-ND 4.0: free verbatim republication with attribution, non-commercial, no derivatives | Attribute KFF Health News; do not edit the text | 2026-12-07 |
 | 261 | Medical Xpress | Medical Xpress (Science X) | https://www.medicalxpress.com/rss-feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Medical Xpress | 2026-12-07 |
 | 262 | NPR Health | NPR | https://feeds.npr.org/1128/rss.xml | **EXCERPT + LINK** — all rights reserved | Link back; credit NPR | 2026-12-07 |
+| 561 | Are You Okay? | Lucy McBride, MD | https://lucymcbride.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); evidence-based health Q&A (latest 2026-12-11) | Link back; credit Are You Okay? | 2026-12-11 |
+| 562 | HealthHippieMD | Jeff Taekman, MD | https://healthhippiemd.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); health/wellness, free summaries (latest 2026-12-08) | Link back; credit HealthHippieMD | 2026-12-11 |
+| 563 | Nest Wellness | Beth Bollinger | https://nestwellness.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); metabolic health, wellness (latest 2026-12-09) | Link back; credit Nest Wellness | 2026-12-11 |
+| 564 | The Green Nurse | The Green Nurse | https://thegreennurse.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); cannabis/CBD-focused wellness (latest 2026-12-08) | Link back; credit The Green Nurse | 2026-12-11 |
 
 ---
 
@@ -428,6 +449,10 @@ Spirituality and consciousness in the present day — practice, belief and the s
 | 518 | Mystic Mamma | Mystic Mamma | https://www.mysticmamma.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Mystic Mamma | 2026-12-09 |
 | 519 | Cafe Astrology | Cafe Astrology | https://cafeastrology.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Cafe Astrology | 2026-12-09 |
 | 520 | Astrology Zone | Astrology Zone | https://astrologyzone.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Astrology Zone | 2026-12-09 |
+| 565 | Your Meditation | Your Meditation | https://yourmeditation.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); meditation/spirituality (latest 2026-12-11) | Link back; credit Your Meditation | 2026-12-11 |
+| 566 | Dr. Tom Pollak | Dr. Tom Pollak | https://drtompollak.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); spirituality (latest 2026-12-01) | Link back; credit Dr. Tom Pollak | 2026-12-11 |
+| 567 | Maia Duerr | Maia Duerr | https://maiaduerr.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); spirituality (latest 2026-12-08) | Link back; credit Maia Duerr | 2026-12-11 |
+| 568 | Sasha Chapin | Sasha Chapin | https://sachachapin.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); spirituality (latest 2026-12-08) | Link back; credit Sasha Chapin | 2026-12-11 |
 
 ---
 
@@ -479,6 +504,11 @@ The planet's climate and environment — Earth science, weather and the changing
 | 376 | Frontiers in Sustainable Cities | Frontiers Media | https://www.frontiersin.org/journals/sustainable-cities/rss | **FULL TEXT** — CC-BY 4.0 (see #29) | Attribute the authors and cite Frontiers as the original publisher | 2026-12-08 |
 | 377 | Nature Climate Change | Nature Portfolio | https://www.nature.com/nclimate.rss | **EXCERPT + LINK** — commercial, all rights reserved; articles are CC BY or CC BY-NC-ND at the author's choice, so no blanket full-text licence for the feed | Link back; credit Nature Climate Change | 2026-12-08 |
 | 378 | Nature Sustainability | Nature Portfolio | https://www.nature.com/natsustain.rss | **EXCERPT + LINK** — commercial, all rights reserved; articles are CC BY or CC BY-NC-ND at the author's choice, so no blanket full-text licence for the feed | Link back; credit Nature Sustainability | 2026-12-08 |
+| 569 | HEATED | HEATED (Emily Atkin) | https://heated.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); climate (latest 2026-12-01) | Link back; credit HEATED | 2026-12-11 |
+| 570 | The Crucial Years | Bill McKibben | https://billmckibben.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); climate (latest 2026-12-08) | Link back; credit The Crucial Years | 2026-12-11 |
+| 571 | Drilled | Drilled (Amy Westervelt) | https://www.drilled.media/feed | **EXCERPT + LINK** — all rights reserved (safe default); climate accountability (latest 2026-12-11) | Link back; credit Drilled | 2026-12-11 |
+| 572 | Bright Spots | Bright Spots (Jan Rosenow) | https://brightspots.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); climate progress (latest 2026-11-16) | Link back; credit Bright Spots | 2026-12-11 |
+| 573 | Green Central Banking | Green Central Banking | https://greencentralbanking.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); climate finance (latest 2026-12-10) | Link back; credit Green Central Banking | 2026-12-11 |
 
 ---
 
@@ -515,6 +545,16 @@ Technology and artificial intelligence — computing, AI research and the machin
 | 381 | arXiv — Computer Science, Computation and Language (cs.CL) | arXiv / Cornell | https://arxiv.org/rss/cs.CL | **ABSTRACT + LINK** (see #31) | Credit arXiv + authors; link to abstract page | 2026-12-08 |
 | 382 | arXiv — Computer Science, Robotics (cs.RO) | arXiv / Cornell | https://arxiv.org/rss/cs.RO | **ABSTRACT + LINK** (see #31) | Credit arXiv + authors; link to abstract page | 2026-12-08 |
 | 383 | arXiv — Computer Science, Cryptography and Security (cs.CR) | arXiv / Cornell | https://arxiv.org/rss/cs.CR | **ABSTRACT + LINK** (see #31) | Credit arXiv + authors; link to abstract page | 2026-12-08 |
+| 574 | One Useful Thing | Ethan Mollick | https://oneusefulthing.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); AI (latest 2026-11-30) | Link back; credit One Useful Thing | 2026-12-11 |
+| 575 | Import AI | Jack Clark | https://importai.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); AI (latest 2026-12-07) | Link back; credit Import AI | 2026-12-11 |
+| 576 | Don't Worry About the Vase | Zvi Mowshowitz | https://thezvi.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); AI (latest 2026-12-11) | Link back; credit Don't Worry About the Vase | 2026-12-11 |
+| 577 | Ahead of AI | Sebastian Raschka | https://magazine.sebastianraschka.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); AI/ML (latest 2026-11-15) | Link back; credit Ahead of AI | 2026-12-11 |
+| 578 | AI as Normal Technology | Arvind Narayanan | https://normaltech.ai/feed | **EXCERPT + LINK** — all rights reserved (safe default); AI (latest 2026-11-23) | Link back; credit AI as Normal Technology | 2026-12-11 |
+| 579 | ChinAI Newsletter | Jeffrey Ding | https://chinai.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); AI/China (latest 2026-12-07) | Link back; credit ChinAI Newsletter | 2026-12-11 |
+| 580 | Epoch AI | Epoch AI | https://epochai.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); AI research (latest 2026-12-10) | Link back; credit Epoch AI | 2026-12-11 |
+| 581 | Last Week in AI | Last Week in AI | https://lastweekinai.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); AI news (latest 2026-12-01) | Link back; credit Last Week in AI | 2026-12-11 |
+| 582 | Interconnects | Nathan Lambert | https://www.interconnects.ai/feed | **EXCERPT + LINK** — all rights reserved (safe default); AI (latest 2026-12-11) | Link back; credit Interconnects | 2026-12-11 |
+| 583 | The Algorithmic Bridge | Alberto Romero | https://www.thealgorithmicbridge.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); AI (latest 2026-12-10) | Link back; credit The Algorithmic Bridge | 2026-12-11 |
 
 ---
 
@@ -535,6 +575,10 @@ Archaeology and ancient history — digs, discoveries and the deep human past. A
 | 297 | Popular Archaeology | Popular Archaeology | https://www.popular-archaeology.com/feed | **EXCERPT + LINK** — commercial, all rights reserved; thin — only 2 items in feed | Link back; credit Popular Archaeology | 2026-12-07 |
 | 298 | History Hit | History Hit | https://www.historyhit.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit History Hit | 2026-12-07 |
 | 384 | Google News — ancient DNA | Google News | https://news.google.com/rss/search?q=ancient%20DNA&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-12-08 |
+| 584 | John Hawks | John Hawks | https://johnhawks.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); paleoanthropology/human evolution (latest 2026-12-05) | Link back; credit John Hawks | 2026-12-11 |
+| 585 | Academic Archaeologist | Academic Archaeologist | https://academicarchaeologist.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); archaeology essays (latest 2026-12-11) | Link back; credit Academic Archaeologist | 2026-12-11 |
+| 586 | Southeast Asian Archaeology | Southeast Asian Archaeology | https://southeastasianarchaeology.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); archaeology (latest 2026-12-07) | Link back; credit Southeast Asian Archaeology | 2026-12-11 |
+| 587 | Michael Tomasik | Michael Tomasik | https://michaeltomasik.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); archaeology (latest 2026-12-11) | Link back; credit Michael Tomasik | 2026-12-11 |
 
 ---
 
@@ -550,6 +594,8 @@ The paranormal and the psychic — clairvoyance, telepathy, out-of-body experien
 | 521 | The Daily Grail | The Daily Grail | https://dailygrail.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit The Daily Grail | 2026-12-09 |
 | 522 | Spooky Isles | Spooky Isles | https://www.spookyisles.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Spooky Isles | 2026-12-09 |
 | 523 | Sasquatch Chronicles | Sasquatch Chronicles | https://sasquatchchronicles.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Sasquatch Chronicles | 2026-12-09 |
+| 588 | Paul Seaburn | Paul Seaburn | https://paulseaburn.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); paranormal (latest 2026-12-11) | Link back; credit Paul Seaburn | 2026-12-11 |
+| 589 | A Haunting We Will Go | S.L. Stallings | https://ahauntingwewillgo.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); paranormal/hauntings (latest 2026-11-24) | Link back; credit A Haunting We Will Go | 2026-12-11 |
 
 ---
 
@@ -579,6 +625,9 @@ Energy and sustainability — power, renewables and building a world that lasts.
 | 390 | DeSmog | DeSmog | https://www.desmog.com/feed/ | **EXCERPT + LINK** — all rights reserved | Link back; credit DeSmog | 2026-12-08 |
 | 391 | Frontiers in Energy Research | Frontiers Media | https://www.frontiersin.org/journals/energy-research/rss | **FULL TEXT** — CC-BY 4.0 (see #29) | Attribute the authors and cite Frontiers as the original publisher | 2026-12-08 |
 | 392 | Google News — green hydrogen | Google News | https://news.google.com/rss/search?q=green%20hydrogen&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-12-08 |
+| 590 | Volts | David Roberts | https://www.volts.wtf/feed | **EXCERPT + LINK** — all rights reserved (safe default); clean energy systems (latest 2026-12-11) | Link back; credit Volts | 2026-12-11 |
+| 591 | Energy Expert Insights | Energy Expert Insights | https://energyexpertinsights.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); energy systems (latest 2026-12-10) | Link back; credit Energy Expert Insights | 2026-12-11 |
+| 592 | Doomberg | Doomberg | https://doomberg.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); energy + finance/geopolitics, mostly paid (latest 2026-12-09) | Link back; credit Doomberg | 2026-12-11 |
 
 ---
 
@@ -603,6 +652,10 @@ Oceans and marine life — the seas, their creatures and the science of the deep
 | 393 | PLOS Water | PLOS | https://journals.plos.org/water/feed/atom | **FULL TEXT** — CC-BY 4.0 (see #30) | Cite the authors and PLOS Water as the original source | 2026-12-08 |
 | 394 | Frontiers in Ocean Sustainability | Frontiers Media | https://www.frontiersin.org/journals/ocean-sustainability/rss | **FULL TEXT** — CC-BY 4.0 (see #29) | Attribute the authors and cite Frontiers as the original publisher | 2026-12-08 |
 | 395 | Google News — deep sea mining | Google News | https://news.google.com/rss/search?q=deep%20sea%20mining&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-12-08 |
+| 593 | Blue Tomorrow | Rob Verchick | https://robverchick.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); oceans (latest 2026-12-10) | Link back; credit Blue Tomorrow | 2026-12-11 |
+| 594 | Seaking Blue | Delaney Demark | https://seakingblue.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); oceans/marine (latest 2026-12-01) | Link back; credit Seaking Blue | 2026-12-11 |
+| 595 | This Ocean Planet | This Ocean Planet | https://thisoceanplanet.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); oceans (latest 2026-11-16) | Link back; credit This Ocean Planet | 2026-12-11 |
+| 596 | Ocean Policy | ESP Advisors | https://oceanpolicy.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); ocean policy (latest 2026-12-07) | Link back; credit Ocean Policy | 2026-12-11 |
 
 ---
 
@@ -622,6 +675,7 @@ Futurism and transhumanism — the shape of what's coming and the future of the 
 | 317 | Cryonics Institute | Cryonics Institute | https://www.cryonics.org/feed/ | **EXCERPT + LINK** — all rights reserved | Link back; credit Cryonics Institute | 2026-12-07 |
 | 396 | Fight Aging! | Fight Aging! (Reason) | https://www.fightaging.org/feed/ | **EXCERPT + LINK** — all rights reserved | Link back; credit Fight Aging! | 2026-12-08 |
 | 543 | LessWrong | LessWrong | https://www.lesswrong.com/feed.xml | **EXCERPT + LINK** — all rights reserved | Link back; credit LessWrong | 2026-12-09 |
+| 597 | Cosmopolity | Cosmopolity | https://cosmopolity.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); futurist political theory (latest 2026-12-08) | Link back; credit Cosmopolity | 2026-12-11 |
 
 ---
 
@@ -642,6 +696,14 @@ Philosophy and ethics — the big questions, argued in the open. Added 2026-12-0
 | 320 | The Point Magazine | The Point Magazine | https://thepointmag.com/feed | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit The Point Magazine | 2026-12-07 |
 | 321 | Erraticus | Erraticus | https://erraticus.co/feed | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Erraticus | 2026-12-07 |
 | 322 | Philosophy Bites | Philosophy Bites | https://philosophybites.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved; sparse — 3 items, latest May 2025 | Link back; credit Philosophy Bites | 2026-12-07 |
+| 598 | Astral Codex Ten | Scott Alexander | https://astralcodexten.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); philosophy/rationality (latest 2026-12-11) | Link back; credit Astral Codex Ten | 2026-12-11 |
+| 599 | Intrinsic Perspective | Erik Hoel | https://erikhoel.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); philosophy/consciousness (latest 2026-12-09) | Link back; credit Intrinsic Perspective | 2026-12-11 |
+| 600 | Figs in Winter | Figs in Winter | https://figsinwinter.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); philosophy (latest 2026-12-09) | Link back; credit Figs in Winter | 2026-12-11 |
+| 601 | Classical Wisdom | Classical Wisdom | https://classicalwisdom.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); philosophy/classics (latest 2026-12-11) | Link back; credit Classical Wisdom | 2026-12-11 |
+| 602 | Gregory B. Sadler | Gregory B. Sadler | https://gregorybsadler.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); philosophy (latest 2026-12-10) | Link back; credit Gregory B. Sadler | 2026-12-11 |
+| 603 | After Dinner Conversation | After Dinner Conversation | https://afterdinnerconversation.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); philosophy/ethics (latest 2026-12-10) | Link back; credit After Dinner Conversation | 2026-12-11 |
+| 604 | Mini Philosophy | Mini Philosophy | https://miniphilosophy.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); philosophy (latest 2026-12-10) | Link back; credit Mini Philosophy | 2026-12-11 |
+| 605 | Fake Noûs | Fake Noûs | https://fakenous.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); philosophy (latest 2026-12-05) | Link back; credit Fake Noûs | 2026-12-11 |
 
 ---
 
@@ -753,6 +815,7 @@ Psychology and neuroscience — behaviour, mind, brain. Nature Human Behaviour i
 | 419 | Nature Reviews Neuroscience | Nature Portfolio | https://www.nature.com/nrn.rss | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Nature Reviews Neuroscience | 2026-12-08 |
 | 420 | eLife — Neuroscience | eLife | https://elifesciences.org/rss/subject/neuroscience.xml | **FULL TEXT** — CC-BY 4.0 | Cite the authors and eLife as the original source | 2026-12-08 |
 | 421 | Mad in America | Mad in America | https://www.madinamerica.com/feed | **EXCERPT + LINK** — all rights reserved; psychiatry-critical editorial slant | Link back; credit Mad in America | 2026-12-08 |
+| 606 | Simply Neuroscience | Simply Neuroscience | https://simplyneuroscience.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); neuroscience (latest 2026-12-03) | Link back; credit Simply Neuroscience | 2026-12-11 |
 
 ---
 
@@ -775,6 +838,7 @@ Medicine and biotechnology — clinical research, biomedical science, biotech.
 | 431 | eLife — Medicine | eLife | https://elifesciences.org/rss/subject/medicine.xml | **FULL TEXT** — CC-BY 4.0 | Cite the authors and eLife as the original source | 2026-12-08 |
 | 432 | ScienceDaily — Health & Medicine | ScienceDaily LLC | https://www.sciencedaily.com/rss/health_medicine.xml | **EXCERPT + LINK** — headlines + summaries only, no more than the RSS feed provides, with link (see ScienceDaily rule above) | Link to ScienceDaily article; mention ScienceDaily as source | 2026-12-08 |
 | 433 | Nature Methods | Nature Portfolio | https://www.nature.com/nmeth.rss | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Nature Methods | 2026-12-08 |
+| 607 | BioMedWorks | BioMedWorks | https://biomedworks.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); biomedical engineering (latest 2026-12-06) | Link back; credit BioMedWorks | 2026-12-11 |
 
 ---
 
@@ -947,6 +1011,9 @@ The search for life beyond Earth — astrobiology, SETI and the question of whet
 | 496 | Astrobiology Magazine | Astrobiology Web | https://astrobiology.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Astrobiology Magazine | 2026-12-08 |
 | 497 | Google News — exoplanets | Google News | https://news.google.com/rss/search?q=exoplanets&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77); no dedicated exoplanet publisher feed exists, so this is the justified aggregator case | Link to the original article; credit the original publisher | 2026-12-08 |
 | 526 | Centauri Dreams | Centauri Dreams | https://www.centauri-dreams.org/feed/ | **EXCERPT + LINK** — all rights reserved | Link back; credit Centauri Dreams | 2026-12-09 |
+| 608 | Cosmobiota | Cosmobiota | https://cosmobiota.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); astrobiology (latest 2026-12-07) | Link back; credit Cosmobiota | 2026-12-11 |
+| 609 | Bleeding Edge Biology | Bleeding Edge Biology | https://bleedingedgebiology.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); biology/astrobiology (latest 2026-11-20) | Link back; credit Bleeding Edge Biology | 2026-12-11 |
+| 610 | Robert A. Sherwood | Robert A. Sherwood | https://robertasherwood.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); astrobiology/SETI (latest 2026-12-01) | Link back; credit Robert A. Sherwood | 2026-12-11 |
 
 ---
 
