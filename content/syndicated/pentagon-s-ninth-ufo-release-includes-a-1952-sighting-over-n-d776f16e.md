@@ -7,7 +7,7 @@ topic: ufo
 class: "EXCERPT + LINK"
 original_url: "https://thedarkives.org/news/story/pentagons-ninth-ufo-release-includes-a-1952-sighting-over-newport-news"
 site: "https://thedarkives.org/"
-teaser: "The Pentagon’s All-domain Anomaly Resolution Office published its ninth release of declassified UFO case files, adding 46 cases covering 1949 to 2023 — including a June 1952 sighting over Newport News, Virginia."
+teaser: "The Pentagon's All-domain Anomaly Resolution Office published its ninth release of declassified UFO case files, adding 46 cases covering 1949 to 2023 — including a June 1952 sighting over Newport News, Virginia."
 draft: false
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/newport-news-ufo/newport-news-ufo-red-magazine-logo.jpg"
 image_credit: "CTP Magazine original art"
