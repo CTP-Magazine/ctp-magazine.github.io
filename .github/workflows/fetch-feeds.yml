@@ -32,6 +32,10 @@ jobs:
       - name: Run feed fetcher
         run: python3 tools/fetch-feeds.py
 
+      # A push clash (another job landed on main first) used to fail the
+      # whole run and email the owner. The pages are regenerated from the
+      # feeds on every run, so a failed push is now a warning, not a
+      # failure: retry once, then leave it for the next run.
       - name: Commit syndicated pages if changed
         run: |
           git config user.name "CTP Magazine feed fetcher"
@@ -41,6 +45,18 @@ jobs:
             echo "No changes to syndicated pages — nothing to commit."
           else
             git commit -m "Update syndicated pages ($(date -u +%Y-%m-%d\ %H:%M\ UTC))"
-            git pull --rebase
-            git push
+            if ! git pull --rebase; then
+              echo "Rebase hit a conflict — aborting; the next run regenerates these pages."
+              git rebase --abort || true
+              exit 0
+            fi
+            if ! git push; then
+              echo "Push rejected — retrying once after a fresh pull."
+              if git pull --rebase && git push; then
+                echo "Push succeeded on retry."
+              else
+                git rebase --abort || true
+                echo "Push still failing — leaving pages for the next run."
+              fi
+            fi
           fi
