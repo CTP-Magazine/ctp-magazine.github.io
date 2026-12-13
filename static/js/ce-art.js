@@ -180,7 +180,7 @@
   start();
 })();
 
-/* Expanded Visions from C-Domain — StockCake artwork rotator. Same house
+/* Expanding Visions from C-Domain — StockCake artwork rotator. Same house
    pattern as the Visions carousel above: captions, dots, "N of 104" count,
    6s random auto-advance, pause on hover/focus, no auto-advance under
    prefers-reduced-motion. Slides link in-house to their articles, and the caption under
