@@ -1,5 +1,5 @@
 ---
-title: "Expanded Visions from C-Domain"
+title: "Expanding Visions from C-Domain"
 url: /expanded-visions-c-domain/
 ---
 
