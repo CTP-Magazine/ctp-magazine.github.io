@@ -1,13 +1,13 @@
 # CTP Magazine — RSS Feed List
 
-**Compiled:** 2026-11-19; updated 2026-12-05 (91 feeds added); updated 2026-12-07 (109 feeds + 3 Nature exceptions + 21 distro news + 5 Nature journals + APOD added). Every URL below was verified live by fetching it and confirming it returns valid RSS/Atom with items. Nothing here costs money, needs a sign-up, or needs a royalty payment to *read*. The syndication column is about what you may *republish* — that is a separate question, and it is where the rules bite.
+**Compiled:** 2026-11-19; updated 2026-12-05 (91 feeds added); updated 2026-12-13 (148 feeds added); updated 2026-12-07 (109 feeds + 3 Nature exceptions + 21 distro news + 5 Nature journals + APOD added). Every URL below was verified live by fetching it and confirming it returns valid RSS/Atom with items. Nothing here costs money, needs a sign-up, or needs a royalty payment to *read*. The syndication column is about what you may *republish* — that is a separate question, and it is where the rules bite.
 
 ## Summary
 
-- **Total verified feeds: 624** (129 + 91 added 2026-12-05 + 109 added 2026-12-07 + 3 Nature exceptions + 21 distro news + 5 Nature journals + APOD added 2026-12-07 + 143 added 2026-12-08 + 9 added 2026-12-08 UFO clean-20 + 10 added 2026-12-09 thin-topic top-up + 20 added 2026-12-09 round 2 + 2 added 2026-12-09 Amiga + 1 added 2026-12-10 + 2 added 2026-12-11 + 58 added 2026-12-11 (Substack) + 4 added 2026-12-11 (Substack, held feeds approved) + 16 added 2026-12-11 (gravitational-well round)
+- **Total verified feeds: 772** (129 + 91 added 2026-12-05 + 109 added 2026-12-07 + 3 Nature exceptions + 21 distro news + 5 Nature journals + APOD added 2026-12-07 + 143 added 2026-12-08 + 9 added 2026-12-08 UFO clean-20 + 10 added 2026-12-09 thin-topic top-up + 20 added 2026-12-09 round 2 + 2 added 2026-12-09 Amiga + 1 added 2026-12-10 + 2 added 2026-12-11 + 58 added 2026-12-11 (Substack) + 4 added 2026-12-11 (Substack, held feeds approved) + 16 added 2026-12-11 (gravitational-well round)
 - **Full text allowed: 84** — NASA (9 feeds, public domain), ESO (CC BY 4.0 press releases), The Conversation (CC BY-ND 4.0), Frontiers (13: Science, Astronomy & Space Sciences, Psychology — Consciousness Research, Human Neuroscience, Ecology and Evolution, Environmental Science, Marine Science, Neuroscience, Robotics and AI, Computer Science, Computational Neuroscience, Bioengineering and Biotechnology, Nanotechnology — all CC-BY), PLOS (3: ONE, Computational Biology, Biology — all CC-BY), CDC Online Newsroom (public domain), NOAA (public domain), US Department of Energy (public domain), National Nanotechnology Initiative (public domain), plus Quantum (CC-BY 4.0), NSF News (public domain), DARPA News (public domain), UK Space Agency (Open Government Licence), ESA Blogs / DESY / Symmetry / NRAO / NOIRLab (free reuse with credit), KFF Health News (CC BY-NC-ND 4.0), MIT News — AI (syndication with attribution line), Scientific Reports Psychology and Neuroscience (CC-BY 4.0), APOD cleared-credit items only (image-rights filter — see APOD note), plus 39 added 2026-12-08 — MDPI (Universe, Galaxies, Aerospace), Frontiers (Space Technologies, Physics, Medicine, Public Health, Immunology, Endocrinology, Pharmacology, Genetics, Psychiatry, Neurology, Psychology, Behavioral Neuroscience, Aging Neuroscience, Cellular Neuroscience, Systems Neuroscience, Molecular Neuroscience, Cognition, Integrative Neuroscience, Energy Research, Earth Science, Climate, Sustainability, Sustainable Cities, Ocean Sustainability), PLOS (Medicine, Neglected Tropical Diseases, Global Public Health, Climate, Sustainability and Transformation, Water), eLife (Neuroscience, Medicine), CISA Advisories, CISA News, NIST News, Science Advances (all CC-BY 4.0 unless noted US government public domain).
 - **Abstract + link: 11** — arXiv (title + abstract are CC0; full paper text only where that individual paper is CC-licensed, which is a minority), plus arXiv cs.CL, cs.RO, cs.CR added 2026-12-08.
-- **Excerpt + link only: 529** — all commercial news publishers and all aggregator feeds. Title + short excerpt + prominent link back to the source.
+- **Excerpt + link only: 677** — all commercial news publishers and all aggregator feeds. Title + short excerpt + prominent link back to the source.
 - **Topic breakdown (by fetcher group):** Space / Astronomy 43 · UFO / UAP 30 · Consciousness / NDE / Mind / Spirituality 32 · Physics / Preprints 18 · General Science / Futurism / Deep Tech 35 · Aggregator & Topic-Search 56 · Health & Wellness 11 · Mindfulness 12 · Contemporary Spirituality 16 · Nature & Wildlife 7 · Environment & Climate 31 · Technology & AI 37 · Archaeology & Ancient History 15 · Paranormal & Psychic 9 dedicated (draws on §10 aggregators) · Energy & Sustainability 23 · Oceans & Marine 19 · Futurism & Transhumanism 11 · Philosophy & Ethics 19 · Arts & Culture 16 · NBIC 15 · Linux and Open Source 26 · Psychology & Neuroscience 19 · Medicine & Biotechnology 15 · Amiga 11 · Computing 16 · Software Developers 6 · Cybersecurity & Privacy 15 · Cryptocurrency & Blockchain 9 · Gaming 13 · Robotics 5 · Film, TV & Media 11 · Virtual Reality & Augmented Reality 5 · Astrobiology & SETI 6 · Aviation & Aerospace 12.
 - **New sections (added 2026-12-04):** Health & Wellness 2 · Mindfulness 1 · Nature & Wildlife 1 · Environment & Climate 3 · Technology & AI 2 · Archaeology & Ancient History 1 · Energy & Sustainability 2 · Oceans & Marine 1 · Philosophy & Ethics 1 · Arts & Culture 1 · NBIC 2 · Contemporary Spirituality, Paranormal & Psychic and Futurism & Transhumanism have no dedicated new feed — they draw on existing feeds by topic filter.
 - **Added 2026-12-05:** 91 feeds — every section grew; Contemporary Spirituality and Futurism & Transhumanism got their first dedicated feeds (3 and 4). Paranormal & Psychic still has no dedicated publisher feed — it draws on the two new §10 aggregators (Google News — paranormal #163, Google News — psychic #164) by topic filter.
@@ -26,6 +26,7 @@
 - **Added 2026-12-11:** 1 feed — Whitley Strieber's Unknown Country (https://unknowncountry.com/feed/), filed under UFO / UAP (§7). Excerpt + link only (all rights reserved, Walker & Collier, Inc.; no syndication licence found — terms page 404, footer © 2026). Verified live with recent items (10 items, latest 2026-12-11 — "Pentagon Releases Ninth Tranche of Declassified UAP Files"). Total 546.
 - **Added 2026-12-11:** 62 feeds — Substack publications across 16 topics, all excerpt + link only (all rights reserved, no syndication licence found), all verified live with recent items. Richard S. Kerr filed under General Science (§5) as a generalist, not a specific topic. Total 608.
 - **Added 2026-12-11:** 16 feeds — gravitational-well round (thin-topic top-up 2): Ars Technica, Tom's Hardware, Wired, CNET, Engadget, How-To Geek (Computing); The Hacker News, Graham Cluley, Troy Hunt (Cybersecurity & Privacy); GameSpot mashup (Gaming); TechRepublic Robotics (Robotics); The Air Current, AeroTime (Aviation & Aerospace); JAMA (Medicine & Biotechnology); LogRocket Blog (Software Developers); The Skeptic (Paranormal & Psychic). All excerpt + link only, all verified live with items in the last 90 days, terms checked per feed. Total 624.
+- **Added 2026-12-13:** 148 feeds — weekly research round, verified live and clean with active publishing records (147 pass + 3 usable-with-warnings). Wires (Al Jazeera, Deutsche Welle ×4), ScienceDaily topic feeds ×6, YouTube channel feeds ×12, photo feeds (ESA Hubble, ESO Picture of the Week), and topic batches across Computing, Linux and Open Source, Cybersecurity & Privacy, Cryptocurrency & Blockchain, Gaming, Film/TV & Media, Physics, Aviation, NDE, Paranormal & Psychic, Nature & Wildlife, NBIC and more. All excerpt + link. Held for owner call: Inquiry with Kelly Chase, Need to Know with Coulthart and Zabel. Excluded as stale/dead/bot-gated: JeffMara, Next Reality, Google Security Blog, Blockworks, ComingSoon. Total 772.
 
 ## Clearance policy — every feed on this list is cleared
 
@@ -227,6 +228,11 @@ All excerpt + link only. No full-text source in this section.
 | 257 | ZME Science | ZME Science | https://www.zmescience.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit ZME Science | 2026-12-07 |
 | 258 | Skeptiko | Skeptiko | https://www.skeptiko.com/feed | **EXCERPT + LINK** — commercial, all rights reserved; archive feed, latest episode Dec 2024 | Link back; credit Skeptiko | 2026-12-07 |
 | 559 | Richard S. Kerr | Richard S. Kerr | https://richardskerr.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); generalist essays — consciousness, politics, music, memoir (latest 2026-12-11); filed under General Science as a generalist, not a specific topic | Link back; credit Richard S. Kerr | 2026-12-11 |
+| 646 | ScienceDaily — Top Science | ScienceDaily LLC | https://www.sciencedaily.com/rss/top/science.xml | **EXCERPT + LINK** — headlines + summaries only, no more than the RSS feed provides, with link (see ScienceDaily rule above) | Link back; credit ScienceDaily LLC | 2026-12-13 |
+| 650 | ScienceDaily — Top Society | ScienceDaily LLC | https://www.sciencedaily.com/rss/top/society.xml | **EXCERPT + LINK** — headlines + summaries only, no more than the RSS feed provides, with link (see ScienceDaily rule above) | Link back; credit ScienceDaily LLC | 2026-12-13 |
+| 652 | Veritasium | YouTube | https://www.youtube.com/feeds/videos.xml?channel_id=UCHnyfMqiRRG1u-2MsSQLbXA | **EXCERPT + LINK** — YouTube channel feed; video title/description + link only | Link back; credit YouTube | 2026-12-13 |
+| 653 | Kurzgesagt – In a Nutshell | YouTube | https://www.youtube.com/feeds/videos.xml?channel_id=UCsXVk37bltHxD1rDPwtNM8Q | **EXCERPT + LINK** — YouTube channel feed; video title/description + link only | Link back; credit YouTube | 2026-12-13 |
+| 662 | Nightshift – Kurzgesagt After Dark | YouTube | https://www.youtube.com/feeds/videos.xml?channel_id=UCq8ZAAsI89IoJ-fn1gYpO3g | **EXCERPT + LINK** — YouTube channel feed; video title/description + link only | Link back; credit YouTube | 2026-12-13 |
 
 ---
 
@@ -245,6 +251,15 @@ All excerpt + link only. No full-text source in this section.
 | 550 | Boring Astronomy | Boring Astronomy | https://boringastronomy.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); astronomy (latest 2026-12-01) | Link back; credit Boring Astronomy | 2026-12-11 |
 | 551 | Forty Suns | Forty Suns | https://fortysuns.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); space (latest 2026-12-11) | Link back; credit Forty Suns | 2026-12-11 |
 | 552 | Pradeep's Space Newsletter | Pradeep's Space Newsletter | https://pradx.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); space (latest 2026-12-10) | Link back; credit Pradeep's Space Newsletter | 2026-12-11 |
+| 651 | PBS Space Time | YouTube | https://www.youtube.com/feeds/videos.xml?channel_id=UC7_gcs09iThXybpVgjHZ_7g | **EXCERPT + LINK** — YouTube channel feed; video title/description + link only | Link back; credit YouTube | 2026-12-13 |
+| 654 | Anton Petrov | YouTube | https://www.youtube.com/feeds/videos.xml?channel_id=UCciQ8wFcVoIIMi-lfu8-cjQ | **EXCERPT + LINK** — YouTube channel feed; video title/description + link only | Link back; credit YouTube | 2026-12-13 |
+| 655 | Fraser Cain | YouTube | https://www.youtube.com/feeds/videos.xml?channel_id=UCogrSQkBJn1KF0N9I4oM7eQ | **EXCERPT + LINK** — YouTube channel feed; video title/description + link only | Link back; credit YouTube | 2026-12-13 |
+| 656 | SETI Institute | YouTube | https://www.youtube.com/feeds/videos.xml?channel_id=UCzQdkHKOTVT_chwgDcau4sg | **EXCERPT + LINK** — YouTube channel feed; video title/description + link only | Link back; credit YouTube | 2026-12-13 |
+| 660 | Astronomy Cast | YouTube | https://www.youtube.com/feeds/videos.xml?channel_id=UCUHI67dh9jEO2rvK--MdCSg | **EXCERPT + LINK** — YouTube channel feed; video title/description + link only | Link back; credit YouTube | 2026-12-13 |
+| 663 | ESA Hubble | ESA Hubble | https://www.spacetelescope.org/rss/feed.xml | **EXCERPT + LINK** — free to use with ESA/NASA credit, not public domain; carried excerpt + link | Link back; credit ESA Hubble | 2026-12-13 |
+| 664 | ESO Picture of the Week | ESO Picture of the Week | https://www.eso.org/public/images/potw/feed/ | **EXCERPT + LINK** — ESO images CC BY 4.0, free with credit; carried excerpt + link | Link back; credit ESO Picture of the Week | 2026-12-13 |
+| 767 | European Spaceflight | European Spaceflight | https://europeanspaceflight.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit European Spaceflight | 2026-12-13 |
+| 768 | Space Explored | Space Explored | https://spaceexplored.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Space Explored | 2026-12-13 |
 
 ---
 
@@ -262,6 +277,8 @@ All excerpt + link only. No full-text source in this section.
 | 554 | Political Saucer | Political Saucer | https://politicalsaucer.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); UFO/UAP (latest 2026-12-08) | Link back; credit Political Saucer | 2026-12-11 |
 | 555 | Kaney's Weird Files | Kaney's Weird Files | https://kaneysweirdfiles.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); UFO/paranormal (latest 2026-12-01) | Link back; credit Kaney's Weird Files | 2026-12-11 |
 | 556 | Nick Cook's Rogue Icons | Nick Cook | https://nickcook.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); UFO/UAP (latest 2026-12-11) | Link back; credit Nick Cook's Rogue Icons | 2026-12-11 |
+| 658 | The Why Files | YouTube | https://www.youtube.com/feeds/videos.xml?channel_id=UCIFk2uvCNcEmZ77g0ESKLcQ | **EXCERPT + LINK** — YouTube channel feed; video title/description + link only | Link back; credit YouTube | 2026-12-13 |
+| 661 | The Why Files Clips | YouTube | https://www.youtube.com/feeds/videos.xml?channel_id=UCOj4YqYqWpjPQ0Xv4A-PeNA | **EXCERPT + LINK** — YouTube channel feed; video title/description + link only | Link back; credit YouTube | 2026-12-13 |
 
 ---
 
@@ -285,6 +302,10 @@ All excerpt + link only. No full-text source in this section.
 | 557 | Bernard Baars | Bernard Baars | https://bernardbaars.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); consciousness — attention, hypnosis, absorption (latest 2026-12-06) | Link back; credit Bernard Baars | 2026-12-11 |
 | 558 | Pax Orbis | Pax Orbis | https://paxorbis.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); consciousness/reality, COCOON model (latest 2026-12-02) | Link back; credit Pax Orbis | 2026-12-11 |
 | 560 | Brendan D. Murphy | Brendan D. Murphy | https://brendandmurphy.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); afterlife, reincarnation, soul trap (latest 2026-11-06) | Link back; credit Brendan D. Murphy | 2026-12-11 |
+| 627 | Coming Home | Coming Home | https://cominghomechannel.substack.com/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Coming Home | 2026-12-13 |
+| 628 | Grief 2 Growth | Grief 2 Growth | https://grief2growth.substack.com/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Grief 2 Growth | 2026-12-13 |
+| 629 | Tammi Spring | Tammi Spring | https://tammispring.substack.com/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Tammi Spring | 2026-12-13 |
+| 659 | Next Level Soul TV | YouTube | https://www.youtube.com/feeds/videos.xml?channel_id=UC-vcerpK068beb7q0RWS7tQ | **EXCERPT + LINK** — YouTube channel feed; video title/description + link only | Link back; credit YouTube | 2026-12-13 |
 
 ---
 
@@ -297,6 +318,14 @@ All excerpt + link only. No full-text source in this section.
 | 74 | Nature Physics | Nature Portfolio | https://www.nature.com/nphys.rss | **EXCERPT + LINK** — commercial, all rights reserved (safe default); RDF/RSS 1.0 feed | Link back; credit Nature Physics | 2026-11-19 |
 | 75 | arXiv — High Energy Physics, Theory (hep-th) | arXiv / Cornell | http://arxiv.org/rss/hep-th | **ABSTRACT + LINK** — title, authors and abstract are CC0 (see #31) | Credit arXiv + authors; link to abstract page | 2026-11-19 |
 | 76 | arXiv — General Physics (physics.gen-ph) | arXiv / Cornell | https://arxiv.org/rss/physics.gen-ph | **ABSTRACT + LINK** — title, authors and abstract are CC0 (see #31); low-volume category | Credit arXiv + authors; link to abstract page | 2026-11-19 |
+| 665 | APS Physics | APS Physics | http://feeds.aps.org/rss/recent/physics.xml | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit APS Physics | 2026-12-13 |
+| 666 | Physical Review Letters | Physical Review Letters | http://feeds.aps.org/rss/recent/prl.xml | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Physical Review Letters | 2026-12-13 |
+| 667 | Physical Review X | Physical Review X | http://feeds.aps.org/rss/recent/prx.xml | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Physical Review X | 2026-12-13 |
+| 668 | CERN Courier | CERN Courier | https://cerncourier.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit CERN Courier | 2026-12-13 |
+| 669 | The Quantum Insider | The Quantum Insider | https://thequantuminsider.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit The Quantum Insider | 2026-12-13 |
+| 670 | Inside Quantum Technology | Inside Quantum Technology | https://www.insidequantumtechnology.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Inside Quantum Technology | 2026-12-13 |
+| 671 | Quantum Zeitgeist | Quantum Zeitgeist | https://quantumzeitgeist.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Quantum Zeitgeist | 2026-12-13 |
+| 672 | EarthArXiv | EarthArXiv | https://eartharxiv.org/feed/ | **EXCERPT + LINK** — CC BY 4.0 preprints; carried excerpt + link | Link back; credit EarthArXiv | 2026-12-13 |
 
 ---
 
@@ -381,6 +410,19 @@ These close the gaps for the C-Domain Topics (CTP Phase I, 2005) from the CTPVer
 | 163 | Google News — paranormal | Google News | https://news.google.com/rss/search?q=paranormal&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77); noisy — entertainment dominates (Paranormal Activity franchise, TV) — items need relevance filtering | Link to the original article; credit the original publisher | 2026-12-05 |
 | 164 | Google News — psychic | Google News | https://news.google.com/rss/search?q=psychic&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77); mixed — psychics-as-entertainment alongside genuine items — items need relevance filtering | Link to the original article; credit the original publisher | 2026-12-05 |
 
+### Wires & aggregators (added 2026-12-13)
+
+General wires and university-research aggregator. All excerpt + link only.
+
+| # | Feed | Publisher | RSS URL | Terms | Attribution | Cleared |
+|---|------|-----------|---------|-------|-------------|---------|
+| 639 | Al Jazeera | Al Jazeera | https://www.aljazeera.com/xml/rss/all.xml | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Al Jazeera | 2026-12-13 |
+| 640 | Deutsche Welle (all) | Deutsche Welle | https://rss.dw.com/xml/rss-en-all | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Deutsche Welle | 2026-12-13 |
+| 641 | Deutsche Welle Top Stories | Deutsche Welle Top Stories | https://rss.dw.com/xml/rss-en-top | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Deutsche Welle Top Stories | 2026-12-13 |
+| 642 | Deutsche Welle World | Deutsche Welle World | https://rss.dw.com/xml/rss-en-world | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Deutsche Welle World | 2026-12-13 |
+| 643 | Deutsche Welle Business | Deutsche Welle Business | https://rss.dw.com/xml/rss-en-bus | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Deutsche Welle Business | 2026-12-13 |
+| 644 | Futurity | Futurity | https://www.futurity.org/feed/ | **EXCERPT + LINK** — CC BY (republication with attribution permitted); carried excerpt + link | Link back; credit Futurity | 2026-12-13 |
+
 ### Bing News — C-Domain topic feeds (added 2026-11-19)
 
 Google News was too noisy for these two topics, so the Bing News equivalent is used instead (Bing returns ~5–9 items per topic, and these two came back clean and on-topic). **All excerpt + link only** (see #90).
@@ -408,6 +450,7 @@ Physical health, fitness, nutrition, sleep and exercise — the body. The CDC On
 | 562 | HealthHippieMD | Jeff Taekman, MD | https://healthhippiemd.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); health/wellness, free summaries (latest 2026-12-08) | Link back; credit HealthHippieMD | 2026-12-11 |
 | 563 | Nest Wellness | Beth Bollinger | https://nestwellness.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); metabolic health, wellness (latest 2026-12-09) | Link back; credit Nest Wellness | 2026-12-11 |
 | 564 | The Green Nurse | The Green Nurse | https://thegreennurse.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); cannabis/CBD-focused wellness (latest 2026-12-08) | Link back; credit The Green Nurse | 2026-12-11 |
+| 648 | ScienceDaily — Top Health | ScienceDaily LLC | https://www.sciencedaily.com/rss/top/health.xml | **EXCERPT + LINK** — headlines + summaries only, no more than the RSS feed provides, with link (see ScienceDaily rule above) | Link back; credit ScienceDaily LLC | 2026-12-13 |
 
 ---
 
@@ -470,6 +513,10 @@ The living world — wildlife, ecosystems, animals and plants. ScienceDaily — 
 | 273 | The Wildlife Society | The Wildlife Society | https://wildlife.org/feed | **EXCERPT + LINK** — all rights reserved | Link back; credit The Wildlife Society | 2026-12-07 |
 | 274 | BirdLife International | BirdLife International | https://www.birdlife.org/feed | **EXCERPT + LINK** — all rights reserved | Link back; credit BirdLife International | 2026-12-07 |
 | 370 | Google News — rewilding | Google News | https://news.google.com/rss/search?q=rewilding&hl=en-US&gl=US&ceid=US:en | **EXCERPT + LINK** (see #77) | Link to the original article; credit the original publisher | 2026-12-08 |
+| 633 | Re:wild | Re:wild | https://rewild.org/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Re:wild | 2026-12-13 |
+| 634 | National Wildlife Federation Blog | National Wildlife Federation Blog | https://blog.nwf.org/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit National Wildlife Federation Blog | 2026-12-13 |
+| 635 | PBS Nature Blog | PBS Nature Blog | https://www.pbs.org/wnet/nature/blog/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit PBS Nature Blog | 2026-12-13 |
+| 636 | Karen Beasley Sea Turtle Rescue & Rehabilitation Center | Karen Beasley Sea Turtle Rescue & Rehabilitation Center | https://www.seaturtlehospital.org/news/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Karen Beasley Sea Turtle Rescue & Rehabilitation Center | 2026-12-13 |
 
 ---
 
@@ -510,6 +557,9 @@ The planet's climate and environment — Earth science, weather and the changing
 | 571 | Drilled | Drilled (Amy Westervelt) | https://www.drilled.media/feed | **EXCERPT + LINK** — all rights reserved (safe default); climate accountability (latest 2026-12-11) | Link back; credit Drilled | 2026-12-11 |
 | 572 | Bright Spots | Bright Spots (Jan Rosenow) | https://brightspots.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); climate progress (latest 2026-11-16) | Link back; credit Bright Spots | 2026-12-11 |
 | 573 | Green Central Banking | Green Central Banking | https://greencentralbanking.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); climate finance (latest 2026-12-10) | Link back; credit Green Central Banking | 2026-12-11 |
+| 649 | ScienceDaily — Top Environment | ScienceDaily LLC | https://www.sciencedaily.com/rss/top/environment.xml | **EXCERPT + LINK** — headlines + summaries only, no more than the RSS feed provides, with link (see ScienceDaily rule above) | Link back; credit ScienceDaily LLC | 2026-12-13 |
+| 764 | The Revelator | The Revelator | https://therevelator.org/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit The Revelator | 2026-12-13 |
+| 765 | Earther (Gizmodo) | Earther | https://earther.gizmodo.com/rss | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Earther | 2026-12-13 |
 
 ---
 
@@ -556,6 +606,9 @@ Technology and artificial intelligence — computing, AI research and the machin
 | 581 | Last Week in AI | Last Week in AI | https://lastweekinai.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); AI news (latest 2026-12-01) | Link back; credit Last Week in AI | 2026-12-11 |
 | 582 | Interconnects | Nathan Lambert | https://www.interconnects.ai/feed | **EXCERPT + LINK** — all rights reserved (safe default); AI (latest 2026-12-11) | Link back; credit Interconnects | 2026-12-11 |
 | 583 | The Algorithmic Bridge | Alberto Romero | https://www.thealgorithmicbridge.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); AI (latest 2026-12-10) | Link back; credit The Algorithmic Bridge | 2026-12-11 |
+| 647 | ScienceDaily — Top Technology | ScienceDaily LLC | https://www.sciencedaily.com/rss/top/technology.xml | **EXCERPT + LINK** — headlines + summaries only, no more than the RSS feed provides, with link (see ScienceDaily rule above) | Link back; credit ScienceDaily LLC | 2026-12-13 |
+| 769 | Google AI Blog | Google AI Blog | https://blog.google/technology/ai/rss/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Google AI Blog | 2026-12-13 |
+| 770 | Mistral AI News | Mistral AI News | https://mistral.ai/news/rss | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Mistral AI News | 2026-12-13 |
 
 ---
 
@@ -580,6 +633,7 @@ Archaeology and ancient history — digs, discoveries and the deep human past. A
 | 585 | Academic Archaeologist | Academic Archaeologist | https://academicarchaeologist.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); archaeology essays (latest 2026-12-11) | Link back; credit Academic Archaeologist | 2026-12-11 |
 | 586 | Southeast Asian Archaeology | Southeast Asian Archaeology | https://southeastasianarchaeology.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); archaeology (latest 2026-12-07) | Link back; credit Southeast Asian Archaeology | 2026-12-11 |
 | 587 | Michael Tomasik | Michael Tomasik | https://michaeltomasik.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); archaeology (latest 2026-12-11) | Link back; credit Michael Tomasik | 2026-12-11 |
+| 657 | Fall of Civilizations | YouTube | https://www.youtube.com/feeds/videos.xml?channel_id=UCT6Y5JJPKe_JDMivpKgVXew | **EXCERPT + LINK** — YouTube channel feed; video title/description + link only | Link back; credit YouTube | 2026-12-13 |
 
 ---
 
@@ -598,6 +652,10 @@ The paranormal and the psychic — clairvoyance, telepathy, out-of-body experien
 | 588 | Paul Seaburn | Paul Seaburn | https://paulseaburn.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); paranormal (latest 2026-12-11) | Link back; credit Paul Seaburn | 2026-12-11 |
 | 589 | A Haunting We Will Go | S.L. Stallings | https://ahauntingwewillgo.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); paranormal/hauntings (latest 2026-11-24) | Link back; credit A Haunting We Will Go | 2026-12-11 |
 | 611 | The Skeptic | The Skeptic (UK) | https://www.skeptic.org.uk/feed/ | **EXCERPT + LINK** — terms page found, no syndication licence stated (safe default); skeptical/paranormal (latest 2026-12-11) | Link back; credit The Skeptic | 2026-12-11 |
+| 630 | Ghost Tales by the Fireside | Ghost Tales by the Fireside | https://rss.art19.com/ghost-tales-by-the-fireside-true-ghost-stories-podcast | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Ghost Tales by the Fireside | 2026-12-13 |
+| 631 | Paranormal Activity with Yvette Fielding | Paranormal Activity with Yvette Fielding | https://feeds.acast.com/public/shows/51ca2ce5-3216-485c-8a23-8a30515988e9 | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Paranormal Activity with Yvette Fielding | 2026-12-13 |
+| 632 | Otherworld | Otherworld | https://rss.amperwave.net/v2/feed/audacynetwork/otherworld | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Otherworld | 2026-12-13 |
+| 645 | ScienceDaily — Strange & Offbeat | ScienceDaily LLC | https://www.sciencedaily.com/rss/strange_offbeat.xml | **EXCERPT + LINK** — headlines + summaries only, no more than the RSS feed provides, with link (see ScienceDaily rule above) | Link back; credit ScienceDaily LLC | 2026-12-13 |
 
 ---
 
@@ -731,6 +789,7 @@ Arts and culture — art, music, books, film and the life of the imagination. Ad
 | 398 | BBC Culture | BBC | https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit BBC | 2026-12-08 |
 | 399 | NYT Arts | New York Times | https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml | **EXCERPT + LINK** — commercial, all rights reserved; site is heavily paywalled, the feed itself is free | Link back; credit New York Times | 2026-12-08 |
 | 400 | New Yorker — Culture | The New Yorker | https://www.newyorker.com/feed/culture | **EXCERPT + LINK** — commercial, all rights reserved; site is paywalled, the feed itself is free | Link back; credit The New Yorker | 2026-12-08 |
+| 766 | Designboom | Designboom | https://www.designboom.com/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Designboom | 2026-12-13 |
 
 ---
 
@@ -755,6 +814,8 @@ NBIC — Nano, Bio, Information and Cognitive: the converging technologies. **NB
 | 331 | GEN | Genetic Engineering & Biotechnology News | https://www.genengnews.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit GEN | 2026-12-07 |
 | 357 | Nature Biomedical Engineering | Nature Portfolio | https://www.nature.com/natbiomedeng.rss | **EXCERPT + LINK** — commercial, all rights reserved; articles are CC BY or CC BY-NC-ND at the author's choice, so no blanket full-text licence for the feed; NBIC Bio strand | Link back; credit Nature Biomedical Engineering | 2026-12-07 |
 | 401 | Science Advances | AAAS | https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv | **FULL TEXT** — open-access journal; articles CC BY 4.0 by default (US-government-authored papers are public domain) | Cite the authors and Science Advances as the original source | 2026-12-08 |
+| 637 | The Transmitter | The Transmitter | https://www.thetransmitter.org/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit The Transmitter | 2026-12-13 |
+| 638 | Neurotech Futures | Neurotech Futures | https://neurotechnology.substack.com/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Neurotech Futures | 2026-12-13 |
 
 ---
 
@@ -790,6 +851,17 @@ Linux and open source — distribution news and releases. Distro news feeds are 
 | 404 | OMG! Ubuntu | OMG! Ubuntu | https://www.omgubuntu.co.uk/feed | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit OMG! Ubuntu | 2026-12-08 |
 | 405 | It's FOSS | It's FOSS | https://itsfoss.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit It's FOSS | 2026-12-08 |
 | 406 | Linuxiac | Linuxiac | https://linuxiac.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Linuxiac | 2026-12-08 |
+| 697 | Linux Journal | Linux Journal | https://www.linuxjournal.com/rss.xml | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Linux Journal | 2026-12-13 |
+| 698 | CNCF Blog | CNCF Blog | https://www.cncf.io/blog/feed/ | **EXCERPT + LINK** — CC BY 4.0; carried excerpt + link | Link back; credit CNCF Blog | 2026-12-13 |
+| 699 | Kubernetes Blog | Kubernetes Blog | https://kubernetes.io/feed.xml | **EXCERPT + LINK** — CC BY 4.0; carried excerpt + link | Link back; credit Kubernetes Blog | 2026-12-13 |
+| 700 | Planet GNOME | Planet GNOME | https://planet.gnome.org/atom.xml | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Planet GNOME | 2026-12-13 |
+| 701 | FreeBSD News | FreeBSD News | https://www.freebsd.org/news/rss.xml | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit FreeBSD News | 2026-12-13 |
+| 702 | Undeadly (OpenBSD Journal) | Undeadly | https://undeadly.org/cgi?action=rss | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Undeadly | 2026-12-13 |
+| 703 | Document Foundation Blog | Document Foundation Blog | https://blog.documentfoundation.org/feed/ | **EXCERPT + LINK** — CC BY-SA; carried excerpt + link | Link back; credit Document Foundation Blog | 2026-12-13 |
+| 704 | Mozilla Blog | Mozilla Blog | https://blog.mozilla.org/feed/ | **EXCERPT + LINK** — CC BY; carried excerpt + link | Link back; credit Mozilla Blog | 2026-12-13 |
+| 705 | FOSS Force | FOSS Force | https://fossforce.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit FOSS Force | 2026-12-13 |
+| 706 | OSTechNix | OSTechNix | https://ostechnix.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit OSTechNix | 2026-12-13 |
+| 707 | Zorin Blog | Zorin Blog | https://blog.zorin.com/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Zorin Blog | 2026-12-13 |
 
 ---
 
@@ -818,6 +890,7 @@ Psychology and neuroscience — behaviour, mind, brain. Nature Human Behaviour i
 | 420 | eLife — Neuroscience | eLife | https://elifesciences.org/rss/subject/neuroscience.xml | **FULL TEXT** — CC-BY 4.0 | Cite the authors and eLife as the original source | 2026-12-08 |
 | 421 | Mad in America | Mad in America | https://www.madinamerica.com/feed | **EXCERPT + LINK** — all rights reserved; psychiatry-critical editorial slant | Link back; credit Mad in America | 2026-12-08 |
 | 606 | Simply Neuroscience | Simply Neuroscience | https://simplyneuroscience.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); neuroscience (latest 2026-12-03) | Link back; credit Simply Neuroscience | 2026-12-11 |
+| 771 | NeuroLogica Blog | NeuroLogica Blog | https://theness.com/neurologicablog/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit NeuroLogica Blog | 2026-12-13 |
 
 ---
 
@@ -842,6 +915,9 @@ Medicine and biotechnology — clinical research, biomedical science, biotech.
 | 433 | Nature Methods | Nature Portfolio | https://www.nature.com/nmeth.rss | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Nature Methods | 2026-12-08 |
 | 607 | BioMedWorks | BioMedWorks | https://biomedworks.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); biomedical engineering (latest 2026-12-06) | Link back; credit BioMedWorks | 2026-12-11 |
 | 612 | JAMA | JAMA Network (American Medical Association) | https://jamanetwork.com/rss/site_3/67.xml | **EXCERPT + LINK** — commercial, all rights reserved (safe default; terms unreachable 403); medicine (latest 2026-12-08) | Link back; credit JAMA | 2026-12-11 |
+| 772 | bioRxiv — Neuroscience | bioRxiv | https://connect.biorxiv.org/biorxiv_xml.php?subject=neuroscience | **EXCERPT + LINK** — mostly CC-BY preprints, per-item licence; carried excerpt + link | Link back; credit bioRxiv | 2026-12-13 |
+| 773 | medRxiv — Neurology | medRxiv | https://connect.medrxiv.org/medrxiv_xml.php?subject=neurology | **EXCERPT + LINK** — mostly CC-BY preprints, per-item licence; carried excerpt + link | Link back; credit medRxiv | 2026-12-13 |
+| 774 | medRxiv — Infectious Diseases | medRxiv | https://connect.medrxiv.org/medrxiv_xml.php?subject=infectious_diseases | **EXCERPT + LINK** — mostly CC-BY preprints, per-item licence; carried excerpt + link | Link back; credit medRxiv | 2026-12-13 |
 
 ---
 
@@ -887,6 +963,20 @@ General computing — developer platforms, programming, hardware and the machine
 | 616 | CNET | CNET (Ziff Davis) | https://www.cnet.com/rss/news | **EXCERPT + LINK** — commercial, all rights reserved (latest 2026-12-11) | Link back; credit CNET | 2026-12-11 |
 | 617 | Engadget | Engadget (Static Media) | https://www.engadget.com/rss.xml | **EXCERPT + LINK** — commercial, all rights reserved (latest 2026-12-11) | Link back; credit Engadget | 2026-12-11 |
 | 618 | How-To Geek | How-To Geek (Static Media) | https://www.howtogeek.com/feed/ | **EXCERPT + LINK** — terms allow extracts/quotes with credit + link (latest 2026-12-12) | Link back; credit How-To Geek | 2026-12-11 |
+| 683 | Slashdot | Slashdot | https://slashdot.org/index.rss | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Slashdot | 2026-12-13 |
+| 684 | PCMag | PCMag | https://www.pcmag.com/feeds/rss/latest | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit PCMag | 2026-12-13 |
+| 685 | Tom's Guide | Tom's Guide | https://www.tomsguide.com/feeds/all | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Tom's Guide | 2026-12-13 |
+| 686 | Computerworld | Computerworld | https://www.computerworld.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Computerworld | 2026-12-13 |
+| 687 | PCWorld | PCWorld | https://www.pcworld.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit PCWorld | 2026-12-13 |
+| 688 | GeekWire | GeekWire | https://www.geekwire.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit GeekWire | 2026-12-13 |
+| 689 | The Next Web | The Next Web | https://thenextweb.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit The Next Web | 2026-12-13 |
+| 690 | MakeUseOf | MakeUseOf | https://www.makeuseof.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit MakeUseOf | 2026-12-13 |
+| 691 | ServeTheHome | ServeTheHome | https://www.servethehome.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit ServeTheHome | 2026-12-13 |
+| 692 | OSNews | OSNews | https://www.osnews.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit OSNews | 2026-12-13 |
+| 693 | MacRumors | MacRumors | https://www.macrumors.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit MacRumors | 2026-12-13 |
+| 694 | 9to5Mac | 9to5Mac | https://9to5mac.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit 9to5Mac | 2026-12-13 |
+| 695 | 9to5Google | 9to5Google | https://9to5google.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit 9to5Google | 2026-12-13 |
+| 696 | Digital Trends | Digital Trends | https://www.digitaltrends.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Digital Trends | 2026-12-13 |
 
 ---
 
@@ -926,6 +1016,22 @@ Cybersecurity and privacy — keeping systems safe and keeping personal data per
 | 620 | The Hacker News | The Hacker News | https://thehackernews.com/feeds/posts/default | **EXCERPT + LINK** — commercial, all rights reserved (latest 2026-12-11) | Link back; credit The Hacker News | 2026-12-11 |
 | 621 | Graham Cluley | Graham Cluley | https://grahamcluley.com/feed/ | **EXCERPT + LINK** — all rights reserved; security blog (latest 2026-12-10) | Link back; credit Graham Cluley | 2026-12-11 |
 | 622 | Troy Hunt | Troy Hunt | https://www.troyhunt.com/feed/ | **EXCERPT + LINK** — all rights reserved (safe default); security/data breaches (latest 2026-12-08) | Link back; credit Troy Hunt | 2026-12-11 |
+| 708 | Malwarebytes Labs | Malwarebytes Labs | https://www.malwarebytes.com/blog/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Malwarebytes Labs | 2026-12-13 |
+| 709 | WeLiveSecurity (ESET) | WeLiveSecurity | https://www.welivesecurity.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit WeLiveSecurity | 2026-12-13 |
+| 710 | Kaspersky Blog | Kaspersky Blog | https://www.kaspersky.com/blog/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Kaspersky Blog | 2026-12-13 |
+| 711 | CSO Online | CSO Online | https://www.csoonline.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit CSO Online | 2026-12-13 |
+| 712 | Infosecurity Magazine | Infosecurity Magazine | https://www.infosecurity-magazine.com/rss/news/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Infosecurity Magazine | 2026-12-13 |
+| 713 | Cybersecurity Dive | Cybersecurity Dive | https://www.cybersecuritydive.com/feeds/news/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Cybersecurity Dive | 2026-12-13 |
+| 714 | Unit 42 (Palo Alto Networks) | Unit 42 | https://unit42.paloaltonetworks.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Unit 42 | 2026-12-13 |
+| 715 | CrowdStrike Blog | CrowdStrike Blog | https://www.crowdstrike.com/en-us/blog/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit CrowdStrike Blog | 2026-12-13 |
+| 716 | Talos Intelligence (Cisco) | Talos Intelligence | https://blog.talosintelligence.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Talos Intelligence | 2026-12-13 |
+| 717 | Trail of Bits Blog | Trail of Bits Blog | https://blog.trailofbits.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Trail of Bits Blog | 2026-12-13 |
+| 718 | Microsoft Security Blog | Microsoft Security Blog | https://www.microsoft.com/en-us/security/blog/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Microsoft Security Blog | 2026-12-13 |
+| 719 | Check Point Research | Check Point Research | https://research.checkpoint.com/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Check Point Research | 2026-12-13 |
+| 720 | Qualys Blog | Qualys Blog | https://blog.qualys.com/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Qualys Blog | 2026-12-13 |
+| 721 | Snyk Blog | Snyk Blog | https://snyk.io/blog/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Snyk Blog | 2026-12-13 |
+| 722 | Tenable Blog | Tenable Blog | https://www.tenable.com/blog/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Tenable Blog | 2026-12-13 |
+| 723 | Darknet Diaries (podcast) | Darknet Diaries | https://feeds.megaphone.fm/darknetdiaries | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Darknet Diaries | 2026-12-13 |
 
 ---
 
@@ -944,6 +1050,17 @@ Cryptocurrency and blockchain — digital money, decentralised ledgers and the c
 | 539 | The Defiant | The Defiant | https://thedefiant.io/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit The Defiant | 2026-12-09 |
 | 540 | Unchained | Unchained | https://unchainedcrypto.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Unchained | 2026-12-09 |
 | 541 | CryptoSlate | CryptoSlate | https://cryptoslate.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit CryptoSlate | 2026-12-09 |
+| 724 | Bankless | Bankless | https://www.bankless.com/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Bankless | 2026-12-13 |
+| 725 | BeInCrypto | BeInCrypto | https://beincrypto.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit BeInCrypto | 2026-12-13 |
+| 726 | CryptoPotato | CryptoPotato | https://cryptopotato.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit CryptoPotato | 2026-12-13 |
+| 727 | Crypto Briefing | Crypto Briefing | https://cryptobriefing.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Crypto Briefing | 2026-12-13 |
+| 728 | NewsBTC | NewsBTC | https://www.newsbtc.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit NewsBTC | 2026-12-13 |
+| 729 | Bitcoinist | Bitcoinist | https://bitcoinist.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Bitcoinist | 2026-12-13 |
+| 730 | U.Today | U.Today | https://u.today/rss | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit U.Today | 2026-12-13 |
+| 731 | Coinpaper | Coinpaper | https://coinpaper.com/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Coinpaper | 2026-12-13 |
+| 732 | Kraken Blog | Kraken Blog | https://blog.kraken.com/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Kraken Blog | 2026-12-13 |
+| 733 | Chainalysis Blog | Chainalysis Blog | https://www.chainalysis.com/blog/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Chainalysis Blog | 2026-12-13 |
+| 734 | a16z crypto | a16z crypto | https://a16zcrypto.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit a16z crypto | 2026-12-13 |
 
 ---
 
@@ -966,6 +1083,23 @@ Video games, game culture and game design — play, as reported. All excerpt + l
 | 482 | Boiling Steam | Boiling Steam | https://boilingsteam.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Boiling Steam | 2026-12-08 |
 | 542 | GamesRadar | GamesRadar | https://www.gamesradar.com/feeds.xml | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit GamesRadar | 2026-12-09 |
 | 623 | GameSpot | GameSpot (Fandom) | https://www.gamespot.com/feeds/mashup/ | **EXCERPT + LINK** — commercial, all rights reserved (safe default; terms unreachable 403); mashup feed, news feed already listed (latest 2026-12-12) | Link back; credit GameSpot | 2026-12-11 |
+| 735 | IGN | IGN | https://feeds.ign.com/ign/all | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit IGN | 2026-12-13 |
+| 736 | Game Informer | Game Informer | https://www.gameinformer.com/rss.xml | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Game Informer | 2026-12-13 |
+| 737 | Destructoid | Destructoid | https://www.destructoid.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Destructoid | 2026-12-13 |
+| 738 | TheGamer | TheGamer | https://www.thegamer.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit TheGamer | 2026-12-13 |
+| 739 | DualShockers | DualShockers | https://www.dualshockers.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit DualShockers | 2026-12-13 |
+| 740 | GamingBolt | GamingBolt | https://gamingbolt.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit GamingBolt | 2026-12-13 |
+| 741 | Pure Xbox | Pure Xbox | https://www.purexbox.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Pure Xbox | 2026-12-13 |
+| 742 | Xbox Wire | Xbox Wire | https://news.xbox.com/en-us/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Xbox Wire | 2026-12-13 |
+| 743 | PlayStation Blog | PlayStation Blog | https://blog.playstation.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit PlayStation Blog | 2026-12-13 |
+| 744 | GameRant | GameRant | https://gamerant.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit GameRant | 2026-12-13 |
+| 745 | Dexerto | Dexerto | https://www.dexerto.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Dexerto | 2026-12-13 |
+| 746 | PCGamesN | PCGamesN | https://www.pcgamesn.com/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit PCGamesN | 2026-12-13 |
+| 747 | Video Games Chronicle (VGC) | Video Games Chronicle | https://www.videogameschronicle.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Video Games Chronicle | 2026-12-13 |
+| 748 | Gematsu | Gematsu | https://www.gematsu.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Gematsu | 2026-12-13 |
+| 749 | Siliconera | Siliconera | https://www.siliconera.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Siliconera | 2026-12-13 |
+| 750 | Nintendo Everything | Nintendo Everything | https://nintendoeverything.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Nintendo Everything | 2026-12-13 |
+| 751 | Giant Bombcast (podcast) | Giant Bombcast | https://www.spreaker.com/show/5928697/episodes/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Giant Bombcast | 2026-12-13 |
 
 ---
 
@@ -980,6 +1114,8 @@ Robotics — machines that move, build and work alongside us. All excerpt + link
 | 524 | Robohub | Robohub | https://robohub.org/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Robohub | 2026-12-09 |
 | 525 | Robotics Business Review | Robotics Business Review | https://www.roboticsbusinessreview.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Robotics Business Review | 2026-12-09 |
 | 624 | TechRepublic — Robotics | TechRepublic (TechnologyAdvice) | https://www.techrepublic.com/rssfeeds/topic/robotics/ | **EXCERPT + LINK** — commercial, all rights reserved; robotics topic feed (latest 2026-12-11) | Link back; credit TechRepublic | 2026-12-11 |
+| 680 | RoboDK | RoboDK | https://robodk.com/blog/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit RoboDK | 2026-12-13 |
+| 681 | TechCrunch Robotics | TechCrunch Robotics | https://techcrunch.com/category/robotics/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit TechCrunch Robotics | 2026-12-13 |
 
 ---
 
@@ -1000,6 +1136,18 @@ Film, television and media — what we watch and how it is made. All excerpt + l
 | 533 | SlashFilm | SlashFilm | https://www.slashfilm.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit SlashFilm | 2026-12-09 |
 | 534 | Den of Geek | Den of Geek | https://www.denofgeek.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit Den of Geek | 2026-12-09 |
 | 535 | TVLine | TVLine | https://tvline.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit TVLine | 2026-12-09 |
+| 752 | The Playlist | The Playlist | https://theplaylist.net/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit The Playlist | 2026-12-13 |
+| 753 | FirstShowing.net | FirstShowing.net | https://www.firstshowing.net/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit FirstShowing.net | 2026-12-13 |
+| 754 | JoBlo | JoBlo | https://www.joblo.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit JoBlo | 2026-12-13 |
+| 755 | The Film Stage | The Film Stage | https://www.thefilmstage.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit The Film Stage | 2026-12-13 |
+| 756 | The Guardian — Film | The Guardian | https://www.theguardian.com/film/rss | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit The Guardian | 2026-12-13 |
+| 757 | CBR (Comic Book Resources) | CBR | https://www.cbr.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit CBR | 2026-12-13 |
+| 758 | Dark Horizons | Dark Horizons | https://www.darkhorizons.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Dark Horizons | 2026-12-13 |
+| 759 | Rolling Stone — Movies | Rolling Stone | https://www.rollingstone.com/movies/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Rolling Stone | 2026-12-13 |
+| 760 | Vulture | Vulture | https://feeds.feedburner.com/nymag/vulture | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Vulture | 2026-12-13 |
+| 761 | Decider | Decider | https://decider.com/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Decider | 2026-12-13 |
+| 762 | Cord Cutters News | Cord Cutters News | https://cordcuttersnews.com/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Cord Cutters News | 2026-12-13 |
+| 763 | Film Comment | Film Comment | https://www.filmcomment.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Film Comment | 2026-12-13 |
 
 ---
 
@@ -1014,6 +1162,7 @@ Virtual reality and augmented reality — new worlds and new layers on this one.
 | 495 | The Ghost Howls | The Ghost Howls (SkarrredGhost) | https://skarredghost.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit The Ghost Howls | 2026-12-08 |
 | 527 | MIXED | MIXED | https://mixed-news.com/en/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit MIXED | 2026-12-09 |
 | 528 | AR Insider | AR Insider | https://arinsider.co/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit AR Insider | 2026-12-09 |
+| 682 | XR Association | XR Association | https://xra.org/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit XR Association | 2026-12-13 |
 
 ---
 
@@ -1029,6 +1178,7 @@ The search for life beyond Earth — astrobiology, SETI and the question of whet
 | 608 | Cosmobiota | Cosmobiota | https://cosmobiota.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); astrobiology (latest 2026-12-07) | Link back; credit Cosmobiota | 2026-12-11 |
 | 609 | Bleeding Edge Biology | Bleeding Edge Biology | https://bleedingedgebiology.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); biology/astrobiology (latest 2026-11-20) | Link back; credit Bleeding Edge Biology | 2026-12-11 |
 | 610 | Robert A. Sherwood | Robert A. Sherwood | https://robertasherwood.substack.com/feed | **EXCERPT + LINK** — all rights reserved (safe default); astrobiology/SETI (latest 2026-12-01) | Link back; credit Robert A. Sherwood | 2026-12-11 |
+| 673 | Big Picture Science (podcast) | Big Picture Science | https://feeds.megaphone.fm/ADV9362943796 | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Big Picture Science | 2026-12-13 |
 
 ---
 
@@ -1050,6 +1200,12 @@ Aviation and aerospace — aircraft, rockets and the machines that fly. All exce
 | 532 | AirlineGeeks | AirlineGeeks | https://airlinegeeks.com/feed/ | **EXCERPT + LINK** — commercial, all rights reserved | Link back; credit AirlineGeeks | 2026-12-09 |
 | 625 | The Air Current | The Air Current | https://theaircurrent.com/feed/ | **EXCERPT + LINK** — all rights reserved; aviation (latest 2026-12-09) | Link back; credit The Air Current | 2026-12-11 |
 | 626 | AeroTime | AeroTime | https://www.aerotime.aero/feed | **EXCERPT + LINK** — terms forbid republication without permission (latest 2026-12-11) | Link back; credit AeroTime | 2026-12-11 |
+| 674 | The Drive / The War Zone | The Drive / The War Zone | https://www.thedrive.com/feed | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit The Drive / The War Zone | 2026-12-13 |
+| 675 | The Aviationist | The Aviationist | https://theaviationist.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit The Aviationist | 2026-12-13 |
+| 676 | AVweb | AVweb | https://www.avweb.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit AVweb | 2026-12-13 |
+| 677 | Skift | Skift | https://skift.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit Skift | 2026-12-13 |
+| 678 | One Mile at a Time | One Mile at a Time | https://onemileatatime.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit One Mile at a Time | 2026-12-13 |
+| 679 | The Points Guy | The Points Guy | https://www.thepointsguy.com/feed/ | **EXCERPT + LINK** — all rights reserved; verified live 2026-12-13 | Link back; credit The Points Guy | 2026-12-13 |
 
 ---
 
