@@ -179,3 +179,96 @@
   show(0,false);
   start();
 })();
+
+/* Expanded Visions from C-Domain — StockCake artwork rotator. Same house
+   pattern as the Visions carousel above: captions, dots, "N of 104" count,
+   6s random auto-advance, pause on hover/focus, no auto-advance under
+   prefers-reduced-motion. Slides link out to their StockCake source. */
+(function(){
+  var viewer=document.getElementById('evViewer');
+  if(!viewer) return;
+  var captions=["Cosmic Mind Spiral", "Cosmic Mind Awakening", "Cosmic Mind Awakening", "Cosmic Soul Awakening", "Cosmic Consciousness Spiral", "Cosmic Mind Awakening", "Cosmic Digital Dance", "Cosmic Minds Connect", "Cosmic Mind Awakening", "Digital Cosmic Awakening", "Cosmic Mind Awakening", "Cosmic Soul Awakening", "Cosmic Consciousness Awakening", "Cosmic Mind Awakening", "Celestial Dream Vision", "Quantum Reality Portal", "Cosmic Mind Awakening", "Minds In Harmony", "Cosmic Meditation Awakening", "Cosmic Souls Ascending", "Cosmic Mind Awakening", "Minds Beyond Reality", "Cosmic Spiral Dance", "Cosmic Mirror Souls", "Cosmic Sacred Geometry", "Cosmic Mind Awakening", "Cosmic Spirit Awakening", "Cosmic Soul Awakening", "Cosmic Portal Gateway", "Cosmic Fractal Visages", "Cosmic Spiral Dance", "Cosmic Digital Consciousness", "Spiral Spirit Circle", "Luminous Spiral Dance", "Ethereal Cosmic Mathematics", "Cosmic Spiritual Ascension", "Ascending Spiritual Unity", "Dimensional Vortex Ascension", "Cosmic Sacred Geometry", "Cosmic Energy Flow", "Cosmic Mind Awakening", "Cosmic Mind Illuminated", "Universal Energy Flows", "Cosmic Spiral Dance", "Cosmic Spiral Vortex", "Cosmic Ascension Spiral", "Cosmic Spirit Rising", "Spiritual Energy Ascending", "Minds In Harmony", "Cosmic Energy Spiral", "Cosmic Spirit Awakens", "Consciousness Meets Light", "Cosmic Eye Awakens", "Cosmic Soul Connection", "Cosmic Intelligence Spirals", "Cosmic Mind Energy", "Cosmic Mind Awakening", "Cosmic Spiritual Ascension", "Ethereal Spirit Awakens", "Cosmic Voice Awakening", "Cosmic Consciousness Portrait", "Cosmic Consciousness Connected", "Cosmic Consciousness Awakening", "Cosmic Energy Awakening", "Cosmic Face Dreams", "Cosmic Energy Spiral", "Divine Energy Pathway", "Cosmic Soul Awakening", "Cosmic Soul Awakening", "Cosmic Mind Illuminated", "Cosmic Souls Dancing", "Cosmic Consciousness Rising", "Cosmic Consciousness Awakening", "Celestial Spiral Ascension", "Cosmic Spirit Ascending", "Cosmic Energy Ascension", "Cosmic Mind Awakening", "Cosmic Sacred Spiral", "Cosmic Spirit Awakening", "Cosmic Consciousness Awakening", "Cosmic Energy Spiral", "Cosmic Sacred Silence", "Consciousness Meets Cosmos", "Cosmic Mind Spiral", "Celestial Thought Being", "Cosmic Divine Dreams", "Cosmic Energy Spiral", "Cosmic Energy Transformation", "Cosmic Sacred Stretch", "Cosmic Soul Reflections", "Cosmic Consciousness Convergence", "Cosmic Sacred Awakening", "Cosmic Eye Portal", "Cosmic Spiral Ascension", "Cosmic Knowledge Spiral", "Cosmic Dream Portrait", "Cosmic Consciousness Awakening", "Cosmic Consciousness Awakening", "Cosmic Brain Ascension", "Cosmic Horror Portal", "Cosmic Meditation Awakening", "Cosmic Energy Ascension", "Cosmic Eye Awakens", "Cosmic Energy Nexus"];
+  var slides=[].slice.call(viewer.querySelectorAll('.art-slide'));
+  var captionEl=document.getElementById('evCaption');
+  var countEl=document.getElementById('evCount');
+  var dotsWrap=document.getElementById('evDots');
+  var prevBtn=document.getElementById('evPrev');
+  var nextBtn=document.getElementById('evNext');
+  if(!slides.length) return;
+  var EV_DOT_WINDOW=5;
+  var dots=[];
+  slides.forEach(function(_,i){
+    var d=document.createElement('button');
+    d.type='button';
+    d.className='art-dot'+(i===0?' is-active':'')+(i>=EV_DOT_WINDOW?' is-outside-window':'');
+    d.setAttribute('aria-label','Go to artwork '+(i+1)+' of '+slides.length);
+    if(i===0) d.setAttribute('aria-current','true');
+    d.addEventListener('click',function(){ showEv(i,true); });
+    dotsWrap.appendChild(d);
+    dots.push(d);
+  });
+  function evDotWindowStart(idx){
+    if(slides.length<=EV_DOT_WINDOW) return 0;
+    var start=idx-Math.floor(EV_DOT_WINDOW/2);
+    if(start<0) start=0;
+    if(start>slides.length-EV_DOT_WINDOW) start=slides.length-EV_DOT_WINDOW;
+    return start;
+  }
+  function randomEv(){
+    if(slides.length<2) return evIdx;
+    var n; do{ n=Math.floor(Math.random()*slides.length); }while(n===evIdx);
+    return n;
+  }
+  var evIdx=0, timer=null;
+  var reduceMotion=false;
+  try{ reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){}
+  function loadEv(sl){
+    var img=sl.querySelector('img');
+    if(!img) return;
+    var pic=sl.querySelector('picture');
+    if(pic){
+      var srcEl=pic.querySelector('source');
+      if(srcEl && srcEl.dataset.srcset && !srcEl.getAttribute('srcset')){
+        srcEl.setAttribute('srcset',srcEl.dataset.srcset);
+      }
+    }
+    if(img.getAttribute('src')) return;
+    if(img.dataset.src) img.src=img.dataset.src;
+  }
+  function showEv(idx,manual){
+    evIdx=(idx+slides.length)%slides.length;
+    loadEv(slides[evIdx]);
+    slides.forEach(function(s,i){
+      var on=i===evIdx;
+      s.classList.toggle('is-active',on);
+      if(on){ s.removeAttribute('aria-hidden'); } else { s.setAttribute('aria-hidden','true'); }
+    });
+    var winStart=evDotWindowStart(evIdx);
+    var winEnd=winStart+EV_DOT_WINDOW;
+    dots.forEach(function(d,i){
+      var on=i===evIdx;
+      d.classList.toggle('is-active',on);
+      d.classList.toggle('is-outside-window', i<winStart || i>=winEnd);
+      if(on){ d.setAttribute('aria-current','true'); } else { d.removeAttribute('aria-current'); }
+    });
+    if(captionEl) captionEl.textContent=captions[evIdx]||'';
+    if(countEl) countEl.textContent='Artwork '+(evIdx+1)+' of '+slides.length;
+    if(manual) restart();
+  }
+  function stop(){ if(timer){ clearInterval(timer); timer=null; } }
+  function start(){
+    stop();
+    if(reduceMotion || slides.length<2) return;
+    timer=setInterval(function(){ showEv(randomEv(),false); },6000);
+  }
+  function restart(){ start(); }
+  if(prevBtn) prevBtn.addEventListener('click',function(){ showEv(evIdx-1,true); });
+  if(nextBtn) nextBtn.addEventListener('click',function(){ showEv(evIdx+1,true); });
+  viewer.addEventListener('mouseenter',stop);
+  viewer.addEventListener('mouseleave',start);
+  viewer.addEventListener('focusin',stop);
+  viewer.addEventListener('focusout',start);
+  document.addEventListener('visibilitychange',function(){ if(document.hidden){ stop(); } else { start(); } });
+  showEv(Math.floor(Math.random()*slides.length),false);
+  start();
+})();

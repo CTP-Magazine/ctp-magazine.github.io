@@ -1674,6 +1674,7 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
       .art-intro{margin:0; padding:8px; font-size:11px; line-height:1.55; color:var(--text-2); border-top:1px solid var(--blue)}
       .art-viewer{border-top:0}
       .art-viewport{position:relative; width:100%; aspect-ratio:2 / 3; overflow:hidden; background:#000000}
+      #evViewer .art-viewport{aspect-ratio:4 / 7}
       .glyph-viewport{aspect-ratio:1 / 1}
       .art-slide{position:absolute; inset:0; margin:0; opacity:0; visibility:hidden; transition:opacity .55s ease, visibility 0s linear .55s}
       .art-slide.is-active{opacity:1; visibility:visible; transition:opacity .55s ease; z-index:1}
