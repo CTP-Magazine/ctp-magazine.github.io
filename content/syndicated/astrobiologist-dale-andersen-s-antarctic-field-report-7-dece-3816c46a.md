@@ -9,6 +9,12 @@ original_url: "https://astrobiology.com/2026/12/08/astrobiologist-dale-andersens
 site: "https://astrobiology.com/"
 teaser: "[Dale Andersen] Hi Keith, Tonight, from our camp on the shore of Lake Untersee in Queen Maud Land, Antarctica, we sat in our tent after dinner and watched the first […] The post Astrobiologist Dale Andersen's Antarctic Field Report: 7 December 2026: Watching Roman Telescope Images Revealed – Live – …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/astrobiologist-dale-andersen-s-antarctic-field-report-7-dece-3816c46a/Roman-pixel-certificate-Virtual-Guest-Boarding-Pass-Nancy-Grace-Roman-Space-Tele.jpg"
+image_credit: "NASA/NASA-Eventbrite (organizer of NASA Virtual guest program confirmed via email that these are NASA products along with the confirmation of them having same lisence as all other free NASA media files (almost all of their media files they produced) on Wikipedia)"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARoman-pixel-certificate_Virtual_Guest_Boarding_Pass_Nancy_Grace_Roman_Space_Telescope.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://astrobiology.com/">Astrobiology Web</a> &middot; December 8, 2026 &middot; via Astrobiology Magazine</p>
 

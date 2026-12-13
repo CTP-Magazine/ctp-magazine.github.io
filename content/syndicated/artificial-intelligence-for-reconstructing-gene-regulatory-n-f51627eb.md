@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fgene.2026.2045684"
 site: "https://www.frontiersin.org/journals/genetics/"
 teaser: "Fertility-preserving treatment of endometrial cancer requires suppression of malignant cells while retaining an endometrium capable of responding to hormones. Why apparently similar tumours differ in progestin response, and why histological remission does not ensure reproductive recovery, remain …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/artificial-intelligence-for-reconstructing-gene-regulatory-n-f51627eb/Artificial-intelligence-prompt-completion-by-dalle-mini.jpg"
+image_credit: "Prompt by JPxG, model by Boris Dayma, upscaler by Xintao Wang, Liangbin Xie et al."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AArtificial_intelligence_prompt_completion_by_dalle_mini.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/genetics/">Frontiers Media</a> &middot; December 9, 2026 &middot; via Frontiers in Genetics</p>
 

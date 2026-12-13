@@ -9,6 +9,12 @@ original_url: "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&a
 site: "https://feeds.bbci.co.uk/news/entertainment_and_arts/"
 teaser: "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/batman-and-daredevil-comic-book-author-frank-miller-dies-at-222e06bd/Iranian-comic-book-Yekezare.jpg"
+image_credit: "Iraj Yekezare (1943–October 11, 2021)"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AIranian_comic_book_Yekezare.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://feeds.bbci.co.uk/news/entertainment_and_arts/">BBC</a> &middot; December 8, 2026 &middot; via BBC Culture</p>
 

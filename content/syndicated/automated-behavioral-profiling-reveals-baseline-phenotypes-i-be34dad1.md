@@ -9,6 +9,12 @@ original_url: "https://elifesciences.org/articles/103586"
 site: "https://elifesciences.org/"
 teaser: "Recent advances in genetic engineering have accelerated the production of nonhuman primate models for brain disorders. To use these models for preclinical drug testing, behavioral screening methods will be necessary to determine how the model animals for each disorder deviate from controls, and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/automated-behavioral-profiling-reveals-baseline-phenotypes-i-be34dad1/Baseline-53-complete-logo.jpg"
+image_credit: "Hans Dieter Reichert - Bradbourne Publishing Ltd"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABaseline_53_complete_logo.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://elifesciences.org/">eLife</a> &middot; December 7, 2026 &middot; via eLife — Neuroscience</p>
 

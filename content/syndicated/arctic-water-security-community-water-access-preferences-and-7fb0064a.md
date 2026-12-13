@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/sustainabilitytransformation/article?id
 site: "https://journals.plos.org/sustainabilitytransformation/"
 teaser: "by Sarah L. Newell, Sonia D. Wesche, Eric J. Crighton, Andrew S. Medeiros Municipal water provisioning in remote Arctic communities relies upon continuously available, affordable, and clean sources; yet a confluence of distrust, water emergencies, and desiccation of municipal supply has challenged …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/arctic-water-security-community-water-access-preferences-and-7fb0064a/Arctic-Ocean-Water-Layers.jpg"
+image_credit: "Unknown authorUnknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AArctic_Ocean_Water_Layers.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/sustainabilitytransformation/">PLOS</a> &middot; December 2, 2026 &middot; via PLOS Sustainability and Transformation</p>
 

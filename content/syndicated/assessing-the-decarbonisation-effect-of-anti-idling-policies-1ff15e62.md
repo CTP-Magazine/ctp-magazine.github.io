@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fenvs.2026.1999040"
 site: "https://www.frontiersin.org/journals/environmental-science/"
 teaser: "Alleviating vehicle idling is made primarily for combating air pollution. Hong Kong (HK) established an anti-idling policy but with very hot weather warning (VHWW) and electric vehicles (EVs) exemptions. Under climate change and EV popularisation, the policy effectiveness declines. As studies focus …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/assessing-the-decarbonisation-effect-of-anti-idling-policies-1ff15e62/Hong-Kong-skyscrapers-in-a-night-of-typhoon.jpg"
+image_credit: "Wilfredo Rodríguez (Wilfredor)"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHong_Kong_skyscrapers_in_a_night_of_typhoon.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/environmental-science/">Frontiers Media</a> &middot; December 3, 2026 &middot; via Frontiers in Environmental Science</p>
 

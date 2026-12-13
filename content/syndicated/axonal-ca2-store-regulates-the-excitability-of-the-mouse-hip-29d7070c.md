@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fncel.2026.2035313"
 site: "https://www.frontiersin.org/journals/cellular-neuroscience/"
 teaser: "Recent advances in morphological analysis, including focused ion beam scanning electron microscopy (FIB-SEM), have revealed the presence of a continuous network of tubular endoplasmic reticulum (ER) throughout the axon. However, the functional roles of axonal ER remain to be explored. In this …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/axonal-ca2-store-regulates-the-excitability-of-the-mouse-hip-29d7070c/Hippocampus-mossy-fiber-interneuron.jpg"
+image_credit: "National Institutes of Health (NIH)"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHippocampus_mossy_fiber_interneuron.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/cellular-neuroscience/">Frontiers Media</a> &middot; November 30, 2026 &middot; via Frontiers in Cellular Neuroscience</p>
 

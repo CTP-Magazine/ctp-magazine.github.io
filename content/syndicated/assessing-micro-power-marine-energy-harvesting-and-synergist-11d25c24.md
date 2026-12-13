@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fmars.2026.1836951"
 site: "https://www.frontiersin.org/journals/marine-science/"
 teaser: "IntroductionThe accelerated digitalization of off-grid marine infrastructure necessitates reliable and autonomous power sources. However, conventional marine renewable energy assessments exhibit a strong bias toward open-ocean environments with macro-tidal and high-wave conditions, neglecting the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/assessing-micro-power-marine-energy-harvesting-and-synergist-11d25c24/Clifton-Marine-Engines-1911-Power-Boating-Ad.jpg"
+image_credit: "Unknown authorUnknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AClifton_Marine_Engines_1911_Power_Boating_Ad.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/marine-science/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Marine Science</p>
 
