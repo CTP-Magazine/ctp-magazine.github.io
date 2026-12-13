@@ -1810,3 +1810,8 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
 @media (max-width: 700px){
   .ctpcea-arrow { width: 28px; height: 36px; min-height: 36px; font-size: 16px; }
 }
+
+/* Article comments (giscus) */
+.comments-module{margin-top:14px}
+.giscus-wrap{min-height:120px;overflow-wrap:anywhere}
+.giscus-wrap iframe{width:100%;border:0}

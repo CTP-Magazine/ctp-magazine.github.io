@@ -16,6 +16,7 @@
 <div class="share-row"><span class="share-label">Share this:</span><div class="sharethis-inline-share-buttons"></div></div>
 {{ end }}
 </section>
+{{ if eq .Section "syndicated" }}{{ partial "comments.html" . }}{{ end }}
 </main>
 {{ partial "sidebar-right.html" . }}
 </div>
