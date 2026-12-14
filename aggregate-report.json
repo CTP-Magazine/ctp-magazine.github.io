@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-13T03:29:56.233242+00:00",
-  "date_checked": "2026-12-13",
-  "feeds_total": 624,
-  "feeds_succeeded": 546,
+  "generated": "2026-12-14T02:53:19.439293+00:00",
+  "date_checked": "2026-12-14",
+  "feeds_total": 772,
+  "feeds_succeeded": 678,
   "feeds_failed": [
     {
       "num": 17,
@@ -29,6 +29,18 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
+      "num": 34,
+      "feed": "arXiv — Physics (all)",
+      "url": "https://arxiv.org/rss/physics",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 35,
+      "feed": "arXiv — Quantum Physics (quant-ph)",
+      "url": "http://arxiv.org/rss/quant-ph",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
       "num": 57,
       "feed": "Everyday Astronaut",
       "url": "https://www.everydayastronaut.com/feed/",
@@ -47,10 +59,70 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
+      "num": 88,
+      "feed": "Google News — interstellar travel",
+      "url": "https://news.google.com/rss/search?q=interstellar%20travel&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 93,
+      "feed": "Bing News — UAP",
+      "url": "https://www.bing.com/news/search?q=UAP&format=rss",
+      "error": "ValueError: returned an HTML page, not a feed"
+    },
+    {
+      "num": 94,
+      "feed": "Bing News — space",
+      "url": "https://www.bing.com/news/search?q=space&format=rss",
+      "error": "ValueError: returned an HTML page, not a feed"
+    },
+    {
+      "num": 95,
+      "feed": "Bing News — astronomy",
+      "url": "https://www.bing.com/news/search?q=astronomy&format=rss",
+      "error": "ValueError: returned an HTML page, not a feed"
+    },
+    {
+      "num": 100,
+      "feed": "Google News — crop circles",
+      "url": "https://news.google.com/rss/search?q=crop%20circles&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 101,
+      "feed": "Google News — clairvoyance",
+      "url": "https://news.google.com/rss/search?q=clairvoyance&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 106,
+      "feed": "Google News — extrasensory perception",
+      "url": "https://news.google.com/rss/search?q=extrasensory%20perception&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 110,
+      "feed": "Google News — telekinesis",
+      "url": "https://news.google.com/rss/search?q=telekinesis&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 122,
+      "feed": "arXiv — Computer Science, Artificial Intelligence (cs.AI)",
+      "url": "https://arxiv.org/rss/cs.AI",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
       "num": 139,
       "feed": "Undark Magazine",
       "url": "https://undark.org/feed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 147,
+      "feed": "Google News — marine biology",
+      "url": "https://news.google.com/rss/search?q=marine%20biology&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "num": 224,
@@ -89,16 +161,16 @@
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
+      "num": 321,
+      "feed": "Erraticus",
+      "url": "https://erraticus.co/feed",
+      "error": "EOFError: Compressed file ended before the end-of-stream marker was reached"
+    },
+    {
       "num": 344,
       "feed": "Gentoo",
       "url": "https://www.gentoo.org/feed.xml",
       "error": "HTTPError: HTTP Error 404: Not Found"
-    },
-    {
-      "num": 381,
-      "feed": "arXiv — Computer Science, Computation and Language (cs.CL)",
-      "url": "https://arxiv.org/rss/cs.CL",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "num": 382,
@@ -113,10 +185,10 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 489,
-      "feed": "The Wrap",
-      "url": "https://www.thewrap.com/feed/",
-      "error": "ParseError: unbound prefix: line 688, column 2"
+      "num": 386,
+      "feed": "The Cool Down",
+      "url": "https://www.thecooldown.com/feed/",
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "num": 531,
@@ -471,208 +543,223 @@
       "feed": "Robert A. Sherwood",
       "url": "https://robertasherwood.substack.com/feed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 627,
+      "feed": "Coming Home",
+      "url": "https://cominghomechannel.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 628,
+      "feed": "Grief 2 Growth",
+      "url": "https://grief2growth.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 629,
+      "feed": "Tammi Spring",
+      "url": "https://tammispring.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 638,
+      "feed": "Neurotech Futures",
+      "url": "https://neurotechnology.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
-  "items_fetched": 9250,
-  "duplicates_removed": 242,
-  "near_duplicates_removed": 20,
+  "items_fetched": 11501,
+  "duplicates_removed": 392,
+  "near_duplicates_removed": 19,
   "near_duplicate_groups": [
     {
-      "kept_title": "AI Spots Ancient Quasars Hidden in Deep-Sky Surveys",
-      "kept_feed": "Universe Today",
-      "kept_link": "https://www.universetoday.com/articles/ai-spots-ancient-quasars-hidden-in-deep-sky-surveys",
-      "dropped_title": "AI Spots Ancient Quasars Hidden in Deep-Sky Surveys - Universe Today",
-      "dropped_feed": "Google News — astronomy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdVEtbWVqeGdLdTBYYVQwTERUdGNid0NwVDRsOGxwU1pPWUktdHJNU25kQ083UDZBRTBKUU94alIwdWhXekFLbVlDZFRZTlZPUi1nZVZGR3NwY2RlTHdSNHZFaE9yQjE0YVV4aUUySUNBYWpzN0lkYmdhQ1A5S3ZIcUczMzJEcUhpdGl3SF9sS2U5UENp?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Qblox Reports 6.1 Microsecond GPU Round-Trip Latency With NVIDIA NVQLink and DGX Spark - Quantum Computing Report",
+      "kept_title": "US chip curbs push China toward self-reliance, quantum computing focus - Crypto Briefing",
       "kept_feed": "Google News — quantum computing",
-      "kept_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT3owWWpUZ0Nxd3RJd0licDdGYjNReHNNX1haendwQ3NBN3czN01Bdk5WQ3RSNkNldGtvT2JTY2JUN01jN2NER0hSZU9tWE4wMVE1YkhjV181T3FvNjNQSjNHMVI4OVFHdjdBanZtc2lfVTZuR3MwQmFlbFhzdVpMOTREd01ncm1Ncm02bWpOWklMY1Fud1ZIVEhJY2NHOFdkdXQtV1phUE1nX3FMaXN3TDNpMnptM2JoOWMzdGR1d9IBxAFBVV95cUxOZ0htRWx0aGdkblJ5ZzhzNzFVSUR4X09aZ0VicUJ5eTFlWUZhTEVCZVQwZVluMDFLU1RIN0RUVEtQd0hGMGU4VGdoeXpoWlJaZURTcU85XzF0ckpEU2w3VWVhcV9OMy1ZakRYVWE5THdQcmhiREZfQ0JKNE9HUnhJcUNzaGtQYkZDbkt1NW1LNWZrLWNPd2QtVldtQTVUZ2prNGhCdFh4SFMxNEIxZnJ4ZHFaM1hsNlRvMUxUakJwRjdlOEpU?oc=5",
-      "dropped_title": "Qblox Reports 6.1 Microsecond GPU Round-Trip Latency With NVIDIA NVQLink and DGX Spark",
-      "dropped_feed": "Quantum Computing Report",
-      "dropped_link": "https://quantumcomputingreport.com/qblox-reports-6-1-microsecond-gpu-round-trip-latency-with-nvidia-nvqlink-and-dgx-spark/",
+      "kept_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMTZEdHM1enJqTlVHdldoYzFJTzRmYXVtZVRKM0ZaVXlfalhDR1ZjLXVGckkwSjdjUGVmcGsxYTNvTExZYVUxeXhVM2NFcHZzUU9kU3VCdUlUUjN0MTJPS0tfQUFrLXowVGpERjZRMFRhUk85ckxvQk9MTkF2Vl8tQ3VSUkZvQ3AxZUNuYXBOVllmbV9jZHY0Mmt4bkREZw?oc=5",
+      "dropped_title": "US chip curbs push China toward self-reliance, quantum computing focus",
+      "dropped_feed": "Crypto Briefing",
+      "dropped_link": "https://cryptobriefing.com/us-chip-curbs-push-china-toward-self-reliance-quantum-computing-focus/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Qblox and AMD Demonstrate Direct-to-Memory Quantum Feedback Loop With Vendor-Neutral Runtime - Quantum Computing Report",
-      "kept_feed": "Google News — quantum computing",
-      "kept_link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdmtTSTNTQmVYc2syMmVjcHVEVVFsbExnVHJHRmhFMkJPS0xGYVQtVUo3cUZmd3pZQjZiUlNEZGJGcVI0eFNscG1kakY4OUdDaWlYbDNTU05QQkRyN2t4eUJGVnBySUp0eEZjcDRyTTBfWXNCNkkyam5GVzJ2S0RrWFlMSzc3OVFieDZCblFJLUVfeWdDRTIwNDhxZE1SNkhUUmh4ZXhQdWQyMzBlT3ptd3lFaGw1VV9nMlF2b0hUaGtzSllJSW0w0gHMAUFVX3lxTFBYVGlDcUczcG00dGFreHNwZ1pYUlZCZmtJVUh2YWRvY0NnTXJUa1RwZE1uOENRQlVSaWh5ajRDTXZFOGphYXlTaFE3V1lzZGhPc1NEelNIRWltQzczRk84QUhTbk1qTVJZSUpCX0duSEJQX2ZtLVpIVEtjVzMzY0ZhUC01WXlmQlpicmRYRlpCbGxlT1hQWmFXN3Juc0VMUzYxcUNpUjM2VVJEeGVHTHBCaFV2RUFKdkxvdGctRHJDT0tYaUdJMWRjZllUMA?oc=5",
-      "dropped_title": "Qblox and AMD Demonstrate Direct-to-Memory Quantum Feedback Loop With Vendor-Neutral Runtime",
-      "dropped_feed": "Quantum Computing Report",
-      "dropped_link": "https://quantumcomputingreport.com/qblox-and-amd-demonstrate-direct-to-memory-quantum-feedback-loop-with-vendor-neutral-runtime/",
+      "kept_title": "Operation Christmas Drop 75: Where the ocean meets the mission [Image 2 of 3] - DVIDS",
+      "kept_feed": "Google News — ocean",
+      "kept_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdTJ6em1LTVVoYkI0ZzBpNGVaMW5pemxXaVNCTXlYTGZnV3VDM3JqVzRyX3RHblNmbV9vZDdzZFp6ZF9KMll3LVNZZHVLR1ZkWTJNa3BZZ0gtLWl2VHBMRDVIaDh3cWR4d2tQSDRrb3lpTnBtREU5SWFzTmxPQnQzVjYxT3FGcEJJLXpfeHNNNW8?oc=5",
+      "dropped_title": "Operation Christmas Drop 75: Where the ocean meets the mission [Image 3 of 3] - DVIDS",
+      "dropped_feed": "Google News — ocean",
+      "dropped_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObFZIaW41WTIwN1g5ZGJOSDlhUU9CRFlpbTBZbTlDLUtDOXphRnRZOThOaFFsZU9ZekpVeU0xamxVdVNqZ21ZUElBOWxBeEdHVEU4U1prQnV2NUtfeWoyVmJZZ1B4WlctaWVXa0xHOW95NGpFR3BwZGIzRk1sUzI0QjFzWFE4cXFzZ0E5aWZWamQ?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "World leaders prepare for G20 summit in Miami",
+      "kept_feed": "Deutsche Welle (all)",
+      "kept_link": "https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236?maca=en-rss-en-all-1573-xml-mrss",
+      "dropped_title": "World leaders prepare for G20 summit in Miami",
+      "dropped_feed": "Deutsche Welle Top Stories",
+      "dropped_link": "https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236?maca=en-rss-en-top-1022-xml-mrss",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "NWO and Holland High Tech Commit Over €15.5 Million ($16.7 Million USD) Across Seven Quantum and Semiconductor Projects - Quantum Computing Report",
-      "kept_feed": "Google News — quantum computing",
-      "kept_link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOalBRc2lmc1lhbUNqUWpRaDZqVk5WQVpIeld5U0ZnSk1scjMtU3ZvUjhlMTlMUXpBUWlVbkJQeDN1NlR4X3pJWjNPV0RFbDJpNGhZMl9OYU8xY0FoWC12YXpqZ1JZNkNZX2xVQTAtTGpPUUgxV0l5MDRnRktzZVRFOGdvYlBTTWs0elRZMERkdG5PYjNXZEJoLVMwZTdYSjB2ODVURGhuWXBqX2FUSGVWSXhsVjJmMW93bDlSdnRwd3RDSERtX1B4NWtwNHFsWHptSVZOeVVZMWJtM2xxQ2RYRVlKOWd6aUHSAewBQVVfeXFMTzIxVzRpYUpmeVlzSU4yam43QjRMaE9mZzdtNnNrdmYzaUlVMGVhdHlqNVFheVJTa1BmbGVJbHN0Vy11SWRmRU1KUnFIMVEwUERBVFM0OXNva01jX1gwZG82a1B3LVByRUVuZDFSQk1oMFNtczF4Tzh5VHR4bi1PVTV2RmpobkRrY3hjRkZFSGJJQzNOZ3NmdHN2N0NWT1RBUmF5YnRidEdrUjRtUHZTbkYyZTZuOUZMMTR4NWs2MG9yLUhveGZ0azFvWVBJNk1ZSjNveHoxTVljWmJ5QnFfaHFOa0pmZ1BXd1FrZ3A?oc=5",
-      "dropped_title": "NWO and Holland High Tech Commit Over €15.5 Million ($16.7 Million USD) Across Seven Quantum and Semiconductor Projects",
-      "dropped_feed": "Quantum Computing Report",
-      "dropped_link": "https://quantumcomputingreport.com/nwo-and-holland-high-tech-commit-over-e15-5-million-16-7-million-usd-across-seven-quantum-and-semiconductor-projects/",
+      "kept_title": "Elephant deaths raise alarm over Kenya’s shrinking wildlife habitats - Al Jazeera",
+      "kept_feed": "Google News — wildlife",
+      "kept_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcWlPSkFKeVNIVEdrNDZOS3pQdmhJeHJKRHBCa3ZQckhZdVdrc2o2VkFvYld0QmpEb2htbm1HelhEWXFNeTQ2MVNwRVRTNENDT0Nva0tGU29qZDN4SmdjRjczM1pkWlNyTlpzVG9oakhsakJlb3ZOTEItWWZQR2NjWnl5RUpHM2o1VTFtMUh5V2VWbDNwNjhJd0hxQ0JPMFVsdU90enYzYnJEZGpaaWfSAbMBQVVfeXFMTzVENEluN1h3S0daUmJzYnJqTnlIUWNuWlI5eGhxTWFKVERjWjVBU040aE5QRkhnLWxGTDlzQzlxUVhhWlgxRllhdlhyOE1kZi1LSVhZdGZnUDhTOHZmV1FTR3NpZTV3VkZVVHhGazdxYUFENlpkM1FFUjFKV2ZCcVZYRVFkWHRNemdOc0EyQkpnQjlZeHBUVVl2S3NDRVlFTS11WTZ5WGRpZHBVcEJtX0FyYjQ?oc=5",
+      "dropped_title": "Elephant deaths raise alarm over Kenya’s shrinking wildlife habitats",
+      "dropped_feed": "Al Jazeera",
+      "dropped_link": "https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats?traffic_source=rss",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Daily Horoscope for December 13, 2026 - Hartford Courant",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LUEJOeTdOY2I4Vk5fenJmUDg1TTlhejhsSkh5dkVzVURnY1laaThoMExoUXVnNjFDc1NZaldJVWg1LXI3QzZOU0pmUHE2X1VLU3J6cWk2dkN5UmxhVGh0SEhVc3hoXzFlaTJuSUZiMndhVXBiLWdCYTRpSzg?oc=5",
-      "dropped_title": "Virgo Horoscope for December 2026 - Page 5 of 7 - Susan Miller Astrology Zone",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMVBpOHptV1JPbnFJTl8zSWEzempNd3ZSOW4zT3dGRDN5ZzNfMklmUEozRWJwYlc4MHNDblBRcFZwYkp0Vzk0cHNCOWNHTl9iNUNtR2Q1SVVHSTdSUUloNkRRSEI4WFh1Y2JEME9GekZ0RkkyQWdEWFRfNlRfZHpZbGR3?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Daily Horoscope for December 13, 2026 - Hartford Courant",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LUEJOeTdOY2I4Vk5fenJmUDg1TTlhejhsSkh5dkVzVURnY1laaThoMExoUXVnNjFDc1NZaldJVWg1LXI3QzZOU0pmUHE2X1VLU3J6cWk2dkN5UmxhVGh0SEhVc3hoXzFlaTJuSUZiMndhVXBiLWdCYTRpSzg?oc=5",
-      "dropped_title": "Daily Horoscope for December 13, 2026 - Chicago Tribune",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdW5yZ25YTmdSNHQwcDVydDk4ZHVCNHkzTXBuUjZ5TWx2RnVERHhmRTdTa1dDREstd20xXzRfa0hjWnRsV2tlUGFmdHBHTkJpU2dXNlc4ZkNjd1FYelVvZ0tNNUhSZ2Q3OW5ELVJtblNyWkNQQWVjOUpVLVZwNWZLRk9oNXF4dw?oc=5",
+      "kept_title": "DistroWatch Weekly, Issue 1203",
+      "kept_feed": "DistroWatch — News/releases",
+      "kept_link": "https://distrowatch.com/13072",
+      "dropped_title": "DistroWatch Weekly, Issue 1203",
+      "dropped_feed": "DistroWatch — Weekly",
+      "dropped_link": "https://distrowatch.com/weekly.php?issue=20261214",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Munich Quantum Researchers Realize Cavity-Coupled Rydberg Atom Array for Modular Quantum Processors - Quantum Computing Report",
-      "kept_feed": "Google News — quantum computing",
-      "kept_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQ2pwRmxpNlVOd0RoaV9Sb3ktSENXc2RxTmZPdGZNZFRQWFk2UjdySFVYUWxpc21XTUx4MjlpM1BRTHYxaGhoZWN6LXVZcFR0OW5JUXJLOEF0M0dKNDBZeFNpNHloYjVZZTU3X25RYi01RUJqU0ZHRm04VXhBc2JCekpNM2U1OGlpd0ZFSTNWS2Z1VTZNNkFGTW5PU1FoMHV1aHlQZnY3TkJrTDNkV2dUdnQyb1VMUTJ6VV9WNGxnQXo0azcxS041czVTN3B6UkZj0gHWAUFVX3lxTFBTV04tQWNpdE1ya3l1MkdKWTU1Wlpaem55WjhxMWkybVVlTlZ2T2l0NGVidzl3YU12WWI5Q3MxcTlzZ2FKbDZaQkdOaHVhWjNUQURlWVBxSTdNekdpeERNSTZOelRWRWNGeXV3Q0xkM1JEdHQwNG1tdmpVVnNKaDVXV1FZb29mWlROUHNxYV9SVUY2MHpRQ2tFVU9Xc0lqWmJSMk5GakMtdWNpcUxLRXlyRjFVcmhqZnc1VjFtYTFaR1BIZDFfM1kteWFGLTc5MEtCQm9hOWc?oc=5",
-      "dropped_title": "Munich Quantum Researchers Realize Cavity-Coupled Rydberg Atom Array for Modular Quantum Processors",
-      "dropped_feed": "Quantum Computing Report",
-      "dropped_link": "https://quantumcomputingreport.com/munich-quantum-researchers-realize-cavity-coupled-rydberg-atom-array-for-modular-quantum-processors/",
+      "kept_title": "Study connects dog and human longevity patterns",
+      "kept_feed": "Phys.org — all science",
+      "kept_link": "https://phys.org/news/2026-12-dog-human-longevity-patterns.html",
+      "dropped_title": "Study connects dog and human longevity patterns - Phys.org",
+      "dropped_feed": "Google News — longevity",
+      "dropped_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14MDMtTmpnR0xfWThMZnoyNlNqS0pNWnZJbE9UUEJ0cERhYjh1MTY2Rjc0ZC1RWTcxNkw1TExNXzRicnpxdW5LTGZHVmVNcGtJVVNEanB0dE5MY28xc2JVWEctdXFWS1hiZzNaMVlIYnk?oc=5",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Weekly Horoscope, December 13 to December 19, 2026: Read weekly astrological predictions - The Times of India",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUWhJTFc1VUhNMGNjYjQzdlEtUTVNcTFYY25FNWgyalFTNGlDekxnekN1N0xGTl9HWFBpVVRYRmxqeWVrWDgwcy1JZE1KTWlWeUlSbkhieC1CQVhYWHBqR2xOVmtPQkxoRDNaT2RhNnliR1NXblM1dkFKQ3prM0lEOWdzZmZ0X0RnbVJaVE94aEJRQ3R2dlAzZkZXZzAydjJQY3g0UlByTTFCWHEzSzQ1R2lDdTVyV0g2dkVGOUJYMWQ4YjYzelcxY25SMEdMc18xTENocEMxQWJCcEphZlVaYzhreXA4Uno4N21SdVBqQ3hVVjVfSnNiQktwWdIBgAJBVV95cUxNSzRCVF9MNWZLUk82T0hPN2ZXN0pRaUUtQzlVUUt6NksxTl9jUDFyX0R0dTFiZVJveDJHelg1bmJ5a002X2RIMXNDNVE5SnlzUmtJWGs0MXZXanZ5dm5iUE9ncVdUXzhTNXplLWhYOUlhcHpMMjRNZnFjTktCcHNEX3RBSjRROGNyeEMwemgzS0lJOVQwVGotbnk1bzdhdDhOM25zbzlvYkVPcnl2MC1ZYno3c08yQl9zaWlYT1AwOS1tVF9DVk4xY092dC0yZGNfbzdnOHp2YnlvLVpQSDN6bjdSelNhMVhkLXFBeWxpZjJTZjVlU2ZpM0wzNEdDUnQ5?oc=5",
-      "dropped_title": "Pisces astrological prediction, December 13, 2026: Your love life is likely to improve, with more willingness to make space for affection | Astrology - Hindustan Times",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZHJoY2U0V0V3dWRyazV4aE9HVDJmQ1kySVItdTBnaUotVU5IeERDaUo2R2ZSZnFoTHBUbU9fVlUxWHNudUpPUUdNN3BuVlQ3a1JUTE5Jb3dEdG9qWUJiTlJvckEzam5rS0ZRUWJwenRBTmhpTGx4Z1h6U0ZyQWc3SVdLT0x0cWZhSWUxVzlIeEswQ191UWQtVUh2bnR6Z1dra1VTa29rRDhjejdPMVJTZ2ZCMGN3My1QYnJj0gHAAUFVX3lxTE04NWhLbVRlQ2tPbDFkQjZYa2NaVU5HT0l5Vy13MjhqQ3RVazlKYUlhU3k4UEEyWkNKLWZhSG5rVnhpX2F2R1gzaHM3b3B2c0U4VGhtR2J4VE1NYzc4ek5hVC1xeXlRdHZISTc1NGRCZW5CMUkwZHFKVnQ2RnVPNXBLNnFTQ0I3SXVsbUFZaXZRQ3A1ekVuOFR3ejFJVDhYRldyeElldDMtbXB4Q0o4Y3FLeWJqUWxRUmQwM1oxSGRVNw?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Weekly Horoscope, December 13 to December 19, 2026: Read weekly astrological predictions - The Times of India",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUWhJTFc1VUhNMGNjYjQzdlEtUTVNcTFYY25FNWgyalFTNGlDekxnekN1N0xGTl9HWFBpVVRYRmxqeWVrWDgwcy1JZE1KTWlWeUlSbkhieC1CQVhYWHBqR2xOVmtPQkxoRDNaT2RhNnliR1NXblM1dkFKQ3prM0lEOWdzZmZ0X0RnbVJaVE94aEJRQ3R2dlAzZkZXZzAydjJQY3g0UlByTTFCWHEzSzQ1R2lDdTVyV0g2dkVGOUJYMWQ4YjYzelcxY25SMEdMc18xTENocEMxQWJCcEphZlVaYzhreXA4Uno4N21SdVBqQ3hVVjVfSnNiQktwWdIBgAJBVV95cUxNSzRCVF9MNWZLUk82T0hPN2ZXN0pRaUUtQzlVUUt6NksxTl9jUDFyX0R0dTFiZVJveDJHelg1bmJ5a002X2RIMXNDNVE5SnlzUmtJWGs0MXZXanZ5dm5iUE9ncVdUXzhTNXplLWhYOUlhcHpMMjRNZnFjTktCcHNEX3RBSjRROGNyeEMwemgzS0lJOVQwVGotbnk1bzdhdDhOM25zbzlvYkVPcnl2MC1ZYno3c08yQl9zaWlYT1AwOS1tVF9DVk4xY092dC0yZGNfbzdnOHp2YnlvLVpQSDN6bjdSelNhMVhkLXFBeWxpZjJTZjVlU2ZpM0wzNEdDUnQ5?oc=5",
-      "dropped_title": "Capricorn astrological prediction, December 13, 2026: Business owners are likely to receive more orders from different sources | Astrology - Hindustan Times",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPelBTZmhnWDJ0c1p2dkVCSm9GMm5fcU50NU5YWl82NExsQ2NBX1d3SERkdU1lUnVvY0NUYzJGRFhQSHZ0U1EyZUFwYkMzaFZucmd1Tnc1OEtHb0hzbzN0M1ZCQk1GdkR0aHRuLVFKb1IzZTQ1ekxmbUxmQXA1d2pVaHA2NUp0VzN0bGxhdy1DcWplc3QzdnNaanBaTkpSV3FlQ1RDcUt2WTV6QzB3eHhRMVN0eEF1Tm5JT2syb09DZ9IBxAFBVV95cUxPejU4a01oU2ltSUpxVzZfV2VJOVJRbk9KdmRtR1FuZmRRclZkQUZVRGxhZmRjZ2J4Tmh1czV5c2IwZVRhSG1DZGMwQWxaVjNnakJoY0d2VXR1Y25XVDhnWkZoZlQ2cURXYzNFTE1qSnhwVEFtc1dNTnZ0a3lrMzR5OUh1VFJzR0J6aENfY0E3NG9yNFJlaUhBNXBOa0xuOU1ONG4yazBPZ05CQTZvMERWamxyZF8ySEp5UTRGeFFhdzNvMXJ5?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Weekly Horoscope, December 13 to December 19, 2026: Read weekly astrological predictions - The Times of India",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUWhJTFc1VUhNMGNjYjQzdlEtUTVNcTFYY25FNWgyalFTNGlDekxnekN1N0xGTl9HWFBpVVRYRmxqeWVrWDgwcy1JZE1KTWlWeUlSbkhieC1CQVhYWHBqR2xOVmtPQkxoRDNaT2RhNnliR1NXblM1dkFKQ3prM0lEOWdzZmZ0X0RnbVJaVE94aEJRQ3R2dlAzZkZXZzAydjJQY3g0UlByTTFCWHEzSzQ1R2lDdTVyV0g2dkVGOUJYMWQ4YjYzelcxY25SMEdMc18xTENocEMxQWJCcEphZlVaYzhreXA4Uno4N21SdVBqQ3hVVjVfSnNiQktwWdIBgAJBVV95cUxNSzRCVF9MNWZLUk82T0hPN2ZXN0pRaUUtQzlVUUt6NksxTl9jUDFyX0R0dTFiZVJveDJHelg1bmJ5a002X2RIMXNDNVE5SnlzUmtJWGs0MXZXanZ5dm5iUE9ncVdUXzhTNXplLWhYOUlhcHpMMjRNZnFjTktCcHNEX3RBSjRROGNyeEMwemgzS0lJOVQwVGotbnk1bzdhdDhOM25zbzlvYkVPcnl2MC1ZYno3c08yQl9zaWlYT1AwOS1tVF9DVk4xY092dC0yZGNfbzdnOHp2YnlvLVpQSDN6bjdSelNhMVhkLXFBeWxpZjJTZjVlU2ZpM0wzNEdDUnQ5?oc=5",
-      "dropped_title": "Gemini Horoscope for December 2026 - Susan Miller Astrology Zone",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdjZ5TDVYbHFXMEh6aE94djB2b0NiWl9LczVfWWQ4aWV5U0hWUjNMVVgwTHY1a3Fub051a05TY0I4UjNYZ0FpLVp0cGhxaFhLSklzWUVNd2ltay1BdDdLc2xTTkgyR1c0RjVpd3hhYjFfN3VqYWhrNGJnQzJtc2lHSFBRYw?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Weekly Horoscope, December 13 to December 19, 2026: Read weekly astrological predictions - The Times of India",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUWhJTFc1VUhNMGNjYjQzdlEtUTVNcTFYY25FNWgyalFTNGlDekxnekN1N0xGTl9HWFBpVVRYRmxqeWVrWDgwcy1JZE1KTWlWeUlSbkhieC1CQVhYWHBqR2xOVmtPQkxoRDNaT2RhNnliR1NXblM1dkFKQ3prM0lEOWdzZmZ0X0RnbVJaVE94aEJRQ3R2dlAzZkZXZzAydjJQY3g0UlByTTFCWHEzSzQ1R2lDdTVyV0g2dkVGOUJYMWQ4YjYzelcxY25SMEdMc18xTENocEMxQWJCcEphZlVaYzhreXA4Uno4N21SdVBqQ3hVVjVfSnNiQktwWdIBgAJBVV95cUxNSzRCVF9MNWZLUk82T0hPN2ZXN0pRaUUtQzlVUUt6NksxTl9jUDFyX0R0dTFiZVJveDJHelg1bmJ5a002X2RIMXNDNVE5SnlzUmtJWGs0MXZXanZ5dm5iUE9ncVdUXzhTNXplLWhYOUlhcHpMMjRNZnFjTktCcHNEX3RBSjRROGNyeEMwemgzS0lJOVQwVGotbnk1bzdhdDhOM25zbzlvYkVPcnl2MC1ZYno3c08yQl9zaWlYT1AwOS1tVF9DVk4xY092dC0yZGNfbzdnOHp2YnlvLVpQSDN6bjdSelNhMVhkLXFBeWxpZjJTZjVlU2ZpM0wzNEdDUnQ5?oc=5",
-      "dropped_title": "Virgo astrological prediction, December 13, 2026: Businessmen are likely to undertake long-distance travel connected with expansion | Astrology - Hindustan Times",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeEN5a2JVN1BLUmRnUGxEQXAxZUR6ZExHeWJEYTdaU3BYbnV5QkQ0S0o2WU5ZNjlWa3o2cmZJMFR6TzNIcU9WdXJzanlrY1l5enR1U3p4b2lJOUl2bE92U29Qbm81WHdVOFNwNlh5UkRJc2tNZGNSeHJMOXN3UUlYZTVlVE1fOGtLMS1SYzRMVG5oQ1ZTQVVjYXVUOXFwOW1IMm16VGV5OXlVNDlaa1ExNGY0ZnNQYl9sNXfSAb8BQVVfeXFMTjZqRHR2OEEwaWpGYmlCdVpLeXQzX0FOODRzMGhsUldHTmR4eVJ2aGdyc21aY2NKV0NRaXUySWVTV05Yd24wQU1QSUp6eFZjXzBBOFNIVXZja0l6c2xwZndRcXQxTDhqeTVoaXNZRFUydU5ZMU1pekZiM1NMNUhFYlk1cnVNb01UN0V6U0o0elNYSWdJQUxmaGpkVWh5bUdubDFOTkdWVldQREVKcTZnZ1JhQ1dSMFJxczlydFdtejg?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Weekly Horoscope, December 13 to December 19, 2026: Read weekly astrological predictions - The Times of India",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUWhJTFc1VUhNMGNjYjQzdlEtUTVNcTFYY25FNWgyalFTNGlDekxnekN1N0xGTl9HWFBpVVRYRmxqeWVrWDgwcy1JZE1KTWlWeUlSbkhieC1CQVhYWHBqR2xOVmtPQkxoRDNaT2RhNnliR1NXblM1dkFKQ3prM0lEOWdzZmZ0X0RnbVJaVE94aEJRQ3R2dlAzZkZXZzAydjJQY3g0UlByTTFCWHEzSzQ1R2lDdTVyV0g2dkVGOUJYMWQ4YjYzelcxY25SMEdMc18xTENocEMxQWJCcEphZlVaYzhreXA4Uno4N21SdVBqQ3hVVjVfSnNiQktwWdIBgAJBVV95cUxNSzRCVF9MNWZLUk82T0hPN2ZXN0pRaUUtQzlVUUt6NksxTl9jUDFyX0R0dTFiZVJveDJHelg1bmJ5a002X2RIMXNDNVE5SnlzUmtJWGs0MXZXanZ5dm5iUE9ncVdUXzhTNXplLWhYOUlhcHpMMjRNZnFjTktCcHNEX3RBSjRROGNyeEMwemgzS0lJOVQwVGotbnk1bzdhdDhOM25zbzlvYkVPcnl2MC1ZYno3c08yQl9zaWlYT1AwOS1tVF9DVk4xY092dC0yZGNfbzdnOHp2YnlvLVpQSDN6bjdSelNhMVhkLXFBeWxpZjJTZjVlU2ZpM0wzNEdDUnQ5?oc=5",
-      "dropped_title": "Cancer astrological prediction, December 13, 2026: The day favours exploring how another person's contribution fits with your own | Astrology - Hindustan Times",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZEI1bFRhTndlUzRHNFo1UXppbVBPemd6eXR0R2FuY2kzQTNXX3dJdTk4Y1lQRVYzWTJCS2lQNFcweF9OYXI4V25ZNThEZFRTcC1zSEhVb2JlYUh3SkxWa3BKSEdmT0tKc0hhRElTckw0NmdveGxJYnRHamtLcmc5c3ZNaTJMVEVIbGUxUThFNDg5cEFKajlRckhKUko3THdfTVZ6SmpjbUR0dlF2TXoyQUh1S3F6S3l1UXRz0gHAAUFVX3lxTE0yRHgzWTNjNXgwSHRCdUJIX0puZHFxajFYclF1Uml2amUyN2U1TzRoR2tDNjNDTS04eW9kUHhWWHJWUktCaUVvbUZtZXpGc3hSajM2X1JLWnNHaUtzU3luRXo5QmNGMmJCMUJ1VTBXdU9vd2hxUi1KS2l0Q3JvaTBKdkRGMFduY1lJVDZieTdBQklIVXUzd1lEQlp0T2h5bkdleXh5Z2I2TWxXbGdjU2NwQ21hRlIyU09MdHZodnRQWg?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Weekly Horoscope, December 13 to December 19, 2026: Read weekly astrological predictions - The Times of India",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUWhJTFc1VUhNMGNjYjQzdlEtUTVNcTFYY25FNWgyalFTNGlDekxnekN1N0xGTl9HWFBpVVRYRmxqeWVrWDgwcy1JZE1KTWlWeUlSbkhieC1CQVhYWHBqR2xOVmtPQkxoRDNaT2RhNnliR1NXblM1dkFKQ3prM0lEOWdzZmZ0X0RnbVJaVE94aEJRQ3R2dlAzZkZXZzAydjJQY3g0UlByTTFCWHEzSzQ1R2lDdTVyV0g2dkVGOUJYMWQ4YjYzelcxY25SMEdMc18xTENocEMxQWJCcEphZlVaYzhreXA4Uno4N21SdVBqQ3hVVjVfSnNiQktwWdIBgAJBVV95cUxNSzRCVF9MNWZLUk82T0hPN2ZXN0pRaUUtQzlVUUt6NksxTl9jUDFyX0R0dTFiZVJveDJHelg1bmJ5a002X2RIMXNDNVE5SnlzUmtJWGs0MXZXanZ5dm5iUE9ncVdUXzhTNXplLWhYOUlhcHpMMjRNZnFjTktCcHNEX3RBSjRROGNyeEMwemgzS0lJOVQwVGotbnk1bzdhdDhOM25zbzlvYkVPcnl2MC1ZYno3c08yQl9zaWlYT1AwOS1tVF9DVk4xY092dC0yZGNfbzdnOHp2YnlvLVpQSDN6bjdSelNhMVhkLXFBeWxpZjJTZjVlU2ZpM0wzNEdDUnQ5?oc=5",
-      "dropped_title": "Gemini astrological prediction December 13, 2026: A new opportunity may hold your attention because it offers something different to think about | Astrology - Hindustan Times",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeFdHWnFidDkybUU0b0wxRnVmc2ZyNWJma2VjRHhKX081S0hvbzFLZlByQUQ4dGJHNlpoWGNBLXdITjN6aUNnSER2akNCWElLRkNINHJ1NUVvNkhQTXc1MVV4MUZTdGVBQ3NONkVpek9BNXdVeVFJb1lueFNjdHlCMzAya3RSSHluNDd1cUsxUXRrakxkNVg1VXJpR1NtNU5wSW9GRlFvbmNEbWZsUXlKcWJ2SjUtRTl6NFVF0gHAAUFVX3lxTE5zR0JPX3g2OTZHTzhReWFDXzFPYUJULWRSTkRCUmF4VTN3SkpWdk4zb19Cd1R1aXZpNkJKSlpYX2tjTnZwM18zR251bGJyeFlrbWs3VDNlY3VPcTZOX1A0Uks3X3Q0UkhiTlhveG45WlVrdGpLaks2Q09sd0lVbXlXTU9TSHJWMTFrQzZfbzZhNGI4RWVmT0RzdlpEYzlZUHpCbjA2RjRaV1ZyeUxPTWYwTEhBbTRKMjZNdlFEQmZYTw?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Weekly Horoscope, December 13 to December 19, 2026: Read weekly astrological predictions - The Times of India",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUWhJTFc1VUhNMGNjYjQzdlEtUTVNcTFYY25FNWgyalFTNGlDekxnekN1N0xGTl9HWFBpVVRYRmxqeWVrWDgwcy1JZE1KTWlWeUlSbkhieC1CQVhYWHBqR2xOVmtPQkxoRDNaT2RhNnliR1NXblM1dkFKQ3prM0lEOWdzZmZ0X0RnbVJaVE94aEJRQ3R2dlAzZkZXZzAydjJQY3g0UlByTTFCWHEzSzQ1R2lDdTVyV0g2dkVGOUJYMWQ4YjYzelcxY25SMEdMc18xTENocEMxQWJCcEphZlVaYzhreXA4Uno4N21SdVBqQ3hVVjVfSnNiQktwWdIBgAJBVV95cUxNSzRCVF9MNWZLUk82T0hPN2ZXN0pRaUUtQzlVUUt6NksxTl9jUDFyX0R0dTFiZVJveDJHelg1bmJ5a002X2RIMXNDNVE5SnlzUmtJWGs0MXZXanZ5dm5iUE9ncVdUXzhTNXplLWhYOUlhcHpMMjRNZnFjTktCcHNEX3RBSjRROGNyeEMwemgzS0lJOVQwVGotbnk1bzdhdDhOM25zbzlvYkVPcnl2MC1ZYno3c08yQl9zaWlYT1AwOS1tVF9DVk4xY092dC0yZGNfbzdnOHp2YnlvLVpQSDN6bjdSelNhMVhkLXFBeWxpZjJTZjVlU2ZpM0wzNEdDUnQ5?oc=5",
-      "dropped_title": "Taurus astrological prediction, December 13, 2026: The day might brings relationship matter into view that deserves attention | Astrology - Hindustan Times",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUVN5U1V3bE1MUW15RHA4YW5PNzFPak5jN3RLOS1nRkY3WTJad2tDWW1QSXVVSTV0aDhoTTdqcjJRQnRGeEY4cmVDV1p3M3JNQ0ZMc29CN0JrTnlQTERnanZNMHFDLVh1MFByd2VUel9aelNKbzlvRDE3cWVYNnU1R0ZfR1RTZkxjV2paNEJKcjF2NEJmR0lFalBsdXJ6eDVTZWNZRE8zeEFmeGdNVHJ6cTZMdU9ZMFA1aUVn0gHAAUFVX3lxTE9oZnNrbnlTTFhNdVVOVS00WFFYMmVxUVRvRk0tc25wbnRBcjNYSEN3c3d6SWpiR25GU0FkaXJNZHNQZ3ZUX0RneVpNMEx4UUF6X3BiVVc2MGczTXo1bGZUT1k0MDVVZUtpWTVBNTdHQ0ZiekJOQmlVSmdOcE1rMlp2MmlOdjl0WHFweW8zWmlKUERVRk1fdWRPZUJxdV85cnlSTWplM2lPV05FeUdxWFJWSE9uT01zb2NXQmZINjF6RA?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Weekly Horoscope, December 13 to December 19, 2026: Read weekly astrological predictions - The Times of India",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUWhJTFc1VUhNMGNjYjQzdlEtUTVNcTFYY25FNWgyalFTNGlDekxnekN1N0xGTl9HWFBpVVRYRmxqeWVrWDgwcy1JZE1KTWlWeUlSbkhieC1CQVhYWHBqR2xOVmtPQkxoRDNaT2RhNnliR1NXblM1dkFKQ3prM0lEOWdzZmZ0X0RnbVJaVE94aEJRQ3R2dlAzZkZXZzAydjJQY3g0UlByTTFCWHEzSzQ1R2lDdTVyV0g2dkVGOUJYMWQ4YjYzelcxY25SMEdMc18xTENocEMxQWJCcEphZlVaYzhreXA4Uno4N21SdVBqQ3hVVjVfSnNiQktwWdIBgAJBVV95cUxNSzRCVF9MNWZLUk82T0hPN2ZXN0pRaUUtQzlVUUt6NksxTl9jUDFyX0R0dTFiZVJveDJHelg1bmJ5a002X2RIMXNDNVE5SnlzUmtJWGs0MXZXanZ5dm5iUE9ncVdUXzhTNXplLWhYOUlhcHpMMjRNZnFjTktCcHNEX3RBSjRROGNyeEMwemgzS0lJOVQwVGotbnk1bzdhdDhOM25zbzlvYkVPcnl2MC1ZYno3c08yQl9zaWlYT1AwOS1tVF9DVk4xY092dC0yZGNfbzdnOHp2YnlvLVpQSDN6bjdSelNhMVhkLXFBeWxpZjJTZjVlU2ZpM0wzNEdDUnQ5?oc=5",
-      "dropped_title": "Aries astrological prediction, December 13, 2026: The Moon in Capricorn in your tenth house all day might bring recognition to your work | Astrology - Hindustan Times",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVENZaWdWRHBJTVozb01OTnRtbEhYbTlsTnRiaERhQW81Z0g2eFVWOWZ2ck9ZeVJ4WTJJaExJdi1EMTlkX0xBdlh5OWNFVFhOVWZrckRKT0t2U2RvWVJfcmpOQUw0RVpsYXBtZWFHWmZIdmFPQ3E1Y2FaeWU3TFFDdnNMNjNQd1FHeXU3bG54UFR1UDBWSjVlSWVKN2RsTm8zRHhwZDV0eHNTZlFZdURNNjBLMlhyVGhYeXfSAb8BQVVfeXFMTzFJOHdYRmdiYXo3SDhlMUkzUHlTUmNHcHJiSV9wbDQ4QXNkRE42S3RobzFEb3ZrU2dLNHAwUm91c3JLWmFjbjg1WHd1M3o3TVlpYmd4eXIxeUlQdXVINHlPOEtkVjgxZmJFUVd0S1VtVHE2SDdxU0xNUjhzR2JUQko0d0l4TlpGWmN6c082aGowTU9yOExIS0JvXzVKR1FCTGJDN29SY1JxYk4wY2xaeTJhbTYwOTJBZmFFS1ZZVDg?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "University of Southern Denmark Wins DKK 15 Million ($2.16 Million USD) ERC Consolidator Grant for Quantum Information-Based Metalloenzyme Modeling - Quantum Computing Report",
-      "kept_feed": "Google News — quantum computing",
-      "kept_link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQVjN6a0IwSnFKd3VocEpCOE9mUzRtd0RqbF9JMFFHUzhCNmpucTQyaVlYTzFlOURRdjRmcEN6MGpKbU9ObGNBS1U3OUVoemxfVVFUZUVfcDY3UFdmOHEyV25Xb2ZmZXljM1VaNXJVeWZ0NTlQVkVNLXVYNndhNlFxTjhoRW1lUVRKcDZocmEyWktyZHJRdVQtMFZ0SnZlZHI2U2NRYl9ITUZncU0wQkp4S1pYR0ktMGpBUEhycnRZTWdqMzhwYnJkSFl1aURybVNOay1zdnJ4aG1hYUhTS0ExT3d5YkVkRVRCZHotY0hSamlHd1haVC1rX0pnY3VXSzRFUkpyTlM0NTFkRUXSAZACQVVfeXFMUG5NMldtSUlOd1BsUVhXLUdOVlBGWW9hSUxqcGluLUVIS2otZjhmNWZxS2pkNnFUZUdtS0lhRWhJcGQxYjNTRVRLQ3YyRHFjWnFSZldSTWRaeWV0b2MwYTVTVWdwNkZzbkpjbVlaRWtUTDlOdmxmdi1IUXpOSkdzQy1wZ29YZmRoLWVzVl9TTzJYOUVUQXFhdl9tbFZCZWdnekhobjN3dGw0aVFYdzg1S3lHMF9pSUF6SFVwSXpjRVk3dFVPMXJoaG94ZXZmcHJ6RFRGQ3BQLVhrWHdfbFdrbFZ6UjZIMWZQN2hhc1NLcTZZMHVsbTV0aXVRdzZMSll3cTJDR3dlZTZvMXVROS1TaWQ?oc=5",
-      "dropped_title": "Institute of Physics of the Czech Academy of Sciences Wins ERC Consolidator Grant for Altermagnetic Superconducting Devices - Quantum Computing Report",
-      "dropped_feed": "Google News — quantum computing",
-      "dropped_link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZnIyNWFJTWFBUmlUNEw0d09hdV9makFUekotaFRrUDl6TFY0YXhsY0lkOE9qNkFmdG04SURMQWdENjJIbktBM09qVkFoNEtHMlZfM25vS0hsR0JjVm9FUnljaF9rRmJ3RE5EYWxCc2xuZDBJWTB2YmZ1UU5RRW9LcWIwdTAxR0cwMUx3eVB4NlZSY0tPSzlCRnByMXVWeW5oOVJYZWRKTC1PMGZHZzVKTmtfdTVhZm44aTlhY2UyLXFSU2hZaTZLUWZiUlFybG0zREl0NUVPZTVrc2tBX3ZMbmphNDlINmtfbHN3Rk9BYlnSAfYBQVVfeXFMTkhIVGR1NUNYbS1nVGcwZjNfRGRJcFRua1g5Rnc4VjhCRnpkYW03cFBrQV85aElJOGF5ME1RbFdSQXN1c1ctT0ZhcXQ1c2ZsVWs0SnhtdjYzd1lxTEFhcjNGbHZMZFJ3TWFtX21JWERIenVGSERiVkxyM3JWN3FJY1RLYWVJWFYtR2RnWFRPUjVvYlcyRG03cUdDSWhLckFsek5McEFRVmNselNGaFdrd0pfN3Y2Y1N2WnRRdmJOWkZxSlhZNU53d1FIaFRhdmd1UmlfZmp5aHlzb3Jxa1JJM0lzdjJvRmdUUUlub3VHcGRkdEFaZXR3?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "University of Southern Denmark Wins DKK 15 Million ($2.16 Million USD) ERC Consolidator Grant for Quantum Information-Based Metalloenzyme Modeling - Quantum Computing Report",
-      "kept_feed": "Google News — quantum computing",
-      "kept_link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQVjN6a0IwSnFKd3VocEpCOE9mUzRtd0RqbF9JMFFHUzhCNmpucTQyaVlYTzFlOURRdjRmcEN6MGpKbU9ObGNBS1U3OUVoemxfVVFUZUVfcDY3UFdmOHEyV25Xb2ZmZXljM1VaNXJVeWZ0NTlQVkVNLXVYNndhNlFxTjhoRW1lUVRKcDZocmEyWktyZHJRdVQtMFZ0SnZlZHI2U2NRYl9ITUZncU0wQkp4S1pYR0ktMGpBUEhycnRZTWdqMzhwYnJkSFl1aURybVNOay1zdnJ4aG1hYUhTS0ExT3d5YkVkRVRCZHotY0hSamlHd1haVC1rX0pnY3VXSzRFUkpyTlM0NTFkRUXSAZACQVVfeXFMUG5NMldtSUlOd1BsUVhXLUdOVlBGWW9hSUxqcGluLUVIS2otZjhmNWZxS2pkNnFUZUdtS0lhRWhJcGQxYjNTRVRLQ3YyRHFjWnFSZldSTWRaeWV0b2MwYTVTVWdwNkZzbkpjbVlaRWtUTDlOdmxmdi1IUXpOSkdzQy1wZ29YZmRoLWVzVl9TTzJYOUVUQXFhdl9tbFZCZWdnekhobjN3dGw0aVFYdzg1S3lHMF9pSUF6SFVwSXpjRVk3dFVPMXJoaG94ZXZmcHJ6RFRGQ3BQLVhrWHdfbFdrbFZ6UjZIMWZQN2hhc1NLcTZZMHVsbTV0aXVRdzZMSll3cTJDR3dlZTZvMXVROS1TaWQ?oc=5",
-      "dropped_title": "University of Southern Denmark Wins DKK 15 Million ($2.16 Million USD) ERC Consolidator Grant for Quantum Information-Based Metalloenzyme Modeling",
-      "dropped_feed": "Quantum Computing Report",
-      "dropped_link": "https://quantumcomputingreport.com/university-of-southern-denmark-wins-dkk-15-million-2-16-million-usd-erc-consolidator-grant-for-quantum-information-based-metalloenzyme-modeling/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Star Trek Is No Longer TV's Best Space Exploration Sci-Fi Thanks to Apple's 5-Part Series - Polygon.com",
+      "kept_title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets - Spaceflight Now",
       "kept_feed": "Google News — space",
-      "kept_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85b0hFM3E0RllJUDVIcGkxcnJ3XzVDY0dGa3d4WS1qSDlSYWZ6YW0zOVNwcURHanBUTVdLWHJtQWRldU10SU5KQTV6NllHQVEtYXdJMVZ6dkowTF9zMU4ycmV1UXZNWGNFcTFuSkJWNGVTOUh6WTBXdGlqSFc?oc=5",
-      "dropped_title": "Star Trek Is No Longer TV's Best Space Exploration Sci-Fi Thanks to Apple's 5-Part Series",
-      "dropped_feed": "Polygon",
-      "dropped_link": "https://www.polygon.com/star-trek-for-all-mankind-on-apple-tv-streaming/",
+      "kept_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2JlaVNlRTVZX1NoR0x0aGhNaFc1elhvYTg3c0o2TnhNRVJHSHVUNnNnRTNQLWdITmplOVBzQWhNMFJwOUN2T1VKMXJJdUIwUGZGT1ZoUW5hNDg5cm1veEgzeEQ2ZHFfU3FCLTlBaW5wSGdpU1BQU3dLZVMxWXZUalNGc2RqVmhFY0R2bXEzd29jTm9XNVBTdDF5X3FxUVgwaWNoei1nRTA1dDlJeWRXeV9WYWdmY1Nhc20zMWt1cHVMMzJFQ0pYSkhhRmJLUQ?oc=5",
+      "dropped_title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
+      "dropped_feed": "Spaceflight Now",
+      "dropped_link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Podcast with Sella Brosh, CEO and Co-founder of NVision Quantum Technologies - Quantum Computing Report",
-      "kept_feed": "Google News — quantum computing",
-      "kept_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRURqTnVyQm5OZGFoRHdjVnBvSk50UkJ3NDFoQkhkcEJpT0hCdUxLTHBhcVpydHZKOW1DdFVMX08zWlVJNWxqb1V6XzJWb0xKaW1ZVWJMZXM5NWdyNDhiSkVuN0JBTjVLZkZYNnZsNk9sNjVIWVpoSzcxdmpZR1daUjNjdFBCM0cwNW5pQ1VjSDBzcnJjR3ROZWFrWnk2TDltaTFYMHQ4RFl1bC1xbWVabtIBtgFBVV95cUxNZzk5SGJudElLLVBDMHlqS052RDg4N05EdFBUMWl0NXhHa1JVNTBnYWIyTjlUVkZyWXFBbFRpbGJkRE1aYWVES0NlU0xOTXpIS2ZzRl9lYlNHckVva181SUt2bVlzOFBqc2djRnZsTmt4Y21DY2ttVlh2elRhbEsyQ0JEeGFJNTh2QURtbnU4cTFaRFZ6MEMxbkgtYlMweF9qQmFGdDlXX0tLdmtnM1hmeTFnZG9PQQ?oc=5",
-      "dropped_title": "Podcast with Sella Brosh, CEO and Co-founder of NVision Quantum Technologies",
-      "dropped_feed": "Quantum Computing Report",
-      "dropped_link": "https://quantumcomputingreport.com/podcast-with-sella-brosh-ceo-and-co-founder-of-nvision-quantum-technologies/",
+      "kept_title": "Santa Fe activates ‘Code Blue’ cold weather measures - KOB 4",
+      "kept_feed": "Google News — extreme weather",
+      "kept_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORlg0Tmp4WWd5NjdGbnlKVTFCYU1lQjQ1UUN2N1lyLTZMME00dVBhSXRxZTVOTEt6UV9OVlZ0QXBvdU90VDhNVkRBNGY5WHB5OUlLVE5JaEZvUXA5UkJVdXFTT2dVVXdDSElGVjY2S1lYc2dlekF0UU5HWTdHUWJxQnZaSGVldkdOSzlHZ1VB?oc=5",
+      "dropped_title": "Code Blue issued in Santa Fe due to cold and snow - KOAT",
+      "dropped_feed": "Google News — extreme weather",
+      "dropped_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUk9JaXVUamFWRkhXS3VPM0tUcmdFNkNoQVJVNlRLMXNfc0trcERUbmtpeTVuQnpLdEdZWVlrU09SQmlsUjZhdzd6VXREZUNTdHhOcDhPTFY3bE1oU3pQY3dUMTVYb1U2Z2N5SWRiR25BQXRrbjFlcmgxcjFPYzNOUi16NzlSQk5lTWpKMU9XTTI?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "What COP31 did (and didn’t) deliver for young Bangladesh climate advocates - Mongabay",
+      "kept_feed": "Google News — climate change",
+      "kept_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSG1WMXZVU0xZYjNvbGpxVTVYNGhLck92VWdRaFdXM1lWdDlBWktKTF8yb3RWeWJpeXJtZm1pWmRGUTZFZDh6MzNYZ0c5X0dhQTFVaXFrUjgxNjZFTk9Dbm9feXFfcXd3eGJrZ3NWNHZpUk1PN2N4M3BVdUlCTDNEUkFKc1VYc0NlQ1ZYamV4T0M1M2lhdU5KMFBVRHlGbVFCakdKYTBkTGNKQdIBrwFBVV95cUxOYkFGU3dZQ2NMcFVSS0daWU81RFA0Ni1NQTlIVV8xZWFNTnlKWjB0ZHh2UU9PTXJ3WTRiRk1XS1JNa0hNWmd2dUcyN3JUcUROZURXcHhXNVlXVVhySEZyZlJ4SmZVWDlyV1ZSZ0g4TGRhVENFRk05OTg5Mmo4Q3VFRmUwcWZXMi1yenFNdFpKR2NhMjFybGVqa2RmZnIzcXhDRkdjM0J0SERZRGVjRUt3?oc=5",
+      "dropped_title": "What COP31 did (and didn’t) deliver for young Bangladesh climate advocates",
+      "dropped_feed": "Mongabay",
+      "dropped_link": "https://news.mongabay.com/2026/12/what-cop31-did-and-didnt-deliver-for-young-bangladesh-climate-advocates/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Daily Horoscope for December 13, 2026 - Hartford Courant",
+      "kept_title": "Spiritual maturity of students fuels ‘explosive’ growth in UPIKE campus ministry life - Kentucky Today",
+      "kept_feed": "Google News — spirituality",
+      "kept_link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZGFOSzZhM25Kek5pQVkxRkpEOXVNd0NKX2FqaDdxanBxYU1SV1N1U1lxcnl6UG1UdWc1dnNOZ01YcXVJQzRFRnhvNlpYdGkyZEVpWkhxYm90VnFRUFNnalh6VFVsa1JaZzhrWVVSVW1ra3RhMlRqMnktMzRqa1VEeFV2U3pKTWRMcUxLNDdZWHpBN0ptZmcxcy14ZmV6ZHpuTlplZGswb2RjM2dlQllCTE81ZTQyS0dFX1JwV1c5UWRRUmgybGQ2SjBGOU0tQ3otYmRkWlBKaUJVWEVpZF8zUlh0N3lNM1pKX1JaRzdaRVI1M1VZdG5QNlNuOTgwd0E4MGhkZjd5WQ?oc=5",
+      "dropped_title": "The Three Stages of the Spiritual Life - EpicPew",
+      "dropped_feed": "Google News — spirituality",
+      "dropped_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1selZabG9KV0FMUXFQcHZMWGVvamNPWTFyUFpqVnVYbzkycW1jdlRPdGxYY194N1o1bE8tbFc3OElzS0NhYkI2eHB2cjFLYWllM20xdGg1d3NiU3dyZkJHRzA5b2VsSGRuTl9r?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
+      "kept_feed": "Phys.org — all science",
+      "kept_link": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html",
+      "dropped_title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin - Phys.org",
+      "dropped_feed": "Google News — ocean",
+      "dropped_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYTFudDBnV2ItMHo2ZEFoTHlrN05sZjlmbHNMSGhZWUlpZm92VmFLa1hZMUFHdFBWUFNzWVdpR2JmNDlMUkZVX0FxX0V4TUh6cXp4WVM4WnRZc004bDN4VGJQdXZSNFh5clFPeHZvblRMcWdiRE5MT2JoSVI4VjJlTWhaSEJ4Rnc?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Somali Airlines back in the sky after 35-year break",
+      "kept_feed": "Deutsche Welle (all)",
+      "kept_link": "https://www.dw.com/en/somali-airlines-back-in-the-sky-after-35-year-break/a-80214189?maca=en-rss-en-all-1573-xml-mrss",
+      "dropped_title": "Somali Airlines back in the sky after 35-year break",
+      "dropped_feed": "Deutsche Welle Top Stories",
+      "dropped_link": "https://www.dw.com/en/somali-airlines-back-in-the-sky-after-35-year-break/a-80214189?maca=en-rss-en-top-1022-xml-mrss",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Pisces astrological prediction for December 14, 2026: A conversation with a knowledgeable person may give your plans more direction | Astrology - Hindustan Times",
       "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LUEJOeTdOY2I4Vk5fenJmUDg1TTlhejhsSkh5dkVzVURnY1laaThoMExoUXVnNjFDc1NZaldJVWg1LXI3QzZOU0pmUHE2X1VLU3J6cWk2dkN5UmxhVGh0SEhVc3hoXzFlaTJuSUZiMndhVXBiLWdCYTRpSzg?oc=5",
-      "dropped_title": "December 13 Birthday Horoscope 2026",
-      "dropped_feed": "Cafe Astrology",
-      "dropped_link": "https://cafeastrology.com/birthday/december13-2026.html",
+      "kept_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNUdkZmtZdDVpeHpSRU1mOWxpQ3hvQ04yTVNpRUdvbTRxUk5Kc3ljcWpkRzhXQXpONDlLLV81WVNrVVI4ZWtxR2JwUHpDclBXUlllcmVnRTk5WjlKYkk2Qkp4eHQ3SHZsSFREZW95X0lCMFkxYlBuek1hSjZoSDl3RnRXVVdpRFpnRzdrNUI2OWg3d3dXNUQtcUVUbk1KMWZoeUNXVU9nQmVpYnZBRUF2RlNmQU1fbFhOVG1tUG16Sy3SAcYBQVVfeXFMTWNlRVhaUkZHanUwcVhWUzlZQXFBWi1LMTk3bFVfTlJ6Q2VoWkkycUEzY2k1R19wT0Fnd3BvcU5wLUZCV0xPVksyZ0dRNzNYalBGdjVVU3M2dUVlSnYyUkFQandZV1JUeTNaZzV3Y2M2aDhGV2dvOUNHN0dhOC0zZU1NUHdGaTdna1hWQXJSTDdoR0Zud00yNjFuN0lZNUJJaHZKSDhqdlNGalVqaXo5NVpFWHJZYnNzZzEtR3d0NEhWTEt3eXp3?oc=5",
+      "dropped_title": "Capricorn astrological prediction for December 14, 2026: Your spouse is likely to help with family matters, making a shared responsibility feel easier | Astrology - Hindustan Times",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQODNUR0Q4UVJHaTJNNUFpd3FjMzZ2b1R3cVRXeHFEZ3BnbWpKa0VPM1pkdzhSbWNRQzRPTm00eVlQd0s1RUNXLXJsdENJdms1eFNXV3ZVMXdWM2d4dmxTYklCZ0FYZWRoOENHMFJBRFFpSnVaQ2xpRkhZMmRicFBPMHk3eG01Njd4cVNyd1ZWOWNmWjZTN0NSbkhJUlduWXpmc2pxZWN2NVhLc3M2T204b3hZeUxtdHNRYmJNeXZ3R2xkZ2FU0gHKAUFVX3lxTE5NU3RROGhwUnlNWUxaNmdlVjNuM1R3MVg4aDFmTVNlWFRGRHlUa0VDaFVDODB3TC1pMU1ZdDBlYmZrMVJGUWdMSmFmbi0wXzkyOEZIWFlMeGRXZHptMWdCX1ZkTFFwWWIycFYxcUF6eTNQSmxNaHc1T1c1QWNoNkFBRlYxS0xWcU1uU1JLVnJVSVFad3NaYkJWTElmMlgwTGZvQVRVdEs3MTNHMDdRbUgzcDliNXVUZXlyLUs4NlBSZFNjaVJ1RVhoQ1E?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Pisces astrological prediction for December 14, 2026: A conversation with a knowledgeable person may give your plans more direction | Astrology - Hindustan Times",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNUdkZmtZdDVpeHpSRU1mOWxpQ3hvQ04yTVNpRUdvbTRxUk5Kc3ljcWpkRzhXQXpONDlLLV81WVNrVVI4ZWtxR2JwUHpDclBXUlllcmVnRTk5WjlKYkk2Qkp4eHQ3SHZsSFREZW95X0lCMFkxYlBuek1hSjZoSDl3RnRXVVdpRFpnRzdrNUI2OWg3d3dXNUQtcUVUbk1KMWZoeUNXVU9nQmVpYnZBRUF2RlNmQU1fbFhOVG1tUG16Sy3SAcYBQVVfeXFMTWNlRVhaUkZHanUwcVhWUzlZQXFBWi1LMTk3bFVfTlJ6Q2VoWkkycUEzY2k1R19wT0Fnd3BvcU5wLUZCV0xPVksyZ0dRNzNYalBGdjVVU3M2dUVlSnYyUkFQandZV1JUeTNaZzV3Y2M2aDhGV2dvOUNHN0dhOC0zZU1NUHdGaTdna1hWQXJSTDdoR0Zud00yNjFuN0lZNUJJaHZKSDhqdlNGalVqaXo5NVpFWHJZYnNzZzEtR3d0NEhWTEt3eXp3?oc=5",
+      "dropped_title": "Libra astrological prediction for December 14, 2026: This is a favorable day for a property purchase if one is already on your mind | Astrology - Hindustan Times",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMm42Wk9YdWFVeDNaZnFMUklaRnQ1b180YWE5TUktWE1VbW9hN3MyLTQ5MEFxM0NyZlBXRVdya1kyTU5uaUVNUTRlUXVGdVVaZlBCeENZRDJOSXo1Z1lVQ2h1ZnUzNkhFZGdTcDdaRWgyQ21NRlZIcGRCLUJ1a3Y3TWUzUGNsdHVNcl9FSVctZ3B5VHNRaTRKdzBENU1qb0h4Rks0SUVEUWJvcS0xMHdXbnhNZ243ZlVEbmdXcUctQdIBxAFBVV95cUxQSE8yQU5WU1QyNjZETTNxNURPSS02bGZzTzNidkNGdENuSnhFQUpLZjdERjhHcGQ5YW9fQnlya0xLMklSdkREUU5Ld1ZLdmNrejZ6SmZGM01DZGtIMXZrckJBZ0wtZHp6OXJaLTVEMUo3YU9kUjlEd2tYeXJ1bmE0Q1hOWVhyLWp0U05pekxhbEIyTUgtRUlObUFTY2JUMVRUd0REN2ZhdXBEalVmRGtNLVlTNlBISEFlVnVZUmpqcUtPWENy?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Pisces astrological prediction for December 14, 2026: A conversation with a knowledgeable person may give your plans more direction | Astrology - Hindustan Times",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNUdkZmtZdDVpeHpSRU1mOWxpQ3hvQ04yTVNpRUdvbTRxUk5Kc3ljcWpkRzhXQXpONDlLLV81WVNrVVI4ZWtxR2JwUHpDclBXUlllcmVnRTk5WjlKYkk2Qkp4eHQ3SHZsSFREZW95X0lCMFkxYlBuek1hSjZoSDl3RnRXVVdpRFpnRzdrNUI2OWg3d3dXNUQtcUVUbk1KMWZoeUNXVU9nQmVpYnZBRUF2RlNmQU1fbFhOVG1tUG16Sy3SAcYBQVVfeXFMTWNlRVhaUkZHanUwcVhWUzlZQXFBWi1LMTk3bFVfTlJ6Q2VoWkkycUEzY2k1R19wT0Fnd3BvcU5wLUZCV0xPVksyZ0dRNzNYalBGdjVVU3M2dUVlSnYyUkFQandZV1JUeTNaZzV3Y2M2aDhGV2dvOUNHN0dhOC0zZU1NUHdGaTdna1hWQXJSTDdoR0Zud00yNjFuN0lZNUJJaHZKSDhqdlNGalVqaXo5NVpFWHJZYnNzZzEtR3d0NEhWTEt3eXp3?oc=5",
+      "dropped_title": "Virgo astrological prediction for December 14, 2026: Businessmen can consider taking a major decision; a calculated risk at work is favored | Astrology - Hindustan Times",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdHdMcHNieG1wdHV1a0xyX2gxazNXMWR4czNpaGNFLW1EZTFmSkxOLWp3RFZyZUl1R2NpVWRrWVlqRlFuZ21pYnVjRjl4MGpWdnNSZEVXUnRucTVsSEdkVjh1ZkZSZkFaSV80SlBkOVdYVUxEZEFaZEQ4VGtZNnhLRmRXdzRkRjdxU19vdnBYR2xDX0o4NF9Yd294NzFEN2taQmlPMVJqVlQyUFVxaTZKVEJYSVZOczVlRUpiZ0xNSdIBxAFBVV95cUxNRGg0RVg0aXUzVlFsNno1SHlIcm15aHFuMGNJekdmaDlaNzEzVW1yVGNObFQxVWZGMktjMUJJcGNrZVBJZENoNWRIcVY2Zm5TWlpnTGVVSjgxQWlReW1ZRzRCQml0X3NITUNqSTRvd1dQRUpkakw2WTg2S3hxWGpROGhyZ2M3S19jQ2tndkNDN1FweFVCbm9qMlhsYUUtbVJaR1MwNWlqUHk5d1JPcDcxanB0a2thamdWd2ZwYnlHQ1dZTDY2?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Pisces astrological prediction for December 14, 2026: A conversation with a knowledgeable person may give your plans more direction | Astrology - Hindustan Times",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNUdkZmtZdDVpeHpSRU1mOWxpQ3hvQ04yTVNpRUdvbTRxUk5Kc3ljcWpkRzhXQXpONDlLLV81WVNrVVI4ZWtxR2JwUHpDclBXUlllcmVnRTk5WjlKYkk2Qkp4eHQ3SHZsSFREZW95X0lCMFkxYlBuek1hSjZoSDl3RnRXVVdpRFpnRzdrNUI2OWg3d3dXNUQtcUVUbk1KMWZoeUNXVU9nQmVpYnZBRUF2RlNmQU1fbFhOVG1tUG16Sy3SAcYBQVVfeXFMTWNlRVhaUkZHanUwcVhWUzlZQXFBWi1LMTk3bFVfTlJ6Q2VoWkkycUEzY2k1R19wT0Fnd3BvcU5wLUZCV0xPVksyZ0dRNzNYalBGdjVVU3M2dUVlSnYyUkFQandZV1JUeTNaZzV3Y2M2aDhGV2dvOUNHN0dhOC0zZU1NUHdGaTdna1hWQXJSTDdoR0Zud00yNjFuN0lZNUJJaHZKSDhqdlNGalVqaXo5NVpFWHJZYnNzZzEtR3d0NEhWTEt3eXp3?oc=5",
+      "dropped_title": "Cancer astrological prediction for December 14, 2026: A marriage proposal could bring future plans into discussion - Hindustan Times",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT3Q2bHBRZGtDSTlzR0RjcFlUZHRFOHo1MVhnOXZPd0RBcHZIY1RPa1hjRGRTX3IxS0VHUGRXSUZ5QmxTeHctUFg2ODVJLTFONkI1Tl9JNmg1eHVNUGxDdENaZmN4a0N6Ml8ySzJQNC13eHJxbTJNWjVPTmJvaktrNThReGFQa29wRXJrZmVTXzJ4eUhpRXpING82UHVTUzhicVUwNWljX3dHMnVxUWZBTG5XeGJ0c3BLMllZVUJqdGE?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Pisces astrological prediction for December 14, 2026: A conversation with a knowledgeable person may give your plans more direction | Astrology - Hindustan Times",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNUdkZmtZdDVpeHpSRU1mOWxpQ3hvQ04yTVNpRUdvbTRxUk5Kc3ljcWpkRzhXQXpONDlLLV81WVNrVVI4ZWtxR2JwUHpDclBXUlllcmVnRTk5WjlKYkk2Qkp4eHQ3SHZsSFREZW95X0lCMFkxYlBuek1hSjZoSDl3RnRXVVdpRFpnRzdrNUI2OWg3d3dXNUQtcUVUbk1KMWZoeUNXVU9nQmVpYnZBRUF2RlNmQU1fbFhOVG1tUG16Sy3SAcYBQVVfeXFMTWNlRVhaUkZHanUwcVhWUzlZQXFBWi1LMTk3bFVfTlJ6Q2VoWkkycUEzY2k1R19wT0Fnd3BvcU5wLUZCV0xPVksyZ0dRNzNYalBGdjVVU3M2dUVlSnYyUkFQandZV1JUeTNaZzV3Y2M2aDhGV2dvOUNHN0dhOC0zZU1NUHdGaTdna1hWQXJSTDdoR0Zud00yNjFuN0lZNUJJaHZKSDhqdlNGalVqaXo5NVpFWHJZYnNzZzEtR3d0NEhWTEt3eXp3?oc=5",
+      "dropped_title": "Taurus astrological prediction for December 14, 2026: The day favors putting a considered idea into motion and giving it your practical attention | Astrology - Hindustan Times",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTFY0c2RTYjFzMXRVcDlRX0p5MWhQMF8xMmJacU9sdHpMb3hrcGIxU2JrS0JmMEVJU3pnLXRXbkJteHpFOUxJUWF5QlhoWEZvZEFPcVdleHJQbjdJRWxLaEh2bGxyc2hNVnlOb0staGlXd2JuamJ4YVVmOEV4UUI4SlVZVVNwRXlHMk9GWXdmSnBtcjZRRjM5ZmZqYVVxWEU4cm5PdFB0RGxOUGVLaE45YUtxUHFmdU5HVU1wa2dnbU3SAcYBQVVfeXFMTU40Qy1iazhHMTdRNGdtOHBReWsxdnJVRlNlM1RUVFplWTUtbjRxOVNsakpCenI1TVN2QjREcEdyWXFPSTlncnVTTE1BeFM5UFNrRWZTcEc5M3haUExodENvZVg3d2pFcEZtNWdlelFhdllkT0dxXzJWT1c4REFQU3VUSGhyN0FnaXU4SnBlWjdzOHhxMEFDclViX3YxSmVreUVWaC05X0ZFVlF0WkVyVFhMMndiRTNnRGxfU01tTk51d3NVLVF3?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Pisces astrological prediction for December 14, 2026: A conversation with a knowledgeable person may give your plans more direction | Astrology - Hindustan Times",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNUdkZmtZdDVpeHpSRU1mOWxpQ3hvQ04yTVNpRUdvbTRxUk5Kc3ljcWpkRzhXQXpONDlLLV81WVNrVVI4ZWtxR2JwUHpDclBXUlllcmVnRTk5WjlKYkk2Qkp4eHQ3SHZsSFREZW95X0lCMFkxYlBuek1hSjZoSDl3RnRXVVdpRFpnRzdrNUI2OWg3d3dXNUQtcUVUbk1KMWZoeUNXVU9nQmVpYnZBRUF2RlNmQU1fbFhOVG1tUG16Sy3SAcYBQVVfeXFMTWNlRVhaUkZHanUwcVhWUzlZQXFBWi1LMTk3bFVfTlJ6Q2VoWkkycUEzY2k1R19wT0Fnd3BvcU5wLUZCV0xPVksyZ0dRNzNYalBGdjVVU3M2dUVlSnYyUkFQandZV1JUeTNaZzV3Y2M2aDhGV2dvOUNHN0dhOC0zZU1NUHdGaTdna1hWQXJSTDdoR0Zud00yNjFuN0lZNUJJaHZKSDhqdlNGalVqaXo5NVpFWHJZYnNzZzEtR3d0NEhWTEt3eXp3?oc=5",
+      "dropped_title": "Aries astrological prediction for December 14, 2026: Business orders could arrive easily from different sources | Astrology - Hindustan Times",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZkhUV3F1UGdoa1lqNGhPRUI4WTYzSGZhODQ2VldFWC1zWXIwWWVPQnl4dXdIRTg2WTZPMDBCbWVEUjFlNVYyc2p6Mzd0aHFGNDBZSGE3ZHhSVjRMZmI2MURhRzV1LVI3VU5sUVBKU2hFQ3NNTDF1c2ZERXozcFVZUllFWU01bnBLNnhxUFQ4TXVCanVXZkFreW9QOWxmRHUzLUt1ZFBEZU1RWHVaZ0J1V0VKa0FiNVVlWHc2dUN1RdIBxAFBVV95cUxNeG4tM2JZTVhsbXFSeDVhSHRzajVwcTlVSHRQUGRkeEJSVFlBZDlUbmZEd2cybUt6LUlVUkhRS1NwcmJ4ei1TQ0pUQTFwY0pFNnJHSHdnUU9zektpaVlhb3pBa0lrWnlwNWd1dVNrdWpFX0F0SXN4eUNGN2RQTk5DQlRHQldDZmU1MHJUUDBUZnYwUTkwc0VVbXo3T0h0MUpSRV8yd2NyTkVyUjVIVDNBLVoySzhIcDNHQWxmdGstT19zN0xJ?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Microsoft Has Broken Its Own Cloud Again - This Time Azure Storage, And a Dozen Downstream Services",
+      "kept_feed": "Slashdot",
+      "kept_link": "https://slashdot.org/story/26/12/14/0244215/microsoft-has-broken-its-own-cloud-again---this-time-azure-storage-and-a-dozen-downstream-services?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "dropped_title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
+      "dropped_feed": "The Register",
+      "dropped_link": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
       "signal": "title-similarity"
     }
   ],
-  "articles_written": 280,
+  "articles_written": 281,
   "excerpt_over_limit": 0,
-  "images_logged": 204,
+  "images_logged": 187,
   "images_usable": 0,
   "images_hero_eligible": 0,
   "terms_breakdown": {
     "full_text": 2,
     "abstract": 0,
-    "excerpt": 278
+    "excerpt": 279
   },
   "topic_breakdown": {
-    "Archaeology & Ancient History": 1,
+    "Archaeology & Ancient History": 0,
     "Arts & Culture": 0,
-    "Consciousness": 8,
-    "Contemporary Spirituality": 1,
+    "Consciousness": 6,
+    "Contemporary Spirituality": 2,
     "Energy & Sustainability": 0,
     "Environment & Climate": 2,
     "Futurism & Transhumanism": 0,
@@ -680,15 +767,15 @@
     "Mindfulness": 0,
     "Nature & Wildlife": 0,
     "NBIC": 0,
-    "Near-Death Experiences": 1,
+    "Near-Death Experiences": 0,
     "Oceans & Marine": 0,
-    "Paranormal & Psychic": 2,
+    "Paranormal & Psychic": 0,
     "Philosophy & Ethics": 0,
     "Physics & Preprints": 0,
-    "Science & the Future": 257,
-    "Space & Astronomy": 4,
+    "Science & the Future": 266,
+    "Space & Astronomy": 5,
     "Technology & AI": 0,
-    "UFOs & UAPs": 4
+    "UFOs & UAPs": 0
   },
   "articles_without_topic": 0
 }
