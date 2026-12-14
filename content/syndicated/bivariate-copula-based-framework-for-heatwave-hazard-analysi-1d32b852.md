@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fclim.2026.1987751"
 site: "https://www.frontiersin.org/journals/climate/"
 teaser: "Heatwaves have become a growing concern across India, yet regional differences in their severity, intensity, duration, and joint occurrence remain insufficiently understood. This study analyzed changes in heatwave characteristics and dependence structures across India from 1951 to 2020. We …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/bivariate-copula-based-framework-for-heatwave-hazard-analysi-1d32b852/A-Value-Based-Framework-for-Understanding-Children-s-Cooperation.jpg"
+image_credit: "Lexielailai"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AA_Value-Based_Framework_for_Understanding_Children%27s_Cooperation.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/climate/">Frontiers Media</a> &middot; December 1, 2026 &middot; via Frontiers in Climate</p>
 

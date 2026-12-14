@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fcogn.2026.1969727"
 site: "https://www.frontiersin.org/journals/cognition/"
 teaser: "Interpersonal entrainment is widely held to promote prosocial behavior by dissolving self–other boundaries, yet meta-analytic effects are moderate and shrink markedly when experimenters are blind to the condition. The author proposes a complementary mechanism with a deliberately minimal core: …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/beyond-unison-auditability-and-partner-differentiated-cooper-4b48cc27/Banding-Together-Japan-U-S-Joint-Music-Concert-9569782-.jpg"
+image_credit: "U.S. Air Force photo by Senior Airman Jacob Wood"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABanding_Together-_Japan-U_S_Joint_Music_Concert_%289569782%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/cognition/">Frontiers Media</a> &middot; November 3, 2026 &middot; via Frontiers in Cognition</p>
 

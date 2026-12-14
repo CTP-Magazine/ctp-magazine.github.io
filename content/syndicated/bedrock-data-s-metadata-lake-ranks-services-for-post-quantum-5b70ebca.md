@@ -9,6 +9,12 @@ original_url: "https://www.helpnetsecurity.com/2026/12/09/bedrock-data-metadata-
 site: "https://www.helpnetsecurity.com/"
 teaser: "Bedrock Data has announced post-quantum readiness support in ArgusAI, its AI security and governance product. ArgusAI gives security teams two capabilities for the post-quantum transition. Agent DLP, ArgusAI's runtime data loss prevention for AI agents, stops AI agents from adding services that …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/bedrock-data-s-metadata-lake-ranks-services-for-post-quantum-5b70ebca/Central-Peak-Ring-of-Crater-with-Olivine-and-Diverse-Bedrock-Exposures-ESP-01151.jpg"
+image_credit: "image:NASA/JPL-Caltech/UArizona  modified by Mariagata1959"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACentral_Peak_Ring_of_Crater_with_Olivine_and_Diverse_Bedrock_Exposures_ESP_011512_1750.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.helpnetsecurity.com/">Help Net Security</a> &middot; December 9, 2026 &middot; via Help Net Security</p>
 

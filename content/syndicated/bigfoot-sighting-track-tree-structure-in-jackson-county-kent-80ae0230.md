@@ -9,6 +9,12 @@ original_url: "https://sasquatchchronicles.com/bigfoot-sighting-track-tree-struc
 site: "https://sasquatchchronicles.com/"
 teaser: "KBRO writes \"We visited a property in Jackson County after Charles \"Hawkeye\" found a large, humanlike impression in his driveway while walking to the mailbox. We measured the clearest impression at approximately 15 inches long and 6 inches wide across the toes. We could see what appeared to be toe …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/bigfoot-sighting-track-tree-structure-in-jackson-county-kent-80ae0230/Bigfoot-Sightings-in-United-States-and-Canada.jpg"
+image_credit: "—User:Fiziker"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABigfoot_Sightings_in_United_States_and_Canada.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://sasquatchchronicles.com/">Sasquatch Chronicles</a> &middot; December 8, 2026 &middot; via Sasquatch Chronicles</p>
 

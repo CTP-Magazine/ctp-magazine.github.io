@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fmars.2026.1852898"
 site: "https://www.frontiersin.org/journals/marine-science/"
 teaser: "Short-term avoidance responses of cetaceans to vessels, including faster swim speeds, have been documented for decades. Because faster swim speeds involve greater energetic locomotor costs, repeated vessel encounters could have significant cumulative energetic costs. We recorded acoustic and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/behavioral-responses-to-vessels-do-not-elevate-daily-locomot-5a981824/Florida-Bay-at-Flamingo.jpg"
+image_credit: "Moni3"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFlorida_Bay_at_Flamingo.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/marine-science/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Marine Science</p>
 
