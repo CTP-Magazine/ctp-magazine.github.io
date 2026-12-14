@@ -1716,14 +1716,23 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
       @media (prefers-reduced-motion: reduce){
         .art-slide{transition:none}
       }
-      /* Visions from C-domain — gallery wall on the section page. */
-      .visions-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin-top:12px}
+      /* Visions / Expanding Visions — gallery wall on the section page.
+         Center scroll: the images content area scrolls inside the center
+         column (sidebars and page stay put), on desktop and mobile. */
+      .visions-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin-top:12px;
+        max-height:min(76dvh,900px); overflow-y:auto; overflow-x:hidden;
+        overscroll-behavior:contain; -webkit-overflow-scrolling:touch;
+        padding:2px 8px 2px 2px; scrollbar-width:thin; scrollbar-color:var(--blue-mid) transparent}
+      .visions-grid:focus-visible{outline:2px solid #5ed4ff; outline-offset:2px}
+      .visions-grid::-webkit-scrollbar{width:10px}
+      .visions-grid::-webkit-scrollbar-track{background:transparent}
+      .visions-grid::-webkit-scrollbar-thumb{background:var(--blue-mid); border-radius:5px}
       .visions-card{position:relative; display:block; line-height:0; overflow:hidden; background:#000; border:1px solid var(--border-soft)}
       .visions-card img{display:block; width:100%; height:auto; aspect-ratio:1/1; object-fit:cover}
       .visions-card span{position:absolute; left:0; right:0; bottom:0; display:block; line-height:1.4; padding:20px 10px 8px; font-size:13px; color:#fff; background:linear-gradient(to top, rgba(0,0,0,.85), rgba(0,0,0,0))}
       .visions-card:hover img{filter:brightness(1.08)}
       .visions-card:focus-visible{outline:2px solid #5ed4ff; outline-offset:2px}
-      @media (max-width:720px){ .visions-grid{grid-template-columns:repeat(2,1fr)} }
+      @media (max-width:720px){ .visions-grid{grid-template-columns:repeat(2,1fr); max-height:68dvh; padding-right:6px} }
       @media (max-width:720px){ .gallery{grid-template-columns:1fr;} }
     
 /* Long unbroken URLs must wrap on narrow screens, not run off the page. */

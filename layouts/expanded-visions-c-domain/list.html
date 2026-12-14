@@ -6,7 +6,7 @@
 <div class="module-title">{{ .Title }}</div>
 <div class="module-body">{{ .Content }}</div>
 <div class="module-body">
-<div class="visions-grid">
+<div class="visions-grid" tabindex="0" aria-label="Expanding Visions images — scrollable gallery">
 {{ range .Pages.ByWeight }}
 <a class="visions-card" href="{{ .RelPermalink }}">
 <img src="{{ .Params.thumb | default .Params.image }}" alt="{{ .Params.caption | default .Title }}" loading="lazy" width="512" height="896" />
