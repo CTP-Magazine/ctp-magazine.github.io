@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-14T02:53:19.439293+00:00",
-  "date_checked": "2026-12-14",
+  "generated": "2026-12-15T09:06:16.477663+00:00",
+  "date_checked": "2026-12-15",
   "feeds_total": 772,
-  "feeds_succeeded": 678,
+  "feeds_succeeded": 685,
   "feeds_failed": [
     {
       "num": 17,
@@ -47,82 +47,22 @@
       "error": "ValueError: returned an HTML page, not a feed"
     },
     {
-      "num": 75,
-      "feed": "arXiv — High Energy Physics, Theory (hep-th)",
-      "url": "http://arxiv.org/rss/hep-th",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
       "num": 76,
       "feed": "arXiv — General Physics (physics.gen-ph)",
       "url": "https://arxiv.org/rss/physics.gen-ph",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 88,
-      "feed": "Google News — interstellar travel",
-      "url": "https://news.google.com/rss/search?q=interstellar%20travel&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "num": 93,
-      "feed": "Bing News — UAP",
-      "url": "https://www.bing.com/news/search?q=UAP&format=rss",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 94,
-      "feed": "Bing News — space",
-      "url": "https://www.bing.com/news/search?q=space&format=rss",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 95,
-      "feed": "Bing News — astronomy",
-      "url": "https://www.bing.com/news/search?q=astronomy&format=rss",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 100,
-      "feed": "Google News — crop circles",
-      "url": "https://news.google.com/rss/search?q=crop%20circles&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "num": 101,
-      "feed": "Google News — clairvoyance",
-      "url": "https://news.google.com/rss/search?q=clairvoyance&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "num": 106,
-      "feed": "Google News — extrasensory perception",
-      "url": "https://news.google.com/rss/search?q=extrasensory%20perception&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "num": 110,
-      "feed": "Google News — telekinesis",
-      "url": "https://news.google.com/rss/search?q=telekinesis&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
       "num": 122,
       "feed": "arXiv — Computer Science, Artificial Intelligence (cs.AI)",
       "url": "https://arxiv.org/rss/cs.AI",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "num": 139,
       "feed": "Undark Magazine",
       "url": "https://undark.org/feed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "num": 147,
-      "feed": "Google News — marine biology",
-      "url": "https://news.google.com/rss/search?q=marine%20biology&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "num": 224,
@@ -140,6 +80,12 @@
       "num": 259,
       "feed": "Mayo Clinic News Network",
       "url": "https://newsnetwork.mayoclinic.org/feed/",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 276,
+      "feed": "Climate Home News",
+      "url": "https://www.climatechangenews.com/feed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
@@ -179,16 +125,16 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 383,
-      "feed": "arXiv — Computer Science, Cryptography and Security (cs.CR)",
-      "url": "https://arxiv.org/rss/cs.CR",
+      "num": 483,
+      "feed": "The Robot Report",
+      "url": "https://www.therobotreport.com/feed/",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 386,
-      "feed": "The Cool Down",
-      "url": "https://www.thecooldown.com/feed/",
-      "error": "TimeoutError: The read operation timed out"
+      "num": 525,
+      "feed": "Robotics Business Review",
+      "url": "https://www.roboticsbusinessreview.com/feed/",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "num": 531,
@@ -567,215 +513,218 @@
       "feed": "Neurotech Futures",
       "url": "https://neurotechnology.substack.com/feed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 710,
+      "feed": "Kaspersky Blog",
+      "url": "https://www.kaspersky.com/blog/feed",
+      "error": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+    },
+    {
+      "num": 730,
+      "feed": "U.Today",
+      "url": "https://u.today/rss",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
-  "items_fetched": 11501,
-  "duplicates_removed": 392,
-  "near_duplicates_removed": 19,
+  "items_fetched": 11659,
+  "duplicates_removed": 374,
+  "near_duplicates_removed": 18,
   "near_duplicate_groups": [
     {
-      "kept_title": "US chip curbs push China toward self-reliance, quantum computing focus - Crypto Briefing",
+      "kept_title": "The Sky Today on Tuesday, December 15: Vesta slides through Cetus - Astronomy Magazine",
+      "kept_feed": "Google News — astronomy",
+      "kept_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT3JLcWpPQldtUGhjNk42eDlDWmdodmdqRXpVVl9HU3FMb0JocVA1emc4MklHYnd6Z2hRZGdLUnRIRk44TGs4SU1kZzhUeVhrVzYzYzdhZ2ZYSEhoTWw1b0VEOW93a0ZZTGVLRFI5ZTh3NDdvTVVNMHRrZEZOUjVidw?oc=5",
+      "dropped_title": "The Sky Today on Tuesday, December 15: Vesta slides through Cetus",
+      "dropped_feed": "Astronomy Magazine",
+      "dropped_link": "https://www.astronomy.com/observing/the-sky-today-tuesday-december-15-2026/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "QMill Joins UK Quantum Computing Consortium FabriQ - The Quantum Insider",
       "kept_feed": "Google News — quantum computing",
-      "kept_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMTZEdHM1enJqTlVHdldoYzFJTzRmYXVtZVRKM0ZaVXlfalhDR1ZjLXVGckkwSjdjUGVmcGsxYTNvTExZYVUxeXhVM2NFcHZzUU9kU3VCdUlUUjN0MTJPS0tfQUFrLXowVGpERjZRMFRhUk85ckxvQk9MTkF2Vl8tQ3VSUkZvQ3AxZUNuYXBOVllmbV9jZHY0Mmt4bkREZw?oc=5",
-      "dropped_title": "US chip curbs push China toward self-reliance, quantum computing focus",
-      "dropped_feed": "Crypto Briefing",
-      "dropped_link": "https://cryptobriefing.com/us-chip-curbs-push-china-toward-self-reliance-quantum-computing-focus/",
+      "kept_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLXkzXzc1YURDT0lVSVVsU3M0TGtFRnVwckFrcTVzN1Q3REotY1NXWWtQV0k3ZTFQaDlDeXJJWnZQQXRsWnpoSTFyMlRfV0wwdGpFWDliNWRLVnhOSDFmckxhMGhyMHNadnlFZkNNUFQ0QjhXeTlEUGF2czV3SXp1bWFoSXQ0R1RsSXc?oc=5",
+      "dropped_title": "QMill Joins UK Quantum Computing Consortium FabriQ",
+      "dropped_feed": "The Quantum Insider",
+      "dropped_link": "https://thequantuminsider.com/2026/12/15/qmill-joins-uk-quantum-consortium-fabriq/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Operation Christmas Drop 75: Where the ocean meets the mission [Image 2 of 3] - DVIDS",
-      "kept_feed": "Google News — ocean",
-      "kept_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdTJ6em1LTVVoYkI0ZzBpNGVaMW5pemxXaVNCTXlYTGZnV3VDM3JqVzRyX3RHblNmbV9vZDdzZFp6ZF9KMll3LVNZZHVLR1ZkWTJNa3BZZ0gtLWl2VHBMRDVIaDh3cWR4d2tQSDRrb3lpTnBtREU5SWFzTmxPQnQzVjYxT3FGcEJJLXpfeHNNNW8?oc=5",
-      "dropped_title": "Operation Christmas Drop 75: Where the ocean meets the mission [Image 3 of 3] - DVIDS",
-      "dropped_feed": "Google News — ocean",
-      "dropped_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObFZIaW41WTIwN1g5ZGJOSDlhUU9CRFlpbTBZbTlDLUtDOXphRnRZOThOaFFsZU9ZekpVeU0xamxVdVNqZ21ZUElBOWxBeEdHVEU4U1prQnV2NUtfeWoyVmJZZ1B4WlctaWVXa0xHOW95NGpFR3BwZGIzRk1sUzI0QjFzWFE4cXFzZ0E5aWZWamQ?oc=5",
+      "kept_title": "Germany news: Far-right state premier to set out agenda",
+      "kept_feed": "Deutsche Welle (all)",
+      "kept_link": "https://www.dw.com/en/germany-news-far-right-state-premier-to-set-out-agenda/live-80226710?maca=en-rss-en-all-1573-xml-mrss",
+      "dropped_title": "Germany news: Far-right state premier to set out agenda",
+      "dropped_feed": "Deutsche Welle Top Stories",
+      "dropped_link": "https://www.dw.com/en/germany-news-far-right-state-premier-to-set-out-agenda/live-80226710?maca=en-rss-en-top-1022-xml-mrss",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "RhymeQ Joins QuEra Quantum Alliance - The Quantum Insider",
+      "kept_feed": "Google News — quantum computing",
+      "kept_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ2pJMnJlNFpCVDNEWW1iUTRLeHFOeUhDd0VIYWVlYkRvdzVHLU56cDJGZU5UNllVQjU0N2xpR0gxdWV5RHpSbUY3OFhyVllfTElNaUd0OUdxaEV1UWpBd0ZrWDZqV3RVel9BS0pXdWxkWkxRRmRrUGp4RXBwQ3dzZ1Bkdw?oc=5",
+      "dropped_title": "RhymeQ Joins QuEra Quantum Alliance",
+      "dropped_feed": "The Quantum Insider",
+      "dropped_link": "https://thequantuminsider.com/2026/12/15/rhymeq-joins-quera-quantum-alliance/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Maybell Quantum Partners with SDT to Expand in Asia - The Quantum Insider",
+      "kept_feed": "Google News — quantum computing",
+      "kept_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNm1UMW9oVFhEQW5PdkpBS1hKdUZhMGJQaVZ0YWhibDdIQVNnNTZkMlpQNEstNlNybWRTOVNyQ2xFdGFUVFdLTk01ZkpZaWFsQlBCZDgyTVlGOXY3Q2pkOFNLN2VJazBNbDhMZXJNRXE1U0VVOGUxN2YzNGxQLWRkVkJmbkU?oc=5",
+      "dropped_title": "Maybell Quantum Partners with SDT to Expand in Asia",
+      "dropped_feed": "The Quantum Insider",
+      "dropped_link": "https://thequantuminsider.com/2026/12/15/maybell-quantum-sdt-asia-partnership/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "QMill Joins UK Quantum Computing Consortium FabriQ - The Quantum Insider",
+      "kept_feed": "Google News — quantum computing",
+      "kept_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLXkzXzc1YURDT0lVSVVsU3M0TGtFRnVwckFrcTVzN1Q3REotY1NXWWtQV0k3ZTFQaDlDeXJJWnZQQXRsWnpoSTFyMlRfV0wwdGpFWDliNWRLVnhOSDFmckxhMGhyMHNadnlFZkNNUFQ0QjhXeTlEUGF2czV3SXp1bWFoSXQ0R1RsSXc?oc=5",
+      "dropped_title": "IQM Selected to Lead GBP 14 Million Quantum Computing Consortium as Part of UK Government’s ProQure Program, Announces Plans to Open a New R&D Hub in Edinburgh to Support the Project - Yahoo Finance",
+      "dropped_feed": "Google News — quantum computing",
+      "dropped_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSVNfSEZIRW03cTFDczVNejkyQU83d0RyN0NDbnBISjNOQnRRZHRvZDlsemFqZmViRkdIekhCSlVZS2RWZG12N0ZFN1FIZWhkc1ZBVzRqaXhMUHdjYTlWRFN3VnpDa0hYXzVTT2NnWHNSRDAwYTU2VmJVVDhNT1pORHBrb3VoRENGNVowVGpoeVl6UQ?oc=5",
       "signal": "aggregator-event"
     },
     {
-      "kept_title": "World leaders prepare for G20 summit in Miami",
-      "kept_feed": "Deutsche Welle (all)",
-      "kept_link": "https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236?maca=en-rss-en-all-1573-xml-mrss",
-      "dropped_title": "World leaders prepare for G20 summit in Miami",
-      "dropped_feed": "Deutsche Welle Top Stories",
-      "dropped_link": "https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236?maca=en-rss-en-top-1022-xml-mrss",
-      "signal": "title-similarity"
+      "kept_title": "QMill Joins UK Quantum Computing Consortium FabriQ - The Quantum Insider",
+      "kept_feed": "Google News — quantum computing",
+      "kept_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLXkzXzc1YURDT0lVSVVsU3M0TGtFRnVwckFrcTVzN1Q3REotY1NXWWtQV0k3ZTFQaDlDeXJJWnZQQXRsWnpoSTFyMlRfV0wwdGpFWDliNWRLVnhOSDFmckxhMGhyMHNadnlFZkNNUFQ0QjhXeTlEUGF2czV3SXp1bWFoSXQ0R1RsSXc?oc=5",
+      "dropped_title": "IQM Selected to Lead GBP 14 Million Quantum Computing Consortium as Part of UK Government’s ProQure Program, Announces Plans to Open a New R&D Hub in Edinburgh to Support the Project - AFP.com",
+      "dropped_feed": "Google News — quantum computing",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLW8zek9sZUhiam9TazZpaklhUDdmNWF2MWNTbkJtY1N2T1c5N2VxLTRPRTRodUtKaFF2VlltTTBPZHVSandmUjZQN2xQMTdTVmdHZXhUSDVUT3p5dUNQbkNLaHFZblVHSXR4aXpzMVZnZ1ByVmFlZHhIREV1R1ZBNVZyT1VYaGcyMVRrTHdtdVB4N3RzSngwZDFmOVk2RHpENmxVNlBqWE42UzVIc2dTakJrUHIwbDJPVEE?oc=5",
+      "signal": "aggregator-event"
     },
     {
-      "kept_title": "Elephant deaths raise alarm over Kenya’s shrinking wildlife habitats - Al Jazeera",
-      "kept_feed": "Google News — wildlife",
-      "kept_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcWlPSkFKeVNIVEdrNDZOS3pQdmhJeHJKRHBCa3ZQckhZdVdrc2o2VkFvYld0QmpEb2htbm1HelhEWXFNeTQ2MVNwRVRTNENDT0Nva0tGU29qZDN4SmdjRjczM1pkWlNyTlpzVG9oakhsakJlb3ZOTEItWWZQR2NjWnl5RUpHM2o1VTFtMUh5V2VWbDNwNjhJd0hxQ0JPMFVsdU90enYzYnJEZGpaaWfSAbMBQVVfeXFMTzVENEluN1h3S0daUmJzYnJqTnlIUWNuWlI5eGhxTWFKVERjWjVBU040aE5QRkhnLWxGTDlzQzlxUVhhWlgxRllhdlhyOE1kZi1LSVhZdGZnUDhTOHZmV1FTR3NpZTV3VkZVVHhGazdxYUFENlpkM1FFUjFKV2ZCcVZYRVFkWHRNemdOc0EyQkpnQjlZeHBUVVl2S3NDRVlFTS11WTZ5WGRpZHBVcEJtX0FyYjQ?oc=5",
-      "dropped_title": "Elephant deaths raise alarm over Kenya’s shrinking wildlife habitats",
-      "dropped_feed": "Al Jazeera",
-      "dropped_link": "https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats?traffic_source=rss",
-      "signal": "title-similarity"
+      "kept_title": "UK cuts green hydrogen-based aviation fuel targets by 75% - gasworld",
+      "kept_feed": "Google News — green hydrogen",
+      "kept_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMHR6UHkzQ3lQQ0wzM3A4ajh3M3FadFZNaUZKRnlsbkx6UXJxTi1FbTFTSnUtR3pLMmhYOVNHWVluYXh2TlgxcTd6OUJzNDIyeEZ3WkN4M0VVU0NsN3Niel85Xy1qQl9nSzl0QzRnWUF0NllxRVNxRTRCUElVN2JpUGdQYVQ5TWNzcUhOZGFzOFp5eW10ejJZTl9vSkZibF8wemFVRHkyMA?oc=5",
+      "dropped_title": "Hydrogen Plant Green-Lit for Old U.K. Nuclear Site - Industrial Info Resources",
+      "dropped_feed": "Google News — green hydrogen",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdThOWDF4UkJncWYwNEFDR3VpYkRaZTl4QlNUSWJhSU5aRW9wQjc0RTZ6ZG9FaW9HWDVkclRFN0tKbHg1UC1sTlp0dGZKRV9hTHRCTl96cmlmdERrZmZ3SGl1ZzZ4ODJsWUJmTUdRWVhfcU9LMk52c25MdGxxMkNuQ1VuVjhKTVNqMHowekEweHF0cUgtWExUZWcwSG1uQVJEalE?oc=5",
+      "signal": "aggregator-event"
     },
     {
-      "kept_title": "DistroWatch Weekly, Issue 1203",
-      "kept_feed": "DistroWatch — News/releases",
-      "kept_link": "https://distrowatch.com/13072",
-      "dropped_title": "DistroWatch Weekly, Issue 1203",
-      "dropped_feed": "DistroWatch — Weekly",
-      "dropped_link": "https://distrowatch.com/weekly.php?issue=20261214",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Study connects dog and human longevity patterns",
-      "kept_feed": "Phys.org — all science",
-      "kept_link": "https://phys.org/news/2026-12-dog-human-longevity-patterns.html",
-      "dropped_title": "Study connects dog and human longevity patterns - Phys.org",
-      "dropped_feed": "Google News — longevity",
-      "dropped_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14MDMtTmpnR0xfWThMZnoyNlNqS0pNWnZJbE9UUEJ0cERhYjh1MTY2Rjc0ZC1RWTcxNkw1TExNXzRicnpxdW5LTGZHVmVNcGtJVVNEanB0dE5MY28xc2JVWEctdXFWS1hiZzNaMVlIYnk?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets - Spaceflight Now",
-      "kept_feed": "Google News — space",
-      "kept_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2JlaVNlRTVZX1NoR0x0aGhNaFc1elhvYTg3c0o2TnhNRVJHSHVUNnNnRTNQLWdITmplOVBzQWhNMFJwOUN2T1VKMXJJdUIwUGZGT1ZoUW5hNDg5cm1veEgzeEQ2ZHFfU3FCLTlBaW5wSGdpU1BQU3dLZVMxWXZUalNGc2RqVmhFY0R2bXEzd29jTm9XNVBTdDF5X3FxUVgwaWNoei1nRTA1dDlJeWRXeV9WYWdmY1Nhc20zMWt1cHVMMzJFQ0pYSkhhRmJLUQ?oc=5",
-      "dropped_title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
-      "dropped_feed": "Spaceflight Now",
-      "dropped_link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Santa Fe activates ‘Code Blue’ cold weather measures - KOB 4",
+      "kept_title": "Extreme weather continues and intensifies - Journal-Patriot",
       "kept_feed": "Google News — extreme weather",
-      "kept_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORlg0Tmp4WWd5NjdGbnlKVTFCYU1lQjQ1UUN2N1lyLTZMME00dVBhSXRxZTVOTEt6UV9OVlZ0QXBvdU90VDhNVkRBNGY5WHB5OUlLVE5JaEZvUXA5UkJVdXFTT2dVVXdDSElGVjY2S1lYc2dlekF0UU5HWTdHUWJxQnZaSGVldkdOSzlHZ1VB?oc=5",
-      "dropped_title": "Code Blue issued in Santa Fe due to cold and snow - KOAT",
+      "kept_link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRjV1Z1ItOGVkY2RUcEtGcUEwRGJPNlQ2MTAwSXpBdUJoRldBVXVMTTJneXI3NUFSYnIwaThNSlhjRGpaX21VYUJGVEtwb3lreGFNR2tjOHgxTDB6NjhhNGtmcDlYbk1CajZGUTFzV3dtRmgzVkl5MHkxVGdnV2JlQkNZSDdldVpOMnEtMHNMd1RUZ01ZTlFjOHNJQ19sdGdUYU9sR1J0OGdvcFNIQXdxYUx0YXMwM1hJaVJsanIwYll0TDRCcGRKOGpn?oc=5",
+      "dropped_title": "Delta’s three extreme weather shelters to stay open Monday, Tuesday nights (Dec. 14 & 15) - North Delta Reporter",
       "dropped_feed": "Google News — extreme weather",
-      "dropped_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUk9JaXVUamFWRkhXS3VPM0tUcmdFNkNoQVJVNlRLMXNfc0trcERUbmtpeTVuQnpLdEdZWVlrU09SQmlsUjZhdzd6VXREZUNTdHhOcDhPTFY3bE1oU3pQY3dUMTVYb1U2Z2N5SWRiR25BQXRrbjFlcmgxcjFPYzNOUi16NzlSQk5lTWpKMU9XTTI?oc=5",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZUxZREdTUVlMZEVJWFZORVFESnVFczR3Vy1VWGM1U25hNE1Oa3F3S0dOdkY4Y2pnUFZ1VXF5azUyNDdDQTBUYkNxeVo5eENVNGxuTjJYeUJwYWJzN1V3dGZDWElwZG5rUEsxLXh0eTFab2h4WEozLUUwRWpqRy0tdnRRM0FlM2Z4UGlxUjJIbl9rLU5JUVpoMS1KdHFTUF9DS2t0RHZaMW9DWnl4a3lzTTZzUTFfN3A2VnNpUE1jaks3cG8?oc=5",
       "signal": "aggregator-event"
     },
     {
-      "kept_title": "What COP31 did (and didn’t) deliver for young Bangladesh climate advocates - Mongabay",
-      "kept_feed": "Google News — climate change",
-      "kept_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSG1WMXZVU0xZYjNvbGpxVTVYNGhLck92VWdRaFdXM1lWdDlBWktKTF8yb3RWeWJpeXJtZm1pWmRGUTZFZDh6MzNYZ0c5X0dhQTFVaXFrUjgxNjZFTk9Dbm9feXFfcXd3eGJrZ3NWNHZpUk1PN2N4M3BVdUlCTDNEUkFKc1VYc0NlQ1ZYamV4T0M1M2lhdU5KMFBVRHlGbVFCakdKYTBkTGNKQdIBrwFBVV95cUxOYkFGU3dZQ2NMcFVSS0daWU81RFA0Ni1NQTlIVV8xZWFNTnlKWjB0ZHh2UU9PTXJ3WTRiRk1XS1JNa0hNWmd2dUcyN3JUcUROZURXcHhXNVlXVVhySEZyZlJ4SmZVWDlyV1ZSZ0g4TGRhVENFRk05OTg5Mmo4Q3VFRmUwcWZXMi1yenFNdFpKR2NhMjFybGVqa2RmZnIzcXhDRkdjM0J0SERZRGVjRUt3?oc=5",
-      "dropped_title": "What COP31 did (and didn’t) deliver for young Bangladesh climate advocates",
-      "dropped_feed": "Mongabay",
-      "dropped_link": "https://news.mongabay.com/2026/12/what-cop31-did-and-didnt-deliver-for-young-bangladesh-climate-advocates/",
+      "kept_title": "Surplus solar, wind power could reshape US industrial energy use - pv magazine Global",
+      "kept_feed": "Google News — renewable energy",
+      "kept_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTERnNGk0LThhVENFaDRQbTNPVkFzNXI2SDk3eWNraXIwa3lOejJOR1E5OTRCSHktc19rQXhTUXJJWVRjZE5GZVE3czExb1AwaDR1TkJVeVQ4MkY3TTVfN1ZVdzNPWWJWWjVNVnpMNFJPTTlRazB5QTE4d1lEb1FMbGdxaDdOdGZzZnB3bnc1YUZ1b1d5dmtfRTI5VThWakRaODdOOEN3?oc=5",
+      "dropped_title": "Surplus solar, wind power could reshape US industrial energy use",
+      "dropped_feed": "PV Magazine",
+      "dropped_link": "https://www.pv-magazine.com/2026/12/15/surplus-solar-wind-power-could-reshape-us-industrial-energy-use/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Spiritual maturity of students fuels ‘explosive’ growth in UPIKE campus ministry life - Kentucky Today",
-      "kept_feed": "Google News — spirituality",
-      "kept_link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZGFOSzZhM25Kek5pQVkxRkpEOXVNd0NKX2FqaDdxanBxYU1SV1N1U1lxcnl6UG1UdWc1dnNOZ01YcXVJQzRFRnhvNlpYdGkyZEVpWkhxYm90VnFRUFNnalh6VFVsa1JaZzhrWVVSVW1ra3RhMlRqMnktMzRqa1VEeFV2U3pKTWRMcUxLNDdZWHpBN0ptZmcxcy14ZmV6ZHpuTlplZGswb2RjM2dlQllCTE81ZTQyS0dFX1JwV1c5UWRRUmgybGQ2SjBGOU0tQ3otYmRkWlBKaUJVWEVpZF8zUlh0N3lNM1pKX1JaRzdaRVI1M1VZdG5QNlNuOTgwd0E4MGhkZjd5WQ?oc=5",
-      "dropped_title": "The Three Stages of the Spiritual Life - EpicPew",
-      "dropped_feed": "Google News — spirituality",
-      "dropped_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1selZabG9KV0FMUXFQcHZMWGVvamNPWTFyUFpqVnVYbzkycW1jdlRPdGxYY194N1o1bE8tbFc3OElzS0NhYkI2eHB2cjFLYWllM20xdGg1d3NiU3dyZkJHRzA5b2VsSGRuTl9r?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
-      "kept_feed": "Phys.org — all science",
-      "kept_link": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html",
-      "dropped_title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin - Phys.org",
-      "dropped_feed": "Google News — ocean",
-      "dropped_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYTFudDBnV2ItMHo2ZEFoTHlrN05sZjlmbHNMSGhZWUlpZm92VmFLa1hZMUFHdFBWUFNzWVdpR2JmNDlMUkZVX0FxX0V4TUh6cXp4WVM4WnRZc004bDN4VGJQdXZSNFh5clFPeHZvblRMcWdiRE5MT2JoSVI4VjJlTWhaSEJ4Rnc?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Somali Airlines back in the sky after 35-year break",
+      "kept_title": "India and US sign interim trade deal, eye $500 billion target by 2030",
       "kept_feed": "Deutsche Welle (all)",
-      "kept_link": "https://www.dw.com/en/somali-airlines-back-in-the-sky-after-35-year-break/a-80214189?maca=en-rss-en-all-1573-xml-mrss",
-      "dropped_title": "Somali Airlines back in the sky after 35-year break",
+      "kept_link": "https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-xml-mrss",
+      "dropped_title": "India and US sign interim trade deal, eye $500 billion target by 2030",
       "dropped_feed": "Deutsche Welle Top Stories",
-      "dropped_link": "https://www.dw.com/en/somali-airlines-back-in-the-sky-after-35-year-break/a-80214189?maca=en-rss-en-top-1022-xml-mrss",
+      "dropped_link": "https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-top-1022-xml-mrss",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Pisces astrological prediction for December 14, 2026: A conversation with a knowledgeable person may give your plans more direction | Astrology - Hindustan Times",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNUdkZmtZdDVpeHpSRU1mOWxpQ3hvQ04yTVNpRUdvbTRxUk5Kc3ljcWpkRzhXQXpONDlLLV81WVNrVVI4ZWtxR2JwUHpDclBXUlllcmVnRTk5WjlKYkk2Qkp4eHQ3SHZsSFREZW95X0lCMFkxYlBuek1hSjZoSDl3RnRXVVdpRFpnRzdrNUI2OWg3d3dXNUQtcUVUbk1KMWZoeUNXVU9nQmVpYnZBRUF2RlNmQU1fbFhOVG1tUG16Sy3SAcYBQVVfeXFMTWNlRVhaUkZHanUwcVhWUzlZQXFBWi1LMTk3bFVfTlJ6Q2VoWkkycUEzY2k1R19wT0Fnd3BvcU5wLUZCV0xPVksyZ0dRNzNYalBGdjVVU3M2dUVlSnYyUkFQandZV1JUeTNaZzV3Y2M2aDhGV2dvOUNHN0dhOC0zZU1NUHdGaTdna1hWQXJSTDdoR0Zud00yNjFuN0lZNUJJaHZKSDhqdlNGalVqaXo5NVpFWHJZYnNzZzEtR3d0NEhWTEt3eXp3?oc=5",
-      "dropped_title": "Capricorn astrological prediction for December 14, 2026: Your spouse is likely to help with family matters, making a shared responsibility feel easier | Astrology - Hindustan Times",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQODNUR0Q4UVJHaTJNNUFpd3FjMzZ2b1R3cVRXeHFEZ3BnbWpKa0VPM1pkdzhSbWNRQzRPTm00eVlQd0s1RUNXLXJsdENJdms1eFNXV3ZVMXdWM2d4dmxTYklCZ0FYZWRoOENHMFJBRFFpSnVaQ2xpRkhZMmRicFBPMHk3eG01Njd4cVNyd1ZWOWNmWjZTN0NSbkhJUlduWXpmc2pxZWN2NVhLc3M2T204b3hZeUxtdHNRYmJNeXZ3R2xkZ2FU0gHKAUFVX3lxTE5NU3RROGhwUnlNWUxaNmdlVjNuM1R3MVg4aDFmTVNlWFRGRHlUa0VDaFVDODB3TC1pMU1ZdDBlYmZrMVJGUWdMSmFmbi0wXzkyOEZIWFlMeGRXZHptMWdCX1ZkTFFwWWIycFYxcUF6eTNQSmxNaHc1T1c1QWNoNkFBRlYxS0xWcU1uU1JLVnJVSVFad3NaYkJWTElmMlgwTGZvQVRVdEs3MTNHMDdRbUgzcDliNXVUZXlyLUs4NlBSZFNjaVJ1RVhoQ1E?oc=5",
-      "signal": "aggregator-event"
+      "kept_title": "Israel's new government approves inquiry into October 7 Hamas attacks",
+      "kept_feed": "Deutsche Welle (all)",
+      "kept_link": "https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193?maca=en-rss-en-all-1573-xml-mrss",
+      "dropped_title": "Israel's new government approves inquiry into October 7 Hamas attacks",
+      "dropped_feed": "Deutsche Welle Top Stories",
+      "dropped_link": "https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193?maca=en-rss-en-top-1022-xml-mrss",
+      "signal": "title-similarity"
     },
     {
-      "kept_title": "Pisces astrological prediction for December 14, 2026: A conversation with a knowledgeable person may give your plans more direction | Astrology - Hindustan Times",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNUdkZmtZdDVpeHpSRU1mOWxpQ3hvQ04yTVNpRUdvbTRxUk5Kc3ljcWpkRzhXQXpONDlLLV81WVNrVVI4ZWtxR2JwUHpDclBXUlllcmVnRTk5WjlKYkk2Qkp4eHQ3SHZsSFREZW95X0lCMFkxYlBuek1hSjZoSDl3RnRXVVdpRFpnRzdrNUI2OWg3d3dXNUQtcUVUbk1KMWZoeUNXVU9nQmVpYnZBRUF2RlNmQU1fbFhOVG1tUG16Sy3SAcYBQVVfeXFMTWNlRVhaUkZHanUwcVhWUzlZQXFBWi1LMTk3bFVfTlJ6Q2VoWkkycUEzY2k1R19wT0Fnd3BvcU5wLUZCV0xPVksyZ0dRNzNYalBGdjVVU3M2dUVlSnYyUkFQandZV1JUeTNaZzV3Y2M2aDhGV2dvOUNHN0dhOC0zZU1NUHdGaTdna1hWQXJSTDdoR0Zud00yNjFuN0lZNUJJaHZKSDhqdlNGalVqaXo5NVpFWHJZYnNzZzEtR3d0NEhWTEt3eXp3?oc=5",
-      "dropped_title": "Libra astrological prediction for December 14, 2026: This is a favorable day for a property purchase if one is already on your mind | Astrology - Hindustan Times",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMm42Wk9YdWFVeDNaZnFMUklaRnQ1b180YWE5TUktWE1VbW9hN3MyLTQ5MEFxM0NyZlBXRVdya1kyTU5uaUVNUTRlUXVGdVVaZlBCeENZRDJOSXo1Z1lVQ2h1ZnUzNkhFZGdTcDdaRWgyQ21NRlZIcGRCLUJ1a3Y3TWUzUGNsdHVNcl9FSVctZ3B5VHNRaTRKdzBENU1qb0h4Rks0SUVEUWJvcS0xMHdXbnhNZ243ZlVEbmdXcUctQdIBxAFBVV95cUxQSE8yQU5WU1QyNjZETTNxNURPSS02bGZzTzNidkNGdENuSnhFQUpLZjdERjhHcGQ5YW9fQnlya0xLMklSdkREUU5Ld1ZLdmNrejZ6SmZGM01DZGtIMXZrckJBZ0wtZHp6OXJaLTVEMUo3YU9kUjlEd2tYeXJ1bmE0Q1hOWVhyLWp0U05pekxhbEIyTUgtRUlObUFTY2JUMVRUd0REN2ZhdXBEalVmRGtNLVlTNlBISEFlVnVZUmpqcUtPWENy?oc=5",
-      "signal": "aggregator-event"
+      "kept_title": "‘Avengers: Doomsday’ First Reactions: Ambitious but Overstuffed",
+      "kept_feed": "Gizmodo",
+      "kept_link": "https://gizmodo.com/avengers-doomsday-first-reactions-ambitious-but-overstuffed-2000852653",
+      "dropped_title": "Avengers: Doomsday First Reactions Are In",
+      "dropped_feed": "Screen Rant",
+      "dropped_link": "https://screenrant.com/avengers-doomsday-first-reactions/",
+      "signal": "title-similarity"
     },
     {
-      "kept_title": "Pisces astrological prediction for December 14, 2026: A conversation with a knowledgeable person may give your plans more direction | Astrology - Hindustan Times",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNUdkZmtZdDVpeHpSRU1mOWxpQ3hvQ04yTVNpRUdvbTRxUk5Kc3ljcWpkRzhXQXpONDlLLV81WVNrVVI4ZWtxR2JwUHpDclBXUlllcmVnRTk5WjlKYkk2Qkp4eHQ3SHZsSFREZW95X0lCMFkxYlBuek1hSjZoSDl3RnRXVVdpRFpnRzdrNUI2OWg3d3dXNUQtcUVUbk1KMWZoeUNXVU9nQmVpYnZBRUF2RlNmQU1fbFhOVG1tUG16Sy3SAcYBQVVfeXFMTWNlRVhaUkZHanUwcVhWUzlZQXFBWi1LMTk3bFVfTlJ6Q2VoWkkycUEzY2k1R19wT0Fnd3BvcU5wLUZCV0xPVksyZ0dRNzNYalBGdjVVU3M2dUVlSnYyUkFQandZV1JUeTNaZzV3Y2M2aDhGV2dvOUNHN0dhOC0zZU1NUHdGaTdna1hWQXJSTDdoR0Zud00yNjFuN0lZNUJJaHZKSDhqdlNGalVqaXo5NVpFWHJZYnNzZzEtR3d0NEhWTEt3eXp3?oc=5",
-      "dropped_title": "Virgo astrological prediction for December 14, 2026: Businessmen can consider taking a major decision; a calculated risk at work is favored | Astrology - Hindustan Times",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdHdMcHNieG1wdHV1a0xyX2gxazNXMWR4czNpaGNFLW1EZTFmSkxOLWp3RFZyZUl1R2NpVWRrWVlqRlFuZ21pYnVjRjl4MGpWdnNSZEVXUnRucTVsSEdkVjh1ZkZSZkFaSV80SlBkOVdYVUxEZEFaZEQ4VGtZNnhLRmRXdzRkRjdxU19vdnBYR2xDX0o4NF9Yd294NzFEN2taQmlPMVJqVlQyUFVxaTZKVEJYSVZOczVlRUpiZ0xNSdIBxAFBVV95cUxNRGg0RVg0aXUzVlFsNno1SHlIcm15aHFuMGNJekdmaDlaNzEzVW1yVGNObFQxVWZGMktjMUJJcGNrZVBJZENoNWRIcVY2Zm5TWlpnTGVVSjgxQWlReW1ZRzRCQml0X3NITUNqSTRvd1dQRUpkakw2WTg2S3hxWGpROGhyZ2M3S19jQ2tndkNDN1FweFVCbm9qMlhsYUUtbVJaR1MwNWlqUHk5d1JPcDcxanB0a2thamdWd2ZwYnlHQ1dZTDY2?oc=5",
-      "signal": "aggregator-event"
+      "kept_title": "‘Avengers: Doomsday’ First Reactions: Ambitious but Overstuffed",
+      "kept_feed": "Gizmodo",
+      "kept_link": "https://gizmodo.com/avengers-doomsday-first-reactions-ambitious-but-overstuffed-2000852653",
+      "dropped_title": "‘Avengers: Doomsday’: First Reactions From the Premiere",
+      "dropped_feed": "The Hollywood Reporter",
+      "dropped_link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-first-reactions-1236776874/",
+      "signal": "title-similarity"
     },
     {
-      "kept_title": "Pisces astrological prediction for December 14, 2026: A conversation with a knowledgeable person may give your plans more direction | Astrology - Hindustan Times",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNUdkZmtZdDVpeHpSRU1mOWxpQ3hvQ04yTVNpRUdvbTRxUk5Kc3ljcWpkRzhXQXpONDlLLV81WVNrVVI4ZWtxR2JwUHpDclBXUlllcmVnRTk5WjlKYkk2Qkp4eHQ3SHZsSFREZW95X0lCMFkxYlBuek1hSjZoSDl3RnRXVVdpRFpnRzdrNUI2OWg3d3dXNUQtcUVUbk1KMWZoeUNXVU9nQmVpYnZBRUF2RlNmQU1fbFhOVG1tUG16Sy3SAcYBQVVfeXFMTWNlRVhaUkZHanUwcVhWUzlZQXFBWi1LMTk3bFVfTlJ6Q2VoWkkycUEzY2k1R19wT0Fnd3BvcU5wLUZCV0xPVksyZ0dRNzNYalBGdjVVU3M2dUVlSnYyUkFQandZV1JUeTNaZzV3Y2M2aDhGV2dvOUNHN0dhOC0zZU1NUHdGaTdna1hWQXJSTDdoR0Zud00yNjFuN0lZNUJJaHZKSDhqdlNGalVqaXo5NVpFWHJZYnNzZzEtR3d0NEhWTEt3eXp3?oc=5",
-      "dropped_title": "Cancer astrological prediction for December 14, 2026: A marriage proposal could bring future plans into discussion - Hindustan Times",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT3Q2bHBRZGtDSTlzR0RjcFlUZHRFOHo1MVhnOXZPd0RBcHZIY1RPa1hjRGRTX3IxS0VHUGRXSUZ5QmxTeHctUFg2ODVJLTFONkI1Tl9JNmg1eHVNUGxDdENaZmN4a0N6Ml8ySzJQNC13eHJxbTJNWjVPTmJvaktrNThReGFQa29wRXJrZmVTXzJ4eUhpRXpING82UHVTUzhicVUwNWljX3dHMnVxUWZBTG5XeGJ0c3BLMllZVUJqdGE?oc=5",
-      "signal": "aggregator-event"
+      "kept_title": "Burnham urged to hold Covid-style briefing on scale of climate crisis - The Guardian",
+      "kept_feed": "Google News — climate change",
+      "kept_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdmVnT3lodFIycFNVRHh1LUkybTAxTWxkaVVXQkJmUWNCeVBmUFRFWlpUcmxYTVcxZEtXSlNIUHgzb1E1bjBJMWZLLWhIMHFiWjhOZU5yb3A0bllKNjVJai12eXl0Yk9UYWVWbXAtV3dqdTMyZWt3Vkp3eG5YTC11ZDlCd2xFa2hDeGRUTl9Kc3prVkZ4RnRlNi1YRnV4WExGYmd0cG1SU3k?oc=5",
+      "dropped_title": "Burnham urged to hold Covid-style briefing on scale of climate crisis",
+      "dropped_feed": "The Guardian — Environment",
+      "dropped_link": "https://www.theguardian.com/environment/2026/dec/15/calls-for-burnham-covid-style-briefing-climate-crisis",
+      "signal": "title-similarity"
     },
     {
-      "kept_title": "Pisces astrological prediction for December 14, 2026: A conversation with a knowledgeable person may give your plans more direction | Astrology - Hindustan Times",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNUdkZmtZdDVpeHpSRU1mOWxpQ3hvQ04yTVNpRUdvbTRxUk5Kc3ljcWpkRzhXQXpONDlLLV81WVNrVVI4ZWtxR2JwUHpDclBXUlllcmVnRTk5WjlKYkk2Qkp4eHQ3SHZsSFREZW95X0lCMFkxYlBuek1hSjZoSDl3RnRXVVdpRFpnRzdrNUI2OWg3d3dXNUQtcUVUbk1KMWZoeUNXVU9nQmVpYnZBRUF2RlNmQU1fbFhOVG1tUG16Sy3SAcYBQVVfeXFMTWNlRVhaUkZHanUwcVhWUzlZQXFBWi1LMTk3bFVfTlJ6Q2VoWkkycUEzY2k1R19wT0Fnd3BvcU5wLUZCV0xPVksyZ0dRNzNYalBGdjVVU3M2dUVlSnYyUkFQandZV1JUeTNaZzV3Y2M2aDhGV2dvOUNHN0dhOC0zZU1NUHdGaTdna1hWQXJSTDdoR0Zud00yNjFuN0lZNUJJaHZKSDhqdlNGalVqaXo5NVpFWHJZYnNzZzEtR3d0NEhWTEt3eXp3?oc=5",
-      "dropped_title": "Taurus astrological prediction for December 14, 2026: The day favors putting a considered idea into motion and giving it your practical attention | Astrology - Hindustan Times",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTFY0c2RTYjFzMXRVcDlRX0p5MWhQMF8xMmJacU9sdHpMb3hrcGIxU2JrS0JmMEVJU3pnLXRXbkJteHpFOUxJUWF5QlhoWEZvZEFPcVdleHJQbjdJRWxLaEh2bGxyc2hNVnlOb0staGlXd2JuamJ4YVVmOEV4UUI4SlVZVVNwRXlHMk9GWXdmSnBtcjZRRjM5ZmZqYVVxWEU4cm5PdFB0RGxOUGVLaE45YUtxUHFmdU5HVU1wa2dnbU3SAcYBQVVfeXFMTU40Qy1iazhHMTdRNGdtOHBReWsxdnJVRlNlM1RUVFplWTUtbjRxOVNsakpCenI1TVN2QjREcEdyWXFPSTlncnVTTE1BeFM5UFNrRWZTcEc5M3haUExodENvZVg3d2pFcEZtNWdlelFhdllkT0dxXzJWT1c4REFQU3VUSGhyN0FnaXU4SnBlWjdzOHhxMEFDclViX3YxSmVreUVWaC05X0ZFVlF0WkVyVFhMMndiRTNnRGxfU01tTk51d3NVLVF3?oc=5",
-      "signal": "aggregator-event"
+      "kept_title": "Valvoline Coupons and Promo Codes for December 2026",
+      "kept_feed": "Wired",
+      "kept_link": "https://www.wired.com/story/valvoline-coupons/",
+      "dropped_title": "B&H Photo Promo Codes and Deals This December 2026",
+      "dropped_feed": "Wired",
+      "dropped_link": "https://www.wired.com/story/bh-photo-coupon/",
+      "signal": "title-similarity"
     },
     {
-      "kept_title": "Pisces astrological prediction for December 14, 2026: A conversation with a knowledgeable person may give your plans more direction | Astrology - Hindustan Times",
-      "kept_feed": "Google News — astrology",
-      "kept_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNUdkZmtZdDVpeHpSRU1mOWxpQ3hvQ04yTVNpRUdvbTRxUk5Kc3ljcWpkRzhXQXpONDlLLV81WVNrVVI4ZWtxR2JwUHpDclBXUlllcmVnRTk5WjlKYkk2Qkp4eHQ3SHZsSFREZW95X0lCMFkxYlBuek1hSjZoSDl3RnRXVVdpRFpnRzdrNUI2OWg3d3dXNUQtcUVUbk1KMWZoeUNXVU9nQmVpYnZBRUF2RlNmQU1fbFhOVG1tUG16Sy3SAcYBQVVfeXFMTWNlRVhaUkZHanUwcVhWUzlZQXFBWi1LMTk3bFVfTlJ6Q2VoWkkycUEzY2k1R19wT0Fnd3BvcU5wLUZCV0xPVksyZ0dRNzNYalBGdjVVU3M2dUVlSnYyUkFQandZV1JUeTNaZzV3Y2M2aDhGV2dvOUNHN0dhOC0zZU1NUHdGaTdna1hWQXJSTDdoR0Zud00yNjFuN0lZNUJJaHZKSDhqdlNGalVqaXo5NVpFWHJZYnNzZzEtR3d0NEhWTEt3eXp3?oc=5",
-      "dropped_title": "Aries astrological prediction for December 14, 2026: Business orders could arrive easily from different sources | Astrology - Hindustan Times",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZkhUV3F1UGdoa1lqNGhPRUI4WTYzSGZhODQ2VldFWC1zWXIwWWVPQnl4dXdIRTg2WTZPMDBCbWVEUjFlNVYyc2p6Mzd0aHFGNDBZSGE3ZHhSVjRMZmI2MURhRzV1LVI3VU5sUVBKU2hFQ3NNTDF1c2ZERXozcFVZUllFWU01bnBLNnhxUFQ4TXVCanVXZkFreW9QOWxmRHUzLUt1ZFBEZU1RWHVaZ0J1V0VKa0FiNVVlWHc2dUN1RdIBxAFBVV95cUxNeG4tM2JZTVhsbXFSeDVhSHRzajVwcTlVSHRQUGRkeEJSVFlBZDlUbmZEd2cybUt6LUlVUkhRS1NwcmJ4ei1TQ0pUQTFwY0pFNnJHSHdnUU9zektpaVlhb3pBa0lrWnlwNWd1dVNrdWpFX0F0SXN4eUNGN2RQTk5DQlRHQldDZmU1MHJUUDBUZnYwUTkwc0VVbXo3T0h0MUpSRV8yd2NyTkVyUjVIVDNBLVoySzhIcDNHQWxmdGstT19zN0xJ?oc=5",
-      "signal": "aggregator-event"
+      "kept_title": "20% Off Sephora Promo Code | December 2026",
+      "kept_feed": "Wired",
+      "kept_link": "https://www.wired.com/story/sephora-promo-code/",
+      "dropped_title": "20% Off Samsung Promo Code | December 2026",
+      "dropped_feed": "Wired",
+      "dropped_link": "https://www.wired.com/story/samsung-promo-codes/",
+      "signal": "title-similarity"
     },
     {
-      "kept_title": "Microsoft Has Broken Its Own Cloud Again - This Time Azure Storage, And a Dozen Downstream Services",
-      "kept_feed": "Slashdot",
-      "kept_link": "https://slashdot.org/story/26/12/14/0244215/microsoft-has-broken-its-own-cloud-again---this-time-azure-storage-and-a-dozen-downstream-services?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "dropped_title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
-      "dropped_feed": "The Register",
-      "dropped_link": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+      "kept_title": "30% Off Canon Promo Codes | December 2026",
+      "kept_feed": "Wired",
+      "kept_link": "https://www.wired.com/story/canon-promo-code/",
+      "dropped_title": "Design Within Reach Promo Codes: 30% Off | December 2026",
+      "dropped_feed": "Wired",
+      "dropped_link": "https://www.wired.com/story/design-within-reach-promo-code/",
       "signal": "title-similarity"
     }
   ],
-  "articles_written": 281,
+  "articles_written": 282,
   "excerpt_over_limit": 0,
-  "images_logged": 187,
+  "images_logged": 180,
   "images_usable": 0,
   "images_hero_eligible": 0,
   "terms_breakdown": {
-    "full_text": 2,
+    "full_text": 0,
     "abstract": 0,
-    "excerpt": 279
+    "excerpt": 282
   },
   "topic_breakdown": {
     "Archaeology & Ancient History": 0,
     "Arts & Culture": 0,
-    "Consciousness": 6,
-    "Contemporary Spirituality": 2,
+    "Consciousness": 1,
+    "Contemporary Spirituality": 0,
     "Energy & Sustainability": 0,
-    "Environment & Climate": 2,
+    "Environment & Climate": 1,
     "Futurism & Transhumanism": 0,
     "Health & Wellness": 0,
     "Mindfulness": 0,
     "Nature & Wildlife": 0,
-    "NBIC": 0,
+    "NBIC": 2,
     "Near-Death Experiences": 0,
     "Oceans & Marine": 0,
-    "Paranormal & Psychic": 0,
+    "Paranormal & Psychic": 1,
     "Philosophy & Ethics": 0,
     "Physics & Preprints": 0,
-    "Science & the Future": 266,
-    "Space & Astronomy": 5,
+    "Science & the Future": 273,
+    "Space & Astronomy": 3,
     "Technology & AI": 0,
-    "UFOs & UAPs": 0
+    "UFOs & UAPs": 1
   },
   "articles_without_topic": 0
 }
