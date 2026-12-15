@@ -9,6 +9,12 @@ original_url: "https://amigablogs.net/feed/2026/12/bluefox-5743-modern-web-brows
 site: "https://amigablogs.net/"
 teaser: "Browsing the modern web has long been the hardest job for any alternative operating system. BlueFox for MorphOS takes it on: a native PowerPC web browser built on PowerFox Classic, Basilisk and the UXP engine, with separate builds for G4/G5 machines and the AmigaOne X5000. A modern engine on …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/bluefox-57-4-3-a-modern-web-browser-for-morphos-c545912b/Browser-White-Settlement-Library-cat.jpg"
+image_credit: "Frozenwolf13"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABrowser_White_Settlement_Library_cat.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://amigablogs.net/">AmigaBlogs</a> &middot; December 7, 2026 &middot; via AmigaBlogs</p>
 

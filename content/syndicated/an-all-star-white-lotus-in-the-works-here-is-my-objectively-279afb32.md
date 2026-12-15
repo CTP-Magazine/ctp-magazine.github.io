@@ -9,6 +9,12 @@ original_url: "https://www.theguardian.com/tv-and-radio/2026/dec/08/all-star-whi
 site: "https://www.theguardian.com/culture/"
 teaser: "The last season of Mike White's series is set to feature the return of some familiar faces. He should get these actors on the phone, stat A new story in the Hollywood Reporter suggests that Mike White is done with The White Lotus. Or at least he will be at some point. While the show's fourth …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/an-all-star-white-lotus-in-the-works-here-is-my-objectively-279afb32/Song-White-Jade-Lotus-petal-Coronet.jpg"
+image_credit: "Gary Todd"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASong_White_Jade_Lotus-petal_Coronet.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.theguardian.com/culture/">The Guardian</a> &middot; December 8, 2026 &middot; via The Guardian — Culture</p>
 
