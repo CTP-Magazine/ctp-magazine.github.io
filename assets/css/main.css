@@ -1731,7 +1731,7 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
         padding:2px 8px 2px 2px; scrollbar-width:thin; scrollbar-color:var(--blue-mid) transparent}
       @media (min-width:721px){
         .layout-visions{align-items:stretch}
-        .layout-visions .col-center{min-height:0}
+        .layout-visions .col-center{min-height:0; display:flex; flex-direction:column}
         .layout-visions .col-center .module{flex:1 1 auto; min-height:0; display:flex; flex-direction:column}
         .layout-visions .visions-body{flex:1 1 auto; min-height:min(76dvh,900px); position:relative}
         .layout-visions .visions-grid{position:absolute; inset:12px; margin-top:0; max-height:none}
