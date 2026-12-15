@@ -73,3 +73,15 @@ domain and not CC-BY.
 - Original size: 2225 × 2966 px portrait; centre cover crop to 1920×1080 (anchor y 0.36, disc fully in frame, caption bar excluded), no upscaling, no stretching, no bars.
 - Credit line: Scans via @badtaste_books · UFOs Around the World, Cosmo Special 1974
 - Licence: NOT public domain, NOT CC-BY. Commercial 1974 publication (Cosmo Publishing Co., Japan); used here as a single-image excerpt with credit and source links. No public scan of the full 92-page book exists; the book is not cleared for full republication.
+
+## hero-alien-planet-manta.jpg — Alien Planet manta craft (Dec 15, 2026)
+
+- Subject: Pale-blue manta-shaped craft with a dark canopy over an orange
+  alien landscape under a red sky, smaller disc and cigar craft in distance.
+- Origin: Original AI-generated reinterpretation made for CTP Magazine,
+  inspired by "Alien Planet" (oil on canvas) by Pavlo Kandyba (@masterogon),
+  https://www.instagram.com/p/DguvTf-qpwG/ — new composition, not a copy of
+  the painting. No caption shown on the hero slide per Resofactor's direction.
+- Served from the media repo:
+  https://ctp-magazine.github.io/ctp-magazine-images/images/hero/hero-alien-planet-manta.jpg
+  (+ -800.jpg mobile variant), 1920x1080 / 800x450 cover crops.
