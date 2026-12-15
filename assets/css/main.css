@@ -1717,12 +1717,25 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
         .art-slide{transition:none}
       }
       /* Visions / Expanding Visions — gallery wall on the section page.
-         Center scroll: the images content area scrolls inside the center
-         column (sidebars and page stay put), on desktop and mobile. */
-      .visions-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin-top:12px;
+         Center scroll: the centre column extends the full length of the
+         layout, its bottom aligned with the right rail's bottom, and the
+         gallery scroller inside it takes over when the images run longer
+         than that (sidebars and page stay put). Desktop: the layout row
+         stretches, the centre module fills it, and the grid is absolutely
+         positioned inside its flex body so the gallery's own height can
+         never size the row past the rails. Mobile keeps the capped
+         in-column scroller. */
+      .visions-grid{display:grid; grid-template-columns:repeat(2,1fr); grid-auto-rows:max-content; align-content:start; gap:14px; margin-top:12px;
         max-height:min(76dvh,900px); overflow-y:auto; overflow-x:hidden;
         overscroll-behavior:contain; -webkit-overflow-scrolling:touch;
         padding:2px 8px 2px 2px; scrollbar-width:thin; scrollbar-color:var(--blue-mid) transparent}
+      @media (min-width:721px){
+        .layout-visions{align-items:stretch}
+        .layout-visions .col-center{min-height:0}
+        .layout-visions .col-center .module{flex:1 1 auto; min-height:0; display:flex; flex-direction:column}
+        .layout-visions .visions-body{flex:1 1 auto; min-height:min(76dvh,900px); position:relative}
+        .layout-visions .visions-grid{position:absolute; inset:12px; margin-top:0; max-height:none}
+      }
       .visions-grid:focus-visible{outline:2px solid #5ed4ff; outline-offset:2px}
       .visions-grid::-webkit-scrollbar{width:10px}
       .visions-grid::-webkit-scrollbar-track{background:transparent}
