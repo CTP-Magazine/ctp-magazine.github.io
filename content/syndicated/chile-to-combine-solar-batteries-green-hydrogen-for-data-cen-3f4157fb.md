@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbU9KdUZ1NWt0
 site: "https://news.google.com/search?q=green%20hydrogen&hl=en-US&gl=US&ceid=US:en"
 teaser: "Chile to combine solar, batteries, green hydrogen for data center backup pv magazine Global"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/chile-to-combine-solar-batteries-green-hydrogen-for-data-cen-3f4157fb/Data-center-infrastructure-in-the-United-States.jpg"
+image_credit: "DOE/National Renewable Energy Laboratory (NREL)"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AData_center_infrastructure_in_the_United_States.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=green%20hydrogen&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 8, 2026 &middot; via Google News — green hydrogen</p>
 

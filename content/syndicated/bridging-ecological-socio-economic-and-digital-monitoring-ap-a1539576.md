@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fenvs.2026.1976302"
 site: "https://www.frontiersin.org/journals/environmental-science/"
 teaser: "Mining underpins industrial development, but its legacy of degraded land and affected communities makes reclamation central to sustainable mining. This systematic review, reported according to PRISMA 2020 and framed using PICOS, synthesises evidence on mine reclamation techniques, ecological …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/bridging-ecological-socio-economic-and-digital-monitoring-ap-a1539576/Minister-of-Health-and-Family-Welfare-Mohammad-Nasim-inaugurates-digital-monitor.jpg"
+image_credit: "Press Information Department"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMinister_of_Health_and_Family_Welfare_Mohammad_Nasim_inaugurates_digital_monitoring_system_for_family_planning_materials_and_maternal_child_health_medicines_Dhaka_2016-11-30.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/environmental-science/">Frontiers Media</a> &middot; December 3, 2026 &middot; via Frontiers in Environmental Science</p>
 

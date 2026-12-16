@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fnmol.2026.2021138"
 site: "https://www.frontiersin.org/journals/molecular-neuroscience/"
 teaser: "Alternative splicing contributes substantially to neuronal transcript diversity and is controlled in a cell type-specific manner. The axon initial segment (AIS) organizer Ankyrin-G, encoded by the polymorphic Ank3 gene, undergoes extensive alternative splicing, generating a diverse repertoire of …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/cell-type-specific-regulation-of-an-ank3-alternative-3-splic-f4ebd983/C7orf50-Alternative-Splice-Forms-Multiple-Sequence-Alignments.jpg"
+image_credit: "Stephanie Bersie"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AC7orf50_Alternative_Splice_Forms_Multiple_Sequence_Alignments.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/molecular-neuroscience/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Molecular Neuroscience</p>
 

@@ -9,6 +9,12 @@ original_url: "https://tools.cdc.gov/podcasts/download.asp?m=132608&c=766345"
 site: "https://tools.cdc.gov/podcasts/feed.asp/"
 teaser: "CDC launches a central data channel to track overdose trends and strengthen prevention nationwide."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/cdc-launches-new-overdose-prevention-data-channel-dd7991a1/Overdose-a-fot-sok-k-z-tt.jpg"
+image_credit: "Kispados"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AOverdose_a_fot%C3%B3sok_k%C3%B6z%C3%B6tt.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://tools.cdc.gov/podcasts/feed.asp/">CDC / US Department of Health and Human Services</a> &middot; August 31, 2026 &middot; via CDC Online Newsroom</p>
 
