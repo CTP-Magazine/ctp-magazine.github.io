@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-15T09:06:16.477663+00:00",
-  "date_checked": "2026-12-15",
+  "generated": "2026-12-16T05:23:39.245150+00:00",
+  "date_checked": "2026-12-16",
   "feeds_total": 772,
-  "feeds_succeeded": 685,
+  "feeds_succeeded": 675,
   "feeds_failed": [
     {
       "num": 17,
@@ -47,10 +47,34 @@
       "error": "ValueError: returned an HTML page, not a feed"
     },
     {
+      "num": 75,
+      "feed": "arXiv — High Energy Physics, Theory (hep-th)",
+      "url": "http://arxiv.org/rss/hep-th",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
       "num": 76,
       "feed": "arXiv — General Physics (physics.gen-ph)",
       "url": "https://arxiv.org/rss/physics.gen-ph",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 79,
+      "feed": "Google News — UAP",
+      "url": "https://news.google.com/rss/search?q=UAP&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 80,
+      "feed": "Google News — unidentified flying object",
+      "url": "https://news.google.com/rss/search?q=unidentified%20flying%20object&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 82,
+      "feed": "Google News — astronomy",
+      "url": "https://news.google.com/rss/search?q=astronomy&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "num": 122,
@@ -63,6 +87,30 @@
       "feed": "Undark Magazine",
       "url": "https://undark.org/feed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 154,
+      "feed": "Google News — philosophy",
+      "url": "https://news.google.com/rss/search?q=philosophy&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 160,
+      "feed": "Google News — cryonics",
+      "url": "https://news.google.com/rss/search?q=cryonics&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 162,
+      "feed": "Google News — space colonization",
+      "url": "https://news.google.com/rss/search?q=space%20colonization&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 163,
+      "feed": "Google News — paranormal",
+      "url": "https://news.google.com/rss/search?q=paranormal&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "num": 224,
@@ -101,22 +149,16 @@
       "error": "ValueError: returned an HTML page, not a feed"
     },
     {
-      "num": 319,
-      "feed": "Blog of the APA",
-      "url": "https://blog.apaonline.org/feed/",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "num": 321,
-      "feed": "Erraticus",
-      "url": "https://erraticus.co/feed",
-      "error": "EOFError: Compressed file ended before the end-of-stream marker was reached"
-    },
-    {
       "num": 344,
       "feed": "Gentoo",
       "url": "https://www.gentoo.org/feed.xml",
       "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "num": 381,
+      "feed": "arXiv — Computer Science, Computation and Language (cs.CL)",
+      "url": "https://arxiv.org/rss/cs.CL",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "num": 382,
@@ -125,10 +167,28 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
+      "num": 383,
+      "feed": "arXiv — Computer Science, Cryptography and Security (cs.CR)",
+      "url": "https://arxiv.org/rss/cs.CR",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 386,
+      "feed": "The Cool Down",
+      "url": "https://www.thecooldown.com/feed/",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
       "num": 483,
       "feed": "The Robot Report",
       "url": "https://www.therobotreport.com/feed/",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 489,
+      "feed": "The Wrap",
+      "url": "https://www.thewrap.com/feed/",
+      "error": "ParseError: unbound prefix: line 1169, column 0"
     },
     {
       "num": 525,
@@ -515,10 +575,10 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 710,
-      "feed": "Kaspersky Blog",
-      "url": "https://www.kaspersky.com/blog/feed",
-      "error": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+      "num": 650,
+      "feed": "ScienceDaily — Top Society",
+      "url": "https://www.sciencedaily.com/rss/top/society.xml",
+      "error": "ParseError: junk after document element: line 440, column 46"
     },
     {
       "num": 730,
@@ -527,204 +587,177 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
-  "items_fetched": 11659,
-  "duplicates_removed": 374,
-  "near_duplicates_removed": 18,
+  "items_fetched": 11414,
+  "duplicates_removed": 352,
+  "near_duplicates_removed": 15,
   "near_duplicate_groups": [
     {
-      "kept_title": "The Sky Today on Tuesday, December 15: Vesta slides through Cetus - Astronomy Magazine",
-      "kept_feed": "Google News — astronomy",
-      "kept_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT3JLcWpPQldtUGhjNk42eDlDWmdodmdqRXpVVl9HU3FMb0JocVA1emc4MklHYnd6Z2hRZGdLUnRIRk44TGs4SU1kZzhUeVhrVzYzYzdhZ2ZYSEhoTWw1b0VEOW93a0ZZTGVLRFI5ZTh3NDdvTVVNMHRrZEZOUjVidw?oc=5",
-      "dropped_title": "The Sky Today on Tuesday, December 15: Vesta slides through Cetus",
-      "dropped_feed": "Astronomy Magazine",
-      "dropped_link": "https://www.astronomy.com/observing/the-sky-today-tuesday-december-15-2026/",
+      "kept_title": "Remembering Brian Smith, skydiving neuroethologist who revealed individuality in honeybees - The Transmitter: Neuroscience News and Perspectives",
+      "kept_feed": "Google News — neuroscience",
+      "kept_link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeklDaTR6RnRUYXVOcEZzVkwyUmVIM3hxamtDclJlbmh2LTVKd3AyMFFuQnBCM1lTNTRlZS12M290V2xWT1VrOHhNdkFXSDVlU0xjMDZialNtOE9fMFVqcG5vOGY3ZWRCS3NzSWJTd2tkRlBHNG1zR05nVVBSWTVjZUxOWl9aeEEwVnlQazNoS0kwbm5nWi1FbmZUTENsdWtKOGNaZTQyRGc2bWxITjFuOE5nQVVidGJOTlhPVDhHYWRyRExHc3c4amJhNVhfTlJDYUQxU3d0TEpzUlQxU3c?oc=5",
+      "dropped_title": "Remembering Brian Smith, skydiving neuroethologist who revealed individuality in honeybees",
+      "dropped_feed": "The Transmitter",
+      "dropped_link": "https://www.thetransmitter.org/behavioral-neuroscience/remembering-brian-smith-skydiving-neuroethologist-who-revealed-individuality-in-honeybees/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "QMill Joins UK Quantum Computing Consortium FabriQ - The Quantum Insider",
-      "kept_feed": "Google News — quantum computing",
-      "kept_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLXkzXzc1YURDT0lVSVVsU3M0TGtFRnVwckFrcTVzN1Q3REotY1NXWWtQV0k3ZTFQaDlDeXJJWnZQQXRsWnpoSTFyMlRfV0wwdGpFWDliNWRLVnhOSDFmckxhMGhyMHNadnlFZkNNUFQ0QjhXeTlEUGF2czV3SXp1bWFoSXQ0R1RsSXc?oc=5",
-      "dropped_title": "QMill Joins UK Quantum Computing Consortium FabriQ",
-      "dropped_feed": "The Quantum Insider",
-      "dropped_link": "https://thequantuminsider.com/2026/12/15/qmill-joins-uk-quantum-consortium-fabriq/",
+      "kept_title": "Zebrafish study is warning about men’s fertility in climate crisis, say scientists",
+      "kept_feed": "The Guardian — Science",
+      "kept_link": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
+      "dropped_title": "Zebrafish study is warning about men’s fertility in climate crisis, say scientists - The Guardian",
+      "dropped_feed": "Google News — climate change",
+      "dropped_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLU5TcnBZYU5xOUpPa1RxRjY5TENEVHJ4eldMXzRUMGU5VWV4Ulp5TGs0OHZXTm9IYWYxQzNJZXRCR1NZclBjWjRyVmRmcXFNOVh6eGRQVUhkVjlpb0ZBS194cThWbGtrQUdMQmJvQVBVa2hMRzFsc19JR1d6ck5vckFMdmZkVU92dFdMbjY1ZUhiaGMwbEJNY3BUTjhEZktzWE4zQ1pvM1Z2WFBfS3N3LXJwN0dLZEIwR0xlcjZlajFyb3VfZ1hQb3N3cG4?oc=5",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Germany news: Far-right state premier to set out agenda",
+      "kept_title": "How to solve Festive Gazebo Puzzle #8 in Disney Dreamlight Valley The Winter Floating Festival event",
+      "kept_feed": "Destructoid",
+      "kept_link": "https://www.destructoid.com/how-to-solve-festive-gazebo-puzzle-8-in-disney-dreamlight-valley-the-winter-floating-festival-event/",
+      "dropped_title": "How to solve Festive Plaza Fountain Puzzle #9 in Disney Dreamlight Valley The Winter Floating Festival event",
+      "dropped_feed": "Destructoid",
+      "dropped_link": "https://www.destructoid.com/how-to-solve-festive-plaza-fountain-puzzle-9-in-disney-dreamlight-valley-the-winter-floating-festival-event/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Cuba to grant presidential pardon to more than 700 prisoners",
       "kept_feed": "Deutsche Welle (all)",
-      "kept_link": "https://www.dw.com/en/germany-news-far-right-state-premier-to-set-out-agenda/live-80226710?maca=en-rss-en-all-1573-xml-mrss",
-      "dropped_title": "Germany news: Far-right state premier to set out agenda",
+      "kept_link": "https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-xml-mrss",
+      "dropped_title": "Cuba to grant presidential pardon to more than 700 prisoners",
       "dropped_feed": "Deutsche Welle Top Stories",
-      "dropped_link": "https://www.dw.com/en/germany-news-far-right-state-premier-to-set-out-agenda/live-80226710?maca=en-rss-en-top-1022-xml-mrss",
+      "dropped_link": "https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-top-1022-xml-mrss",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "RhymeQ Joins QuEra Quantum Alliance - The Quantum Insider",
-      "kept_feed": "Google News — quantum computing",
-      "kept_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ2pJMnJlNFpCVDNEWW1iUTRLeHFOeUhDd0VIYWVlYkRvdzVHLU56cDJGZU5UNllVQjU0N2xpR0gxdWV5RHpSbUY3OFhyVllfTElNaUd0OUdxaEV1UWpBd0ZrWDZqV3RVel9BS0pXdWxkWkxRRmRrUGp4RXBwQ3dzZ1Bkdw?oc=5",
-      "dropped_title": "RhymeQ Joins QuEra Quantum Alliance",
-      "dropped_feed": "The Quantum Insider",
-      "dropped_link": "https://thequantuminsider.com/2026/12/15/rhymeq-joins-quera-quantum-alliance/",
+      "kept_title": "Seagrass meadows rebound when given a break from turtle grazing",
+      "kept_feed": "Phys.org — all science",
+      "kept_link": "https://phys.org/news/2026-12-seagrass-meadows-rebound-turtle-grazing.html",
+      "dropped_title": "Seagrass meadows rebound when given a break from turtle grazing - Phys.org",
+      "dropped_feed": "Google News — marine biology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsVzF2Smc2MUthR1lXZ1lyWkd3V3RPOElsa3JoNVNWYlprb1gwSGVmOXNlZVFmWXZCOEd0VVo0NXYwUnA1VVVCN0V5ek5WSHlzbHlHNEdpeXlSVjhRcUN0azdtSHRLOFdNSEl5d3hrVjNoMWw1MXJEcDR0V2U1anM?oc=5",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Maybell Quantum Partners with SDT to Expand in Asia - The Quantum Insider",
-      "kept_feed": "Google News — quantum computing",
-      "kept_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNm1UMW9oVFhEQW5PdkpBS1hKdUZhMGJQaVZ0YWhibDdIQVNnNTZkMlpQNEstNlNybWRTOVNyQ2xFdGFUVFdLTk01ZkpZaWFsQlBCZDgyTVlGOXY3Q2pkOFNLN2VJazBNbDhMZXJNRXE1U0VVOGUxN2YzNGxQLWRkVkJmbkU?oc=5",
-      "dropped_title": "Maybell Quantum Partners with SDT to Expand in Asia",
-      "dropped_feed": "The Quantum Insider",
-      "dropped_link": "https://thequantuminsider.com/2026/12/15/maybell-quantum-sdt-asia-partnership/",
+      "kept_title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+      "kept_feed": "Slashdot",
+      "kept_link": "https://yro.slashdot.org/story/26/12/16/0049247/jensen-huang-admitted-sex-with-more-foreign-women-prompting-concerns?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "dropped_title": "Jensen Huang Reportedly Testified He Had Sex With More Foreign Women",
+      "dropped_feed": "The Information",
+      "dropped_link": "https://www.theinformation.com/briefings/report-jensen-huang-testified-sex-foreign-women",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "QMill Joins UK Quantum Computing Consortium FabriQ - The Quantum Insider",
-      "kept_feed": "Google News — quantum computing",
-      "kept_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLXkzXzc1YURDT0lVSVVsU3M0TGtFRnVwckFrcTVzN1Q3REotY1NXWWtQV0k3ZTFQaDlDeXJJWnZQQXRsWnpoSTFyMlRfV0wwdGpFWDliNWRLVnhOSDFmckxhMGhyMHNadnlFZkNNUFQ0QjhXeTlEUGF2czV3SXp1bWFoSXQ0R1RsSXc?oc=5",
-      "dropped_title": "IQM Selected to Lead GBP 14 Million Quantum Computing Consortium as Part of UK Government’s ProQure Program, Announces Plans to Open a New R&D Hub in Edinburgh to Support the Project - Yahoo Finance",
-      "dropped_feed": "Google News — quantum computing",
-      "dropped_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSVNfSEZIRW03cTFDczVNejkyQU83d0RyN0NDbnBISjNOQnRRZHRvZDlsemFqZmViRkdIekhCSlVZS2RWZG12N0ZFN1FIZWhkc1ZBVzRqaXhMUHdjYTlWRFN3VnpDa0hYXzVTT2NnWHNSRDAwYTU2VmJVVDhNT1pORHBrb3VoRENGNVowVGpoeVl6UQ?oc=5",
+      "kept_title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+      "kept_feed": "Slashdot",
+      "kept_link": "https://yro.slashdot.org/story/26/12/16/0049247/jensen-huang-admitted-sex-with-more-foreign-women-prompting-concerns?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "dropped_title": "Jensen Huang admitted to sex with more foreign women: Report",
+      "dropped_feed": "The Hill",
+      "dropped_link": "https://thehill.com/homenews/6283730-jensen-huang-other-affairs-foreign-women/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Scranton School District, USC partner on neuroscience research program - Scranton Times-Tribune",
+      "kept_feed": "Google News — neuroscience",
+      "kept_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR2plYnZRUElUcE4zUV9lNWUybEZYaXpPZjA0M3lCVlVDT1Rld2pWRzIwdkotTGp4aTZJcW16MEp2X2wwOEs5VmhGMGQwT3lFTHZuZGhBSHg3UnM0Sk93OXhSZTJNN3Nxenhod1VVNnUtXzhRVjgzaUE2MTdJOWtjTWtPY3EtU3dvbW0zM3dKSVN3cUVYYXF3ZDBDU082QmtBQUItemwwMnNmY01kOHJTYU1rV18?oc=5",
+      "dropped_title": "FNIH Announces Inaugural Grant Recipients of the Music as Medicine Neuroscience Research Initiative - BioSpace",
+      "dropped_feed": "Google News — neuroscience",
+      "dropped_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPekgyUkZHYjVBR3p5NXB3aDY0bk5fN2lnY19SQmt0aEd6aDFIYVd4NElSRl9TYVNQSThsdXBUV3lnWGREdXB2MDJqaHdzMzk1Ym52OHg0NnJHUUE3V2NGQ3U2ZmhXTlpRM0xuV3VLcG50ZGtoRERJS2piSkFFYWQ3a3Y1ajBBU3RpZXViX3hUWEFSVmY0dGNDS083WTFjb3o1MXh3cWRMX29MMzQtaDFYNVdkalNTWnJKUjFLSVl4bF9iMjBuc0Rzem5TcmJhS3o0Mm5id3ln?oc=5",
       "signal": "aggregator-event"
     },
     {
-      "kept_title": "QMill Joins UK Quantum Computing Consortium FabriQ - The Quantum Insider",
-      "kept_feed": "Google News — quantum computing",
-      "kept_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLXkzXzc1YURDT0lVSVVsU3M0TGtFRnVwckFrcTVzN1Q3REotY1NXWWtQV0k3ZTFQaDlDeXJJWnZQQXRsWnpoSTFyMlRfV0wwdGpFWDliNWRLVnhOSDFmckxhMGhyMHNadnlFZkNNUFQ0QjhXeTlEUGF2czV3SXp1bWFoSXQ0R1RsSXc?oc=5",
-      "dropped_title": "IQM Selected to Lead GBP 14 Million Quantum Computing Consortium as Part of UK Government’s ProQure Program, Announces Plans to Open a New R&D Hub in Edinburgh to Support the Project - AFP.com",
-      "dropped_feed": "Google News — quantum computing",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLW8zek9sZUhiam9TazZpaklhUDdmNWF2MWNTbkJtY1N2T1c5N2VxLTRPRTRodUtKaFF2VlltTTBPZHVSandmUjZQN2xQMTdTVmdHZXhUSDVUT3p5dUNQbkNLaHFZblVHSXR4aXpzMVZnZ1ByVmFlZHhIREV1R1ZBNVZyT1VYaGcyMVRrTHdtdVB4N3RzSngwZDFmOVk2RHpENmxVNlBqWE42UzVIc2dTakJrUHIwbDJPVEE?oc=5",
+      "kept_title": "PRAGMATA sales top three million",
+      "kept_feed": "Gematsu",
+      "kept_link": "https://www.gematsu.com/2026/12/pragmata-sales-top-three-million",
+      "dropped_title": "Pragmata sales surpass one million [update: three million]",
+      "dropped_feed": "Nintendo Everything",
+      "dropped_link": "https://nintendoeverything.com/pragmata-sales-announcement/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Career astrological prediction, December 16, 2026: Do not get caught up in unnecessary office politics, especially if someone challenges your methods | Astrology - Hindustan Times",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOURhOHZEX0NCTWpvNThMeURTNTZKX3MyM25XcnJfUVJhd043cEhkS1hBZnF3Q3pVYmx0Yl9Nb0ctYURvZDA5eWxxVF9CZGxxbFF1LWdjbFhnTmw2R2RRY1JROXRJQkhlSFVzcV9VWnlKbW1tbm5QekJJR0t6dTBLOWxjc2NPa01sRkFyQmQ4MHdWTXNoZkJONEl3cGxKUU1DZ0VjdDBVMlQwZ3ZDQk5aUktTYUZxZHhSdXNr0gHAAUFVX3lxTE9LdEhOVzRmaXZPM2hLdVVmZGpMQk9SeG1xVm9lMmppeWxLRng5RUctQktPX1JEbXd4Rk9rU2tPeE5kUnV0WWJIdW5MVjBJSlloRnA0RVBNSXI0elBJWGd3OW1KX1VsRUlSM1FnUnptc2xEVGFLSEVUZTE4SDdHcDFDTllOc1p2SXVrVHVBTlFIazhPeXBGTlp0bkxrckl2d29Lc0o1bzNuQ1FaNVk4cjhLa1ZGUHVYb3VadkZ3TWROdQ?oc=5",
+      "dropped_title": "Love astrological prediction for December 16, 2026: Do not dismiss a possible connection just because it develops silently | Astrology - Hindustan Times",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaldsazg4WlRxWWRwaFhpa0RteTlNTGlBb0hCTmRkQW95a3dhdVZUa0ZIZVhVTk1sUmNFdGhmWGtmQndwV2xNWVNwcHJGWDA3YmZKdHdHa3d0cGw5LU0wb0R6UGk2a1VrTU1sa2d2Nzh4dF8xM0l4MEdHYTdsVnRlNWxjSmJPenZvTXYyMjhmSzZHdjFfV0htNkVuRi1NX2QwY0pINkVILVdlV1R6NWh3RWtuVnhsQnowYTNaajJn0gHDAUFVX3lxTE5oM09hQ05KclNFZFZsbFVObEE4WGdfeC1GUkFjbF9ZS095WFJrRl8xVlRDZFh6cHE2VmRrYXJId0xieUp4VXRLMl9oRTJEVE4yX3prRVJlbmwwR0RiRWMya1ctSmN6RzdzT1B5Qks0TTFOMld2Wl9HN0tTVERlV2dfTERuRkhsM0NIRWx5SzctZjQ1MHBrSV9QTV91bmZ6aGdjN0ktazBHMXVkOFFwZ3ZrV2tycjJBY3ZMVmdneDQ5WDdzUQ?oc=5",
       "signal": "aggregator-event"
     },
     {
-      "kept_title": "UK cuts green hydrogen-based aviation fuel targets by 75% - gasworld",
-      "kept_feed": "Google News — green hydrogen",
-      "kept_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMHR6UHkzQ3lQQ0wzM3A4ajh3M3FadFZNaUZKRnlsbkx6UXJxTi1FbTFTSnUtR3pLMmhYOVNHWVluYXh2TlgxcTd6OUJzNDIyeEZ3WkN4M0VVU0NsN3Niel85Xy1qQl9nSzl0QzRnWUF0NllxRVNxRTRCUElVN2JpUGdQYVQ5TWNzcUhOZGFzOFp5eW10ejJZTl9vSkZibF8wemFVRHkyMA?oc=5",
-      "dropped_title": "Hydrogen Plant Green-Lit for Old U.K. Nuclear Site - Industrial Info Resources",
-      "dropped_feed": "Google News — green hydrogen",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdThOWDF4UkJncWYwNEFDR3VpYkRaZTl4QlNUSWJhSU5aRW9wQjc0RTZ6ZG9FaW9HWDVkclRFN0tKbHg1UC1sTlp0dGZKRV9hTHRCTl96cmlmdERrZmZ3SGl1ZzZ4ODJsWUJmTUdRWVhfcU9LMk52c25MdGxxMkNuQ1VuVjhKTVNqMHowekEweHF0cUgtWExUZWcwSG1uQVJEalE?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Extreme weather continues and intensifies - Journal-Patriot",
-      "kept_feed": "Google News — extreme weather",
-      "kept_link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRjV1Z1ItOGVkY2RUcEtGcUEwRGJPNlQ2MTAwSXpBdUJoRldBVXVMTTJneXI3NUFSYnIwaThNSlhjRGpaX21VYUJGVEtwb3lreGFNR2tjOHgxTDB6NjhhNGtmcDlYbk1CajZGUTFzV3dtRmgzVkl5MHkxVGdnV2JlQkNZSDdldVpOMnEtMHNMd1RUZ01ZTlFjOHNJQ19sdGdUYU9sR1J0OGdvcFNIQXdxYUx0YXMwM1hJaVJsanIwYll0TDRCcGRKOGpn?oc=5",
-      "dropped_title": "Delta’s three extreme weather shelters to stay open Monday, Tuesday nights (Dec. 14 & 15) - North Delta Reporter",
-      "dropped_feed": "Google News — extreme weather",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZUxZREdTUVlMZEVJWFZORVFESnVFczR3Vy1VWGM1U25hNE1Oa3F3S0dOdkY4Y2pnUFZ1VXF5azUyNDdDQTBUYkNxeVo5eENVNGxuTjJYeUJwYWJzN1V3dGZDWElwZG5rUEsxLXh0eTFab2h4WEozLUUwRWpqRy0tdnRRM0FlM2Z4UGlxUjJIbl9rLU5JUVpoMS1KdHFTUF9DS2t0RHZaMW9DWnl4a3lzTTZzUTFfN3A2VnNpUE1jaks3cG8?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Surplus solar, wind power could reshape US industrial energy use - pv magazine Global",
-      "kept_feed": "Google News — renewable energy",
-      "kept_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTERnNGk0LThhVENFaDRQbTNPVkFzNXI2SDk3eWNraXIwa3lOejJOR1E5OTRCSHktc19rQXhTUXJJWVRjZE5GZVE3czExb1AwaDR1TkJVeVQ4MkY3TTVfN1ZVdzNPWWJWWjVNVnpMNFJPTTlRazB5QTE4d1lEb1FMbGdxaDdOdGZzZnB3bnc1YUZ1b1d5dmtfRTI5VThWakRaODdOOEN3?oc=5",
-      "dropped_title": "Surplus solar, wind power could reshape US industrial energy use",
-      "dropped_feed": "PV Magazine",
-      "dropped_link": "https://www.pv-magazine.com/2026/12/15/surplus-solar-wind-power-could-reshape-us-industrial-energy-use/",
+      "kept_title": "Approve one MFA prompt, and attackers could own your Microsoft 365 account in seconds",
+      "kept_feed": "Computerworld",
+      "kept_link": "https://www.computerworld.com/article/4261463/approve-one-mfa-prompt-and-attackers-could-own-your-microsoft-365-account-in-seconds-2.html",
+      "dropped_title": "Approve one MFA prompt, and attackers could own your Microsoft 365 account in seconds",
+      "dropped_feed": "CSO Online",
+      "dropped_link": "https://www.csoonline.com/article/4261451/approve-one-mfa-prompt-and-attackers-could-own-your-microsoft-365-account-in-seconds.html",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "India and US sign interim trade deal, eye $500 billion target by 2030",
-      "kept_feed": "Deutsche Welle (all)",
-      "kept_link": "https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-xml-mrss",
-      "dropped_title": "India and US sign interim trade deal, eye $500 billion target by 2030",
-      "dropped_feed": "Deutsche Welle Top Stories",
-      "dropped_link": "https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-top-1022-xml-mrss",
+      "kept_title": "Danica Best Build in Genshin Impact",
+      "kept_feed": "GameRant",
+      "kept_link": "https://gamerant.com/genshin-impact-danica-build-best-artifact-weapon-constellation/",
+      "dropped_title": "Anastasya Best Build (Tsaritsa Build Guide) in Genshin Impact",
+      "dropped_feed": "GameRant",
+      "dropped_link": "https://gamerant.com/genshin-impact-anastasya-tsaritsa-build-best-artifact-weapon-constellation/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Israel's new government approves inquiry into October 7 Hamas attacks",
-      "kept_feed": "Deutsche Welle (all)",
-      "kept_link": "https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193?maca=en-rss-en-all-1573-xml-mrss",
-      "dropped_title": "Israel's new government approves inquiry into October 7 Hamas attacks",
-      "dropped_feed": "Deutsche Welle Top Stories",
-      "dropped_link": "https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193?maca=en-rss-en-top-1022-xml-mrss",
+      "kept_title": "Amplified by ocean warming, record El Niño pushes Pacific Islands into region-wide emergency - Mongabay",
+      "kept_feed": "Google News — ocean",
+      "kept_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTDZCalZpZ1FPYkY0QmN2c3ZTdlZ2RWcxbjQyckpqZ0dGTVFOelljbjJqUld6TEFQTERmS3N0S1k2V25DNmJsMEJqendpZU9CWVpWb0RVU3NMVmplUVJmSTg3NC1WTXRXajY0bmFDRW50TEtGTjdiWFNqcDA4TlNTS3FZTjZ6cjlneml0N2std1M0SDU5cmR2TzBKTERxUGVRZXlRMjhaNjljS25kN2ZCb0V1SmNkTEV1YXhyazNuSDNlNHFZ0gHKAUFVX3lxTE0yNkVkbHlBMHBFd3MzR3hxMFhrMGpsakpDWVNCaUFYNHRrb1VRc1d6MEF0eWxKZC1uTTlfczFHaU90OUNBeHhpNHVBY2xxUzlOMDVBcjlsQjlJdl90RXR2R1pwWWtGcUFfRnJhNkVFLVI3MU5kVnMweTY2X2piVm5NRnZEaVhjcFU1LVBVZjFSaUhKZ0NLelVvMldTcUktSExRQUtxdkdreU9LUF81VndHUV9JLUdvbl9TOFRlWkhTMEJSaWkwQmRTTVE?oc=5",
+      "dropped_title": "Amplified by ocean warming, record El Niño pushes Pacific Islands into region-wide emergency",
+      "dropped_feed": "Mongabay",
+      "dropped_link": "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "‘Avengers: Doomsday’ First Reactions: Ambitious but Overstuffed",
-      "kept_feed": "Gizmodo",
-      "kept_link": "https://gizmodo.com/avengers-doomsday-first-reactions-ambitious-but-overstuffed-2000852653",
-      "dropped_title": "Avengers: Doomsday First Reactions Are In",
-      "dropped_feed": "Screen Rant",
-      "dropped_link": "https://screenrant.com/avengers-doomsday-first-reactions/",
+      "kept_title": "Fire Emblem: Fortune's Weave (Version 1.2.0) Now Live, Here Are The Full Patch Notes",
+      "kept_feed": "Nintendo Life",
+      "kept_link": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-version-1-2-0-now-live-here-are-the-full-patch-notes",
+      "dropped_title": "Fire Emblem: Fortune’s Weave 1.2.0 update out now, patch notes",
+      "dropped_feed": "Nintendo Everything",
+      "dropped_link": "https://nintendoeverything.com/fire-emblem-fortunes-weave-1-2-0-update-out-now-patch-notes/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "‘Avengers: Doomsday’ First Reactions: Ambitious but Overstuffed",
-      "kept_feed": "Gizmodo",
-      "kept_link": "https://gizmodo.com/avengers-doomsday-first-reactions-ambitious-but-overstuffed-2000852653",
-      "dropped_title": "‘Avengers: Doomsday’: First Reactions From the Premiere",
-      "dropped_feed": "The Hollywood Reporter",
-      "dropped_link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-first-reactions-1236776874/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Burnham urged to hold Covid-style briefing on scale of climate crisis - The Guardian",
-      "kept_feed": "Google News — climate change",
-      "kept_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdmVnT3lodFIycFNVRHh1LUkybTAxTWxkaVVXQkJmUWNCeVBmUFRFWlpUcmxYTVcxZEtXSlNIUHgzb1E1bjBJMWZLLWhIMHFiWjhOZU5yb3A0bllKNjVJai12eXl0Yk9UYWVWbXAtV3dqdTMyZWt3Vkp3eG5YTC11ZDlCd2xFa2hDeGRUTl9Kc3prVkZ4RnRlNi1YRnV4WExGYmd0cG1SU3k?oc=5",
-      "dropped_title": "Burnham urged to hold Covid-style briefing on scale of climate crisis",
-      "dropped_feed": "The Guardian — Environment",
-      "dropped_link": "https://www.theguardian.com/environment/2026/dec/15/calls-for-burnham-covid-style-briefing-climate-crisis",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Valvoline Coupons and Promo Codes for December 2026",
-      "kept_feed": "Wired",
-      "kept_link": "https://www.wired.com/story/valvoline-coupons/",
-      "dropped_title": "B&H Photo Promo Codes and Deals This December 2026",
-      "dropped_feed": "Wired",
-      "dropped_link": "https://www.wired.com/story/bh-photo-coupon/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "20% Off Sephora Promo Code | December 2026",
-      "kept_feed": "Wired",
-      "kept_link": "https://www.wired.com/story/sephora-promo-code/",
-      "dropped_title": "20% Off Samsung Promo Code | December 2026",
-      "dropped_feed": "Wired",
-      "dropped_link": "https://www.wired.com/story/samsung-promo-codes/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "30% Off Canon Promo Codes | December 2026",
-      "kept_feed": "Wired",
-      "kept_link": "https://www.wired.com/story/canon-promo-code/",
-      "dropped_title": "Design Within Reach Promo Codes: 30% Off | December 2026",
-      "dropped_feed": "Wired",
-      "dropped_link": "https://www.wired.com/story/design-within-reach-promo-code/",
+      "kept_title": "TSMC picks Brazos County for $22.6 billion Texas chip campus, Abbott announces",
+      "kept_feed": "Crypto Briefing",
+      "kept_link": "https://cryptobriefing.com/tsmc-brazos-county-texas-chip-campus/",
+      "dropped_title": "TSMC Picks Texas Site for $22.6 Billion Chip Campus",
+      "dropped_feed": "The Defiant",
+      "dropped_link": "https://thedefiant.io/frontier/technology/tsmc-picks-texas-site-for-22-6-billion-chip-campus",
       "signal": "title-similarity"
     }
   ],
-  "articles_written": 282,
+  "articles_written": 285,
   "excerpt_over_limit": 0,
-  "images_logged": 180,
+  "images_logged": 190,
   "images_usable": 0,
   "images_hero_eligible": 0,
   "terms_breakdown": {
     "full_text": 0,
     "abstract": 0,
-    "excerpt": 282
+    "excerpt": 285
   },
   "topic_breakdown": {
     "Archaeology & Ancient History": 0,
     "Arts & Culture": 0,
-    "Consciousness": 1,
-    "Contemporary Spirituality": 0,
+    "Consciousness": 3,
+    "Contemporary Spirituality": 1,
     "Energy & Sustainability": 0,
-    "Environment & Climate": 1,
+    "Environment & Climate": 2,
     "Futurism & Transhumanism": 0,
     "Health & Wellness": 0,
     "Mindfulness": 0,
     "Nature & Wildlife": 0,
-    "NBIC": 2,
-    "Near-Death Experiences": 0,
+    "NBIC": 0,
+    "Near-Death Experiences": 1,
     "Oceans & Marine": 0,
     "Paranormal & Psychic": 1,
     "Philosophy & Ethics": 0,
     "Physics & Preprints": 0,
-    "Science & the Future": 273,
-    "Space & Astronomy": 3,
-    "Technology & AI": 0,
-    "UFOs & UAPs": 1
+    "Science & the Future": 271,
+    "Space & Astronomy": 1,
+    "Technology & AI": 1,
+    "UFOs & UAPs": 4
   },
   "articles_without_topic": 0
 }
