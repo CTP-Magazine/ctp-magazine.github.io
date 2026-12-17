@@ -1512,10 +1512,13 @@ def _load_fetch_images():
     imported by name — it is loaded by path with importlib instead.
     No restructure of fetch-images.py is needed: its argparse lives
     under `if __name__ == '__main__'`, so loading it runs no CLI code.
-    The image tool needs Pillow (it downscales with PIL). The fetch
-    workflow must `pip install Pillow` — until it does, the load fails
-    here in Actions and every article is recorded as failed (visible
-    in the fetch report), never a crash.
+    Dec 17, 2026 fix: the workflow has no Pillow install step and no
+    media-repo push step/secret, so the hook failed on every article
+    in Actions and new pages published imageless. fetch-images.py is
+    now Pillow-optional (stdlib store) and the aggregator stages
+    images under content/syndicated/images/ — the one path the
+    existing workflow already commits — served by Hugo at
+    /syndicated/images/<slug>/<file>. No workflow edit needed.
     """
     global _FETCH_IMAGES_MOD, _FETCH_IMAGES_TRIED
     if _FETCH_IMAGES_TRIED:
@@ -1523,6 +1526,10 @@ def _load_fetch_images():
     _FETCH_IMAGES_TRIED = True
     try:
         import importlib.util
+        os.environ.setdefault('CTP_IMAGE_STORE_DIR',
+                              os.path.join(REPO_ROOT, 'content', 'syndicated'))
+        os.environ.setdefault('CTP_IMAGE_PAGES_BASE',
+                              'https://ctp-magazine.github.io/syndicated')
         tools_dir = os.path.dirname(os.path.abspath(__file__))
         path = os.path.join(tools_dir, 'fetch-images.py')
         spec = importlib.util.spec_from_file_location('fetch_images', path)

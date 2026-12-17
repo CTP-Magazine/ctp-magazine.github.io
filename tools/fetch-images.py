@@ -83,20 +83,26 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-from PIL import Image
+try:
+    from PIL import Image
+except ImportError:  # GitHub Actions workflow is stdlib-only (no Pillow
+    Image = None      # install step) — download_and_store falls back to
+                      # storing the already-sized source bytes as-is.
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 HUGO_ROOT = os.path.dirname(BASE)
 ARTICLES_JSON = os.path.join(HUGO_ROOT, "articles.json")
 CONTENT_DIR = os.path.join(HUGO_ROOT, "content", "syndicated")
-STORE_DIR = os.path.join(BASE, "image-store")
+STORE_DIR = os.environ.get("CTP_IMAGE_STORE_DIR") or os.path.join(BASE, "image-store")
 LOG_PATH = os.path.join(BASE, "image-log.json")
 
 UA = {"User-Agent": "CTP-Magazine/1.0 (public-domain image fetcher; contact info@ctp-energy.com)"}
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 NASA_API = "https://images-api.nasa.gov/search"
 NASA_ITEM_API = "https://images-api.nasa.gov/item"
-PAGES_BASE = "https://ctp-magazine.github.io/ctp-magazine-images"
+PAGES_BASE = os.environ.get(
+    "CTP_IMAGE_PAGES_BASE",
+    "https://ctp-magazine.github.io/ctp-magazine-images")
 MAX_WIDTH = 1200
 # Mobile variants (Dec 6, 2026 — phones were downloading the full 1200 px
 # file even for a 120 px list thumbnail). download_and_store writes, next
@@ -542,6 +548,34 @@ def download_and_store(url, slug, filename, thumburl=""):
             time.sleep(1)
     if raw is None:
         raise RuntimeError(f"download failed after retries: {last_err}")
+    if Image is None:
+        # Stdlib-only path (Actions): Commons candidates arrive via the
+        # 1200px thumburl and feed images are capped below, so the bytes
+        # are already display-sized. Validate magic bytes, store as-is,
+        # and write the -800/-400 variants as copies so the templates'
+        # srcset URLs exist. Never store an HTML error page as an image.
+        if len(raw) > 2_500_000:
+            raise RuntimeError(f"image too large for stdlib store: {len(raw)} B")
+        if not (raw[:3] == b"\xff\xd8\xff" or raw[:8] == b"\x89PNG\r\n\x1a\n"
+                or raw[:4] == b"RIFF" and raw[8:12] == b"WEBP"
+                or raw[:6] in (b"GIF87a", b"GIF89a")):
+            raise RuntimeError("download is not a jpeg/png/webp/gif image")
+        dest_dir = os.path.join(STORE_DIR, "images", slug)
+        os.makedirs(dest_dir, exist_ok=True)
+        dest = os.path.join(dest_dir, filename)
+        with open(dest, "wb") as f:
+            f.write(raw)
+        variants = {}
+        for vw in VARIANT_WIDTHS:
+            vname = variant_filename(filename, vw)
+            vdest = os.path.join(dest_dir, vname)
+            with open(vdest, "wb") as f:
+                f.write(raw)
+            variants[str(vw)] = {
+                "file": f"images/{slug}/{vname}",
+                "pages_url": f"{PAGES_BASE}/images/{slug}/{vname}",
+                "width": vw, "height": 0, "bytes": len(raw)}
+        return dest, MAX_WIDTH, 0, len(raw), variants
     tmp = os.path.join("/tmp", f"fetch-images-{slug}.bin")
     with open(tmp, "wb") as f:
         f.write(raw)
@@ -1022,8 +1056,11 @@ def find_image_for_article(title, link, topic, slug, dry_run=False,
         entry["candidate_url"] = result["url"]
         return entry
     try:
+        src_url = result["url"]
+        if Image is None and result.get("thumburl"):
+            src_url = result["thumburl"]
         dest, w, h, nbytes, variants = download_and_store(
-            result["url"], slug, filename,
+            src_url, slug, filename,
             thumburl=result.get("thumburl", ""))
     except Exception as e:
         print(f"  download failed ({e}); leaving article imageless")
@@ -1034,6 +1071,34 @@ def find_image_for_article(title, link, topic, slug, dry_run=False,
     entry.update({"width": w, "height": h, "bytes": nbytes, "local_path": dest,
                   "variants": variants})
     return entry
+
+
+def fetch_og_image(article_url):
+    """Publisher's own lead image from the article page (og:image /
+    twitter:image), or None. Backfill fallback only — the cleared
+    Commons/NASA search always runs first (Dec 6, 2026 rule)."""
+    try:
+        req = urllib.request.Request(article_url, headers={
+            "User-Agent": "Mozilla/5.0 (compatible; CTP-Magazine/1.0)"})
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            head = resp.read(524288).decode("utf-8", "ignore")
+            final = resp.geturl()
+    except Exception:
+        return None
+    for pat in (r'<meta[^>]+property=["\']og:image(?::url)?["\'][^>]+content=["\']([^"\']+)',
+                r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image(?::url)?["\']',
+                r'<meta[^>]+name=["\']twitter:image(?::src)?["\'][^>]+content=["\']([^"\']+)',
+                r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\']twitter:image(?::src)?["\']'):
+        m = re.search(pat, head, re.I)
+        if m:
+            url = html.unescape(m.group(1)).strip()
+            if url.startswith("//"):
+                url = "https:" + url
+            elif url.startswith("/"):
+                url = urllib.parse.urljoin(final, url)
+            if url.startswith("http"):
+                return url
+    return None
 
 
 def parse_md_front_matter(md_path):
@@ -1050,7 +1115,8 @@ def parse_md_front_matter(md_path):
     topic = field("topic")
     if not title or not link:
         return None
-    return {"title": title, "link": link, "topic": topic}
+    return {"title": title, "link": link, "topic": topic,
+            "publisher": field("publisher")}
 
 
 def md_has_image(md_path):
@@ -1087,7 +1153,15 @@ def process_md(md_path, articles, dry_run=False, force=False):
                 art_json[key] = ""
             art_json["image_usable"] = False
         print("  cleared old image fields; re-searching")
-    entry = find_image_for_article(title, link, topic, slug, dry_run=dry_run)
+    # Feed-image fallback for backfill: the publisher's own og:image,
+    # used only if the cleared search finds nothing (inside
+    # find_image_for_article). Without this the backfill could only
+    # ever attach ~16% and the same failures blocked every batch.
+    og = fetch_og_image(link)
+    feed_image = ({"url": og, "source_label": fm.get("publisher") or "Original publisher",
+                   "source_url": link} if og else None)
+    entry = find_image_for_article(title, link, topic, slug, dry_run=dry_run,
+                                   feed_image=feed_image)
     if entry["status"] != "ok":
         if entry["status"] == "no_match" \
                 and entry.get("no_match_reason") == "weak_match":
@@ -1219,6 +1293,22 @@ def main():
     import glob as _glob
     md_files = sorted(_glob.glob(os.path.join(CONTENT_DIR, "*.md")))
     imageless = [p for p in md_files if not md_has_image(p)]
+    if not args.force:
+        # Skip slugs already logged no_match/download_failed: batch is
+        # alphabetical, so without this the same failures refill the
+        # first 50 every run and the batch never reaches the rest.
+        def _known_failure(path):
+            fm = parse_md_front_matter(path)
+            if not fm:
+                return False
+            slug = slugify(fm["title"], fm["link"])
+            return log.get(slug, {}).get("status") in (
+                "no_match", "download_failed")
+        before = len(imageless)
+        imageless = [p for p in imageless if not _known_failure(p)]
+        if before != len(imageless):
+            print(f"Skipping {before - len(imageless)} known-failure pages "
+                  f"(logged no_match/download_failed; --force re-tries).")
     if args.all:
         todo = imageless[args.offset:]
     elif args.batch:

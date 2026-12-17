@@ -862,6 +862,50 @@ def process_feed(feed: dict) -> dict:
 # Main
 # ---------------------------------------------------------------------------
 
+def existing_images(out_path: Path) -> dict:
+    """Image fields already attached, keyed by article link.
+
+    Dec 17, 2026 fix: the aggregator regenerated articles.json from
+    feeds alone every 12h, blanking every image the backfill/hook had
+    attached (294 of 295 imageless in the Dec 16-17 live index).
+    Preserve (1) the previous articles.json image fields and (2) the
+    syndicated .md front-matter image (media-repo or /syndicated/
+    stored image, with credit) for the same original_url.
+    """
+    found = {}
+    try:
+        for a in json.loads(out_path.read_text(encoding="utf-8")):
+            if a.get("image") and a.get("link"):
+                found[a["link"]] = {
+                    "image": a["image"],
+                    "image_credit": a.get("image_credit", ""),
+                    "image_license": a.get("image_license", ""),
+                    "image_source_url": a.get("image_source_url", ""),
+                    "image_source_label": a.get("image_source_label", ""),
+                }
+    except Exception:
+        pass
+    synd = BASE / "content" / "syndicated"
+    try:
+        for md in synd.glob("*.md"):
+            head = md.read_text(encoding="utf-8", errors="ignore")[:3000]
+            def field(name, head=head):
+                m = re.search(rf'^{name}: "(.*)"$', head, re.M)
+                return m.group(1) if m else ""
+            link, image = field("original_url"), field("image")
+            if link and image and link not in found:
+                found[link] = {
+                    "image": image,
+                    "image_credit": field("image_credit"),
+                    "image_license": field("image_license"),
+                    "image_source_url": field("image_source_url"),
+                    "image_source_label": field("image_source_label"),
+                }
+    except Exception:
+        pass
+    return found
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="CTP Magazine RSS aggregator")
     ap.add_argument("--feeds", default=str(FEEDS_MD))
@@ -974,7 +1018,12 @@ def main() -> int:
     # for the audit trail.
     articles = []
     image_log = []
+    preserved = existing_images(Path(args.out))
+    n_preserved = 0
     for a in deduped:
+        keep = preserved.get(a["link"]) if not a["image_usable"] else None
+        if keep:
+            n_preserved += 1
         articles.append({
             "title": a["title"],
             "link": a["link"],
@@ -986,9 +1035,14 @@ def main() -> int:
             "excerpt": a["excerpt"],
             "terms": a["terms"],
             "attribution": a["attribution"],
-            "image": a["image"] if a["image_usable"] else "",
-            "image_usable": a["image_usable"],
-            "image_credit": a["image_credit"],
+            "image": (a["image"] if a["image_usable"]
+                      else (keep or {}).get("image", "")),
+            "image_usable": bool(a["image_usable"] or keep),
+            "image_credit": ((keep or {}).get("image_credit")
+                             or a["image_credit"]),
+            "image_license": (keep or {}).get("image_license", ""),
+            "image_source_url": (keep or {}).get("image_source_url", ""),
+            "image_source_label": (keep or {}).get("image_source_label", ""),
             "image_hero_eligible": a["image_hero_eligible"],
         })
         if a["image"]:
@@ -1013,6 +1067,7 @@ def main() -> int:
                    ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8")
 
+    print(f"Images preserved from existing index/pages: {n_preserved}")
     n_usable = sum(1 for a in articles if a["image_usable"])
     n_hero = sum(1 for a in articles if a["image_hero_eligible"])
     report = {
