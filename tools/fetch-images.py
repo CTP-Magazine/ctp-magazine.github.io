@@ -47,9 +47,11 @@ no_match / download_failed. The workflow step that closes the loop (Pillow insta
 push, git-add) lives in tools/fetch-images-workflow-step.md — the API
 token cannot push workflow files, so that file is a cafe web-UI job.
 
-RELEVANCE GATE (Dec 6, 2026): every candidate is scored against the
-ARTICLE title + topic (relevance_score) before download. A single
-shared generic token is never enough — the Geminid case (an Army
+RELEVANCE GATE (Dec 6, 2026; topic gate Dec 17, 2026): every
+candidate is scored against the ARTICLE title + topic
+(relevance_score) before download and must match the article TOPIC
+(TOPIC_VISUAL_TERMS); UFO/UAP articles get UFO/UAP/radar imagery
+only. A single shared token is never enough — the Geminid case (an Army
 "BRIGHT STAR 25" photo for a meteor-shower article, matched on
 "star displays") is rejected. A failed candidate tries the next one
 (max 3); if none passes the article stays a text-only card, exactly
@@ -155,6 +157,15 @@ STOPWORDS = {
     "prime", "super", "ultra", "mega", "major", "extreme",
     "meet", "meets", "met", "miss", "mr", "mrs", "ms", "dr", "st",
     "ive", "youre", "theyre", "weve",
+    # Non-subject descriptors (Dec 17, 2026): "young" alone matched a
+    # Victorian "Young Woman Drawing" to a Huey-pilot article in the
+    # UFO section. Age/person/format words are never a picture's
+    # subject on their own and must not drive queries or relevance.
+    "young", "old", "personal", "note", "notes", "hour", "hours",
+    "woman", "women", "man", "men", "girl", "girls", "boy", "boys",
+    "people", "person", "drawing", "drawings", "painting", "paintings",
+    "portrait", "portraits", "vintage", "antique", "throwback",
+    "episode", "ep", "part", "chapter", "volume", "edition",
 }
 
 # Relevance gate (Dec 6, 2026): words that turn up in almost any image
@@ -193,6 +204,146 @@ RELEVANCE_SUBJECT_PHRASES = {"night sky", "dark sky", "full moon"}
 # How many relevance-failed candidates to try before giving up and
 # leaving the article a text-only card.
 MAX_RELEVANCE_TRIES = 3
+
+# Topic-matching gate (Dec 17, 2026, Resofactor's order): an image must
+# match the article's TOPIC, not just share one word with its title.
+# Every topic has a visual vocabulary; a candidate whose title /
+# description / categories contain none of it is rejected unless it
+# shares >=2 distinctive title words or a title phrase (a specific
+# subject image whose metadata simply lacks the vocabulary word).
+# UFO/UAP is STRICT, no title exception: every image in that section
+# must be a UFO / UAP / radar image (his words Dec 17: "all of those
+# UFO or UAP articles should have photos of UFOs or uap's"), so a
+# portrait, a flag, a fishing photo or a Victorian drawing can never
+# attach there again. Keys match as substrings of the normalised
+# topic ("ufo", "UFOs & UAPs (CTPcraft)", "space", ...), most
+# specific first. Topics not listed (general / aggregator) get the
+# strengthened title rule only.
+TOPIC_VISUAL_TERMS = [
+    ("ufo", {"ufo", "uap", "unidentified", "extraterrestrial", "alien",
+             "spacecraft", "saucer", "radar", "orb", "abduction",
+             "anomalous", "phenomena", "nhi", "sighting", "sightings"}),
+    ("uap", {"ufo", "uap", "unidentified", "extraterrestrial", "alien",
+             "spacecraft", "saucer", "radar", "orb", "abduction",
+             "anomalous", "phenomena", "nhi", "sighting", "sightings"}),
+    ("astrobiology", {"alien", "extraterrestrial", "mars", "exoplanet",
+                      "seti", "biosignature", "life", "planet"}),
+    ("seti", {"alien", "extraterrestrial", "seti", "radio", "telescope",
+              "signal", "exoplanet"}),
+    ("space", {"space", "nasa", "rocket", "satellite", "orbit", "moon",
+               "mars", "planet", "star", "galaxy", "nebula", "telescope",
+               "astronaut", "spacecraft", "solar", "lunar", "asteroid",
+               "comet", "universe", "cosmos", "launch"}),
+    ("astronomy", {"star", "galaxy", "nebula", "telescope", "planet",
+                   "moon", "solar", "comet", "asteroid", "universe",
+                   "cosmos", "astronomy", "observatory"}),
+    ("aviation", {"aircraft", "airplane", "jet", "fighter", "airport",
+                  "aviation", "pilot", "flight", "helicopter", "drone",
+                  "aerospace", "missile", "runway"}),
+    ("aerospace", {"aircraft", "jet", "rocket", "spacecraft", "aviation",
+                   "aerospace", "satellite", "missile", "drone"}),
+    ("consciousness", {"brain", "consciousness", "mind", "meditation",
+                       "neuron", "neural", "psychedelic", "dream",
+                       "awareness", "cognition", "eeg"}),
+    ("psychology", {"brain", "psychology", "mind", "neuron", "neural",
+                    "behaviour", "behavior", "cognition", "mental",
+                    "therapy", "emotion"}),
+    ("neuroscience", {"brain", "neuron", "neural", "neuroscience",
+                      "synapse", "cortex", "eeg", "mri"}),
+    ("mindfulness", {"meditation", "mindfulness", "yoga", "zen",
+                     "breathing", "calm", "buddha", "mind"}),
+    ("spirituality", {"meditation", "spiritual", "temple", "sacred",
+                      "prayer", "buddha", "yoga", "soul", "ritual"}),
+    ("paranormal", {"ghost", "haunted", "paranormal", "psychic",
+                    "spirit", "seance", "occult", "vampire", "cemetery"}),
+    ("physics", {"physics", "quantum", "particle", "atom", "atomic",
+                 "laser", "photon", "electron", "relativity",
+                 "laboratory", "experiment", "accelerator", "plasma"}),
+    ("nbic", {"nano", "nanotechnology", "biotech", "brain", "robot",
+              "computer", "dna", "cell", "laboratory", "microscope"}),
+    ("environment", {"climate", "forest", "ocean", "river", "wildlife",
+                     "pollution", "carbon", "glacier", "desert",
+                     "nature", "earth", "storm", "flood", "wildfire"}),
+    ("climate", {"climate", "carbon", "glacier", "storm", "flood",
+                 "wildfire", "drought", "emission", "earth", "ocean"}),
+    ("energy", {"energy", "solar", "wind", "battery", "nuclear",
+                "power", "electric", "turbine", "fusion", "hydrogen",
+                "grid", "reactor"}),
+    ("cybersecurity", {"computer", "hacker", "security", "cyber",
+                       "encryption", "password", "network", "code",
+                       "server", "malware", "privacy"}),
+    ("cryptocurrency", {"bitcoin", "crypto", "cryptocurrency",
+                        "blockchain", "coin", "ethereum", "mining",
+                        "wallet", "token"}),
+    ("blockchain", {"blockchain", "bitcoin", "crypto", "coin",
+                    "ethereum", "ledger", "token"}),
+    ("robotics", {"robot", "robotics", "android", "drone", "machine",
+                  "automation", "mechanical"}),
+    ("linux", {"linux", "computer", "code", "terminal", "software",
+               "kernel", "open", "source", "desktop", "server"}),
+    ("software", {"software", "code", "computer", "programming",
+                  "developer", "app", "screen", "keyboard"}),
+    ("computing", {"computer", "computing", "chip", "processor",
+                   "circuit", "keyboard", "server", "code", "screen"}),
+    ("technology", {"computer", "technology", "robot", "chip",
+                    "circuit", "device", "screen", "ai", "artificial",
+                    "intelligence", "machine", "digital"}),
+    ("gaming", {"game", "gaming", "video", "console", "controller",
+                "arcade", "esports", "player"}),
+    ("amiga", {"amiga", "computer", "retro", "commodore", "disk",
+               "keyboard", "demo", "tracker"}),
+    ("medicine", {"medical", "medicine", "doctor", "hospital", "cell",
+                  "dna", "virus", "vaccine", "laboratory", "microscope",
+                  "patient", "surgery", "brain"}),
+    ("biotechnology", {"dna", "cell", "laboratory", "microscope",
+                       "gene", "genetic", "virus", "biotech", "protein"}),
+    ("health", {"health", "medical", "doctor", "exercise", "food",
+                "nutrition", "sleep", "yoga", "body", "wellness"}),
+    ("oceans", {"ocean", "sea", "marine", "whale", "shark", "coral",
+                "fish", "underwater", "wave", "coast", "ship"}),
+    ("marine", {"ocean", "sea", "marine", "whale", "shark", "coral",
+                "fish", "underwater", "wave", "coast"}),
+    ("nature", {"nature", "wildlife", "forest", "animal", "bird",
+                "tree", "river", "mountain", "flower", "wolf", "bear"}),
+    ("wildlife", {"wildlife", "animal", "bird", "forest", "nature",
+                  "wolf", "bear", "elephant", "tiger"}),
+    ("film", {"film", "movie", "cinema", "camera", "actor", "actress",
+              "television", "tv", "media", "studio"}),
+    ("media", {"film", "movie", "television", "tv", "media", "camera",
+               "studio", "broadcast", "news"}),
+    ("arts", {"art", "painting", "sculpture", "museum", "artist",
+              "culture", "music", "theatre", "theater", "gallery"}),
+    ("culture", {"culture", "art", "museum", "music", "festival",
+                 "theatre", "theater", "heritage", "tradition"}),
+    ("archaeology", {"archaeology", "ancient", "ruin", "ruins", "temple",
+                     "pyramid", "artifact", "artefact", "excavation",
+                     "tomb", "fossil", "stone"}),
+    ("ancient", {"ancient", "ruin", "ruins", "temple", "pyramid",
+                 "artifact", "artefact", "tomb", "stone", "egypt",
+                 "roman", "greek"}),
+    ("philosophy", {"philosophy", "philosopher", "ethics", "logic",
+                    "thinker", "book", "library", "statue", "greek"}),
+    ("virtual", {"virtual", "reality", "vr", "headset", "augmented",
+                 "metaverse", "avatar", "digital"}),
+    ("futurism", {"future", "futuristic", "robot", "city", "space",
+                  "technology", "transhuman", "cyborg", "ai"}),
+    ("transhumanism", {"future", "robot", "cyborg", "human",
+                       "technology", "brain", "implant", "ai"}),
+    ("science", {"science", "laboratory", "experiment", "research",
+                 "scientist", "microscope", "telescope", "space",
+                 "earth", "technology", "future"}),
+]
+TOPIC_STRICT_KEYS = {"ufo", "uap"}
+
+
+def topic_visual_terms(topic):
+    """(key, term set) for a topic string, or (None, set())."""
+    t = re.sub(r"[^a-z]+", " ", (topic or "").lower())
+    words = {stem(w) for w in t.split()}
+    for key, terms in TOPIC_VISUAL_TERMS:
+        if stem(key) in words:
+            return key, {stem(w) for w in terms}
+    return None, set()
 
 NASA_CENTERS = {"JPL", "GSFC", "JSC", "KSC", "MSFC", "ARC", "GRC", "LaRC",
                 "HQ", "AFRC", "SSC", "NACA"}
@@ -325,9 +476,11 @@ def relevance_score(article_title, topic, image_meta):
 
     Returns (score, detail) where detail is
     {"score", "shared_words", "shared_phrases", "passed", "reason"}.
-    Pass rule: at least one shared distinctive word (length >= 4, or
-    in RELEVANCE_SHORT_DISTINCTIVE) or one shared two-word phrase
-    (both words distinctive, or in RELEVANCE_SUBJECT_PHRASES).
+    Pass rule (Dec 17, 2026 topic gate): the image must match the
+    article TOPIC (TOPIC_VISUAL_TERMS) and share a distinctive title
+    word/phrase, or share >=2 title words / a phrase on its own.
+    UFO/UAP is strict: UFO/UAP/radar imagery only. One shared word
+    alone never passes any more ("young" -> Victorian drawing).
     Score = shared words + 2 per shared phrase (for logging only;
     the pass/fail is the rule above, not a threshold).
     """
@@ -347,15 +500,37 @@ def relevance_score(article_title, topic, image_meta):
         if p in RELEVANCE_SUBJECT_PHRASES
         or all(w not in _GENERIC_STEMS for w in p.split(" ")))
     score = len(shared_words) + 2 * len(shared_phrases)
-    passed = bool(shared_words) or bool(shared_phrases)
-    if passed:
-        bits = shared_words + shared_phrases
-        reason = "shared: " + ", ".join(bits)
+    # Topic-matching gate (Dec 17, 2026): see TOPIC_VISUAL_TERMS.
+    topic_key, topic_terms = topic_visual_terms(topic)
+    image_words = {stem(w) for w in content_words(image_text)}
+    found_topic = sorted(topic_terms & image_words)
+    title_words = {stem(w) for w in content_words(
+        (meta.get("title") or "").replace("File:", ""))}
+    strong_title = (len(shared_words) >= 2 or bool(shared_phrases)
+                    or any(len(w) >= 6 and w in title_words
+                           for w in shared_words))
+    if topic_key in TOPIC_STRICT_KEYS:
+        # UFO/UAP section: UFO/UAP/radar imagery only, no exceptions.
+        passed = bool(found_topic)
+        reason = ("topic terms: " + ", ".join(found_topic)) if passed \
+            else "not a UFO/UAP/radar image (strict topic gate)"
+    elif topic_terms:
+        passed = (bool(found_topic)
+                  and (bool(shared_words) or bool(shared_phrases))) \
+            or len(shared_words) >= 2 or bool(shared_phrases)
+        if passed:
+            bits = shared_words + shared_phrases + found_topic
+            reason = "shared/topic: " + ", ".join(sorted(set(bits)))
+        else:
+            reason = "image does not match article topic"
     else:
-        reason = "no shared distinctive word or phrase"
+        passed = strong_title
+        reason = ("shared: " + ", ".join(shared_words + shared_phrases)) \
+            if passed else "no strong shared title word or phrase"
     return score, {"score": score, "shared_words": shared_words,
-                   "shared_phrases": shared_phrases, "passed": passed,
-                   "reason": reason}
+                   "shared_phrases": shared_phrases,
+                   "topic_key": topic_key, "topic_terms": found_topic,
+                   "passed": passed, "reason": reason}
 
 
 def get_json(url):
@@ -734,7 +909,7 @@ def audit_images(log, articles, limit=None, out_path=None):
             "weak": not detail["passed"],
             "reason": (note + "; " if note else "") + detail["reason"],
         })
-        time.sleep(0.6)
+        time.sleep(float(os.environ.get("CTP_IMAGE_SLEEP", "0.6")))
     results.sort(key=lambda r: (not r["weak"],
                                 r["score"] if r["score"] is not None else -1))
     weak = sum(1 for r in results if r["weak"])
@@ -928,7 +1103,8 @@ def find_image_for_article(title, link, topic, slug, dry_run=False,
     cleared search itself errored or the scorer errored (a failed
     Commons or a broken scorer is not a "no cleared image" verdict).
     """
-    queries = derive_queries(title)
+    queries = derive_queries(title)[:int(os.environ.get(
+        "CTP_IMAGE_MAX_QUERIES", "12"))]
     tried = []
     result = None
     used_query = None
@@ -986,12 +1162,12 @@ def find_image_for_article(title, link, topic, slug, dry_run=False,
             result = None
             if tries >= MAX_RELEVANCE_TRIES:
                 break
-            time.sleep(0.6)
+            time.sleep(float(os.environ.get("CTP_IMAGE_SLEEP", "0.6")))
         if result:
             break
         if tries >= MAX_RELEVANCE_TRIES:
             break
-        time.sleep(0.6)
+        time.sleep(float(os.environ.get("CTP_IMAGE_SLEEP", "0.6")))
     # NASA fallback: space topics only, Commons empty. Same title gate:
     # the NASA item's title must share a word with the query, then the
     # same relevance gate as Commons candidates.
@@ -1019,12 +1195,37 @@ def find_image_for_article(title, link, topic, slug, dry_run=False,
                     break
             if result or tries >= MAX_RELEVANCE_TRIES:
                 break
-            time.sleep(0.6)
+            time.sleep(float(os.environ.get("CTP_IMAGE_SLEEP", "0.6")))
+    # UFO/UAP topic fallback (Dec 17, 2026): if the title search found
+    # no UFO/UAP/radar image, search the topic itself — every article
+    # in that section carries a UFO/UAP/radar photo, never a random
+    # title-word match and never the publisher's non-UFO image.
+    topic_key, _terms = topic_visual_terms(topic)
+    if not result and topic_key in TOPIC_STRICT_KEYS:
+        for q in ("unidentified flying object", "UFO sighting",
+                  "flying saucer", "radar screen"):
+            tried.append("topic:" + q)
+            try:
+                cand = pick_commons(q, exclude=excluded)
+            except Exception as e:
+                print(f"  Commons topic query {q!r} failed: {e}")
+                cand = None
+                cleared_error = True
+            if not cand:
+                continue
+            ok, detail = check(cand, "topic:" + q)
+            if ok:
+                result = cand
+                used_query = "topic:" + q
+                relevance = detail
+                break
+            time.sleep(float(os.environ.get("CTP_IMAGE_SLEEP", "0.6")))
     # Feed-image fallback (Dec 6, 2026 — Resofactor's decision): only
     # after the cleared search ran and returned no passing candidate.
     # Unreachable when a cleared candidate passed (result is set), and
     # skipped when the cleared search or the scorer errored.
     if not result and feed_image and feed_image.get("url") \
+            and topic_key not in TOPIC_STRICT_KEYS \
             and not cleared_error and not scorer_error:
         return try_feed_fallback(feed_image, title, topic, slug, tried,
                                  dry_run=dry_run)

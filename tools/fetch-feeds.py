@@ -1528,6 +1528,8 @@ def _load_fetch_images():
         import importlib.util
         os.environ.setdefault('CTP_IMAGE_STORE_DIR',
                               os.path.join(REPO_ROOT, 'content', 'syndicated'))
+        os.environ.setdefault('CTP_IMAGE_MAX_QUERIES', '4')
+        os.environ.setdefault('CTP_IMAGE_SLEEP', '0.15')
         os.environ.setdefault('CTP_IMAGE_PAGES_BASE',
                               'https://ctp-magazine.github.io/syndicated')
         tools_dir = os.path.dirname(os.path.abspath(__file__))
