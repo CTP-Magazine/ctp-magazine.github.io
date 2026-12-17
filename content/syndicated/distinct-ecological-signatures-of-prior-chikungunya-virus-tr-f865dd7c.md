@@ -1,0 +1,18 @@
+---
+title: "Distinct ecological signatures of prior chikungunya virus transmission in southern Thailand: Baseline results from a geographically structured, longitudinal study"
+date: 2026-12-16T14:00:00+00:00
+publisher: "PLOS"
+feed: "PLOS Neglected Tropical Diseases"
+topic: medicine-biotechnology
+class: "FULL TEXT"
+original_url: "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014001"
+site: "https://journals.plos.org/plosntds/"
+teaser: "by Erica Rapheal, Darunee Buddhari, Alexander D. Meyer, Taweewun Hunsawong, Sandra Mendoza Guerrero, Stefan Fernandez, Aaron Farmer, Kathryn Anderson, Natalie Dean, T. Alex Perkins, Sarunyou Chusri, Steven T. Stoddard Background Chikungunya virus (CHIKV) infection can cause significant and …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://journals.plos.org/plosntds/">PLOS</a> &middot; December 16, 2026 &middot; via PLOS Neglected Tropical Diseases</p>
+
+<p>by Erica Rapheal, Darunee Buddhari, Alexander D. Meyer, Taweewun Hunsawong, Sandra Mendoza Guerrero, Stefan Fernandez, Aaron Farmer, Kathryn Anderson, Natalie Dean, T. Alex Perkins, Sarunyou Chusri, Steven T. Stoddard</p>
+Background <p>Chikungunya virus (CHIKV) infection can cause significant and long-term morbidity. CHIKV typically appears in explosive outbreaks then vanishes for decades, but evidence from longitudinal studies suggests that it may persist in some populations through low levels of subclinical infection. These epidemiologic dynamics complicate prediction of CHIKV outbreaks and intervention trial planning. Songkhla province in southern Thailand is a promising location for vaccine trials due to its recent history of CHIKV outbreaks (2008 and 2018) and emerging data suggesting low levels of interepidemic transmission.</p> Methodology and principal findings <p>Here, we describe baseline serological findings from a longitudinal study (2022–2024, n = 5000) stratified into pragmatic (1 subdistrict, n = 2494) and ecologic cohorts (12 subdistricts, n = 2500). We used serocatalytic models to estimate CHIKV force of infection (FOI), adjusting for ecological and demographic correlates including developed land use surrounding the household, access to garbage collection, clean water, and more. Baseline cohort seropositivity was 34.6%. Seroprevalence patterns differed markedly by age and geography. Participants under age 12 showed evidence of transmission concentrated in urban communities, whereas older participants displayed higher seropositivity in rural areas. In age-stratified ecologic cohort models, developed land use was associated with seropositivity among participants under age 12 but not among older participants (OR: 1.34; 1.21-1.47).</p> Conclusions <p>Seroprevalence rates are high in southern Thailand, reflecting a history of regular CHIKV transmission. Risk appears to be highly spatially variable, which could be due to historical differences in virus strain and vector. The pattern of historic exposure indicates the 2018–20 outbreak affected predominantly urban areas, with substantially less exposure in rural areas, in contrast to the 2008–09 outbreak that was concentrated more heavily in rural areas. These findings suggest that more recent (since 2018) CHIKV transmission in southern Thailand exhibits an ecological signature district from that of previous outbreaks, complicating interpretation of ecological and geographic risk factors.</p>
+
+<p class="synd-source">Originally published by <a href="https://journals.plos.org/plosntds/">PLOS</a>. Read the original at <a href="https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014001">PLOS</a>.</p>

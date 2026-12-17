@@ -1,0 +1,17 @@
+---
+title: "Techno-economic analysis of coastal enhanced weathering: research and development decision support under uncertainty:"
+date: 2026-12-16T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Climate"
+topic: environment-climate
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fclim.2026.2015677"
+site: "https://www.frontiersin.org/journals/climate/"
+teaser: "This study explores how targeted techno-economic with uncertainty analysis can be used to assist research and development (R&D) decision making for an early-stage marine carbon dioxide removal approach. The case study encompasses the material purchase, transport, coastal spreading and monitoring, …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/climate/">Frontiers Media</a> &middot; December 16, 2026 &middot; via Frontiers in Climate</p>
+
+This study explores how targeted techno-economic with uncertainty analysis can be used to assist research and development (R&D) decision making for an early-stage marine carbon dioxide removal approach. The case study encompasses the material purchase, transport, coastal spreading and monitoring, reporting and verification (MRV) stages of a coastal enhanced weathering (CEW) business that removes atmospheric CO2 by the addition of crushed olivine rock to coastal regions of the Netherlands. The base case levelized cost of this early-stage enterprise is estimated as ~$1,300/tCO2, which is dominated (66%) by monitoring carbon removal and environmental impacts, specifically renting a monitoring vessel for physical sampling and external sample analysis at third party laboratories. These are the estimated costs of an early-stage operation, and do not represent the long-term potential of CEW. The types of uncertainty (epistemic/aleatoric) for each model parameter are considered to determine where uncertainty can be reduced or better characterized. The results of the qualitative uncertainty characterization and quantitative one-way and two-way sensitivity analyses reveal that uncertainties within the MRV architecture dominate cost variations and should be the focus of R&D activities. A hypothetical improved monitoring scenario is defined based on the three dominant parameters to understand how R&D decisions could improve costs. Within this scenario, reduced duration and intensity of physical monitoring based on realistic R&D assumptions, leads to a 40% levelized cost decrease to ~$800/tCO2. Overall, the cost dominant epistemic uncertainty of MRV within the model signals the need to improve understanding on the types of samples to be taken, how often they are taken, and by what method, to characterize carbon removal and environmental monitoring. A $10 M/yr, 10-year research agenda is suggested which focuses on the development of a robust and repeatable carbon removal and environmental monitoring led sampling protocol. Overall, the study shows how using a specific focus (e.g., targeted R&D) for creating techno-economic and uncertainty analysis outputs, could aid in decision making towards improving cost feasibility of early-stage technologies such as coastal enhanced weathering.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/climate/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fclim.2026.2015677">Frontiers Media</a>.</p>

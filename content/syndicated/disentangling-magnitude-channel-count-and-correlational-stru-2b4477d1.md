@@ -1,0 +1,17 @@
+---
+title: "Disentangling magnitude, channel count, and correlational structure in multichannel prediction errors: a controlled computational test of population readout"
+date: 2026-12-17T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Computational Neuroscience"
+topic: nbic
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fncom.2026.1985246"
+site: "https://www.frontiersin.org/journals/computational-neuroscience/"
+teaser: "A central question in predictive processing is whether the detectability of a distributed prediction error depends only on the magnitude of its components or also on how they covary across a population. We examined this question in a fully observable computational testbed, false-data-injection …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/computational-neuroscience/">Frontiers Media</a> &middot; December 17, 2026 &middot; via Frontiers in Computational Neuroscience</p>
+
+A central question in predictive processing is whether the detectability of a distributed prediction error depends only on the magnitude of its components or also on how they covary across a population. We examined this question in a fully observable computational testbed, false-data-injection detection in power-grid state estimation, used as an experimental instrument rather than a model of neural circuitry. A motivating comparison showed that a dense, low-amplitude deviation (2σ on every channel) was detected more reliably than a sparse, high-amplitude deviation (4σ on 8% of channels) in all 32 seed-system-detector comparisons. Because those conditions differed in channel count and total deviation energy, and did not in fact differ in cross-channel correlation, we ran a controlled 2 × 2 experiment crossing correlation (ρ = 0 vs. ρ = 1) with per-channel magnitude (2σ vs. 4σ). The affected channels, their number and every channel’s marginal distribution were identical across structure conditions, and each condition was evaluated against normal data with four readouts (20 seeds per system). With marginals matched, correlation reduced detectability for the Random Forest (14-bus ΔAUC = −0.072; 118-bus ΔAUC = −0.126) and for analytic diagonal-precision and full-precision (Gaussian ideal-observer) readouts at both scales, declining as ρ increased from 0 to 1. This matches a theory-derived prediction: at fixed total variance, a correlated error has a lower effective dimensionality (participation ratio), so its energy fluctuates more across samples and more of it falls below threshold. The physics-informed neural detector showed the opposite sign at 118-bus (ΔAUC = +0.274), indicating that the direction of a structure effect depends on the readout’s inductive bias. A channel-count sweep and diagnostics of the physics-informed detector (whose learnable susceptances remained near initialization) further localized the sources of scale dependence. For computational neuroscience the contribution is twofold: a design rule (magnitude, channel count and covariance must be varied independently) and a testable prediction that, at matched marginals and moderate signal-to-noise, correlated prediction errors are less detectable than independent ones for energy-based readouts.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/computational-neuroscience/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fncom.2026.1985246">Frontiers Media</a>.</p>

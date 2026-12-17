@@ -1,0 +1,17 @@
+---
+title: "Association between immune checkpoint inhibitor–induced thyroid dysfunction and survival benefit in cancer patients and early risk prediction using explainable machine learning"
+date: 2026-12-17T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Endocrinology"
+topic: medicine-biotechnology
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fendo.2026.1918927"
+site: "https://www.frontiersin.org/journals/endocrinology/"
+teaser: "ObjectivesTo investigate the association between immune checkpoint inhibitor (ICI)-induced thyroid dysfunction and survival outcomes in patients with malignant tumors, and to construct and evaluate an explainable machine learning model to achieve precise, individualized early prediction of thyroid …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/endocrinology/">Frontiers Media</a> &middot; December 17, 2026 &middot; via Frontiers in Endocrinology</p>
+
+ObjectivesTo investigate the association between immune checkpoint inhibitor (ICI)-induced thyroid dysfunction and survival outcomes in patients with malignant tumors, and to construct and evaluate an explainable machine learning model to achieve precise, individualized early prediction of thyroid dysfunction risk.MethodsThis retrospective study included 588 patients with tumors who received ICI therapy between January 2023 and December 2024. Propensity score matching (PSM) was employed to construct a balanced cohort. The association of thyroid dysfunction on overall survival (OS) and progression-free survival (PFS) was evaluated using the Kaplan-Meier method and multivariate Cox models. Feature selection was performed via least absolute shrinkage and selection operator (LASSO) regression to construct Random Forest (RF), XGBoost, and CatBoost prediction models. The SHapley Additive exPlanations (SHAP) algorithm was introduced for visualization and clinical interpretability analysis of the optimal model.ResultsSurvival analysis indicated that the thyroid dysfunction group had significantly longer PFS (HR = 0.55, 95% CI: 0.39 ~ 0.78) and OS (HR = 0.41, 95% CI: 0.27 ~ 0.62) than the euthyroid group. Multivariate Cox regression revealed that the thyroid dysfunction was significantly correlated with prolonged OS (HR = 0.39, 95% CI: 0.26 ~ 0.60) and PFS (HR = 0.53, 95% CI: 0.38 ~ 0.74). LASSO regression identified 10 core predictive variables, including thyroid-stimulating hormone (TSH), free thyroxine (FT4), free triiodothyronine (FT3), sex, and tumor stage. In the testing set, the CatBoost model achieved the highest numerical AUC (0.8775, 95% CI: 0.7793-0.9583). SHAP analysis identified higher pre-treatment TSH levels and lower FT4 levels as key features associated with an increased predicted risk of ICI-related thyroid dysfunction.ConclusionsICI-induced thyroid dysfunction was associated with favorable survival outcomes in patients with malignant tumors. The explainable CatBoost-SHAP model, incorporating baseline thyroid function parameters (TSH and FT4), demonstrated promising predictive performance in internal evaluation, suggesting its potential value for pre-treatment risk stratification.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/endocrinology/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fendo.2026.1918927">Frontiers Media</a>.</p>

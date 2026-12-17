@@ -1,0 +1,17 @@
+---
+title: "Multi-decadal shoreline evolution around coastal structures in Cyprus"
+date: 2026-12-17T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Marine Science"
+topic: oceans-marine
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fmars.2026.2053454"
+site: "https://www.frontiersin.org/journals/marine-science/"
+teaser: "Hard coastal structures reorganize sediment pathways and wave exposure, but shoreline response cannot be attributed to structure type alone, because interventions are commonly superimposed on contrasting geomorphology, sediment, wave climate and management histories. This study aimed to determine …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/marine-science/">Frontiers Media</a> &middot; December 17, 2026 &middot; via Frontiers in Marine Science</p>
+
+Hard coastal structures reorganize sediment pathways and wave exposure, but shoreline response cannot be attributed to structure type alone, because interventions are commonly superimposed on contrasting geomorphology, sediment, wave climate and management histories. This study aimed to determine how shoreline change between 1963 and 2019 was organized around the coastal structures of five engineered sites in Cyprus, and whether it coincided with intervention phases and was consistent with each site’s sediment and wave setting. Six historical shorelines were analyzed within site-specific phases defined by the documented timing of construction. Transect-based displacement and rate metrics were combined with polygon-based area change to describe, respectively, alongshore variability and the net change of each coastal compartment, and the results were interpreted by functional sector, updrift, downdrift, in the lee of detached breakwaters and unaffected, against an explicit measurement uncertainty. The clearest asymmetry occurred at the larger shore-attached structures, where the coast updrift of the Coral Bay harbor advanced and the coast downdrift of the Limassol marina retreated beyond the measurement uncertainty, and the same pattern around the Robinson harbor and the Zygi fishing shelter remained within it, although at Robinson it depended on the sector length, whereas no such contrast developed at the groins. Structures of the same type were associated with opposite outcomes, as after construction Robinson gained 15,642 m2, beyond the measurement uncertainty at the nominal accuracy, whereas Coral Bay, with a similar configuration, lost 21,499 m2, mostly in a single cell. The advance at Coral Bay and the gain at Robinson depended on the assumed accuracy of the historical shorelines, whereas the retreat downdrift of the Limassol marina did not. Comparison with the Cyprus subset of the global satellite-derived shoreline database over 1993–2019 placed 56 of 65 paired transects in the same trend class, confirming the low site-wide rates but not the localized changes around structures. The study shows how long historical records can reveal persistent spatial contrasts around engineered coastal compartments, and why data provenance, intervention chronology, spatial dependence and site context must constrain any inference about engineering performance.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/marine-science/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fmars.2026.2053454">Frontiers Media</a>.</p>

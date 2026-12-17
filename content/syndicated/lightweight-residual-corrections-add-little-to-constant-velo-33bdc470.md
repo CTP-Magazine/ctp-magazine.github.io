@@ -1,0 +1,17 @@
+---
+title: "Lightweight residual corrections add little to constant-velocity prediction of interpersonal distance in human walking behaviour"
+date: 2026-12-17T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Computer Science"
+topic: technology-ai
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fcomp.2026.2049104"
+site: "https://www.frontiersin.org/journals/computer-science/"
+teaser: "IntroductionInterpersonal distance prediction supports proximity-aware interfaces and shared-space interactive systems, but learned corrections to constant-velocity extrapolation are rarely evaluated in held-out environments.MethodsWe evaluated one family of lightweight corrections—ridge and …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/computer-science/">Frontiers Media</a> &middot; December 17, 2026 &middot; via Frontiers in Computer Science</p>
+
+IntroductionInterpersonal distance prediction supports proximity-aware interfaces and shared-space interactive systems, but learned corrections to constant-velocity extrapolation are rarely evaluated in held-out environments.MethodsWe evaluated one family of lightweight corrections—ridge and additive-spline models of the residual of a constant-relative-velocity forecast—using 426 LocoReal paired records from five participants in four furnished room layouts (1,694 one-second windows) to predict the minimum waist-to-waist separation over the following second, with each layout held out in turn. The protocol was fixed before model comparison, without preregistration; all subsequent analyses are post hoc and unadjusted for multiplicity.ResultsA residual model provided no reliable gain (−0.45 cm; 95% record-cluster bootstrap interval −1.10 to 0.15 cm) compared to the prespecified baseline (0.5 s velocity window; macro mean absolute error 0.174 m). Adding head-yaw features reduced the error by −0.87 cm (−1.16 to −0.59 cm). A 0.1 s velocity window, the best of six examined and selected for training layouts, reduced baseline inaccuracy by 3.6 cm. With that window, the residual model matched the baseline (+0.12 cm; −0.36 to 0.56 cm). Head features reduced error by −0.44 cm comapred to the residual model (−0.63 to −0.25 cm), but the head-augmented model did not consistently better than the baseline (−0.31 cm; −0.84 to 0.18 cm). The head increase was −0.65 cm for pairings at least 2 m apart and +0.08 cm below 2 m (difference 0.73 cm; 0.33 to 1.12 cm; three of four layouts), and waist yaw followed a similar pattern. Grouping windows by where the observed minimum fell, a descriptive grouping defined by the outcome, showed that parity concealed offsetting errors: the residual model performed worse than the baseline for minima at the first future sample (+4.66 cm) and interior samples (+1.96 cm; 1.25 to 2.71 cm), but better at the last sample (−6.81 cm). Residual models provided sharper split-conformal 90% intervals at similar coverage; a constant bias correction of the baseline recovered 10% (median shift) or 46% (mean shift) of that improvement.DiscussionIn this dataset, velocity estimation was more important for point accuracy than lightweight residual corrections, whose clearest benefit was sharper prediction intervals.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/computer-science/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fcomp.2026.2049104">Frontiers Media</a>.</p>

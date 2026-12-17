@@ -1,0 +1,17 @@
+---
+title: "Association between early family socioeconomic status and frailty trajectories in Chinese adults aged 45 and older: based on group-based trajectory modeling with a directed acyclic graph"
+date: 2026-12-17T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Public Health"
+topic: medicine-biotechnology
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fpubh.2026.1989476"
+site: "https://www.frontiersin.org/journals/public-health/"
+teaser: "BackgroundPrevious studies have suggested an association between early-life socioeconomic circumstances and later-life frailty. However, evidence regarding their relationship with distinct frailty trajectories remains limited, and differences in covariate selection may influence the estimated …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/public-health/">Frontiers Media</a> &middot; December 17, 2026 &middot; via Frontiers in Public Health</p>
+
+BackgroundPrevious studies have suggested an association between early-life socioeconomic circumstances and later-life frailty. However, evidence regarding their relationship with distinct frailty trajectories remains limited, and differences in covariate selection may influence the estimated associations. This study aimed to identify frailty trajectories among middle-aged and older Chinese adults and examine their associations with early family socioeconomic status (SES) using a directed acyclic graph (DAG)-guided adjustment strategy.MethodsThis longitudinal study included 4,834 adults aged 45 years and older from the China Health and Retirement Longitudinal Study (CHARLS), with five survey waves from 2011 to 2020. Frailty was assessed using a 39-item frailty index (FI), and group-based trajectory modeling (GBTM) was applied to identify distinct frailty trajectories. A DAG informed covariate selection, and multinomial logistic regression was used to examine the associations between early family SES and trajectory membership, adjusting for baseline age.ResultsAmong 4,834 participants, three frailty trajectories were identified: rapidly rising (3.54%), stable (75.34%), and gradually rising (21.12%). After DAG-guided adjustment for baseline age, middle early family socioeconomic status (SES) was associated with lower relative risks of membership in the rapidly rising (relative risk ratio [RRR] = 0.58, 95% confidence interval [CI]: 0.40–0.85) and gradually rising (RRR = 0.72, 95% CI: 0.62–0.85) trajectories compared with low early family SES.ConclusionEarly family SES was associated with subsequent frailty trajectories among middle-aged and older Chinese adults, with middle SES showing lower relative risk ratios for membership in both increasing trajectories after DAG-guided adjustment. The association with the rapidly rising trajectory was relatively robust, while that with the gradually rising trajectory was more sensitive to the analytical period. These findings highlight the potential long-term relevance of early-life socioeconomic circumstances and the importance of appropriate covariate selection in life-course research.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/public-health/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fpubh.2026.1989476">Frontiers Media</a>.</p>

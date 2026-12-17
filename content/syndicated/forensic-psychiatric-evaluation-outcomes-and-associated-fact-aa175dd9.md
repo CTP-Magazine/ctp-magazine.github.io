@@ -1,0 +1,17 @@
+---
+title: "Forensic psychiatric evaluation outcomes and associated factors in divorce proceedings: a single-center retrospective study"
+date: 2026-12-17T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Psychiatry"
+topic: psychology-neuroscience
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fpsyt.2026.2034824"
+site: "https://www.frontiersin.org/journals/psychiatry/"
+teaser: "ObjectiveTo describe the clinical and forensic characteristics of adults referred by courts during divorce proceedings and to examine factors associated with reaching a complete forensic psychiatric opinion on all referral questions.MethodsWe retrospectively reviewed 303 records of adults assessed …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/psychiatry/">Frontiers Media</a> &middot; December 17, 2026 &middot; via Frontiers in Psychiatry</p>
+
+ObjectiveTo describe the clinical and forensic characteristics of adults referred by courts during divorce proceedings and to examine factors associated with reaching a complete forensic psychiatric opinion on all referral questions.MethodsWe retrospectively reviewed 303 records of adults assessed by the Psychiatric Health Board of Ankara Bilkent City Hospital, Türkiye, between September 1, 2022, and September 1, 2025. Only each person’s first assessment was included; after deduplication and consolidation of same-day entries, 237 individuals remained. Assessments yielding a complete opinion at the index assessment on all referral questions were compared with those yielding a partial opinion or requiring further information. Associations were examined using univariable and seven-variable multivariable logistic regression; 47 individuals with missing data were excluded from the multivariable model (n = 190 complete cases).ResultsOf 237 individuals, 57.0% were female (mean age 39.38 ± 9.54 years); 71.3% had a prior psychiatric diagnosis, most commonly anxiety (29.5%) or depressive disorder (26.6%). A complete opinion was issued for 56.5% of the 237 individuals. Availability of a social investigation report was associated with higher odds of a complete opinion (odds ratio = 5.113, 95% confidence interval [CI]: 2.033–12.856, p = 0.001). Psychotic disorder was associated with lower odds in univariable analysis (odds ratio = 0.384, p = 0.014), but this was not significant in the multivariable model (odds ratio = 0.513, 95% CI: 0.170–1.549, p = 0.237). Among the 39 cases in which the board gave a definitive answer to the custody question, the board found no psychiatric impediment to custody in 92.3% (n = 36); among the 75 cases in which the board gave a definitive answer to the Article 405 of the Turkish Civil Code question, guardianship was recommended in 6.7% (n = 5).ConclusionIn this selected court-referred sample, availability of a social investigation report was associated with reaching a complete forensic psychiatric opinion in the adjusted analysis, whereas the univariable association with psychotic disorder was not significant after adjustment. These exploratory findings concern whether a complete opinion was issued at the index assessment; they do not establish causality, parenting incapacity, or judicial outcomes.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/psychiatry/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fpsyt.2026.2034824">Frontiers Media</a>.</p>

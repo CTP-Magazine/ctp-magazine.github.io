@@ -23474,5 +23474,2347 @@
    "source_label": "Wikimedia Commons"
   },
   "date_checked": "2026-12-17"
+ },
+ "tim-peake-s-principia-94569bb1": {
+  "slug": "tim-peake-s-principia-94569bb1",
+  "title": "Tim Peake’s Principia",
+  "status": "no_match",
+  "queries_tried": [
+   "tim peakes principia",
+   "tim peakes",
+   "peakes principia",
+   "nasa:tim peakes principia",
+   "nasa:tim peakes"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "clean-space-blog-7cfddba9": {
+  "slug": "clean-space-blog-7cfddba9",
+  "title": "Clean Space Blog",
+  "status": "ok",
+  "source": "nasa",
+  "query": "nasa:clean space",
+  "relevance": {
+   "score": 1,
+   "shared_words": [
+    "clean"
+   ],
+   "shared_phrases": [],
+   "topic_key": "space",
+   "topic_terms": [
+    "nasa",
+    "space",
+    "telescope"
+   ],
+   "passed": true,
+   "reason": "shared/topic: clean, nasa, space, telescope"
+  },
+  "file": "images/clean-space-blog-7cfddba9/clean-room-at-goddard-space-flight-center.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/clean-space-blog-7cfddba9/clean-room-at-goddard-space-flight-center.jpg",
+  "commons_url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002175",
+  "license": "Public domain",
+  "credit": "Image: GSFC — Public domain, via NASA Image Library",
+  "credit_parts": {
+   "credit": "GSFC",
+   "license": "Public domain",
+   "source_url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002175",
+   "source_label": "NASA Image Library"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 199814,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/clean-space-blog-7cfddba9/clean-room-at-goddard-space-flight-center.jpg",
+  "variants": {
+   "800": {
+    "file": "images/clean-space-blog-7cfddba9/clean-room-at-goddard-space-flight-center-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/clean-space-blog-7cfddba9/clean-room-at-goddard-space-flight-center-800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 199814
+   },
+   "400": {
+    "file": "images/clean-space-blog-7cfddba9/clean-room-at-goddard-space-flight-center-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/clean-space-blog-7cfddba9/clean-room-at-goddard-space-flight-center-400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 199814
+   }
+  }
+ },
+ "socialspace-blog-351918d9": {
+  "slug": "socialspace-blog-351918d9",
+  "title": "SocialSpace blog",
+  "status": "no_match",
+  "queries_tried": [
+   "socialspace blog",
+   "socialspace",
+   "nasa:socialspace blog",
+   "nasa:socialspace"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "guidance-call-for-proposals-esero-uk-2593f28e": {
+  "slug": "guidance-call-for-proposals-esero-uk-2593f28e",
+  "title": "Guidance: Call for proposals - ESERO-UK",
+  "status": "no_match",
+  "queries_tried": [
+   "guidance call proposals esero",
+   "guidance call proposals",
+   "guidance call",
+   "nasa:guidance call proposals esero",
+   "nasa:guidance call proposals"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "notice-apply-for-funding-navisp-navigation-innovation-suppor-32b3df08": {
+  "slug": "notice-apply-for-funding-navisp-navigation-innovation-suppor-32b3df08",
+  "title": "Notice: Apply for funding: NavISP - Navigation Innovation Support Programme",
+  "status": "ok",
+  "source": "commons",
+  "query": "notice apply funding",
+  "relevance": {
+   "score": 2,
+   "shared_words": [
+    "funding",
+    "notice"
+   ],
+   "shared_phrases": [],
+   "topic_key": "space",
+   "topic_terms": [],
+   "passed": true,
+   "reason": "shared/topic: funding, notice"
+  },
+  "file": "images/notice-apply-for-funding-navisp-navigation-innovation-suppor-32b3df08/FY-2007-Notice-of-Funding-Availability-Kickoff-Meeting-Fiscal-Year-2007-Notice-o.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/notice-apply-for-funding-navisp-navigation-innovation-suppor-32b3df08/FY-2007-Notice-of-Funding-Availability-Kickoff-Meeting-Fiscal-Year-2007-Notice-o.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AFY_2007_Notice_of_Funding_Availability_Kickoff_Meeting_-_Fiscal_Year_2007_Notice_of_Funding_Availability_%28NOFA%29_Kickoff_Meeting_at_HUD_Headquarters%2C_%28focusing_on_the_transformation_-_DPLA_-_d7277d50fdacdb41499f609bc59d28bf.JPG",
+  "license": "Public domain",
+  "credit": "Image: Department of Housing and Urban Development. Office of the Chief Human Capital Office. Office of Broadcasting Operations. Photo Section. (ca. 2011 - ca. 7/18/2014) — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Department of Housing and Urban Development. Office of the Chief Human Capital Office. Office of Broadcasting Operations. Photo Section. (ca. 2011 - ca. 7/18/2014)",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AFY_2007_Notice_of_Funding_Availability_Kickoff_Meeting_-_Fiscal_Year_2007_Notice_of_Funding_Availability_%28NOFA%29_Kickoff_Meeting_at_HUD_Headquarters%2C_%28focusing_on_the_transformation_-_DPLA_-_d7277d50fdacdb41499f609bc59d28bf.JPG",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 259595,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/notice-apply-for-funding-navisp-navigation-innovation-suppor-32b3df08/FY-2007-Notice-of-Funding-Availability-Kickoff-Meeting-Fiscal-Year-2007-Notice-o.jpg",
+  "variants": {
+   "800": {
+    "file": "images/notice-apply-for-funding-navisp-navigation-innovation-suppor-32b3df08/FY-2007-Notice-of-Funding-Availability-Kickoff-Meeting-Fiscal-Year-2007-Notice-o-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/notice-apply-for-funding-navisp-navigation-innovation-suppor-32b3df08/FY-2007-Notice-of-Funding-Availability-Kickoff-Meeting-Fiscal-Year-2007-Notice-o-800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 259595
+   },
+   "400": {
+    "file": "images/notice-apply-for-funding-navisp-navigation-innovation-suppor-32b3df08/FY-2007-Notice-of-Funding-Availability-Kickoff-Meeting-Fiscal-Year-2007-Notice-o-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/notice-apply-for-funding-navisp-navigation-innovation-suppor-32b3df08/FY-2007-Notice-of-Funding-Availability-Kickoff-Meeting-Fiscal-Year-2007-Notice-o-400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 259595
+   }
+  }
+ },
+ "guidance-regulatory-sandbox-for-rendezvous-and-proximity-ope-174c1638": {
+  "slug": "guidance-regulatory-sandbox-for-rendezvous-and-proximity-ope-174c1638",
+  "title": "Guidance: Regulatory Sandbox for Rendezvous and Proximity Operations - Stage 2",
+  "status": "no_match",
+  "queries_tried": [
+   "guidance regulatory sandbox rendezvous",
+   "guidance regulatory sandbox",
+   "guidance regulatory",
+   "nasa:guidance regulatory sandbox rendezvous",
+   "nasa:guidance regulatory sandbox"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "stepping-stone-to-amino-acids-discovered-on-titan-6a293863": {
+  "slug": "stepping-stone-to-amino-acids-discovered-on-titan-6a293863",
+  "title": "Stepping Stone to Amino Acids Discovered on Titan",
+  "status": "ok",
+  "source": "commons",
+  "query": "stepping stone",
+  "relevance": {
+   "score": 4,
+   "shared_words": [
+    "stepping",
+    "stone"
+   ],
+   "shared_phrases": [
+    "stepping stone"
+   ],
+   "topic_key": "space",
+   "topic_terms": [],
+   "passed": true,
+   "reason": "shared/topic: stepping, stepping stone, stone"
+  },
+  "file": "images/stepping-stone-to-amino-acids-discovered-on-titan-6a293863/Stepping-stones-in-Nakashima-River-Nagasaki.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/stepping-stone-to-amino-acids-discovered-on-titan-6a293863/Stepping-stones-in-Nakashima-River-Nagasaki.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AStepping_stones_in_Nakashima_River%2C_Nagasaki.jpg",
+  "license": "CC0",
+  "credit": "Image: Yoshi Canopus — CC0, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Yoshi Canopus",
+   "license": "CC0",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AStepping_stones_in_Nakashima_River%2C_Nagasaki.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 575990,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/stepping-stone-to-amino-acids-discovered-on-titan-6a293863/Stepping-stones-in-Nakashima-River-Nagasaki.jpg",
+  "variants": {
+   "800": {
+    "file": "images/stepping-stone-to-amino-acids-discovered-on-titan-6a293863/Stepping-stones-in-Nakashima-River-Nagasaki-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/stepping-stone-to-amino-acids-discovered-on-titan-6a293863/Stepping-stones-in-Nakashima-River-Nagasaki-800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 575990
+   },
+   "400": {
+    "file": "images/stepping-stone-to-amino-acids-discovered-on-titan-6a293863/Stepping-stones-in-Nakashima-River-Nagasaki-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/stepping-stone-to-amino-acids-discovered-on-titan-6a293863/Stepping-stones-in-Nakashima-River-Nagasaki-400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 575990
+   }
+  }
+ },
+ "science-release-astronomers-discover-most-chemically-pristin-ac716b4a": {
+  "slug": "science-release-astronomers-discover-most-chemically-pristin-ac716b4a",
+  "title": "Science Release: Astronomers Discover Most Chemically Pristine Galaxy Ever Observed",
+  "status": "ok",
+  "source": "feed",
+  "fallback": "feed_image",
+  "feed_image_url": "https://storage.noirlab.edu/media/archives/images/screen/noirlab2632a.jpg",
+  "queries_tried": [
+   "science release astronomers most",
+   "science release astronomers",
+   "science release",
+   "nasa:science release astronomers most",
+   "nasa:science release astronomers"
+  ],
+  "file": "images/science-release-astronomers-discover-most-chemically-pristin-ac716b4a/noirlab2632a.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/science-release-astronomers-discover-most-chemically-pristin-ac716b4a/noirlab2632a.jpg",
+  "commons_url": "http://noirlab.edu/public/news/noirlab2632/",
+  "license": "Source image",
+  "credit": "Image: NSF NOIRLab — Source image, via NSF NOIRLab",
+  "credit_parts": {
+   "credit": "NSF NOIRLab",
+   "license": "Source image",
+   "source_url": "http://noirlab.edu/public/news/noirlab2632/",
+   "source_label": "NSF NOIRLab"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 181329,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/science-release-astronomers-discover-most-chemically-pristin-ac716b4a/noirlab2632a.jpg",
+  "variants": {
+   "800": {
+    "file": "images/science-release-astronomers-discover-most-chemically-pristin-ac716b4a/noirlab2632a-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/science-release-astronomers-discover-most-chemically-pristin-ac716b4a/noirlab2632a-800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 181329
+   },
+   "400": {
+    "file": "images/science-release-astronomers-discover-most-chemically-pristin-ac716b4a/noirlab2632a-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/science-release-astronomers-discover-most-chemically-pristin-ac716b4a/noirlab2632a-400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 181329
+   }
+  }
+ },
+ "universe-vol-12-pages-402-thermodynamic-characterization-of-99c9838f": {
+  "slug": "universe-vol-12-pages-402-thermodynamic-characterization-of-99c9838f",
+  "title": "Universe, Vol. 12, Pages 402: Thermodynamic Characterization of Au-Au Collisions at RHIC Energies Using Tsallis Statistics",
+  "status": "ok",
+  "source": "commons",
+  "query": "universe vol pages",
+  "relevance": {
+   "score": 3,
+   "shared_words": [
+    "universe"
+   ],
+   "shared_phrases": [
+    "universe vol"
+   ],
+   "topic_key": "space",
+   "topic_terms": [
+    "universe"
+   ],
+   "passed": true,
+   "reason": "shared/topic: universe, universe vol"
+  },
+  "file": "images/universe-vol-12-pages-402-thermodynamic-characterization-of-99c9838f/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/universe-vol-12-pages-402-thermodynamic-characterization-of-99c9838f/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AFantastic_Universe_%281956-10%3B_vol._8%2C_no._3%29_-_Do_Unseen_Powers_Direct_Our_Lives.png",
+  "license": "Public domain",
+  "credit": "Image: Editor Hans Stefan Santesson — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Editor Hans Stefan Santesson",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AFantastic_Universe_%281956-10%3B_vol._8%2C_no._3%29_-_Do_Unseen_Powers_Direct_Our_Lives.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 878143,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/universe-vol-12-pages-402-thermodynamic-characterization-of-99c9838f/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives.jpg",
+  "variants": {
+   "800": {
+    "file": "images/universe-vol-12-pages-402-thermodynamic-characterization-of-99c9838f/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/universe-vol-12-pages-402-thermodynamic-characterization-of-99c9838f/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives-800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 878143
+   },
+   "400": {
+    "file": "images/universe-vol-12-pages-402-thermodynamic-characterization-of-99c9838f/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/universe-vol-12-pages-402-thermodynamic-characterization-of-99c9838f/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives-400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 878143
+   }
+  }
+ },
+ "universe-vol-12-pages-401-anti-periodic-gravitino-and-dirac-628b89e1": {
+  "slug": "universe-vol-12-pages-401-anti-periodic-gravitino-and-dirac-628b89e1",
+  "title": "Universe, Vol. 12, Pages 401: Anti-Periodic Gravitino and Dirac Effective Operators",
+  "status": "ok",
+  "source": "commons",
+  "query": "universe vol pages",
+  "relevance": {
+   "score": 3,
+   "shared_words": [
+    "universe"
+   ],
+   "shared_phrases": [
+    "universe vol"
+   ],
+   "topic_key": "space",
+   "topic_terms": [
+    "universe"
+   ],
+   "passed": true,
+   "reason": "shared/topic: universe, universe vol"
+  },
+  "file": "images/universe-vol-12-pages-401-anti-periodic-gravitino-and-dirac-628b89e1/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/universe-vol-12-pages-401-anti-periodic-gravitino-and-dirac-628b89e1/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AFantastic_Universe_%281956-10%3B_vol._8%2C_no._3%29_-_Do_Unseen_Powers_Direct_Our_Lives.png",
+  "license": "Public domain",
+  "credit": "Image: Editor Hans Stefan Santesson — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Editor Hans Stefan Santesson",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AFantastic_Universe_%281956-10%3B_vol._8%2C_no._3%29_-_Do_Unseen_Powers_Direct_Our_Lives.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 878143,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/universe-vol-12-pages-401-anti-periodic-gravitino-and-dirac-628b89e1/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives.jpg",
+  "variants": {
+   "800": {
+    "file": "images/universe-vol-12-pages-401-anti-periodic-gravitino-and-dirac-628b89e1/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/universe-vol-12-pages-401-anti-periodic-gravitino-and-dirac-628b89e1/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives-800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 878143
+   },
+   "400": {
+    "file": "images/universe-vol-12-pages-401-anti-periodic-gravitino-and-dirac-628b89e1/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/universe-vol-12-pages-401-anti-periodic-gravitino-and-dirac-628b89e1/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives-400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 878143
+   }
+  }
+ },
+ "universe-vol-12-pages-400-regularized-multivariable-ranking-21ee4477": {
+  "slug": "universe-vol-12-pages-400-regularized-multivariable-ranking-21ee4477",
+  "title": "Universe, Vol. 12, Pages 400: Regularized Multivariable Ranking for Reproducible Candidate Prioritization in Gaia DR3 and SDSS DR17",
+  "status": "ok",
+  "source": "commons",
+  "query": "universe vol pages",
+  "relevance": {
+   "score": 3,
+   "shared_words": [
+    "universe"
+   ],
+   "shared_phrases": [
+    "universe vol"
+   ],
+   "topic_key": "space",
+   "topic_terms": [
+    "universe"
+   ],
+   "passed": true,
+   "reason": "shared/topic: universe, universe vol"
+  },
+  "file": "images/universe-vol-12-pages-400-regularized-multivariable-ranking-21ee4477/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/universe-vol-12-pages-400-regularized-multivariable-ranking-21ee4477/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AFantastic_Universe_%281956-10%3B_vol._8%2C_no._3%29_-_Do_Unseen_Powers_Direct_Our_Lives.png",
+  "license": "Public domain",
+  "credit": "Image: Editor Hans Stefan Santesson — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Editor Hans Stefan Santesson",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AFantastic_Universe_%281956-10%3B_vol._8%2C_no._3%29_-_Do_Unseen_Powers_Direct_Our_Lives.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 878143,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/universe-vol-12-pages-400-regularized-multivariable-ranking-21ee4477/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives.jpg",
+  "variants": {
+   "800": {
+    "file": "images/universe-vol-12-pages-400-regularized-multivariable-ranking-21ee4477/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/universe-vol-12-pages-400-regularized-multivariable-ranking-21ee4477/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives-800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 878143
+   },
+   "400": {
+    "file": "images/universe-vol-12-pages-400-regularized-multivariable-ranking-21ee4477/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/universe-vol-12-pages-400-regularized-multivariable-ranking-21ee4477/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives-400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 878143
+   }
+  }
+ },
+ "galaxies-vol-14-pages-118-instability-of-the-optical-spectru-5efe1991": {
+  "slug": "galaxies-vol-14-pages-118-instability-of-the-optical-spectru-5efe1991",
+  "title": "Galaxies, Vol. 14, Pages 118: Instability of the Optical Spectrum of the Yellow Hypergiant V1302 Aql(IRC+10420) near the Yellow Void",
+  "status": "no_match",
+  "queries_tried": [
+   "galaxies vol pages instability",
+   "galaxies vol pages",
+   "galaxies vol",
+   "nasa:galaxies vol pages instability",
+   "nasa:galaxies vol pages"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "galaxies-vol-14-pages-117-degeneracies-and-model-dependence-b5749107": {
+  "slug": "galaxies-vol-14-pages-117-degeneracies-and-model-dependence-b5749107",
+  "title": "Galaxies, Vol. 14, Pages 117: Degeneracies and Model Dependence in JWST Transmission Spectroscopy: A Multi-Framework Analysis of K2-18 b",
+  "status": "no_match",
+  "queries_tried": [
+   "galaxies vol pages degeneracies",
+   "galaxies vol pages",
+   "galaxies vol",
+   "nasa:galaxies vol pages degeneracies",
+   "nasa:galaxies vol pages"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "galaxies-vol-14-pages-116-modeling-mass-distribution-of-the-b8eb01f7": {
+  "slug": "galaxies-vol-14-pages-116-modeling-mass-distribution-of-the-b8eb01f7",
+  "title": "Galaxies, Vol. 14, Pages 116: Modeling Mass Distribution of the Milky Way Galaxy Using Gaia Data",
+  "status": "no_match",
+  "queries_tried": [
+   "galaxies vol pages modeling",
+   "galaxies vol pages",
+   "galaxies vol",
+   "nasa:galaxies vol pages modeling",
+   "nasa:galaxies vol pages"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "stage-specific-sensitivity-and-the-attribution-of-altered-gr-0071719d": {
+  "slug": "stage-specific-sensitivity-and-the-attribution-of-altered-gr-0071719d",
+  "title": "Stage-specific sensitivity and the attribution of altered-gravity responses in Drosophila melanogaster: a critical appraisal of spaceflight and ground-based platforms",
+  "status": "no_match",
+  "queries_tried": [
+   "stage specific sensitivity attribution",
+   "stage specific sensitivity",
+   "stage specific",
+   "nasa:stage specific sensitivity attribution",
+   "nasa:stage specific sensitivity"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "a-casimir-piezoelectric-drive-cpd-architecture-for-supplemen-cabd5a74": {
+  "slug": "a-casimir-piezoelectric-drive-cpd-architecture-for-supplemen-cabd5a74",
+  "title": "A casimir piezoelectric drive (CPD) architecture for supplementary MPD propulsion: a concept study",
+  "status": "no_match",
+  "queries_tried": [
+   "casimir piezoelectric drive cpd",
+   "casimir piezoelectric drive",
+   "casimir piezoelectric",
+   "nasa:casimir piezoelectric drive cpd",
+   "nasa:casimir piezoelectric drive"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "a-comparison-between-polyacrylamide-and-arcillite-granules-a-31874723": {
+  "slug": "a-comparison-between-polyacrylamide-and-arcillite-granules-a-31874723",
+  "title": "A comparison between polyacrylamide and arcillite granules as substrates for space agriculture",
+  "status": "no_match",
+  "queries_tried": [
+   "comparison polyacrylamide arcillite granules",
+   "comparison polyacrylamide arcillite",
+   "comparison polyacrylamide",
+   "nasa:comparison polyacrylamide arcillite granules",
+   "nasa:comparison polyacrylamide arcillite"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "by-nixing-friendly-fire-in-favor-of-incorrect-targeting-the-e5dfb7a8": {
+  "slug": "by-nixing-friendly-fire-in-favor-of-incorrect-targeting-the-e5dfb7a8",
+  "title": "By nixing ‘friendly fire’ in favor of ‘incorrect targeting,’ the Pentagon’s rhetorical whiplash is on full display",
+  "status": "ok",
+  "source": "feed",
+  "fallback": "feed_image",
+  "feed_image_url": "https://images.theconversation.com/files/778762/original/file-20261215-76-x1862s.jpg?ixlib=rb-4.1.1&amp;rect=1765%2C0%2C4078%2C2718&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+  "queries_tried": [
+   "nixing friendly fire favor",
+   "nixing friendly fire",
+   "nixing friendly"
+  ],
+  "file": "images/by-nixing-friendly-fire-in-favor-of-incorrect-targeting-the-e5dfb7a8/file-20261215-76-x1862s.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/by-nixing-friendly-fire-in-favor-of-incorrect-targeting-the-e5dfb7a8/file-20261215-76-x1862s.jpg",
+  "commons_url": "https://theconversation.com/by-nixing-friendly-fire-in-favor-of-incorrect-targeting-the-pentagons-rhetorical-whiplash-is-on-full-display-299160",
+  "license": "Source image",
+  "credit": "Image: The Conversation — Source image, via The Conversation",
+  "credit_parts": {
+   "credit": "The Conversation",
+   "license": "Source image",
+   "source_url": "https://theconversation.com/by-nixing-friendly-fire-in-favor-of-incorrect-targeting-the-pentagons-rhetorical-whiplash-is-on-full-display-299160",
+   "source_label": "The Conversation"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 253839,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/by-nixing-friendly-fire-in-favor-of-incorrect-targeting-the-e5dfb7a8/file-20261215-76-x1862s.jpg",
+  "variants": {
+   "800": {
+    "file": "images/by-nixing-friendly-fire-in-favor-of-incorrect-targeting-the-e5dfb7a8/file-20261215-76-x1862s-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/by-nixing-friendly-fire-in-favor-of-incorrect-targeting-the-e5dfb7a8/file-20261215-76-x1862s-800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 253839
+   },
+   "400": {
+    "file": "images/by-nixing-friendly-fire-in-favor-of-incorrect-targeting-the-e5dfb7a8/file-20261215-76-x1862s-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/by-nixing-friendly-fire-in-favor-of-incorrect-targeting-the-e5dfb7a8/file-20261215-76-x1862s-400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 253839
+   }
+  }
+ },
+ "exomoons-found-orbiting-planets-beyond-the-solar-system-coul-fd6f24f3": {
+  "slug": "exomoons-found-orbiting-planets-beyond-the-solar-system-coul-fd6f24f3",
+  "title": "‘Exomoons’ found orbiting planets beyond the solar system could be places to look for alien life – but astronomers need to confidently detect them first",
+  "status": "ok",
+  "source": "feed",
+  "fallback": "feed_image",
+  "feed_image_url": "https://images.theconversation.com/files/778850/original/file-20261215-62-1qva6v.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C6000%2C3999&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+  "queries_tried": [
+   "exomoons orbiting planets beyond",
+   "exomoons orbiting planets",
+   "exomoons orbiting"
+  ],
+  "file": "images/exomoons-found-orbiting-planets-beyond-the-solar-system-coul-fd6f24f3/file-20261215-62-1qva6v.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/exomoons-found-orbiting-planets-beyond-the-solar-system-coul-fd6f24f3/file-20261215-62-1qva6v.jpg",
+  "commons_url": "https://theconversation.com/exomoons-found-orbiting-planets-beyond-the-solar-system-could-be-places-to-look-for-alien-life-but-astronomers-need-to-confidently-detect-them-first-299074",
+  "license": "Source image",
+  "credit": "Image: The Conversation — Source image, via The Conversation",
+  "credit_parts": {
+   "credit": "The Conversation",
+   "license": "Source image",
+   "source_url": "https://theconversation.com/exomoons-found-orbiting-planets-beyond-the-solar-system-could-be-places-to-look-for-alien-life-but-astronomers-need-to-confidently-detect-them-first-299074",
+   "source_label": "The Conversation"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 220580,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/exomoons-found-orbiting-planets-beyond-the-solar-system-coul-fd6f24f3/file-20261215-62-1qva6v.jpg",
+  "variants": {
+   "800": {
+    "file": "images/exomoons-found-orbiting-planets-beyond-the-solar-system-coul-fd6f24f3/file-20261215-62-1qva6v-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/exomoons-found-orbiting-planets-beyond-the-solar-system-coul-fd6f24f3/file-20261215-62-1qva6v-800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 220580
+   },
+   "400": {
+    "file": "images/exomoons-found-orbiting-planets-beyond-the-solar-system-coul-fd6f24f3/file-20261215-62-1qva6v-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/exomoons-found-orbiting-planets-beyond-the-solar-system-coul-fd6f24f3/file-20261215-62-1qva6v-400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 220580
+   }
+  }
+ },
+ "tech-failures-are-inevitable-the-disruptions-they-cause-don-1adb9f8f": {
+  "slug": "tech-failures-are-inevitable-the-disruptions-they-cause-don-1adb9f8f",
+  "title": "Tech failures are inevitable – the disruptions they cause don’t have to be",
+  "status": "ok",
+  "source": "feed",
+  "fallback": "feed_image",
+  "feed_image_url": "https://images.theconversation.com/files/779181/original/file-20261216-62-k7dnpl.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C6110%2C4073&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+  "queries_tried": [
+   "tech failures inevitable disruptions",
+   "tech failures inevitable",
+   "tech failures"
+  ],
+  "file": "images/tech-failures-are-inevitable-the-disruptions-they-cause-don-1adb9f8f/file-20261216-62-k7dnpl.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/tech-failures-are-inevitable-the-disruptions-they-cause-don-1adb9f8f/file-20261216-62-k7dnpl.jpg",
+  "commons_url": "https://theconversation.com/tech-failures-are-inevitable-the-disruptions-they-cause-dont-have-to-be-296937",
+  "license": "Source image",
+  "credit": "Image: The Conversation — Source image, via The Conversation",
+  "credit_parts": {
+   "credit": "The Conversation",
+   "license": "Source image",
+   "source_url": "https://theconversation.com/tech-failures-are-inevitable-the-disruptions-they-cause-dont-have-to-be-296937",
+   "source_label": "The Conversation"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 318919,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/tech-failures-are-inevitable-the-disruptions-they-cause-don-1adb9f8f/file-20261216-62-k7dnpl.jpg",
+  "variants": {
+   "800": {
+    "file": "images/tech-failures-are-inevitable-the-disruptions-they-cause-don-1adb9f8f/file-20261216-62-k7dnpl-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/tech-failures-are-inevitable-the-disruptions-they-cause-don-1adb9f8f/file-20261216-62-k7dnpl-800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 318919
+   },
+   "400": {
+    "file": "images/tech-failures-are-inevitable-the-disruptions-they-cause-don-1adb9f8f/file-20261216-62-k7dnpl-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/tech-failures-are-inevitable-the-disruptions-they-cause-don-1adb9f8f/file-20261216-62-k7dnpl-400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 318919
+   }
+  }
+ },
+ "the-glucose-ketone-index-a-proposed-quantitative-biomarker-t-fd052492": {
+  "slug": "the-glucose-ketone-index-a-proposed-quantitative-biomarker-t-fd052492",
+  "title": "The glucose ketone index: a proposed quantitative biomarker to support cancer and chronic disease prevention and management",
+  "status": "no_match",
+  "queries_tried": [
+   "glucose ketone index proposed",
+   "glucose ketone index",
+   "glucose ketone"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "therapeutic-potential-of-tregs-d0f535f9": {
+  "slug": "therapeutic-potential-of-tregs-d0f535f9",
+  "title": "Therapeutic potential of Tregs",
+  "status": "no_match",
+  "queries_tried": [
+   "therapeutic potential tregs",
+   "therapeutic potential",
+   "potential tregs"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "joint-embedding-with-dynamic-integration-network-jedi-net-4484fc07": {
+  "slug": "joint-embedding-with-dynamic-integration-network-jedi-net-4484fc07",
+  "title": "Joint Embedding with Dynamic Integration network (JEDI-net)",
+  "status": "no_match",
+  "queries_tried": [
+   "joint embedding dynamic integration",
+   "joint embedding dynamic",
+   "joint embedding"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "mapping-social-prescribing-programs-for-children-and-young-p-f8b6f403": {
+  "slug": "mapping-social-prescribing-programs-for-children-and-young-p-f8b6f403",
+  "title": "Mapping social prescribing programs for children and young people with disabilities and their families: A scoping review protocol",
+  "status": "ok",
+  "source": "commons",
+  "query": "mapping social",
+  "relevance": {
+   "score": 4,
+   "shared_words": [
+    "mapping",
+    "social"
+   ],
+   "shared_phrases": [
+    "mapping social"
+   ],
+   "topic_key": "consciousness",
+   "topic_terms": [],
+   "passed": true,
+   "reason": "shared/topic: mapping, mapping social, social"
+  },
+  "file": "images/mapping-social-prescribing-programs-for-children-and-young-p-f8b6f403/Alex-Zaideman-backcountry-monitoring-lead-mapping-social-trails-52939002300-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/mapping-social-prescribing-programs-for-children-and-young-p-f8b6f403/Alex-Zaideman-backcountry-monitoring-lead-mapping-social-trails-52939002300-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AAlex_Zaideman%2C_backcountry_monitoring_lead%2C_mapping_social_trails_%2852939002300%29.jpg",
+  "license": "Public domain",
+  "credit": "Image: YellowstoneNPS — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "YellowstoneNPS",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AAlex_Zaideman%2C_backcountry_monitoring_lead%2C_mapping_social_trails_%2852939002300%29.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 521958,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/mapping-social-prescribing-programs-for-children-and-young-p-f8b6f403/Alex-Zaideman-backcountry-monitoring-lead-mapping-social-trails-52939002300-.jpg",
+  "variants": {
+   "800": {
+    "file": "images/mapping-social-prescribing-programs-for-children-and-young-p-f8b6f403/Alex-Zaideman-backcountry-monitoring-lead-mapping-social-trails-52939002300--800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/mapping-social-prescribing-programs-for-children-and-young-p-f8b6f403/Alex-Zaideman-backcountry-monitoring-lead-mapping-social-trails-52939002300--800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 521958
+   },
+   "400": {
+    "file": "images/mapping-social-prescribing-programs-for-children-and-young-p-f8b6f403/Alex-Zaideman-backcountry-monitoring-lead-mapping-social-trails-52939002300--400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/mapping-social-prescribing-programs-for-children-and-young-p-f8b6f403/Alex-Zaideman-backcountry-monitoring-lead-mapping-social-trails-52939002300--400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 521958
+   }
+  }
+ },
+ "evidence-for-representations-of-caregiving-behavior-in-early-4f193699": {
+  "slug": "evidence-for-representations-of-caregiving-behavior-in-early-4f193699",
+  "title": "Evidence for representations of caregiving behavior in early childhood: A novel pointing paradigm",
+  "status": "no_match",
+  "queries_tried": [
+   "evidence representations caregiving behavior",
+   "evidence representations caregiving",
+   "evidence representations"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "editorial-innovative-approaches-to-atmospheric-coupling-and-d6c4d60d": {
+  "slug": "editorial-innovative-approaches-to-atmospheric-coupling-and-d6c4d60d",
+  "title": "Editorial: Innovative approaches to atmospheric coupling and geodetic space weather research",
+  "status": "no_match",
+  "queries_tried": [
+   "editorial innovative approaches atmospheric",
+   "editorial innovative approaches",
+   "editorial innovative"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "validity-of-the-p-point-assumption-for-interplanetary-scinti-0fc92872": {
+  "slug": "validity-of-the-p-point-assumption-for-interplanetary-scinti-0fc92872",
+  "title": "Validity of the P-point assumption for interplanetary scintillation: a three-dimensional MHD forward-modeling assessment",
+  "status": "no_match",
+  "queries_tried": [
+   "validity point assumption interplanetary",
+   "validity point assumption",
+   "validity point"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "gnss-scintillation-at-high-latitudes-maximizes-in-the-magnet-8f673be4": {
+  "slug": "gnss-scintillation-at-high-latitudes-maximizes-in-the-magnet-8f673be4",
+  "title": "GNSS scintillation at high latitudes maximizes in the magnetic-field-aligned direction",
+  "status": "no_match",
+  "queries_tried": [
+   "gnss scintillation high latitudes",
+   "gnss scintillation high",
+   "gnss scintillation"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "entanglement-barriers-from-computational-complexity-matrix-p-c19beb30": {
+  "slug": "entanglement-barriers-from-computational-complexity-matrix-p-c19beb30",
+  "title": "Entanglement Barriers from Computational Complexity: Matrix-Product-State Approach to Satisfiability",
+  "status": "no_match",
+  "queries_tried": [
+   "entanglement barriers computational complexity",
+   "entanglement barriers computational",
+   "entanglement barriers"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "optimized-experiment-design-and-analysis-for-fully-randomize-447ee3ca": {
+  "slug": "optimized-experiment-design-and-analysis-for-fully-randomize-447ee3ca",
+  "title": "Optimized experiment design and analysis for fully randomized benchmarking",
+  "status": "no_match",
+  "queries_tried": [
+   "optimized experiment design analysis",
+   "optimized experiment design",
+   "optimized experiment"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "quantum-krylov-algorithm-for-szeg-quadrature-3f0fa1e8": {
+  "slug": "quantum-krylov-algorithm-for-szeg-quadrature-3f0fa1e8",
+  "title": "Quantum Krylov Algorithm for Szegö Quadrature",
+  "status": "no_match",
+  "queries_tried": [
+   "quantum krylov algorithm szego",
+   "quantum krylov algorithm",
+   "quantum krylov"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "mehr-energie-f-r-flash-prototyp-erfolgreich-getestet-d2003f97": {
+  "slug": "mehr-energie-f-r-flash-prototyp-erfolgreich-getestet-d2003f97",
+  "title": "Mehr Energie für FLASH: Prototyp erfolgreich getestet",
+  "status": "no_match",
+  "queries_tried": [
+   "mehr energie fur flash",
+   "mehr energie fur",
+   "mehr energie"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "desy-an-sechs-projekten-der-landesexzellenzinitiative-hambur-3b7d52e6": {
+  "slug": "desy-an-sechs-projekten-der-landesexzellenzinitiative-hambur-3b7d52e6",
+  "title": "DESY an sechs Projekten der Landesexzellenzinitiative Hamburg beteiligt",
+  "status": "no_match",
+  "queries_tried": [
+   "desy sechs projekten landesexzellenzinitiative",
+   "desy sechs projekten",
+   "desy sechs"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "happy-birthday-physik-begreifen-e7406d93": {
+  "slug": "happy-birthday-physik-begreifen-e7406d93",
+  "title": "Happy birthday, physik.begreifen",
+  "status": "no_match",
+  "queries_tried": [
+   "happy birthday physik begreifen",
+   "happy birthday physik",
+   "happy birthday"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "interfacial-charge-dynamics-in-electroadhesive-grippers-forc-19f3ccc7": {
+  "slug": "interfacial-charge-dynamics-in-electroadhesive-grippers-forc-19f3ccc7",
+  "title": "Interfacial charge dynamics in electroadhesive grippers: force drift, release delay, and charge-aware control",
+  "status": "no_match",
+  "queries_tried": [
+   "interfacial charge dynamics electroadhesive",
+   "interfacial charge dynamics",
+   "interfacial charge"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "design-of-an-input-reflectionless-quadrature-filtering-power-bbf82228": {
+  "slug": "design-of-an-input-reflectionless-quadrature-filtering-power-bbf82228",
+  "title": "Design of an input-reflectionless quadrature filtering power divider based on asymmetric reciprocal and symmetric filtering networks",
+  "status": "no_match",
+  "queries_tried": [
+   "design input reflectionless quadrature",
+   "design input reflectionless",
+   "design input"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "structural-functional-loss-disparity-and-redundant-capital-a-3f04402a": {
+  "slug": "structural-functional-loss-disparity-and-redundant-capital-a-3f04402a",
+  "title": "Structural–functional loss disparity and redundant capital allocation in automotive supply chain financial networks",
+  "status": "no_match",
+  "queries_tried": [
+   "structuralfunctional loss disparity redundant",
+   "structuralfunctional loss disparity",
+   "structuralfunctional loss"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "from-sound-color-association-to-sensory-affective-worlds-a-q-2cc5a2fa": {
+  "slug": "from-sound-color-association-to-sensory-affective-worlds-a-q-2cc5a2fa",
+  "title": "From sound-color association to sensory-affective worlds: a qualitative case study of chromaesthesia",
+  "status": "no_match",
+  "queries_tried": [
+   "sound color association sensory",
+   "sound color association",
+   "sound color"
+  ],
+  "date_checked": "2026-12-17",
+  "no_match_reason": "weak_match",
+  "rejected": [
+   {
+    "title": "File:June 2024 Zachor – Color and Sound Jewish Culture Festival in Białystok 3.jpg",
+    "score": 1,
+    "reason": "image does not match article topic",
+    "query": "sound color"
+   },
+   {
+    "title": "File:June 2024 Zachor – Color and Sound Jewish Culture Festival in Białystok 1.jpg",
+    "score": 1,
+    "reason": "image does not match article topic",
+    "query": "sound color"
+   },
+   {
+    "title": "File:Mikhail Matyushin, Illustration board \"Conversion of the color of the sound of different monochords\".jpg",
+    "score": 1,
+    "reason": "image does not match article topic",
+    "query": "sound color"
+   }
+  ]
+ },
+ "improvements-in-mental-health-are-related-to-changes-in-insu-523d794d": {
+  "slug": "improvements-in-mental-health-are-related-to-changes-in-insu-523d794d",
+  "title": "Improvements in mental health are related to changes in insula cortical thickness among adolescents after participation in TARA: a remotely delivered mind-and-body intervention",
+  "status": "ok",
+  "source": "commons",
+  "query": "improvements mental health",
+  "relevance": {
+   "score": 5,
+   "shared_words": [
+    "health",
+    "improvement",
+    "mental"
+   ],
+   "shared_phrases": [
+    "mental health"
+   ],
+   "topic_key": "consciousness",
+   "topic_terms": [],
+   "passed": true,
+   "reason": "shared/topic: health, improvement, mental, mental health"
+  },
+  "file": "images/improvements-in-mental-health-are-related-to-changes-in-insu-523d794d/A-Glimpse-into-Mental-Health-7814497-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/improvements-in-mental-health-are-related-to-changes-in-insu-523d794d/A-Glimpse-into-Mental-Health-7814497-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AA_Glimpse_into_Mental_Health_%287814497%29.jpg",
+  "license": "Public domain",
+  "credit": "Image: U.S. Air Force photo by Airman 1st Class Austin Salazar — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "U.S. Air Force photo by Airman 1st Class Austin Salazar",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AA_Glimpse_into_Mental_Health_%287814497%29.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 215099,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/improvements-in-mental-health-are-related-to-changes-in-insu-523d794d/A-Glimpse-into-Mental-Health-7814497-.jpg",
+  "variants": {
+   "800": {
+    "file": "images/improvements-in-mental-health-are-related-to-changes-in-insu-523d794d/A-Glimpse-into-Mental-Health-7814497--800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/improvements-in-mental-health-are-related-to-changes-in-insu-523d794d/A-Glimpse-into-Mental-Health-7814497--800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 215099
+   },
+   "400": {
+    "file": "images/improvements-in-mental-health-are-related-to-changes-in-insu-523d794d/A-Glimpse-into-Mental-Health-7814497--400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/improvements-in-mental-health-are-related-to-changes-in-insu-523d794d/A-Glimpse-into-Mental-Health-7814497--400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 215099
+   }
+  }
+ },
+ "effects-of-mindfulness-based-programs-on-social-skills-and-s-e20f0b59": {
+  "slug": "effects-of-mindfulness-based-programs-on-social-skills-and-s-e20f0b59",
+  "title": "Effects of mindfulness-based programs on social skills and school climate in children and adolescents: a systematic review",
+  "status": "no_match",
+  "queries_tried": [
+   "effects mindfulness based programs",
+   "effects mindfulness based",
+   "effects mindfulness"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "staged-and-strategy-dependent-engagement-of-early-visual-cor-47ff8882": {
+  "slug": "staged-and-strategy-dependent-engagement-of-early-visual-cor-47ff8882",
+  "title": "Staged and strategy-dependent engagement of early visual cortex during mental rotation: time-resolved fMRI-CPCA evidence for a hierarchical predictive account",
+  "status": "no_match",
+  "queries_tried": [
+   "staged strategy dependent engagement",
+   "staged strategy dependent",
+   "staged strategy"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "eeg-microstate-sequences-as-potential-brain-computer-interfa-657c0005": {
+  "slug": "eeg-microstate-sequences-as-potential-brain-computer-interfa-657c0005",
+  "title": "EEG microstate sequences as potential Brain–Computer Interface triggers derived from motor imagery classification",
+  "status": "no_match",
+  "queries_tried": [
+   "eeg microstate sequences potential",
+   "eeg microstate sequences",
+   "eeg microstate"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "a-surrogate-assisted-multi-objective-optimization-framework-5cec9509": {
+  "slug": "a-surrogate-assisted-multi-objective-optimization-framework-5cec9509",
+  "title": "A surrogate-assisted multi-objective optimization framework for electrode parameter selection in cervical spinal cord stimulation",
+  "status": "no_match",
+  "queries_tried": [
+   "surrogate assisted multi objective",
+   "surrogate assisted multi",
+   "surrogate assisted"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "severity-graded-hydrocephalus-induces-central-hpt-axis-suppr-d4414909": {
+  "slug": "severity-graded-hydrocephalus-induces-central-hpt-axis-suppr-d4414909",
+  "title": "Severity-graded hydrocephalus induces central HPT axis suppression and correlates with neurobehavioral deficits in juvenile rats: implications for LMIC neurosurgical practice: an exploratory study",
+  "status": "no_match",
+  "queries_tried": [
+   "severity graded hydrocephalus induces",
+   "severity graded hydrocephalus",
+   "severity graded"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "correction-circadian-regulation-of-sleep-advances-in-underst-c07e684a": {
+  "slug": "correction-circadian-regulation-of-sleep-advances-in-underst-c07e684a",
+  "title": "Correction: Circadian regulation of sleep: advances in understanding and treatment of circadian rhythm sleep–wake disorders",
+  "status": "no_match",
+  "queries_tried": [
+   "correction circadian regulation sleep",
+   "correction circadian regulation",
+   "correction circadian"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "explainable-quantum-inspired-temporal-graph-learning-for-det-3d05802a": {
+  "slug": "explainable-quantum-inspired-temporal-graph-learning-for-det-3d05802a",
+  "title": "Explainable quantum-inspired temporal graph learning for detection, staging, and progression forecasting of Parkinson's disease: a confound-aware multimodal benchmark",
+  "status": "no_match",
+  "queries_tried": [
+   "explainable quantum inspired temporal",
+   "explainable quantum inspired",
+   "explainable quantum"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "cdc-director-dr-erica-schwartz-adopts-national-definition-fo-b92ee510": {
+  "slug": "cdc-director-dr-erica-schwartz-adopts-national-definition-fo-b92ee510",
+  "title": "CDC Director Dr. Erica Schwartz Adopts National Definition for Measles-Associated Deaths",
+  "status": "no_match",
+  "queries_tried": [
+   "cdc director erica schwartz",
+   "cdc director erica",
+   "cdc director"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "cdc-statement-on-ebola-outbreak-in-the-democratic-republic-o-c9af90ca": {
+  "slug": "cdc-statement-on-ebola-outbreak-in-the-democratic-republic-o-c9af90ca",
+  "title": "CDC Statement on Ebola Outbreak in the Democratic Republic of Congo and Uganda: 7/10/26",
+  "status": "no_match",
+  "queries_tried": [
+   "cdc statement ebola outbreak",
+   "cdc statement ebola",
+   "cdc statement"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "cdc-warns-of-e-coli-outbreak-linked-to-frozen-blueberries-089503e6": {
+  "slug": "cdc-warns-of-e-coli-outbreak-linked-to-frozen-blueberries-089503e6",
+  "title": "CDC warns of E. coli outbreak linked to frozen blueberries.",
+  "status": "no_match",
+  "queries_tried": [
+   "cdc warns coli outbreak",
+   "cdc warns coli",
+   "cdc warns"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "parents-fight-for-coverage-of-puzzling-pediatric-conditions-0e0c52de": {
+  "slug": "parents-fight-for-coverage-of-puzzling-pediatric-conditions-0e0c52de",
+  "title": "Parents’ Fight for Coverage of Puzzling Pediatric Conditions Gets a MAHA Boost",
+  "status": "ok",
+  "source": "feed",
+  "fallback": "feed_image",
+  "feed_image_url": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/Steil-02.jpg",
+  "queries_tried": [
+   "parents fight coverage puzzling",
+   "parents fight coverage",
+   "parents fight"
+  ],
+  "file": "images/parents-fight-for-coverage-of-puzzling-pediatric-conditions-0e0c52de/Steil-02.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/parents-fight-for-coverage-of-puzzling-pediatric-conditions-0e0c52de/Steil-02.jpg",
+  "commons_url": "https://kffhealthnews.org/mental-health/pans-pandas-puzzling-pediatric-conditions-legislation-maha-movement-boost/",
+  "license": "Source image",
+  "credit": "Image: KFF Health News — Source image, via KFF Health News",
+  "credit_parts": {
+   "credit": "KFF Health News",
+   "license": "Source image",
+   "source_url": "https://kffhealthnews.org/mental-health/pans-pandas-puzzling-pediatric-conditions-legislation-maha-movement-boost/",
+   "source_label": "KFF Health News"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 2102962,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/parents-fight-for-coverage-of-puzzling-pediatric-conditions-0e0c52de/Steil-02.jpg",
+  "variants": {
+   "800": {
+    "file": "images/parents-fight-for-coverage-of-puzzling-pediatric-conditions-0e0c52de/Steil-02-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/parents-fight-for-coverage-of-puzzling-pediatric-conditions-0e0c52de/Steil-02-800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 2102962
+   },
+   "400": {
+    "file": "images/parents-fight-for-coverage-of-puzzling-pediatric-conditions-0e0c52de/Steil-02-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/parents-fight-for-coverage-of-puzzling-pediatric-conditions-0e0c52de/Steil-02-400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 2102962
+   }
+  }
+ },
+ "planned-parenthood-sees-redemption-arc-as-it-reopens-clinic-4e557500": {
+  "slug": "planned-parenthood-sees-redemption-arc-as-it-reopens-clinic-4e557500",
+  "title": "Planned Parenthood Sees ‘Redemption Arc’ as It Reopens Clinic in South",
+  "status": "ok",
+  "source": "commons",
+  "query": "planned parenthood",
+  "relevance": {
+   "score": 5,
+   "shared_words": [
+    "health",
+    "parenthood",
+    "planned"
+   ],
+   "shared_phrases": [
+    "planned parenthood"
+   ],
+   "topic_key": "health",
+   "topic_terms": [
+    "health"
+   ],
+   "passed": true,
+   "reason": "shared/topic: health, parenthood, planned, planned parenthood"
+  },
+  "file": "images/planned-parenthood-sees-redemption-arc-as-it-reopens-clinic-4e557500/Mazie-Hirono-with-Planned-Parenthood-activists.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/planned-parenthood-sees-redemption-arc-as-it-reopens-clinic-4e557500/Mazie-Hirono-with-Planned-Parenthood-activists.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMazie_Hirono_with_Planned_Parenthood_activists.jpg",
+  "license": "Public domain",
+  "credit": "Image: United States Senate - The Office of Mazie Hirono — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "United States Senate - The Office of Mazie Hirono",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMazie_Hirono_with_Planned_Parenthood_activists.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 268395,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/planned-parenthood-sees-redemption-arc-as-it-reopens-clinic-4e557500/Mazie-Hirono-with-Planned-Parenthood-activists.jpg",
+  "variants": {
+   "800": {
+    "file": "images/planned-parenthood-sees-redemption-arc-as-it-reopens-clinic-4e557500/Mazie-Hirono-with-Planned-Parenthood-activists-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/planned-parenthood-sees-redemption-arc-as-it-reopens-clinic-4e557500/Mazie-Hirono-with-Planned-Parenthood-activists-800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 268395
+   },
+   "400": {
+    "file": "images/planned-parenthood-sees-redemption-arc-as-it-reopens-clinic-4e557500/Mazie-Hirono-with-Planned-Parenthood-activists-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/planned-parenthood-sees-redemption-arc-as-it-reopens-clinic-4e557500/Mazie-Hirono-with-Planned-Parenthood-activists-400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 268395
+   }
+  }
+ },
+ "trump-administration-extends-obamacare-enrollment-after-comp-5a240b30": {
+  "slug": "trump-administration-extends-obamacare-enrollment-after-comp-5a240b30",
+  "title": "Trump Administration Extends Obamacare Enrollment After Complaints About New ID Requirements",
+  "status": "ok",
+  "source": "feed",
+  "fallback": "feed_image",
+  "feed_image_url": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/DSC_9840.jpg",
+  "queries_tried": [
+   "trump administration extends obamacare",
+   "trump administration extends",
+   "trump administration"
+  ],
+  "file": "images/trump-administration-extends-obamacare-enrollment-after-comp-5a240b30/DSC_9840.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/trump-administration-extends-obamacare-enrollment-after-comp-5a240b30/DSC_9840.jpg",
+  "commons_url": "https://kffhealthnews.org/insurance/obamacare-aca-marketplace-deadlines-extended-open-enrollment-new-identity-rules/",
+  "license": "Source image",
+  "credit": "Image: KFF Health News — Source image, via KFF Health News",
+  "credit_parts": {
+   "credit": "KFF Health News",
+   "license": "Source image",
+   "source_url": "https://kffhealthnews.org/insurance/obamacare-aca-marketplace-deadlines-extended-open-enrollment-new-identity-rules/",
+   "source_label": "KFF Health News"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 2428009,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/trump-administration-extends-obamacare-enrollment-after-comp-5a240b30/DSC_9840.jpg",
+  "variants": {
+   "800": {
+    "file": "images/trump-administration-extends-obamacare-enrollment-after-comp-5a240b30/DSC_9840-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/trump-administration-extends-obamacare-enrollment-after-comp-5a240b30/DSC_9840-800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 2428009
+   },
+   "400": {
+    "file": "images/trump-administration-extends-obamacare-enrollment-after-comp-5a240b30/DSC_9840-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/trump-administration-extends-obamacare-enrollment-after-comp-5a240b30/DSC_9840-400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 2428009
+   }
+  }
+ },
+ "ai-based-wildlife-detection-and-classification-a-systematic-a309b837": {
+  "slug": "ai-based-wildlife-detection-and-classification-a-systematic-a309b837",
+  "title": "AI-based wildlife detection and classification: a systematic review of unimodal, multimodal, and foundation model approaches",
+  "status": "no_match",
+  "queries_tried": [
+   "based wildlife detection classification",
+   "based wildlife detection",
+   "based wildlife"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "de-anthropomorphizing-scale-how-human-activities-fragment-pr-0fe1353e": {
+  "slug": "de-anthropomorphizing-scale-how-human-activities-fragment-pr-0fe1353e",
+  "title": "De-anthropomorphizing scale: how human activities fragment primate home ranges in Boa Vista, Piauí, Brazil",
+  "status": "no_match",
+  "queries_tried": [
+   "anthropomorphizing scale human activities",
+   "anthropomorphizing scale human",
+   "anthropomorphizing scale"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "spatio-temporal-variations-of-rainfall-erosivity-in-north-so-f0654b47": {
+  "slug": "spatio-temporal-variations-of-rainfall-erosivity-in-north-so-f0654b47",
+  "title": "Spatio-temporal variations of rainfall erosivity in north-south climate transition zone in China during 1901 to 2023",
+  "status": "no_match",
+  "queries_tried": [
+   "spatio temporal variations rainfall",
+   "spatio temporal variations",
+   "spatio temporal"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "dive-into-the-most-loved-marine-content-from-2026-1a036466": {
+  "slug": "dive-into-the-most-loved-marine-content-from-2026-1a036466",
+  "title": "Dive into the most loved marine content from 2026",
+  "status": "no_match",
+  "queries_tried": [
+   "dive most loved marine",
+   "dive most loved",
+   "dive most"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "festive-fisheries-holiday-cards-3b3b8a5b": {
+  "slug": "festive-fisheries-holiday-cards-3b3b8a5b",
+  "title": "Festive fisheries holiday cards",
+  "status": "no_match",
+  "queries_tried": [
+   "festive fisheries holiday cards",
+   "festive fisheries holiday",
+   "festive fisheries"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "noaa-academic-partnership-program-honors-the-legacy-of-congr-b21c7787": {
+  "slug": "noaa-academic-partnership-program-honors-the-legacy-of-congr-b21c7787",
+  "title": "NOAA academic partnership program honors the legacy of Congressman José E. Serrano",
+  "status": "no_match",
+  "queries_tried": [
+   "noaa academic partnership program",
+   "noaa academic partnership",
+   "noaa academic"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "effective-passivation-material-for-safety-utilisation-of-cad-4d3570f7": {
+  "slug": "effective-passivation-material-for-safety-utilisation-of-cad-4d3570f7",
+  "title": "Effective passivation material for safety utilisation of cadmium-contaminated weakly alkaline soils: cadmium uptake and transport, wheat growth, soil nutrients, and ecological risk",
+  "status": "no_match",
+  "queries_tried": [
+   "effective passivation material safety",
+   "effective passivation material",
+   "effective passivation"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "multi-source-surface-hydroclimatic-screening-and-sensitivity-6e44dc6e": {
+  "slug": "multi-source-surface-hydroclimatic-screening-and-sensitivity-6e44dc6e",
+  "title": "Multi-source surface hydroclimatic screening and sensitivity analysis in Morocco’s Béni Mellal–Tadla karst region",
+  "status": "ok",
+  "source": "commons",
+  "query": "multi source surface",
+  "relevance": {
+   "score": 2,
+   "shared_words": [
+    "multi",
+    "surface"
+   ],
+   "shared_phrases": [],
+   "topic_key": "environment",
+   "topic_terms": [],
+   "passed": true,
+   "reason": "shared/topic: multi, surface"
+  },
+  "file": "images/multi-source-surface-hydroclimatic-screening-and-sensitivity-6e44dc6e/Multi-tubular-surface-condenser-New-Catechism-of-the-Steam-Engine-1904-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/multi-source-surface-hydroclimatic-screening-and-sensitivity-6e44dc6e/Multi-tubular-surface-condenser-New-Catechism-of-the-Steam-Engine-1904-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMulti-tubular_surface_condenser_%28New_Catechism_of_the_Steam_Engine%2C_1904%29.jpg",
+  "license": "Public domain",
+  "credit": "Image: Andy Dingley (scanner) — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Andy Dingley (scanner)",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMulti-tubular_surface_condenser_%28New_Catechism_of_the_Steam_Engine%2C_1904%29.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 207631,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/multi-source-surface-hydroclimatic-screening-and-sensitivity-6e44dc6e/Multi-tubular-surface-condenser-New-Catechism-of-the-Steam-Engine-1904-.jpg",
+  "variants": {
+   "800": {
+    "file": "images/multi-source-surface-hydroclimatic-screening-and-sensitivity-6e44dc6e/Multi-tubular-surface-condenser-New-Catechism-of-the-Steam-Engine-1904--800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/multi-source-surface-hydroclimatic-screening-and-sensitivity-6e44dc6e/Multi-tubular-surface-condenser-New-Catechism-of-the-Steam-Engine-1904--800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 207631
+   },
+   "400": {
+    "file": "images/multi-source-surface-hydroclimatic-screening-and-sensitivity-6e44dc6e/Multi-tubular-surface-condenser-New-Catechism-of-the-Steam-Engine-1904--400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/multi-source-surface-hydroclimatic-screening-and-sensitivity-6e44dc6e/Multi-tubular-surface-condenser-New-Catechism-of-the-Steam-Engine-1904--400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 207631
+   }
+  }
+ },
+ "low-altitude-logistics-and-county-level-green-transformation-3be701e5": {
+  "slug": "low-altitude-logistics-and-county-level-green-transformation-3be701e5",
+  "title": "Low-altitude logistics and county-level green transformation: synthetic control evidence from a drone delivery pilot in Nankang District, China",
+  "status": "ok",
+  "source": "commons",
+  "query": "low altitude logistics",
+  "relevance": {
+   "score": 4,
+   "shared_words": [
+    "altitude",
+    "logistic"
+   ],
+   "shared_phrases": [
+    "low altitude"
+   ],
+   "topic_key": "environment",
+   "topic_terms": [],
+   "passed": true,
+   "reason": "shared/topic: altitude, logistic, low altitude"
+  },
+  "file": "images/low-altitude-logistics-and-county-level-green-transformation-3be701e5/U.S.-Airmen-assigned-to-the-374th-Logistics-Readiness-Squadron-s-combat-mobility.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/low-altitude-logistics-and-county-level-green-transformation-3be701e5/U.S.-Airmen-assigned-to-the-374th-Logistics-Readiness-Squadron-s-combat-mobility.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AU.S._Airmen_assigned_to_the_374th_Logistics_Readiness_Squadron%27s_combat_mobility_flight%2C_rig_low-cost%2C_low-altitude_airdrop_bundles_at_Andersen_Air_Force_Base%2C_Guam%2C_during_the_62nd_annual_Operation_Christmas_131209-F-RG147-007.jpg",
+  "license": "Public domain",
+  "credit": "Image: 2d Lt Jacob Bailey — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "2d Lt Jacob Bailey",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AU.S._Airmen_assigned_to_the_374th_Logistics_Readiness_Squadron%27s_combat_mobility_flight%2C_rig_low-cost%2C_low-altitude_airdrop_bundles_at_Andersen_Air_Force_Base%2C_Guam%2C_during_the_62nd_annual_Operation_Christmas_131209-F-RG147-007.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 168126,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/low-altitude-logistics-and-county-level-green-transformation-3be701e5/U.S.-Airmen-assigned-to-the-374th-Logistics-Readiness-Squadron-s-combat-mobility.jpg",
+  "variants": {
+   "800": {
+    "file": "images/low-altitude-logistics-and-county-level-green-transformation-3be701e5/U.S.-Airmen-assigned-to-the-374th-Logistics-Readiness-Squadron-s-combat-mobility-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/low-altitude-logistics-and-county-level-green-transformation-3be701e5/U.S.-Airmen-assigned-to-the-374th-Logistics-Readiness-Squadron-s-combat-mobility-800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 168126
+   },
+   "400": {
+    "file": "images/low-altitude-logistics-and-county-level-green-transformation-3be701e5/U.S.-Airmen-assigned-to-the-374th-Logistics-Readiness-Squadron-s-combat-mobility-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/low-altitude-logistics-and-county-level-green-transformation-3be701e5/U.S.-Airmen-assigned-to-the-374th-Logistics-Readiness-Squadron-s-combat-mobility-400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 168126
+   }
+  }
+ },
+ "detection-of-glacier-change-and-attribution-to-anthropogenic-09a53050": {
+  "slug": "detection-of-glacier-change-and-attribution-to-anthropogenic-09a53050",
+  "title": "Detection of glacier change and attribution to anthropogenic forcing: A review",
+  "status": "no_match",
+  "queries_tried": [
+   "detection glacier change attribution",
+   "detection glacier change",
+   "detection glacier"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "from-impact-chains-to-decision-support-designing-crisp-a-cli-48dcaf9a": {
+  "slug": "from-impact-chains-to-decision-support-designing-crisp-a-cli-48dcaf9a",
+  "title": "From impact chains to decision-support: Designing CRISP, a climate risk planning tool for agri-food systems",
+  "status": "no_match",
+  "queries_tried": [
+   "impact chains decision support",
+   "impact chains decision",
+   "impact chains"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "agricultural-policy-as-maladaptation-recent-evidence-from-th-e860bb6c": {
+  "slug": "agricultural-policy-as-maladaptation-recent-evidence-from-th-e860bb6c",
+  "title": "Agricultural policy as maladaptation: Recent evidence from the United States",
+  "status": "no_match",
+  "queries_tried": [
+   "agricultural policy maladaptation recent",
+   "agricultural policy maladaptation",
+   "agricultural policy"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "institutions-and-transformative-change-in-water-management-a-3977e5b5": {
+  "slug": "institutions-and-transformative-change-in-water-management-a-3977e5b5",
+  "title": "Institutions and transformative change in water management: A case study of wetland restoration on the island of Öland, Sweden",
+  "status": "no_match",
+  "queries_tried": [
+   "institutions transformative change water",
+   "institutions transformative change",
+   "institutions transformative"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "integrating-game-meat-and-bushmeat-frameworks-for-sustainabl-ff6c0ee9": {
+  "slug": "integrating-game-meat-and-bushmeat-frameworks-for-sustainabl-ff6c0ee9",
+  "title": "Integrating game meat and bushmeat frameworks for sustainable wildlife meat governance in Zambia: A One Health approach",
+  "status": "no_match",
+  "queries_tried": [
+   "integrating game meat bushmeat",
+   "integrating game meat",
+   "integrating game"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "towards-transformation-focused-evaluation-evidence-from-a-me-be9c76c5": {
+  "slug": "towards-transformation-focused-evaluation-evidence-from-a-me-be9c76c5",
+  "title": "Towards transformation-focused evaluation: Evidence from a meta-evaluation of innovative green public procurement",
+  "status": "no_match",
+  "queries_tried": [
+   "towards transformation focused evaluation",
+   "towards transformation focused",
+   "towards transformation"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "dimensionless-stability-classification-and-vertex-envelopes-14dd91ec": {
+  "slug": "dimensionless-stability-classification-and-vertex-envelopes-14dd91ec",
+  "title": "Dimensionless stability classification and vertex envelopes for unsaturated soil slopes under intermittent rainfall considering cumulative hydro-mechanical degradation and epistemic uncertainty",
+  "status": "no_match",
+  "queries_tried": [
+   "dimensionless stability classification vertex",
+   "dimensionless stability classification",
+   "dimensionless stability"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "editorial-prevention-mitigation-and-relief-of-compound-and-c-3a2f5c4b": {
+  "slug": "editorial-prevention-mitigation-and-relief-of-compound-and-c-3a2f5c4b",
+  "title": "Editorial: Prevention, mitigation, and relief of compound and chained natural hazards, volume III",
+  "status": "no_match",
+  "queries_tried": [
+   "editorial prevention mitigation relief",
+   "editorial prevention mitigation",
+   "editorial prevention"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "editorial-magmatism-at-divergent-plate-boundaries-from-rifts-dddfc1ee": {
+  "slug": "editorial-magmatism-at-divergent-plate-boundaries-from-rifts-dddfc1ee",
+  "title": "Editorial: Magmatism at divergent plate boundaries: from rifts to ridges",
+  "status": "no_match",
+  "queries_tried": [
+   "editorial magmatism divergent plate",
+   "editorial magmatism divergent",
+   "editorial magmatism"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "determinants-of-time-to-adopt-climate-smart-agricultural-tec-025e7fc4": {
+  "slug": "determinants-of-time-to-adopt-climate-smart-agricultural-tec-025e7fc4",
+  "title": "Determinants of time-to-adopt climate-smart agricultural technologies in Kalehe Territory, Democratic Republic of Congo",
+  "status": "no_match",
+  "queries_tried": [
+   "determinants adopt climate smart",
+   "determinants adopt climate",
+   "determinants adopt"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "techno-economic-analysis-of-coastal-enhanced-weathering-rese-cfd1c24e": {
+  "slug": "techno-economic-analysis-of-coastal-enhanced-weathering-rese-cfd1c24e",
+  "title": "Techno-economic analysis of coastal enhanced weathering: research and development decision support under uncertainty:",
+  "status": "no_match",
+  "queries_tried": [
+   "techno economic analysis coastal",
+   "techno economic analysis",
+   "techno economic"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "comparative-evaluation-of-gridded-rainfall-datasets-in-captu-6b34a076": {
+  "slug": "comparative-evaluation-of-gridded-rainfall-datasets-in-captu-6b34a076",
+  "title": "Comparative evaluation of gridded rainfall datasets in capturing extreme rainfall events over the Indonesian Maritime Continent",
+  "status": "no_match",
+  "queries_tried": [
+   "comparative evaluation gridded rainfall",
+   "comparative evaluation gridded",
+   "comparative evaluation"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "editorial-esg-as-a-driver-of-organizational-and-social-devel-a89defb7": {
+  "slug": "editorial-esg-as-a-driver-of-organizational-and-social-devel-a89defb7",
+  "title": "Editorial: ESG as a driver of organizational and social development: opportunities, investments, performance and challenges",
+  "status": "no_match",
+  "queries_tried": [
+   "editorial esg driver organizational",
+   "editorial esg driver",
+   "editorial esg"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "capacitated-location-allocation-of-an-existing-communal-wast-a5ab4b9a": {
+  "slug": "capacitated-location-allocation-of-an-existing-communal-wast-a5ab4b9a",
+  "title": "Capacitated location-allocation of an existing communal waste-bin stock: storage capacity and resident accessibility by settlement status in Tripoli–El Mina, Lebanon",
+  "status": "no_match",
+  "queries_tried": [
+   "capacitated location allocation existing",
+   "capacitated location allocation",
+   "capacitated location"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "community-led-strategies-and-humanitarian-supply-chain-resil-9cdd5285": {
+  "slug": "community-led-strategies-and-humanitarian-supply-chain-resil-9cdd5285",
+  "title": "Community-led strategies and humanitarian supply chain resilience in Ghana: a cross-sectional study",
+  "status": "no_match",
+  "queries_tried": [
+   "community led strategies humanitarian",
+   "community led strategies",
+   "community led"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "perceptions-of-electric-motorcycles-among-commercial-riders-5d323b1e": {
+  "slug": "perceptions-of-electric-motorcycles-among-commercial-riders-5d323b1e",
+  "title": "Perceptions of electric motorcycles among commercial riders in Nairobi, Kenya",
+  "status": "no_match",
+  "queries_tried": [
+   "perceptions electric motorcycles commercial",
+   "perceptions electric motorcycles",
+   "perceptions electric"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "administrative-reclassification-and-persistent-unrecognized-a0b85c32": {
+  "slug": "administrative-reclassification-and-persistent-unrecognized-a0b85c32",
+  "title": "Administrative reclassification and persistent unrecognized urban clusters in Uzbekistan",
+  "status": "no_match",
+  "queries_tried": [
+   "administrative reclassification persistent unrecognized",
+   "administrative reclassification persistent",
+   "administrative reclassification"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "making-women-farmers-visible-in-sustainable-city-region-food-12004fd0": {
+  "slug": "making-women-farmers-visible-in-sustainable-city-region-food-12004fd0",
+  "title": "Making women farmers visible in sustainable city-region food systems: gendered labor, health risks, and governance gaps in Taiwan",
+  "status": "no_match",
+  "queries_tried": [
+   "farmers visible sustainable city",
+   "farmers visible sustainable",
+   "farmers visible"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "identification-of-lower-limb-dynamic-parameters-in-a-humanoi-3259b6bf": {
+  "slug": "identification-of-lower-limb-dynamic-parameters-in-a-humanoi-3259b6bf",
+  "title": "Identification of lower-limb dynamic parameters in a humanoid robot based on closed-loop ankle constraint projections",
+  "status": "no_match",
+  "queries_tried": [
+   "identification lower limb dynamic",
+   "identification lower limb",
+   "identification lower"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "robotic-guidance-device-for-endoscopic-third-ventriculostomy-7b3b080b": {
+  "slug": "robotic-guidance-device-for-endoscopic-third-ventriculostomy-7b3b080b",
+  "title": "Robotic guidance device for endoscopic third ventriculostomy: preliminary feasibility and perioperative safety findings",
+  "status": "no_match",
+  "queries_tried": [
+   "robotic guidance device endoscopic",
+   "robotic guidance device",
+   "robotic guidance"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "a-hybrid-sampling-based-and-reinforcement-learning-pipeline-25cd4ea1": {
+  "slug": "a-hybrid-sampling-based-and-reinforcement-learning-pipeline-25cd4ea1",
+  "title": "A hybrid sampling-based and reinforcement-learning pipeline for obstacle avoidance of an unmanned surface vehicle",
+  "status": "no_match",
+  "queries_tried": [
+   "hybrid sampling based reinforcement",
+   "hybrid sampling based",
+   "hybrid sampling"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "protocol-sensitivity-in-adversarial-neural-cryptography-obse-ffe1db6f": {
+  "slug": "protocol-sensitivity-in-adversarial-neural-cryptography-obse-ffe1db6f",
+  "title": "Protocol sensitivity in adversarial neural cryptography: observation rules, ciphertext representation, and independent adversary testing",
+  "status": "no_match",
+  "queries_tried": [
+   "protocol sensitivity adversarial neural",
+   "protocol sensitivity adversarial",
+   "protocol sensitivity"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "quality-characteristics-of-empirical-studies-in-software-eng-82d315cd": {
+  "slug": "quality-characteristics-of-empirical-studies-in-software-eng-82d315cd",
+  "title": "Quality characteristics of empirical studies in software engineering – a pragmatic tutorial on validity, reliability, credibility, and limitations",
+  "status": "no_match",
+  "queries_tried": [
+   "quality characteristics empirical software",
+   "quality characteristics empirical",
+   "quality characteristics"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "lightweight-residual-corrections-add-little-to-constant-velo-33bdc470": {
+  "slug": "lightweight-residual-corrections-add-little-to-constant-velo-33bdc470",
+  "title": "Lightweight residual corrections add little to constant-velocity prediction of interpersonal distance in human walking behaviour",
+  "status": "no_match",
+  "queries_tried": [
+   "lightweight residual corrections add",
+   "lightweight residual corrections",
+   "lightweight residual"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "dan-huttenlocher-to-step-down-as-dean-of-the-mit-schwarzman-bc5407d7": {
+  "slug": "dan-huttenlocher-to-step-down-as-dean-of-the-mit-schwarzman-bc5407d7",
+  "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+  "status": "download_failed",
+  "fallback": "feed_image",
+  "queries_tried": [
+   "dan huttenlocher step down",
+   "dan huttenlocher step",
+   "dan huttenlocher"
+  ],
+  "candidate_url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Huttenlocher-01-press.jpg?itok=7KcKWk_5",
+  "date_checked": "2026-12-17"
+ },
+ "mit-to-site-a-google-quantum-computer-at-its-new-quantum-sys-b214c863": {
+  "slug": "mit-to-site-a-google-quantum-computer-at-its-new-quantum-sys-b214c863",
+  "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+  "status": "ok",
+  "source": "commons",
+  "query": "mit site google",
+  "relevance": {
+   "score": 1,
+   "shared_words": [
+    "google"
+   ],
+   "shared_phrases": [],
+   "topic_key": "technology",
+   "topic_terms": [
+    "digital"
+   ],
+   "passed": true,
+   "reason": "shared/topic: digital, google"
+  },
+  "file": "images/mit-to-site-a-google-quantum-computer-at-its-new-quantum-sys-b214c863/Adolph-Menzel-Bauplatz-mit-Weiden-Google-Art-Project.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/mit-to-site-a-google-quantum-computer-at-its-new-quantum-sys-b214c863/Adolph-Menzel-Bauplatz-mit-Weiden-Google-Art-Project.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AAdolph_Menzel_-_Bauplatz_mit_Weiden_-_Google_Art_Project.jpg",
+  "license": "Public domain",
+  "credit": "Image: Adolph von Menzel — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Adolph von Menzel",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AAdolph_Menzel_-_Bauplatz_mit_Weiden_-_Google_Art_Project.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 572738,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/mit-to-site-a-google-quantum-computer-at-its-new-quantum-sys-b214c863/Adolph-Menzel-Bauplatz-mit-Weiden-Google-Art-Project.jpg",
+  "variants": {
+   "800": {
+    "file": "images/mit-to-site-a-google-quantum-computer-at-its-new-quantum-sys-b214c863/Adolph-Menzel-Bauplatz-mit-Weiden-Google-Art-Project-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/mit-to-site-a-google-quantum-computer-at-its-new-quantum-sys-b214c863/Adolph-Menzel-Bauplatz-mit-Weiden-Google-Art-Project-800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 572738
+   },
+   "400": {
+    "file": "images/mit-to-site-a-google-quantum-computer-at-its-new-quantum-sys-b214c863/Adolph-Menzel-Bauplatz-mit-Weiden-Google-Art-Project-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/mit-to-site-a-google-quantum-computer-at-its-new-quantum-sys-b214c863/Adolph-Menzel-Bauplatz-mit-Weiden-Google-Art-Project-400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 572738
+   }
+  }
+ },
+ "a-better-way-to-identify-unknown-molecules-6ebbfc80": {
+  "slug": "a-better-way-to-identify-unknown-molecules-6ebbfc80",
+  "title": "A better way to identify unknown molecules",
+  "status": "download_failed",
+  "fallback": "feed_image",
+  "queries_tried": [
+   "better identify unknown molecules",
+   "better identify unknown",
+   "better identify"
+  ],
+  "candidate_url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-SpectralPrediction-01-press.jpg?itok=G3vrQYX6",
+  "date_checked": "2026-12-17"
+ },
+ "energy-department-announces-4-3-billion-loan-to-fervo-energy-ba24541d": {
+  "slug": "energy-department-announces-4-3-billion-loan-to-fervo-energy-ba24541d",
+  "title": "Energy Department Announces $4.3 Billion Loan to Fervo Energy for the World’s Largest Enhanced Geothermal Project",
+  "status": "ok",
+  "source": "commons",
+  "query": "energy department announces billion",
+  "relevance": {
+   "score": 10,
+   "shared_words": [
+    "announce",
+    "billion",
+    "department",
+    "energy",
+    "loan",
+    "project"
+   ],
+   "shared_phrases": [
+    "announce billion",
+    "billion loan"
+   ],
+   "topic_key": "energy",
+   "topic_terms": [
+    "electric",
+    "energy",
+    "grid",
+    "power"
+   ],
+   "passed": true,
+   "reason": "shared/topic: announce, announce billion, billion, billion loan, department, electric, energy, grid, loan, power, project"
+  },
+  "file": "images/energy-department-announces-4-3-billion-loan-to-fervo-energy-ba24541d/USDA-Secretary-Brooke-L-Rollins-announces-3-3-billion-loan-to-Oglethorpe-Power-C.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/energy-department-announces-4-3-billion-loan-to-fervo-energy-ba24541d/USDA-Secretary-Brooke-L-Rollins-announces-3-3-billion-loan-to-Oglethorpe-Power-C.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AUSDA_Secretary_Brooke_L_Rollins_announces_%243_3_billion_loan_to_Oglethorpe_Power_Corporation_in_Georgia_%2855592446332%29.jpg",
+  "license": "Public domain",
+  "credit": "Image: USDAgov — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "USDAgov",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AUSDA_Secretary_Brooke_L_Rollins_announces_%243_3_billion_loan_to_Oglethorpe_Power_Corporation_in_Georgia_%2855592446332%29.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 242729,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/energy-department-announces-4-3-billion-loan-to-fervo-energy-ba24541d/USDA-Secretary-Brooke-L-Rollins-announces-3-3-billion-loan-to-Oglethorpe-Power-C.jpg",
+  "variants": {
+   "800": {
+    "file": "images/energy-department-announces-4-3-billion-loan-to-fervo-energy-ba24541d/USDA-Secretary-Brooke-L-Rollins-announces-3-3-billion-loan-to-Oglethorpe-Power-C-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/energy-department-announces-4-3-billion-loan-to-fervo-energy-ba24541d/USDA-Secretary-Brooke-L-Rollins-announces-3-3-billion-loan-to-Oglethorpe-Power-C-800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 242729
+   },
+   "400": {
+    "file": "images/energy-department-announces-4-3-billion-loan-to-fervo-energy-ba24541d/USDA-Secretary-Brooke-L-Rollins-announces-3-3-billion-loan-to-Oglethorpe-Power-C-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/energy-department-announces-4-3-billion-loan-to-fervo-energy-ba24541d/USDA-Secretary-Brooke-L-Rollins-announces-3-3-billion-loan-to-Oglethorpe-Power-C-400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 242729
+   }
+  }
+ },
+ "energy-department-keeps-tennessee-coal-plant-online-to-preve-17db2a17": {
+  "slug": "energy-department-keeps-tennessee-coal-plant-online-to-preve-17db2a17",
+  "title": "Energy Department Keeps Tennessee Coal Plant Online to Prevent Blackouts",
+  "status": "ok",
+  "source": "commons",
+  "query": "energy department",
+  "relevance": {
+   "score": 2,
+   "shared_words": [
+    "department",
+    "energy"
+   ],
+   "shared_phrases": [],
+   "topic_key": "energy",
+   "topic_terms": [
+    "energy"
+   ],
+   "passed": true,
+   "reason": "shared/topic: department, energy"
+  },
+  "file": "images/energy-department-keeps-tennessee-coal-plant-online-to-preve-17db2a17/Department-of-Energy-bilateral-meeting-with-Ukraine-on-February-10-2022-01-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/energy-department-keeps-tennessee-coal-plant-online-to-preve-17db2a17/Department-of-Energy-bilateral-meeting-with-Ukraine-on-February-10-2022-01-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ADepartment_of_Energy_bilateral_meeting_with_Ukraine_on_February_10%2C_2022_%2801%29.jpg",
+  "license": "Public domain",
+  "credit": "Image: U.S. Department of Energy — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "U.S. Department of Energy",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ADepartment_of_Energy_bilateral_meeting_with_Ukraine_on_February_10%2C_2022_%2801%29.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 422077,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/energy-department-keeps-tennessee-coal-plant-online-to-preve-17db2a17/Department-of-Energy-bilateral-meeting-with-Ukraine-on-February-10-2022-01-.jpg",
+  "variants": {
+   "800": {
+    "file": "images/energy-department-keeps-tennessee-coal-plant-online-to-preve-17db2a17/Department-of-Energy-bilateral-meeting-with-Ukraine-on-February-10-2022-01--800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/energy-department-keeps-tennessee-coal-plant-online-to-preve-17db2a17/Department-of-Energy-bilateral-meeting-with-Ukraine-on-February-10-2022-01--800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 422077
+   },
+   "400": {
+    "file": "images/energy-department-keeps-tennessee-coal-plant-online-to-preve-17db2a17/Department-of-Energy-bilateral-meeting-with-Ukraine-on-February-10-2022-01--400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/energy-department-keeps-tennessee-coal-plant-online-to-preve-17db2a17/Department-of-Energy-bilateral-meeting-with-Ukraine-on-February-10-2022-01--400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 422077
+   }
+  }
+ },
+ "energy-secretary-keeps-northwest-coal-electric-generating-un-3e5ea3c0": {
+  "slug": "energy-secretary-keeps-northwest-coal-electric-generating-un-3e5ea3c0",
+  "title": "Energy Secretary Keeps Northwest Coal Electric Generating Unit Online",
+  "status": "no_match",
+  "queries_tried": [
+   "energy secretary keeps northwest",
+   "energy secretary keeps",
+   "energy secretary"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "closed-loop-interprovincial-power-exchange-with-operating-st-a26fdbd3": {
+  "slug": "closed-loop-interprovincial-power-exchange-with-operating-st-a26fdbd3",
+  "title": "Closed-loop interprovincial power exchange with operating-state-dependent total transfer capability",
+  "status": "ok",
+  "source": "commons",
+  "query": "closed loop",
+  "relevance": {
+   "score": 4,
+   "shared_words": [
+    "closed",
+    "loop"
+   ],
+   "shared_phrases": [
+    "closed loop"
+   ],
+   "topic_key": "energy",
+   "topic_terms": [],
+   "passed": true,
+   "reason": "shared/topic: closed, closed loop, loop"
+  },
+  "file": "images/closed-loop-interprovincial-power-exchange-with-operating-st-a26fdbd3/Closed-loop-hall.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/closed-loop-interprovincial-power-exchange-with-operating-st-a26fdbd3/Closed-loop-hall.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AClosed-loop_hall.png",
+  "license": "CC0",
+  "credit": "Image: RaztecNZ — CC0, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "RaztecNZ",
+   "license": "CC0",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AClosed-loop_hall.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 66541,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/closed-loop-interprovincial-power-exchange-with-operating-st-a26fdbd3/Closed-loop-hall.jpg",
+  "variants": {
+   "800": {
+    "file": "images/closed-loop-interprovincial-power-exchange-with-operating-st-a26fdbd3/Closed-loop-hall-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/closed-loop-interprovincial-power-exchange-with-operating-st-a26fdbd3/Closed-loop-hall-800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 66541
+   },
+   "400": {
+    "file": "images/closed-loop-interprovincial-power-exchange-with-operating-st-a26fdbd3/Closed-loop-hall-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/closed-loop-interprovincial-power-exchange-with-operating-st-a26fdbd3/Closed-loop-hall-400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 66541
+   }
+  }
+ },
+ "retraction-channel-prediction-method-based-on-the-data-drivi-48cad988": {
+  "slug": "retraction-channel-prediction-method-based-on-the-data-drivi-48cad988",
+  "title": "Retraction: Channel prediction method based on the data-driving for distribution automation main station",
+  "status": "no_match",
+  "queries_tried": [
+   "retraction channel prediction method",
+   "retraction channel prediction",
+   "retraction channel"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "engineering-dehydrogenation-of-liquid-organic-hydrogen-carri-cccfbb62": {
+  "slug": "engineering-dehydrogenation-of-liquid-organic-hydrogen-carri-cccfbb62",
+  "title": "Engineering dehydrogenation of liquid organic hydrogen carriers towards low-temperature and energy-efficient H2 release: emerging strategies on molecular, catalytic, reactor, and process perspectives",
+  "status": "no_match",
+  "queries_tried": [
+   "engineering dehydrogenation liquid organic",
+   "engineering dehydrogenation liquid",
+   "engineering dehydrogenation"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "academic-career-perspectives-and-attractiveness-in-marine-sc-b80564d2": {
+  "slug": "academic-career-perspectives-and-attractiveness-in-marine-sc-b80564d2",
+  "title": "Academic career perspectives and attractiveness in marine sciences in Germany",
+  "status": "no_match",
+  "queries_tried": [
+   "academic career perspectives attractiveness",
+   "academic career perspectives",
+   "academic career"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "multi-decadal-shoreline-evolution-around-coastal-structures-078fe052": {
+  "slug": "multi-decadal-shoreline-evolution-around-coastal-structures-078fe052",
+  "title": "Multi-decadal shoreline evolution around coastal structures in Cyprus",
+  "status": "no_match",
+  "queries_tried": [
+   "multi decadal shoreline evolution",
+   "multi decadal shoreline",
+   "multi decadal"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "linking-wto-fisheries-subsidy-disciplines-to-rfmo-compliance-fb81c4fc": {
+  "slug": "linking-wto-fisheries-subsidy-disciplines-to-rfmo-compliance-fb81c4fc",
+  "title": "Linking WTO fisheries subsidy disciplines to RFMO compliance: conditions for effective cross-regime deterrence",
+  "status": "no_match",
+  "queries_tried": [
+   "linking wto fisheries subsidy",
+   "linking wto fisheries",
+   "linking wto"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "assessing-potable-water-as-a-potential-environmental-exposur-7f649145": {
+  "slug": "assessing-potable-water-as-a-potential-environmental-exposur-7f649145",
+  "title": "Assessing potable water as a potential environmental exposure pathway for Helicobacter pylori : A pilot study",
+  "status": "no_match",
+  "queries_tried": [
+   "assessing potable water potential",
+   "assessing potable water",
+   "assessing potable"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "from-watersheds-to-airsheds-why-transboundary-water-decision-fedd80e4": {
+  "slug": "from-watersheds-to-airsheds-why-transboundary-water-decision-fedd80e4",
+  "title": "From watersheds to airsheds: Why transboundary water decisions should consider downwind dust risks",
+  "status": "no_match",
+  "queries_tried": [
+   "watersheds airsheds transboundary water",
+   "watersheds airsheds transboundary",
+   "watersheds airsheds"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "seizing-a-global-water-policy-window-role-of-science-in-shap-593575e3": {
+  "slug": "seizing-a-global-water-policy-window-role-of-science-in-shap-593575e3",
+  "title": "Seizing a global water policy window: Role of science in shaping the future of SDG 6",
+  "status": "no_match",
+  "queries_tried": [
+   "seizing global water policy",
+   "seizing global water",
+   "seizing global"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "critical-review-of-toxic-trace-elements-and-human-health-ris-9656d138": {
+  "slug": "critical-review-of-toxic-trace-elements-and-human-health-ris-9656d138",
+  "title": "Critical review of toxic trace elements and human health risk in marine fishes of the Southwestern Atlantic Ocean",
+  "status": "ok",
+  "source": "commons",
+  "query": "critical review",
+  "relevance": {
+   "score": 4,
+   "shared_words": [
+    "critical",
+    "review"
+   ],
+   "shared_phrases": [
+    "critical review"
+   ],
+   "topic_key": "oceans",
+   "topic_terms": [],
+   "passed": true,
+   "reason": "shared/topic: critical, critical review, review"
+  },
+  "file": "images/critical-review-of-toxic-trace-elements-and-human-health-ris-9656d138/DOE-Critical-Review-of-Impacts-of-GHG-Emissions-on-the-US-Climate-July-2025-cove.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/critical-review-of-toxic-trace-elements-and-human-health-ris-9656d138/DOE-Critical-Review-of-Impacts-of-GHG-Emissions-on-the-US-Climate-July-2025-cove.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ADOE_Critical_Review_of_Impacts_of_GHG_Emissions_on_the_US_Climate_July_2025_-_cover.jpg",
+  "license": "Public domain",
+  "credit": "Image: DOE — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "DOE",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ADOE_Critical_Review_of_Impacts_of_GHG_Emissions_on_the_US_Climate_July_2025_-_cover.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 152887,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/critical-review-of-toxic-trace-elements-and-human-health-ris-9656d138/DOE-Critical-Review-of-Impacts-of-GHG-Emissions-on-the-US-Climate-July-2025-cove.jpg",
+  "variants": {
+   "800": {
+    "file": "images/critical-review-of-toxic-trace-elements-and-human-health-ris-9656d138/DOE-Critical-Review-of-Impacts-of-GHG-Emissions-on-the-US-Climate-July-2025-cove-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/critical-review-of-toxic-trace-elements-and-human-health-ris-9656d138/DOE-Critical-Review-of-Impacts-of-GHG-Emissions-on-the-US-Climate-July-2025-cove-800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 152887
+   },
+   "400": {
+    "file": "images/critical-review-of-toxic-trace-elements-and-human-health-ris-9656d138/DOE-Critical-Review-of-Impacts-of-GHG-Emissions-on-the-US-Climate-July-2025-cove-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/critical-review-of-toxic-trace-elements-and-human-health-ris-9656d138/DOE-Critical-Review-of-Impacts-of-GHG-Emissions-on-the-US-Climate-July-2025-cove-400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 152887
+   }
+  }
+ },
+ "editorial-navigating-change-transformative-approaches-in-oce-419e5010": {
+  "slug": "editorial-navigating-change-transformative-approaches-in-oce-419e5010",
+  "title": "Editorial: Navigating change: Transformative approaches in ocean planning",
+  "status": "no_match",
+  "queries_tried": [
+   "editorial navigating change transformative",
+   "editorial navigating change",
+   "editorial navigating"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "commonly-co-occurring-stressors-in-industrialized-estuaries-75390f74": {
+  "slug": "commonly-co-occurring-stressors-in-industrialized-estuaries-75390f74",
+  "title": "Commonly co-occurring stressors in industrialized estuaries disrupt larval development in blue mussels",
+  "status": "no_match",
+  "queries_tried": [
+   "commonly occurring stressors industrialized",
+   "commonly occurring stressors",
+   "commonly occurring"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "interpretable-geometric-grammar-reveals-fold-boundaries-and-0e943bf9": {
+  "slug": "interpretable-geometric-grammar-reveals-fold-boundaries-and-0e943bf9",
+  "title": "Interpretable geometric grammar reveals β-fold boundaries and architectural signatures",
+  "status": "no_match",
+  "queries_tried": [
+   "interpretable geometric grammar fold",
+   "interpretable geometric grammar",
+   "interpretable geometric"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "tensoromics-data-integration-for-longitudinal-omics-data-usi-1e2ae83a": {
+  "slug": "tensoromics-data-integration-for-longitudinal-omics-data-usi-1e2ae83a",
+  "title": "tensorOmics: Data integration for longitudinal omics data using tensor factorisation",
+  "status": "no_match",
+  "queries_tried": [
+   "tensoromics data integration longitudinal",
+   "tensoromics data integration",
+   "tensoromics data"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "efficient-coding-characterises-altered-neural-representation-2a2b38f2": {
+  "slug": "efficient-coding-characterises-altered-neural-representation-2a2b38f2",
+  "title": "Efficient coding characterises altered neural representations elicited by subtle sensory lesions",
+  "status": "no_match",
+  "queries_tried": [
+   "efficient coding characterises altered",
+   "efficient coding characterises",
+   "efficient coding"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "the-life-sciences-in-2026-from-ai-to-zygnematophyceae-7a018c83": {
+  "slug": "the-life-sciences-in-2026-from-ai-to-zygnematophyceae-7a018c83",
+  "title": "The life sciences in 2026: From AI to Zygnematophyceae",
+  "status": "no_match",
+  "queries_tried": [
+   "life sciences zygnematophyceae",
+   "life sciences",
+   "sciences zygnematophyceae"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "directed-evolution-of-the-drosophila-microbiome-improves-int-6a695818": {
+  "slug": "directed-evolution-of-the-drosophila-microbiome-improves-int-6a695818",
+  "title": "Directed evolution of the Drosophila microbiome improves intestinal health and extends life span",
+  "status": "no_match",
+  "queries_tried": [
+   "directed evolution drosophila microbiome",
+   "directed evolution drosophila",
+   "directed evolution"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "gap-genes-contribute-to-hybrid-inviability-between-drosophil-8e88258b": {
+  "slug": "gap-genes-contribute-to-hybrid-inviability-between-drosophil-8e88258b",
+  "title": "Gap genes contribute to hybrid inviability between Drosophila melanogaster and D. santomea",
+  "status": "no_match",
+  "queries_tried": [
+   "gap genes contribute hybrid",
+   "gap genes contribute",
+   "gap genes"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "disentangling-magnitude-channel-count-and-correlational-stru-2b4477d1": {
+  "slug": "disentangling-magnitude-channel-count-and-correlational-stru-2b4477d1",
+  "title": "Disentangling magnitude, channel count, and correlational structure in multichannel prediction errors: a controlled computational test of population readout",
+  "status": "no_match",
+  "queries_tried": [
+   "disentangling magnitude channel count",
+   "disentangling magnitude channel",
+   "disentangling magnitude"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "combining-bottom-up-and-top-down-processing-in-a-model-of-vi-db17bb13": {
+  "slug": "combining-bottom-up-and-top-down-processing-in-a-model-of-vi-db17bb13",
+  "title": "Combining bottom-up and top-down processing in a model of visual processing",
+  "status": "no_match",
+  "queries_tried": [
+   "combining bottom down processing",
+   "combining bottom down",
+   "combining bottom"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "multiscale-excitation-inhibition-dynamics-a-dynamical-system-bbf20fba": {
+  "slug": "multiscale-excitation-inhibition-dynamics-a-dynamical-system-bbf20fba",
+  "title": "Multiscale excitation/inhibition dynamics: a dynamical-systems framework for development, aging, and psychiatric transitions across the lifespan",
+  "status": "no_match",
+  "queries_tried": [
+   "multiscale excitation inhibition dynamics",
+   "multiscale excitation inhibition",
+   "multiscale excitation"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "disentangling-biodegradation-from-physical-attenuation-an-el-39671e9c": {
+  "slug": "disentangling-biodegradation-from-physical-attenuation-an-el-39671e9c",
+  "title": "Disentangling biodegradation from physical attenuation: an eleven-year multi-evidence assessment of monitored natural attenuation in a chlorinated-ethene-contaminated aquifer",
+  "status": "no_match",
+  "queries_tried": [
+   "disentangling biodegradation physical attenuation",
+   "disentangling biodegradation physical",
+   "disentangling biodegradation"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "gait-and-muscle-activation-during-uphill-walking-at-differen-673ebfe5": {
+  "slug": "gait-and-muscle-activation-during-uphill-walking-at-differen-673ebfe5",
+  "title": "Gait and muscle activation during uphill walking at different gradients in patients early after anterior cruciate ligament reconstruction",
+  "status": "no_match",
+  "queries_tried": [
+   "gait muscle activation uphill",
+   "gait muscle activation",
+   "gait muscle"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "review-on-innovative-design-and-functionalization-strategies-e44dff83": {
+  "slug": "review-on-innovative-design-and-functionalization-strategies-e44dff83",
+  "title": "Review on innovative design and functionalization strategies of injectable hydrogels in articular cartilage tissue engineering",
+  "status": "ok",
+  "source": "commons",
+  "query": "review innovative design",
+  "relevance": {
+   "score": 5,
+   "shared_words": [
+    "design",
+    "innovative",
+    "review"
+   ],
+   "shared_phrases": [
+    "innovative design"
+   ],
+   "topic_key": "nbic",
+   "topic_terms": [],
+   "passed": true,
+   "reason": "shared/topic: design, innovative, innovative design, review"
+  },
+  "file": "images/review-on-innovative-design-and-functionalization-strategies-e44dff83/Enhancing-operational-readiness-through-innovative-design-at-Camp-Carroll-South-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/review-on-innovative-design-and-functionalization-strategies-e44dff83/Enhancing-operational-readiness-through-innovative-design-at-Camp-Carroll-South-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AEnhancing_operational_readiness_through_innovative_design_at_Camp_Carroll%2C_South_Korea_%289199886%29.jpg",
+  "license": "Public domain",
+  "credit": "Image: U.S. Army photo by Chong Yun Kim — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "U.S. Army photo by Chong Yun Kim",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AEnhancing_operational_readiness_through_innovative_design_at_Camp_Carroll%2C_South_Korea_%289199886%29.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 365992,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/review-on-innovative-design-and-functionalization-strategies-e44dff83/Enhancing-operational-readiness-through-innovative-design-at-Camp-Carroll-South-.jpg",
+  "variants": {
+   "800": {
+    "file": "images/review-on-innovative-design-and-functionalization-strategies-e44dff83/Enhancing-operational-readiness-through-innovative-design-at-Camp-Carroll-South--800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/review-on-innovative-design-and-functionalization-strategies-e44dff83/Enhancing-operational-readiness-through-innovative-design-at-Camp-Carroll-South--800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 365992
+   },
+   "400": {
+    "file": "images/review-on-innovative-design-and-functionalization-strategies-e44dff83/Enhancing-operational-readiness-through-innovative-design-at-Camp-Carroll-South--400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/review-on-innovative-design-and-functionalization-strategies-e44dff83/Enhancing-operational-readiness-through-innovative-design-at-Camp-Carroll-South--400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 365992
+   }
+  }
+ },
+ "biogenic-silver-nanoparticles-derived-from-petunia-flower-ex-bdd0aa53": {
+  "slug": "biogenic-silver-nanoparticles-derived-from-petunia-flower-ex-bdd0aa53",
+  "title": "Biogenic silver nanoparticles derived from petunia Flower extracts: eco-friendly antibacterial and wound healing agents",
+  "status": "no_match",
+  "queries_tried": [
+   "biogenic silver nanoparticles derived",
+   "biogenic silver nanoparticles",
+   "biogenic silver"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "programming-noise-mitigation-by-adaptive-quantization-in-spi-b5e091f5": {
+  "slug": "programming-noise-mitigation-by-adaptive-quantization-in-spi-b5e091f5",
+  "title": "Programming noise mitigation by adaptive quantization in spintronic memristive artificial synapses",
+  "status": "no_match",
+  "queries_tried": [
+   "programming noise mitigation adaptive",
+   "programming noise mitigation",
+   "programming noise"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "non-monotonous-evolution-of-photocatalytic-activity-in-therm-be72c145": {
+  "slug": "non-monotonous-evolution-of-photocatalytic-activity-in-therm-be72c145",
+  "title": "Non-monotonous evolution of photocatalytic activity in thermally treated barium titanate nanoparticles",
+  "status": "no_match",
+  "queries_tried": [
+   "non monotonous evolution photocatalytic",
+   "non monotonous evolution",
+   "non monotonous"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "podcast-programming-nanoparticles-to-build-new-materials-fb0f109a": {
+  "slug": "podcast-programming-nanoparticles-to-build-new-materials-fb0f109a",
+  "title": "Podcast: Programming nanoparticles to build new materials",
+  "status": "no_match",
+  "queries_tried": [
+   "podcast programming nanoparticles build",
+   "podcast programming nanoparticles",
+   "podcast programming"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "new-dwarf-planet-candidate-discovered-by-nsf-doe-rubin-obser-921725a5": {
+  "slug": "new-dwarf-planet-candidate-discovered-by-nsf-doe-rubin-obser-921725a5",
+  "title": "New dwarf planet candidate discovered by NSF–DOE Rubin Observatory",
+  "status": "ok",
+  "source": "commons",
+  "query": "dwarf planet",
+  "relevance": {
+   "score": 7,
+   "shared_words": [
+    "candidate",
+    "dwarf",
+    "planet"
+   ],
+   "shared_phrases": [
+    "dwarf planet",
+    "planet candidate"
+   ],
+   "topic_key": "nbic",
+   "topic_terms": [],
+   "passed": true,
+   "reason": "shared/topic: candidate, dwarf, dwarf planet, planet, planet candidate"
+  },
+  "file": "images/new-dwarf-planet-candidate-discovered-by-nsf-doe-rubin-obser-921725a5/Dwarf-planet-candidates.jpg",
+  "pages_url": "https://ctp-magazine.github.io/syndicated/images/new-dwarf-planet-candidate-discovered-by-nsf-doe-rubin-obser-921725a5/Dwarf-planet-candidates.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ADwarf_planet_candidates.jpg",
+  "license": "CC0",
+  "credit": "Image: Petros000 at English Wikipedia\n\nSome details removed by Jan Kameníček — CC0, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Petros000 at English Wikipedia\n\nSome details removed by Jan Kameníček",
+   "license": "CC0",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ADwarf_planet_candidates.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 0,
+  "bytes": 215978,
+  "local_path": "/home/runner/work/ctp-magazine.github.io/ctp-magazine.github.io/content/syndicated/images/new-dwarf-planet-candidate-discovered-by-nsf-doe-rubin-obser-921725a5/Dwarf-planet-candidates.jpg",
+  "variants": {
+   "800": {
+    "file": "images/new-dwarf-planet-candidate-discovered-by-nsf-doe-rubin-obser-921725a5/Dwarf-planet-candidates-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/new-dwarf-planet-candidate-discovered-by-nsf-doe-rubin-obser-921725a5/Dwarf-planet-candidates-800.jpg",
+    "width": 800,
+    "height": 0,
+    "bytes": 215978
+   },
+   "400": {
+    "file": "images/new-dwarf-planet-candidate-discovered-by-nsf-doe-rubin-obser-921725a5/Dwarf-planet-candidates-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/syndicated/images/new-dwarf-planet-candidate-discovered-by-nsf-doe-rubin-obser-921725a5/Dwarf-planet-candidates-400.jpg",
+    "width": 400,
+    "height": 0,
+    "bytes": 215978
+   }
+  }
  }
 }
