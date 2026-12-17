@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T14:58:19.379272+00:00",
+  "generated": "2026-12-17T17:28:07.042161+00:00",
   "date_checked": "2026-12-17",
   "feeds_total": 772,
-  "feeds_succeeded": 735,
+  "feeds_succeeded": 721,
   "feeds_failed": [
     {
       "num": 17,
@@ -47,10 +47,28 @@
       "error": "ValueError: returned an HTML page, not a feed"
     },
     {
+      "num": 58,
+      "feed": "Space Policy Online",
+      "url": "https://www.spacepolicyonline.com/feed/",
+      "error": "ValueError: returned an HTML page, not a feed"
+    },
+    {
+      "num": 59,
+      "feed": "Open Minds",
+      "url": "https://www.openminds.tv/feed/",
+      "error": "ValueError: returned an HTML page, not a feed"
+    },
+    {
       "num": 60,
       "feed": "UFO Joe",
       "url": "https://www.ufojoe.net/feed/",
       "error": "ValueError: returned an HTML page, not a feed"
+    },
+    {
+      "num": 61,
+      "feed": "The Sol Foundation",
+      "url": "https://thesolfoundation.org/feed/",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "num": 75,
@@ -89,16 +107,34 @@
       "error": "ValueError: returned an HTML page, not a feed"
     },
     {
-      "num": 206,
-      "feed": "Wait But Why",
-      "url": "https://waitbutwhy.com/feed",
+      "num": 183,
+      "feed": "The Register",
+      "url": "https://www.theregister.com/headlines.atom",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 223,
-      "feed": "ESA Blogs",
-      "url": "https://blogs.esa.int/feed/",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "num": 187,
+      "feed": "The Decoder",
+      "url": "https://the-decoder.com/feed",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "num": 201,
+      "feed": "Hakai Magazine",
+      "url": "https://hakaimagazine.com/feed",
+      "error": "ValueError: returned an HTML page, not a feed"
+    },
+    {
+      "num": 202,
+      "feed": "Schmidt Ocean Institute",
+      "url": "https://schmidtocean.org/feed",
+      "error": "ValueError: returned an HTML page, not a feed"
+    },
+    {
+      "num": 207,
+      "feed": "Next Big Future",
+      "url": "https://www.nextbigfuture.com/feed",
+      "error": "ValueError: returned an HTML page, not a feed"
     },
     {
       "num": 224,
@@ -113,16 +149,34 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
+      "num": 230,
+      "feed": "Somewhere in the Skies",
+      "url": "https://www.somewhereintheskies.com/feed",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
       "num": 232,
       "feed": "CUFOS",
       "url": "https://www.cufos.org/feed",
       "error": "ValueError: returned an HTML page, not a feed"
     },
     {
-      "num": 244,
-      "feed": "Quantum",
-      "url": "https://quantum-journal.org/feed/",
-      "error": "TimeoutError: The read operation timed out"
+      "num": 235,
+      "feed": "Paranormal Daily News",
+      "url": "https://www.paranormaldailynews.com/feed",
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "num": 243,
+      "feed": "White Crow Books",
+      "url": "https://whitecrowbooks.com/feed",
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "num": 245,
+      "feed": "DESY",
+      "url": "https://www.desy.de/rss.xml",
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "num": 246,
@@ -191,22 +245,34 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 382,
-      "feed": "arXiv — Computer Science, Robotics (cs.RO)",
-      "url": "https://arxiv.org/rss/cs.RO",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
       "num": 383,
       "feed": "arXiv — Computer Science, Cryptography and Security (cs.CR)",
       "url": "https://arxiv.org/rss/cs.CR",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 489,
-      "feed": "The Wrap",
-      "url": "https://www.thewrap.com/feed/",
-      "error": "ParseError: unbound prefix: line 620, column 2"
+      "num": 386,
+      "feed": "The Cool Down",
+      "url": "https://www.thecooldown.com/feed/",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "num": 449,
+      "feed": "CSS-Tricks",
+      "url": "https://css-tricks.com/rss",
+      "error": "ValueError: returned an HTML page, not a feed"
+    },
+    {
+      "num": 516,
+      "feed": "OM Times",
+      "url": "https://omtimes.com/feed/",
+      "error": "ValueError: returned an HTML page, not a feed"
+    },
+    {
+      "num": 518,
+      "feed": "Mystic Mamma",
+      "url": "https://www.mysticmamma.com/feed/",
+      "error": "ValueError: returned an HTML page, not a feed"
     },
     {
       "num": 548,
@@ -221,149 +287,194 @@
       "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
+      "num": 680,
+      "feed": "RoboDK",
+      "url": "https://robodk.com/blog/feed",
+      "error": "ValueError: returned an HTML page, not a feed"
+    },
+    {
+      "num": 706,
+      "feed": "OSTechNix",
+      "url": "https://ostechnix.com/feed/",
+      "error": "ValueError: returned an HTML page, not a feed"
+    },
+    {
+      "num": 724,
+      "feed": "Bankless",
+      "url": "https://www.bankless.com/feed",
+      "error": "ValueError: returned an HTML page, not a feed"
+    },
+    {
       "num": 730,
       "feed": "U.Today",
       "url": "https://u.today/rss",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
-  "items_fetched": 12652,
-  "duplicates_removed": 424,
-  "near_duplicates_removed": 13,
+  "items_fetched": 12462,
+  "duplicates_removed": 423,
+  "near_duplicates_removed": 16,
   "near_duplicate_groups": [
     {
-      "kept_title": "ECB raises interest rates again amid Iran war energy inflation",
+      "kept_title": "How much power does Germany's first AfD state premier have?",
       "kept_feed": "Deutsche Welle (all)",
-      "kept_link": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-xml-mrss",
-      "dropped_title": "ECB raises interest rates again amid Iran war energy inflation",
+      "kept_link": "https://www.dw.com/en/how-much-power-does-germany-s-first-afd-state-premier-have/a-80255079?maca=en-rss-en-all-1573-xml-mrss",
+      "dropped_title": "How much power does Germany's first AfD state premier have?",
       "dropped_feed": "Deutsche Welle Top Stories",
-      "dropped_link": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-top-1022-xml-mrss",
+      "dropped_link": "https://www.dw.com/en/how-much-power-does-germany-s-first-afd-state-premier-have/a-80255079?maca=en-rss-en-top-1022-xml-mrss",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "New research shows quantum contextuality on large scale",
-      "kept_feed": "Phys.org — all science",
-      "kept_link": "https://phys.org/news/2026-12-quantum-contextuality-large-scale.html",
-      "dropped_title": "New research shows quantum contextuality on large scale - Phys.org",
-      "dropped_feed": "Google News — quantum computing",
-      "dropped_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95RW43QTA4M2Myb2VULU02ZHdjMS1SNEVFbWdfMXhBRVl3X2lzM1pZTkFWLXJfUXNkdmpyMmpGN2IxV3hhdlhsckk4YmRvSUR3LTZvS2lGbWVrY3ptUzJVQjE2ZVJ3V1hLc3pRNFBjbjlLZEUydkFN?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "A Massive 1,000-Year-Old Cathedral Emerging From Sudan’s Desert Reveals the Power of a Forgotten African Kingdom - ZME Science",
-      "kept_feed": "Google News — archaeology",
-      "kept_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUGRua0RoWGdOSnc5c2JxbTVSeTNDaGh5YUxwMzhQYlZNVFRNWTdQVGk1WFlSUVp4V2l4aFkxZ2JNUUlhNGN5cmJ1eEZDWUZyTWhSYklveHlMWVhkU0d3V2VfZEt0M3lyblBkaUxhZlBzbjU1dHVvdzZsc05ZcU83RjdibEo?oc=5",
-      "dropped_title": "A Massive 1,000-Year-Old Cathedral Emerging From Sudan’s Desert Reveals the Power of a Forgotten African Kingdom",
-      "dropped_feed": "ZME Science",
-      "dropped_link": "https://www.zmescience.com/science/archaeology/massive-cathedral-sudan-desert/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Pakistan's remote workers and the rights they never had",
+      "kept_title": "Germany: Former transport minister sentenced for deceiving parliament",
       "kept_feed": "Deutsche Welle (all)",
-      "kept_link": "https://www.dw.com/en/pakistan-s-remote-workers-and-the-rights-they-never-had/a-80253549?maca=en-rss-en-all-1573-xml-mrss",
-      "dropped_title": "Pakistan's remote workers and the rights they never had",
+      "kept_link": "https://www.dw.com/en/germany-former-transport-minister-sentenced-for-deceiving-parliament/a-80259282?maca=en-rss-en-all-1573-xml-mrss",
+      "dropped_title": "Germany: Former transport minister sentenced for deceiving parliament",
       "dropped_feed": "Deutsche Welle Top Stories",
-      "dropped_link": "https://www.dw.com/en/pakistan-s-remote-workers-and-the-rights-they-never-had/a-80253549?maca=en-rss-en-top-1022-xml-mrss",
+      "dropped_link": "https://www.dw.com/en/germany-former-transport-minister-sentenced-for-deceiving-parliament/a-80259282?maca=en-rss-en-top-1022-xml-mrss",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Pakistan's remote workers and the rights they never had",
-      "kept_feed": "Deutsche Welle (all)",
-      "kept_link": "https://www.dw.com/en/pakistan-s-remote-workers-and-the-rights-they-never-had/a-80253549?maca=en-rss-en-all-1573-xml-mrss",
-      "dropped_title": "Pakistan's remote workers and the rights they never had",
-      "dropped_feed": "Deutsche Welle World",
-      "dropped_link": "https://www.dw.com/en/pakistan-s-remote-workers-and-the-rights-they-never-had/a-80253549?maca=en-rss-en-world-4025-xml-mrss",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "India's energy security faces major test amid Middle East conflict",
-      "kept_feed": "Deutsche Welle (all)",
-      "kept_link": "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-all-1573-xml-mrss",
-      "dropped_title": "India's energy security faces major test amid Middle East conflict",
-      "dropped_feed": "Deutsche Welle Top Stories",
-      "dropped_link": "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-top-1022-xml-mrss",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "India's energy security faces major test amid Middle East conflict",
-      "kept_feed": "Deutsche Welle (all)",
-      "kept_link": "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-all-1573-xml-mrss",
-      "dropped_title": "India's energy security faces major test amid Middle East conflict",
-      "dropped_feed": "Deutsche Welle World",
-      "dropped_link": "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-world-4025-xml-mrss",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Astronomers Found the Closest Pair of Supermassive Black Holes Ever Seen in the Early Universe - ZME Science",
-      "kept_feed": "Google News — astronomy",
-      "kept_link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONVZwTWR4ZXRpTnJwQ2VGdmlwdDQzZkVONzFFU0dfbzBaUFBhRWVGTHZLSFBBQjJJN0pWS3duOTc5T1lYZ2h6YXFtcmVSd2d0SW1MX2FaUWlHUE5SZVpqYjZQVFpSMXlnOFdMZDd5QU81YkFidEliaWVPYy1kWlEyWjVZVnU4RFhQalF1YlphSmR2Rkk1aHJBa19HbU8yX3NjMnBjb25rWWwtdDdjdnBaakc3ekdELUVRbnVQaWd1QVlhLTR0REZn?oc=5",
-      "dropped_title": "Astronomers Found the Closest Pair of Supermassive Black Holes Ever Seen in the Early Universe",
-      "dropped_feed": "ZME Science",
-      "dropped_link": "https://www.zmescience.com/space/astronomers-found-the-closest-pair-of-supermassive-black-holes-ever-seen-in-the-early-universe/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Archaeologists Found 390 Skulls That May Be the Remains of a Famous Ancient War - Popular Mechanics",
-      "kept_feed": "Google News — archaeology",
-      "kept_link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTjJIa3YxTjcxY25QVWJLb1JSdzQ3RnNuazFSVGFLZ09mQTF2ekZlcHFVM0s3YWstQlFDR19IdE1aTE56UUdWTEtFZGdNUTFPNU1VY1NPXzcwdnNQdWNIa09yVmkwdkZid2pOZ1czeUdHN3ZveDViaWlXek8xVkZldmVIakV1bW1Qc1ZhUTVld0VzbnA2eDhadnZObm8?oc=5",
-      "dropped_title": "Archaeologists Found a Governor’s Ancient Tomb—and Were Surprised at What Was Left Inside - Popular Mechanics",
-      "dropped_feed": "Google News — archaeology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYUlwX2Jfbl9sSjZGU0laVHBPcHhubVVTbzd2Uml0QVhCRWt3dV9ZM0RicXgtRld5eWtiTm55bENFRl9ha0NUdDJ2VUZvODZGbGVEQlJvM0hrd0R3bG5CLVVCZWJjY3VKWmtOdTMxNnpxMEpBVVJkbmVMNFZXNVZ5Yi0zT2ZleU8yVVRwMl9aLXE?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Closing the Book on a Tough Year for Rooftop Solar - Inside Climate News",
-      "kept_feed": "Google News — renewable energy",
-      "kept_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeFlLemdBeVdRME1pcTNLaUtHTTdJZ3o2aHp5UHpnUm1CTnEycVVGbktOdlU0cFR1TmJZQ2pHUDVhRnpnNnlNVjJ5VDV5Z1JRMTEyd3pPZk52QkxfSGIwXzVzRUx5V1VjTUlBUkRGTUpDZnAtOUszVTVvRTAxRGx6aFpvd1dYaTMwNHgwU3o5SmZxa1E?oc=5",
-      "dropped_title": "Closing the Book on a Tough Year for Rooftop Solar",
-      "dropped_feed": "Inside Climate News",
-      "dropped_link": "https://insideclimatenews.org/news/17122026/inside-clean-energy-rooftop-solar-tough-year/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "GTA VI had the biggest game launch in US history",
-      "kept_feed": "The Verge",
-      "kept_link": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
-      "dropped_title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
-      "dropped_feed": "Eurogamer",
-      "dropped_link": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Apple TV’s ‘Bosch’ Meets ‘Mindhunter’ Crime Thriller Officially Renewed for Season 2",
+      "kept_title": "Hulu Officially Confirms the End of Glen Powell’s ‘Chad Powers’",
       "kept_feed": "Collider",
-      "kept_link": "https://collider.com/nocturne-season-2-renewed-apple-tv/",
-      "dropped_title": "‘Nocturne’ Renewed for Season 2 at Apple TV",
+      "kept_link": "https://collider.com/glen-powell-chad-powers-season-3-renewed-hulu/",
+      "dropped_title": "Glen Powell's Chad Powers Season 3 Fate Officially Decided By Hulu",
+      "dropped_feed": "Screen Rant",
+      "dropped_link": "https://screenrant.com/glen-powell-chad-powers-season-3-renewal-final-one-hulu/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "How to find a Leonida Black Panther in GTA 6",
+      "kept_feed": "GamesRadar",
+      "kept_link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-leonida-black-panther/",
+      "dropped_title": "How to find a Black Fox in GTA 6",
+      "dropped_feed": "GamesRadar",
+      "dropped_link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-black-fox/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours",
+      "kept_feed": "Live Science",
+      "kept_link": "https://www.livescience.com/planet-earth/nuclear-energy/nuclear-fusion-record-smashed-as-chinese-company-sustains-superhot-plasma-for-5-5-hours",
+      "dropped_title": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours - Live Science",
+      "dropped_feed": "Google News — fusion energy",
+      "dropped_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV19kekhhaGVxMzE2b0Z1cmNXXzJpa3FmWXo0eWpsWTZxWERFb2YzemtuaTNzWldzaHJ5MjBJNTVoNjV5ZkxJbE5ITkRHNXJKd1ZHMFM1R0tidFRLSzlSWFNNcTlJZDEzbEZ1TnpGRS1pLWJwV1pSOTA3V3N0aURBRm5MQUZmS3E1ZEdGdDBFQ25ZTW1TS2ZFY0dCSTNTTTdxcW8tMG80bGFiMzF4TUhQcEk1LW1FTnczYXpDV2J4QVIyQ2Q4bk54TklwaE9MQWNvQXVVM0hNRExoc28?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Tom Brady To Narrate ‘Escape From Extinction: Regenesis’ Documentary From Global Humane Society - Deadline",
+      "kept_feed": "Google News — endangered species",
+      "kept_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYS1Ka2RXTDFsZldpUzA2QmxreW9tWnlFaF9CUEFmbkUtREhtOFdlWjV5cUJOSTBGRmpHMzlZcXZmRmV5NzdSaFRlX0E5TUpETHZJaFFDXzNVdk5yOEdoLXlXemM0el9CTzBhN3lFV2JTM3ROWGx5cnlvU2tFRUY1Q0Vmc0o3c2tSUk5mLVJUY1I2UTB1ZkZWNGtIUQ?oc=5",
+      "dropped_title": "Tom Brady to Narrate Global Humane Society Documentary ‘Escape from Extinction: Regenesis’",
       "dropped_feed": "Variety",
-      "dropped_link": "https://variety.com/2026/tv/news/nocturne-renewed-season-2-apple-tv-1236977246/",
+      "dropped_link": "https://variety.com/2026/film/news/tom-brady-global-humane-society-documentary-1236977751/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Apple TV’s ‘Bosch’ Meets ‘Mindhunter’ Crime Thriller Officially Renewed for Season 2",
-      "kept_feed": "Collider",
-      "kept_link": "https://collider.com/nocturne-season-2-renewed-apple-tv/",
-      "dropped_title": "‘Nocturne’ Renewed For Season 2 At Apple TV",
+      "kept_title": "Tom Brady To Narrate ‘Escape From Extinction: Regenesis’ Documentary From Global Humane Society - Deadline",
+      "kept_feed": "Google News — endangered species",
+      "kept_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYS1Ka2RXTDFsZldpUzA2QmxreW9tWnlFaF9CUEFmbkUtREhtOFdlWjV5cUJOSTBGRmpHMzlZcXZmRmV5NzdSaFRlX0E5TUpETHZJaFFDXzNVdk5yOEdoLXlXemM0el9CTzBhN3lFV2JTM3ROWGx5cnlvU2tFRUY1Q0Vmc0o3c2tSUk5mLVJUY1I2UTB1ZkZWNGtIUQ?oc=5",
+      "dropped_title": "Tom Brady To Narrate ‘Escape From Extinction: Regenesis’ Documentary From Global Humane Society",
       "dropped_feed": "Deadline",
-      "dropped_link": "https://deadline.com/2026/12/nocturne-renewed-season-2-apple-tv-1237252707/",
+      "dropped_link": "https://deadline.com/2026/12/tom-brady-narrate-escape-from-extinction-regenesis-doc-1237252986/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Netflix’s ‘Saturn Return,’ Starring Rachel Brosnahan, Charles Melton and Will Poulter, Lands Sundance Closing Night Slot",
+      "kept_feed": "Variety",
+      "kept_link": "https://variety.com/2026/film/news/netflix-saturn-return-sundance-closing-night-film-1236977583/",
+      "dropped_title": "Netflix’s ‘Saturn Return’ Starring Rachel Brosnahan, Charles Melton and Will Poulter to Close Sundance",
+      "dropped_feed": "The Hollywood Reporter",
+      "dropped_link": "https://www.hollywoodreporter.com/movies/movie-news/sundance-film-festival-2027-schedule-closing-night-film-1236778964/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Glen Powell’s ‘Chad Powers’ Renewed For Third & Final Season At Hulu",
+      "kept_feed": "Deadline",
+      "kept_link": "https://deadline.com/2026/12/glen-powell-chad-powers-renewed-third-final-season-hulu-1237252748/",
+      "dropped_title": "Glen Powell’s ‘Chad Powers’ Lands 3rd and Final Season at Hulu",
+      "dropped_feed": "The Wrap",
+      "dropped_link": "https://www.thewrap.com/creative-content/tv-shows/glen-powell-chad-powers-season-3-renewal-hulu/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Glen Powell’s ‘Chad Powers’ Renewed For Third & Final Season At Hulu",
+      "kept_feed": "Deadline",
+      "kept_link": "https://deadline.com/2026/12/glen-powell-chad-powers-renewed-third-final-season-hulu-1237252748/",
+      "dropped_title": "Hulu Officially Renews Chad Powers For Third And Final Season",
+      "dropped_feed": "TVLine",
+      "dropped_link": "https://www.tvline.com/2349121/chad-powers-renewed-final-season-3-ending-glen-powell/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Netflix’s ‘Saturn Return,’ Starring Rachel Brosnahan, Charles Melton and Will Poulter, Lands Sundance Closing Night Slot",
+      "kept_feed": "Variety",
+      "kept_link": "https://variety.com/2026/film/news/netflix-saturn-return-sundance-closing-night-film-1236977583/",
+      "dropped_title": "‘Saturn Return’ With Rachel Brosnahan & Charles Melton Is Sundance’s First Closing Night Film Since 2018",
+      "dropped_feed": "The Playlist",
+      "dropped_link": "https://theplaylist.net/saturn-return-rachel-brosnahan-charles-melton-sundance-closing-night-film-2027-20261217/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "kept_feed": "NASA Breaking News",
+      "kept_link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+      "dropped_title": "NASA Updates Exploration Architecture to Align with Space Policy - NASA (.gov)",
+      "dropped_feed": "Google News — space",
+      "dropped_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTBidTZDa2NlQVNPOHdlTVl5bFhEZ2d1ekFUaVlMYjBGYW1SaGExWTM2YXRpeHk2T1hGdjZJd2ZEQmJSMnhPV25LSHNrdFN2R0ZlT01wY1ZoZmNRUFFpTlBndmZjTVg0aUo3U25yOXJCMjV2TlB1cG52ZUZsRTh0WFBmcVBLRUJWSm1BQVMtakdwOUtWWko2OUhB?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Live updates: House overrides Trump veto on Epstein bill; Lutnick clashes with Senate Republicans, Democrats",
+      "kept_feed": "The Hill",
+      "kept_link": "https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/",
+      "dropped_title": "US House overrides Trump veto of Epstein bill",
+      "dropped_feed": "Deutsche Welle (all)",
+      "dropped_link": "https://www.dw.com/en/us-house-overrides-trump-veto-of-epstein-bill/a-80257955?maca=en-rss-en-all-1573-xml-mrss",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Live updates: House overrides Trump veto on Epstein bill; Lutnick clashes with Senate Republicans, Democrats",
+      "kept_feed": "The Hill",
+      "kept_link": "https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/",
+      "dropped_title": "US House overrides Trump veto of Epstein bill",
+      "dropped_feed": "Deutsche Welle Top Stories",
+      "dropped_link": "https://www.dw.com/en/us-house-overrides-trump-veto-of-epstein-bill/a-80257955?maca=en-rss-en-top-1022-xml-mrss",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "EPA Rolls Back Climate Protections As Scientists Uncover Even Greater Health Risks",
+      "kept_feed": "SciTechDaily",
+      "kept_link": "https://scitechdaily.com/epa-rolls-back-climate-protections-as-scientists-uncover-even-greater-health-risks/",
+      "dropped_title": "EPA Rolls Back Climate Protections As Scientists Uncover Even Greater Health Risks - SciTechDaily",
+      "dropped_feed": "Google News — climate change",
+      "dropped_link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMWtIR2hIeW5sMmx3RERHOFJKdXZFZWVFQWtQdUtmUGZVQ0xoNnJ2QjJHRW94T1A4Q2FHYVk4QU1RamlVU3BOSjluMWlXbnoxb3cwNkR2OGFFalNxaWpIbkpFTjBlSFRBTFFZNTliam9ZbVBsYnJsTk4xTWlaT29hZnc3QWwwSlRnSDZGTExNazcyN21GQzVRVFFYcl9yMFUwTURxdHA1Uk1jckg5?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Far from passive, sea sponges actively sense ocean currents",
+      "kept_feed": "Phys.org — all science",
+      "kept_link": "https://phys.org/news/2026-12-passive-sea-sponges-ocean-currents.html",
+      "dropped_title": "Far from passive, sea sponges actively sense ocean currents - Phys.org",
+      "dropped_feed": "Google News — ocean",
+      "dropped_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjcGctWU5ZSHJFdHpfeDVaVUQxZjhnV2NFNTVFdGpLelFIZ1RzS3diMEU4T1BadDRON1d1b0VqR0Nwc1BFT0owMHBCMnhLWk8zWHNhWURjaEVqS3pGaC1EM1NrYVEtcE01Tjd4XzcweE8xNEV0bm4tWA?oc=5",
       "signal": "title-similarity"
     }
   ],
-  "articles_written": 287,
+  "articles_written": 284,
   "excerpt_over_limit": 0,
-  "images_logged": 203,
-  "images_usable": 0,
-  "images_hero_eligible": 0,
+  "images_logged": 218,
+  "images_usable": 2,
+  "images_hero_eligible": 2,
   "terms_breakdown": {
-    "full_text": 0,
+    "full_text": 2,
     "abstract": 0,
-    "excerpt": 287
+    "excerpt": 282
   },
   "topic_breakdown": {
     "Archaeology & Ancient History": 0,
     "Arts & Culture": 0,
-    "Consciousness": 1,
-    "Contemporary Spirituality": 0,
+    "Consciousness": 3,
+    "Contemporary Spirituality": 1,
     "Energy & Sustainability": 0,
     "Environment & Climate": 0,
     "Futurism & Transhumanism": 0,
@@ -371,15 +482,15 @@
     "Mindfulness": 0,
     "Nature & Wildlife": 0,
     "NBIC": 0,
-    "Near-Death Experiences": 2,
+    "Near-Death Experiences": 0,
     "Oceans & Marine": 0,
-    "Paranormal & Psychic": 0,
+    "Paranormal & Psychic": 1,
     "Philosophy & Ethics": 0,
-    "Physics & Preprints": 2,
-    "Science & the Future": 278,
-    "Space & Astronomy": 3,
+    "Physics & Preprints": 0,
+    "Science & the Future": 275,
+    "Space & Astronomy": 4,
     "Technology & AI": 0,
-    "UFOs & UAPs": 1
+    "UFOs & UAPs": 0
   },
   "articles_without_topic": 0
 }
