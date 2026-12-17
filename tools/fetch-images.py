@@ -944,7 +944,7 @@ def credit_parts(result):
                 "license": "Source image",
                 "source_url": result["page_url"],
                 "source_label": label or "Original publisher"}
-    artist = result.get("artist", "").strip()
+    artist = " ".join(result.get("artist", "").split())
     return {"credit": artist or "Wikimedia Commons contributor",
             "license": result["license"],
             "source_url": result["page_url"],
@@ -1012,9 +1012,25 @@ def update_front_matter(md_path, image_url, parts):
     head, rest = text[:end], text[end:]
     head = head.rstrip("\n")
     # Replace existing image/credit lines if a previous run wrote them.
-    for key in ("image", "image_credit", "image_license",
-                "image_source_url", "image_source_label"):
-        head = re.sub(rf'\n{key}: ".*?"', "", head)
+    # Multi-line quoted values (a Commons artist credit containing a
+    # newline) must go too — leaving one behind duplicates the key and
+    # Hugo refuses to build (Dec 17, 2026 deploy failure). Remove each
+    # image key's whole block: key line plus continuation lines up to
+    # the next top-level key.
+    lines = head.split("\n")
+    kept = []
+    i = 0
+    while i < len(lines):
+        m = re.match(r"^([a-z_]+):", lines[i])
+        if m and m.group(1) in ("image", "image_credit", "image_license",
+                                "image_source_url", "image_source_label"):
+            i += 1
+            while i < len(lines) and not re.match(r"^[a-z_]+:", lines[i]):
+                i += 1
+            continue
+        kept.append(lines[i])
+        i += 1
+    head = "\n".join(kept).rstrip("\n")
     def q(v):
         return '"' + v.replace("\\", "\\\\").replace('"', '\\"') + '"'
     head += (f'\nimage: {q(image_url)}'

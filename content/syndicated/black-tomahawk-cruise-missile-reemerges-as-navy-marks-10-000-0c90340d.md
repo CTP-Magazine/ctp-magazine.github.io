@@ -9,8 +9,6 @@ original_url: "https://www.twz.com/sea/black-tomahawk-cruise-missile-reemerges-a
 site: "https://www.twz.com/"
 teaser: "Tomahawks with black rather than gray paint schemes first appeared in the opening salvo of U.S. strikes on Iran this year."
 draft: false
-image_credit: "George Stock
-derivative work: thumperward (talk)"
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/black-tomahawk-cruise-missile-reemerges-as-navy-marks-10-000-0c90340d/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg"
 image_credit: "United States Air Force"
 image_license: "Public domain"

@@ -9,8 +9,6 @@ original_url: "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-je
 site: "https://www.twz.com/"
 teaser: "The incident happened as skirmishes between the U.S. and Iran over the key body of water are on the rise again."
 draft: false
-image_credit: "George Stock
-derivative work: thumperward (talk)"
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-e99db4ff/Supposed-UFO-Passaic-New-Jersey-cropped-.jpg"
 image_credit: "George Stock
 derivative work: thumperward (talk)"

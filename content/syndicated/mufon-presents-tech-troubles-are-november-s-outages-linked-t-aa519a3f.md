@@ -9,8 +9,6 @@ original_url: "https://mufon.com/2026/11/29/mufon-presents-tech-troubles-are-nov
 site: "https://mufon.com/"
 teaser: "Greg Cisko, host of Inside the Hall of Mirrors takes a look at the four major outages in six days—all blamed on similar \"glitches\" and \"upgrades.\" Is it really just bad luck, or could something else be interfering with our technology? Between November 12 and November 17, 2026, critical systems …"
 draft: false
-image_credit: "George Stock
-derivative work: thumperward (talk)"
 image: "https://ctp-magazine.github.io/ctp-magazine-images/images/mufon-presents-tech-troubles-are-november-s-outages-linked-t-aa519a3f/Supposed-UFO-Passaic-New-Jersey-cropped-.jpg"
 image_credit: "George Stock
 derivative work: thumperward (talk)"
