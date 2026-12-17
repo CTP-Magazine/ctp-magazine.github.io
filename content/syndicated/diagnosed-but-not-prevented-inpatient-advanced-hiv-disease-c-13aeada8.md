@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/globalpublichealth/article?id=10.1371/j
 site: "https://journals.plos.org/globalpublichealth/"
 teaser: "by Emma Anderson, Bekiwe Ncwana, Mpho Mayeki, Pattamukkil Abraham, Amanda Varnauskas, Amy Jung, Brian Weir, Jill Owczarzak, Hojoon Son, Jonathan E. Golub, Ebrahim Variava, Tumelo Moloantoa, Neil A. Martinson, Christopher J. Hoffmann Advanced HIV disease (AHD) remains a major cause of …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/diagnosed-but-not-prevented-inpatient-advanced-hiv-disease-c-13aeada8/og_image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0007681"
+image_source_label: "PLOS"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/globalpublichealth/">PLOS</a> &middot; December 8, 2026 &middot; via PLOS Global Public Health</p>
 

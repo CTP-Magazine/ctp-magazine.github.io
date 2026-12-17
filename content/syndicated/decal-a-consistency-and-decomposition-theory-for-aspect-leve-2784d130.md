@@ -9,6 +9,12 @@ original_url: "https://arxiv.org/abs/2612.07999"
 site: "https://arxiv.org/"
 teaser: "arXiv:2612.07999v1 Announce Type: new Abstract: Multi-modal image generation models are increasingly evaluated by vision-language model (VLM) judges that score the alignment between a generated image and its conditioning prompt. While recent benchmarks report strong human correlation for such …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/decal-a-consistency-and-decomposition-theory-for-aspect-leve-2784d130/JWST-Telescope-alignment-evaluation-image-labeled.jpg"
+image_credit: "NASA/STScI"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AJWST_Telescope_alignment_evaluation_image_labeled.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://arxiv.org/">arXiv / Cornell</a> &middot; December 8, 2026 &middot; via arXiv — Computer Science, Computation and Language (cs.CL)</p>
 

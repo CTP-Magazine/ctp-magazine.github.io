@@ -20307,5 +20307,2015 @@
     "bytes": 34560
    }
   }
+ },
+ "city-level-co-2-emission-inventories-in-china-over-1997-2023-e67bedfd": {
+  "slug": "city-level-co-2-emission-inventories-in-china-over-1997-2023-e67bedfd",
+  "title": "City-level CO 2 emission inventories in China over 1997–2023",
+  "status": "ok",
+  "source": "commons",
+  "query": "emission",
+  "relevance": {
+   "score": 1,
+   "shared_words": [
+    "emission"
+   ],
+   "shared_phrases": [],
+   "passed": true,
+   "reason": "shared: emission"
+  },
+  "file": "images/city-level-co-2-emission-inventories-in-china-over-1997-2023-e67bedfd/Positron-emission-tomography.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/city-level-co-2-emission-inventories-in-china-over-1997-2023-e67bedfd/Positron-emission-tomography.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3APositron_emission_tomography.png",
+  "license": "CC0",
+  "credit": "Image: Spacecoastcreative — CC0, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Spacecoastcreative",
+   "license": "CC0",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3APositron_emission_tomography.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1050,
+  "height": 736,
+  "bytes": 49322,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/city-level-co-2-emission-inventories-in-china-over-1997-2023-e67bedfd/Positron-emission-tomography.jpg",
+  "variants": {
+   "800": {
+    "file": "images/city-level-co-2-emission-inventories-in-china-over-1997-2023-e67bedfd/Positron-emission-tomography-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/city-level-co-2-emission-inventories-in-china-over-1997-2023-e67bedfd/Positron-emission-tomography-800.jpg",
+    "width": 800,
+    "height": 560,
+    "bytes": 33030
+   },
+   "400": {
+    "file": "images/city-level-co-2-emission-inventories-in-china-over-1997-2023-e67bedfd/Positron-emission-tomography-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/city-level-co-2-emission-inventories-in-china-over-1997-2023-e67bedfd/Positron-emission-tomography-400.jpg",
+    "width": 400,
+    "height": 280,
+    "bytes": 12160
+   }
+  }
+ },
+ "claude-can-no-longer-be-used-to-hunt-for-new-attacks-on-wide-720f6f07": {
+  "slug": "claude-can-no-longer-be-used-to-hunt-for-new-attacks-on-wide-720f6f07",
+  "title": "Claude Can No Longer Be Used to Hunt for New Attacks on Widely Used Encryption",
+  "status": "ok",
+  "source": "commons",
+  "query": "attacks",
+  "relevance": {
+   "score": 1,
+   "shared_words": [
+    "attack"
+   ],
+   "shared_phrases": [],
+   "passed": true,
+   "reason": "shared: attack"
+  },
+  "file": "images/claude-can-no-longer-be-used-to-hunt-for-new-attacks-on-wide-720f6f07/Aerial-view-of-the-Pentagon-during-rescue-operations-post-September-11-attack.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/claude-can-no-longer-be-used-to-hunt-for-new-attacks-on-wide-720f6f07/Aerial-view-of-the-Pentagon-during-rescue-operations-post-September-11-attack.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AAerial_view_of_the_Pentagon_during_rescue_operations_post-September_11_attack.JPEG",
+  "license": "Public domain",
+  "credit": "Image: TSGT CEDRIC H. RUDISILL, USAF — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "TSGT CEDRIC H. RUDISILL, USAF",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AAerial_view_of_the_Pentagon_during_rescue_operations_post-September_11_attack.JPEG",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 781,
+  "bytes": 334265,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/claude-can-no-longer-be-used-to-hunt-for-new-attacks-on-wide-720f6f07/Aerial-view-of-the-Pentagon-during-rescue-operations-post-September-11-attack.jpg",
+  "variants": {
+   "800": {
+    "file": "images/claude-can-no-longer-be-used-to-hunt-for-new-attacks-on-wide-720f6f07/Aerial-view-of-the-Pentagon-during-rescue-operations-post-September-11-attack-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/claude-can-no-longer-be-used-to-hunt-for-new-attacks-on-wide-720f6f07/Aerial-view-of-the-Pentagon-during-rescue-operations-post-September-11-attack-800.jpg",
+    "width": 800,
+    "height": 520,
+    "bytes": 161808
+   },
+   "400": {
+    "file": "images/claude-can-no-longer-be-used-to-hunt-for-new-attacks-on-wide-720f6f07/Aerial-view-of-the-Pentagon-during-rescue-operations-post-September-11-attack-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/claude-can-no-longer-be-used-to-hunt-for-new-attacks-on-wide-720f6f07/Aerial-view-of-the-Pentagon-during-rescue-operations-post-September-11-attack-400.jpg",
+    "width": 400,
+    "height": 260,
+    "bytes": 45551
+   }
+  }
+ },
+ "clinical-and-genetic-characterization-of-primary-ciliary-dys-8d467ee3": {
+  "slug": "clinical-and-genetic-characterization-of-primary-ciliary-dys-8d467ee3",
+  "title": "Clinical and genetic characterization of primary ciliary dyskinesia in a Chinese cohort: An observational cohort study",
+  "status": "ok",
+  "source": "commons",
+  "query": "characterization primary",
+  "relevance": {
+   "score": 2,
+   "shared_words": [
+    "characterization",
+    "primary"
+   ],
+   "shared_phrases": [],
+   "passed": true,
+   "reason": "shared: characterization, primary"
+  },
+  "file": "images/clinical-and-genetic-characterization-of-primary-ciliary-dys-8d467ee3/This-backlit-photo-of-SOFIA-s-infrared-telescope-during-characterization-testing.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/clinical-and-genetic-characterization-of-primary-ciliary-dys-8d467ee3/This-backlit-photo-of-SOFIA-s-infrared-telescope-during-characterization-testing.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AThis_backlit_photo_of_SOFIA%27s_infrared_telescope_during_characterization_testing_shows_the_cell-like_construction_of_the_telescope%27s_2_5-meter_primary_mirror_%28ED08-0067-10%29.jpg",
+  "license": "Public domain",
+  "credit": "Image: NASA Armstrong Flight Research Center / NASA/Tom Tschida — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "NASA Armstrong Flight Research Center / NASA/Tom Tschida",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AThis_backlit_photo_of_SOFIA%27s_infrared_telescope_during_characterization_testing_shows_the_cell-like_construction_of_the_telescope%27s_2_5-meter_primary_mirror_%28ED08-0067-10%29.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 805,
+  "bytes": 246305,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/clinical-and-genetic-characterization-of-primary-ciliary-dys-8d467ee3/This-backlit-photo-of-SOFIA-s-infrared-telescope-during-characterization-testing.jpg",
+  "variants": {
+   "800": {
+    "file": "images/clinical-and-genetic-characterization-of-primary-ciliary-dys-8d467ee3/This-backlit-photo-of-SOFIA-s-infrared-telescope-during-characterization-testing-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/clinical-and-genetic-characterization-of-primary-ciliary-dys-8d467ee3/This-backlit-photo-of-SOFIA-s-infrared-telescope-during-characterization-testing-800.jpg",
+    "width": 800,
+    "height": 536,
+    "bytes": 103301
+   },
+   "400": {
+    "file": "images/clinical-and-genetic-characterization-of-primary-ciliary-dys-8d467ee3/This-backlit-photo-of-SOFIA-s-infrared-telescope-during-characterization-testing-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/clinical-and-genetic-characterization-of-primary-ciliary-dys-8d467ee3/This-backlit-photo-of-SOFIA-s-infrared-telescope-during-characterization-testing-400.jpg",
+    "width": 400,
+    "height": 268,
+    "bytes": 26659
+   }
+  }
+ },
+ "clinical-value-of-cdo1-bhlhe22-gene-methylation-detection-co-4ba3c1cc": {
+  "slug": "clinical-value-of-cdo1-bhlhe22-gene-methylation-detection-co-4ba3c1cc",
+  "title": "Clinical value of CDO1/BHLHE22 gene methylation detection combined with transvaginal ultrasound in endometrial cancer screening",
+  "status": "ok",
+  "source": "commons",
+  "query": "cancer screening",
+  "relevance": {
+   "score": 4,
+   "shared_words": [
+    "cancer",
+    "screening"
+   ],
+   "shared_phrases": [
+    "cancer screening"
+   ],
+   "passed": true,
+   "reason": "shared: cancer, screening, cancer screening"
+  },
+  "file": "images/clinical-value-of-cdo1-bhlhe22-gene-methylation-detection-co-4ba3c1cc/Colorectal-Cancer-Screening-in-the-US-2008.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/clinical-value-of-cdo1-bhlhe22-gene-methylation-detection-co-4ba3c1cc/Colorectal-Cancer-Screening-in-the-US-2008.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AColorectal_Cancer_Screening_in_the_US_2008.png",
+  "license": "Public domain",
+  "credit": "Image: CDC — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "CDC",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AColorectal_Cancer_Screening_in_the_US_2008.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 643,
+  "bytes": 80028,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/clinical-value-of-cdo1-bhlhe22-gene-methylation-detection-co-4ba3c1cc/Colorectal-Cancer-Screening-in-the-US-2008.jpg",
+  "variants": {
+   "800": {
+    "file": "images/clinical-value-of-cdo1-bhlhe22-gene-methylation-detection-co-4ba3c1cc/Colorectal-Cancer-Screening-in-the-US-2008-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/clinical-value-of-cdo1-bhlhe22-gene-methylation-detection-co-4ba3c1cc/Colorectal-Cancer-Screening-in-the-US-2008-800.jpg",
+    "width": 800,
+    "height": 428,
+    "bytes": 43389
+   },
+   "400": {
+    "file": "images/clinical-value-of-cdo1-bhlhe22-gene-methylation-detection-co-4ba3c1cc/Colorectal-Cancer-Screening-in-the-US-2008-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/clinical-value-of-cdo1-bhlhe22-gene-methylation-detection-co-4ba3c1cc/Colorectal-Cancer-Screening-in-the-US-2008-400.jpg",
+    "width": 400,
+    "height": 214,
+    "bytes": 14779
+   }
+  }
+ },
+ "closing-the-loop-in-psychiatry-an-end-to-end-translational-f-de5ff617": {
+  "slug": "closing-the-loop-in-psychiatry-an-end-to-end-translational-f-de5ff617",
+  "title": "Closing the loop in psychiatry: an end-to-end translational framework for brain–computer interfaces",
+  "status": "download_failed",
+  "fallback": "feed_image",
+  "queries_tried": [
+   "closing loop psychiatry end",
+   "closing loop psychiatry",
+   "closing loop",
+   "braincomputer interfaces",
+   "closing interfaces",
+   "end end translational",
+   "end end",
+   "computer interfaces",
+   "loop psychiatry",
+   "psychiatry end",
+   "end translational",
+   "translational framework"
+  ],
+  "candidate_url": "https://d2csxpduxe849s.cloudfront.net/media/E32629C6-9347-4F84-81FEAEF7BFA342B3/1727EBAA-C9E3-4DCE-84AB224E8B723501/9E2029CB-6573-4A48-934DF00FC2B83673/WebsiteWebP_XL-FNHUM_Main Visual_Red_Website.webp",
+  "date_checked": "2026-12-17"
+ },
+ "cloud-infra-provider-latitude-shuts-down-vms-urges-credentia-18667ac1": {
+  "slug": "cloud-infra-provider-latitude-shuts-down-vms-urges-credentia-18667ac1",
+  "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+  "status": "ok",
+  "source": "feed",
+  "fallback": "feed_image",
+  "feed_image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxIb2rwtgJNTrplQp0QaLptCob1Vk8MERRKChZ-yHa2G38BwxWAZL26aJE1BJM1zhyphenhyphenTxDIA0WszCk9RvCpFBQgXiEhDYUVcNYruohulCiQzk8WSnE3FOF4X8_jhCaPAVz7nx2GvcoJPmLqRyy9nTRfwHU94a5ypRbpeqvKojB4Wugk1G-zTrRFqXul43I/s1600/latitude.jpg",
+  "queries_tried": [
+   "cloud infra provider latitude",
+   "cloud infra provider",
+   "cloud infra",
+   "security incident",
+   "cloud incident",
+   "infra provider",
+   "provider latitude",
+   "latitude shuts",
+   "shuts down",
+   "down vms",
+   "vms urges",
+   "urges credential"
+  ],
+  "file": "images/cloud-infra-provider-latitude-shuts-down-vms-urges-credentia-18667ac1/latitude.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/cloud-infra-provider-latitude-shuts-down-vms-urges-credentia-18667ac1/latitude.jpg",
+  "commons_url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+  "license": "Source image",
+  "credit": "Image: The Hacker News — Source image, via The Hacker News",
+  "credit_parts": {
+   "credit": "The Hacker News",
+   "license": "Source image",
+   "source_url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+   "source_label": "The Hacker News"
+  },
+  "date_checked": "2026-12-17",
+  "width": 900,
+  "height": 470,
+  "bytes": 24387,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/cloud-infra-provider-latitude-shuts-down-vms-urges-credentia-18667ac1/latitude.jpg",
+  "variants": {
+   "800": {
+    "file": "images/cloud-infra-provider-latitude-shuts-down-vms-urges-credentia-18667ac1/latitude-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/cloud-infra-provider-latitude-shuts-down-vms-urges-credentia-18667ac1/latitude-800.jpg",
+    "width": 800,
+    "height": 417,
+    "bytes": 21273
+   },
+   "400": {
+    "file": "images/cloud-infra-provider-latitude-shuts-down-vms-urges-credentia-18667ac1/latitude-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/cloud-infra-provider-latitude-shuts-down-vms-urges-credentia-18667ac1/latitude-400.jpg",
+    "width": 400,
+    "height": 208,
+    "bytes": 7917
+   }
+  }
+ },
+ "commodore-callback-ships-commodore-mobile-launched-21351bd6": {
+  "slug": "commodore-callback-ships-commodore-mobile-launched-21351bd6",
+  "title": "Commodore: Callback ships, Commodore Mobile launched",
+  "status": "no_match",
+  "queries_tried": [
+   "commodore callback ships mobile",
+   "commodore callback ships",
+   "commodore callback",
+   "mobile launched",
+   "commodore launched",
+   "callback ships commodore",
+   "callback ships",
+   "ships mobile",
+   "commodore",
+   "callback",
+   "launched"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "common-feasible-region-based-positive-and-negative-sequence-57c013be": {
+  "slug": "common-feasible-region-based-positive-and-negative-sequence-57c013be",
+  "title": "Common feasible region-based positive- and negative-sequence virtual admittance parameter design for grid-forming SVGs under asymmetrical faults",
+  "status": "ok",
+  "source": "commons",
+  "query": "region based",
+  "relevance": {
+   "score": 2,
+   "shared_words": [
+    "based",
+    "region"
+   ],
+   "shared_phrases": [],
+   "passed": true,
+   "reason": "shared: based, region"
+  },
+  "file": "images/common-feasible-region-based-positive-and-negative-sequence-57c013be/German-map-of-Kashmir-and-surrounding-region-by-Weimar-based-on-Gentil-1802.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/common-feasible-region-based-positive-and-negative-sequence-57c013be/German-map-of-Kashmir-and-surrounding-region-by-Weimar-based-on-Gentil-1802.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AGerman_map_of_Kashmir_and_surrounding_region%2C_by_Weimar%2C_based_on_Gentil%2C_1802.jpg",
+  "license": "Public domain",
+  "credit": "Image: See description — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "See description",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AGerman_map_of_Kashmir_and_surrounding_region%2C_by_Weimar%2C_based_on_Gentil%2C_1802.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 949,
+  "bytes": 388610,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/common-feasible-region-based-positive-and-negative-sequence-57c013be/German-map-of-Kashmir-and-surrounding-region-by-Weimar-based-on-Gentil-1802.jpg",
+  "variants": {
+   "800": {
+    "file": "images/common-feasible-region-based-positive-and-negative-sequence-57c013be/German-map-of-Kashmir-and-surrounding-region-by-Weimar-based-on-Gentil-1802-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/common-feasible-region-based-positive-and-negative-sequence-57c013be/German-map-of-Kashmir-and-surrounding-region-by-Weimar-based-on-Gentil-1802-800.jpg",
+    "width": 800,
+    "height": 632,
+    "bytes": 180698
+   },
+   "400": {
+    "file": "images/common-feasible-region-based-positive-and-negative-sequence-57c013be/German-map-of-Kashmir-and-surrounding-region-by-Weimar-based-on-Gentil-1802-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/common-feasible-region-based-positive-and-negative-sequence-57c013be/German-map-of-Kashmir-and-surrounding-region-by-Weimar-based-on-Gentil-1802-400.jpg",
+    "width": 400,
+    "height": 316,
+    "bytes": 47763
+   }
+  }
+ },
+ "comparative-efficacy-and-safety-of-tegoprazan-and-proton-pum-07bc6e38": {
+  "slug": "comparative-efficacy-and-safety-of-tegoprazan-and-proton-pum-07bc6e38",
+  "title": "Comparative efficacy and safety of tegoprazan and proton pump inhibitors as acid suppressants in matched Helicobacter pylori eradication regimens: a meta-analysis of randomized controlled trials",
+  "status": "download_failed",
+  "fallback": "feed_image",
+  "queries_tried": [
+   "comparative efficacy safety tegoprazan",
+   "comparative efficacy safety",
+   "comparative efficacy",
+   "controlled trials",
+   "comparative trials",
+   "meta analysis randomized",
+   "meta analysis",
+   "efficacy safety",
+   "safety tegoprazan",
+   "tegoprazan proton",
+   "proton pump",
+   "pump inhibitors"
+  ],
+  "candidate_url": "https://d2csxpduxe849s.cloudfront.net/media/E32629C6-9347-4F84-81FEAEF7BFA342B3/754E12A9-443F-4EA8-AB01E0811E45131D/F3882BDE-513E-4D16-8DB695504865E7B8/WebsiteWebP_XL-FPHAR_Main Visual_Purple_Website.webp",
+  "date_checked": "2026-12-17"
+ },
+ "confessions-of-a-panicking-class-parent-aec50f62": {
+  "slug": "confessions-of-a-panicking-class-parent-aec50f62",
+  "title": "Confessions of a Panicking-Class Parent",
+  "status": "ok",
+  "source": "commons",
+  "query": "class parent",
+  "relevance": {
+   "score": 2,
+   "shared_words": [
+    "class",
+    "parent"
+   ],
+   "shared_phrases": [],
+   "passed": true,
+   "reason": "shared: class, parent"
+  },
+  "file": "images/confessions-of-a-panicking-class-parent-aec50f62/US-Navy-110419-N-YM863-069-Lt.-Jay-Zulueta-hands-out-a-certificate-of-attendance.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/confessions-of-a-panicking-class-parent-aec50f62/US-Navy-110419-N-YM863-069-Lt.-Jay-Zulueta-hands-out-a-certificate-of-attendance.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AUS_Navy_110419-N-YM863-069_Lt._Jay_Zulueta_hands_out_a_certificate_of_attendance_to_a_parent_who_attended_a_CPR_class_during_a_Pacific_Partnership.jpg",
+  "license": "Public domain",
+  "credit": "Image: U.S. Navy photo by Mass Communication Specialist 1st Class Eli J. Medellin — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "U.S. Navy photo by Mass Communication Specialist 1st Class Eli J. Medellin",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AUS_Navy_110419-N-YM863-069_Lt._Jay_Zulueta_hands_out_a_certificate_of_attendance_to_a_parent_who_attended_a_CPR_class_during_a_Pacific_Partnership.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 857,
+  "bytes": 212131,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/confessions-of-a-panicking-class-parent-aec50f62/US-Navy-110419-N-YM863-069-Lt.-Jay-Zulueta-hands-out-a-certificate-of-attendance.jpg",
+  "variants": {
+   "800": {
+    "file": "images/confessions-of-a-panicking-class-parent-aec50f62/US-Navy-110419-N-YM863-069-Lt.-Jay-Zulueta-hands-out-a-certificate-of-attendance-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/confessions-of-a-panicking-class-parent-aec50f62/US-Navy-110419-N-YM863-069-Lt.-Jay-Zulueta-hands-out-a-certificate-of-attendance-800.jpg",
+    "width": 800,
+    "height": 571,
+    "bytes": 115104
+   },
+   "400": {
+    "file": "images/confessions-of-a-panicking-class-parent-aec50f62/US-Navy-110419-N-YM863-069-Lt.-Jay-Zulueta-hands-out-a-certificate-of-attendance-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/confessions-of-a-panicking-class-parent-aec50f62/US-Navy-110419-N-YM863-069-Lt.-Jay-Zulueta-hands-out-a-certificate-of-attendance-400.jpg",
+    "width": 400,
+    "height": 285,
+    "bytes": 37487
+   }
+  }
+ },
+ "convergent-additive-manufacturing-enables-multiscale-and-mul-f66c34fb": {
+  "slug": "convergent-additive-manufacturing-enables-multiscale-and-mul-f66c34fb",
+  "title": "Convergent Additive Manufacturing Enables Multiscale and Multimaterial Printing of Microfluidics and Soft Robotics",
+  "status": "ok",
+  "source": "feed",
+  "fallback": "feed_image",
+  "feed_image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+  "queries_tried": [
+   "convergent additive manufacturing enables",
+   "convergent additive manufacturing",
+   "convergent additive",
+   "soft robotics",
+   "convergent robotics",
+   "additive manufacturing",
+   "manufacturing enables",
+   "enables multiscale",
+   "multiscale multimaterial",
+   "multimaterial printing",
+   "printing microfluidics",
+   "microfluidics soft"
+  ],
+  "file": "images/convergent-additive-manufacturing-enables-multiscale-and-mul-f66c34fb/arxiv-logo-fb.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/convergent-additive-manufacturing-enables-multiscale-and-mul-f66c34fb/arxiv-logo-fb.jpg",
+  "commons_url": "https://arxiv.org/abs/2612.08031",
+  "license": "Source image",
+  "credit": "Image: arXiv / Cornell — Source image, via arXiv / Cornell",
+  "credit_parts": {
+   "credit": "arXiv / Cornell",
+   "license": "Source image",
+   "source_url": "https://arxiv.org/abs/2612.08031",
+   "source_label": "arXiv / Cornell"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 700,
+  "bytes": 28188,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/convergent-additive-manufacturing-enables-multiscale-and-mul-f66c34fb/arxiv-logo-fb.jpg",
+  "variants": {
+   "800": {
+    "file": "images/convergent-additive-manufacturing-enables-multiscale-and-mul-f66c34fb/arxiv-logo-fb-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/convergent-additive-manufacturing-enables-multiscale-and-mul-f66c34fb/arxiv-logo-fb-800.jpg",
+    "width": 800,
+    "height": 466,
+    "bytes": 17561
+   },
+   "400": {
+    "file": "images/convergent-additive-manufacturing-enables-multiscale-and-mul-f66c34fb/arxiv-logo-fb-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/convergent-additive-manufacturing-enables-multiscale-and-mul-f66c34fb/arxiv-logo-fb-400.jpg",
+    "width": 400,
+    "height": 233,
+    "bytes": 8581
+   }
+  }
+ },
+ "convergent-priors-disfavor-surgical-pause-proposals-453b34b4": {
+  "slug": "convergent-priors-disfavor-surgical-pause-proposals-453b34b4",
+  "title": "Convergent Priors Disfavor Surgical Pause Proposals",
+  "status": "no_match",
+  "queries_tried": [
+   "convergent priors disfavor surgical",
+   "convergent priors disfavor",
+   "convergent priors",
+   "pause proposals",
+   "convergent proposals",
+   "priors disfavor",
+   "disfavor surgical",
+   "surgical pause",
+   "convergent",
+   "disfavor",
+   "surgical",
+   "proposals"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "coordination-and-electronic-activation-of-an-iron-porphine-m-15bf0855": {
+  "slug": "coordination-and-electronic-activation-of-an-iron-porphine-m-15bf0855",
+  "title": "Coordination and electronic activation of an iron–porphine model toward four α,β-unsaturated aldehydes: a density functional theory study",
+  "status": "download_failed",
+  "fallback": "feed_image",
+  "queries_tried": [
+   "coordination electronic activation ironporphine",
+   "coordination electronic activation",
+   "coordination electronic",
+   "functional theory",
+   "coordination theory",
+   "porphine model toward",
+   "porphine model",
+   "density functional theory",
+   "density functional",
+   "electronic activation",
+   "activation ironporphine",
+   "ironporphine model"
+  ],
+  "candidate_url": "https://d2csxpduxe849s.cloudfront.net/media/E32629C6-9347-4F84-81FEAEF7BFA342B3/2E2F8F4B-9B7C-4E19-A76FD942B60BC1F2/E044F890-C4B8-4DE6-99950EAF1F8F416C/WebsiteWebP_XL-FPHY_Main Visual_Purple_Website.webp",
+  "date_checked": "2026-12-17"
+ },
+ "cop31-offers-carbon-capture-life-jacket-to-data-centers-91041c41": {
+  "slug": "cop31-offers-carbon-capture-life-jacket-to-data-centers-91041c41",
+  "title": "COP31 Offers Carbon Capture Life Jacket to Data Centers",
+  "status": "ok",
+  "source": "commons",
+  "query": "life jacket",
+  "relevance": {
+   "score": 4,
+   "shared_words": [
+    "jacket",
+    "life"
+   ],
+   "shared_phrases": [
+    "life jacket"
+   ],
+   "passed": true,
+   "reason": "shared: jacket, life, life jacket"
+  },
+  "file": "images/cop31-offers-carbon-capture-life-jacket-to-data-centers-91041c41/French-bulldog-in-life-jacket.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/cop31-offers-carbon-capture-life-jacket-to-data-centers-91041c41/French-bulldog-in-life-jacket.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AFrench_bulldog_in_life_jacket.jpg",
+  "license": "CC0",
+  "credit": "Image: W.carter — CC0, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "W.carter",
+   "license": "CC0",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AFrench_bulldog_in_life_jacket.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 800,
+  "bytes": 176156,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/cop31-offers-carbon-capture-life-jacket-to-data-centers-91041c41/French-bulldog-in-life-jacket.jpg",
+  "variants": {
+   "800": {
+    "file": "images/cop31-offers-carbon-capture-life-jacket-to-data-centers-91041c41/French-bulldog-in-life-jacket-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/cop31-offers-carbon-capture-life-jacket-to-data-centers-91041c41/French-bulldog-in-life-jacket-800.jpg",
+    "width": 800,
+    "height": 533,
+    "bytes": 86427
+   },
+   "400": {
+    "file": "images/cop31-offers-carbon-capture-life-jacket-to-data-centers-91041c41/French-bulldog-in-life-jacket-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/cop31-offers-carbon-capture-life-jacket-to-data-centers-91041c41/French-bulldog-in-life-jacket-400.jpg",
+    "width": 400,
+    "height": 266,
+    "bytes": 24937
+   }
+  }
+ },
+ "copilot-fusion-1-among-coding-agents-at-one-third-the-cost-f5cfad3b": {
+  "slug": "copilot-fusion-1-among-coding-agents-at-one-third-the-cost-f5cfad3b",
+  "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+  "status": "ok",
+  "source": "feed",
+  "fallback": "feed_image",
+  "feed_image_url": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
+  "queries_tried": [
+   "copilot fusion coding agents",
+   "copilot fusion coding",
+   "copilot fusion",
+   "third cost",
+   "copilot cost",
+   "coding agents third",
+   "coding agents",
+   "fusion coding",
+   "agents third",
+   "copilot"
+  ],
+  "file": "images/copilot-fusion-1-among-coding-agents-at-one-third-the-cost-f5cfad3b/header.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/copilot-fusion-1-among-coding-agents-at-one-third-the-cost-f5cfad3b/header.jpg",
+  "commons_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+  "license": "Source image",
+  "credit": "Image: GitHub — Source image, via GitHub",
+  "credit_parts": {
+   "credit": "GitHub",
+   "license": "Source image",
+   "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "source_label": "GitHub"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 630,
+  "bytes": 72936,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/copilot-fusion-1-among-coding-agents-at-one-third-the-cost-f5cfad3b/header.jpg",
+  "variants": {
+   "800": {
+    "file": "images/copilot-fusion-1-among-coding-agents-at-one-third-the-cost-f5cfad3b/header-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/copilot-fusion-1-among-coding-agents-at-one-third-the-cost-f5cfad3b/header-800.jpg",
+    "width": 800,
+    "height": 420,
+    "bytes": 43525
+   },
+   "400": {
+    "file": "images/copilot-fusion-1-among-coding-agents-at-one-third-the-cost-f5cfad3b/header-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/copilot-fusion-1-among-coding-agents-at-one-third-the-cost-f5cfad3b/header-400.jpg",
+    "width": 400,
+    "height": 210,
+    "bytes": 16471
+   }
+  }
+ },
+ "core-jointly-learning-contextual-representations-for-underst-8840c0b2": {
+  "slug": "core-jointly-learning-contextual-representations-for-underst-8840c0b2",
+  "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+  "status": "ok",
+  "source": "feed",
+  "fallback": "feed_image",
+  "feed_image_url": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+  "queries_tried": [
+   "core jointly learning contextual",
+   "core jointly learning",
+   "core jointly",
+   "understanding generation",
+   "core generation",
+   "jointly learning contextual",
+   "jointly learning",
+   "learning contextual",
+   "contextual representations",
+   "representations understanding",
+   "jointly",
+   "learning"
+  ],
+  "file": "images/core-jointly-learning-contextual-representations-for-underst-8840c0b2/Home_1200x630_48225d82e9.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/core-jointly-learning-contextual-representations-for-underst-8840c0b2/Home_1200x630_48225d82e9.jpg",
+  "commons_url": "https://machinelearning.apple.com/research/core-contextual-representations",
+  "license": "Source image",
+  "credit": "Image: Apple — Source image, via Apple",
+  "credit_parts": {
+   "credit": "Apple",
+   "license": "Source image",
+   "source_url": "https://machinelearning.apple.com/research/core-contextual-representations",
+   "source_label": "Apple"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 630,
+  "bytes": 171694,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/core-jointly-learning-contextual-representations-for-underst-8840c0b2/Home_1200x630_48225d82e9.jpg",
+  "variants": {
+   "800": {
+    "file": "images/core-jointly-learning-contextual-representations-for-underst-8840c0b2/Home_1200x630_48225d82e9-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/core-jointly-learning-contextual-representations-for-underst-8840c0b2/Home_1200x630_48225d82e9-800.jpg",
+    "width": 800,
+    "height": 420,
+    "bytes": 97519
+   },
+   "400": {
+    "file": "images/core-jointly-learning-contextual-representations-for-underst-8840c0b2/Home_1200x630_48225d82e9-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/core-jointly-learning-contextual-representations-for-underst-8840c0b2/Home_1200x630_48225d82e9-400.jpg",
+    "width": 400,
+    "height": 210,
+    "bytes": 28130
+   }
+  }
+ },
+ "corporate-financial-health-assessment-and-bankruptcy-risk-pr-d5ce1538": {
+  "slug": "corporate-financial-health-assessment-and-bankruptcy-risk-pr-d5ce1538",
+  "title": "Corporate financial health assessment and bankruptcy risk prediction through complex financial system modeling",
+  "status": "ok",
+  "source": "commons",
+  "query": "complex system",
+  "relevance": {
+   "score": 2,
+   "shared_words": [
+    "complex",
+    "system"
+   ],
+   "shared_phrases": [],
+   "passed": true,
+   "reason": "shared: complex, system"
+  },
+  "file": "images/corporate-financial-health-assessment-and-bankruptcy-risk-pr-d5ce1538/Complex-adaptive-system-theory.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/corporate-financial-health-assessment-and-bankruptcy-risk-pr-d5ce1538/Complex-adaptive-system-theory.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AComplex_adaptive_system_theory.jpg",
+  "license": "Public domain",
+  "credit": "Image: Wikimedia Commons contributor — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Wikimedia Commons contributor",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AComplex_adaptive_system_theory.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 489,
+  "height": 448,
+  "bytes": 39658,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/corporate-financial-health-assessment-and-bankruptcy-risk-pr-d5ce1538/Complex-adaptive-system-theory.jpg",
+  "variants": {
+   "800": {
+    "file": "images/corporate-financial-health-assessment-and-bankruptcy-risk-pr-d5ce1538/Complex-adaptive-system-theory-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/corporate-financial-health-assessment-and-bankruptcy-risk-pr-d5ce1538/Complex-adaptive-system-theory-800.jpg",
+    "width": 489,
+    "height": 448,
+    "bytes": 39658
+   },
+   "400": {
+    "file": "images/corporate-financial-health-assessment-and-bankruptcy-risk-pr-d5ce1538/Complex-adaptive-system-theory-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/corporate-financial-health-assessment-and-bankruptcy-risk-pr-d5ce1538/Complex-adaptive-system-theory-400.jpg",
+    "width": 400,
+    "height": 366,
+    "bytes": 28623
+   }
+  }
+ },
+ "correction-benchmarking-density-functional-and-basis-set-com-fbc0a08d": {
+  "slug": "correction-benchmarking-density-functional-and-basis-set-com-fbc0a08d",
+  "title": "Correction: Benchmarking density functional and basis set combinations for anionic gold clusters Aun– (n = 1–20): a combined theoretical and photoelectron spectroscopic study",
+  "status": "download_failed",
+  "fallback": "feed_image",
+  "queries_tried": [
+   "correction benchmarking density functional",
+   "correction benchmarking density",
+   "correction benchmarking",
+   "photoelectron spectroscopic",
+   "correction spectroscopic",
+   "benchmarking density functional",
+   "benchmarking density",
+   "combined theoretical photoelectron",
+   "combined theoretical",
+   "density functional",
+   "functional basis",
+   "basis set"
+  ],
+  "candidate_url": "https://d2csxpduxe849s.cloudfront.net/media/E32629C6-9347-4F84-81FEAEF7BFA342B3/2E2F8F4B-9B7C-4E19-A76FD942B60BC1F2/E044F890-C4B8-4DE6-99950EAF1F8F416C/WebsiteWebP_XL-FPHY_Main Visual_Purple_Website.webp",
+  "date_checked": "2026-12-17"
+ },
+ "correction-deciphering-the-preeclampsia-specific-immune-micr-7733cd1c": {
+  "slug": "correction-deciphering-the-preeclampsia-specific-immune-micr-7733cd1c",
+  "title": "Correction: Deciphering the preeclampsia-specific immune microenvironment and the role of pro-inflammatory macrophages at the maternal–fetal interface",
+  "status": "ok",
+  "source": "commons",
+  "query": "specific immune",
+  "relevance": {
+   "score": 4,
+   "shared_words": [
+    "immune",
+    "specific"
+   ],
+   "shared_phrases": [
+    "specific immune"
+   ],
+   "passed": true,
+   "reason": "shared: immune, specific, specific immune"
+  },
+  "file": "images/correction-deciphering-the-preeclampsia-specific-immune-micr-7733cd1c/Specific-immune-response-rus-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/correction-deciphering-the-preeclampsia-specific-immune-micr-7733cd1c/Specific-immune-response-rus-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASpecific_immune_response_%28rus%29.png",
+  "license": "Public domain",
+  "credit": "Image: Dirkb — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Dirkb",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ASpecific_immune_response_%28rus%29.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 858,
+  "height": 1246,
+  "bytes": 139674,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/correction-deciphering-the-preeclampsia-specific-immune-micr-7733cd1c/Specific-immune-response-rus-.jpg",
+  "variants": {
+   "800": {
+    "file": "images/correction-deciphering-the-preeclampsia-specific-immune-micr-7733cd1c/Specific-immune-response-rus--800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/correction-deciphering-the-preeclampsia-specific-immune-micr-7733cd1c/Specific-immune-response-rus--800.jpg",
+    "width": 800,
+    "height": 1161,
+    "bytes": 124867
+   },
+   "400": {
+    "file": "images/correction-deciphering-the-preeclampsia-specific-immune-micr-7733cd1c/Specific-immune-response-rus--400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/correction-deciphering-the-preeclampsia-specific-immune-micr-7733cd1c/Specific-immune-response-rus--400.jpg",
+    "width": 400,
+    "height": 580,
+    "bytes": 42674
+   }
+  }
+ },
+ "correction-electrophysiological-properties-of-melanin-concen-1a8b1d63": {
+  "slug": "correction-electrophysiological-properties-of-melanin-concen-1a8b1d63",
+  "title": "Correction: Electrophysiological properties of melanin-concentrating hormone neuron subpopulations defined by anatomical localization and CART expression",
+  "status": "download_failed",
+  "fallback": "feed_image",
+  "queries_tried": [
+   "correction electrophysiological properties melanin",
+   "correction electrophysiological properties",
+   "correction electrophysiological",
+   "cart expression",
+   "correction expression",
+   "electrophysiological properties melanin",
+   "electrophysiological properties",
+   "properties melanin",
+   "melanin concentrating",
+   "concentrating hormone",
+   "hormone neuron",
+   "neuron subpopulations"
+  ],
+  "candidate_url": "https://d2csxpduxe849s.cloudfront.net/media/E32629C6-9347-4F84-81FEAEF7BFA342B3/097A8833-25FE-4B6C-A86BB316CD6E7F81/512BA6B7-7C49-4A44-9510AD0016E80EAB/WebsiteWebP_XL-FNCEL_Main Visual_Green_Website.webp",
+  "date_checked": "2026-12-17"
+ },
+ "correction-fast-and-interpretable-quantification-of-biologic-f0b457ea": {
+  "slug": "correction-fast-and-interpretable-quantification-of-biologic-f0b457ea",
+  "title": "Correction: Fast and interpretable quantification of biological shape heterogeneity via stratified Wasserstein kernel",
+  "status": "ok",
+  "source": "feed",
+  "fallback": "feed_image",
+  "feed_image_url": "https://journals.plos.org/ploscompbiol/article/figure/image?id=10.1371/journal.pcbi.1014993.g002&size=inline",
+  "queries_tried": [
+   "correction interpretable quantification biological",
+   "correction interpretable quantification",
+   "correction interpretable",
+   "wasserstein kernel",
+   "correction kernel",
+   "interpretable quantification biological",
+   "interpretable quantification",
+   "quantification biological",
+   "biological shape",
+   "shape heterogeneity",
+   "heterogeneity stratified",
+   "stratified wasserstein"
+  ],
+  "file": "images/correction-fast-and-interpretable-quantification-of-biologic-f0b457ea/image.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/correction-fast-and-interpretable-quantification-of-biologic-f0b457ea/image.jpg",
+  "commons_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014993",
+  "license": "Source image",
+  "credit": "Image: PLOS — Source image, via PLOS",
+  "credit_parts": {
+   "credit": "PLOS",
+   "license": "Source image",
+   "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014993",
+   "source_label": "PLOS"
+  },
+  "date_checked": "2026-12-17",
+  "width": 320,
+  "height": 233,
+  "bytes": 27407,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/correction-fast-and-interpretable-quantification-of-biologic-f0b457ea/image.jpg",
+  "variants": {
+   "800": {
+    "file": "images/correction-fast-and-interpretable-quantification-of-biologic-f0b457ea/image-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/correction-fast-and-interpretable-quantification-of-biologic-f0b457ea/image-800.jpg",
+    "width": 320,
+    "height": 233,
+    "bytes": 27407
+   },
+   "400": {
+    "file": "images/correction-fast-and-interpretable-quantification-of-biologic-f0b457ea/image-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/correction-fast-and-interpretable-quantification-of-biologic-f0b457ea/image-400.jpg",
+    "width": 320,
+    "height": 233,
+    "bytes": 27407
+   }
+  }
+ },
+ "correction-fomo-a-unifying-theory-of-visual-foraging-16ae7e91": {
+  "slug": "correction-fomo-a-unifying-theory-of-visual-foraging-16ae7e91",
+  "title": "Correction: FoMo: A unifying theory of visual foraging",
+  "status": "ok",
+  "source": "commons",
+  "query": "theory visual",
+  "relevance": {
+   "score": 2,
+   "shared_words": [
+    "theory",
+    "visual"
+   ],
+   "shared_phrases": [],
+   "passed": true,
+   "reason": "shared: theory, visual"
+  },
+  "file": "images/correction-fomo-a-unifying-theory-of-visual-foraging-16ae7e91/Visual-theory-006.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/correction-fomo-a-unifying-theory-of-visual-foraging-16ae7e91/Visual-theory-006.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AVisual_theory_006.JPG",
+  "license": "Public domain",
+  "credit": "Image: Anna Taylor — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Anna Taylor",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AVisual_theory_006.JPG",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 465,
+  "bytes": 108856,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/correction-fomo-a-unifying-theory-of-visual-foraging-16ae7e91/Visual-theory-006.jpg",
+  "variants": {
+   "800": {
+    "file": "images/correction-fomo-a-unifying-theory-of-visual-foraging-16ae7e91/Visual-theory-006-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/correction-fomo-a-unifying-theory-of-visual-foraging-16ae7e91/Visual-theory-006-800.jpg",
+    "width": 800,
+    "height": 310,
+    "bytes": 53723
+   },
+   "400": {
+    "file": "images/correction-fomo-a-unifying-theory-of-visual-foraging-16ae7e91/Visual-theory-006-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/correction-fomo-a-unifying-theory-of-visual-foraging-16ae7e91/Visual-theory-006-400.jpg",
+    "width": 400,
+    "height": 155,
+    "bytes": 16791
+   }
+  }
+ },
+ "correction-impact-of-temperature-variability-on-mortality-du-9e819c68": {
+  "slug": "correction-impact-of-temperature-variability-on-mortality-du-9e819c68",
+  "title": "Correction: Impact of temperature variability on mortality during extreme heat and cold conditions over 20 years: A time-space-stratified case-crossover study",
+  "status": "no_match",
+  "queries_tried": [
+   "correction impact temperature variability",
+   "correction impact temperature",
+   "correction impact",
+   "case crossover",
+   "correction crossover",
+   "impact temperature variability",
+   "impact temperature",
+   "space stratified case",
+   "space stratified",
+   "temperature variability",
+   "variability mortality",
+   "mortality heat"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "correction-neurobiological-mechanisms-and-brain-network-dysf-690d1fd5": {
+  "slug": "correction-neurobiological-mechanisms-and-brain-network-dysf-690d1fd5",
+  "title": "Correction: Neurobiological mechanisms and brain network dysfunction in major depressive disorder: an integrative review",
+  "status": "download_failed",
+  "fallback": "feed_image",
+  "queries_tried": [
+   "correction neurobiological mechanisms brain",
+   "correction neurobiological mechanisms",
+   "correction neurobiological",
+   "integrative review",
+   "correction review",
+   "neurobiological mechanisms brain",
+   "neurobiological mechanisms",
+   "mechanisms brain",
+   "brain network",
+   "network dysfunction",
+   "dysfunction depressive",
+   "depressive disorder"
+  ],
+  "candidate_url": "https://d2csxpduxe849s.cloudfront.net/media/E32629C6-9347-4F84-81FEAEF7BFA342B3/116A2881-1D5E-4F2C-84847F92D26036C2/4639710F-3392-4466-A90D65C3A29949D0/WebsiteWebP_XL-FNINT_Main Visual_Purple_Website.webp",
+  "date_checked": "2026-12-17"
+ },
+ "correction-selegiline-prevents-cognitive-impairment-and-hipp-56e28209": {
+  "slug": "correction-selegiline-prevents-cognitive-impairment-and-hipp-56e28209",
+  "title": "Correction: Selegiline prevents cognitive impairment and hippocampal CA1 excitability deficits induced by repeated isoflurane exposure",
+  "status": "download_failed",
+  "fallback": "feed_image",
+  "queries_tried": [
+   "correction selegiline prevents cognitive",
+   "correction selegiline prevents",
+   "correction selegiline",
+   "isoflurane exposure",
+   "correction exposure",
+   "selegiline prevents cognitive",
+   "selegiline prevents",
+   "prevents cognitive",
+   "cognitive impairment",
+   "impairment hippocampal",
+   "hippocampal ca1",
+   "ca1 excitability"
+  ],
+  "candidate_url": "https://d2csxpduxe849s.cloudfront.net/media/E32629C6-9347-4F84-81FEAEF7BFA342B3/097A8833-25FE-4B6C-A86BB316CD6E7F81/512BA6B7-7C49-4A44-9510AD0016E80EAB/WebsiteWebP_XL-FNCEL_Main Visual_Green_Website.webp",
+  "date_checked": "2026-12-17"
+ },
+ "correction-the-importance-of-power-in-photobiomodulation-a-s-c9791851": {
+  "slug": "correction-the-importance-of-power-in-photobiomodulation-a-s-c9791851",
+  "title": "Correction: The importance of power in photobiomodulation: a systematic review and meta-analysis of high-intensity laser therapy",
+  "status": "download_failed",
+  "fallback": "feed_image",
+  "queries_tried": [
+   "correction importance power photobiomodulation",
+   "correction importance power",
+   "correction importance",
+   "laser therapy",
+   "correction therapy",
+   "importance power photobiomodulation",
+   "importance power",
+   "systematic review meta",
+   "systematic review",
+   "power photobiomodulation",
+   "photobiomodulation systematic",
+   "review meta"
+  ],
+  "candidate_url": "https://d2csxpduxe849s.cloudfront.net/media/E32629C6-9347-4F84-81FEAEF7BFA342B3/116A2881-1D5E-4F2C-84847F92D26036C2/4639710F-3392-4466-A90D65C3A29949D0/WebsiteWebP_XL-FNINT_Main Visual_Purple_Website.webp",
+  "date_checked": "2026-12-17"
+ },
+ "cot-de-pablo-returning-as-ziva-to-close-out-ncis-origins-thi-a8665785": {
+  "slug": "cot-de-pablo-returning-as-ziva-to-close-out-ncis-origins-thi-a8665785",
+  "title": "Coté De Pablo Returning As Ziva To Close Out ‘NCIS: Origins’ Third Season",
+  "status": "ok",
+  "source": "commons",
+  "query": "origins third season",
+  "relevance": {
+   "score": 4,
+   "shared_words": [
+    "season",
+    "third"
+   ],
+   "shared_phrases": [
+    "third season"
+   ],
+   "passed": true,
+   "reason": "shared: season, third, third season"
+  },
+  "file": "images/cot-de-pablo-returning-as-ziva-to-close-out-ncis-origins-thi-a8665785/Note-of-the-third-season-of-the-Stoke-football-club-1870.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/cot-de-pablo-returning-as-ziva-to-close-out-ncis-origins-thi-a8665785/Note-of-the-third-season-of-the-Stoke-football-club-1870.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ANote_of_the_third_season_of_the_Stoke_football_club%2C_1870.png",
+  "license": "Public domain",
+  "credit": "Image: AnonymousUnknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "AnonymousUnknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ANote_of_the_third_season_of_the_Stoke_football_club%2C_1870.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 452,
+  "bytes": 107635,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/cot-de-pablo-returning-as-ziva-to-close-out-ncis-origins-thi-a8665785/Note-of-the-third-season-of-the-Stoke-football-club-1870.jpg",
+  "variants": {
+   "800": {
+    "file": "images/cot-de-pablo-returning-as-ziva-to-close-out-ncis-origins-thi-a8665785/Note-of-the-third-season-of-the-Stoke-football-club-1870-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/cot-de-pablo-returning-as-ziva-to-close-out-ncis-origins-thi-a8665785/Note-of-the-third-season-of-the-Stoke-football-club-1870-800.jpg",
+    "width": 800,
+    "height": 301,
+    "bytes": 63553
+   },
+   "400": {
+    "file": "images/cot-de-pablo-returning-as-ziva-to-close-out-ncis-origins-thi-a8665785/Note-of-the-third-season-of-the-Stoke-football-club-1870-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/cot-de-pablo-returning-as-ziva-to-close-out-ncis-origins-thi-a8665785/Note-of-the-third-season-of-the-Stoke-football-club-1870-400.jpg",
+    "width": 400,
+    "height": 150,
+    "bytes": 26790
+   }
+  }
+ },
+ "couchmaster-cypad-review-a-cushion-turned-out-to-be-one-of-m-2668d8c2": {
+  "slug": "couchmaster-cypad-review-a-cushion-turned-out-to-be-one-of-m-2668d8c2",
+  "title": "Couchmaster CYPAD review - a cushion turned out to be one of my favourite things of 2026",
+  "status": "ok",
+  "source": "commons",
+  "query": "cushion",
+  "relevance": {
+   "score": 1,
+   "shared_words": [
+    "cushion"
+   ],
+   "shared_phrases": [],
+   "passed": true,
+   "reason": "shared: cushion"
+  },
+  "file": "images/couchmaster-cypad-review-a-cushion-turned-out-to-be-one-of-m-2668d8c2/Un-chat-sur-un-coussin-dans-un-cadre-en-trompe-l-oeil-A-cat-on-a-cushion-1884-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/couchmaster-cypad-review-a-cushion-turned-out-to-be-one-of-m-2668d8c2/Un-chat-sur-un-coussin-dans-un-cadre-en-trompe-l-oeil-A-cat-on-a-cushion-1884-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AUn_chat_sur_un_coussin_dans_un_cadre_en_trompe-l%27oeil_-_A_cat_on_a_cushion_%281884%29.jpg",
+  "license": "Public domain",
+  "credit": "Image: Unknown French artist — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown French artist",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AUn_chat_sur_un_coussin_dans_un_cadre_en_trompe-l%27oeil_-_A_cat_on_a_cushion_%281884%29.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 997,
+  "bytes": 263902,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/couchmaster-cypad-review-a-cushion-turned-out-to-be-one-of-m-2668d8c2/Un-chat-sur-un-coussin-dans-un-cadre-en-trompe-l-oeil-A-cat-on-a-cushion-1884-.jpg",
+  "variants": {
+   "800": {
+    "file": "images/couchmaster-cypad-review-a-cushion-turned-out-to-be-one-of-m-2668d8c2/Un-chat-sur-un-coussin-dans-un-cadre-en-trompe-l-oeil-A-cat-on-a-cushion-1884--800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/couchmaster-cypad-review-a-cushion-turned-out-to-be-one-of-m-2668d8c2/Un-chat-sur-un-coussin-dans-un-cadre-en-trompe-l-oeil-A-cat-on-a-cushion-1884--800.jpg",
+    "width": 800,
+    "height": 664,
+    "bytes": 115008
+   },
+   "400": {
+    "file": "images/couchmaster-cypad-review-a-cushion-turned-out-to-be-one-of-m-2668d8c2/Un-chat-sur-un-coussin-dans-un-cadre-en-trompe-l-oeil-A-cat-on-a-cushion-1884--400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/couchmaster-cypad-review-a-cushion-turned-out-to-be-one-of-m-2668d8c2/Un-chat-sur-un-coussin-dans-un-cadre-en-trompe-l-oeil-A-cat-on-a-cushion-1884--400.jpg",
+    "width": 400,
+    "height": 332,
+    "bytes": 30591
+   }
+  }
+ },
+ "could-ai-be-used-to-predict-pregnancy-complications-21b1d63d": {
+  "slug": "could-ai-be-used-to-predict-pregnancy-complications-21b1d63d",
+  "title": "Could AI be used to predict pregnancy complications?",
+  "status": "ok",
+  "source": "feed",
+  "fallback": "feed_image",
+  "feed_image_url": "https://news.mit.edu/sites/default/files/images/202611/mit-jameel-clinic-pregnancy.jpg",
+  "queries_tried": [
+   "predict pregnancy complications",
+   "predict pregnancy",
+   "pregnancy complications",
+   "predict complications",
+   "predict",
+   "pregnancy",
+   "complications"
+  ],
+  "file": "images/could-ai-be-used-to-predict-pregnancy-complications-21b1d63d/mit-jameel-clinic-pregnancy.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/could-ai-be-used-to-predict-pregnancy-complications-21b1d63d/mit-jameel-clinic-pregnancy.jpg",
+  "commons_url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+  "license": "Source image",
+  "credit": "Image: MIT News — Source image, via MIT News",
+  "credit_parts": {
+   "credit": "MIT News",
+   "license": "Source image",
+   "source_url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+   "source_label": "MIT News"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 800,
+  "bytes": 62154,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/could-ai-be-used-to-predict-pregnancy-complications-21b1d63d/mit-jameel-clinic-pregnancy.jpg",
+  "variants": {
+   "800": {
+    "file": "images/could-ai-be-used-to-predict-pregnancy-complications-21b1d63d/mit-jameel-clinic-pregnancy-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/could-ai-be-used-to-predict-pregnancy-complications-21b1d63d/mit-jameel-clinic-pregnancy-800.jpg",
+    "width": 800,
+    "height": 533,
+    "bytes": 38549
+   },
+   "400": {
+    "file": "images/could-ai-be-used-to-predict-pregnancy-complications-21b1d63d/mit-jameel-clinic-pregnancy-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/could-ai-be-used-to-predict-pregnancy-complications-21b1d63d/mit-jameel-clinic-pregnancy-400.jpg",
+    "width": 400,
+    "height": 266,
+    "bytes": 15995
+   }
+  }
+ },
+ "crypto-hacker-returns-100-eth-after-user-pleads-for-lost-lif-b8de2d24": {
+  "slug": "crypto-hacker-returns-100-eth-after-user-pleads-for-lost-lif-b8de2d24",
+  "title": "Crypto hacker returns 100 ETH after user pleads for lost life savings",
+  "status": "no_match",
+  "queries_tried": [
+   "crypto hacker returns eth",
+   "crypto hacker returns",
+   "crypto hacker",
+   "life savings",
+   "crypto savings",
+   "hacker returns",
+   "returns eth",
+   "eth user",
+   "user pleads",
+   "pleads lost",
+   "lost life",
+   "crypto"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "cryptographic-accumulators-on-sui-a-developer-s-guide-25bb0bfa": {
+  "slug": "cryptographic-accumulators-on-sui-a-developer-s-guide-25bb0bfa",
+  "title": "Cryptographic Accumulators on Sui: A Developer's Guide",
+  "status": "ok",
+  "source": "commons",
+  "query": "accumulators",
+  "relevance": {
+   "score": 1,
+   "shared_words": [
+    "accumulator"
+   ],
+   "shared_phrases": [],
+   "passed": true,
+   "reason": "shared: accumulator"
+  },
+  "file": "images/cryptographic-accumulators-on-sui-a-developer-s-guide-25bb0bfa/Lantern-Slide-Tangyes-Ltd-Hydraulic-Accumulator-circa-1910-2-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/cryptographic-accumulators-on-sui-a-developer-s-guide-25bb0bfa/Lantern-Slide-Tangyes-Ltd-Hydraulic-Accumulator-circa-1910-2-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ALantern_Slide_-_Tangyes_Ltd%2C_Hydraulic_Accumulator%2C_circa_1910_%282%29.jpg",
+  "license": "Public domain",
+  "credit": "Image: Unknown authorUnknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ALantern_Slide_-_Tangyes_Ltd%2C_Hydraulic_Accumulator%2C_circa_1910_%282%29.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 207320,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/cryptographic-accumulators-on-sui-a-developer-s-guide-25bb0bfa/Lantern-Slide-Tangyes-Ltd-Hydraulic-Accumulator-circa-1910-2-.jpg",
+  "variants": {
+   "800": {
+    "file": "images/cryptographic-accumulators-on-sui-a-developer-s-guide-25bb0bfa/Lantern-Slide-Tangyes-Ltd-Hydraulic-Accumulator-circa-1910-2--800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/cryptographic-accumulators-on-sui-a-developer-s-guide-25bb0bfa/Lantern-Slide-Tangyes-Ltd-Hydraulic-Accumulator-circa-1910-2--800.jpg",
+    "width": 800,
+    "height": 800,
+    "bytes": 92796
+   },
+   "400": {
+    "file": "images/cryptographic-accumulators-on-sui-a-developer-s-guide-25bb0bfa/Lantern-Slide-Tangyes-Ltd-Hydraulic-Accumulator-circa-1910-2--400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/cryptographic-accumulators-on-sui-a-developer-s-guide-25bb0bfa/Lantern-Slide-Tangyes-Ltd-Hydraulic-Accumulator-circa-1910-2--400.jpg",
+    "width": 400,
+    "height": 400,
+    "bytes": 25187
+   }
+  }
+ },
+ "ct-attenuation-values-predict-vertebral-endplate-strength-a-636203c3": {
+  "slug": "ct-attenuation-values-predict-vertebral-endplate-strength-a-636203c3",
+  "title": "CT attenuation values predict vertebral endplate strength: a quantitative study using MPR/MIP techniques in a juvenile bovine model",
+  "status": "download_failed",
+  "fallback": "feed_image",
+  "queries_tried": [
+   "attenuation values predict vertebral",
+   "attenuation values predict",
+   "attenuation values",
+   "bovine model",
+   "attenuation model",
+   "quantitative mpr mip",
+   "quantitative mpr",
+   "values predict",
+   "predict vertebral",
+   "vertebral endplate",
+   "endplate strength",
+   "strength quantitative"
+  ],
+  "candidate_url": "https://d2csxpduxe849s.cloudfront.net/media/E32629C6-9347-4F84-81FEAEF7BFA342B3/84F6E8AB-7F76-4166-8C6EAB930ECEB373/A3D6E15A-BFC3-4CBE-B88BA3AB494FEAA0/WebsiteWebP_XL-FBIOE_Main Visual_Purple_Website.webp",
+  "date_checked": "2026-12-17"
+ },
+ "cto-of-ransomwarehelp-indicted-for-wire-fraud-5e6da20d": {
+  "slug": "cto-of-ransomwarehelp-indicted-for-wire-fraud-5e6da20d",
+  "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
+  "status": "no_match",
+  "queries_tried": [
+   "cto ransomwarehelp indicted wire",
+   "cto ransomwarehelp indicted",
+   "cto ransomwarehelp",
+   "wire fraud",
+   "cto fraud",
+   "ransomwarehelp indicted",
+   "indicted wire",
+   "ransomwarehelp",
+   "indicted"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "cultivating-a-new-axis-south-south-scientific-exchange-as-a-34523000": {
+  "slug": "cultivating-a-new-axis-south-south-scientific-exchange-as-a-34523000",
+  "title": "Cultivating a new axis: South–South scientific exchange as a catalyst for sustainable transformation",
+  "status": "ok",
+  "source": "commons",
+  "query": "scientific exchange",
+  "relevance": {
+   "score": 4,
+   "shared_words": [
+    "exchange",
+    "scientific"
+   ],
+   "shared_phrases": [
+    "scientific exchange"
+   ],
+   "passed": true,
+   "reason": "shared: exchange, scientific, scientific exchange"
+  },
+  "file": "images/cultivating-a-new-axis-south-south-scientific-exchange-as-a-34523000/Triennial-scientific-exchange-with-delegation-from-Peoples-Republic-of-China-512.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/cultivating-a-new-axis-south-south-scientific-exchange-as-a-34523000/Triennial-scientific-exchange-with-delegation-from-Peoples-Republic-of-China-512.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ATriennial_scientific_exchange_with_delegation_from_Peoples_Republic_of_China_%2851234210851%29.jpg",
+  "license": "Public domain",
+  "credit": "Image: USFWS Mountain Prairie — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "USFWS Mountain Prairie",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ATriennial_scientific_exchange_with_delegation_from_Peoples_Republic_of_China_%2851234210851%29.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 860,
+  "bytes": 192930,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/cultivating-a-new-axis-south-south-scientific-exchange-as-a-34523000/Triennial-scientific-exchange-with-delegation-from-Peoples-Republic-of-China-512.jpg",
+  "variants": {
+   "800": {
+    "file": "images/cultivating-a-new-axis-south-south-scientific-exchange-as-a-34523000/Triennial-scientific-exchange-with-delegation-from-Peoples-Republic-of-China-512-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/cultivating-a-new-axis-south-south-scientific-exchange-as-a-34523000/Triennial-scientific-exchange-with-delegation-from-Peoples-Republic-of-China-512-800.jpg",
+    "width": 800,
+    "height": 573,
+    "bytes": 102714
+   },
+   "400": {
+    "file": "images/cultivating-a-new-axis-south-south-scientific-exchange-as-a-34523000/Triennial-scientific-exchange-with-delegation-from-Peoples-Republic-of-China-512-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/cultivating-a-new-axis-south-south-scientific-exchange-as-a-34523000/Triennial-scientific-exchange-with-delegation-from-Peoples-Republic-of-China-512-400.jpg",
+    "width": 400,
+    "height": 286,
+    "bytes": 34192
+   }
+  }
+ },
+ "dark-horizon-aga-is-out-for-amiga-a-cyberpunk-anti-grav-race-04030bdd": {
+  "slug": "dark-horizon-aga-is-out-for-amiga-a-cyberpunk-anti-grav-race-04030bdd",
+  "title": "Dark Horizon AGA is out for Amiga! A cyberpunk anti-grav racer!",
+  "status": "ok",
+  "source": "feed",
+  "fallback": "feed_image",
+  "feed_image_url": "https://amitopia.com/wp-content/uploads/2026/10/dYhg7o-1.png",
+  "queries_tried": [
+   "dark horizon aga out",
+   "dark horizon aga",
+   "dark horizon",
+   "grav racer",
+   "dark racer",
+   "horizon aga",
+   "aga out",
+   "out amiga",
+   "amiga cyberpunk",
+   "cyberpunk anti",
+   "anti grav",
+   "horizon"
+  ],
+  "file": "images/dark-horizon-aga-is-out-for-amiga-a-cyberpunk-anti-grav-race-04030bdd/dYhg7o-1.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/dark-horizon-aga-is-out-for-amiga-a-cyberpunk-anti-grav-race-04030bdd/dYhg7o-1.jpg",
+  "commons_url": "https://amitopia.com/dark-horizon-aga-is-out-for-amiga-a-cyberpunk-anti-grav-racer/",
+  "license": "Source image",
+  "credit": "Image: Amitopia — Source image, via Amitopia",
+  "credit_parts": {
+   "credit": "Amitopia",
+   "license": "Source image",
+   "source_url": "https://amitopia.com/dark-horizon-aga-is-out-for-amiga-a-cyberpunk-anti-grav-racer/",
+   "source_label": "Amitopia"
+  },
+  "date_checked": "2026-12-17",
+  "width": 646,
+  "height": 409,
+  "bytes": 27395,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/dark-horizon-aga-is-out-for-amiga-a-cyberpunk-anti-grav-race-04030bdd/dYhg7o-1.jpg",
+  "variants": {
+   "800": {
+    "file": "images/dark-horizon-aga-is-out-for-amiga-a-cyberpunk-anti-grav-race-04030bdd/dYhg7o-1-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/dark-horizon-aga-is-out-for-amiga-a-cyberpunk-anti-grav-race-04030bdd/dYhg7o-1-800.jpg",
+    "width": 646,
+    "height": 409,
+    "bytes": 27395
+   },
+   "400": {
+    "file": "images/dark-horizon-aga-is-out-for-amiga-a-cyberpunk-anti-grav-race-04030bdd/dYhg7o-1-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/dark-horizon-aga-is-out-for-amiga-a-cyberpunk-anti-grav-race-04030bdd/dYhg7o-1-400.jpg",
+    "width": 400,
+    "height": 253,
+    "bytes": 15025
+   }
+  }
+ },
+ "darpa-awards-8-million-to-16-teams-for-mxo-pitch-day-60e13014": {
+  "slug": "darpa-awards-8-million-to-16-teams-for-mxo-pitch-day-60e13014",
+  "title": "DARPA awards $8 million to 16 teams for MXO Pitch Day",
+  "status": "no_match",
+  "queries_tried": [
+   "darpa awards million teams",
+   "darpa awards million",
+   "darpa awards",
+   "mxo pitch",
+   "darpa pitch",
+   "awards million",
+   "million teams",
+   "teams mxo",
+   "darpa",
+   "million"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "darpa-developed-cyber-planning-tech-transitions-to-u-s-cyber-544ecdd8": {
+  "slug": "darpa-developed-cyber-planning-tech-transitions-to-u-s-cyber-544ecdd8",
+  "title": "DARPA-developed cyber planning tech transitions to U.S. Cyber Command",
+  "status": "ok",
+  "source": "commons",
+  "query": "transitions command",
+  "relevance": {
+   "score": 2,
+   "shared_words": [
+    "command",
+    "transition"
+   ],
+   "shared_phrases": [],
+   "passed": true,
+   "reason": "shared: command, transition"
+  },
+  "file": "images/darpa-developed-cyber-planning-tech-transitions-to-u-s-cyber-544ecdd8/U.S.-Army-Command-Sgt.-Maj.-Gabriel-Cervantes-and-Marine-Corps-Master-Gunnery-Sg.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/darpa-developed-cyber-planning-tech-transitions-to-u-s-cyber-544ecdd8/U.S.-Army-Command-Sgt.-Maj.-Gabriel-Cervantes-and-Marine-Corps-Master-Gunnery-Sg.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AU.S._Army_Command_Sgt._Maj._Gabriel_Cervantes_and_Marine_Corps_Master_Gunnery_Sgt._Reginal_Jones%2C_both_with_NATO_Training_Mission_and_Combined_Security_Transition_Command-Afghanistan%2C_pose_for_a_photo_at_Camp_130506-A-CL397-261.jpg",
+  "license": "Public domain",
+  "credit": "Image: SGT Kent Redmond — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "SGT Kent Redmond",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AU.S._Army_Command_Sgt._Maj._Gabriel_Cervantes_and_Marine_Corps_Master_Gunnery_Sgt._Reginal_Jones%2C_both_with_NATO_Training_Mission_and_Combined_Security_Transition_Command-Afghanistan%2C_pose_for_a_photo_at_Camp_130506-A-CL397-261.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 800,
+  "bytes": 163502,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/darpa-developed-cyber-planning-tech-transitions-to-u-s-cyber-544ecdd8/U.S.-Army-Command-Sgt.-Maj.-Gabriel-Cervantes-and-Marine-Corps-Master-Gunnery-Sg.jpg",
+  "variants": {
+   "800": {
+    "file": "images/darpa-developed-cyber-planning-tech-transitions-to-u-s-cyber-544ecdd8/U.S.-Army-Command-Sgt.-Maj.-Gabriel-Cervantes-and-Marine-Corps-Master-Gunnery-Sg-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/darpa-developed-cyber-planning-tech-transitions-to-u-s-cyber-544ecdd8/U.S.-Army-Command-Sgt.-Maj.-Gabriel-Cervantes-and-Marine-Corps-Master-Gunnery-Sg-800.jpg",
+    "width": 800,
+    "height": 533,
+    "bytes": 86329
+   },
+   "400": {
+    "file": "images/darpa-developed-cyber-planning-tech-transitions-to-u-s-cyber-544ecdd8/U.S.-Army-Command-Sgt.-Maj.-Gabriel-Cervantes-and-Marine-Corps-Master-Gunnery-Sg-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/darpa-developed-cyber-planning-tech-transitions-to-u-s-cyber-544ecdd8/U.S.-Army-Command-Sgt.-Maj.-Gabriel-Cervantes-and-Marine-Corps-Master-Gunnery-Sg-400.jpg",
+    "width": 400,
+    "height": 266,
+    "bytes": 28304
+   }
+  }
+ },
+ "data-contracts-a90a597f": {
+  "slug": "data-contracts-a90a597f",
+  "title": "Data Contracts",
+  "status": "no_match",
+  "queries_tried": [
+   "data contracts",
+   "contracts"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "debian-apt-may-obsolete-some-repository-configurations-in-20-e4a6801b": {
+  "slug": "debian-apt-may-obsolete-some-repository-configurations-in-20-e4a6801b",
+  "title": "[$] Debian APT may obsolete some repository configurations in 2027",
+  "status": "ok",
+  "source": "commons",
+  "query": "debian apt",
+  "relevance": {
+   "score": 2,
+   "shared_words": [
+    "configuration",
+    "debian"
+   ],
+   "shared_phrases": [],
+   "passed": true,
+   "reason": "shared: configuration, debian"
+  },
+  "file": "images/debian-apt-may-obsolete-some-repository-configurations-in-20-e4a6801b/Debian-Installation-apt-Configuration-27.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/debian-apt-may-obsolete-some-repository-configurations-in-20-e4a6801b/Debian-Installation-apt-Configuration-27.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ADebian_Installation_apt_Configuration_27.jpg",
+  "license": "Public domain",
+  "credit": "Image: Akhilan — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Akhilan",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ADebian_Installation_apt_Configuration_27.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 800,
+  "height": 600,
+  "bytes": 11899,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/debian-apt-may-obsolete-some-repository-configurations-in-20-e4a6801b/Debian-Installation-apt-Configuration-27.jpg",
+  "variants": {
+   "800": {
+    "file": "images/debian-apt-may-obsolete-some-repository-configurations-in-20-e4a6801b/Debian-Installation-apt-Configuration-27-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/debian-apt-may-obsolete-some-repository-configurations-in-20-e4a6801b/Debian-Installation-apt-Configuration-27-800.jpg",
+    "width": 800,
+    "height": 600,
+    "bytes": 11899
+   },
+   "400": {
+    "file": "images/debian-apt-may-obsolete-some-repository-configurations-in-20-e4a6801b/Debian-Installation-apt-Configuration-27-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/debian-apt-may-obsolete-some-repository-configurations-in-20-e4a6801b/Debian-Installation-apt-Configuration-27-400.jpg",
+    "width": 400,
+    "height": 300,
+    "bytes": 5609
+   }
+  }
+ },
+ "decal-a-consistency-and-decomposition-theory-for-aspect-leve-2784d130": {
+  "slug": "decal-a-consistency-and-decomposition-theory-for-aspect-leve-2784d130",
+  "title": "DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation",
+  "status": "ok",
+  "source": "commons",
+  "query": "alignment evaluation",
+  "relevance": {
+   "score": 4,
+   "shared_words": [
+    "alignment",
+    "evaluation"
+   ],
+   "shared_phrases": [
+    "alignment evaluation"
+   ],
+   "passed": true,
+   "reason": "shared: alignment, evaluation, alignment evaluation"
+  },
+  "file": "images/decal-a-consistency-and-decomposition-theory-for-aspect-leve-2784d130/JWST-Telescope-alignment-evaluation-image-labeled.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/decal-a-consistency-and-decomposition-theory-for-aspect-leve-2784d130/JWST-Telescope-alignment-evaluation-image-labeled.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AJWST_Telescope_alignment_evaluation_image_labeled.jpg",
+  "license": "Public domain",
+  "credit": "Image: NASA/STScI — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "NASA/STScI",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AJWST_Telescope_alignment_evaluation_image_labeled.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 758,
+  "bytes": 55725,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/decal-a-consistency-and-decomposition-theory-for-aspect-leve-2784d130/JWST-Telescope-alignment-evaluation-image-labeled.jpg",
+  "variants": {
+   "800": {
+    "file": "images/decal-a-consistency-and-decomposition-theory-for-aspect-leve-2784d130/JWST-Telescope-alignment-evaluation-image-labeled-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/decal-a-consistency-and-decomposition-theory-for-aspect-leve-2784d130/JWST-Telescope-alignment-evaluation-image-labeled-800.jpg",
+    "width": 800,
+    "height": 505,
+    "bytes": 31138
+   },
+   "400": {
+    "file": "images/decal-a-consistency-and-decomposition-theory-for-aspect-leve-2784d130/JWST-Telescope-alignment-evaluation-image-labeled-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/decal-a-consistency-and-decomposition-theory-for-aspect-leve-2784d130/JWST-Telescope-alignment-evaluation-image-labeled-400.jpg",
+    "width": 400,
+    "height": 252,
+    "bytes": 10970
+   }
+  }
+ },
+ "december-8-birthday-horoscope-2026-589ae430": {
+  "slug": "december-8-birthday-horoscope-2026-589ae430",
+  "title": "December 8 Birthday Horoscope 2026",
+  "status": "ok",
+  "source": "commons",
+  "query": "december",
+  "relevance": {
+   "score": 1,
+   "shared_words": [
+    "december"
+   ],
+   "shared_phrases": [],
+   "passed": true,
+   "reason": "shared: december"
+  },
+  "file": "images/december-8-birthday-horoscope-2026-589ae430/December-Chambers-Book-of-Days.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/december-8-birthday-horoscope-2026-589ae430/December-Chambers-Book-of-Days.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ADecember_-_Chambers%27_Book_of_Days.jpg",
+  "license": "Public domain",
+  "credit": "Image: Unknown authorUnknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ADecember_-_Chambers%27_Book_of_Days.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 1358,
+  "bytes": 544269,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/december-8-birthday-horoscope-2026-589ae430/December-Chambers-Book-of-Days.jpg",
+  "variants": {
+   "800": {
+    "file": "images/december-8-birthday-horoscope-2026-589ae430/December-Chambers-Book-of-Days-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/december-8-birthday-horoscope-2026-589ae430/December-Chambers-Book-of-Days-800.jpg",
+    "width": 800,
+    "height": 905,
+    "bytes": 282582
+   },
+   "400": {
+    "file": "images/december-8-birthday-horoscope-2026-589ae430/December-Chambers-Book-of-Days-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/december-8-birthday-horoscope-2026-589ae430/December-Chambers-Book-of-Days-400.jpg",
+    "width": 400,
+    "height": 452,
+    "bytes": 77515
+   }
+  }
+ },
+ "december-9-birthday-horoscope-2026-877ee00d": {
+  "slug": "december-9-birthday-horoscope-2026-877ee00d",
+  "title": "December 9 Birthday Horoscope 2026",
+  "status": "ok",
+  "source": "commons",
+  "query": "december",
+  "relevance": {
+   "score": 1,
+   "shared_words": [
+    "december"
+   ],
+   "shared_phrases": [],
+   "passed": true,
+   "reason": "shared: december"
+  },
+  "file": "images/december-9-birthday-horoscope-2026-877ee00d/December-Chambers-Book-of-Days.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/december-9-birthday-horoscope-2026-877ee00d/December-Chambers-Book-of-Days.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ADecember_-_Chambers%27_Book_of_Days.jpg",
+  "license": "Public domain",
+  "credit": "Image: Unknown authorUnknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ADecember_-_Chambers%27_Book_of_Days.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 1358,
+  "bytes": 544269,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/december-9-birthday-horoscope-2026-877ee00d/December-Chambers-Book-of-Days.jpg",
+  "variants": {
+   "800": {
+    "file": "images/december-9-birthday-horoscope-2026-877ee00d/December-Chambers-Book-of-Days-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/december-9-birthday-horoscope-2026-877ee00d/December-Chambers-Book-of-Days-800.jpg",
+    "width": 800,
+    "height": 905,
+    "bytes": 282582
+   },
+   "400": {
+    "file": "images/december-9-birthday-horoscope-2026-877ee00d/December-Chambers-Book-of-Days-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/december-9-birthday-horoscope-2026-877ee00d/December-Chambers-Book-of-Days-400.jpg",
+    "width": 400,
+    "height": 452,
+    "bytes": 77515
+   }
+  }
+ },
+ "decoding-multimode-gottesman-kitaev-preskill-codes-with-nois-b12ccb55": {
+  "slug": "decoding-multimode-gottesman-kitaev-preskill-codes-with-nois-b12ccb55",
+  "title": "Decoding Multimode Gottesman-Kitaev-Preskill Codes with Noisy Auxiliary States",
+  "status": "ok",
+  "source": "feed",
+  "fallback": "feed_image",
+  "feed_image_url": "https://quantum-journal.org/wp-content/uploads/2026/11/quantum_website_figure.png",
+  "queries_tried": [
+   "decoding multimode gottesman kitaev",
+   "decoding multimode gottesman",
+   "decoding multimode",
+   "auxiliary states",
+   "decoding states",
+   "multimode gottesman",
+   "gottesman kitaev",
+   "kitaev preskill",
+   "preskill codes",
+   "codes noisy",
+   "noisy auxiliary",
+   "decoding"
+  ],
+  "file": "images/decoding-multimode-gottesman-kitaev-preskill-codes-with-nois-b12ccb55/quantum_website_figure.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/decoding-multimode-gottesman-kitaev-preskill-codes-with-nois-b12ccb55/quantum_website_figure.jpg",
+  "commons_url": "https://quantum-journal.org/papers/q-2026-11-27-2286/",
+  "license": "Source image",
+  "credit": "Image: Quantum (journal) — Source image, via Quantum (journal)",
+  "credit_parts": {
+   "credit": "Quantum (journal)",
+   "license": "Source image",
+   "source_url": "https://quantum-journal.org/papers/q-2026-11-27-2286/",
+   "source_label": "Quantum (journal)"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 600,
+  "bytes": 51012,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/decoding-multimode-gottesman-kitaev-preskill-codes-with-nois-b12ccb55/quantum_website_figure.jpg",
+  "variants": {
+   "800": {
+    "file": "images/decoding-multimode-gottesman-kitaev-preskill-codes-with-nois-b12ccb55/quantum_website_figure-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/decoding-multimode-gottesman-kitaev-preskill-codes-with-nois-b12ccb55/quantum_website_figure-800.jpg",
+    "width": 800,
+    "height": 400,
+    "bytes": 31517
+   },
+   "400": {
+    "file": "images/decoding-multimode-gottesman-kitaev-preskill-codes-with-nois-b12ccb55/quantum_website_figure-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/decoding-multimode-gottesman-kitaev-preskill-codes-with-nois-b12ccb55/quantum_website_figure-400.jpg",
+    "width": 400,
+    "height": 200,
+    "bytes": 12745
+   }
+  }
+ },
+ "der-cfel-grundstein-ist-gelegt-7586fbb3": {
+  "slug": "der-cfel-grundstein-ist-gelegt-7586fbb3",
+  "title": "Der CFEL-Grundstein ist gelegt",
+  "status": "no_match",
+  "queries_tried": [
+   "cfel grundstein ist gelegt",
+   "cfel grundstein ist",
+   "cfel grundstein",
+   "ist gelegt",
+   "cfel gelegt",
+   "grundstein ist",
+   "grundstein"
+  ],
+  "date_checked": "2026-12-17"
+ },
+ "desperate-housewives-ending-explained-62d3f7a4": {
+  "slug": "desperate-housewives-ending-explained-62d3f7a4",
+  "title": "Desperate Housewives Ending, Explained",
+  "status": "ok",
+  "source": "commons",
+  "query": "housewives",
+  "relevance": {
+   "score": 4,
+   "shared_words": [
+    "desperate",
+    "housewive"
+   ],
+   "shared_phrases": [
+    "desperate housewive"
+   ],
+   "passed": true,
+   "reason": "shared: desperate, housewive, desperate housewive"
+  },
+  "file": "images/desperate-housewives-ending-explained-62d3f7a4/Desperate-Housewives-Logo-format-3-1-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/desperate-housewives-ending-explained-62d3f7a4/Desperate-Housewives-Logo-format-3-1-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ADesperate_Housewives_Logo_%28format_3-1%29.png",
+  "license": "Public domain",
+  "credit": "Image: Voir le fichier source — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Voir le fichier source",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ADesperate_Housewives_Logo_%28format_3-1%29.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 399,
+  "bytes": 47233,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/desperate-housewives-ending-explained-62d3f7a4/Desperate-Housewives-Logo-format-3-1-.jpg",
+  "variants": {
+   "800": {
+    "file": "images/desperate-housewives-ending-explained-62d3f7a4/Desperate-Housewives-Logo-format-3-1--800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/desperate-housewives-ending-explained-62d3f7a4/Desperate-Housewives-Logo-format-3-1--800.jpg",
+    "width": 800,
+    "height": 266,
+    "bytes": 30541
+   },
+   "400": {
+    "file": "images/desperate-housewives-ending-explained-62d3f7a4/Desperate-Housewives-Logo-format-3-1--400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/desperate-housewives-ending-explained-62d3f7a4/Desperate-Housewives-Logo-format-3-1--400.jpg",
+    "width": 400,
+    "height": 133,
+    "bytes": 14614
+   }
+  }
+ },
+ "development-of-a-web-based-clinical-decision-support-tool-fo-48b8419e": {
+  "slug": "development-of-a-web-based-clinical-decision-support-tool-fo-48b8419e",
+  "title": "Development of a web-based clinical decision-support tool for implementing pharmacogenetic recommendation: geneXmedica",
+  "status": "ok",
+  "source": "commons",
+  "query": "clinical decision",
+  "relevance": {
+   "score": 4,
+   "shared_words": [
+    "clinical",
+    "decision"
+   ],
+   "shared_phrases": [
+    "clinical decision"
+   ],
+   "passed": true,
+   "reason": "shared: clinical, decision, clinical decision"
+  },
+  "file": "images/development-of-a-web-based-clinical-decision-support-tool-fo-48b8419e/Figure-3-Types-of-sensors-used-in-wearables-for-clinical-decision-making-5569555.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/development-of-a-web-based-clinical-decision-support-tool-fo-48b8419e/Figure-3-Types-of-sensors-used-in-wearables-for-clinical-decision-making-5569555.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AFigure_3_Types_of_sensors_used_in_wearables_for_clinical_decision-making_%2855695556531%29.jpg",
+  "license": "Public domain",
+  "credit": "Image: U.S. GAO — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "U.S. GAO",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AFigure_3_Types_of_sensors_used_in_wearables_for_clinical_decision-making_%2855695556531%29.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1024,
+  "height": 937,
+  "bytes": 124303,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/development-of-a-web-based-clinical-decision-support-tool-fo-48b8419e/Figure-3-Types-of-sensors-used-in-wearables-for-clinical-decision-making-5569555.jpg",
+  "variants": {
+   "800": {
+    "file": "images/development-of-a-web-based-clinical-decision-support-tool-fo-48b8419e/Figure-3-Types-of-sensors-used-in-wearables-for-clinical-decision-making-5569555-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/development-of-a-web-based-clinical-decision-support-tool-fo-48b8419e/Figure-3-Types-of-sensors-used-in-wearables-for-clinical-decision-making-5569555-800.jpg",
+    "width": 800,
+    "height": 732,
+    "bytes": 86250
+   },
+   "400": {
+    "file": "images/development-of-a-web-based-clinical-decision-support-tool-fo-48b8419e/Figure-3-Types-of-sensors-used-in-wearables-for-clinical-decision-making-5569555-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/development-of-a-web-based-clinical-decision-support-tool-fo-48b8419e/Figure-3-Types-of-sensors-used-in-wearables-for-clinical-decision-making-5569555-400.jpg",
+    "width": 400,
+    "height": 366,
+    "bytes": 30941
+   }
+  }
+ },
+ "development-of-an-integrated-bioprocess-for-the-large-scale-1ce38528": {
+  "slug": "development-of-an-integrated-bioprocess-for-the-large-scale-1ce38528",
+  "title": "Development of an integrated bioprocess for the large-scale production and purification of rubella virus-like particles for use in diagnostic applications",
+  "status": "ok",
+  "source": "commons",
+  "query": "large scale",
+  "relevance": {
+   "score": 4,
+   "shared_words": [
+    "large",
+    "scale"
+   ],
+   "shared_phrases": [
+    "large scale"
+   ],
+   "passed": true,
+   "reason": "shared: large, scale, large scale"
+  },
+  "file": "images/development-of-an-integrated-bioprocess-for-the-large-scale-1ce38528/Large-scale-structure-of-normal-matter-heic0701d-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/development-of-an-integrated-bioprocess-for-the-large-scale-1ce38528/Large-scale-structure-of-normal-matter-heic0701d-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ALarge_scale_structure_of_normal_matter_%28heic0701d%29.jpg",
+  "license": "Public domain",
+  "credit": "Image: NASA, ESA and R. Massey (California Institute of Technology) — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "NASA, ESA and R. Massey (California Institute of Technology)",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ALarge_scale_structure_of_normal_matter_%28heic0701d%29.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 1163,
+  "bytes": 100978,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/development-of-an-integrated-bioprocess-for-the-large-scale-1ce38528/Large-scale-structure-of-normal-matter-heic0701d-.jpg",
+  "variants": {
+   "800": {
+    "file": "images/development-of-an-integrated-bioprocess-for-the-large-scale-1ce38528/Large-scale-structure-of-normal-matter-heic0701d--800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/development-of-an-integrated-bioprocess-for-the-large-scale-1ce38528/Large-scale-structure-of-normal-matter-heic0701d--800.jpg",
+    "width": 800,
+    "height": 775,
+    "bytes": 60361
+   },
+   "400": {
+    "file": "images/development-of-an-integrated-bioprocess-for-the-large-scale-1ce38528/Large-scale-structure-of-normal-matter-heic0701d--400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/development-of-an-integrated-bioprocess-for-the-large-scale-1ce38528/Large-scale-structure-of-normal-matter-heic0701d--400.jpg",
+    "width": 400,
+    "height": 387,
+    "bytes": 25403
+   }
+  }
+ },
+ "diagnosed-but-not-prevented-inpatient-advanced-hiv-disease-c-13aeada8": {
+  "slug": "diagnosed-but-not-prevented-inpatient-advanced-hiv-disease-c-13aeada8",
+  "title": "Diagnosed but not prevented: Inpatient advanced HIV disease care gaps among trial enrollees at a South African referral hospital",
+  "status": "ok",
+  "source": "feed",
+  "fallback": "feed_image",
+  "feed_image_url": "https://opengraph.plos.org/doi/10.1371/journal.pgph.0007681/og_image.jpg",
+  "queries_tried": [
+   "diagnosed prevented inpatient advanced",
+   "diagnosed prevented inpatient",
+   "diagnosed prevented",
+   "referral hospital",
+   "diagnosed hospital",
+   "inpatient advanced hiv",
+   "inpatient advanced",
+   "prevented inpatient",
+   "advanced hiv",
+   "hiv disease",
+   "disease care",
+   "care gaps"
+  ],
+  "file": "images/diagnosed-but-not-prevented-inpatient-advanced-hiv-disease-c-13aeada8/og_image.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/diagnosed-but-not-prevented-inpatient-advanced-hiv-disease-c-13aeada8/og_image.jpg",
+  "commons_url": "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0007681",
+  "license": "Source image",
+  "credit": "Image: PLOS — Source image, via PLOS",
+  "credit_parts": {
+   "credit": "PLOS",
+   "license": "Source image",
+   "source_url": "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0007681",
+   "source_label": "PLOS"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 600,
+  "bytes": 28555,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/diagnosed-but-not-prevented-inpatient-advanced-hiv-disease-c-13aeada8/og_image.jpg",
+  "variants": {
+   "800": {
+    "file": "images/diagnosed-but-not-prevented-inpatient-advanced-hiv-disease-c-13aeada8/og_image-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/diagnosed-but-not-prevented-inpatient-advanced-hiv-disease-c-13aeada8/og_image-800.jpg",
+    "width": 800,
+    "height": 400,
+    "bytes": 16477
+   },
+   "400": {
+    "file": "images/diagnosed-but-not-prevented-inpatient-advanced-hiv-disease-c-13aeada8/og_image-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/diagnosed-but-not-prevented-inpatient-advanced-hiv-disease-c-13aeada8/og_image-400.jpg",
+    "width": 400,
+    "height": 200,
+    "bytes": 6201
+   }
+  }
+ },
+ "diagnosing-and-overcoming-performance-limits-of-composite-el-11cb7110": {
+  "slug": "diagnosing-and-overcoming-performance-limits-of-composite-el-11cb7110",
+  "title": "Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory",
+  "status": "ok",
+  "source": "commons",
+  "query": "all solid",
+  "relevance": {
+   "score": 3,
+   "shared_words": [
+    "solid"
+   ],
+   "shared_phrases": [
+    "all solid"
+   ],
+   "passed": true,
+   "reason": "shared: solid, all solid"
+  },
+  "file": "images/diagnosing-and-overcoming-performance-limits-of-composite-el-11cb7110/All-That-Is-Solid-Melts-Into-Air-by-Marshall-Berman.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/diagnosing-and-overcoming-performance-limits-of-composite-el-11cb7110/All-That-Is-Solid-Melts-Into-Air-by-Marshall-Berman.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A%22All_That_Is_Solid_Melts_Into_Air%22%2C_by_Marshall_Berman.jpg",
+  "license": "Public domain",
+  "credit": "Image: Jacket design by John and Mary Condon — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Jacket design by John and Mary Condon",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3A%22All_That_Is_Solid_Melts_Into_Air%22%2C_by_Marshall_Berman.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17",
+  "width": 1200,
+  "height": 1857,
+  "bytes": 761066,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/diagnosing-and-overcoming-performance-limits-of-composite-el-11cb7110/All-That-Is-Solid-Melts-Into-Air-by-Marshall-Berman.jpg",
+  "variants": {
+   "800": {
+    "file": "images/diagnosing-and-overcoming-performance-limits-of-composite-el-11cb7110/All-That-Is-Solid-Melts-Into-Air-by-Marshall-Berman-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/diagnosing-and-overcoming-performance-limits-of-composite-el-11cb7110/All-That-Is-Solid-Melts-Into-Air-by-Marshall-Berman-800.jpg",
+    "width": 800,
+    "height": 1238,
+    "bytes": 360451
+   },
+   "400": {
+    "file": "images/diagnosing-and-overcoming-performance-limits-of-composite-el-11cb7110/All-That-Is-Solid-Melts-Into-Air-by-Marshall-Berman-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/diagnosing-and-overcoming-performance-limits-of-composite-el-11cb7110/All-That-Is-Solid-Melts-Into-Air-by-Marshall-Berman-400.jpg",
+    "width": 400,
+    "height": 619,
+    "bytes": 81986
+   }
+  }
+ },
+ "diagnosing-chagas-disease-in-2026-scenario-specific-algorith-0e0b5306": {
+  "slug": "diagnosing-chagas-disease-in-2026-scenario-specific-algorith-0e0b5306",
+  "title": "Diagnosing Chagas disease in 2026: Scenario-specific algorithms, validation gaps, and emerging tools",
+  "status": "ok",
+  "source": "feed",
+  "fallback": "feed_image",
+  "feed_image_url": "https://journals.plos.org/plosntds/article/figure/image?id=10.1371/journal.pntd.0014910.g002&size=inline",
+  "queries_tried": [
+   "diagnosing chagas disease scenario",
+   "diagnosing chagas disease",
+   "diagnosing chagas",
+   "emerging tools",
+   "diagnosing tools",
+   "scenario specific algorithms",
+   "scenario specific",
+   "chagas disease",
+   "disease scenario",
+   "specific algorithms",
+   "algorithms validation",
+   "validation gaps"
+  ],
+  "file": "images/diagnosing-chagas-disease-in-2026-scenario-specific-algorith-0e0b5306/image.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/diagnosing-chagas-disease-in-2026-scenario-specific-algorith-0e0b5306/image.jpg",
+  "commons_url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014910",
+  "license": "Source image",
+  "credit": "Image: PLOS — Source image, via PLOS",
+  "credit_parts": {
+   "credit": "PLOS",
+   "license": "Source image",
+   "source_url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014910",
+   "source_label": "PLOS"
+  },
+  "date_checked": "2026-12-17",
+  "width": 320,
+  "height": 167,
+  "bytes": 10585,
+  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/diagnosing-chagas-disease-in-2026-scenario-specific-algorith-0e0b5306/image.jpg",
+  "variants": {
+   "800": {
+    "file": "images/diagnosing-chagas-disease-in-2026-scenario-specific-algorith-0e0b5306/image-800.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/diagnosing-chagas-disease-in-2026-scenario-specific-algorith-0e0b5306/image-800.jpg",
+    "width": 320,
+    "height": 167,
+    "bytes": 10585
+   },
+   "400": {
+    "file": "images/diagnosing-chagas-disease-in-2026-scenario-specific-algorith-0e0b5306/image-400.jpg",
+    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/diagnosing-chagas-disease-in-2026-scenario-specific-algorith-0e0b5306/image-400.jpg",
+    "width": 320,
+    "height": 167,
+    "bytes": 10585
+   }
+  }
  }
 }

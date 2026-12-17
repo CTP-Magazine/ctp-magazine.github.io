@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal
 site: "https://journals.plos.org/ploscompbiol/"
 teaser: "by Wenjun Zhao, Danica J. Sutherland, Khanh Dao Duc"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/correction-fast-and-interpretable-quantification-of-biologic-f0b457ea/image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014993"
+image_source_label: "PLOS"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/ploscompbiol/">PLOS</a> &middot; December 1, 2026 &middot; via PLOS Computational Biology</p>
 

@@ -9,6 +9,12 @@ original_url: "https://lwn.net/Articles/1108845/"
 site: "https://lwn.net/headlines/"
 teaser: "A critical security flaw (CVE-2026-109518) was recently discovered in Debian's Advanced Package Tool (APT) that could have allowed the installation of an attacker-controlled package, resulting in remote-code execution. While that was quickly patched, the vulnerability has prompted APT maintainer, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/debian-apt-may-obsolete-some-repository-configurations-in-20-e4a6801b/Debian-Installation-apt-Configuration-27.jpg"
+image_credit: "Akhilan"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ADebian_Installation_apt_Configuration_27.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://lwn.net/headlines/">LWN.net</a> &middot; December 8, 2026 &middot; via LWN.net</p>
 

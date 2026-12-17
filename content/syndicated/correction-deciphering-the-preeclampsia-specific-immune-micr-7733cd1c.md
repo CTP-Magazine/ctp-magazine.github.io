@@ -9,6 +9,12 @@ original_url: "https://elifesciences.org/articles/113687"
 site: "https://elifesciences.org/"
 teaser: ""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/correction-deciphering-the-preeclampsia-specific-immune-micr-7733cd1c/Specific-immune-response-rus-.jpg"
+image_credit: "Dirkb"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASpecific_immune_response_%28rus%29.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://elifesciences.org/">eLife</a> &middot; November 17, 2026 &middot; via eLife — Medicine</p>
 

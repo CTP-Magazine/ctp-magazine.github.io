@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fbioe.2026.2005352"
 site: "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/"
 teaser: "Rubella virus-like particles (VLPs) represent a promising alternative to native viral antigens for serological assays, provided that scalable production and purification processes can be established. This study aimed to develop an integrated process for rubella VLP production, purification and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/development-of-an-integrated-bioprocess-for-the-large-scale-1ce38528/Large-scale-structure-of-normal-matter-heic0701d-.jpg"
+image_credit: "NASA, ESA and R. Massey (California Institute of Technology)"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALarge_scale_structure_of_normal_matter_%28heic0701d%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/bioengineering-and-biotechnology/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Bioengineering and Biotechnology</p>
 

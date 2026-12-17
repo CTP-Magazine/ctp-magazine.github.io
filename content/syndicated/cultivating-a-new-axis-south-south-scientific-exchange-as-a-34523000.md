@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/sustainabilitytransformation/article?id
 site: "https://journals.plos.org/sustainabilitytransformation/"
 teaser: "by Takwi Solange Ndzeshala, Ngone Abwe Mercy, Deneke Darcho, Aman Desta, Ngosong Christopher, Bettina Eichler-Löbermann, Dong-Gill Kim"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/cultivating-a-new-axis-south-south-scientific-exchange-as-a-34523000/Triennial-scientific-exchange-with-delegation-from-Peoples-Republic-of-China-512.jpg"
+image_credit: "USFWS Mountain Prairie"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ATriennial_scientific_exchange_with_delegation_from_Peoples_Republic_of_China_%2851234210851%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/sustainabilitytransformation/">PLOS</a> &middot; November 23, 2026 &middot; via PLOS Sustainability and Transformation</p>
 

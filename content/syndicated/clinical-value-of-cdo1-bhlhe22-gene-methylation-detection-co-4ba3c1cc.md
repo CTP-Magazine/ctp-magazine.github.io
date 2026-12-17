@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fgene.2026.1976865"
 site: "https://www.frontiersin.org/journals/genetics/"
 teaser: "ObjectiveThe present work explored the clinical value of a screening regimen that pairs TVS with CDO1/BHLHE22 gene methylation measurement for the early recognition of both endometrial cancer and atypical hyperplasia. To assess the importance of combined screening strategies in enhancing early …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/clinical-value-of-cdo1-bhlhe22-gene-methylation-detection-co-4ba3c1cc/Colorectal-Cancer-Screening-in-the-US-2008.jpg"
+image_credit: "CDC"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AColorectal_Cancer_Screening_in_the_US_2008.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/genetics/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Genetics</p>
 

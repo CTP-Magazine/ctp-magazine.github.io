@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fenrg.2026.2029348"
 site: "https://www.frontiersin.org/journals/energy-research/"
 teaser: "IntroductionVirtual admittance control is widely used in grid-forming static var generators (GFM-SVGs). Under asymmetrical faults, the output current and modulation voltage needed to realize prescribed positive- and negative-sequence admittances depend on both terminal sequence voltages. This …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/common-feasible-region-based-positive-and-negative-sequence-57c013be/German-map-of-Kashmir-and-surrounding-region-by-Weimar-based-on-Gentil-1802.jpg"
+image_credit: "See description"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AGerman_map_of_Kashmir_and_surrounding_region%2C_by_Weimar%2C_based_on_Gentil%2C_1802.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/energy-research/">Frontiers Media</a> &middot; December 1, 2026 &middot; via Frontiers in Energy Research</p>
 

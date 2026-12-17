@@ -9,6 +9,12 @@ original_url: "https://cafeastrology.com/birthday/december9-2026.html"
 site: "https://cafeastrology.com/"
 teaser: "December 9th Birthday Horoscope 2026-2027 MORE BIRTHDAYS If Today is Your Birthday: December 9th The Year Ahead Forecast for December 2026 to December 2027 If You Were Born Today, December 9: While you tend to portray a strong and determined person, and for the most part, you do fit the role, some …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/december-9-birthday-horoscope-2026-877ee00d/December-Chambers-Book-of-Days.jpg"
+image_credit: "Unknown authorUnknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ADecember_-_Chambers%27_Book_of_Days.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://cafeastrology.com/">Cafe Astrology</a> &middot; December 9, 2026 &middot; via Cafe Astrology</p>
 

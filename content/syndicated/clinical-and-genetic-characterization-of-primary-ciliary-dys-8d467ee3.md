@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/plosmedicine/article?id=10.1371/journal
 site: "https://journals.plos.org/plosmedicine/"
 teaser: "by Chunxiao Huo, Yuan Jiang, Ting Luo, Siwei Yang, Junhua Xia, Huixian Li, Feng Yang, Lei Wu, Xiaofen Tao, Zhimin Chen, Youhang Zhou, Lingshu Jia, Weize Xu, Lanfang Tang, Zhigang Liu, Tianhua Zhou, Shanshan Xie Background Primary ciliary dyskinesia (PCD) is a rare inherited disorder of motile cilia …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/clinical-and-genetic-characterization-of-primary-ciliary-dys-8d467ee3/This-backlit-photo-of-SOFIA-s-infrared-telescope-during-characterization-testing.jpg"
+image_credit: "NASA Armstrong Flight Research Center / NASA/Tom Tschida"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AThis_backlit_photo_of_SOFIA%27s_infrared_telescope_during_characterization_testing_shows_the_cell-like_construction_of_the_telescope%27s_2_5-meter_primary_mirror_%28ED08-0067-10%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/plosmedicine/">PLOS</a> &middot; December 8, 2026 &middot; via PLOS Medicine</p>
 

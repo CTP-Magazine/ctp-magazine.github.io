@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fmed.2026.2017848"
 site: "https://www.frontiersin.org/journals/medicine/"
 teaser: "BackgroundPharmacogenetics supports personalized medicine by using genetic information to guide medication selection and dosing. However, translating pharmacogenetic guidelines into clinical practice can be challenging because recommendations must be retrieved and interpreted for specific …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/development-of-a-web-based-clinical-decision-support-tool-fo-48b8419e/Figure-3-Types-of-sensors-used-in-wearables-for-clinical-decision-making-5569555.jpg"
+image_credit: "U.S. GAO"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFigure_3_Types_of_sensors_used_in_wearables_for_clinical_decision-making_%2855695556531%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/medicine/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Medicine</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fphy.2026.1961219"
 site: "https://www.frontiersin.org/journals/physics/"
 teaser: "IntroductionCorporate financial health assessment requires bankruptcy-risk screening at the firm level and the interpretable analysis of system-wide stress.MethodsEvoCasc-MDFN connects reconstructed terminal-fiscal-year screening to conditional stress testing through annual multilayer accounting …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/corporate-financial-health-assessment-and-bankruptcy-risk-pr-d5ce1538/Complex-adaptive-system-theory.jpg"
+image_credit: "Wikimedia Commons contributor"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AComplex_adaptive_system_theory.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/physics/">Frontiers Media</a> &middot; December 4, 2026 &middot; via Frontiers in Physics</p>
 

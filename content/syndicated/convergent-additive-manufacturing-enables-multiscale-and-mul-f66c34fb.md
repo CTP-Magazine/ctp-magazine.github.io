@@ -9,6 +9,12 @@ original_url: "https://arxiv.org/abs/2612.08031"
 site: "https://arxiv.org/"
 teaser: "arXiv:2612.08031v1 Announce Type: new Abstract: Additive manufacturing (AM) of functional devices increasingly requires the integration of complex 3D architectures, dissimilar materials, microscale features, and embedded functionalities, which is difficult to achieve using any single AM method. …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/convergent-additive-manufacturing-enables-multiscale-and-mul-f66c34fb/arxiv-logo-fb.jpg"
+image_credit: "arXiv / Cornell"
+image_license: "Source image"
+image_source_url: "https://arxiv.org/abs/2612.08031"
+image_source_label: "arXiv / Cornell"
+
 ---
 <p class="synd-byline">From <a href="https://arxiv.org/">arXiv / Cornell</a> &middot; December 8, 2026 &middot; via arXiv — Computer Science, Robotics (cs.RO)</p>
 

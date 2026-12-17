@@ -9,6 +9,12 @@ original_url: "https://quantum-journal.org/papers/q-2026-11-27-2286/"
 site: "https://quantum-journal.org/"
 teaser: "Quantum 10, 2286 (2026). https://doi.org/10.22331/q-2026-11-27-2286 In order to achieve fault-tolerant quantum computing, we make use of quantum error correction schemes designed to protect the logical information of the system from decoherence. A promising way to preserve such information is to …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/decoding-multimode-gottesman-kitaev-preskill-codes-with-nois-b12ccb55/quantum_website_figure.jpg"
+image_credit: "Quantum (journal)"
+image_license: "Source image"
+image_source_url: "https://quantum-journal.org/papers/q-2026-11-27-2286/"
+image_source_label: "Quantum (journal)"
+
 ---
 <p class="synd-byline">From <a href="https://quantum-journal.org/">Quantum (journal)</a> &middot; November 27, 2026 &middot; via Quantum</p>
 

@@ -9,6 +9,12 @@ original_url: "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-comp
 site: "https://news.mit.edu/"
 teaser: "The United States has the highest maternal mortality rate across high-income nations. That number is especially pronounced in marginalized groups across the U.S. Now, as artificial intelligence tools are being rolled out in hospitals across the nation for purposes like note-taking and suggesting …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/could-ai-be-used-to-predict-pregnancy-complications-21b1d63d/mit-jameel-clinic-pregnancy.jpg"
+image_credit: "MIT News"
+image_license: "Source image"
+image_source_url: "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
+image_source_label: "MIT News"
+
 ---
 <p class="synd-byline">From <a href="https://news.mit.edu/">MIT News</a> &middot; December 3, 2026 &middot; via MIT News — Artificial Intelligence</p>
 
