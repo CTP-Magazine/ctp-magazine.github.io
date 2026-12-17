@@ -1,0 +1,17 @@
+---
+title: "Insurer participation without relational repair: insurer joinder and the judicial refusal of non-monetary relief in Chinese sports injury adjudication, 2010–2024"
+date: 2026-12-17T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Public Health"
+topic: medicine-biotechnology
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fpubh.2026.2006060"
+site: "https://www.frontiersin.org/journals/public-health/"
+teaser: "BackgroundHow institutions respond to injury shapes the incentives to prevent it, yet injury research concentrates on regulation before harm. China's dispute resolution tradition, the \"Fengqiao model,\" promises what we term relational repair: compensation embedded in restored relationships rather …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/public-health/">Frontiers Media</a> &middot; December 17, 2026 &middot; via Frontiers in Public Health</p>
+
+BackgroundHow institutions respond to injury shapes the incentives to prevent it, yet injury research concentrates on regulation before harm. China’s dispute resolution tradition, the “Fengqiao model,” promises what we term relational repair: compensation embedded in restored relationships rather than money alone. Liability insurance expands in parallel and may compete with this repertoire rather than extend it, though rarely tested.MethodsWe analysed all published Chinese judicial decisions on sports injury disputes: 1,428 decisions, 2010–2024. Causes of action were retrieved across successive catalogue versions and screened for sport context. Indicator coding used structured record fields; three demand-side quantities required zone-restricted extraction. Trends were tested with Cochran–Armitage and segment-wise logistic models; associations with chi-square tests and multivariable logistic regression, with cluster-robust, first-instance-only and re-coded sensitivity analyses.ResultsInsurer joinder rose from 4.8% of decisions in 2014–2017 to 14.1% in 2020–2024 (Cochran–Armitage z = 4.675, p < 0.0001). The rise was a step, not a slope: no trend in 2014–2017 (B = −0.137, p = 0.417), a positive slope in 2018–2024 (B = 0.110, p = 0.037), and a significant 2017-to-2018 step (3.4% vs. 10.8%, χ2 = 6.205, p = 0.013). Provincial variation exceeded the trend (χ2 = 102.54, p < 0.0001, Cramér’s V = 0.30), with joinder rising after 2018 in 13 of the 20 provinces contributing at least five decisions per period. School involvement was the strongest predictor (17.9% vs. 6.2%; adjusted OR 4.776, 95% CI 3.021–7.551). Two of the four Fengqiao indicators are frame-constrained. Non-monetary relief was sought in 23 decisions (1.61%), refused in 17 and granted in 1.ConclusionResponsibility socialisation in Chinese sports injury adjudication has proceeded along a monetary route, unevenly, as joinder practice shifted rather than cover diffused. Where compensation is awarded the relational repertoire is unavailable: plaintiffs ask for it, courts refuse it on doctrinal grounds. We cannot observe disputes resolved before adjudication and do not claim the two are substitutes. Because remedies acknowledging fault are those most tied to recurrence, their unavailability is a prevention gap as much as a compensation gap.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/public-health/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fpubh.2026.2006060">Frontiers Media</a>.</p>

@@ -1,0 +1,17 @@
+---
+title: "Traditional Chinese medicine formulas added to conventional treatment for limb dysfunction during recovery from ischemic stroke: a systematic review and Bayesian network meta-analysis"
+date: 2026-12-17T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Neurology"
+topic: psychology-neuroscience
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fneur.2026.1928158"
+site: "https://www.frontiersin.org/journals/neurology/"
+teaser: "BackgroundLimb dysfunction after ischemic stroke can limit functional independence during recovery. Oral traditional Chinese medicine (TCM) formulas are used alongside conventional treatment, but direct comparisons between formulas are limited. This systematic review evaluates motor function and …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/neurology/">Frontiers Media</a> &middot; December 17, 2026 &middot; via Frontiers in Neurology</p>
+
+BackgroundLimb dysfunction after ischemic stroke can limit functional independence during recovery. Oral traditional Chinese medicine (TCM) formulas are used alongside conventional treatment, but direct comparisons between formulas are limited. This systematic review evaluates motor function and activities of daily living using network meta-analysis (NMA) and summarizes spasticity outcomes narratively.MethodsEligible randomized trials were identified by checking the primary reports. Bayesian random-effects models separately analyzed verified treatment-end FMA motor-total, upper-limb, lower-limb, BI and MBI outcomes. Nodes represented formula families defined by prescription identity, TCM treatment strategy and shared core herbs. We assessed convergence, heterogeneity, ranking uncertainty and sensitivity to priors and individual studies. MAS was summarized narratively because grade-level data were unavailable and coding and reporting limitations restricted quantitative synthesis. Outcome-specific RoB 2 and a CINeMA-informed certainty assessment were completed, with post hoc threshold sensitivity checks.ResultsThe review included 20 studies with 1,833 participants. Eleven studies (1,001 distinct participants) contributed 22 outcome contrasts to five networks. Studies compared an adjunctive formula with their own conventional treatment regimen. None directly compared two formulas. All 22 results were at high overall risk of bias, and all 28 network comparisons had very low certainty. Some credible intervals that excluded zero in the primary model included zero under a wider heterogeneity prior. Three studies reported spasticity outcomes, but differences in MAS coding and reporting precluded pooling.ConclusionThe available trials do not establish whether adding an oral TCM formula to conventional treatment improves motor function or activities of daily living, or whether one formula is preferable to another. Differences in background care and the absence of direct comparisons between formulas limit the interpretation of indirect estimates.Systematic review registrationhttps://www.crd.york.ac.uk/PROSPERO/view/CRD420261355568, Identifier [CRD420261355568].
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/neurology/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fneur.2026.1928158">Frontiers Media</a>.</p>

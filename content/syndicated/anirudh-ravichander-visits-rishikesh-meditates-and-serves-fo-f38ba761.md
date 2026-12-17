@@ -1,0 +1,17 @@
+---
+title: "Anirudh Ravichander visits Rishikesh, meditates and serves food after wedding - Gulf News"
+date: 2026-12-16T07:56:20+00:00
+publisher: "Google News"
+feed: "Google News — spirituality"
+topic: aggregator
+class: "EXCERPT + LINK"
+original_url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZXUwc0M1VWpJcERvM29hTWZyVGg2NVB2WEMtRGFfcEhaZHI4N0hEWHJMY2RSYU9wNVJYRzRDcjJuNXlpUFVPRWZsdXoyN3JHcDJ3YXZtOUtjNUFpZ01GalQ3YThvcjlreEZXTjI3UFlBclFzYjJnNkRzbjEwM2pKQVFBUDF2ZUNGQUJQaldIVW5xcEd0ZjJZc2d1S0pIVERYQkVLVmVxWmt1NkRJTVFaOGxWaGt4RnF2QWd1RnJUbkxjQk5UNC1iSXRRWmpvc2tVN1HSAeQBQVVfeXFMTmY1aHRSQVJ4X1RwclFPb3pFMDZUcFNkOGNsNmNBN0pubjg3MzhjeFJPR3NkZEIwSGxMZmZrRmZVbGJRUTNyUk5PMzYxZGZwU3V5OXBvaUhsTGdpNlZLYkJ1UjI4YUxCNjRPRGRsRUtkNzdhTzY5LTUyczMtQVlqUWtpOUJBbWVBZTZMYThXNHcxd2VTbnB0ZEh3N0NmZ1lGV0wxWThBMG14dTRLREtSRi1KYTFTOV9GeVkzVThyeXZfNXN2Q19hTDZqVE9KUXh0cEhUa3ZGV0lNUXNMa1IwekhLRzR4?oc=5"
+site: "https://news.google.com/search?q=spirituality&hl=en-US&gl=US&ceid=US:en"
+teaser: "492 Gulf News"
+draft: false
+---
+<p class="synd-byline">From <a href="https://news.google.com/search?q=spirituality&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 16, 2026 &middot; via Google News — spirituality</p>
+
+<p><a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZXUwc0M1VWpJcERvM29hTWZyVGg2NVB2WEMtRGFfcEhaZHI4N0hEWHJMY2RSYU9wNVJYRzRDcjJuNXlpUFVPRWZsdXoyN3JHcDJ3YXZtOUtjNUFpZ01GalQ3YThvcjlreEZXTjI3UFlBclFzYjJnNkRzbjEwM2pKQVFBUDF2ZUNGQUJQaldIVW5xcEd0ZjJZc2d1S0pIVERYQkVLVmVxWmt1NkRJTVFaOGxWaGt4RnF2QWd1RnJUbkxjQk5UNC1iSXRRWmpvc2tVN1HSAeQBQVVfeXFMTmY1aHRSQVJ4X1RwclFPb3pFMDZUcFNkOGNsNmNBN0pubjg3MzhjeFJPR3NkZEIwSGxMZmZrRmZVbGJRUTNyUk5PMzYxZGZwU3V5OXBvaUhsTGdpNlZLYkJ1UjI4YUxCNjRPRGRsRUtkNzdhTzY5LTUyczMtQVlqUWtpOUJBbWVBZTZMYThXNHcxd2VTbnB0ZEh3N0NmZ1lGV0wxWThBMG14dTRLREtSRi1KYTFTOV9GeVkzVThyeXZfNXN2Q19hTDZqVE9KUXh0cEhUa3ZGV0lNUXNMa1IwekhLRzR4?oc=5" target="_blank" rel="noopener">Anirudh Ravichander visits Rishikesh, meditates and serves food after wedding</a> Gulf News</p>
+
+<p class="synd-source">Originally published by <a href="https://news.google.com/search?q=spirituality&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a>. Read the full story at <a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZXUwc0M1VWpJcERvM29hTWZyVGg2NVB2WEMtRGFfcEhaZHI4N0hEWHJMY2RSYU9wNVJYRzRDcjJuNXlpUFVPRWZsdXoyN3JHcDJ3YXZtOUtjNUFpZ01GalQ3YThvcjlreEZXTjI3UFlBclFzYjJnNkRzbjEwM2pKQVFBUDF2ZUNGQUJQaldIVW5xcEd0ZjJZc2d1S0pIVERYQkVLVmVxWmt1NkRJTVFaOGxWaGt4RnF2QWd1RnJUbkxjQk5UNC1iSXRRWmpvc2tVN1HSAeQBQVVfeXFMTmY1aHRSQVJ4X1RwclFPb3pFMDZUcFNkOGNsNmNBN0pubjg3MzhjeFJPR3NkZEIwSGxMZmZrRmZVbGJRUTNyUk5PMzYxZGZwU3V5OXBvaUhsTGdpNlZLYkJ1UjI4YUxCNjRPRGRsRUtkNzdhTzY5LTUyczMtQVlqUWtpOUJBbWVBZTZMYThXNHcxd2VTbnB0ZEh3N0NmZ1lGV0wxWThBMG14dTRLREtSRi1KYTFTOV9GeVkzVThyeXZfNXN2Q19hTDZqVE9KUXh0cEhUa3ZGV0lNUXNMa1IwekhLRzR4?oc=5">Google News</a>.</p>

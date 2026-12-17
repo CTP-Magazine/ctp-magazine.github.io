@@ -1,0 +1,17 @@
+---
+title: "From synthesis to diagnosis: class-conditional generative augmentation and architecture-matched explainability for oesophageal endoscopy"
+date: 2026-12-17T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Medicine"
+topic: medicine-biotechnology
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fmed.2026.2006033"
+site: "https://www.frontiersin.org/journals/medicine/"
+teaser: "IntroductionAutomated detection of oesophageal pathologies from endoscopic imagery is constrained by severe scarcity of annotated training data, and no prior work has evaluated class-conditional generative augmentation through Vision Transformer architectures on a public multi-class oesophageal …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/medicine/">Frontiers Media</a> &middot; December 17, 2026 &middot; via Frontiers in Medicine</p>
+
+IntroductionAutomated detection of oesophageal pathologies from endoscopic imagery is constrained by severe scarcity of annotated training data, and no prior work has evaluated class-conditional generative augmentation through Vision Transformer architectures on a public multi-class oesophageal dataset.MethodsWe trained three class-conditional generative models cDCGAN, cVAE-GAN, and cVAE-Diffusion on GastroVision (538 images, four classes) and used stratified fivefold cross-validation to evaluate five augmentation conditions (baseline plus four synthetic-data conditions) across four classifiers ViT-S/16, Swin-T, DeiT-S, and MambaOut-T with an additional traditional-augmentation control for ViT-S/16. Architecture-matched explainability (GradCAM++ for ViT-S/16, attention rollout for DeiT-S, EigenCAM for MambaOut-T) was applied to each of the best-performing checkpoints.ResultsViT-S/16 trained with all synthetic sources achieved a test accuracy of 0.784, a macro F1 of 0.757, and a +6.1 percentage points improvement in esophagitis F1 (best-epoch test values; exploratory; cross-validation accuracy of 0.773 vs. 0.779 for the baseline), whereas DeiT-S was degraded across all conditions (−9.5 percentage points in the weakest case) and MambaOut-T benefited under every condition (+7.7 percentage points under Real+cVAE-GAN). Swin-T showed a marked decrease in esophagitis F1 under cDCGAN (−23.6 percentage points). Explainability analysis confirmed that the model attends to clinically relevant tissue regions for Barrett's oesophagus, while also showing activation in the scanner-timestamp corners as a possible shortcut cue (peak activation in corner regions in 9.0% of test images and 16% of Barrett's oesophagus cases; causal effects were not evaluated). Augmentation sensitivity followed a novel four-classifier taxonomy ordered by spatial mixing rigidity, independent of generative quality as measured by Fréchet inception distance.DiscussionClass-conditional synthesis showed architecture-dependent effects from only 538 training images, yielding test-set gains for some classifiers that warrant confirmation on external data an observation with implications for augmentation pipeline design in data-scarce medical imaging.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/medicine/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fmed.2026.2006033">Frontiers Media</a>.</p>

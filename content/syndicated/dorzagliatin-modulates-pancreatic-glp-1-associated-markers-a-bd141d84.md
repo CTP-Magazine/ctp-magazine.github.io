@@ -1,0 +1,17 @@
+---
+title: "Dorzagliatin modulates pancreatic GLP-1-associated markers and attenuates β-cell injury in type 2 diabetic rats"
+date: 2026-12-17T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Endocrinology"
+topic: medicine-biotechnology
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fendo.2026.2036547"
+site: "https://www.frontiersin.org/journals/endocrinology/"
+teaser: "BackgroundGlucokinase is a key glucose sensor in pancreatic islets, and impaired glucose sensing contributes to β-cell dysfunction and disrupted glucose homeostasis in type 2 diabetes mellitus (T2DM). Pancreatic islets also possess an endogenous GLP-1-associated system that may contribute to …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/endocrinology/">Frontiers Media</a> &middot; December 17, 2026 &middot; via Frontiers in Endocrinology</p>
+
+BackgroundGlucokinase is a key glucose sensor in pancreatic islets, and impaired glucose sensing contributes to β-cell dysfunction and disrupted glucose homeostasis in type 2 diabetes mellitus (T2DM). Pancreatic islets also possess an endogenous GLP-1-associated system that may contribute to intra-islet communication and β-cell function. Whether pharmacological enhancement of glucose sensing by glucokinase activation modulates this system remains insufficiently characterized.MethodsHigh-fat high-sucrose/streptozotocin-induced diabetic rats received dorzagliatin, sitagliptin, or their combination for 4 weeks. Metabolic parameters, serum GLP-1 and DPP-4 concentrations, pancreatic islet morphology, and PC1/3, GLP-1, and insulin immunoreactivity were assessed. GLP-1-associated proteins and β-cell markers were also examined. INS-1 cells exposed to high glucose and palmitate were treated with dorzagliatin or metformin to evaluate glucolipotoxic injury and intracellular signaling.ResultsDorzagliatin improved hyperglycemia, hyperinsulinemia, and insulin resistance in diabetic rats. Treatment increased serum total GLP-1, decreased serum DPP-4 concentrations, improved islet morphology, and increased pancreatic PC1/3, GLP-1, and insulin immunoreactivity. It also increased the expression of GLP-1-associated genes (Gcg, Glp1r, and Prkacb) and insulin-associated genes (Creb, Pdx1, and Ins1), with corresponding protein-level changes. Sitagliptin combination treatment produced more pronounced improvements in several metabolic and pancreatic endpoints. In glucolipotoxicity-exposed INS-1 cells, dorzagliatin increased the CCK-8 signal, reduced apoptosis, and was accompanied by increased PI3K, AKT, and FOXO1 phosphorylation, increased BCL-2 and PDX-1 expression while reducing cleaved caspase-3 expression.ConclusionsDorzagliatin improved metabolic homeostasis and pancreatic islet-associated measures in experimental T2DM and attenuated β-cell injury under glucolipotoxic conditions. The accompanying changes in pancreatic GLP-1-associated markers suggest a potential association between glucokinase activation and endogenous GLP-1-related signaling under diabetic metabolic stress, although a causal relationship has not been established.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/endocrinology/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fendo.2026.2036547">Frontiers Media</a>.</p>

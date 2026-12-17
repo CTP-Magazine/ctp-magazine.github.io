@@ -1,0 +1,17 @@
+---
+title: "BQDL: uterine cancer grade analysis using blockchain-enabled secure medical image retrieval and quantum-inspired deep learning"
+date: 2026-12-16T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Computer Science"
+topic: technology-ai
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fcomp.2026.2000211"
+site: "https://www.frontiersin.org/journals/computer-science/"
+teaser: "IntroductionGrading uterine cancer from computed tomography (CT) and positron emission tomography (PET) images is challenging because of image noise, heterogeneous tumor characteristics, complex multimodal relationships, and the need for secure medical image management. This study proposes a …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/computer-science/">Frontiers Media</a> &middot; December 16, 2026 &middot; via Frontiers in Computer Science</p>
+
+IntroductionGrading uterine cancer from computed tomography (CT) and positron emission tomography (PET) images is challenging because of image noise, heterogeneous tumor characteristics, complex multimodal relationships, and the need for secure medical image management. This study proposes a uterine cancer grade analysis framework that combines blockchain-enabled secure medical image retrieval with quantum-inspired deep learning.MethodsAdaptive Mean Phase Filtering (AMPF) is first applied to reduce noise while preserving important tumor structures and boundaries. A convolutional neural network (CNN)-Transformer-based HashFormerNet and a Pyramid Swin Transformer then learn local, global, and multi-scale representations from the enhanced CT/PET images. The extracted multimodal features are processed by the Hybrid Quantum Entanglement Deep Model (HQEDM), which captures complementary relationships between anatomical CT and functional PET information to classify tumors as Grade 1, Grade 2, Grade 3, or High Grade. For secure image management, Neuro-Perceptual Secure Hashing (NPSH), Secure Diffusion Dynamic Generative Encryption (SD2GE), and an Enhanced Ancestor Merkle Tree (EAMT) are integrated with InterPlanetary File System (IPFS) storage and blockchain-based integrity verification. The framework was evaluated on The Cancer Genome Atlas Uterine Corpus Endometrial Carcinoma (TCGA-UCEC) dataset using patient-separated 5-fold cross-validation and externally validated on the CPTAC-UCEC dataset.ResultsThe framework achieved an overall classification accuracy of 98.91%, precision of 98.16%, recall of 98.70%, and F1-score of 98.66%. In 5-fold cross-validation, it achieved a mean accuracy of 97.89% ± 0.33%, precision of 97.53% ± 0.51%, recall of 97.72% ± 0.40%, and F1-score of 97.40% ± 0.45%, demonstrating consistent performance across data partitions, and an accuracy of 94.45% on the external CPTAC-UCEC cohort.DiscussionThe proposed system integrates multimodal learning, cancer grading, efficient image retrieval, privacy protection, and tamper-proofing into a single framework, improving classification accuracy, feature discriminative power, data integrity, and the management of uterine cancer images.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/computer-science/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fcomp.2026.2000211">Frontiers Media</a>.</p>

@@ -1,0 +1,17 @@
+---
+title: "The HDL–SR-BI axis in the adrenal gland: linking cholesterol metabolism, steroidogenesis, stress adaptation, and cardiometabolic disease"
+date: 2026-12-17T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Endocrinology"
+topic: medicine-biotechnology
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fendo.2026.2028893"
+site: "https://www.frontiersin.org/journals/endocrinology/"
+teaser: "The adrenal cortex has an exceptional requirement for cholesterol because steroid hormones are synthesized on demand and cannot be stored in significant amounts. Although de novo synthesis, low-density lipoprotein (LDL) uptake, and intracellular cholesteryl ester stores all contribute to the …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/endocrinology/">Frontiers Media</a> &middot; December 17, 2026 &middot; via Frontiers in Endocrinology</p>
+
+The adrenal cortex has an exceptional requirement for cholesterol because steroid hormones are synthesized on demand and cannot be stored in significant amounts. Although de novo synthesis,  low-density lipoprotein (LDL) uptake, and intracellular cholesteryl ester stores all contribute to the adrenal cholesterol pool, high-density lipoprotein (HDL) provides a uniquely rapid source of substrate through scavenger receptor class B type I (SR-BI; encoded by SCARB1). SR-BI mediates selective uptake of HDL-derived cholesteryl ester without internalization of the entire lipoprotein particle. Early characterization of the human SR-BI homolog CD36 and LIMPII analogous-1 (CLA-1) established its HDL receptor function, and subsequent studies demonstrated that HDL-derived cholesterol can support steroidogenesis in human adrenocortical cells and tumors. More recent work has renewed interest in the HDL–SR-BI axis by showing that adrenal cholesterol flux, rather than static cholesterol content, is tightly coupled to glucocorticoid production and stress adaptation. At the same time, cholesterol-dependent steroidogenesis has emerged as a potentially relevant mechanism in primary aldosteronism, while mild autonomous cortisol secretion has become increasingly recognized as a clinically important cardiometabolic phenotype. Human SCARB1 variants further illustrate that circulating HDL-cholesterol concentration and HDL function are not equivalent. In this Review, we integrate foundational and contemporary evidence on HDL–SR-BI biology in the adrenal gland, discuss regulation by adrenocorticotropic hormone (ACTH)/cyclic adenosine monophosphate (cAMP) signaling and related transcriptional mechanisms, compare HDL- and LDL-derived cholesterol supply, and examine implications for primary aldosteronism, mild autonomous cortisol secretion and overt Cushing syndrome, primary adrenal insufficiency including Addison disease, adrenal tumors, diabetes, vascular dysfunction, and cardiovascular disease. We propose that the HDL–SR-BI pathway should be viewed as a dynamic determinant of adrenal steroidogenic reserve, providing a mechanistic bridge between systemic lipoprotein metabolism, endocrine stress responses, and cardiometabolic disease.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/endocrinology/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fendo.2026.2028893">Frontiers Media</a>.</p>

@@ -1,0 +1,17 @@
+---
+title: "Oculomotor and stimulus-locked ERP responses during an emotional antisaccade task in obsessive-compulsive disorder"
+date: 2026-11-17T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Systems Neuroscience"
+topic: psychology-neuroscience
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fnsys.2026.1959377"
+site: "https://www.frontiersin.org/journals/systems-neuroscience/"
+teaser: "IntroductionObsessive-compulsive disorder (OCD) is clinically heterogeneous, and responses to OCD-relevant images remain incompletely understood. We compared oculomotor activity, stimulus-locked event-related potentials (ERPs), and presaccadic measures.MethodsThirty-eight volunteers with OCD and 38 …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/systems-neuroscience/">Frontiers Media</a> &middot; November 17, 2026 &middot; via Frontiers in Systems Neuroscience</p>
+
+IntroductionObsessive-compulsive disorder (OCD) is clinically heterogeneous, and responses to OCD-relevant images remain incompletely understood. We compared oculomotor activity, stimulus-locked event-related potentials (ERPs), and presaccadic measures.MethodsThirty-eight volunteers with OCD and 38 healthy controls (HC) completed an emotional pro−/antisaccade task with neutral and OCD-relevant images (aggression, contamination, checking, symmetry) during simultaneous electroencephalography (EEG) and eye tracking. Subjective valence and arousal ratings were collected. Clinical subgroup, image-category, and symptom-severity analyses were exploratory.ResultsVolunteers with OCD rated symmetry images as less pleasant and both symmetry and contamination images as more arousing than HC. Antisaccade correction rates were higher in volunteers with OCD. Mean and peak saccade velocities were higher during prosaccade trials when correct and erroneous saccades were analyzed together. These group differences were no longer statistically significant when only correct saccades were analyzed. Volunteers with OCD showed reduced P2 and N2 amplitudes and prolonged N2 latencies. Significant main effects of the image category were observed for P3 amplitude revealed a significant difference between aggression and symmetry stimuli, with symmetry images eliciting lower amplitudes. Stimulus-locked ERPs showed no statistically significant Group × Image Category interactions. Presaccadic measures showed no statistically significant group differences. Exploratory analyses within the OCD group suggested an association between higher Y-BOCS (Yale–Brown Obsessive-Compulsive Scale) scores and shorter P2 peak latency for symmetry images. No statistically significant differences were detected among clinical subgroup.DiscussionResponses to individually symptom-matched and unmatched images were not directly compared. Affective symptoms, treatment exposure, and psychiatric comorbidity limit attribution to OCD alone. Exploratory findings require replication in larger samples with adequate subgroup representation. Non-significant results do not establish equivalence between groups or clinical subgroups.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/systems-neuroscience/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fnsys.2026.1959377">Frontiers Media</a>.</p>

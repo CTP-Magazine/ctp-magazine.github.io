@@ -1,0 +1,17 @@
+---
+title: "Phenotypic age, unruptured intracranial aneurysm, and subarachnoid hemorrhage: a UK Biobank cohort and two hospital case–control studies"
+date: 2026-12-17T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Aging Neuroscience"
+topic: psychology-neuroscience
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fnagi.2026.1930468"
+site: "https://www.frontiersin.org/journals/aging-neuroscience/"
+teaser: "BackgroundBiomarker-derived aging scores have been associated with intracranial aneurysm-related outcomes. However, such associations may instead reflect the mixing of aneurysm and hemorrhage codes, the detection of incidental aneurysms, or acute biomarker changes after aneurysmal subarachnoid …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/aging-neuroscience/">Frontiers Media</a> &middot; December 17, 2026 &middot; via Frontiers in Aging Neuroscience</p>
+
+BackgroundBiomarker-derived aging scores have been associated with intracranial aneurysm-related outcomes. However, such associations may instead reflect the mixing of aneurysm and hemorrhage codes, the detection of incidental aneurysms, or acute biomarker changes after aneurysmal subarachnoid hemorrhage (aSAH). We tested these three explanations.MethodsAmong 502,175 United Kingdom (UK) Biobank participants, non-traumatic subarachnoid hemorrhage and non-ruptured cerebral aneurysm diagnoses were retrieved along with their dates from inpatient and death records, and they were analyzed separately and as a composite using Cox regression. Standard PhenoAge was computed from UK Biobank source fields. Further models added hypertension, diabetes, socioeconomic factors, and multiple imputation. Detection was examined with imaging-detected comparison outcomes and among participants with recorded head computed tomography (CT) or magnetic resonance imaging (MRI). In two hospital case–control cohorts, the case–control difference in a common modified score was decomposed into its components.ResultsThe main model included 411,098 participants and 1,430 composite events. Each 1-year increase in PhenoAge advancement was associated with I67.1 (hazard ratio [HR] 1.030, 95% confidence interval [CI] 1.014–1.047), whereas the association with I60 was weak (HR 1.013, 1.000–1.026). Participants in the highest quartile had nearly twice the rate of recorded head imaging as those in the lowest quartile. Among participants with a recorded head scan, the I67.1 association was null [HR per standard deviation (SD) 1.02, 95% CI 0.92–1.13; whole cohort HR 1.17], and meningioma showed the same pattern. In Jinjiang, the modified score was associated with aSAH (OR 1.211, 95% CI 1.163–1.261), driven mainly by higher glucose levels and leukocyte counts in cases. In Xiangya, the complete-case estimate was null (OR 1.023, 95% CI 0.978–1.070), and the association was weak after multiple imputation of missing inputs (OR 1.043, 95% CI 1.004–1.084).ConclusionThe association between PhenoAge advancement and recorded non-ruptured aneurysm was largely explained by detection through head imaging, while evidence for an association with subarachnoid hemorrhage was weak. The hospital associations reflected acute-phase changes.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/aging-neuroscience/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fnagi.2026.1930468">Frontiers Media</a>.</p>

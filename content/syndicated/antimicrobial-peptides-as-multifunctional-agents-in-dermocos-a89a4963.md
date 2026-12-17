@@ -1,0 +1,17 @@
+---
+title: "Antimicrobial peptides as multifunctional agents in dermocosmetics"
+date: 2026-12-17T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Pharmacology"
+topic: medicine-biotechnology
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fphar.2026.2021251"
+site: "https://www.frontiersin.org/journals/pharmacology/"
+teaser: "Antimicrobial peptides (AMPs) have emerged as promising multifunctional molecules at the interface between dermatology, biotechnology and cosmetic science. Originally recognized as conserved effectors of innate immunity with broad-spectrum antimicrobial activity, AMPs are now attracting increasing …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/pharmacology/">Frontiers Media</a> &middot; December 17, 2026 &middot; via Frontiers in Pharmacology</p>
+
+Antimicrobial peptides (AMPs) have emerged as promising multifunctional molecules at the interface between dermatology, biotechnology and cosmetic science. Originally recognized as conserved effectors of innate immunity with broad-spectrum antimicrobial activity, AMPs are now attracting increasing interest for topical and dermocosmetic applications due to their additional anti-inflammatory, anti-oxidant, wound-healing, immunomodulatory and anti-aging properties. In the context of the growing global threat of antimicrobial resistance (AMR) and the increasing demand for science-driven and sustainable skincare products, AMPs are innovative active ingredients capable of improving skin health and appearance. This review provides an overview of the current state of AMP-based dermocosmetics, with a primary focus on their potential applications in the management of acne vulgaris, while also addressing other skin disorders associated with microbial dysbiosis and inflammation, such as atopic dermatitis, rosacea, psoriasis and wound infections. The mechanisms underlying their biological activities, including modulation of inflammatory pathways, regulation of the cutaneous microbiome, stimulation of extracellular matrix synthesis and promotion of tissue regeneration, are discussed together with their potential anti-aging and skin-whitening effects. Special attention is devoted to recent advances in topical delivery technologies, such as hydrogels, nano-formulations, lipid-based carriers and polymeric systems, which improve peptide stability, bioavailability and skin retention while minimizing toxicity and enzymatic degradation. The review also examines commercially available peptide-based dermocosmetic ingredients, emerging market trends, and the evolving regulatory landscape governing peptide-containing products across major international markets. Although several limitations remain, including formulation complexity, production costs and regulatory ambiguities, ongoing progress in peptide engineering, nanotechnology and bioactive formulation design is accelerating the translation of AMPs into innovative dermocosmetic products. Overall, AMPs are versatile candidates for functional topical formulations that combine antimicrobial protection, skin repair, barrier restoration and healthy aging.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/pharmacology/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fphar.2026.2021251">Frontiers Media</a>.</p>

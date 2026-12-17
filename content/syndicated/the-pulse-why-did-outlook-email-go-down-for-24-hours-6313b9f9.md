@@ -1,0 +1,17 @@
+---
+title: "The Pulse: Why did Outlook Email go down for 24 hours?"
+date: 2026-12-17T18:23:06+00:00
+publisher: "The Pragmatic Engineer"
+feed: "The Pragmatic Engineer"
+topic: software-developers
+class: "EXCERPT + LINK"
+original_url: "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go"
+site: "https://newsletter.pragmaticengineer.com/"
+teaser: "Inside Microsoft's largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp's biggest-ever outage & security incident, and more"
+draft: false
+---
+<p class="synd-byline">From <a href="https://newsletter.pragmaticengineer.com/">The Pragmatic Engineer</a> &middot; December 17, 2026 &middot; via The Pragmatic Engineer</p>
+
+<p>Inside Microsoft&#x27;s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp&#x27;s biggest-ever outage &amp; security incident, and more</p>
+
+<p class="synd-source">Originally published by <a href="https://newsletter.pragmaticengineer.com/">The Pragmatic Engineer</a>. Read the full story at <a href="https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go">The Pragmatic Engineer</a>.</p>

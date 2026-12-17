@@ -1,0 +1,17 @@
+---
+title: "Mindfulness levels and associated factors among medical staff in central China: a cross-sectional study"
+date: 2026-12-11T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Psychology — Consciousness Research"
+topic: consciousness
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1974093"
+site: "https://www.frontiersin.org/journals/psychology/sections/consciousness-research/"
+teaser: "ObjectiveTo investigate the current status of mindfulness among medical staff in Jiangxi Province and to explore related factors.MethodsConvenience sampling was employed. From February to October 2023, 346 medical staff members from four cities in Jiangxi Province were selected for a questionnaire …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/psychology/sections/consciousness-research/">Frontiers Media</a> &middot; December 11, 2026 &middot; via Frontiers in Psychology — Consciousness Research</p>
+
+ObjectiveTo investigate the current status of mindfulness among medical staff in Jiangxi Province and to explore related factors.MethodsConvenience sampling was employed. From February to October 2023, 346 medical staff members from four cities in Jiangxi Province were selected for a questionnaire survey. A general information questionnaire and the Mindful Attention Awareness Scale were used for the investigation. The primary outcome was the continuous total MAAS score, and the other outcome was an exploratory dichotomized indicator of higher mindfulness level (≥ 66 points). Both models included the same 16 independent variables with complete cases (n = 304). Multiple linear regression (primary analysis) and binary logistic regression (exploratory analysis) were used to examine associated factors, respectively.ResultsThe mindfulness score of medical staff was 60.50 ± 10.42, indicating a moderate overall level. The primary analysis (multiple linear regression, R2 = 0.226, adjusted R2 = 0.170) showed that female sex, higher education level, longer length of service, higher job satisfaction, lighter family burden, and better physical health status were associated with higher MAAS scores. Participants without workaholism tendency had higher scores than those with workaholism tendency (all p < 0.05). No statistically significant association was observed for age (p = 0.064). The exploratory binary logistic regression indicated that longer length of service, major of clinical medicine, and lower family burden were associated with attaining a higher mindfulness level (all p < 0.05).ConclusionMedical staff in Jiangxi Province had a moderate overall level of mindfulness. Lower family burden and longer length of service showed consistent directions of association across the two models, with relatively robust findings. Sex, education level, job satisfaction, and physical health status were associated with the continuous MAAS score, with higher scores observed among participants without workaholism tendency. The findings provide cross-sectional evidence for identifying factors associated with mindfulness levels among medical staff and designing subsequent mindfulness intervention studies.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/psychology/sections/consciousness-research/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1974093">Frontiers Media</a>.</p>
