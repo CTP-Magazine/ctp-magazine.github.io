@@ -9,6 +9,12 @@ original_url: "https://audioboom.com/posts/8989390"
 site: "https://audioboom.com/channels/"
 teaser: "In tonight's dead letter, longtime listener James Koppert, a paranormal investigator and host of the Fortean News Podcast, sends us his son Charlie's story from his family's home on the North Yorkshire coast. As a little boy, Charlie would always run whenever he had to go upstairs to use the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/s2-ep44-the-girl-i-see-the-girl-ff307836/UFO-San-Jos-de-Valderas-5.jpg"
+image_credit: "Unknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASan_Jos%C3%A9_de_Valderas_5.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://audioboom.com/channels/">Astonishing Legends</a> &middot; December 8, 2026 &middot; via Astonishing Legends</p>
 

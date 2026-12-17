@@ -9,6 +9,12 @@ original_url: "https://youtu.be/NO-z5BaM61U"
 site: "https://rss.pdrl.fm/d763df/feeds.megaphone.fm/jessemichels/"
 teaser: "Our American Alchemist this week is Takano Josen, Japanese UFO researcher, science journalist, 41st-generation Nichiren Buddhist priest, and founder of the Cosmo Isle Hakui space and UFO museum in Japan. --------------------- You can support American Alchemy by signing up with our incredible …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/why-this-japanese-monk-has-a-piece-of-the-roswell-ufo-f2f7432c/McMinnville-UFO-1.jpg"
+image_credit: "Unknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://rss.pdrl.fm/d763df/feeds.megaphone.fm/jessemichels/">American Alchemy (Jesse Michels)</a> &middot; November 24, 2026 &middot; via American Alchemy</p>
 

@@ -9,6 +9,12 @@ original_url: "https://gralienreport.libsyn.com/the-ancient-astronomers-lost-kno
 site: "https://rss.libsyn.com/shows/34165/destinations/"
 teaser: "Two millennia ago, ancient Indigenous communities in what is now the Ohio River Valley built enormous geometric earthworks that appear to encode sophisticated knowledge of the movements of the heavens. Among the most remarkable of these monuments are the Newark Earthworks, whose architectural …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-ancient-astronomers-lost-knowledge-of-america-s-mysterio-f89a8b72/Mishelevka-radar-landsat.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://rss.libsyn.com/shows/34165/destinations/">Micah Hanks Program</a> &middot; December 8, 2026 &middot; via Micah Hanks Program</p>
 

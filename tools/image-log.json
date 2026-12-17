@@ -346,23 +346,23 @@
   "title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
   "status": "ok",
   "source": "commons",
-  "query": "did cover",
-  "file": "images/bunker-talk-let-s-talk-about-all-the-things-we-did-and-didn-dffd280c/The-Woman-Who-Did-BL-012627g8-both-covers-and-spine-Beardsley.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/bunker-talk-let-s-talk-about-all-the-things-we-did-and-didn-dffd280c/The-Woman-Who-Did-BL-012627g8-both-covers-and-spine-Beardsley.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3AThe_Woman_Who_Did_-_BL_012627g8_both_covers_and_spine_Beardsley.jpg",
-  "license": "CC0",
-  "credit": "Image: Wikimedia Commons contributor — CC0, via Wikimedia Commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/bunker-talk-let-s-talk-about-all-the-things-we-did-and-didn-dffd280c/McMinnville-UFO-1.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/bunker-talk-let-s-talk-about-all-the-things-we-did-and-didn-dffd280c/McMinnville-UFO-1.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "Wikimedia Commons contributor",
-   "license": "CC0",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Woman_Who_Did_-_BL_012627g8_both_covers_and_spine_Beardsley.jpg",
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-06",
-  "width": 1200,
-  "height": 888,
-  "bytes": 190144,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/bunker-talk-let-s-talk-about-all-the-things-we-did-and-didn-dffd280c/The-Woman-Who-Did-BL-012627g8-both-covers-and-spine-Beardsley.jpg"
+  "date_checked": "2026-12-17"
  },
  "can-the-milky-way-s-gravitational-tides-explain-the-puzzling-50b94398": {
   "slug": "can-the-milky-way-s-gravitational-tides-explain-the-puzzling-50b94398",
@@ -702,23 +702,23 @@
   "title": "Dr. Phil Asks: Will China Or Russia Disclose Aliens Before America? Dec 4, 2026, UAP Sighting News. VIDEO!!!",
   "status": "ok",
   "source": "commons",
-  "query": "china russia",
-  "file": "images/dr-phil-asks-will-china-or-russia-disclose-aliens-before-ame-35f9b75f/Comparison-of-life-expectancy-in-USA-China-Russia-ru.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/dr-phil-asks-will-china-or-russia-disclose-aliens-before-ame-35f9b75f/Comparison-of-life-expectancy-in-USA-China-Russia-ru.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3AComparison_of_life_expectancy_in_USA_China_Russia_-ru.png",
-  "license": "CC0",
-  "credit": "Image: Lady3mlnm — CC0, via Wikimedia Commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/dr-phil-asks-will-china-or-russia-disclose-aliens-before-ame-35f9b75f/Flying-Saucer-NARA-NAID-303938034-cropped.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/dr-phil-asks-will-china-or-russia-disclose-aliens-before-ame-35f9b75f/Flying-Saucer-NARA-NAID-303938034-cropped.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AFlying_Saucer_-_NARA_NAID_303938034_cropped.png",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "Lady3mlnm",
-   "license": "CC0",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3AComparison_of_life_expectancy_in_USA_China_Russia_-ru.png",
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AFlying_Saucer_-_NARA_NAID_303938034_cropped.png",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-06",
-  "width": 1200,
-  "height": 750,
-  "bytes": 134147,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/dr-phil-asks-will-china-or-russia-disclose-aliens-before-ame-35f9b75f/Comparison-of-life-expectancy-in-USA-China-Russia-ru.jpg"
+  "date_checked": "2026-12-17"
  },
  "egyptian-billionaire-naguib-sawiris-brings-smart-technology-26b06bf4": {
   "slug": "egyptian-billionaire-naguib-sawiris-brings-smart-technology-26b06bf4",
@@ -748,23 +748,23 @@
   "title": "Enormous Rectangle UFO, 1 To 2 Football Fields Long, Passes Over Twentynine Palms, California, Nov 3, 2026, UAP Sighting News.",
   "status": "ok",
   "source": "commons",
-  "query": "football fields",
-  "file": "images/enormous-rectangle-ufo-1-to-2-football-fields-long-passes-ov-cd52881d/Bullet-Tree-Falls-Football-Field-Panorama.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/enormous-rectangle-ufo-1-to-2-football-fields-long-passes-ov-cd52881d/Bullet-Tree-Falls-Football-Field-Panorama.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3ABullet_Tree_Falls_Football_Field_Panorama.jpg",
-  "license": "CC0",
-  "credit": "Image: Nosferattus — CC0, via Wikimedia Commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/enormous-rectangle-ufo-1-to-2-football-fields-long-passes-ov-cd52881d/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/enormous-rectangle-ufo-1-to-2-football-fields-long-passes-ov-cd52881d/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+  "license": "Public domain",
+  "credit": "Image: United States Air Force — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "Nosferattus",
-   "license": "CC0",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3ABullet_Tree_Falls_Football_Field_Panorama.jpg",
+   "credit": "United States Air Force",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-06",
-  "width": 1200,
-  "height": 360,
-  "bytes": 126677,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/enormous-rectangle-ufo-1-to-2-football-fields-long-passes-ov-cd52881d/Bullet-Tree-Falls-Football-Field-Panorama.jpg"
+  "date_checked": "2026-12-17"
  },
  "episode-133-ralph-blumenthal-and-the-turning-point-in-ufo-di-fa67cf0c": {
   "slug": "episode-133-ralph-blumenthal-and-the-turning-point-in-ufo-di-fa67cf0c",
@@ -857,23 +857,23 @@
   "title": "F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz (Updated)",
   "status": "ok",
   "source": "commons",
-  "query": "pilot rescued",
-  "file": "images/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-e99db4ff/PJs-rescued-downed-pilot-during-OIF.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-e99db4ff/PJs-rescued-downed-pilot-during-OIF.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3APJs_rescued_downed_pilot_during_OIF.jpg",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-e99db4ff/Supposed-UFO-Passaic-New-Jersey-cropped-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-e99db4ff/Supposed-UFO-Passaic-New-Jersey-cropped-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASupposed_UFO%2C_Passaic%2C_New_Jersey_%28cropped%29.jpg",
   "license": "Public domain",
-  "credit": "Image: U.S. Air Force photo by Staff Sgt. Shane A. Cuomo — Public domain, via Wikimedia Commons",
+  "credit": "Image: George Stock\nderivative work: thumperward (talk) — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "U.S. Air Force photo by Staff Sgt. Shane A. Cuomo",
+   "credit": "George Stock\nderivative work: thumperward (talk)",
    "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3APJs_rescued_downed_pilot_during_OIF.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ASupposed_UFO%2C_Passaic%2C_New_Jersey_%28cropped%29.jpg",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-06",
-  "width": 1200,
-  "height": 781,
-  "bytes": 187367,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-e99db4ff/PJs-rescued-downed-pilot-during-OIF.jpg"
+  "date_checked": "2026-12-17"
  },
  "first-spike-latency-errors-may-distort-spatiotemporal-respon-68d52cbc": {
   "slug": "first-spike-latency-errors-may-distort-spatiotemporal-respon-68d52cbc",
@@ -1948,23 +1948,23 @@
   "title": "MUFON Presents: Tech Troubles: Are November’s Outages linked to UFOs & 2027?",
   "status": "ok",
   "source": "commons",
-  "query": "troubles novembers",
-  "file": "images/mufon-presents-tech-troubles-are-november-s-outages-linked-t-aa519a3f/The-troubles-in-Hayti-The-United-States-man-of-war-Kearsarge-November-1888-.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/mufon-presents-tech-troubles-are-november-s-outages-linked-t-aa519a3f/The-troubles-in-Hayti-The-United-States-man-of-war-Kearsarge-November-1888-.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3AThe_troubles_in_Hayti_-_The_United_States_man-of-war_%22Kearsarge%22%2C_%28November_1888%29.jpg",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/mufon-presents-tech-troubles-are-november-s-outages-linked-t-aa519a3f/Supposed-UFO-Passaic-New-Jersey-cropped-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/mufon-presents-tech-troubles-are-november-s-outages-linked-t-aa519a3f/Supposed-UFO-Passaic-New-Jersey-cropped-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASupposed_UFO%2C_Passaic%2C_New_Jersey_%28cropped%29.jpg",
   "license": "Public domain",
-  "credit": "Image: Unknown authorUnknown author — Public domain, via Wikimedia Commons",
+  "credit": "Image: George Stock\nderivative work: thumperward (talk) — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "Unknown authorUnknown author",
+   "credit": "George Stock\nderivative work: thumperward (talk)",
    "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_troubles_in_Hayti_-_The_United_States_man-of-war_%22Kearsarge%22%2C_%28November_1888%29.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ASupposed_UFO%2C_Passaic%2C_New_Jersey_%28cropped%29.jpg",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-06",
-  "width": 891,
-  "height": 900,
-  "bytes": 133394,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/mufon-presents-tech-troubles-are-november-s-outages-linked-t-aa519a3f/The-troubles-in-Hayti-The-United-States-man-of-war-Kearsarge-November-1888-.jpg"
+  "date_checked": "2026-12-17"
  },
  "multiferroic-thin-films-for-energy-applications-5fb5172a": {
   "slug": "multiferroic-thin-films-for-energy-applications-5fb5172a",
@@ -2751,23 +2751,23 @@
   "title": "Nine Lights In A Triangle Hover For Hours Over Trelew Airport, Argentina, Nov 25, 2026, UAP Sighting News.",
   "status": "ok",
   "source": "commons",
-  "query": "nine lights",
-  "file": "images/nine-lights-in-a-triangle-hover-for-hours-over-trelew-airpor-aab18ff7/Antoine-Louis-Barye-Candelabra-of-Nine-Lights-Candelabra-with-Nine-Branches-Walt.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/nine-lights-in-a-triangle-hover-for-hours-over-trelew-airpor-aab18ff7/Antoine-Louis-Barye-Candelabra-of-Nine-Lights-Candelabra-with-Nine-Branches-Walt.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3AAntoine-Louis_Barye_-_Candelabra_of_Nine_Lights%2C_Candelabra_with_Nine_Branches_-_Walters_27168%2C_27169_-_Profile.jpg",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/nine-lights-in-a-triangle-hover-for-hours-over-trelew-airpor-aab18ff7/Survey-of-Unidentified-Aerial-Phenomenon-Reports-in-Delaware-County-Ohio-Table1-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/nine-lights-in-a-triangle-hover-for-hours-over-trelew-airpor-aab18ff7/Survey-of-Unidentified-Aerial-Phenomenon-Reports-in-Delaware-County-Ohio-Table1-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASurvey_of_Unidentified_Aerial_Phenomenon_Reports_in_Delaware_County%2C_Ohio%2C_Table1-1.png",
   "license": "Public domain",
-  "credit": "Image: Antoine-Louis Barye — Public domain, via Wikimedia Commons",
+  "credit": "Image: I. Scott — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "Antoine-Louis Barye",
+   "credit": "I. Scott",
    "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3AAntoine-Louis_Barye_-_Candelabra_of_Nine_Lights%2C_Candelabra_with_Nine_Branches_-_Walters_27168%2C_27169_-_Profile.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ASurvey_of_Unidentified_Aerial_Phenomenon_Reports_in_Delaware_County%2C_Ohio%2C_Table1-1.png",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-06",
-  "width": 1200,
-  "height": 1181,
-  "bytes": 127994,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/nine-lights-in-a-triangle-hover-for-hours-over-trelew-airpor-aab18ff7/Antoine-Louis-Barye-Candelabra-of-Nine-Lights-Candelabra-with-Nine-Branches-Walt.jpg"
+  "date_checked": "2026-12-17"
  },
  "nni-supplement-to-the-president-s-2026-budget-7f09fe35": {
   "slug": "nni-supplement-to-the-president-s-2026-budget-7f09fe35",
@@ -2958,23 +2958,23 @@
   "title": "Orange Orb Chases Aviation Expert Car For 28 Minutes Near Buckeye, Arizona, Nov 3, 2026, UAP Sighting News.",
   "status": "ok",
   "source": "commons",
-  "query": "expert car",
-  "file": "images/orange-orb-chases-aviation-expert-car-for-28-minutes-near-bu-c26e9522/Moscow-car-show-2026-07-31-Peugeot-Expert-04.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/orange-orb-chases-aviation-expert-car-for-28-minutes-near-bu-c26e9522/Moscow-car-show-2026-07-31-Peugeot-Expert-04.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMoscow_car_show_2026-07-31_Peugeot_Expert_04.jpg",
-  "license": "CC0",
-  "credit": "Image: Retired electrician — CC0, via Wikimedia Commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/orange-orb-chases-aviation-expert-car-for-28-minutes-near-bu-c26e9522/Mishelevka-radar-landsat.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/orange-orb-chases-aviation-expert-car-for-28-minutes-near-bu-c26e9522/Mishelevka-radar-landsat.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
+  "license": "Public domain",
+  "credit": "Image: NASA — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "Retired electrician",
-   "license": "CC0",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3AMoscow_car_show_2026-07-31_Peugeot_Expert_04.jpg",
+   "credit": "NASA",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-06",
-  "width": 1200,
-  "height": 800,
-  "bytes": 223718,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/orange-orb-chases-aviation-expert-car-for-28-minutes-near-bu-c26e9522/Moscow-car-show-2026-07-31-Peugeot-Expert-04.jpg"
+  "date_checked": "2026-12-17"
  },
  "oxford-scientists-discover-a-material-that-breaks-a-fundamen-be1bed4c": {
   "slug": "oxford-scientists-discover-a-material-that-breaks-a-fundamen-be1bed4c",
@@ -5239,23 +5239,23 @@
   "title": "Statement on New UAP Releases from Members of Sol Foundational Leadership Advising the Executive Branch",
   "status": "ok",
   "source": "commons",
-  "query": "executive branch",
-  "file": "images/statement-on-new-uap-releases-from-members-of-sol-foundation-2896f6bc/Executive-Branch-President-s-House-Site-2022-06-31-.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/statement-on-new-uap-releases-from-members-of-sol-foundation-2896f6bc/Executive-Branch-President-s-House-Site-2022-06-31-.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3AExecutive_Branch_-_President%27s_House_Site_2022-06_%2831%29.jpg",
-  "license": "CC0",
-  "credit": "Image: Kreuz und quer — CC0, via Wikimedia Commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/statement-on-new-uap-releases-from-members-of-sol-foundation-2896f6bc/McMinnville-UFO-1.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/statement-on-new-uap-releases-from-members-of-sol-foundation-2896f6bc/McMinnville-UFO-1.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "Kreuz und quer",
-   "license": "CC0",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3AExecutive_Branch_-_President%27s_House_Site_2022-06_%2831%29.jpg",
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-06",
-  "width": 1200,
-  "height": 900,
-  "bytes": 343310,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/statement-on-new-uap-releases-from-members-of-sol-foundation-2896f6bc/Executive-Branch-President-s-House-Site-2022-06-31-.jpg"
+  "date_checked": "2026-12-17"
  },
  "statement-the-pro-human-movement-is-winning-f2d2bcba": {
   "slug": "statement-the-pro-human-movement-is-winning-f2d2bcba",
@@ -5765,23 +5765,23 @@
   "title": "The 1975 Lumberton UFO Wave: Police Across North Carolina Report a Silent V-Shaped Craft",
   "status": "ok",
   "source": "commons",
-  "query": "police north carolina",
-  "file": "images/the-1975-lumberton-ufo-wave-police-across-north-carolina-rep-a5565dc0/Sawmills-North-Carolina-police-department.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/the-1975-lumberton-ufo-wave-police-across-north-carolina-rep-a5565dc0/Sawmills-North-Carolina-police-department.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASawmills%2C_North_Carolina%2C_police_department.jpg",
-  "license": "CC0",
-  "credit": "Image: WXchaser — CC0, via Wikimedia Commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/the-1975-lumberton-ufo-wave-police-across-north-carolina-rep-a5565dc0/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/the-1975-lumberton-ufo-wave-police-across-north-carolina-rep-a5565dc0/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+  "license": "Public domain",
+  "credit": "Image: Roswell Daily Record. — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "WXchaser",
-   "license": "CC0",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3ASawmills%2C_North_Carolina%2C_police_department.jpg",
+   "credit": "Roswell Daily Record.",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-06",
-  "width": 1200,
-  "height": 900,
-  "bytes": 220934,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/the-1975-lumberton-ufo-wave-police-across-north-carolina-rep-a5565dc0/Sawmills-North-Carolina-police-department.jpg"
+  "date_checked": "2026-12-17"
  },
  "the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel-noe-3ebeb975": {
   "slug": "the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel-noe-3ebeb975",
@@ -5834,23 +5834,23 @@
   "title": "The Briefing Room with Richard Beckwith – NHI Hiding in the Abyss",
   "status": "ok",
   "source": "commons",
-  "query": "briefing room",
-  "file": "images/the-briefing-room-with-richard-beckwith-nhi-hiding-in-the-ab-eae4141a/Pentagon-Press-Briefing-Room-audio-console.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/the-briefing-room-with-richard-beckwith-nhi-hiding-in-the-ab-eae4141a/Pentagon-Press-Briefing-Room-audio-console.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3APentagon_Press_Briefing_Room_audio_console.jpg",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/the-briefing-room-with-richard-beckwith-nhi-hiding-in-the-ab-eae4141a/Mishelevka-radar-landsat.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/the-briefing-room-with-richard-beckwith-nhi-hiding-in-the-ab-eae4141a/Mishelevka-radar-landsat.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
   "license": "Public domain",
-  "credit": "Image: DoD/Lisa Ferdinando — Public domain, via Wikimedia Commons",
+  "credit": "Image: NASA — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "DoD/Lisa Ferdinando",
+   "credit": "NASA",
    "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3APentagon_Press_Briefing_Room_audio_console.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-06",
-  "width": 1200,
-  "height": 800,
-  "bytes": 88710,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/the-briefing-room-with-richard-beckwith-nhi-hiding-in-the-ab-eae4141a/Pentagon-Press-Briefing-Room-audio-console.jpg"
+  "date_checked": "2026-12-17"
  },
  "the-changing-habitability-of-mars-and-implications-for-findi-8a47d1aa": {
   "slug": "the-changing-habitability-of-mars-and-implications-for-findi-8a47d1aa",
@@ -5903,23 +5903,23 @@
   "title": "The Danny Sheehan MegaBlog – “We Need To Participate With All Other Sentient Life In The Universe.”",
   "status": "ok",
   "source": "commons",
-  "query": "life universe",
-  "file": "images/the-danny-sheehan-megablog-we-need-to-participate-with-all-o-1eebbe5e/Life-in-a-thousand-worlds-The-Most-Horrible-Auction-in-our-Universe.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/the-danny-sheehan-megablog-we-need-to-participate-with-all-o-1eebbe5e/Life-in-a-thousand-worlds-The-Most-Horrible-Auction-in-our-Universe.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3ALife_in_a_thousand_worlds_-_The_Most_Horrible_Auction_in_our_Universe.png",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/the-danny-sheehan-megablog-we-need-to-participate-with-all-o-1eebbe5e/UFO-San-Jos-de-Valderas-5.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/the-danny-sheehan-megablog-we-need-to-participate-with-all-o-1eebbe5e/UFO-San-Jos-de-Valderas-5.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASan_Jos%C3%A9_de_Valderas_5.jpg",
   "license": "Public domain",
-  "credit": "Image: William Shuler Harris — Public domain, via Wikimedia Commons",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "William Shuler Harris",
+   "credit": "Unknown author",
    "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3ALife_in_a_thousand_worlds_-_The_Most_Horrible_Auction_in_our_Universe.png",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ASan_Jos%C3%A9_de_Valderas_5.jpg",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-06",
-  "width": 1200,
-  "height": 781,
-  "bytes": 210314,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/the-danny-sheehan-megablog-we-need-to-participate-with-all-o-1eebbe5e/Life-in-a-thousand-worlds-The-Most-Horrible-Auction-in-our-Universe.jpg"
+  "date_checked": "2026-12-17"
  },
  "the-dark-and-bright-side-of-mindfulness-0e1c4c8d": {
   "slug": "the-dark-and-bright-side-of-mindfulness-0e1c4c8d",
@@ -6547,23 +6547,23 @@
   "title": "The Sol Foundation Awarded $100,000 Prize from the Institute of Noetic Sciences for Research on UAP and Consciousness",
   "status": "ok",
   "source": "commons",
-  "query": "sol foundation",
-  "file": "images/the-sol-foundation-awarded-100-000-prize-from-the-institute-0595cb95/SOLS-Foundation-Logo.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/the-sol-foundation-awarded-100-000-prize-from-the-institute-0595cb95/SOLS-Foundation-Logo.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASOLS_Foundation_Logo.png",
-  "license": "CC0",
-  "credit": "Image: Danutcha — CC0, via Wikimedia Commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/the-sol-foundation-awarded-100-000-prize-from-the-institute-0595cb95/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/the-sol-foundation-awarded-100-000-prize-from-the-institute-0595cb95/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+  "license": "Public domain",
+  "credit": "Image: United States Air Force — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "Danutcha",
-   "license": "CC0",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3ASOLS_Foundation_Logo.png",
+   "credit": "United States Air Force",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-06",
-  "width": 1200,
-  "height": 1200,
-  "bytes": 63385,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/the-sol-foundation-awarded-100-000-prize-from-the-institute-0595cb95/SOLS-Foundation-Logo.jpg"
+  "date_checked": "2026-12-17"
  },
  "the-stormy-southwest-pacific-1abfeec1": {
   "slug": "the-stormy-southwest-pacific-1abfeec1",
@@ -6708,23 +6708,23 @@
   "title": "The UFO Origins Question Washington May Have to Answer",
   "status": "ok",
   "source": "commons",
-  "query": "origins question",
-  "file": "images/the-ufo-origins-question-washington-may-have-to-answer-f3a0d82f/1991-Canadian-Census-Question-on-Ethnic-Origin.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/the-ufo-origins-question-washington-may-have-to-answer-f3a0d82f/1991-Canadian-Census-Question-on-Ethnic-Origin.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1991_Canadian_Census%2C_Question_on_Ethnic_Origin.png",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/the-ufo-origins-question-washington-may-have-to-answer-f3a0d82f/Supposed-UFO-Passaic-New-Jersey-cropped-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/the-ufo-origins-question-washington-may-have-to-answer-f3a0d82f/Supposed-UFO-Passaic-New-Jersey-cropped-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASupposed_UFO%2C_Passaic%2C_New_Jersey_%28cropped%29.jpg",
   "license": "Public domain",
-  "credit": "Image: Statistics Canada — Public domain, via Wikimedia Commons",
+  "credit": "Image: George Stock\nderivative work: thumperward (talk) — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "Statistics Canada",
+   "credit": "George Stock\nderivative work: thumperward (talk)",
    "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3A1991_Canadian_Census%2C_Question_on_Ethnic_Origin.png",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ASupposed_UFO%2C_Passaic%2C_New_Jersey_%28cropped%29.jpg",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-06",
-  "width": 1200,
-  "height": 898,
-  "bytes": 219406,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/the-ufo-origins-question-washington-may-have-to-answer-f3a0d82f/1991-Canadian-Census-Question-on-Ethnic-Origin.jpg"
+  "date_checked": "2026-12-17"
  },
  "the-unexpected-afterlife-of-ev-batteries-wsj-df1cc0bc": {
   "slug": "the-unexpected-afterlife-of-ev-batteries-wsj-df1cc0bc",
@@ -6981,23 +6981,23 @@
   "title": "This Chinese Satellite Just Fired A Space-Based Anti-Missile Interceptor: Report",
   "status": "ok",
   "source": "commons",
-  "query": "missile interceptor",
-  "file": "images/this-chinese-satellite-just-fired-a-space-based-anti-missile-1eb3ef7d/Ground-Based-Interceptor-Missile-Fort-Greely-2009.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/this-chinese-satellite-just-fired-a-space-based-anti-missile-1eb3ef7d/Ground-Based-Interceptor-Missile-Fort-Greely-2009.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3AGround-Based_Interceptor_Missile_Fort_Greely_2009.jpg",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/this-chinese-satellite-just-fired-a-space-based-anti-missile-1eb3ef7d/UFO-Himmelserscheinung-ber-N-rnberg-vom-14.-April-1561-retuschiert-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/this-chinese-satellite-just-fired-a-space-based-anti-missile-1eb3ef7d/UFO-Himmelserscheinung-ber-N-rnberg-vom-14.-April-1561-retuschiert-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AHimmelserscheinung_%C3%BCber_N%C3%BCrnberg_vom_14._April_1561_%28retuschiert%29.jpg",
   "license": "Public domain",
-  "credit": "Image: Photo by Sgt. Jack W. Carlson III — Public domain, via Wikimedia Commons",
+  "credit": "Image: Hanns Glaser (print) — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "Photo by Sgt. Jack W. Carlson III",
+   "credit": "Hanns Glaser (print)",
    "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3AGround-Based_Interceptor_Missile_Fort_Greely_2009.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AHimmelserscheinung_%C3%BCber_N%C3%BCrnberg_vom_14._April_1561_%28retuschiert%29.jpg",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-06",
-  "width": 1200,
-  "height": 1800,
-  "bytes": 232105,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/this-chinese-satellite-just-fired-a-space-based-anti-missile-1eb3ef7d/Ground-Based-Interceptor-Missile-Fort-Greely-2009.jpg"
+  "date_checked": "2026-12-17"
  },
  "this-is-just-crazy-a-plan-to-light-up-the-night-with-space-m-2ae30663": {
   "slug": "this-is-just-crazy-a-plan-to-light-up-the-night-with-space-m-2ae30663",
@@ -7119,23 +7119,23 @@
   "title": "Three “Jedi Admirals” and the Secret Space Command Meeting Near Green Mountain",
   "status": "ok",
   "source": "commons",
-  "query": "green mountain",
-  "file": "images/three-jedi-admirals-and-the-secret-space-command-meeting-nea-46076fe8/Green-Mountain-Lakewood-Colorado-.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/three-jedi-admirals-and-the-secret-space-command-meeting-nea-46076fe8/Green-Mountain-Lakewood-Colorado-.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3AGreen_Mountain_%28Lakewood%2C_Colorado%29.jpg",
-  "license": "CC0",
-  "credit": "Image: Thomson200 — CC0, via Wikimedia Commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/three-jedi-admirals-and-the-secret-space-command-meeting-nea-46076fe8/McMinnville-UFO-1.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/three-jedi-admirals-and-the-secret-space-command-meeting-nea-46076fe8/McMinnville-UFO-1.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "Thomson200",
-   "license": "CC0",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3AGreen_Mountain_%28Lakewood%2C_Colorado%29.jpg",
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-06",
-  "width": 1200,
-  "height": 717,
-  "bytes": 155899,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/three-jedi-admirals-and-the-secret-space-command-meeting-nea-46076fe8/Green-Mountain-Lakewood-Colorado-.jpg"
+  "date_checked": "2026-12-17"
  },
  "tiny-owl-recovering-from-eye-surgery-in-massachusetts-79505afe": {
   "slug": "tiny-owl-recovering-from-eye-surgery-in-massachusetts-79505afe",
@@ -7234,46 +7234,46 @@
   "title": "Tranche 8: The AATIP Paper Trail By Richard Beckwith",
   "status": "ok",
   "source": "commons",
-  "query": "richard beckwith",
-  "file": "images/tranche-8-the-aatip-paper-trail-by-richard-beckwith-2bb03504/Beckwith-Richard-M-State-Virginia-Regiment-45-Peyton-s-Virginia-Militia-DPLA-535.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/tranche-8-the-aatip-paper-trail-by-richard-beckwith-2bb03504/Beckwith-Richard-M-State-Virginia-Regiment-45-Peyton-s-Virginia-Militia-DPLA-535.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3ABeckwith%2C_Richard_M_-_State-_Virginia_-_Regiment-_45_%28Peyton%27s%29_Virginia_Militia_-_DPLA_-_535b81b1f055727f302dac06cfa694fb.jpg",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/tranche-8-the-aatip-paper-trail-by-richard-beckwith-2bb03504/McMinnville-UFO-1.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/tranche-8-the-aatip-paper-trail-by-richard-beckwith-2bb03504/McMinnville-UFO-1.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png",
   "license": "Public domain",
-  "credit": "Image: War Department. The Adjutant General's Office. 3/4/1907-9/18/1947 — Public domain, via Wikimedia Commons",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "War Department. The Adjutant General's Office. 3/4/1907-9/18/1947",
+   "credit": "Unknown author",
    "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3ABeckwith%2C_Richard_M_-_State-_Virginia_-_Regiment-_45_%28Peyton%27s%29_Virginia_Militia_-_DPLA_-_535b81b1f055727f302dac06cfa694fb.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-06",
-  "width": 1200,
-  "height": 2811,
-  "bytes": 239593,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/tranche-8-the-aatip-paper-trail-by-richard-beckwith-2bb03504/Beckwith-Richard-M-State-Virginia-Regiment-45-Peyton-s-Virginia-Militia-DPLA-535.jpg"
+  "date_checked": "2026-12-17"
  },
  "transcript-former-cia-spy-the-government-is-afraid-because-t-cae4dc12": {
   "slug": "transcript-former-cia-spy-the-government-is-afraid-because-t-cae4dc12",
   "title": "Transcript – Former CIA Spy: The Government Is Afraid Because They Don’t Know Anything",
   "status": "ok",
   "source": "commons",
-  "query": "former cia",
-  "file": "images/transcript-former-cia-spy-the-government-is-afraid-because-t-cae4dc12/1993-CIA-map-of-the-former-Yugoslavia.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/transcript-former-cia-spy-the-government-is-afraid-because-t-cae4dc12/1993-CIA-map-of-the-former-Yugoslavia.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1993_CIA_map_of_the_former_Yugoslavia.jpg",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/transcript-former-cia-spy-the-government-is-afraid-because-t-cae4dc12/Rhodes-UFO-photos.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/transcript-former-cia-spy-the-government-is-afraid-because-t-cae4dc12/Rhodes-UFO-photos.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ARhodes_UFO_photos.png",
   "license": "Public domain",
-  "credit": "Image: CIA — Public domain, via Wikimedia Commons",
+  "credit": "Image: William A. Rhodes — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "CIA",
+   "credit": "William A. Rhodes",
    "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3A1993_CIA_map_of_the_former_Yugoslavia.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ARhodes_UFO_photos.png",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-06",
-  "width": 450,
-  "height": 469,
-  "bytes": 64823,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/transcript-former-cia-spy-the-government-is-afraid-because-t-cae4dc12/1993-CIA-map-of-the-former-Yugoslavia.jpg"
+  "date_checked": "2026-12-17"
  },
  "transhumanism-and-gnosticism-in-tv-series-patheos-49bf61fc": {
   "slug": "transhumanism-and-gnosticism-in-tv-series-patheos-49bf61fc",
@@ -7878,23 +7878,23 @@
   "title": "USS George Washington Heading Home After Combat Deployment To The Middle East",
   "status": "ok",
   "source": "commons",
-  "query": "uss george washington heading",
-  "file": "images/uss-george-washington-heading-home-after-combat-deployment-t-15e0939e/US-Navy-000722-N-7412M-005-USS-Eisenhower-USS-George-Washington.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/uss-george-washington-heading-home-after-combat-deployment-t-15e0939e/US-Navy-000722-N-7412M-005-USS-Eisenhower-USS-George-Washington.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3AUS_Navy_000722-N-7412M-005_USS_Eisenhower_%5E_USS_George_Washington.jpg",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/uss-george-washington-heading-home-after-combat-deployment-t-15e0939e/Mishelevka-radar-landsat.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/uss-george-washington-heading-home-after-combat-deployment-t-15e0939e/Mishelevka-radar-landsat.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
   "license": "Public domain",
-  "credit": "Image: U.S. Navy Photo by Chief Photographers Mate Gregory S. McCreash. — Public domain, via Wikimedia Commons",
+  "credit": "Image: NASA — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "U.S. Navy Photo by Chief Photographers Mate Gregory S. McCreash.",
+   "credit": "NASA",
    "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3AUS_Navy_000722-N-7412M-005_USS_Eisenhower_%5E_USS_George_Washington.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-06",
-  "width": 1200,
-  "height": 774,
-  "bytes": 230926,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/uss-george-washington-heading-home-after-combat-deployment-t-15e0939e/US-Navy-000722-N-7412M-005-USS-Eisenhower-USS-George-Washington.jpg"
+  "date_checked": "2026-12-17"
  },
  "vanguardistas-celebrates-70-women-artists-across-100-years-o-8a0fd98d": {
   "slug": "vanguardistas-celebrates-70-women-artists-across-100-years-o-8a0fd98d",
@@ -8401,23 +8401,23 @@
   "title": "What NASA’s Apollo Astronauts Actually Photographed — And Why It Still Matters",
   "status": "ok",
   "source": "commons",
-  "query": "nasas apollo astronauts",
-  "file": "images/what-nasa-s-apollo-astronauts-actually-photographed-and-why-11075ff2/Apollo-16-astronauts-geology-training-1971-06-10.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/what-nasa-s-apollo-astronauts-actually-photographed-and-why-11075ff2/Apollo-16-astronauts-geology-training-1971-06-10.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3AApollo_16_astronauts_geology_training_1971-06-10.jpg",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/what-nasa-s-apollo-astronauts-actually-photographed-and-why-11075ff2/Mishelevka-radar-landsat.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/what-nasa-s-apollo-astronauts-actually-photographed-and-why-11075ff2/Mishelevka-radar-landsat.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
   "license": "Public domain",
   "credit": "Image: NASA — Public domain, via Wikimedia Commons",
   "credit_parts": {
    "credit": "NASA",
    "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3AApollo_16_astronauts_geology_training_1971-06-10.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-06",
-  "width": 1200,
-  "height": 835,
-  "bytes": 259440,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/what-nasa-s-apollo-astronauts-actually-photographed-and-why-11075ff2/Apollo-16-astronauts-geology-training-1971-06-10.jpg"
+  "date_checked": "2026-12-17"
  },
  "what-rick-and-morty-understands-about-the-meaning-of-life-ps-669e8adb": {
   "slug": "what-rick-and-morty-understands-about-the-meaning-of-life-ps-669e8adb",
@@ -14018,48 +14018,23 @@
   "title": "340: The Lost Treasure of Victorio Peak Part 2",
   "status": "ok",
   "source": "commons",
-  "query": "treasure",
+  "query": "topic:ufo-pool-dec17",
   "relevance": {
-   "score": 1,
-   "shared_words": [
-    "treasure"
-   ],
-   "shared_phrases": [],
    "passed": true,
-   "reason": "shared: treasure"
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
   },
-  "file": "images/340-the-lost-treasure-of-victorio-peak-part-2-16c831c6/Valchitran-treasure.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/340-the-lost-treasure-of-victorio-peak-part-2-16c831c6/Valchitran-treasure.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3AValchitran-treasure.jpg",
+  "file": "images/340-the-lost-treasure-of-victorio-peak-part-2-16c831c6/Mishelevka-radar-landsat.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/340-the-lost-treasure-of-victorio-peak-part-2-16c831c6/Mishelevka-radar-landsat.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
   "license": "Public domain",
-  "credit": "Image: Daznaempoveche — Public domain, via Wikimedia Commons",
+  "credit": "Image: NASA — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "Daznaempoveche",
+   "credit": "NASA",
    "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3AValchitran-treasure.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-11",
-  "width": 1200,
-  "height": 675,
-  "bytes": 146263,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/340-the-lost-treasure-of-victorio-peak-part-2-16c831c6/Valchitran-treasure.jpg",
-  "variants": {
-   "800": {
-    "file": "images/340-the-lost-treasure-of-victorio-peak-part-2-16c831c6/Valchitran-treasure-800.jpg",
-    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/340-the-lost-treasure-of-victorio-peak-part-2-16c831c6/Valchitran-treasure-800.jpg",
-    "width": 800,
-    "height": 450,
-    "bytes": 74034
-   },
-   "400": {
-    "file": "images/340-the-lost-treasure-of-victorio-peak-part-2-16c831c6/Valchitran-treasure-400.jpg",
-    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/340-the-lost-treasure-of-victorio-peak-part-2-16c831c6/Valchitran-treasure-400.jpg",
-    "width": 400,
-    "height": 225,
-    "bytes": 23191
-   }
-  }
+  "date_checked": "2026-12-17"
  },
  "5-best-classic-a-christmas-carol-animated-tv-specials-bfc58f02": {
   "slug": "5-best-classic-a-christmas-carol-animated-tv-specials-bfc58f02",
@@ -14264,60 +14239,45 @@
   "title": "804. Dr Eric Davis, Wilson Doc & Crash Retrieval & Skinwalker",
   "status": "ok",
   "source": "commons",
-  "query": "eric davis wilson",
+  "query": "topic:ufo-pool-dec17",
   "relevance": {
-   "score": 5,
-   "shared_words": [
-    "davi",
-    "eric",
-    "wilson"
-   ],
-   "shared_phrases": [
-    "eric davi"
-   ],
    "passed": true,
-   "reason": "shared: davi, eric, wilson, eric davi"
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
   },
-  "file": "images/804-dr-eric-davis-wilson-doc-crash-retrieval-skinwalker-bc400e02/Copy-of-Eric-Davis-left-A.J.-Verel-Center-and-Tom-Wilson-right.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/804-dr-eric-davis-wilson-doc-crash-retrieval-skinwalker-bc400e02/Copy-of-Eric-Davis-left-A.J.-Verel-Center-and-Tom-Wilson-right.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3ACopy_of_Eric_Davis_left%2C_A.J._Verel_Center_and_Tom_Wilson_right.JPG",
+  "file": "images/804-dr-eric-davis-wilson-doc-crash-retrieval-skinwalker-bc400e02/Mishelevka-radar-landsat.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/804-dr-eric-davis-wilson-doc-crash-retrieval-skinwalker-bc400e02/Mishelevka-radar-landsat.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
   "license": "Public domain",
-  "credit": "Image: Jidokwon6th — Public domain, via Wikimedia Commons",
+  "credit": "Image: NASA — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "Jidokwon6th",
+   "credit": "NASA",
    "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3ACopy_of_Eric_Davis_left%2C_A.J._Verel_Center_and_Tom_Wilson_right.JPG",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-11",
-  "width": 1200,
-  "height": 803,
-  "bytes": 96995,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/804-dr-eric-davis-wilson-doc-crash-retrieval-skinwalker-bc400e02/Copy-of-Eric-Davis-left-A.J.-Verel-Center-and-Tom-Wilson-right.jpg",
-  "variants": {
-   "800": {
-    "file": "images/804-dr-eric-davis-wilson-doc-crash-retrieval-skinwalker-bc400e02/Copy-of-Eric-Davis-left-A.J.-Verel-Center-and-Tom-Wilson-right-800.jpg",
-    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/804-dr-eric-davis-wilson-doc-crash-retrieval-skinwalker-bc400e02/Copy-of-Eric-Davis-left-A.J.-Verel-Center-and-Tom-Wilson-right-800.jpg",
-    "width": 800,
-    "height": 535,
-    "bytes": 50897
-   },
-   "400": {
-    "file": "images/804-dr-eric-davis-wilson-doc-crash-retrieval-skinwalker-bc400e02/Copy-of-Eric-Davis-left-A.J.-Verel-Center-and-Tom-Wilson-right-400.jpg",
-    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/804-dr-eric-davis-wilson-doc-crash-retrieval-skinwalker-bc400e02/Copy-of-Eric-Davis-left-A.J.-Verel-Center-and-Tom-Wilson-right-400.jpg",
-    "width": 400,
-    "height": 267,
-    "bytes": 16702
-   }
-  }
+  "date_checked": "2026-12-17"
  },
  "805-clas-svahn-c10d5b20": {
   "slug": "805-clas-svahn-c10d5b20",
   "title": "805. Clas Svahn",
-  "status": "no_match",
-  "queries_tried": [
-   "clas svahn"
-  ],
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/805-clas-svahn-c10d5b20/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/805-clas-svahn-c10d5b20/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+  "license": "Public domain",
+  "credit": "Image: Roswell Daily Record. — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Roswell Daily Record.",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+   "source_label": "Wikimedia Commons"
+  },
   "date_checked": "2026-12-17"
  },
  "806-debra-jordan-kauble-834ff43c": {
@@ -14325,48 +14285,23 @@
   "title": "806. Debra Jordan-Kauble",
   "status": "ok",
   "source": "commons",
-  "query": "debra",
+  "query": "topic:ufo-pool-dec17",
   "relevance": {
-   "score": 1,
-   "shared_words": [
-    "debra"
-   ],
-   "shared_phrases": [],
    "passed": true,
-   "reason": "shared: debra"
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
   },
-  "file": "images/806-debra-jordan-kauble-834ff43c/Debra-Paget-1958.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/806-debra-jordan-kauble-834ff43c/Debra-Paget-1958.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3ADebra_Paget_1958.jpg",
+  "file": "images/806-debra-jordan-kauble-834ff43c/UFO-photographed-by-Italian-pilot-Giancarlo-Cecconi-1979.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/806-debra-jordan-kauble-834ff43c/UFO-photographed-by-Italian-pilot-Giancarlo-Cecconi-1979.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AUFO_photographed_by_Italian_pilot_Giancarlo_Cecconi%2C_1979.jpg",
   "license": "Public domain",
-  "credit": "Image: Unknown authorUnknown author — Public domain, via Wikimedia Commons",
+  "credit": "Image: Italian pilot Marshal Giancarlo Cecconi in June 1979 — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "Unknown authorUnknown author",
+   "credit": "Italian pilot Marshal Giancarlo Cecconi in June 1979",
    "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3ADebra_Paget_1958.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AUFO_photographed_by_Italian_pilot_Giancarlo_Cecconi%2C_1979.jpg",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-11",
-  "width": 953,
-  "height": 1293,
-  "bytes": 148476,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/806-debra-jordan-kauble-834ff43c/Debra-Paget-1958.jpg",
-  "variants": {
-   "800": {
-    "file": "images/806-debra-jordan-kauble-834ff43c/Debra-Paget-1958-800.jpg",
-    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/806-debra-jordan-kauble-834ff43c/Debra-Paget-1958-800.jpg",
-    "width": 800,
-    "height": 1085,
-    "bytes": 100905
-   },
-   "400": {
-    "file": "images/806-debra-jordan-kauble-834ff43c/Debra-Paget-1958-400.jpg",
-    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/806-debra-jordan-kauble-834ff43c/Debra-Paget-1958-400.jpg",
-    "width": 400,
-    "height": 542,
-    "bytes": 29741
-   }
-  }
+  "date_checked": "2026-12-17"
  },
  "a-barbarian-tribe-s-mythic-origin-story-is-true-ancient-dna-773d09c6": {
   "slug": "a-barbarian-tribe-s-mythic-origin-story-is-true-ancient-dna-773d09c6",
@@ -15141,17 +15076,24 @@
  "a-ufo-is-buried-under-the-house-behind-me-in-estonia-add1dd97": {
   "slug": "a-ufo-is-buried-under-the-house-behind-me-in-estonia-add1dd97",
   "title": "A UFO Is Buried Under The House Behind Me In Estonia!",
-  "status": "no_match",
-  "queries_tried": [
-   "ufo buried house behind",
-   "ufo buried house",
-   "ufo buried",
-   "behind estonia",
-   "ufo estonia",
-   "buried house",
-   "house behind",
-   "estonia"
-  ],
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/a-ufo-is-buried-under-the-house-behind-me-in-estonia-add1dd97/Flying-Saucer-NARA-NAID-303938034-cropped.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/a-ufo-is-buried-under-the-house-behind-me-in-estonia-add1dd97/Flying-Saucer-NARA-NAID-303938034-cropped.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AFlying_Saucer_-_NARA_NAID_303938034_cropped.png",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AFlying_Saucer_-_NARA_NAID_303938034_cropped.png",
+   "source_label": "Wikimedia Commons"
+  },
   "date_checked": "2026-12-17"
  },
  "a-young-huey-pilot-s-first-24-hours-at-cu-chi-in-1968-a-pers-24a84586": {
@@ -15159,48 +15101,23 @@
   "title": "A Young Huey Pilot's First 24 Hours at Cu Chi in 1968 (A Personal Note)",
   "status": "ok",
   "source": "commons",
-  "query": "young",
+  "query": "topic:ufo-pool-dec17",
   "relevance": {
-   "score": 1,
-   "shared_words": [
-    "young"
-   ],
-   "shared_phrases": [],
    "passed": true,
-   "reason": "shared: young"
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
   },
-  "file": "images/a-young-huey-pilot-s-first-24-hours-at-cu-chi-in-1968-a-pers-24a84586/Villers-Young-Woman-Drawing.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/a-young-huey-pilot-s-first-24-hours-at-cu-chi-in-1968-a-pers-24a84586/Villers-Young-Woman-Drawing.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3AVillers_Young_Woman_Drawing.jpg",
+  "file": "images/a-young-huey-pilot-s-first-24-hours-at-cu-chi-in-1968-a-pers-24a84586/McMinnville-UFO-1.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/a-young-huey-pilot-s-first-24-hours-at-cu-chi-in-1968-a-pers-24a84586/McMinnville-UFO-1.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png",
   "license": "Public domain",
-  "credit": "Image: Unknown authorUnknown author — Public domain, via Wikimedia Commons",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "Unknown authorUnknown author",
+   "credit": "Unknown author",
    "license": "Public domain",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3AVillers_Young_Woman_Drawing.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-11",
-  "width": 1200,
-  "height": 1495,
-  "bytes": 302420,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/a-young-huey-pilot-s-first-24-hours-at-cu-chi-in-1968-a-pers-24a84586/Villers-Young-Woman-Drawing.jpg",
-  "variants": {
-   "800": {
-    "file": "images/a-young-huey-pilot-s-first-24-hours-at-cu-chi-in-1968-a-pers-24a84586/Villers-Young-Woman-Drawing-800.jpg",
-    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/a-young-huey-pilot-s-first-24-hours-at-cu-chi-in-1968-a-pers-24a84586/Villers-Young-Woman-Drawing-800.jpg",
-    "width": 800,
-    "height": 996,
-    "bytes": 138999
-   },
-   "400": {
-    "file": "images/a-young-huey-pilot-s-first-24-hours-at-cu-chi-in-1968-a-pers-24a84586/Villers-Young-Woman-Drawing-400.jpg",
-    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/a-young-huey-pilot-s-first-24-hours-at-cu-chi-in-1968-a-pers-24a84586/Villers-Young-Woman-Drawing-400.jpg",
-    "width": 400,
-    "height": 498,
-    "bytes": 40271
-   }
-  }
+  "date_checked": "2026-12-17"
  },
  "acube-systems-at-pianeta-amiga-looking-ahead-once-again-66033355": {
   "slug": "acube-systems-at-pianeta-amiga-looking-ahead-once-again-66033355",
@@ -19622,48 +19539,23 @@
   "title": "Capturing the Phenomenon: History's Best UFO Photo Evidence | MHP 12.01.26.",
   "status": "ok",
   "source": "commons",
-  "query": "phenomenon",
+  "query": "topic:ufo-pool-dec17",
   "relevance": {
-   "score": 1,
-   "shared_words": [
-    "phenomenon"
-   ],
-   "shared_phrases": [],
    "passed": true,
-   "reason": "shared: phenomenon"
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
   },
-  "file": "images/capturing-the-phenomenon-history-s-best-ufo-photo-evidence-m-34399996/Raynaud-s-phenomenon-1.jpg",
-  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/capturing-the-phenomenon-history-s-best-ufo-photo-evidence-m-34399996/Raynaud-s-phenomenon-1.jpg",
-  "commons_url": "https://commons.wikimedia.org/wiki/File%3ARaynaud%27s_phenomenon_1.jpg",
-  "license": "CC0",
-  "credit": "Image: knotimpressed — CC0, via Wikimedia Commons",
+  "file": "images/capturing-the-phenomenon-history-s-best-ufo-photo-evidence-m-34399996/Mishelevka-radar-landsat.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/capturing-the-phenomenon-history-s-best-ufo-photo-evidence-m-34399996/Mishelevka-radar-landsat.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
+  "license": "Public domain",
+  "credit": "Image: NASA — Public domain, via Wikimedia Commons",
   "credit_parts": {
-   "credit": "knotimpressed",
-   "license": "CC0",
-   "source_url": "https://commons.wikimedia.org/wiki/File%3ARaynaud%27s_phenomenon_1.jpg",
+   "credit": "NASA",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
    "source_label": "Wikimedia Commons"
   },
-  "date_checked": "2026-12-15",
-  "width": 1200,
-  "height": 900,
-  "bytes": 95230,
-  "local_path": "/home/hatch/workspace/ctp-magazine-hugo/tools/image-store/images/capturing-the-phenomenon-history-s-best-ufo-photo-evidence-m-34399996/Raynaud-s-phenomenon-1.jpg",
-  "variants": {
-   "800": {
-    "file": "images/capturing-the-phenomenon-history-s-best-ufo-photo-evidence-m-34399996/Raynaud-s-phenomenon-1-800.jpg",
-    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/capturing-the-phenomenon-history-s-best-ufo-photo-evidence-m-34399996/Raynaud-s-phenomenon-1-800.jpg",
-    "width": 800,
-    "height": 600,
-    "bytes": 51232
-   },
-   "400": {
-    "file": "images/capturing-the-phenomenon-history-s-best-ufo-photo-evidence-m-34399996/Raynaud-s-phenomenon-1-400.jpg",
-    "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/capturing-the-phenomenon-history-s-best-ufo-photo-evidence-m-34399996/Raynaud-s-phenomenon-1-400.jpg",
-    "width": 400,
-    "height": 300,
-    "bytes": 19263
-   }
-  }
+  "date_checked": "2026-12-17"
  },
  "carbon-inclusion-incentives-for-green-travel-a-comparative-e-70007e3c": {
   "slug": "carbon-inclusion-incentives-for-green-travel-a-comparative-e-70007e3c",
@@ -22317,5 +22209,1270 @@
     "bytes": 10585
    }
   }
+ },
+ "black-triangle-ufo-with-light-on-each-corner-flies-over-mili-d476deff": {
+  "slug": "black-triangle-ufo-with-light-on-each-corner-flies-over-mili-d476deff",
+  "title": "Black Triangle UFO With Light On Each Corner Flies Over Military Witness In Alamogordo, New Mexico, Nov 29, 2026, UAP Sighting News.",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/black-triangle-ufo-with-light-on-each-corner-flies-over-mili-d476deff/Supposed-UFO-Passaic-New-Jersey-cropped-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/black-triangle-ufo-with-light-on-each-corner-flies-over-mili-d476deff/Supposed-UFO-Passaic-New-Jersey-cropped-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASupposed_UFO%2C_Passaic%2C_New_Jersey_%28cropped%29.jpg",
+  "license": "Public domain",
+  "credit": "Image: George Stock\nderivative work: thumperward (talk) — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "George Stock\nderivative work: thumperward (talk)",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ASupposed_UFO%2C_Passaic%2C_New_Jersey_%28cropped%29.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "white-spinning-ufo-changes-into-cigar-and-zooms-off-over-min-82b3d780": {
+  "slug": "white-spinning-ufo-changes-into-cigar-and-zooms-off-over-min-82b3d780",
+  "title": "White Spinning UFO Changes Into Cigar And Zooms Off Over Minneapolis, Minnesota, Nov 29, 2026, UAP Sighting News.",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/white-spinning-ufo-changes-into-cigar-and-zooms-off-over-min-82b3d780/UFO-photographed-by-Italian-pilot-Giancarlo-Cecconi-1979.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/white-spinning-ufo-changes-into-cigar-and-zooms-off-over-min-82b3d780/UFO-photographed-by-Italian-pilot-Giancarlo-Cecconi-1979.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AUFO_photographed_by_Italian_pilot_Giancarlo_Cecconi%2C_1979.jpg",
+  "license": "Public domain",
+  "credit": "Image: Italian pilot Marshal Giancarlo Cecconi in June 1979 — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Italian pilot Marshal Giancarlo Cecconi in June 1979",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AUFO_photographed_by_Italian_pilot_Giancarlo_Cecconi%2C_1979.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "apollo-astronaut-edgar-mitchell-met-chan-master-sheng-yen-in-11d568b5": {
+  "slug": "apollo-astronaut-edgar-mitchell-met-chan-master-sheng-yen-in-11d568b5",
+  "title": "Apollo Astronaut Edgar Mitchell Met Chan Master Sheng Yen In Taiwan To Discuss Telepathy, Meditation And The Mind, UFO Sighting News.",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/apollo-astronaut-edgar-mitchell-met-chan-master-sheng-yen-in-11d568b5/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/apollo-astronaut-edgar-mitchell-met-chan-master-sheng-yen-in-11d568b5/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+  "license": "Public domain",
+  "credit": "Image: United States Air Force — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "United States Air Force",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "reach-of-army-mv-75-cheyenne-ii-tiltrotors-could-be-boosted-2190b0ae": {
+  "slug": "reach-of-army-mv-75-cheyenne-ii-tiltrotors-could-be-boosted-2190b0ae",
+  "title": "Reach Of Army MV-75 Cheyenne II Tiltrotors Could Be Boosted With Portable Oxygen Generators",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/reach-of-army-mv-75-cheyenne-ii-tiltrotors-could-be-boosted-2190b0ae/Rhodes-UFO-photos.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/reach-of-army-mv-75-cheyenne-ii-tiltrotors-could-be-boosted-2190b0ae/Rhodes-UFO-photos.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ARhodes_UFO_photos.png",
+  "license": "Public domain",
+  "credit": "Image: William A. Rhodes — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "William A. Rhodes",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ARhodes_UFO_photos.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "ep-311-minnesota-skies-throwback-cb3483f4": {
+  "slug": "ep-311-minnesota-skies-throwback-cb3483f4",
+  "title": "Ep.311 Minnesota Skies (Throwback)",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/ep-311-minnesota-skies-throwback-cb3483f4/McMinnville-UFO-1.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/ep-311-minnesota-skies-throwback-cb3483f4/McMinnville-UFO-1.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "ep-310-ufos-on-the-homestead-throwback-81d95aab": {
+  "slug": "ep-310-ufos-on-the-homestead-throwback-81d95aab",
+  "title": "Ep.310 UFOs on the Homestead (Throwback)",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/ep-310-ufos-on-the-homestead-throwback-81d95aab/Flying-Saucer-NARA-NAID-303938034-cropped.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/ep-310-ufos-on-the-homestead-throwback-81d95aab/Flying-Saucer-NARA-NAID-303938034-cropped.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AFlying_Saucer_-_NARA_NAID_303938034_cropped.png",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AFlying_Saucer_-_NARA_NAID_303938034_cropped.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "dark-christmas-tales-kallikantzaroi-vampires-werewolves-zomb-9b769895": {
+  "slug": "dark-christmas-tales-kallikantzaroi-vampires-werewolves-zomb-9b769895",
+  "title": "Dark Christmas Tales: Kallikantzaroi, Vampires, Werewolves, Zombies & Setek",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/dark-christmas-tales-kallikantzaroi-vampires-werewolves-zomb-9b769895/McMinnville-UFO-2.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/dark-christmas-tales-kallikantzaroi-vampires-werewolves-zomb-9b769895/McMinnville-UFO-2.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_2.png",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_2.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "ep-309-a-mysterious-sighting-throwback-e11e8d86": {
+  "slug": "ep-309-a-mysterious-sighting-throwback-e11e8d86",
+  "title": "Ep.309 A Mysterious Sighting (Throwback)",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/ep-309-a-mysterious-sighting-throwback-e11e8d86/Rhodes-UFO-photos.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/ep-309-a-mysterious-sighting-throwback-e11e8d86/Rhodes-UFO-photos.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ARhodes_UFO_photos.png",
+  "license": "Public domain",
+  "credit": "Image: William A. Rhodes — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "William A. Rhodes",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ARhodes_UFO_photos.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "the-ancient-astronomers-lost-knowledge-of-america-s-mysterio-f89a8b72": {
+  "slug": "the-ancient-astronomers-lost-knowledge-of-america-s-mysterio-f89a8b72",
+  "title": "The Ancient Astronomers: Lost Knowledge of America's Mysterious Mound Builders | MHP 12.07.26.",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/the-ancient-astronomers-lost-knowledge-of-america-s-mysterio-f89a8b72/Mishelevka-radar-landsat.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/the-ancient-astronomers-lost-knowledge-of-america-s-mysterio-f89a8b72/Mishelevka-radar-landsat.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
+  "license": "Public domain",
+  "credit": "Image: NASA — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "NASA",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "s2-ep44-the-girl-i-see-the-girl-ff307836": {
+  "slug": "s2-ep44-the-girl-i-see-the-girl-ff307836",
+  "title": "S2 Ep44: The Girl...I see the Girl",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/s2-ep44-the-girl-i-see-the-girl-ff307836/UFO-San-Jos-de-Valderas-5.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/s2-ep44-the-girl-i-see-the-girl-ff307836/UFO-San-Jos-de-Valderas-5.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASan_Jos%C3%A9_de_Valderas_5.jpg",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ASan_Jos%C3%A9_de_Valderas_5.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-i-111d9ccb": {
+  "slug": "nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-i-111d9ccb",
+  "title": "NNSA Releases 148 Pages on SharePoint Breach, Withholds Key Investigative Findings",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-i-111d9ccb/Supposed-UFO-Passaic-New-Jersey-cropped-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-i-111d9ccb/Supposed-UFO-Passaic-New-Jersey-cropped-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASupposed_UFO%2C_Passaic%2C_New_Jersey_%28cropped%29.jpg",
+  "license": "Public domain",
+  "credit": "Image: George Stock\nderivative work: thumperward (talk) — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "George Stock\nderivative work: thumperward (talk)",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ASupposed_UFO%2C_Passaic%2C_New_Jersey_%28cropped%29.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "ep-308-the-newtongrange-encounter-throwback-1fa85a1e": {
+  "slug": "ep-308-the-newtongrange-encounter-throwback-1fa85a1e",
+  "title": "Ep.308 The Newtongrange Encounter (Throwback)",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/ep-308-the-newtongrange-encounter-throwback-1fa85a1e/Mishelevka-radar-landsat.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/ep-308-the-newtongrange-encounter-throwback-1fa85a1e/Mishelevka-radar-landsat.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
+  "license": "Public domain",
+  "credit": "Image: NASA — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "NASA",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "moon-size-cube-exiting-sun-in-newest-nasa-sun-photo-ufo-uap-54bd5098": {
+  "slug": "moon-size-cube-exiting-sun-in-newest-nasa-sun-photo-ufo-uap-54bd5098",
+  "title": "Moon Size Cube Exiting Sun In Newest NASA Sun Photo! UFO UAP Sighting News. Video!!!",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/moon-size-cube-exiting-sun-in-newest-nasa-sun-photo-ufo-uap-54bd5098/UFO-photographed-by-Italian-pilot-Giancarlo-Cecconi-1979.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/moon-size-cube-exiting-sun-in-newest-nasa-sun-photo-ufo-uap-54bd5098/UFO-photographed-by-Italian-pilot-Giancarlo-Cecconi-1979.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AUFO_photographed_by_Italian_pilot_Giancarlo_Cecconi%2C_1979.jpg",
+  "license": "Public domain",
+  "credit": "Image: Italian pilot Marshal Giancarlo Cecconi in June 1979 — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Italian pilot Marshal Giancarlo Cecconi in June 1979",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AUFO_photographed_by_Italian_pilot_Giancarlo_Cecconi%2C_1979.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "richard-dolan-bigelow-ufo-retrieval-claims-the-pursue-files-cb9be7fe": {
+  "slug": "richard-dolan-bigelow-ufo-retrieval-claims-the-pursue-files-cb9be7fe",
+  "title": "Richard Dolan: Bigelow, UFO Retrieval Claims & the PURSUE Files (Part 2)",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/richard-dolan-bigelow-ufo-retrieval-claims-the-pursue-files-cb9be7fe/UFO-San-Jos-de-Valderas-5.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/richard-dolan-bigelow-ufo-retrieval-claims-the-pursue-files-cb9be7fe/UFO-San-Jos-de-Valderas-5.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASan_Jos%C3%A9_de_Valderas_5.jpg",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ASan_Jos%C3%A9_de_Valderas_5.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "ep-307-the-theologians-of-orion-throwback-f322e581": {
+  "slug": "ep-307-the-theologians-of-orion-throwback-f322e581",
+  "title": "Ep.307 The Theologians of Orion (Throwback)",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/ep-307-the-theologians-of-orion-throwback-f322e581/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/ep-307-the-theologians-of-orion-throwback-f322e581/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+  "license": "Public domain",
+  "credit": "Image: United States Air Force — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "United States Air Force",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "richard-dolan-alien-biology-claims-ufo-whistleblowers-part-1-e54ce974": {
+  "slug": "richard-dolan-alien-biology-claims-ufo-whistleblowers-part-1-e54ce974",
+  "title": "Richard Dolan: Alien Biology Claims & UFO Whistleblowers (Part 1)",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/richard-dolan-alien-biology-claims-ufo-whistleblowers-part-1-e54ce974/McMinnville-UFO-1.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/richard-dolan-alien-biology-claims-ufo-whistleblowers-part-1-e54ce974/McMinnville-UFO-1.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "ep-415-the-shadow-elf-1411ac42": {
+  "slug": "ep-415-the-shadow-elf-1411ac42",
+  "title": "Ep.415 The Shadow Elf",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/ep-415-the-shadow-elf-1411ac42/Rhodes-UFO-photos.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/ep-415-the-shadow-elf-1411ac42/Rhodes-UFO-photos.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ARhodes_UFO_photos.png",
+  "license": "Public domain",
+  "credit": "Image: William A. Rhodes — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "William A. Rhodes",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ARhodes_UFO_photos.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "black-tomahawk-cruise-missile-reemerges-as-navy-marks-10-000-0c90340d": {
+  "slug": "black-tomahawk-cruise-missile-reemerges-as-navy-marks-10-000-0c90340d",
+  "title": "Black Tomahawk Cruise Missile Reemerges As Navy Marks 10,000th Delivery",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/black-tomahawk-cruise-missile-reemerges-as-navy-marks-10-000-0c90340d/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/black-tomahawk-cruise-missile-reemerges-as-navy-marks-10-000-0c90340d/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+  "license": "Public domain",
+  "credit": "Image: United States Air Force — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "United States Air Force",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "china-s-upgraded-j-20a-stealth-fighter-makes-its-zhuhai-debu-2f611d23": {
+  "slug": "china-s-upgraded-j-20a-stealth-fighter-makes-its-zhuhai-debu-2f611d23",
+  "title": "China’s Upgraded J-20A Stealth Fighter Makes Its Zhuhai Debut",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/china-s-upgraded-j-20a-stealth-fighter-makes-its-zhuhai-debu-2f611d23/Flying-Saucer-NARA-NAID-303938034-cropped.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/china-s-upgraded-j-20a-stealth-fighter-makes-its-zhuhai-debu-2f611d23/Flying-Saucer-NARA-NAID-303938034-cropped.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AFlying_Saucer_-_NARA_NAID_303938034_cropped.png",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AFlying_Saucer_-_NARA_NAID_303938034_cropped.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "awakened-guardians-responding-to-satanists-luciferians-repti-8b27f694": {
+  "slug": "awakened-guardians-responding-to-satanists-luciferians-repti-8b27f694",
+  "title": "Awakened Guardians Responding to Satanists, Luciferians, Reptilians, and the Galactic Federation",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/awakened-guardians-responding-to-satanists-luciferians-repti-8b27f694/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/awakened-guardians-responding-to-satanists-luciferians-repti-8b27f694/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+  "license": "Public domain",
+  "credit": "Image: Roswell Daily Record. — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Roswell Daily Record.",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "glowing-orange-orb-moves-slowly-over-cabo-rojo-puerto-rico-d-a37b4a5a": {
+  "slug": "glowing-orange-orb-moves-slowly-over-cabo-rojo-puerto-rico-d-a37b4a5a",
+  "title": "Glowing Orange Orb Moves Slowly Over Cabo Rojo, Puerto Rico, Dec 2, 2026, UAP Sighting News. VIDEO!!!",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/glowing-orange-orb-moves-slowly-over-cabo-rojo-puerto-rico-d-a37b4a5a/UFO-San-Jos-de-Valderas-5.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/glowing-orange-orb-moves-slowly-over-cabo-rojo-puerto-rico-d-a37b4a5a/UFO-San-Jos-de-Valderas-5.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASan_Jos%C3%A9_de_Valderas_5.jpg",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ASan_Jos%C3%A9_de_Valderas_5.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "links-to-interviews-about-my-analysis-of-ufos-0c3d43ab": {
+  "slug": "links-to-interviews-about-my-analysis-of-ufos-0c3d43ab",
+  "title": "Links to Interviews about My Analysis of UFOs",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/links-to-interviews-about-my-analysis-of-ufos-0c3d43ab/Survey-of-Unidentified-Aerial-Phenomenon-Reports-in-Delaware-County-Ohio-Table1-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/links-to-interviews-about-my-analysis-of-ufos-0c3d43ab/Survey-of-Unidentified-Aerial-Phenomenon-Reports-in-Delaware-County-Ohio-Table1-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASurvey_of_Unidentified_Aerial_Phenomenon_Reports_in_Delaware_County%2C_Ohio%2C_Table1-1.png",
+  "license": "Public domain",
+  "credit": "Image: I. Scott — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "I. Scott",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ASurvey_of_Unidentified_Aerial_Phenomenon_Reports_in_Delaware_County%2C_Ohio%2C_Table1-1.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "the-ufo-debate-has-an-audience-does-it-have-voters-a1c3afa7": {
+  "slug": "the-ufo-debate-has-an-audience-does-it-have-voters-a1c3afa7",
+  "title": "The UFO Debate Has an Audience, Does It Have Voters?",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/the-ufo-debate-has-an-audience-does-it-have-voters-a1c3afa7/Survey-of-Unidentified-Aerial-Phenomenon-Reports-in-Delaware-County-Ohio-Table1-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/the-ufo-debate-has-an-audience-does-it-have-voters-a1c3afa7/Survey-of-Unidentified-Aerial-Phenomenon-Reports-in-Delaware-County-Ohio-Table1-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASurvey_of_Unidentified_Aerial_Phenomenon_Reports_in_Delaware_County%2C_Ohio%2C_Table1-1.png",
+  "license": "Public domain",
+  "credit": "Image: I. Scott — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "I. Scott",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ASurvey_of_Unidentified_Aerial_Phenomenon_Reports_in_Delaware_County%2C_Ohio%2C_Table1-1.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "top-neuroscientist-my-dead-husband-appeared-at-my-bedside-em-b5e3e44d": {
+  "slug": "top-neuroscientist-my-dead-husband-appeared-at-my-bedside-em-b5e3e44d",
+  "title": "Top Neuroscientist: My Dead Husband Appeared At My Bedside [EMOTIONAL]",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/top-neuroscientist-my-dead-husband-appeared-at-my-bedside-em-b5e3e44d/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/top-neuroscientist-my-dead-husband-appeared-at-my-bedside-em-b5e3e44d/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+  "license": "Public domain",
+  "credit": "Image: United States Air Force — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "United States Air Force",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "cia-misled-investigators-withheld-records-and-shaped-public-b73d13b6": {
+  "slug": "cia-misled-investigators-withheld-records-and-shaped-public-b73d13b6",
+  "title": "CIA Misled Investigators, Withheld Records and Shaped Public Opinion, Congressional JFK Report Finds",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/cia-misled-investigators-withheld-records-and-shaped-public-b73d13b6/Mishelevka-radar-landsat.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/cia-misled-investigators-withheld-records-and-shaped-public-b73d13b6/Mishelevka-radar-landsat.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
+  "license": "Public domain",
+  "credit": "Image: NASA — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "NASA",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "lawmakers-ask-why-six-official-ufo-reports-are-missing-from-ac54f3e0": {
+  "slug": "lawmakers-ask-why-six-official-ufo-reports-are-missing-from-ac54f3e0",
+  "title": "Lawmakers Ask Why Six Official UFO Reports Are Missing From Pentagon and Intelligence Community Releases",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/lawmakers-ask-why-six-official-ufo-reports-are-missing-from-ac54f3e0/McMinnville-UFO-1.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/lawmakers-ask-why-six-official-ufo-reports-are-missing-from-ac54f3e0/McMinnville-UFO-1.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "inside-the-wright-patterson-drone-mystery-radio-disruptions-4e1235be": {
+  "slug": "inside-the-wright-patterson-drone-mystery-radio-disruptions-4e1235be",
+  "title": "Inside the Wright-Patterson Drone Mystery: Radio Disruptions, Synchronized Maneuvers and Conflicting Accounts",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/inside-the-wright-patterson-drone-mystery-radio-disruptions-4e1235be/UFO-San-Jos-de-Valderas-5.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/inside-the-wright-patterson-drone-mystery-radio-disruptions-4e1235be/UFO-San-Jos-de-Valderas-5.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASan_Jos%C3%A9_de_Valderas_5.jpg",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ASan_Jos%C3%A9_de_Valderas_5.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "why-this-japanese-monk-has-a-piece-of-the-roswell-ufo-f2f7432c": {
+  "slug": "why-this-japanese-monk-has-a-piece-of-the-roswell-ufo-f2f7432c",
+  "title": "Why This Japanese Monk Has a Piece Of The Roswell UFO",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/why-this-japanese-monk-has-a-piece-of-the-roswell-ufo-f2f7432c/McMinnville-UFO-1.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/why-this-japanese-monk-has-a-piece-of-the-roswell-ufo-f2f7432c/McMinnville-UFO-1.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "sasquatch-disclosure-the-truth-about-the-u-s-government-bigf-3c899380": {
+  "slug": "sasquatch-disclosure-the-truth-about-the-u-s-government-bigf-3c899380",
+  "title": "Sasquatch Disclosure? The Truth About the U.S. Government \\\"Bigfoot Files\\\" | MHP 11.24.26.",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/sasquatch-disclosure-the-truth-about-the-u-s-government-bigf-3c899380/UFO-photographed-by-Italian-pilot-Giancarlo-Cecconi-1979.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/sasquatch-disclosure-the-truth-about-the-u-s-government-bigf-3c899380/UFO-photographed-by-Italian-pilot-Giancarlo-Cecconi-1979.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AUFO_photographed_by_Italian_pilot_Giancarlo_Cecconi%2C_1979.jpg",
+  "license": "Public domain",
+  "credit": "Image: Italian pilot Marshal Giancarlo Cecconi in June 1979 — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Italian pilot Marshal Giancarlo Cecconi in June 1979",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AUFO_photographed_by_Italian_pilot_Giancarlo_Cecconi%2C_1979.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "revisiting-london-s-media-fuelled-highgate-vampire-hunt-0cccda5c": {
+  "slug": "revisiting-london-s-media-fuelled-highgate-vampire-hunt-0cccda5c",
+  "title": "Revisiting London’s Media Fuelled ‘Highgate Vampire’ Hunt",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/revisiting-london-s-media-fuelled-highgate-vampire-hunt-0cccda5c/UFO-photographed-by-Italian-pilot-Giancarlo-Cecconi-1979.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/revisiting-london-s-media-fuelled-highgate-vampire-hunt-0cccda5c/UFO-photographed-by-Italian-pilot-Giancarlo-Cecconi-1979.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AUFO_photographed_by_Italian_pilot_Giancarlo_Cecconi%2C_1979.jpg",
+  "license": "Public domain",
+  "credit": "Image: Italian pilot Marshal Giancarlo Cecconi in June 1979 — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Italian pilot Marshal Giancarlo Cecconi in June 1979",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AUFO_photographed_by_Italian_pilot_Giancarlo_Cecconi%2C_1979.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "faa-releases-records-on-major-northeast-air-traffic-control-4cad91b5": {
+  "slug": "faa-releases-records-on-major-northeast-air-traffic-control-4cad91b5",
+  "title": "FAA Releases Records on Major Northeast Air Traffic Control Outage, But Key Technical Details Remain Missing",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/faa-releases-records-on-major-northeast-air-traffic-control-4cad91b5/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/faa-releases-records-on-major-northeast-air-traffic-control-4cad91b5/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+  "license": "Public domain",
+  "credit": "Image: United States Air Force — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "United States Air Force",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "s2-ep43-i-wanna-be-around-cdb80bf2": {
+  "slug": "s2-ep43-i-wanna-be-around-cdb80bf2",
+  "title": "S2 Ep43: I Wanna Be Around",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/s2-ep43-i-wanna-be-around-cdb80bf2/UFO-San-Jos-de-Valderas-5.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/s2-ep43-i-wanna-be-around-cdb80bf2/UFO-San-Jos-de-Valderas-5.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASan_Jos%C3%A9_de_Valderas_5.jpg",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ASan_Jos%C3%A9_de_Valderas_5.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "behind-the-white-house-s-ufo-silence-alleged-briefings-inves-0e4c92b9": {
+  "slug": "behind-the-white-house-s-ufo-silence-alleged-briefings-inves-0e4c92b9",
+  "title": "Behind the White House’s UFO Silence: Alleged Briefings, Investigations and an Uncertain Path to Disclosure",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/behind-the-white-house-s-ufo-silence-alleged-briefings-inves-0e4c92b9/McMinnville-UFO-2.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/behind-the-white-house-s-ufo-silence-alleged-briefings-inves-0e4c92b9/McMinnville-UFO-2.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_2.png",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_2.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "kubrick-s-eyes-wide-shut-parting-gift-has-come-of-age-cdec02fc": {
+  "slug": "kubrick-s-eyes-wide-shut-parting-gift-has-come-of-age-cdec02fc",
+  "title": "Kubrick’s ‘Eyes Wide Shut’ Parting Gift Has Come of Age",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/kubrick-s-eyes-wide-shut-parting-gift-has-come-of-age-cdec02fc/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/kubrick-s-eyes-wide-shut-parting-gift-has-come-of-age-cdec02fc/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+  "license": "Public domain",
+  "credit": "Image: Roswell Daily Record. — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Roswell Daily Record.",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "fbi-files-on-jeffrey-epstein-814fb6b0": {
+  "slug": "fbi-files-on-jeffrey-epstein-814fb6b0",
+  "title": "FBI Files on Jeffrey Epstein",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/fbi-files-on-jeffrey-epstein-814fb6b0/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/fbi-files-on-jeffrey-epstein-814fb6b0/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+  "license": "Public domain",
+  "credit": "Image: Roswell Daily Record. — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Roswell Daily Record.",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "trump-pushed-uap-disclosure-further-than-any-president-now-h-d366127f": {
+  "slug": "trump-pushed-uap-disclosure-further-than-any-president-now-h-d366127f",
+  "title": "Trump Pushed UAP Disclosure Further Than Any President - Now He Should Press Congress to Make It Law",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/trump-pushed-uap-disclosure-further-than-any-president-now-h-d366127f/Survey-of-Unidentified-Aerial-Phenomenon-Reports-in-Delaware-County-Ohio-Table1-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/trump-pushed-uap-disclosure-further-than-any-president-now-h-d366127f/Survey-of-Unidentified-Aerial-Phenomenon-Reports-in-Delaware-County-Ohio-Table1-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASurvey_of_Unidentified_Aerial_Phenomenon_Reports_in_Delaware_County%2C_Ohio%2C_Table1-1.png",
+  "license": "Public domain",
+  "credit": "Image: I. Scott — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "I. Scott",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ASurvey_of_Unidentified_Aerial_Phenomenon_Reports_in_Delaware_County%2C_Ohio%2C_Table1-1.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "trump-still-holds-the-cards-on-ufo-disclosure-after-midterm-a4503835": {
+  "slug": "trump-still-holds-the-cards-on-ufo-disclosure-after-midterm-a4503835",
+  "title": "Trump Still Holds the Cards on UFO Disclosure After Midterm Defeat",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/trump-still-holds-the-cards-on-ufo-disclosure-after-midterm-a4503835/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/trump-still-holds-the-cards-on-ufo-disclosure-after-midterm-a4503835/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+  "license": "Public domain",
+  "credit": "Image: United States Air Force — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "United States Air Force",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "faa-records-reveal-military-prepared-to-engage-drone-during-69801acd": {
+  "slug": "faa-records-reveal-military-prepared-to-engage-drone-during-69801acd",
+  "title": "FAA Records Reveal Military Prepared to Engage Drone During San Diego Airport Shutdown; ATC Audio References Possible Shootdown",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/faa-records-reveal-military-prepared-to-engage-drone-during-69801acd/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/faa-records-reveal-military-prepared-to-engage-drone-during-69801acd/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+  "license": "Public domain",
+  "credit": "Image: United States Air Force — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "United States Air Force",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "harold-bremmer-the-gray-alien-and-the-final-analysis-9d5a33b3": {
+  "slug": "harold-bremmer-the-gray-alien-and-the-final-analysis-9d5a33b3",
+  "title": "Harold Bremmer, the Gray Alien, and the Final Analysis",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/harold-bremmer-the-gray-alien-and-the-final-analysis-9d5a33b3/Supposed-UFO-Passaic-New-Jersey-cropped-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/harold-bremmer-the-gray-alien-and-the-final-analysis-9d5a33b3/Supposed-UFO-Passaic-New-Jersey-cropped-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASupposed_UFO%2C_Passaic%2C_New_Jersey_%28cropped%29.jpg",
+  "license": "Public domain",
+  "credit": "Image: George Stock\nderivative work: thumperward (talk) — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "George Stock\nderivative work: thumperward (talk)",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ASupposed_UFO%2C_Passaic%2C_New_Jersey_%28cropped%29.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "a-look-at-a-portion-of-jay-stratton-s-out-of-the-shadows-acf74ea6": {
+  "slug": "a-look-at-a-portion-of-jay-stratton-s-out-of-the-shadows-acf74ea6",
+  "title": "A Look at a Portion of Jay Stratton's \\\"Out of the Shadows\\\"",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/a-look-at-a-portion-of-jay-stratton-s-out-of-the-shadows-acf74ea6/UFO-San-Jos-de-Valderas-5.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/a-look-at-a-portion-of-jay-stratton-s-out-of-the-shadows-acf74ea6/UFO-San-Jos-de-Valderas-5.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASan_Jos%C3%A9_de_Valderas_5.jpg",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ASan_Jos%C3%A9_de_Valderas_5.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "nhi-experiencer-mario-woods-has-died-fedcb474": {
+  "slug": "nhi-experiencer-mario-woods-has-died-fedcb474",
+  "title": "NHI-Experiencer Mario Woods Has Died",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/nhi-experiencer-mario-woods-has-died-fedcb474/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/nhi-experiencer-mario-woods-has-died-fedcb474/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+  "license": "Public domain",
+  "credit": "Image: Roswell Daily Record. — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Roswell Daily Record.",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "ufo-appeared-to-monitor-nuclear-bomb-test-in-nevada-c9cef384": {
+  "slug": "ufo-appeared-to-monitor-nuclear-bomb-test-in-nevada-c9cef384",
+  "title": "UFO Appeared to Monitor Nuclear Bomb Test in Nevada",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/ufo-appeared-to-monitor-nuclear-bomb-test-in-nevada-c9cef384/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/ufo-appeared-to-monitor-nuclear-bomb-test-in-nevada-c9cef384/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+  "license": "Public domain",
+  "credit": "Image: Roswell Daily Record. — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Roswell Daily Record.",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "the-latest-data-dump-and-the-utah-movie-ca9ff5d1": {
+  "slug": "the-latest-data-dump-and-the-utah-movie-ca9ff5d1",
+  "title": "The Latest Data Dump and the Utah Movie",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/the-latest-data-dump-and-the-utah-movie-ca9ff5d1/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/the-latest-data-dump-and-the-utah-movie-ca9ff5d1/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+  "license": "Public domain",
+  "credit": "Image: United States Air Force — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "United States Air Force",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "i-explain-mogul-one-last-time-3e8c1630": {
+  "slug": "i-explain-mogul-one-last-time-3e8c1630",
+  "title": "I Explain Mogul one LAST Time",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/i-explain-mogul-one-last-time-3e8c1630/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/i-explain-mogul-one-last-time-3e8c1630/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+  "license": "Public domain",
+  "credit": "Image: Roswell Daily Record. — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Roswell Daily Record.",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "marco-rubio-on-uaps-from-senate-inquiry-to-it-s-classified-7211718b": {
+  "slug": "marco-rubio-on-uaps-from-senate-inquiry-to-it-s-classified-7211718b",
+  "title": "Marco Rubio on UAPs - From Senate Inquiry to 'It’s Classified'",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/marco-rubio-on-uaps-from-senate-inquiry-to-it-s-classified-7211718b/Survey-of-Unidentified-Aerial-Phenomenon-Reports-in-Delaware-County-Ohio-Table1-.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/marco-rubio-on-uaps-from-senate-inquiry-to-it-s-classified-7211718b/Survey-of-Unidentified-Aerial-Phenomenon-Reports-in-Delaware-County-Ohio-Table1-.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASurvey_of_Unidentified_Aerial_Phenomenon_Reports_in_Delaware_County%2C_Ohio%2C_Table1-1.png",
+  "license": "Public domain",
+  "credit": "Image: I. Scott — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "I. Scott",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ASurvey_of_Unidentified_Aerial_Phenomenon_Reports_in_Delaware_County%2C_Ohio%2C_Table1-1.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "where-is-ufo-disclosure-s-daniel-ellsberg-1df4adf6": {
+  "slug": "where-is-ufo-disclosure-s-daniel-ellsberg-1df4adf6",
+  "title": "Where is UFO Disclosure's Daniel Ellsberg?",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/where-is-ufo-disclosure-s-daniel-ellsberg-1df4adf6/Rhodes-UFO-photos.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/where-is-ufo-disclosure-s-daniel-ellsberg-1df4adf6/Rhodes-UFO-photos.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ARhodes_UFO_photos.png",
+  "license": "Public domain",
+  "credit": "Image: William A. Rhodes — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "William A. Rhodes",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ARhodes_UFO_photos.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "spielberg-s-disclosure-day-great-cinema-convenient-omissions-48c83210": {
+  "slug": "spielberg-s-disclosure-day-great-cinema-convenient-omissions-48c83210",
+  "title": "Spielberg's 'Disclosure Day' – Great Cinema, Convenient Omissions",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/spielberg-s-disclosure-day-great-cinema-convenient-omissions-48c83210/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/spielberg-s-disclosure-day-great-cinema-convenient-omissions-48c83210/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+  "license": "Public domain",
+  "credit": "Image: Roswell Daily Record. — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Roswell Daily Record.",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "sol-foundation-co-founders-named-to-u-s-government-s-uap-sci-06d9d245": {
+  "slug": "sol-foundation-co-founders-named-to-u-s-government-s-uap-sci-06d9d245",
+  "title": "Sol Foundation Co-Founders Named to U.S. Government’s UAP Science Advisory Council",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/sol-foundation-co-founders-named-to-u-s-government-s-uap-sci-06d9d245/McMinnville-UFO-2.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/sol-foundation-co-founders-named-to-u-s-government-s-uap-sci-06d9d245/McMinnville-UFO-2.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_2.png",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_2.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "2025-the-year-in-review-e1db9b45": {
+  "slug": "2025-the-year-in-review-e1db9b45",
+  "title": "2025, the Year in Review",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/2025-the-year-in-review-e1db9b45/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/2025-the-year-in-review-e1db9b45/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+  "license": "Public domain",
+  "credit": "Image: United States Air Force — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "United States Air Force",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "peeking-into-the-corners-of-1952-part-six-736cd662": {
+  "slug": "peeking-into-the-corners-of-1952-part-six-736cd662",
+  "title": "Peeking into the Corners of 1952, Part Six",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/peeking-into-the-corners-of-1952-part-six-736cd662/Mishelevka-radar-landsat.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/peeking-into-the-corners-of-1952-part-six-736cd662/Mishelevka-radar-landsat.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
+  "license": "Public domain",
+  "credit": "Image: NASA — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "NASA",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "peeking-into-the-corners-of-1952-part-five-700dccda": {
+  "slug": "peeking-into-the-corners-of-1952-part-five-700dccda",
+  "title": "Peeking into the Corners of 1952, Part Five",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/peeking-into-the-corners-of-1952-part-five-700dccda/Mishelevka-radar-landsat.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/peeking-into-the-corners-of-1952-part-five-700dccda/Mishelevka-radar-landsat.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
+  "license": "Public domain",
+  "credit": "Image: NASA — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "NASA",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "aliencon-stratton-taylor-knapp-we-re-here-to-help-get-to-the-1217ba1c": {
+  "slug": "aliencon-stratton-taylor-knapp-we-re-here-to-help-get-to-the-1217ba1c",
+  "title": "AlienCon: Stratton, Taylor & Knapp – “We’re Here To Help Get To The Bottom Of What In The World Is Going On”",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/aliencon-stratton-taylor-knapp-we-re-here-to-help-get-to-the-1217ba1c/McMinnville-UFO-1.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/aliencon-stratton-taylor-knapp-we-re-here-to-help-get-to-the-1217ba1c/McMinnville-UFO-1.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "stars-of-babylon-a3e41db9": {
+  "slug": "stars-of-babylon-a3e41db9",
+  "title": "Stars Of Babylon",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/stars-of-babylon-a3e41db9/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/stars-of-babylon-a3e41db9/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+  "license": "Public domain",
+  "credit": "Image: United States Air Force — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "United States Air Force",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "fables-of-the-asian-world-8a0e65f6": {
+  "slug": "fables-of-the-asian-world-8a0e65f6",
+  "title": "Fables of the Asian World",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/fables-of-the-asian-world-8a0e65f6/Mishelevka-radar-landsat.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/fables-of-the-asian-world-8a0e65f6/Mishelevka-radar-landsat.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
+  "license": "Public domain",
+  "credit": "Image: NASA — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "NASA",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
+ },
+ "paranormal-reports-as-they-come-in-e4544e14": {
+  "slug": "paranormal-reports-as-they-come-in-e4544e14",
+  "title": "Paranormal Reports As They Come In",
+  "status": "ok",
+  "source": "commons",
+  "query": "topic:ufo-pool-dec17",
+  "relevance": {
+   "passed": true,
+   "reason": "UFO/UAP/radar pool (strict topic gate Dec 17)"
+  },
+  "file": "images/paranormal-reports-as-they-come-in-e4544e14/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/paranormal-reports-as-they-come-in-e4544e14/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+  "license": "Public domain",
+  "credit": "Image: Roswell Daily Record. — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Roswell Daily Record.",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "date_checked": "2026-12-17"
  }
 }

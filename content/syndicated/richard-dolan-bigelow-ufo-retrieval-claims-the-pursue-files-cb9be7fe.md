@@ -9,6 +9,12 @@ original_url: "https://audioboom.com/posts/8989176"
 site: "https://audioboom.com/channels/"
 teaser: "** Part 2 of 2 ** Why did Robert Bigelow's organisation allegedly pursue access to a recovered UFO, and what do the released government documents actually establish? In the second part of our conversation, Richard Dolan takes us through the Wilson–Davis story, Bigelow's involvement with AAWSAP and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/richard-dolan-bigelow-ufo-retrieval-claims-the-pursue-files-cb9be7fe/UFO-San-Jos-de-Valderas-5.jpg"
+image_credit: "Unknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASan_Jos%C3%A9_de_Valderas_5.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://audioboom.com/channels/">That UFO Podcast (Andy McGrillen)</a> &middot; December 7, 2026 &middot; via That UFO Podcast</p>
 

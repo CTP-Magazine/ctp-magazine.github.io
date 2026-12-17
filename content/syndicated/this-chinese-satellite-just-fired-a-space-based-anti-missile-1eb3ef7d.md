@@ -9,10 +9,10 @@ original_url: "https://www.twz.com/space/this-chinese-satellite-just-fired-a-spa
 site: "https://www.twz.com/"
 teaser: "A Chinese test of a satellite-launched interceptor, even if it was unsuccessful, has broad implications as the weaponization of space accelerates."
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/this-chinese-satellite-just-fired-a-space-based-anti-missile-1eb3ef7d/Ground-Based-Interceptor-Missile-Fort-Greely-2009.jpg"
-image_credit: "Photo by Sgt. Jack W. Carlson III"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/this-chinese-satellite-just-fired-a-space-based-anti-missile-1eb3ef7d/UFO-Himmelserscheinung-ber-N-rnberg-vom-14.-April-1561-retuschiert-.jpg"
+image_credit: "Hanns Glaser (print)"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3AGround-Based_Interceptor_Missile_Fort_Greely_2009.jpg"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHimmelserscheinung_%C3%BCber_N%C3%BCrnberg_vom_14._April_1561_%28retuschiert%29.jpg"
 image_source_label: "Wikimedia Commons"
 
 ---

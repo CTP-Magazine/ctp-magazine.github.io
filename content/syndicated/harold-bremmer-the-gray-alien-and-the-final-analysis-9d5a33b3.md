@@ -9,6 +9,13 @@ original_url: "https://kevinrandle.blogspot.com/2026/10/harold-bremmer-gray-alie
 site: "https://kevinrandle.blogspot.com/"
 teaser: "I suppose I'll be condemned as a member of the military establishment whose purpose is to debunk UFO reports. That statement is an outgrowth from one of the reviews left for UFO Sightings and Alien Visitation. That laughable review has overlooked my work, along with that of Don Schmitt and Tom …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/harold-bremmer-the-gray-alien-and-the-final-analysis-9d5a33b3/Supposed-UFO-Passaic-New-Jersey-cropped-.jpg"
+image_credit: "George Stock
+derivative work: thumperward (talk)"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASupposed_UFO%2C_Passaic%2C_New_Jersey_%28cropped%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://kevinrandle.blogspot.com/">Kevin Randle</a> &middot; October 30, 2026 &middot; via Kevin Randle</p>
 

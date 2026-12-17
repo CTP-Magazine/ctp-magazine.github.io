@@ -9,10 +9,10 @@ original_url: "https://kevinrandle.blogspot.com/2026/11/a-young-huey-pilots-firs
 site: "https://kevinrandle.blogspot.com/"
 teaser: "I suppose, like everyone else in the world who has access to the Internet, I look for things that are of interest to me. That's why, when I found a video called \"A Young Huey Pilot's First 24 Hours at Cu Chi in 1968,\" I was interested because, well, I had been a young Huey pilot at Cu Chi. I knew …"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-young-huey-pilot-s-first-24-hours-at-cu-chi-in-1968-a-pers-24a84586/Villers-Young-Woman-Drawing.jpg"
-image_credit: "Unknown authorUnknown author"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-young-huey-pilot-s-first-24-hours-at-cu-chi-in-1968-a-pers-24a84586/McMinnville-UFO-1.jpg"
+image_credit: "Unknown author"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3AVillers_Young_Woman_Drawing.jpg"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png"
 image_source_label: "Wikimedia Commons"
 
 ---

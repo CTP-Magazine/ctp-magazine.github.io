@@ -9,10 +9,10 @@ original_url: "https://audioboom.com/posts/8979877"
 site: "https://audioboom.com/channels/"
 teaser: "In the early 1960s, treasure hunter W. C. Jameson received a startling invitation from Ova Noss, widow of the man who claimed to have discovered a fortune inside New Mexico's Victorio Peak. Convinced the U.S. Army was secretly excavating the mountain, she sent Jameson to investigate. What he …"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/340-the-lost-treasure-of-victorio-peak-part-2-16c831c6/Valchitran-treasure.jpg"
-image_credit: "Daznaempoveche"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/340-the-lost-treasure-of-victorio-peak-part-2-16c831c6/Mishelevka-radar-landsat.jpg"
+image_credit: "NASA"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3AValchitran-treasure.jpg"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg"
 image_source_label: "Wikimedia Commons"
 
 ---

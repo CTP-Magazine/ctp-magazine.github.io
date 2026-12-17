@@ -9,10 +9,10 @@ original_url: "https://www.ufosightingsdaily.com/2026/12/nine-lights-in-triangle
 site: "https://www.ufosightingsdaily.com/"
 teaser: "100% authentic photos, above screenshot added sharpness only. Date of sighting: November 25, 2026, about 11:00 PM Location of sighting: Trelew, Argentina, near Almirante Zar Airport Source: …"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nine-lights-in-a-triangle-hover-for-hours-over-trelew-airpor-aab18ff7/Antoine-Louis-Barye-Candelabra-of-Nine-Lights-Candelabra-with-Nine-Branches-Walt.jpg"
-image_credit: "Antoine-Louis Barye"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nine-lights-in-a-triangle-hover-for-hours-over-trelew-airpor-aab18ff7/Survey-of-Unidentified-Aerial-Phenomenon-Reports-in-Delaware-County-Ohio-Table1-.jpg"
+image_credit: "I. Scott"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3AAntoine-Louis_Barye_-_Candelabra_of_Nine_Lights%2C_Candelabra_with_Nine_Branches_-_Walters_27168%2C_27169_-_Profile.jpg"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASurvey_of_Unidentified_Aerial_Phenomenon_Reports_in_Delaware_County%2C_Ohio%2C_Table1-1.png"
 image_source_label: "Wikimedia Commons"
 
 ---

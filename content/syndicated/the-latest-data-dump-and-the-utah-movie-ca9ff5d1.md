@@ -9,10 +9,10 @@ original_url: "https://kevinrandle.blogspot.com/2026/09/the-latest-data-dump-and
 site: "https://kevinrandle.blogspot.com/"
 teaser: "Well, I can see why we are getting nowhere with the continued data dumps from the government about UFOs. Fox News reported that Peter Doocy was at a White House briefing where they showed an incredible bit of film that, I guess, Doocy thought had been hidden in an archive since 1952. He didn't even …"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-latest-data-dump-and-the-utah-movie-ca9ff5d1/NASA-Discusses-Latest-Global-Temperature-Data-NHQ202308140002-.jpg"
-image_credit: "NASA Headquarters / NASA/Joel Kowsky"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-latest-data-dump-and-the-utah-movie-ca9ff5d1/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg"
+image_credit: "United States Air Force"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3ANASA_Discusses_Latest_Global_Temperature_Data_%28NHQ202308140002%29.jpg"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png"
 image_source_label: "Wikimedia Commons"
 
 ---

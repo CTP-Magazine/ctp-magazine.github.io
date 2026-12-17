@@ -9,10 +9,10 @@ original_url: "https://kevinrandle.blogspot.com/2026/10/a-look-at-portion-of-jay
 site: "https://kevinrandle.blogspot.com/"
 teaser: "I freely admit that this is based more on the information found in reviews and promotional material about Jay Stratton's book, Out of the Shadows, than it is about what we find in the book as a whole. I want to address his comments about the Roswell UFO crash/retrieval because that tells us …"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-look-at-a-portion-of-jay-stratton-s-out-of-the-shadows-acf74ea6/The-Shadow-Out-of-Time.jpg"
-image_credit: "H. P. Lovecraft"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-look-at-a-portion-of-jay-stratton-s-out-of-the-shadows-acf74ea6/UFO-San-Jos-de-Valderas-5.jpg"
+image_credit: "Unknown author"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3AThe_Shadow_Out_of_Time.jpg"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASan_Jos%C3%A9_de_Valderas_5.jpg"
 image_source_label: "Wikimedia Commons"
 
 ---

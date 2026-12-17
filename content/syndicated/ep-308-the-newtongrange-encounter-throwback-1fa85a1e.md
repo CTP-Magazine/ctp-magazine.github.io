@@ -9,6 +9,12 @@ original_url: "https://www.spreaker.com/episode/ep-308-the-newtongrange-encounte
 site: "https://www.spreaker.com/show/3395068/episodes/"
 teaser: "Throwbacks are where I re-release old episodes from the archives. So don't worry if you have heard it already, as 'New episodes' will continue to come out on Sundays. To get some of the old episodes heard. ~~~ Tonight's guest is Anne Calling from Midlothian, Scotland. In 1978, a group of five …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ep-308-the-newtongrange-encounter-throwback-1fa85a1e/Mishelevka-radar-landsat.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.spreaker.com/show/3395068/episodes/">UFO Chronicles Podcast (Nik Hunter)</a> &middot; December 8, 2026 &middot; via UFO Chronicles Podcast</p>
 

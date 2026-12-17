@@ -9,10 +9,10 @@ original_url: "https://www.spreaker.com/episode/ep-311-minnesota-skies-throwback
 site: "https://www.spreaker.com/show/3395068/episodes/"
 teaser: "Throwbacks are where I re-release old episodes from the archives. So don't worry if you have heard it already, as 'New episodes' will continue to come out on Sundays. To get some of the old episodes heard. ~~~ Tonight's guest, Mathew, hails from Minnesota. In 2006, while biking home through the …"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ep-311-minnesota-skies-throwback-cb3483f4/Minnesota-Department-of-Natural-Resources-MinnAqua-people-fishing.jpg"
-image_credit: "Mara Koenig/USFWS"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ep-311-minnesota-skies-throwback-cb3483f4/McMinnville-UFO-1.jpg"
+image_credit: "Unknown author"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3AMinnesota_Department_of_Natural_Resources_MinnAqua_people_fishing.png"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png"
 image_source_label: "Wikimedia Commons"
 
 ---

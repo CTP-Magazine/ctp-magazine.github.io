@@ -9,6 +9,12 @@ original_url: "https://www.spreaker.com/episode/ep-307-the-theologians-of-orion-
 site: "https://www.spreaker.com/show/3395068/episodes/"
 teaser: "Throwbacks are where I re-release old episodes from the archives. So don't worry if you have heard it already, as 'New episodes' will continue to come out on Sundays. To get some of the old episodes heard. ~~~ Tonight's guest comes to us from the state of California. Our guest, Ronnie, will be …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ep-307-the-theologians-of-orion-throwback-f322e581/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg"
+image_credit: "United States Air Force"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.spreaker.com/show/3395068/episodes/">UFO Chronicles Podcast (Nik Hunter)</a> &middot; December 7, 2026 &middot; via UFO Chronicles Podcast</p>
 

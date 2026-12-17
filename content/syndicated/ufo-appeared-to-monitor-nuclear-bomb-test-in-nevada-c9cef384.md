@@ -9,6 +9,12 @@ original_url: "https://www.theufochronicles.com/2026/09/ufo-appeared-to-monitor-
 site: "https://www.theufochronicles.com/"
 teaser: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://www.theufochronicles.com/2026/09/ufo-appeared-to-monitor-nuclear-bomb.html\" }, \"headline\": \"UFO Appeared to Monitor Nuclear Bomb Test in Nevada\", \"description\": \"UFOs and Nukes …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ufo-appeared-to-monitor-nuclear-bomb-test-in-nevada-c9cef384/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg"
+image_credit: "Roswell Daily Record."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.theufochronicles.com/">The UFO Chronicles (Frank Warren)</a> &middot; September 26, 2026 &middot; via The UFO Chronicles</p>
 

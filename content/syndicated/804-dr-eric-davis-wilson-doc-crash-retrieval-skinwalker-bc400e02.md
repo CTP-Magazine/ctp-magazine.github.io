@@ -9,10 +9,10 @@ original_url: "https://www.spreaker.com/episode/804-dr-eric-davis-wilson-doc-cra
 site: "https://www.spreaker.com/show/5922140/episodes/"
 teaser: "Host Martin Willis welcomes distinguished astrophysicist and advanced propulsion expert Dr. Eric W. Davis for an extraordinary conversation about UFO crash retrievals, reverse engineering, nonhuman intelligence and government secrecy. Davis recounts his personal 1989 UFO sighting and remarkable …"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/804-dr-eric-davis-wilson-doc-crash-retrieval-skinwalker-bc400e02/Copy-of-Eric-Davis-left-A.J.-Verel-Center-and-Tom-Wilson-right.jpg"
-image_credit: "Jidokwon6th"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/804-dr-eric-davis-wilson-doc-crash-retrieval-skinwalker-bc400e02/Mishelevka-radar-landsat.jpg"
+image_credit: "NASA"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3ACopy_of_Eric_Davis_left%2C_A.J._Verel_Center_and_Tom_Wilson_right.JPG"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg"
 image_source_label: "Wikimedia Commons"
 
 ---

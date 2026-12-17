@@ -9,12 +9,13 @@ original_url: "https://www.ufosightingsdaily.com/2026/12/all-original-only-added
 site: "https://www.ufosightingsdaily.com/"
 teaser: "All original, only added lighting, deepening, sharpness. Date of discovery: Dec 6, 2026 Location of discovery: Earths sun Source photo: https://soho.nascom.nasa.gov/data/REPROCESSING/Completed/2026/eit171/20261206/20261206_1300_eit171_1024.jpg Hey all, I was looking over some sun photos today from …"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/moon-size-cube-exiting-sun-in-newest-nasa-sun-photo-ufo-uap-54bd5098/Europa-Earth-Moon-size-comparison.jpg"
 image_credit: "Apollo 17 Picture of the Whole Earth: NASA
 
 Telescopic Image of the Full Moon: Gregory H. ReveraImage of Europa: NASA/JPL"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/moon-size-cube-exiting-sun-in-newest-nasa-sun-photo-ufo-uap-54bd5098/UFO-photographed-by-Italian-pilot-Giancarlo-Cecconi-1979.jpg"
+image_credit: "Italian pilot Marshal Giancarlo Cecconi in June 1979"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3AEuropa%2C_Earth_%26_Moon_size_comparison.jpg"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AUFO_photographed_by_Italian_pilot_Giancarlo_Cecconi%2C_1979.jpg"
 image_source_label: "Wikimedia Commons"
 
 ---

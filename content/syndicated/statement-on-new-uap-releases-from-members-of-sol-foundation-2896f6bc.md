@@ -9,10 +9,10 @@ original_url: "https://thesolfoundation.org/statement-on-new-uap-releases-from-m
 site: "https://thesolfoundation.org/"
 teaser: "The statement below is from Stanford Medical School Professor Dr. Garry Nolan, Admiral (Ret.) and former National Oceanic and Atmospheric Agency head Tim Gallaudet, and recent Harvard visiting anthropologist Dr. Peter Skafish, who leads the […]"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/statement-on-new-uap-releases-from-members-of-sol-foundation-2896f6bc/Executive-Branch-President-s-House-Site-2022-06-31-.jpg"
-image_credit: "Kreuz und quer"
-image_license: "CC0"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3AExecutive_Branch_-_President%27s_House_Site_2022-06_%2831%29.jpg"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/statement-on-new-uap-releases-from-members-of-sol-foundation-2896f6bc/McMinnville-UFO-1.jpg"
+image_credit: "Unknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png"
 image_source_label: "Wikimedia Commons"
 
 ---

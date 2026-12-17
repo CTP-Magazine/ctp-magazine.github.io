@@ -9,10 +9,10 @@ original_url: "https://exopolitics.org/awakened-guardians-responding-to-satanist
 site: "https://exopolitics.org/"
 teaser: "What did an aerospace employee known only as \"Mr. X\" say he found inside a guarded vault? Kerry Cassidy joins Dr. Michael Salla on Exopolitics Today to revisit one of Project Camelot's earliest interviews. She recalls how Mr. X described cataloging boxes of UFO photographs, documents, and …"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/awakened-guardians-responding-to-satanists-luciferians-repti-8b27f694/View-of-the-blade-of-the-Honour-Sabre-of-the-Awakened-Lion.jpg"
-image_credit: "Unknown authorUnknown author"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/awakened-guardians-responding-to-satanists-luciferians-repti-8b27f694/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg"
+image_credit: "Roswell Daily Record."
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3AView_of_the_blade_of_the_Honour_Sabre_of_the_Awakened_Lion.jpg"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg"
 image_source_label: "Wikimedia Commons"
 
 ---

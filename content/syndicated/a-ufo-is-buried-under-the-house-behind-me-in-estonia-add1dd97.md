@@ -9,6 +9,12 @@ original_url: "https://youtu.be/WRNngby7hk8"
 site: "https://rss.pdrl.fm/d763df/feeds.megaphone.fm/jessemichels/"
 teaser: "Our American Alchemist this week is Mart Sander, an award-winning Estonian filmmaker, bestselling author, musician, and Guinness World Record-holding actor. --------------------- You can support American Alchemy by signing up with our incredible sponsors below! Venice: Try the AI tool we use for …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-ufo-is-buried-under-the-house-behind-me-in-estonia-add1dd97/Flying-Saucer-NARA-NAID-303938034-cropped.jpg"
+image_credit: "Unknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFlying_Saucer_-_NARA_NAID_303938034_cropped.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://rss.pdrl.fm/d763df/feeds.megaphone.fm/jessemichels/">American Alchemy (Jesse Michels)</a> &middot; December 5, 2026 &middot; via American Alchemy</p>
 

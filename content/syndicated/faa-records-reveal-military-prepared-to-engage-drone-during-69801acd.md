@@ -9,10 +9,10 @@ original_url: "https://www.theblackvault.com/documentarchive/faa-records-reveal-
 site: "https://www.theblackvault.com/documentarchive/"
 teaser: "A September 4, 2026, disruption at San Diego International Airport that delayed hundreds of flights is now documented in newly released Federal Aviation Administration (FAA) records, including air traffic control recordings and two Mandatory Occurrence Reports describing sightings of suspected …"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/faa-records-reveal-military-prepared-to-engage-drone-during-69801acd/Photograph-of-Departmental-Records-Branch-Military-Records-Center-in-Alexandria-.jpg"
-image_credit: "Unknown authorUnknown author or not provided"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/faa-records-reveal-military-prepared-to-engage-drone-during-69801acd/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg"
+image_credit: "United States Air Force"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3APhotograph_of_Departmental_Records_Branch_Military_Records_Center_in_Alexandria%2C_Virginia_-_NARA_-_23855327.jpg"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png"
 image_source_label: "Wikimedia Commons"
 
 ---

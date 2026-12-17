@@ -9,10 +9,10 @@ original_url: "https://www.theblackvault.com/documentarchive/faa-releases-record
 site: "https://www.theblackvault.com/documentarchive/"
 teaser: "The Federal Aviation Administration (FAA) has released records documenting the September 21, 2026, air traffic control outage that disrupted operations at major airports across the northeastern United States, including Philadelphia, Newark, and New York-area airports. The records, obtained by The …"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/faa-releases-records-on-major-northeast-air-traffic-control-4cad91b5/Victor-Records-October-19-1923-release-Chicago-Tribune-ad.jpg"
-image_credit: "Victor Records"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/faa-releases-records-on-major-northeast-air-traffic-control-4cad91b5/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg"
+image_credit: "United States Air Force"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3AVictor_Records%2C_October_19_1923_release_-_Chicago_Tribune_ad.jpg"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png"
 image_source_label: "Wikimedia Commons"
 
 ---

@@ -9,10 +9,10 @@ original_url: "https://paranormaldailynews.com/eerie-christmas-tales-werewolves-
 site: "https://www.paranormaldailynews.com/"
 teaser: "Explore the darker side of Christmas folklore, from mischievous Kallikantzaroi and festive werewolves to a restless revenant and a household goblin demanding its share of dinner."
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/dark-christmas-tales-kallikantzaroi-vampires-werewolves-zomb-9b769895/MAG-16-Spooktacular-Zombies-werewolves-and-clowns-Oh-my-151024-M-TI310-027.jpg"
-image_credit: "Lance Cpl. Kimberlyn Adams"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/dark-christmas-tales-kallikantzaroi-vampires-werewolves-zomb-9b769895/McMinnville-UFO-2.jpg"
+image_credit: "Unknown author"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3AMAG-16_Spooktacular%2C_Zombies%2C_werewolves_and_clowns%2C_Oh_my%21_151024-M-TI310-027.jpg"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_2.png"
 image_source_label: "Wikimedia Commons"
 
 ---

@@ -9,10 +9,10 @@ original_url: "https://kevinrandle.blogspot.com/2026/09/i-explain-mogul-one-last
 site: "https://kevinrandle.blogspot.com/"
 teaser: "I'm going to go through this just one more time so that when this stupid question resurfaces, I can point to this post. Project Mogul is NOT the solution to the Roswell crash. The documentation argues against it; the testimony argues against it and the constant level balloon experiments conducted …"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/i-explain-mogul-one-last-time-3e8c1630/An-Act-to-explain-a-clause-in-an-Act-of-the-last-session-of-Parliament-Fleuron-N.jpg"
-image_credit: "Unknown authorUnknown author"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/i-explain-mogul-one-last-time-3e8c1630/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg"
+image_credit: "Roswell Daily Record."
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3AAn_Act_to_explain_a_clause_in_an_Act_of_the_last_session_of_Parliament_Fleuron_N053172-1.png"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg"
 image_source_label: "Wikimedia Commons"
 
 ---

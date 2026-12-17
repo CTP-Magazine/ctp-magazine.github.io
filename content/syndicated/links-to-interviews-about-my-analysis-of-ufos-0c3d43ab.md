@@ -9,6 +9,12 @@ original_url: "https://kevinrandle.blogspot.com/2026/12/links-to-interviews-abou
 site: "https://kevinrandle.blogspot.com/"
 teaser: "Over the last several weeks, I have participated in various radio shows and podcasts. Tomorrow, December 3 is no exception. You can listen to the broadcast here: Here's the YouTube link Thursday's episode: https://www.youtube.com/watch?v=NXD97ePxTQk If you miss the live show at 8:00 p.m. CST. It …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/links-to-interviews-about-my-analysis-of-ufos-0c3d43ab/Survey-of-Unidentified-Aerial-Phenomenon-Reports-in-Delaware-County-Ohio-Table1-.jpg"
+image_credit: "I. Scott"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASurvey_of_Unidentified_Aerial_Phenomenon_Reports_in_Delaware_County%2C_Ohio%2C_Table1-1.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://kevinrandle.blogspot.com/">Kevin Randle</a> &middot; December 2, 2026 &middot; via Kevin Randle</p>
 

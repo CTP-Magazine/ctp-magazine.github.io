@@ -9,10 +9,10 @@ original_url: "https://cufos.org/2025review/"
 site: "https://www.cufos.org/"
 teaser: "It was a year of unprecedented UAP events. Here is a chronicle of what happened."
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/2025-the-year-in-review-e1db9b45/George-V-at-Police-Review.jpg"
-image_credit: "AnonymousUnknown author"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/2025-the-year-in-review-e1db9b45/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg"
+image_credit: "United States Air Force"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3AGeorge_V_at_Police_Review.jpg"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png"
 image_source_label: "Wikimedia Commons"
 
 ---

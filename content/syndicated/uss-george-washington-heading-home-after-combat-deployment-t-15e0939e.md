@@ -9,10 +9,10 @@ original_url: "https://www.twz.com/sea/uss-george-washington-heading-home-after-
 site: "https://www.twz.com/"
 teaser: "Where the aircraft carriers are as of December 3, 2026."
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/uss-george-washington-heading-home-after-combat-deployment-t-15e0939e/US-Navy-000722-N-7412M-005-USS-Eisenhower-USS-George-Washington.jpg"
-image_credit: "U.S. Navy Photo by Chief Photographers Mate Gregory S. McCreash."
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/uss-george-washington-heading-home-after-combat-deployment-t-15e0939e/Mishelevka-radar-landsat.jpg"
+image_credit: "NASA"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3AUS_Navy_000722-N-7412M-005_USS_Eisenhower_%5E_USS_George_Washington.jpg"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg"
 image_source_label: "Wikimedia Commons"
 
 ---

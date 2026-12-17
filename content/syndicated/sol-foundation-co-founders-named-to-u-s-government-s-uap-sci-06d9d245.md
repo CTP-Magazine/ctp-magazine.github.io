@@ -9,10 +9,10 @@ original_url: "https://thesolfoundation.org/sol-foundation-co-founders-named-to-
 site: "https://thesolfoundation.org/"
 teaser: "Following historic releases of government records about UAP encounters, the Office of the Director of National Intelligence, with the support of the FBI, has announced a UAP Science Advisory Council to undertake further investigations. This […]"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/sol-foundation-co-founders-named-to-u-s-government-s-uap-sci-06d9d245/SOLS-Foundation-Logo.jpg"
-image_credit: "Danutcha"
-image_license: "CC0"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3ASOLS_Foundation_Logo.png"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/sol-foundation-co-founders-named-to-u-s-government-s-uap-sci-06d9d245/McMinnville-UFO-2.jpg"
+image_credit: "Unknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_2.png"
 image_source_label: "Wikimedia Commons"
 
 ---

@@ -9,10 +9,10 @@ original_url: "https://www.theufochronicles.com/2026/08/marco-rubio-on-uaps-from
 site: "https://www.theufochronicles.com/"
 teaser: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://www.theufochronicles.com/2026/08/marco-rubio-on-uaps-from-senate-inquiry.html\" }, \"headline\": \"Marco Rubio on UAPs - From Senate Inquiry to 'It's Classified'\", \"description\": \"Marco …"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/marco-rubio-on-uaps-from-senate-inquiry-to-it-s-classified-7211718b/Official-portrait-of-Secretary-Marco-Rubio.jpg"
-image_credit: "U.S. Department of State"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/marco-rubio-on-uaps-from-senate-inquiry-to-it-s-classified-7211718b/Survey-of-Unidentified-Aerial-Phenomenon-Reports-in-Delaware-County-Ohio-Table1-.jpg"
+image_credit: "I. Scott"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3AOfficial_portrait_of_Secretary_Marco_Rubio.jpg"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASurvey_of_Unidentified_Aerial_Phenomenon_Reports_in_Delaware_County%2C_Ohio%2C_Table1-1.png"
 image_source_label: "Wikimedia Commons"
 
 ---

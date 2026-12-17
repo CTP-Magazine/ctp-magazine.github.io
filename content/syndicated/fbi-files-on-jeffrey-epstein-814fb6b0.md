@@ -9,10 +9,10 @@ original_url: "https://www.theblackvault.com/documentarchive/fbi-files-on-jeffre
 site: "https://www.theblackvault.com/documentarchive/"
 teaser: "Background Jeffrey Edward Epstein (January 20, 1953 – August 10, 2019) was an American financier and convicted sex offender. Epstein began his career in finance at the investment bank Bear Stearns before forming his own firm, J. Epstein & Co. Until his conviction for sex crimes in 2008, Epstein was …"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/fbi-files-on-jeffrey-epstein-814fb6b0/First-page-of-the-memo-released-in-July-2025-by-the-FBI-about-the-final-investig.jpg"
-image_credit: "United States Department of Justice"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/fbi-files-on-jeffrey-epstein-814fb6b0/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg"
+image_credit: "Roswell Daily Record."
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3AFirst_page_of_the_memo_released_in_July_2025_by_the_FBI_about_the_final_investigation_findings_of_Jeffrey_Epstein_01.jpg"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg"
 image_source_label: "Wikimedia Commons"
 
 ---

@@ -9,10 +9,10 @@ original_url: "https://paranormaldailynews.com/revisit-londons-70s-vampire-scare
 site: "https://www.paranormaldailynews.com/"
 teaser: "A ghostly figure, a cemetery raid and two rival vampire hunters turned Highgate's haunting into a sensational media frenzy—and a decades-long feud over who would defeat the undead king."
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/revisiting-london-s-media-fuelled-highgate-vampire-hunt-0cccda5c/Jack-London-young.jpg"
-image_credit: "published by L C Page and Company Boston 1903"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/revisiting-london-s-media-fuelled-highgate-vampire-hunt-0cccda5c/UFO-photographed-by-Italian-pilot-Giancarlo-Cecconi-1979.jpg"
+image_credit: "Italian pilot Marshal Giancarlo Cecconi in June 1979"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3AJack_London_young.jpg"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AUFO_photographed_by_Italian_pilot_Giancarlo_Cecconi%2C_1979.jpg"
 image_source_label: "Wikimedia Commons"
 
 ---

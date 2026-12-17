@@ -9,10 +9,10 @@ original_url: "https://www.theufochronicles.com/2026/08/where-is-ufo-disclosures
 site: "https://www.theufochronicles.com/"
 teaser: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://www.theufochronicles.com/2026/08/where-is-ufo-disclosures-daniel-ellsberg.html\" }, \"headline\": \"Where is UFO Disclosure's Daniel Ellsberg?\", \"description\": \"Billy Cox examines UFO …"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/where-is-ufo-disclosure-s-daniel-ellsberg-1df4adf6/Daniel-Ellsberg-at-1972-press-conference.jpg"
-image_credit: "Bernard Gotfryd"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/where-is-ufo-disclosure-s-daniel-ellsberg-1df4adf6/Rhodes-UFO-photos.jpg"
+image_credit: "William A. Rhodes"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3ADaniel_Ellsberg_at_1972_press_conference.jpg"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARhodes_UFO_photos.png"
 image_source_label: "Wikimedia Commons"
 
 ---

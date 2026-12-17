@@ -9,6 +9,12 @@ original_url: "https://www.theufochronicles.com/2026/12/the-ufo-debate-has-audie
 site: "https://www.theufochronicles.com/"
 teaser: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://www.theufochronicles.com/2026/12/the-ufo-debate-has-audience-does-it.html\" }, \"headline\": \"The UFO Debate Has an Audience, Does It Have Voters?\", \"description\": \"A voter can want …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-ufo-debate-has-an-audience-does-it-have-voters-a1c3afa7/Survey-of-Unidentified-Aerial-Phenomenon-Reports-in-Delaware-County-Ohio-Table1-.jpg"
+image_credit: "I. Scott"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASurvey_of_Unidentified_Aerial_Phenomenon_Reports_in_Delaware_County%2C_Ohio%2C_Table1-1.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.theufochronicles.com/">The UFO Chronicles (Frank Warren)</a> &middot; December 1, 2026 &middot; via The UFO Chronicles</p>
 

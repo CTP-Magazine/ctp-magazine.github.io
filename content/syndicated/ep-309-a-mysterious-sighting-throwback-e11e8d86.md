@@ -9,6 +9,12 @@ original_url: "https://www.spreaker.com/episode/ep-309-a-mysterious-sighting-thr
 site: "https://www.spreaker.com/show/3395068/episodes/"
 teaser: "Throwbacks are where I re-release old episodes from the archives. So don't worry if you have heard it already, as 'New episodes' will continue to come out on Sundays. To get some of the old episodes heard. ~~~ Tonight, we meet Lee in Illinois to hear about a mysterious object that Lee and his …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ep-309-a-mysterious-sighting-throwback-e11e8d86/Rhodes-UFO-photos.jpg"
+image_credit: "William A. Rhodes"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARhodes_UFO_photos.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.spreaker.com/show/3395068/episodes/">UFO Chronicles Podcast (Nik Hunter)</a> &middot; December 9, 2026 &middot; via UFO Chronicles Podcast</p>
 

@@ -9,10 +9,10 @@ original_url: "https://gralienreport.libsyn.com/capturing-the-phenomenon-history
 site: "https://rss.libsyn.com/shows/34165/destinations/"
 teaser: "A new initiative by the Scientific Coalition for UAP Studies (SCU) has launched a $100,000 fundraising campaign to develop open-source, automated camera stations capable of detecting unidentified anomalous phenomena (UAP). What could this innovative new imaging system help us learn about aerial …"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/capturing-the-phenomenon-history-s-best-ufo-photo-evidence-m-34399996/Raynaud-s-phenomenon-1.jpg"
-image_credit: "knotimpressed"
-image_license: "CC0"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3ARaynaud%27s_phenomenon_1.jpg"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/capturing-the-phenomenon-history-s-best-ufo-photo-evidence-m-34399996/Mishelevka-radar-landsat.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMishelevka_radar_-landsat.jpg"
 image_source_label: "Wikimedia Commons"
 
 ---

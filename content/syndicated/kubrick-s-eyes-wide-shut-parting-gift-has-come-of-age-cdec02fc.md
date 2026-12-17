@@ -9,10 +9,10 @@ original_url: "https://paranormaldailynews.com/stanley-kubrick-eyes-wide-shut-oc
 site: "https://www.paranormaldailynews.com/"
 teaser: "The missing minutes of a sickening ritual sacrifice scene in were viewed via YouTube in the 2000s"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/kubrick-s-eyes-wide-shut-parting-gift-has-come-of-age-cdec02fc/Eyes-Wide-Shut-12345153804-.jpg"
-image_credit: "Marines from Arlington, VA, United States"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/kubrick-s-eyes-wide-shut-parting-gift-has-come-of-age-cdec02fc/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg"
+image_credit: "Roswell Daily Record."
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3AEyes_Wide_Shut_%2812345153804%29.jpg"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg"
 image_source_label: "Wikimedia Commons"
 
 ---

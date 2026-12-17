@@ -9,10 +9,12 @@ original_url: "https://www.twz.com/sea/black-tomahawk-cruise-missile-reemerges-a
 site: "https://www.twz.com/"
 teaser: "Tomahawks with black rather than gray paint schemes first appeared in the opening salvo of U.S. strikes on Iran this year."
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/black-tomahawk-cruise-missile-reemerges-as-navy-marks-10-000-0c90340d/USS-Delbert-D-Black-DDG-119-Fires-a-Tomahawk-Land-Attack-Missile-9543682-.jpg"
-image_credit: "[null Courtesy]"
+image_credit: "George Stock
+derivative work: thumperward (talk)"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/black-tomahawk-cruise-missile-reemerges-as-navy-marks-10-000-0c90340d/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg"
+image_credit: "United States Air Force"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3AUSS_Delbert_D_Black_%28DDG_119%29_Fires_a_Tomahawk_Land_Attack_Missile_%289543682%29.jpg"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png"
 image_source_label: "Wikimedia Commons"
 
 ---

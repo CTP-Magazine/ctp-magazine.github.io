@@ -9,10 +9,10 @@ original_url: "https://www.spreaker.com/episode/806-debra-jordan-kauble--7690071
 site: "https://www.spreaker.com/show/5922140/episodes/"
 teaser: "Host Martin Willis welcomes Debra Jordan-Kauble, the real woman behind \"Kathie Davis\" in Budd Hopkins' groundbreaking book, Intruders, and the 1992 CBS miniseries. Debra vividly recounts her extraordinary June 30, 1983, Indiana encounter involving an intense beam of light, mysterious childlike …"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/806-debra-jordan-kauble-834ff43c/Debra-Paget-1958.jpg"
-image_credit: "Unknown authorUnknown author"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/806-debra-jordan-kauble-834ff43c/UFO-photographed-by-Italian-pilot-Giancarlo-Cecconi-1979.jpg"
+image_credit: "Italian pilot Marshal Giancarlo Cecconi in June 1979"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3ADebra_Paget_1958.jpg"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AUFO_photographed_by_Italian_pilot_Giancarlo_Cecconi%2C_1979.jpg"
 image_source_label: "Wikimedia Commons"
 
 ---

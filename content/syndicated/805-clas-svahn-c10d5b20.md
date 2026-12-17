@@ -9,6 +9,12 @@ original_url: "https://www.spreaker.com/episode/805-clas-svahn--76792830"
 site: "https://www.spreaker.com/show/5922140/episodes/"
 teaser: "Podcast UFO host Martin Willis sits down in person with veteran Swedish UFO researcher Clas Svahn for a fascinating discussion of Sweden's mysterious Ghost Rockets, first widely reported in 1946. Clas describes military investigations, eyewitness accounts of rocket-shaped objects disappearing into …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/805-clas-svahn-c10d5b20/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg"
+image_credit: "Roswell Daily Record."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.spreaker.com/show/5922140/episodes/">Podcast UFO (Martin Willis)</a> &middot; December 4, 2026 &middot; via Podcast UFO</p>
 

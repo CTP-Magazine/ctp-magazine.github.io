@@ -9,6 +9,12 @@ original_url: "https://youtu.be/PKAzN4fgrMs"
 site: "https://rss.pdrl.fm/d763df/feeds.megaphone.fm/jessemichels/"
 teaser: "Our American Alchemist this week is Dr. Tara Swart, an Oxford-trained medical doctor, PhD neuroscientist, former psychiatrist, and Senior Advisor in Neuroscience and Leadership at MIT Sloan School of Management. --------------------- You can support American Alchemy by signing up with our …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/top-neuroscientist-my-dead-husband-appeared-at-my-bedside-em-b5e3e44d/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg"
+image_credit: "United States Air Force"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://rss.pdrl.fm/d763df/feeds.megaphone.fm/jessemichels/">American Alchemy (Jesse Michels)</a> &middot; November 30, 2026 &middot; via American Alchemy</p>
 

@@ -9,6 +9,12 @@ original_url: "https://ufochroniclespodcast.com/ep-415-the-shadow-elf/"
 site: "https://www.spreaker.com/show/3395068/episodes/"
 teaser: "Our guest is Frank from Massachusetts, whose account begins in New Bedford around 1978. At approximately five years old, he recalls seeing something he describes as a \"shadow elf\" and says his brother saw them too. Frank also reports a series of paranormal experiences around 2015. His story spans a …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ep-415-the-shadow-elf-1411ac42/Rhodes-UFO-photos.jpg"
+image_credit: "William A. Rhodes"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARhodes_UFO_photos.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.spreaker.com/show/3395068/episodes/">UFO Chronicles Podcast (Nik Hunter)</a> &middot; December 6, 2026 &middot; via UFO Chronicles Podcast</p>
 

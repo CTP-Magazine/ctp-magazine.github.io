@@ -9,10 +9,10 @@ original_url: "https://openminds.tv/the-1975-lumberton-ufo-wave-police-across-no
 site: "https://www.openminds.tv/"
 teaser: "In the early morning hours of April 3, 1975, shortly after a violent thunderstorm swept through southeastern North Carolina, police officers in the town of Lumberton began reporting something unusual in the sky."
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-1975-lumberton-ufo-wave-police-across-north-carolina-rep-a5565dc0/Sawmills-North-Carolina-police-department.jpg"
-image_credit: "WXchaser"
-image_license: "CC0"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3ASawmills%2C_North_Carolina%2C_police_department.jpg"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-1975-lumberton-ufo-wave-police-across-north-carolina-rep-a5565dc0/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg"
+image_credit: "Roswell Daily Record."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg"
 image_source_label: "Wikimedia Commons"
 
 ---

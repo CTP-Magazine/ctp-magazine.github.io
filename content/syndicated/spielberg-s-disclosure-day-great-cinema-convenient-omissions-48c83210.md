@@ -9,10 +9,10 @@ original_url: "https://www.theufochronicles.com/2026/08/spielbergs-disclosure-da
 site: "https://www.theufochronicles.com/"
 teaser: "{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://www.theufochronicles.com/2026/08/spielbergs-disclosure-day-great-cinema.html\" }, \"headline\": \"Spielberg's 'Disclosure Day' – Great Cinema, Convenient Omissions\", \"description\": \"David …"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/spielberg-s-disclosure-day-great-cinema-convenient-omissions-48c83210/Disclosure-Day-2026-Logo.jpg"
-image_credit: "Dam0812"
-image_license: "CC0"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3ADisclosure_Day_%282026%29_Logo.png"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/spielberg-s-disclosure-day-great-cinema-convenient-omissions-48c83210/Roswell-Daily-Record.-July-8-1947.-RAAF-Captures-Flying-Saucer-On-Ranch-in-Roswe.jpg"
+image_credit: "Roswell Daily Record."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARoswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg"
 image_source_label: "Wikimedia Commons"
 
 ---

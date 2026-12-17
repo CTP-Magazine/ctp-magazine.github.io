@@ -9,6 +9,12 @@ original_url: "https://audioboom.com/posts/8989174"
 site: "https://audioboom.com/channels/"
 teaser: "Richard Dolan returns to That UFO Podcast to examine Jake Barber's extraordinary claims about biological material, Skywatcher's activities and the evidence needed to move the UFO conversation forward. In the first of two parts, we discuss Barber's 2 December announcement, claims about attracting …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/richard-dolan-alien-biology-claims-ufo-whistleblowers-part-1-e54ce974/McMinnville-UFO-1.jpg"
+image_credit: "Unknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMcMinnville_UFO_1.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://audioboom.com/channels/">That UFO Podcast (Andy McGrillen)</a> &middot; December 6, 2026 &middot; via That UFO Podcast</p>
 

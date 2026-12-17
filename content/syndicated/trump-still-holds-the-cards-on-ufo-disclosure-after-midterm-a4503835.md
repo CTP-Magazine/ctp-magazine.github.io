@@ -9,10 +9,10 @@ original_url: "https://www.liberationtimes.com/home/trump-still-holds-the-cards-
 site: "https://www.liberationtimes.com/"
 teaser: "Attempts to persuade President Donald Trump to deliver a disclosure speech on Unidentified Anomalous Phenomena (UAP) before the midterm elections have failed."
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/trump-still-holds-the-cards-on-ufo-disclosure-after-midterm-a4503835/Trump-is-Still-Your-President-.jpg"
-image_credit: "The White House"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/trump-still-holds-the-cards-on-ufo-disclosure-after-midterm-a4503835/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg"
+image_credit: "United States Air Force"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3A%22Trump_is_Still_Your_President%22.png"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png"
 image_source_label: "Wikimedia Commons"
 
 ---

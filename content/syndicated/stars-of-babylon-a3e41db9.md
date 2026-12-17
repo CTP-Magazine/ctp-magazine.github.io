@@ -9,10 +9,12 @@ original_url: "https://www.ufodigest.com/article/stars-of-babylon/"
 site: "https://www.ufodigest.com/"
 teaser: "That Hollywood, which is a district of the city of Los Angeles (L.A.) in the United States of America on the west coast of the continent of North America in the state of California, should be called 'Babylon' after the capital city of the Persian Empire, Babylon (c. 4000 B.C.), derives from a …"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/stars-of-babylon-a3e41db9/Babylon-N1.jpg"
-image_credit: "Zákupák"
-image_license: "CC0"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3ABabylon_N1.JPG"
+image_credit: "George Stock
+derivative work: thumperward (talk)"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/stars-of-babylon-a3e41db9/1948-Top-Secret-USAF-UFO-extraterrestrial-document.jpg"
+image_credit: "United States Air Force"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A1948_Top_Secret_USAF_UFO_extraterrestrial_document.png"
 image_source_label: "Wikimedia Commons"
 
 ---

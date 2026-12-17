@@ -9,6 +9,12 @@ original_url: "https://audioboom.com/posts/8978119"
 site: "https://audioboom.com/channels/"
 teaser: "In tonight's dead letter, our listener Todd takes us back to the mid-'90s and the tiny apartment he shared with his wife. His grandfather, a man who'd got him into the big bands and jazz singers of the '40s and '50s, had passed three weeks earlier, and Todd had just brought home a shoebox of his …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/s2-ep43-i-wanna-be-around-cdb80bf2/UFO-San-Jos-de-Valderas-5.jpg"
+image_credit: "Unknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASan_Jos%C3%A9_de_Valderas_5.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://audioboom.com/channels/">Astonishing Legends</a> &middot; November 17, 2026 &middot; via Astonishing Legends</p>
 

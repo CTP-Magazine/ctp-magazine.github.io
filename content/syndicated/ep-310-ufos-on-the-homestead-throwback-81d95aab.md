@@ -9,10 +9,10 @@ original_url: "https://www.spreaker.com/episode/ep-310-ufos-on-the-homestead-thr
 site: "https://www.spreaker.com/show/3395068/episodes/"
 teaser: "Throwbacks are where I re-release old episodes from the archives. So don't worry if you have heard it already, as 'New episodes' will continue to come out on Sundays. To get some of the old episodes heard. ~~~ The first destination tonight for this episode is West Virginia, where we'll hear from …"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ep-310-ufos-on-the-homestead-throwback-81d95aab/Flag-of-Homestead-Florida.jpg"
-image_credit: "City of Homestead"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ep-310-ufos-on-the-homestead-throwback-81d95aab/Flying-Saucer-NARA-NAID-303938034-cropped.jpg"
+image_credit: "Unknown author"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3AFlag_of_Homestead%2C_Florida.png"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFlying_Saucer_-_NARA_NAID_303938034_cropped.png"
 image_source_label: "Wikimedia Commons"
 
 ---

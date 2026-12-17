@@ -9,6 +9,12 @@ original_url: "https://gralienreport.libsyn.com/sasquatch-disclosure-the-truth-a
 site: "https://rss.libsyn.com/shows/34165/destinations/"
 teaser: "In a recent bombshell Washington Post article, the public learned of the existence of a small trove of U.S. government files related to the legendary manlike creature known as Sasquatch. Since the Post story appeared online, mainstream media outlets have picked up the story, with some touting the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/sasquatch-disclosure-the-truth-about-the-u-s-government-bigf-3c899380/UFO-photographed-by-Italian-pilot-Giancarlo-Cecconi-1979.jpg"
+image_credit: "Italian pilot Marshal Giancarlo Cecconi in June 1979"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AUFO_photographed_by_Italian_pilot_Giancarlo_Cecconi%2C_1979.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://rss.libsyn.com/shows/34165/destinations/">Micah Hanks Program</a> &middot; November 24, 2026 &middot; via Micah Hanks Program</p>
 

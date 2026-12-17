@@ -9,10 +9,10 @@ original_url: "https://www.ufosightingsdaily.com/2026/12/glowing-orange-orb-move
 site: "https://www.ufosightingsdaily.com/"
 teaser: "Date of sighting: December 2, 2026 Location of sighting: Cabo Rojo, Puerto Rico Source: ABC News / TikTok https://www.tiktok.com/@abcnews/video/7715245180168768799 A huge glowing orange orb was caught on camera hanging in the night sky over Cabo Rojo, Puerto Rico, and it is not behaving like …"
 draft: false
-image: "https://ctp-magazine.github.io/ctp-magazine-images/images/glowing-orange-orb-moves-slowly-over-cabo-rojo-puerto-rico-d-a37b4a5a/Hurricane-Fausto-Moves-Slowly-Westward-CIRA-2026-07-22-.jpg"
-image_credit: "GOES imagery: CSU/CIRA &amp; NOAA"
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/glowing-orange-orb-moves-slowly-over-cabo-rojo-puerto-rico-d-a37b4a5a/UFO-San-Jos-de-Valderas-5.jpg"
+image_credit: "Unknown author"
 image_license: "Public domain"
-image_source_url: "https://commons.wikimedia.org/wiki/File%3AHurricane_Fausto_Moves_Slowly_Westward_%28CIRA_2026-07-22%29.png"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASan_Jos%C3%A9_de_Valderas_5.jpg"
 image_source_label: "Wikimedia Commons"
 
 ---
