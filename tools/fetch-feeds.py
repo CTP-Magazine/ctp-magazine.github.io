@@ -1560,10 +1560,8 @@ def _attach_image(slug, title, link, topic, path, stats, results, log_entries,
         results.append({'slug': slug, 'status': 'skipped_by_cap'})
         # Dec 6, 2026: cap-skips are logged like any other outcome, so
         # they are retryable and auditable instead of invisible.
-        log_entries.append({
-            'slug': slug, 'title': title, 'status': 'skipped_by_cap',
-            'date_checked': datetime.now(timezone.utc).strftime('%Y-%m-%d')})
-        return
+        return  # cap-skip stays in fetch-report only; logging 1895
+                # skips bloated image-log and caused rebase conflicts
     stats['attempts'] += 1
     mod = _load_fetch_images()
     if mod is None:
@@ -1845,21 +1843,12 @@ def main():
           f'{image_stats["skipped_by_cap"]} skipped by cap')
     for fb in failed:
         print(f'  FAILED: {fb["name"]} ({fb["url"]}) — {fb["error"]}')
-    # Auto-run the counter (Dec 5, 2026): articles.json is what the
-    # site's Articles count and /latest/ list read, and nothing rebuilt
-    # it — it sat at 278 while the site had 650 pages. Rebuild it from
-    # the published .md pages now, so the count stays current with
-    # every fetch. A regen failure must never fail the fetch itself.
-    try:
-        import subprocess
-        regen = subprocess.run(
-            [sys.executable, os.path.join(REPO_ROOT, 'tools', 'regen-articles.py')],
-            capture_output=True, text=True, timeout=120)
-        print('regen-articles:', (regen.stdout or '').strip() or '(no output)')
-        if regen.returncode != 0:
-            print('regen-articles FAILED:', (regen.stderr or '').strip()[:500])
-    except Exception as exc:  # noqa: BLE001 - regen is best-effort
-        print(f'regen-articles skipped: {exc}')
+    # Dec 17, 2026: regen-articles auto-run REMOVED. It rewrote
+    # articles.json (4061 cumulative) which the workflow does not
+    # stage, leaving a dirty tree; git pull --rebase then conflicted
+    # and the whole syndicated-pages commit (incl. 38 attached
+    # images) was aborted. aggregate.py owns articles.json and now
+    # preserves attached images.
     return 0 if ok else 1
 
 
