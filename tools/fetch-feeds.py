@@ -81,7 +81,7 @@ POLITE_SLEEP = 0.2
 # min at 300). NOTE: the image tool needs Pillow — the workflow must
 # `pip install Pillow` before running the fetcher (see
 # tools/fetch-images-workflow-step.md).
-IMAGE_CAP = 300
+IMAGE_CAP = 120  # Dec 17: 300 attempts = 36min run, push clash lost the commit
 
 DESCRIPTIVE_UA = ('CTPMagazineAggregator/1.0 '
                   '(+https://ctp-magazine.github.io/)')
@@ -1528,7 +1528,7 @@ def _load_fetch_images():
         import importlib.util
         os.environ.setdefault('CTP_IMAGE_STORE_DIR',
                               os.path.join(REPO_ROOT, 'content', 'syndicated'))
-        os.environ.setdefault('CTP_IMAGE_MAX_QUERIES', '4')
+        os.environ.setdefault('CTP_IMAGE_MAX_QUERIES', '3')
         os.environ.setdefault('CTP_IMAGE_SLEEP', '0.15')
         os.environ.setdefault('CTP_IMAGE_PAGES_BASE',
                               'https://ctp-magazine.github.io/syndicated')
