@@ -9,6 +9,12 @@ original_url: "https://news.mit.edu/2026/children-ai-and-chatbots-1201"
 site: "https://news.mit.edu/"
 teaser: "The recent Arthur Miller Lecture on Science and Ethics focused on advances in children's toys with artificial intelligence capabilities and the implications for childhood and society. \"Artificial Companions: What AI Toys Mean for the Future of Childhood,\" held Monday, Oct. 26, in the MIT Welcome …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/children-ai-and-chatbots-3ab826da/Rose-O-Neill-When-We-All-Believe-Santa-Claus-and-children-illustration-from-the-.jpg"
+image_credit: "Adam Cuerden"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARose_O%27Neill_-_When_We_All_Believe_%28Santa_Claus_and_children_illustration_from_the_1903_December_2_issue_of_Puck%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.mit.edu/">MIT News</a> &middot; December 1, 2026 &middot; via MIT News — Artificial Intelligence</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-25
 site: "https://www.cisa.gov/uscert/ncas/"
 teaser: "Executive summary China-based artificial intelligence (AI) companies are conducting systematic extraction of proprietary functionalities and capabilities of U.S. AI companies' models through industrial-scale knowledge distillation campaigns that form the core—not merely a supplement—of their AI …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/china-based-artificial-intelligence-companies-conducting-ind-33a41e99/Hong-Kong-lawyers-march-against-China-extradition-plans-20190606.jpg"
+image_credit: "美国之音申华"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHong_Kong_lawyers_march_against_China_extradition_plans_20190606.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.cisa.gov/uscert/ncas/">CISA / US Department of Homeland Security</a> &middot; September 4, 2026 &middot; via CISA Advisories</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-28
 site: "https://www.cisa.gov/uscert/ncas/"
 teaser: "Advisory at a Glance Title Chinese Government-linked Cyber Threat Actors Combine Automated and Hands-on Hacking Tools to Steal Sensitive Data Original Publication October 8, 2026 Executive Summary Chinese government-linked cyber threat actors, enabled by the Integrity Technology Group, are …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/chinese-government-linked-cyber-threat-actors-combine-automa-0d8f6709/Signed-signature-page-of-the-Economic-and-Trade-Agreement-Between-the-Government.jpg"
+image_credit: "Scan by Jabin Botsford of The Washington Post"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASigned_signature_page_of_the_Economic_and_Trade_Agreement_Between_the_Government_of_the_United_States_and_the_Government_of_the_People%27s_Republic_of_China_%28Chinese_version%2C_scan_by_Jabin_Botsford_of_The_Washington_Post%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.cisa.gov/uscert/ncas/">CISA / US Department of Homeland Security</a> &middot; October 6, 2026 &middot; via CISA Advisories</p>
 
