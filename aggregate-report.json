@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T03:52:41.957730+00:00",
+  "generated": "2026-12-17T12:57:34.218549+00:00",
   "date_checked": "2026-12-17",
   "feeds_total": 772,
-  "feeds_succeeded": 670,
+  "feeds_succeeded": 683,
   "feeds_failed": [
     {
       "num": 17,
@@ -47,22 +47,16 @@
       "error": "ValueError: returned an HTML page, not a feed"
     },
     {
-      "num": 58,
-      "feed": "Space Policy Online",
-      "url": "https://www.spacepolicyonline.com/feed/",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 59,
-      "feed": "Open Minds",
-      "url": "https://www.openminds.tv/feed/",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
       "num": 60,
       "feed": "UFO Joe",
       "url": "https://www.ufojoe.net/feed/",
       "error": "ValueError: returned an HTML page, not a feed"
+    },
+    {
+      "num": 73,
+      "feed": "Fermilab News",
+      "url": "https://news.fnal.gov/feed/",
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "num": 75,
@@ -77,352 +71,22 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 77,
-      "feed": "Google News — consciousness",
-      "url": "https://news.google.com/rss/search?q=consciousness&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 78,
-      "feed": "Google News — near-death experience",
-      "url": "https://news.google.com/rss/search?q=near-death%20experience&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 79,
-      "feed": "Google News — UAP",
-      "url": "https://news.google.com/rss/search?q=UAP&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 80,
-      "feed": "Google News — unidentified flying object",
-      "url": "https://news.google.com/rss/search?q=unidentified%20flying%20object&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 81,
-      "feed": "Google News — space",
-      "url": "https://news.google.com/rss/search?q=space&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 82,
-      "feed": "Google News — astronomy",
-      "url": "https://news.google.com/rss/search?q=astronomy&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 83,
-      "feed": "Google News — spirituality",
-      "url": "https://news.google.com/rss/search?q=spirituality&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 84,
-      "feed": "Google News — UFO disclosure",
-      "url": "https://news.google.com/rss/search?q=UFO%20disclosure&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 85,
-      "feed": "Google News — UAP disclosure",
-      "url": "https://news.google.com/rss/search?q=UAP%20disclosure&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 86,
-      "feed": "Google News — quantum consciousness",
-      "url": "https://news.google.com/rss/search?q=quantum%20consciousness&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 87,
-      "feed": "Google News — consciousness science",
-      "url": "https://news.google.com/rss/search?q=consciousness%20science&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 88,
-      "feed": "Google News — interstellar travel",
-      "url": "https://news.google.com/rss/search?q=interstellar%20travel&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 89,
-      "feed": "Google News — afterlife",
-      "url": "https://news.google.com/rss/search?q=afterlife&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 97,
-      "feed": "Google News — astrology",
-      "url": "https://news.google.com/rss/search?q=astrology&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 98,
-      "feed": "Google News — healing crystals",
-      "url": "https://news.google.com/rss/search?q=healing%20crystals&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 99,
-      "feed": "Google News — pyramids",
-      "url": "https://news.google.com/rss/search?q=pyramids&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 100,
-      "feed": "Google News — crop circles",
-      "url": "https://news.google.com/rss/search?q=crop%20circles&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 101,
-      "feed": "Google News — clairvoyance",
-      "url": "https://news.google.com/rss/search?q=clairvoyance&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 102,
-      "feed": "Google News — premonition",
-      "url": "https://news.google.com/rss/search?q=premonition&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 103,
-      "feed": "Google News — lucid dreaming",
-      "url": "https://news.google.com/rss/search?q=lucid%20dreaming&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 104,
-      "feed": "Google News — dream science",
-      "url": "https://news.google.com/rss/search?q=dream%20science&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 105,
-      "feed": "Google News — telepathy",
-      "url": "https://news.google.com/rss/search?q=telepathy&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 106,
-      "feed": "Google News — extrasensory perception",
-      "url": "https://news.google.com/rss/search?q=extrasensory%20perception&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 107,
-      "feed": "Google News — out of body experience",
-      "url": "https://news.google.com/rss/search?q=out%20of%20body%20experience&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 108,
-      "feed": "Google News — REM sleep",
-      "url": "https://news.google.com/rss/search?q=REM%20sleep&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 109,
-      "feed": "Google News — spiritual healing",
-      "url": "https://news.google.com/rss/search?q=spiritual%20healing&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 110,
-      "feed": "Google News — telekinesis",
-      "url": "https://news.google.com/rss/search?q=telekinesis&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 111,
-      "feed": "Google News — ancient civilizations",
-      "url": "https://news.google.com/rss/search?q=ancient%20civilizations&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 112,
-      "feed": "Google News — extreme weather",
-      "url": "https://news.google.com/rss/search?q=extreme%20weather&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
       "num": 139,
       "feed": "Undark Magazine",
       "url": "https://undark.org/feed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 143,
-      "feed": "Neuroscience News",
-      "url": "https://neurosciencenews.com/feed/",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 144,
-      "feed": "On Being",
-      "url": "https://onbeing.org/feed",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
       "num": 145,
       "feed": "Google News — wildlife",
       "url": "https://news.google.com/rss/search?q=wildlife&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 146,
-      "feed": "Google News — endangered species",
-      "url": "https://news.google.com/rss/search?q=endangered%20species&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 147,
-      "feed": "Google News — marine biology",
-      "url": "https://news.google.com/rss/search?q=marine%20biology&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 148,
-      "feed": "Google News — ocean",
-      "url": "https://news.google.com/rss/search?q=ocean&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 149,
-      "feed": "Google News — climate change",
-      "url": "https://news.google.com/rss/search?q=climate%20change&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 150,
-      "feed": "Google News — renewable energy",
-      "url": "https://news.google.com/rss/search?q=renewable%20energy&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 151,
-      "feed": "Google News — fusion energy",
-      "url": "https://news.google.com/rss/search?q=fusion%20energy&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 152,
-      "feed": "Google News — archaeology",
-      "url": "https://news.google.com/rss/search?q=archaeology&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 153,
-      "feed": "Google News — ancient history",
-      "url": "https://news.google.com/rss/search?q=ancient%20history&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 154,
-      "feed": "Google News — philosophy",
-      "url": "https://news.google.com/rss/search?q=philosophy&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 155,
-      "feed": "Google News — neuroscience",
-      "url": "https://news.google.com/rss/search?q=neuroscience&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "num": 156,
       "feed": "Google News — artificial general intelligence",
       "url": "https://news.google.com/rss/search?q=artificial%20general%20intelligence&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 157,
-      "feed": "Google News — quantum computing",
-      "url": "https://news.google.com/rss/search?q=quantum%20computing&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 158,
-      "feed": "Google News — transhumanism",
-      "url": "https://news.google.com/rss/search?q=transhumanism&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 159,
-      "feed": "Google News — longevity",
-      "url": "https://news.google.com/rss/search?q=longevity&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 160,
-      "feed": "Google News — cryonics",
-      "url": "https://news.google.com/rss/search?q=cryonics&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 161,
-      "feed": "Google News — Mars colonization",
-      "url": "https://news.google.com/rss/search?q=Mars%20colonization&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 162,
-      "feed": "Google News — space colonization",
-      "url": "https://news.google.com/rss/search?q=space%20colonization&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 163,
-      "feed": "Google News — paranormal",
-      "url": "https://news.google.com/rss/search?q=paranormal&hl=en-US&gl=US&ceid=US:en",
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "num": 164,
-      "feed": "Google News — psychic",
-      "url": "https://news.google.com/rss/search?q=psychic&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 173,
-      "feed": "Uplift Connect",
-      "url": "https://upliftconnect.com/feed",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 183,
-      "feed": "The Register",
-      "url": "https://www.theregister.com/headlines.atom",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "num": 187,
-      "feed": "The Decoder",
-      "url": "https://the-decoder.com/feed",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "num": 201,
-      "feed": "Hakai Magazine",
-      "url": "https://hakaimagazine.com/feed",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 202,
-      "feed": "Schmidt Ocean Institute",
-      "url": "https://schmidtocean.org/feed",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 207,
-      "feed": "Next Big Future",
-      "url": "https://www.nextbigfuture.com/feed",
-      "error": "ValueError: returned an HTML page, not a feed"
     },
     {
       "num": 224,
@@ -431,40 +95,10 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 225,
-      "feed": "NASA Spaceflight",
-      "url": "https://www.nasaspaceflight.com/feed/",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "num": 232,
-      "feed": "CUFOS",
-      "url": "https://www.cufos.org/feed",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 243,
-      "feed": "White Crow Books",
-      "url": "https://whitecrowbooks.com/feed",
-      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
-    },
-    {
       "num": 246,
       "feed": "Symmetry Magazine",
       "url": "https://www.symmetrymagazine.org/feed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "num": 249,
-      "feed": "Quantum Diaries",
-      "url": "https://www.quantumdiaries.org/feed",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 258,
-      "feed": "Skeptiko",
-      "url": "https://www.skeptiko.com/feed",
-      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "num": 259,
@@ -485,27 +119,15 @@
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
+      "num": 291,
+      "feed": "KDnuggets",
+      "url": "https://www.kdnuggets.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
       "num": 293,
       "feed": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 311,
-      "feed": "Marine Conservation Institute",
-      "url": "https://marine-conservation.org/feed",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 317,
-      "feed": "Cryonics Institute",
-      "url": "https://www.cryonics.org/feed/",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "num": 328,
-      "feed": "Public Books",
-      "url": "https://www.publicbooks.org/feed/",
       "error": "ValueError: returned an HTML page, not a feed"
     },
     {
@@ -513,12 +135,6 @@
       "feed": "Gentoo",
       "url": "https://www.gentoo.org/feed.xml",
       "error": "HTTPError: HTTP Error 404: Not Found"
-    },
-    {
-      "num": 370,
-      "feed": "Google News — rewilding",
-      "url": "https://news.google.com/rss/search?q=rewilding&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "num": 381,
@@ -539,76 +155,382 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 384,
-      "feed": "Google News — ancient DNA",
-      "url": "https://news.google.com/rss/search?q=ancient%20DNA&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "num": 531,
+      "feed": "FlightGlobal",
+      "url": "https://www.flightglobal.com/rss",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 392,
-      "feed": "Google News — green hydrogen",
-      "url": "https://news.google.com/rss/search?q=green%20hydrogen&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "num": 546,
+      "feed": "The ELF New Worlds Institute",
+      "url": "https://newworldsinstitute.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 395,
-      "feed": "Google News — deep sea mining",
-      "url": "https://news.google.com/rss/search?q=deep%20sea%20mining&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "num": 547,
+      "feed": "Alien UFO Sightings",
+      "url": "https://alienufosightings.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 442,
-      "feed": "ACube Systems",
-      "url": "https://www.acube-systems.biz/inc/rss.php",
-      "error": "TimeoutError: The read operation timed out"
+      "num": 549,
+      "feed": "Cosmic Companion",
+      "url": "https://cosmiccompanion.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 449,
-      "feed": "CSS-Tricks",
-      "url": "https://css-tricks.com/rss",
-      "error": "ValueError: returned an HTML page, not a feed"
+      "num": 550,
+      "feed": "Boring Astronomy",
+      "url": "https://boringastronomy.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 497,
-      "feed": "Google News — exoplanets",
-      "url": "https://news.google.com/rss/search?q=exoplanets&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "num": 551,
+      "feed": "Forty Suns",
+      "url": "https://fortysuns.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 516,
-      "feed": "OM Times",
-      "url": "https://omtimes.com/feed/",
-      "error": "ValueError: returned an HTML page, not a feed"
+      "num": 552,
+      "feed": "Pradeep's Space Newsletter",
+      "url": "https://pradx.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 518,
-      "feed": "Mystic Mamma",
-      "url": "https://www.mysticmamma.com/feed/",
-      "error": "ValueError: returned an HTML page, not a feed"
+      "num": 553,
+      "feed": "Custodians of Disclosure",
+      "url": "https://custodianmatt.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 548,
-      "feed": "Whitley Strieber's Unknown Country",
-      "url": "https://unknowncountry.com/feed/",
-      "error": "ValueError: returned an HTML page, not a feed"
+      "num": 554,
+      "feed": "Political Saucer",
+      "url": "https://politicalsaucer.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 555,
+      "feed": "Kaney's Weird Files",
+      "url": "https://kaneysweirdfiles.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 556,
+      "feed": "Nick Cook's Rogue Icons",
+      "url": "https://nickcook.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 557,
+      "feed": "Bernard Baars",
+      "url": "https://bernardbaars.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 558,
+      "feed": "Pax Orbis",
+      "url": "https://paxorbis.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 559,
+      "feed": "Richard S. Kerr",
+      "url": "https://richardskerr.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 560,
+      "feed": "Brendan D. Murphy",
+      "url": "https://brendandmurphy.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 561,
+      "feed": "Are You Okay?",
+      "url": "https://lucymcbride.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 562,
+      "feed": "HealthHippieMD",
+      "url": "https://healthhippiemd.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 563,
+      "feed": "Nest Wellness",
+      "url": "https://nestwellness.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 564,
+      "feed": "The Green Nurse",
+      "url": "https://thegreennurse.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 565,
+      "feed": "Your Meditation",
+      "url": "https://yourmeditation.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 566,
+      "feed": "Dr. Tom Pollak",
+      "url": "https://drtompollak.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 567,
+      "feed": "Maia Duerr",
+      "url": "https://maiaduerr.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "num": 568,
       "feed": "Sasha Chapin",
       "url": "https://sachachapin.substack.com/feed",
-      "error": "HTTPError: HTTP Error 404: Not Found"
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 680,
-      "feed": "RoboDK",
-      "url": "https://robodk.com/blog/feed",
-      "error": "ValueError: returned an HTML page, not a feed"
+      "num": 569,
+      "feed": "HEATED",
+      "url": "https://heated.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 706,
-      "feed": "OSTechNix",
-      "url": "https://ostechnix.com/feed/",
-      "error": "ValueError: returned an HTML page, not a feed"
+      "num": 570,
+      "feed": "The Crucial Years",
+      "url": "https://billmckibben.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 572,
+      "feed": "Bright Spots",
+      "url": "https://brightspots.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 573,
+      "feed": "Green Central Banking",
+      "url": "https://greencentralbanking.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 574,
+      "feed": "One Useful Thing",
+      "url": "https://oneusefulthing.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 575,
+      "feed": "Import AI",
+      "url": "https://importai.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 576,
+      "feed": "Don't Worry About the Vase",
+      "url": "https://thezvi.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 579,
+      "feed": "ChinAI Newsletter",
+      "url": "https://chinai.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 580,
+      "feed": "Epoch AI",
+      "url": "https://epochai.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 581,
+      "feed": "Last Week in AI",
+      "url": "https://lastweekinai.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 584,
+      "feed": "John Hawks",
+      "url": "https://johnhawks.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 585,
+      "feed": "Academic Archaeologist",
+      "url": "https://academicarchaeologist.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 586,
+      "feed": "Southeast Asian Archaeology",
+      "url": "https://southeastasianarchaeology.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 587,
+      "feed": "Michael Tomasik",
+      "url": "https://michaeltomasik.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 588,
+      "feed": "Paul Seaburn",
+      "url": "https://paulseaburn.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 589,
+      "feed": "A Haunting We Will Go",
+      "url": "https://ahauntingwewillgo.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 591,
+      "feed": "Energy Expert Insights",
+      "url": "https://energyexpertinsights.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 592,
+      "feed": "Doomberg",
+      "url": "https://doomberg.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 593,
+      "feed": "Blue Tomorrow",
+      "url": "https://robverchick.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 594,
+      "feed": "Seaking Blue",
+      "url": "https://seakingblue.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 595,
+      "feed": "This Ocean Planet",
+      "url": "https://thisoceanplanet.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 596,
+      "feed": "Ocean Policy",
+      "url": "https://oceanpolicy.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 597,
+      "feed": "Cosmopolity",
+      "url": "https://cosmopolity.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 598,
+      "feed": "Astral Codex Ten",
+      "url": "https://astralcodexten.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 599,
+      "feed": "Intrinsic Perspective",
+      "url": "https://erikhoel.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 600,
+      "feed": "Figs in Winter",
+      "url": "https://figsinwinter.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 601,
+      "feed": "Classical Wisdom",
+      "url": "https://classicalwisdom.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 602,
+      "feed": "Gregory B. Sadler",
+      "url": "https://gregorybsadler.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 603,
+      "feed": "After Dinner Conversation",
+      "url": "https://afterdinnerconversation.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 604,
+      "feed": "Mini Philosophy",
+      "url": "https://miniphilosophy.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 605,
+      "feed": "Fake Noûs",
+      "url": "https://fakenous.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 606,
+      "feed": "Simply Neuroscience",
+      "url": "https://simplyneuroscience.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 607,
+      "feed": "BioMedWorks",
+      "url": "https://biomedworks.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 608,
+      "feed": "Cosmobiota",
+      "url": "https://cosmobiota.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 609,
+      "feed": "Bleeding Edge Biology",
+      "url": "https://bleedingedgebiology.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 610,
+      "feed": "Robert A. Sherwood",
+      "url": "https://robertasherwood.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 627,
+      "feed": "Coming Home",
+      "url": "https://cominghomechannel.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 628,
+      "feed": "Grief 2 Growth",
+      "url": "https://grief2growth.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 629,
+      "feed": "Tammi Spring",
+      "url": "https://tammispring.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 638,
+      "feed": "Neurotech Futures",
+      "url": "https://neurotechnology.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "num": 730,
@@ -617,87 +539,132 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
-  "items_fetched": 11192,
-  "duplicates_removed": 370,
-  "near_duplicates_removed": 5,
+  "items_fetched": 11611,
+  "duplicates_removed": 390,
+  "near_duplicates_removed": 10,
   "near_duplicate_groups": [
     {
-      "kept_title": "Security Council continues to be in deadlock over next UN chief",
+      "kept_title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+      "kept_feed": "Crypto Briefing",
+      "kept_link": "https://cryptobriefing.com/gpt-63-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely/",
+      "dropped_title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+      "dropped_feed": "The Decoder",
+      "dropped_link": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Young worlds and possible moons revealed in Webb’s Orion Nebula survey - EarthSky",
+      "kept_feed": "Google News — exoplanets",
+      "kept_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTG5aUFkzQjBXSGFuX1hhMTBrdDZtWXJRSlVEN0ZQUzZHM05mQjNnNDNkYkxTNUlRTTEwd0tWTkJONjA2UWpZdTExX2xQMk91ZVhldVAyaDlDMVFNempRQWRsSWRFRWF6WTNYM1Y1WU5QODhVVlNFdFhQTHM4MEhWNHU5NGxTSFoybXlXb1hPU0EtZ2FIdnBXR1huZFZDb1ZpSHJyMmR6UQ?oc=5",
+      "dropped_title": "Young worlds and possible moons revealed in Webb’s Orion Nebula survey",
+      "dropped_feed": "EarthSky",
+      "dropped_link": "https://earthsky.org/space/young-worlds-substellar-objects-exoplanets-exomoons-webb-survey-orion-nebula/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Enlight Renewable Energy Ltd Announces Agreement to Acquire 90% of German Renewable Energy Platform EEF for Up to €374 Million - Nasdaq",
+      "kept_feed": "Google News — renewable energy",
+      "kept_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmZWdzhTdlhwU2N5OHFTSjN0ODJJS0ltZHdTWXk2VmtJWXc2Y3MtRnpOTmgxemVKVjJ4MklDSVZNcmJLLVpvTHM2OHNuRlc0SU9CUUlBeVhyTG9ZNnkzSXR2NDFFa0U2MDNZZFVPa2ZqM0pRYUQzNWZ2Nmg4Q29BM09iZkdIUjRNUkpkUWxhMmh4Q25pWmY4ZjhvV1dqRE1tZDhFTERkQUM0bG1yenF2SkpmTWVGQQ?oc=5",
+      "dropped_title": "Alcazar Energy Raises $365 Million for New Renewable Energy Infrastructure Fund - ESG Today",
+      "dropped_feed": "Google News — renewable energy",
+      "dropped_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUElJR2VGYVpIdEd2a2hFZFROY0pFNVFPVGNvRnpYMjNzWFlvZ1BJU1gyMUJWZXVtVDFXTXlSTXRva2pGQ2lSSTZlNktKcFFxdlJpai04STlwOVBDT3RuUm1NeVplWlhYV3lNREJyNFp3U09wSnVKVVdNLTRoX05rWUliTUlvTDFnNnpFMEpGa0hrcENxdFZWdlVJMHpVUGlhTDVJbmlQaw?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "France honors Holocaust survivor, amid row over far right attendees",
       "kept_feed": "Deutsche Welle (all)",
-      "kept_link": "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-all-1573-xml-mrss",
-      "dropped_title": "Security Council continues to be in deadlock over next UN chief",
+      "kept_link": "https://www.dw.com/en/france-honors-holocaust-survivor-amid-row-over-far-right-attendees/a-80250799?maca=en-rss-en-all-1573-xml-mrss",
+      "dropped_title": "France honors Holocaust survivor, amid row over far right attendees",
       "dropped_feed": "Deutsche Welle Top Stories",
-      "dropped_link": "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-top-1022-xml-mrss",
+      "dropped_link": "https://www.dw.com/en/france-honors-holocaust-survivor-amid-row-over-far-right-attendees/a-80250799?maca=en-rss-en-top-1022-xml-mrss",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Denis Villeneuve Says Pattinson’s James Bond Will Be More of a ‘Rock and Roll Star’",
-      "kept_feed": "The Wrap",
-      "kept_link": "https://www.thewrap.com/creative-content/movies/denis-villeneuve-says-robert-pattinson-james-bond-will-be-rock-and-roll-star/",
-      "dropped_title": "Robert Pattinson will be 'a rock star James Bond', director says",
-      "dropped_feed": "BBC Culture",
-      "dropped_link": "https://www.bbc.co.uk/news/articles/cqx2x8xd72nyo?at_medium=RSS&at_campaign=rss",
+      "kept_title": "Breaking the Balance: How Climate Change Is Shifting Temperature Records - WRGB",
+      "kept_feed": "Google News — climate change",
+      "kept_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTWJob2ZPcFlHdnhRMnUzZzZ6and5R1NhR09HLW41eTVtTnhFdGRlU0VnN2RJNmxJSHZQbE5Qc1ZIdGNYVHYzSXk5TjQzRnh1M2FEcjZoaVJ0MlFqYlVCZUY1M1JVVmt6NXp3RGlXYl9aZW9VZ2hvZHlFb0ZqcEctU1hfc3pDckFxUW5nTjNhTXpfUVQtQkNENWJvcDZNMDhpcVVMSktGZmVJSzNXci1aLXFPNnA2Ulk?oc=5",
+      "dropped_title": "Climate change is a cost-of-living crisis. Latina mothers in Pa. demand legislative action. - Inquirer.com",
+      "dropped_feed": "Google News — climate change",
+      "dropped_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMnJtWnB1RlQwblpvc25ObWhhSDFzZWxjRUpxellTQVhsd1JoZTZtOWR0UlB3MmlZZmhqOHBwbnRVTHFtWEdBM1BLWkR3b0kyYUNtMWhyY3Iwb2FfaWd0SFRGMmtIaG1KVVd0RC16YW02RDZuZ3RjcHVFLXpxcXVzcC1CS3J0cGNjanZ2UFRnaEpJRWJvbUp2bzYybktPdm1aWDdVVnFLZWpQYU5EUUxYZ3J3?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "‘Afterlife With Archie’ Casts ‘Sopranos’ Star Steve Schirripa - Gizmodo",
+      "kept_feed": "Google News — afterlife",
+      "kept_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMnl5TFFubENOUC1LUU5FUmxRVC1kdlphRXBWZzRET29yc3hmZW9aQlZzaDh3dXo0cVM0clVKS1B2SDNYTnRDM1JHN0ktVEJhX19URnVWWVVlTmVLemtyZHVUS3hoSHBzUVo3R1RzVUtSSWlnRFh2QTZQdm9UaDk0Z2szMjRqUVVaUDhCMmh2ZUZkQQ?oc=5",
+      "dropped_title": "‘Afterlife With Archie’ Casts ‘Sopranos’ Star Steve Schirripa",
+      "dropped_feed": "Gizmodo",
+      "dropped_link": "https://gizmodo.com/afterlife-with-archie-casts-sopranos-star-steve-schirripa-2000853649",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Sunsoft is Back: Retro Game Selection 3 announced for Nintendo Switch",
-      "kept_feed": "Nintendo Everything",
-      "kept_link": "https://nintendoeverything.com/sunsoft-is-back-retro-game-selection-3-announced-for-nintendo-switch/",
-      "dropped_title": "SUNSOFT is Back! Retro Game Selection 3 announced for PS5, Switch, and PC",
-      "dropped_feed": "Gematsu",
-      "dropped_link": "https://www.gematsu.com/2026/12/sunsoft-is-back-retro-game-selection-3-announced-for-ps5-switch-and-pc",
+      "kept_title": "Ten Years After AlphaGo, Moth Turns Go Into a Test for Quantum Computers - The Quantum Insider",
+      "kept_feed": "Google News — quantum computing",
+      "kept_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVlBmWVVRWnNVdS1XWV9LTEVUUWp6ODB0aHNHTTctcWJsTHBPU250UFVXVHhtUUliZ1hFS3R4MUpLampSVWkxR3lNamhQWnUyRUI3RFZvVF9NUVpSY192RHA0b3MyZUJ0ZnpJNWtvNEhIQXdKZno2TUx4UThRaWlIY2wyV1haWmlTY2s2S29XLV9ET2NaaTJ0OHZSRm56Zl93QS0zRWphc0ZSMWZtLW1Fa0lNRQ?oc=5",
+      "dropped_title": "Ten Years After AlphaGo, Moth Turns Go Into a Test for Quantum Computers",
+      "dropped_feed": "The Quantum Insider",
+      "dropped_link": "https://thequantuminsider.com/2026/12/17/ten-years-after-alphago-moth-turns-go-into-a-test-for-quantum-computers/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "EU appoints de Cos new head of European Central Bank",
-      "kept_feed": "Deutsche Welle (all)",
-      "kept_link": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-xml-mrss",
-      "dropped_title": "EU appoints de Cos new head of European Central Bank",
-      "dropped_feed": "Deutsche Welle Top Stories",
-      "dropped_link": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-top-1022-xml-mrss",
+      "kept_title": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
+      "kept_feed": "CSO Online",
+      "kept_link": "https://www.csoonline.com/article/4262487/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on.html",
+      "dropped_title": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
+      "dropped_feed": "Next Big Future",
+      "dropped_link": "https://www.nextbigfuture.com/2026/12/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on.html",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "2026 will be warmest year ever for UK, Met Office says",
-      "kept_feed": "BBC Science & Environment",
-      "kept_link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
-      "dropped_title": "2026 likely to have been UK’s hottest year on record, Met Office says",
-      "dropped_feed": "The Guardian — Environment",
-      "dropped_link": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
+      "kept_title": "Andhra Pradesh targets 1.5 million tonnes of green hydrogen by 2029, plans 5 GW electrolyser capacity - The South First",
+      "kept_feed": "Google News — green hydrogen",
+      "kept_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS3N6WnlBZjc5cTRWUV9OcU5UU0FOWjNqVkktbGx2NnBTamhfRHJaSEtCRjFKajJ4ME10c2EwdE1iWnpQb0dTaGdXRUVEYV9LWHpubWFpLVJzNDA3VG9JVUh4Tlo1VUpmNVhUaFU2eGRTNDZ2QXExNlhiYmROM2FHRTY2V3ZVelJwTTktTlBaa1c4TzZsSkpPZFZOUWkwTl9nM2ZKVTF4MW9NeW1IU1pNVXhJWmVZZ0otdXpUSE01X2tBQlZGTEt4MnVNUlVLWmdILXlCVHZ3YjU?oc=5",
+      "dropped_title": "ACME secures technology for green hydrogen-based methanol production in India - Hydrogen Insight",
+      "dropped_feed": "Google News — green hydrogen",
+      "dropped_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUDlHLTBGU0g3X242TVByUWNVcEtWMHFfYUtTM2ExT2NJTHFUT0RhbWV0LUNTLTdfY3ZBUWFzaDFURzlWOWIyQTFjc0tiS0d5bm9hSnAweTY4UHlhWDBVUFdrWHhVTGFHVVJFWE5VRlJBMDBOaVc2S2hrNVJvYW11Yl9HZkl4LWpLd084bExaUHd6ZHJWZ3NoSF9XMFY0aFhzQndfSUpMNllfdjB0UmVSakZ0T1pJaTlEbVBNRWlRUU96dElhVUh4ekMxX3Y?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form",
+      "kept_feed": "Wired — Science",
+      "kept_link": "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/",
+      "dropped_title": "A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form - WIRED",
+      "dropped_feed": "Google News — astronomy",
+      "dropped_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNVlkVU0xc084NUFZT3Z1UUMya1hDaVd0UzRFdHFZVkpuUl9zcWNpS0s3NXJkSXNvMVA5ZVZ5cFR0WWpOT2dmeWVtYXY1dVdvSGt0UGluTWNuNU9hOWZwWVQwbTR0VFhHN3M1MGRiU1pSSTZfeFhQUHpDWTRyLWdQa3d0UHpQV3BRSmU4STNXT0dtcm5EN1R0WmNVMA?oc=5",
       "signal": "title-similarity"
     }
   ],
-  "articles_written": 295,
+  "articles_written": 290,
   "excerpt_over_limit": 0,
-  "images_logged": 221,
-  "images_usable": 1,
+  "images_logged": 207,
+  "images_usable": 0,
   "images_hero_eligible": 0,
   "terms_breakdown": {
-    "full_text": 1,
+    "full_text": 0,
     "abstract": 0,
-    "excerpt": 294
+    "excerpt": 290
   },
   "topic_breakdown": {
     "Archaeology & Ancient History": 0,
     "Arts & Culture": 0,
-    "Consciousness": 3,
-    "Contemporary Spirituality": 0,
+    "Consciousness": 1,
+    "Contemporary Spirituality": 2,
     "Energy & Sustainability": 0,
-    "Environment & Climate": 0,
+    "Environment & Climate": 2,
     "Futurism & Transhumanism": 0,
     "Health & Wellness": 0,
     "Mindfulness": 0,
     "Nature & Wildlife": 0,
-    "NBIC": 0,
-    "Near-Death Experiences": 0,
+    "NBIC": 1,
+    "Near-Death Experiences": 2,
     "Oceans & Marine": 0,
     "Paranormal & Psychic": 0,
     "Philosophy & Ethics": 0,
-    "Physics & Preprints": 0,
-    "Science & the Future": 286,
-    "Space & Astronomy": 2,
+    "Physics & Preprints": 1,
+    "Science & the Future": 273,
+    "Space & Astronomy": 8,
     "Technology & AI": 0,
-    "UFOs & UAPs": 4
+    "UFOs & UAPs": 0
   },
   "articles_without_topic": 0
 }
