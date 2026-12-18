@@ -1,0 +1,17 @@
+---
+title: "China ‘emotional healing’ sector under fire over costly psychic, unscientific cures - South China Morning Post"
+date: 2026-12-18T02:00:26+00:00
+publisher: "Google News"
+feed: "Google News — psychic"
+topic: aggregator
+class: "EXCERPT + LINK"
+original_url: "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdWRSSGZhandEaXpXX2x6Y0JzQ1RBWGxyeW9ZRjVKaGhkZ1ZzSUoydWx1MTdhQk9VM1g4TWtUVC1SZGJocndCTDNuNmlzZ2NXRUhMempPNmdDQmh4MHRYOVRickxJcTY4NVQ3R0tTTUZ5V0YybFdieG1lMkp1Ym90emNCVS1vY3BNYUwteHAzcWFUaTdDYndBMDdzRktGUVNhUVJJN1FqOXljMU85SXlWamtyUnNQTkE5UzlrNHpFelp6Ujg4QXpGNnA4cXdwclp3WXp3WVlWaGd6eU5XdnlQbFpnOUFXT03SAecBQVVfeXFMTWtIRFlHUXJfM1RoS0x1UkI2dlRkUktiMUtkRkhvRWFkaThJSFdQY2lpeTlrX3FUaDNxZHFTazBtOG5aVWY3RTIxeXJVSUJvUTJzNnZ3UHd0X1V3QkhFUFJNdjlPcnlRZ21ibUZvajNaUHdKS21Xck9pUzJmejdrMFc3NDFBNWlKTFVSZmdGVjFac21vLS1ya0kzcXhTek16SnJrTjM0T29RcXNiZTZjRGs1T29DX0ZGTHBXQmhQZGV0eWI4NEJ2bFNfQjBxam1UZHA0em5XOGozMXAyMjdBYzk1M0RHc0pz?oc=5"
+site: "https://news.google.com/search?q=psychic&hl=en-US&gl=US&ceid=US:en"
+teaser: "525 South China Morning Post"
+draft: false
+---
+<p class="synd-byline">From <a href="https://news.google.com/search?q=psychic&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 18, 2026 &middot; via Google News — psychic</p>
+
+<p><a href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdWRSSGZhandEaXpXX2x6Y0JzQ1RBWGxyeW9ZRjVKaGhkZ1ZzSUoydWx1MTdhQk9VM1g4TWtUVC1SZGJocndCTDNuNmlzZ2NXRUhMempPNmdDQmh4MHRYOVRickxJcTY4NVQ3R0tTTUZ5V0YybFdieG1lMkp1Ym90emNCVS1vY3BNYUwteHAzcWFUaTdDYndBMDdzRktGUVNhUVJJN1FqOXljMU85SXlWamtyUnNQTkE5UzlrNHpFelp6Ujg4QXpGNnA4cXdwclp3WXp3WVlWaGd6eU5XdnlQbFpnOUFXT03SAecBQVVfeXFMTWtIRFlHUXJfM1RoS0x1UkI2dlRkUktiMUtkRkhvRWFkaThJSFdQY2lpeTlrX3FUaDNxZHFTazBtOG5aVWY3RTIxeXJVSUJvUTJzNnZ3UHd0X1V3QkhFUFJNdjlPcnlRZ21ibUZvajNaUHdKS21Xck9pUzJmejdrMFc3NDFBNWlKTFVSZmdGVjFac21vLS1ya0kzcXhTek16SnJrTjM0T29RcXNiZTZjRGs1T29DX0ZGTHBXQmhQZGV0eWI4NEJ2bFNfQjBxam1UZHA0em5XOGozMXAyMjdBYzk1M0RHc0pz?oc=5" target="_blank" rel="noopener">China ‘emotional healing’ sector under fire over costly psychic, unscientific cures</a> South China Morning Post</p>
+
+<p class="synd-source">Originally published by <a href="https://news.google.com/search?q=psychic&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a>. Read the full story at <a href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdWRSSGZhandEaXpXX2x6Y0JzQ1RBWGxyeW9ZRjVKaGhkZ1ZzSUoydWx1MTdhQk9VM1g4TWtUVC1SZGJocndCTDNuNmlzZ2NXRUhMempPNmdDQmh4MHRYOVRickxJcTY4NVQ3R0tTTUZ5V0YybFdieG1lMkp1Ym90emNCVS1vY3BNYUwteHAzcWFUaTdDYndBMDdzRktGUVNhUVJJN1FqOXljMU85SXlWamtyUnNQTkE5UzlrNHpFelp6Ujg4QXpGNnA4cXdwclp3WXp3WVlWaGd6eU5XdnlQbFpnOUFXT03SAecBQVVfeXFMTWtIRFlHUXJfM1RoS0x1UkI2dlRkUktiMUtkRkhvRWFkaThJSFdQY2lpeTlrX3FUaDNxZHFTazBtOG5aVWY3RTIxeXJVSUJvUTJzNnZ3UHd0X1V3QkhFUFJNdjlPcnlRZ21ibUZvajNaUHdKS21Xck9pUzJmejdrMFc3NDFBNWlKTFVSZmdGVjFac21vLS1ya0kzcXhTek16SnJrTjM0T29RcXNiZTZjRGs1T29DX0ZGTHBXQmhQZGV0eWI4NEJ2bFNfQjBxam1UZHA0em5XOGozMXAyMjdBYzk1M0RHc0pz?oc=5">Google News</a>.</p>

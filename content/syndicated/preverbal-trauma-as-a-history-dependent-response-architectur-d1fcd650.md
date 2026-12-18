@@ -1,0 +1,17 @@
+---
+title: "Preverbal trauma as a history-dependent response architecture: integrating bioelectrical, epigenetic, and developmental mechanisms"
+date: 2026-10-26T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Systems Neuroscience"
+topic: psychology-neuroscience
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fnsys.2026.1862960"
+site: "https://www.frontiersin.org/journals/systems-neuroscience/"
+teaser: "Preverbal trauma occurs while neural, endocrine, regulatory, and stress-responsive systems are still developing, allowing early experience to influence later function even when autobiographical or linguistic access to the original event is limited. This article proposes a history-dependent response …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/systems-neuroscience/">Frontiers Media</a> &middot; October 26, 2026 &middot; via Frontiers in Systems Neuroscience</p>
+
+Preverbal trauma occurs while neural, endocrine, regulatory, and stress-responsive systems are still developing, allowing early experience to influence later function even when autobiographical or linguistic access to the original event is limited. This article proposes a history-dependent response architecture as a mechanistic framework for understanding such developmental embedding. Rather than treating preverbal trauma as a memory stored in a distinct somatic substrate, a persistent abnormal resting membrane potential, or a single enduring biological state, the framework proposes that developmental experience can alter the evolving biological organization through which later inputs are transformed into physiological and behavioral responses. Evidence from early-life stress and developmental models is integrated across intrinsic neuronal physiology, synaptic organization, endocrine signaling, activity-dependent transcription and chromatin regulation, glial processes, and circuit maturation. These mechanisms can interact across development without requiring the process that initially produces a change to remain the mechanism that later expresses its consequences. Persistence may involve continued pathway involvement, structural or circuit remodeling, regulatory priming, or compensation, while in some cases the biological substrate carrying the developmental effect may itself change across development. This perspective predicts that systems with similar resting or behavioral outputs may nevertheless differ in latent biological configuration and therefore diverge when exposed to a standardized later challenge. Such differences may appear in response threshold, gain, recruitment, adaptation, coordination, or recovery and may vary with developmental timing, sex, genotype, exposure structure, cell population, and subsequent environment. The framework therefore shifts experimental emphasis from identifying a single persistent biological scar to measuring developmental trajectories and input-response functions across time and context. Longitudinal, challenge-based, and causal designs can distinguish this account from simpler cumulative-exposure or persistent-variable explanations, making the proposed architecture testable, refinable, and rejectable.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/systems-neuroscience/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fnsys.2026.1862960">Frontiers Media</a>.</p>
