@@ -9,6 +9,12 @@ original_url: "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-th
 site: "https://www.nasa.gov/"
 teaser: "Curiosity Navigation Curiosity Home Mission Overview Where is Curiosity? Mission Updates Science Overview Instruments Highlights Exploration Goals News and Features Multimedia Curiosity Raw Images Images Videos Audio Mosaics More Resources Mars Missions Mars Perseverance Rover Mars Curiosity Rover …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/sols-5091-5096-the-little-camera-that-could-3421035f/mars-perseverance-sol-16-left-navigation-camera-navcam.jpg"
+image_credit: "JPL"
+image_license: "Public domain"
+image_source_url: "https://images.nasa.gov/details/PIA23729"
+image_source_label: "NASA Image Library"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/">NASA</a> &middot; December 5, 2026 &middot; via NASA Breaking News</p>
 

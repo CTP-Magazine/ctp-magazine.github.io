@@ -9,6 +9,12 @@ original_url: "https://www.theguardian.com/science/video/2026/dec/04/why-are-we-
 site: "https://www.theguardian.com/science/"
 teaser: "As Christmas party season approaches, the shy among us may be dreading the intense pressure to socialise at drinks, dinners and secret Santa swaps. It got the Science Weekly team thinking, what is shyness? And is it something you can overcome? Madeleine Finlay explains what she has discovered about …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/why-are-we-shy-and-can-we-change-video-4502850f/3221.jpg"
+image_credit: "The Guardian"
+image_license: "Source image"
+image_source_url: "https://www.theguardian.com/science/video/2026/dec/04/why-are-we-shy-and-can-we-change-video"
+image_source_label: "The Guardian"
+
 ---
 <p class="synd-byline">From <a href="https://www.theguardian.com/science/">The Guardian</a> &middot; December 4, 2026 &middot; via The Guardian — Science</p>
 

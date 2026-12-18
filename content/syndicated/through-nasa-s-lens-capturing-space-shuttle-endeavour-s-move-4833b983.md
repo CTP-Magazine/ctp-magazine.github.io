@@ -9,6 +9,12 @@ original_url: "https://www.nasa.gov/centers-and-facilities/armstrong/through-nas
 site: "https://www.nasa.gov/aeronautics/"
 teaser: "3 Min Read Through NASA's Lens: Capturing Space Shuttle Endeavour's Move to LA A spectacular sight as NASA's Shuttle Carrier Aircraft with space shuttle Endeavour atop soars over the Golden Gate Bridge. Credits: NASA/Carla Thomas As a new exhibit opens showcasing NASA's space shuttle Endeavour, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/through-nasa-s-lens-capturing-space-shuttle-endeavour-s-move-4833b983/A-long-telephoto-lens-captured-Space-Shuttle-Endeavour-landing-at-Edwards-Air-Fo.jpg"
+image_credit: "NASA Armstrong Flight Research Center / NASA/Jim Ross"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AA_long_telephoto_lens_captured_Space_Shuttle_Endeavour_landing_at_Edwards_Air_Force_Base%2C_California%2C_on_May_1%2C_2001_%28EC01-0129-4%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/aeronautics/">NASA</a> &middot; November 12, 2026 &middot; via NASA Aeronautics</p>
 

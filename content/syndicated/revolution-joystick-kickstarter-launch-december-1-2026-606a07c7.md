@@ -9,6 +9,12 @@ original_url: "https://amigaworld.net/modules/news/article.php?storyid=9327"
 site: "https://amigaworld.net/modules/newsfeed/news_rss.php/"
 teaser: "ð® REVOLUTION JOYSTICK When Technology Meets Art And remember: \"Never grow up. It's a trap!\" ð [img]https://revolution-joystick.com/stuff/Revolution-Joystick_smallpic.jpg[/img] A new revolution in retro gaming is coming! After 6 years of development and more than 100 prototypes, Revolution …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/revolution-joystick-kickstarter-launch-december-1-2026-606a07c7/Amiga-3000T-motherboard-with-annotations.jpg"
+image_credit: "Podstawko"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAmiga_3000T_motherboard_with_annotations.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://amigaworld.net/modules/newsfeed/news_rss.php/">AmigaWorld</a> &middot; November 20, 2026 &middot; via AmigaWorld</p>
 

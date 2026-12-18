@@ -9,6 +9,12 @@ original_url: "https://integrallife.com/what-is-archdisciplinarity-really/"
 site: "https://integrallife.com/"
 teaser: "In this episode of the Integration podcast, Cory David Barker joins Nick Hedlund and Brendan Graham Dempsey to go deeper into archdisciplinarity, the study of what the big unifying frameworks have in common. It began with a puzzle: a universal model of structure and a universal model of process …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/what-is-archdisciplinarity-really-eb0c1cad/maxresdefault-2.jpg"
+image_credit: "Integral Life"
+image_license: "Source image"
+image_source_url: "https://integrallife.com/what-is-archdisciplinarity-really/"
+image_source_label: "Integral Life"
+
 ---
 <p class="synd-byline">From <a href="https://integrallife.com/">Integral Life</a> &middot; October 13, 2026 &middot; via Integral Life</p>
 

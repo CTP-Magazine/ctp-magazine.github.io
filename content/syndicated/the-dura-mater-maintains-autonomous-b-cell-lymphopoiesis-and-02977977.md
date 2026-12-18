@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/plosbiology/article?id=10.1371/journal.
 site: "https://journals.plos.org/plosbiology/"
 teaser: "by Matthew C. Sinton, Alice H. Costain, Chloe Barnes, Olivia Shorthouse, Syed Murtuza Baker, Jose Carlos P. Franco, Katrine Wonsbek, Anmoyul Mohon, Jessica Costa, Sam Worboys, Álvaro Acosta-Serrano, Cécile Bénézech, Neil A. Mabbott, Juan F. Quintana The dura mater hosts a rich population of B cell …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-dura-mater-maintains-autonomous-b-cell-lymphopoiesis-and-02977977/image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004040"
+image_source_label: "PLOS"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/plosbiology/">PLOS</a> &middot; December 3, 2026 &middot; via PLOS Biology</p>
 

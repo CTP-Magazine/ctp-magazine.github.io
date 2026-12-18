@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/water/article?id=10.1371/journal.pwat.0
 site: "https://journals.plos.org/water/"
 teaser: "by Bapon Shm Fakhruddin Water finance needs to move beyond expanding access towards securing services that remain reliable, affordable, and resilient as climate risks intensify. This Opinion identifies five priorities for this shift: adaptation finance, stronger utility financing, targeted public …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/water-finance-must-be-organised-around-lasting-water-securit-51e169f6/image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/water/article?id=10.1371/journal.pwat.0000681"
+image_source_label: "PLOS"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/water/">PLOS</a> &middot; December 4, 2026 &middot; via PLOS Water</p>
 

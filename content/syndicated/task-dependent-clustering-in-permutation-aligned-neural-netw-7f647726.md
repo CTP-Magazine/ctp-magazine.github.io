@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fcogn.2026.1960468"
 site: "https://www.frontiersin.org/journals/cognition/"
 teaser: "IntroductionAcross biology, physics and computation, complex systems can occupy reproducible regions of state space despite different microscopic histories. Attractor concepts provide one framework for understanding how diverse trajectories may become confined to a limited set of outcomes. Whether …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/task-dependent-clustering-in-permutation-aligned-neural-netw-7f647726/Histology-of-thalamic-neuron.jpg"
+image_credit: "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.Consent note: Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features (List of HIPAA identifiers) in the media and case information (See also HIPAA case reports guidance)."
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHistology_of_thalamic_neuron.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/cognition/">Frontiers Media</a> &middot; October 26, 2026 &middot; via Frontiers in Cognition</p>
 

@@ -9,6 +9,12 @@ original_url: "https://elifesciences.org/articles/110055"
 site: "https://elifesciences.org/"
 teaser: "Working memory (WM) can capture attention and induce small systematic biases in perceptual judgment (the 'tinted lens' effect). Yet, it remains unclear whether these influences arise from a single mechanism or reflect functionally distinct processes operating over different timescales. Across two …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/working-memory-guides-perceptual-decisions-through-fast-capt-b60aa258/Baddeley-working-memory.jpg"
+image_credit: "FrozenMan (talk) (Uploads)"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABaddeley_working_memory.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://elifesciences.org/">eLife</a> &middot; December 8, 2026 &middot; via eLife — Neuroscience</p>
 

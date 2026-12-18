@@ -752,6 +752,13 @@ def topic_pool_image(topic_key, slug):
     and licence-checked once, rotated by slug hash like the UFO
     pool, so the last resort never depends on live search.
     """
+    # Dec 18, 2026: pool DISABLED by default. Audit found pools
+    # generic/mislabelled (same list across software/gaming/linux,
+    # composting/Uncle Sam posters) and score-0 picks bypassed the
+    # relevance gate, attaching mismatches. Re-enable only after a
+    # rebuilt, hand-verified pool: CTP_ENABLE_TOPIC_POOL=1.
+    if os.environ.get("CTP_ENABLE_TOPIC_POOL") != "1":
+        return None
     global _TOPIC_POOL
     if _TOPIC_POOL is None:
         try:
@@ -789,6 +796,8 @@ def pick_topic_image(query, terms, exclude=None):
             continue
         title_words = {stem(w) for w in content_words(
             r["title"].replace("File:", ""))}
+        if title_words & {"icon", "logo", "pictogram", "symbol"}:
+            continue
         if not (terms & title_words):
             continue
         if title_words & VEHICLE_WORDS and not (terms & VEHICLE_WORDS):
@@ -1221,6 +1230,18 @@ def try_feed_fallback(feed_image, title, topic, slug, tried, dry_run=False):
     the log entry dict, or a download_failed entry.
     """
     url = (feed_image or {}).get("url", "")
+    # Dec 18, 2026: publisher logos/generics are never article images
+    # (RT facebooknews.jpg, Google News logo attached Dec 18 audit).
+    _low = url.lower()
+    if any(b in _low for b in ("logo", "icon", "sprite", "favicon",
+            "placeholder", "avatar", "facebooknews", "googlenews",
+            "google-news", "default-image", "no-image", "1x1",
+            "blank.", "generic", "banner")):
+        return {"slug": slug, "title": title, "status": "no_match",
+                "no_match_reason": "feed_logo_rejected",
+                "fallback": "feed_image", "queries_tried": tried,
+                "candidate_url": url,
+                "date_checked": time.strftime("%Y-%m-%d")}
     label = (feed_image or {}).get("source_label", "") or "Original publisher"
     article_url = (feed_image or {}).get("source_url", "") or ""
     filename = feed_image_filename(url, slug)

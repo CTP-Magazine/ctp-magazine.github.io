@@ -1,4 +1,23 @@
-# Magazine image step — workflow changes (cafe / GitHub web UI)
+# Magazine image step — workflow changes (OPTIONAL since Dec 18, 2026)
+
+## Permanent path (Dec 18, 2026) — no token needed
+Articles can no longer strand imageless or 404: (1) in GitHub
+Actions without CTP_MEDIA_PUSH_TOKEN the hook QUEUES images
+(status queued_media_push) instead of writing a media URL whose
+file would die with the runner; (2) the Muse cron
+magazine-daily-image-fetch runs tools/image-pipeline-run.py daily
+(batch 400): fetch -> push media repo -> verify every URL 200 ->
+merge live cumulative articles.json (never shrinks) -> push
+Magazine. It fails loudly if attached=0 with imageless remaining.
+Topic-image pool is DISABLED in code (generic/mislabelled, score-0
+bypass) until rebuilt+verified (CTP_ENABLE_TOPIC_POOL=1).
+The workflow secret/step below is now only an optimisation to
+attach images inside the 12h fetch itself; it is NOT required
+for articles to get images. If Resofactor wants it, one screen:
+Magazine repo Settings > Secrets and variables > Actions > New
+repository secret CTP_MEDIA_PUSH_TOKEN (classic PAT, repo scope),
+then paste the step in section 2 into fetch-feeds.yml and change
+the git-add line in section 3.
 
 `tools/fetch-feeds.py` now calls the image hook in-process: every NEW
 article written by the fetcher gets a public-domain/CC0 image attempt

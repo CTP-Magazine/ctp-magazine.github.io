@@ -9,6 +9,12 @@ original_url: "https://www.airandspaceforces.com/x-bat-vertical-take-off-fighter
 site: "https://www.airandspaceforces.com/"
 teaser: "An innovative new drone, Shield AI's X-BAT, is nearing its first flight, the company says. The drone, a tailless flying wing powered by a jet engine, is an ambitious project the company says will deliver fighter-like performance and payload capacity from a vertical takeoff platform, making the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/x-bat-vertical-takeoff-fighter-drone-nears-first-flight-b16be463/2026_Nov_3_XBAT_No_Flag_1.jpg"
+image_credit: "Air & Space Forces Association"
+image_license: "Source image"
+image_source_url: "https://www.airandspaceforces.com/x-bat-vertical-take-off-fighter-drone-nears-first-flight/"
+image_source_label: "Air & Space Forces Association"
+
 ---
 <p class="synd-byline">From <a href="https://www.airandspaceforces.com/">Air &amp; Space Forces Association</a> &middot; December 8, 2026 &middot; via Air &amp; Space Forces Magazine</p>
 

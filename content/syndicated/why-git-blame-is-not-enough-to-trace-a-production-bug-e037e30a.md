@@ -9,6 +9,12 @@ original_url: "https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough
 site: "https://stackoverflow.blog/"
 teaser: ""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/why-git-blame-is-not-enough-to-trace-a-production-bug-e037e30a/Chip-computer-part.jpg"
+image_credit: "Paolo Neo"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AChip_computer_part.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://stackoverflow.blog/">Stack Overflow</a> &middot; December 7, 2026 &middot; via Stack Overflow Blog</p>
 

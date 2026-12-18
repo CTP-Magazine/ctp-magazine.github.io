@@ -9,6 +9,12 @@ original_url: "https://aeon.co/essays/what-altered-states-reveal-about-the-shape
 site: "https://aeon.co/"
 teaser: "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb Wright Read on Aeon"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/when-i-vanished-a388bb6b/essay-nn11525145.jpg"
+image_credit: "Aeon Media"
+image_license: "Source image"
+image_source_url: "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
+image_source_label: "Aeon Media"
+
 ---
 <p class="synd-byline">From <a href="https://aeon.co/">Aeon Media</a> &middot; December 4, 2026 &middot; via Aeon</p>
 

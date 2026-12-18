@@ -9,6 +9,12 @@ original_url: "http://www.whdload.de/games/UFS.html"
 site: "https://whdload.de/"
 teaser: "new: done by DJ Mike"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/unidentified-flying-sprites-no9-da3f8f93/Amiga-3000T-motherboard-with-annotations.jpg"
+image_credit: "Podstawko"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAmiga_3000T_motherboard_with_annotations.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://whdload.de/">WHDLoad</a> &middot; December 4, 2026 &middot; via WHDLoad</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fnagi.2026.1986664"
 site: "https://www.frontiersin.org/journals/aging-neuroscience/"
 teaser: "BackgroundThe choroid plexus (ChP) and perivascular spaces (PVS), key cerebrospinal fluid (CSF) clearance structures that maintain central nervous system homeostasis. However, their morphological alterations in patients with isolated Aβ pathology without detectable α-synuclein (α-syn) pathology, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/structural-mri-markers-of-choroid-plexus-and-perivascular-sp-305d5b67/Histology-of-thalamic-neuron.jpg"
+image_credit: "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.Consent note: Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features (List of HIPAA identifiers) in the media and case information (See also HIPAA case reports guidance)."
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHistology_of_thalamic_neuron.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/aging-neuroscience/">Frontiers Media</a> &middot; December 4, 2026 &middot; via Frontiers in Aging Neuroscience</p>
 

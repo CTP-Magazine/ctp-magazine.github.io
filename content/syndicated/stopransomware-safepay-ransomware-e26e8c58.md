@@ -9,6 +9,12 @@ original_url: "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-29
 site: "https://www.cisa.gov/uscert/ncas/"
 teaser: "Advisory at a Glance Title #StopRansomware: SafePay Ransomware Original Publication October 20, 2026 Executive Summary This advisory details recent activity by the SafePay ransomware group. SafePay actors have been highly active since August 2024, targeting businesses and critical infrastructure …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/stopransomware-safepay-ransomware-e26e8c58/Collage-for-security-method-of-applying-glitter-nail-varnish-to-computer-screws.jpg"
+image_credit: "MarkJFernandes"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACollage_for_security_method_of_applying_glitter_nail_varnish_to_computer_screws.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.cisa.gov/uscert/ncas/">CISA / US Department of Homeland Security</a> &middot; October 19, 2026 &middot; via CISA Advisories</p>
 

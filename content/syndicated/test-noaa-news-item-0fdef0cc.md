@@ -9,6 +9,12 @@ original_url: "https://www.noaa.gov/news/test-noaa-news-item"
 site: "https://www.noaa.gov/"
 teaser: "Test NOAA News Item Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam non leo eu diam feugiat pellentesque. In non nisl odio. In molestie faucibus velit, vel tempor justo convallis quis. Nulla imperdiet nisi sed mattis tincidunt. Nunc viverra tincidunt mi vulputate fringilla. Aliquam …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/test-noaa-news-item-0fdef0cc/Major-Greenland-Glacier-Is-Growing.jpg"
+image_credit: "NASA Earth Observatory images by Joshua Stevens, using Landsat data from the U.S. Geological Survey, and data courtesy of Josh Willis/NASA JPL and the Oceans Melting Greenland (OMG) Program. Story by Kathryn Hansen."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMajor_Greenland_Glacier_Is_Growing.jpeg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.noaa.gov/">NOAA</a> &middot; December 2, 2026 &middot; via NOAA — main news</p>
 

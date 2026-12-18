@@ -9,6 +9,12 @@ original_url: "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-a
 site: "https://www.schneier.com/"
 teaser: "Interesting: What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/what-apple-knows-about-its-users-225a8703/Collage-for-security-method-of-applying-glitter-nail-varnish-to-computer-screws.jpg"
+image_credit: "MarkJFernandes"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACollage_for_security_method_of_applying_glitter_nail_varnish_to_computer_screws.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.schneier.com/">Schneier on Security</a> &middot; December 8, 2026 &middot; via Schneier on Security</p>
 

@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/sustainabilitytransformation/article?id
 site: "https://journals.plos.org/sustainabilitytransformation/"
 teaser: "by Anh Lan Nguyen, Chung Xuan Le Progress toward subnational sustainability transformation depends not simply on whether provinces possess institutional and innovation capabilities, but on how those capabilities are associated with governance, economic performance, and broader sustainability …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/selective-capability-translation-toward-subnational-sustaina-f69c428c/image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/sustainabilitytransformation/article?id=10.1371/journal.pstr.0000314"
+image_source_label: "PLOS"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/sustainabilitytransformation/">PLOS</a> &middot; November 23, 2026 &middot; via PLOS Sustainability and Transformation</p>
 

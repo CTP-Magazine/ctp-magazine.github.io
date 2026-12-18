@@ -9,6 +9,12 @@ original_url: "http://noirlab.edu/public/news/noirlab2627/"
 site: "https://noirlab.edu/public/news/"
 teaser: "The oldest pair of compact quasars ever observed has been found only 900 million years after the Big Bang. Scientists say there is no theoretical explanation for how the pair of actively feeding black holes grew so massive at such an early time in the history of the Universe. The pair of quasars …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/science-release-astronomers-discover-n-p-waw-enakaulua-the-o-902d4173/noirlab2627a.jpg"
+image_credit: "NSF NOIRLab"
+image_license: "Source image"
+image_source_url: "http://noirlab.edu/public/news/noirlab2627/"
+image_source_label: "NSF NOIRLab"
+
 ---
 <p class="synd-byline">From <a href="https://noirlab.edu/public/news/">NSF NOIRLab</a> &middot; November 10, 2026 &middot; via NOIRLab News</p>
 

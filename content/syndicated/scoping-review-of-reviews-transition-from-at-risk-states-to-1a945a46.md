@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fpsyt.2026.1978588"
 site: "https://www.frontiersin.org/journals/psychiatry/"
 teaser: "ObjectiveUnderstanding the likelihood of transition and progression to full-threshold psychosis among individuals experiencing at-risk psychosis states is paramount to providing timely early intervention. There has been limited research with the explicit focus on transition from at-risk states to …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/scoping-review-of-reviews-transition-from-at-risk-states-to-1a945a46/A-public-meeting-on-June-6-2017-kicked-off-the-scoping-process-for-an-environmen.jpg"
+image_credit: "USFWS/Southeast"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AA_public_meeting_on_June_6%2C_2017%2C_kicked_off_the_scoping_process_for_an_environmental_review_of_the_only_red_wolf_population_that_exists_in_the_wild_%2834780004480%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/psychiatry/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Psychiatry</p>
 

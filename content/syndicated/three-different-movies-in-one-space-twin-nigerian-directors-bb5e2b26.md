@@ -9,6 +9,12 @@ original_url: "https://www.rogerebert.com/interviews/three-different-movies-in-o
 site: "https://www.rogerebert.com/"
 teaser: "An interview with the directors of the excellent \"Clarissa,\" one of the best films of 2026."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/three-different-movies-in-one-space-twin-nigerian-directors-bb5e2b26/Movie-Town-Haikou-studio-buildings-01.jpg"
+image_credit: "Anna Frodesiak"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMovie_Town_Haikou_-_studio_buildings_-_01.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.rogerebert.com/">RogerEbert.com</a> &middot; December 8, 2026 &middot; via RogerEbert.com</p>
 

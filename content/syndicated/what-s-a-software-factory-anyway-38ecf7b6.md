@@ -9,6 +9,12 @@ original_url: "https://newsletter.pragmaticengineer.com/p/what-is-a-software-fac
 site: "https://newsletter.pragmaticengineer.com/"
 teaser: "The term \"software factory\" is getting very popular – even though nobody's building fully autonomous \"factories\". Software factories were tried decades before: will things be different this time?"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/what-s-a-software-factory-anyway-38ecf7b6/Army-Software-Factory-collaborates-with-Soldiers-in-Grafenwoehr-to-innovate-solu.jpg"
+image_credit: "U.S. Army photo by Staff Sgt. Ashley Low"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AArmy_Software_Factory_collaborates_with_Soldiers_in_Grafenwoehr_to_innovate_solutions_%287620636%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://newsletter.pragmaticengineer.com/">The Pragmatic Engineer</a> &middot; December 8, 2026 &middot; via The Pragmatic Engineer</p>
 

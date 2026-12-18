@@ -9,6 +9,12 @@ original_url: "https://www.mdpi.com/2218-1997/12/12/384"
 site: "https://www.mdpi.com/"
 teaser: "Universe, Vol. 12, Pages 384: The Wess–Zumino Action of the Conformal Anomaly Universe doi: 10.3390/universe12120384 Authors: Mottola The complete Wess–Zumino (WZ) action and stress-energy tensor (SET) of the conformal anomaly in both two and four dimensions are given. This local …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/universe-vol-12-pages-384-the-wess-zumino-action-of-the-conf-9bddef9d/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives.jpg"
+image_credit: "Editor Hans Stefan Santesson"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFantastic_Universe_%281956-10%3B_vol._8%2C_no._3%29_-_Do_Unseen_Powers_Direct_Our_Lives.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.mdpi.com/">MDPI</a> &middot; December 7, 2026 &middot; via MDPI Universe</p>
 

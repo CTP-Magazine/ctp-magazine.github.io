@@ -9,6 +9,12 @@ original_url: "https://www.mdpi.com/2218-1997/12/12/382"
 site: "https://www.mdpi.com/"
 teaser: "Universe, Vol. 12, Pages 382: What Does Precision Spectroscopy Actually Constrain About X17 Couplings? Universe doi: 10.3390/universe12120382 Authors: Raoul Serao Antonio Capolupo Can precision spectroscopy disentangle the individual couplings of a hypothetical X17 boson? Within a leading one-body …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/universe-vol-12-pages-382-what-does-precision-spectroscopy-a-4956f962/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives.jpg"
+image_credit: "Editor Hans Stefan Santesson"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFantastic_Universe_%281956-10%3B_vol._8%2C_no._3%29_-_Do_Unseen_Powers_Direct_Our_Lives.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.mdpi.com/">MDPI</a> &middot; December 5, 2026 &middot; via MDPI Universe</p>
 

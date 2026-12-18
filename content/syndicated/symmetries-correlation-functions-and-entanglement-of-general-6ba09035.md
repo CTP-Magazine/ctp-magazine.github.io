@@ -9,6 +9,12 @@ original_url: "https://quantum-journal.org/papers/q-2026-11-20-2279/"
 site: "https://quantum-journal.org/"
 teaser: "Quantum 10, 2279 (2026). https://doi.org/10.22331/q-2026-11-20-2279 Motzkin spin-chains, which include `colorless' (integer spin $s=1$) and `colorful' ($s \\geq 2$) variants, are one-dimensional (1D) local integer spin models notable for their lack of a conformal field theory (CFT) description of …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/symmetries-correlation-functions-and-entanglement-of-general-6ba09035/Motzkin-Spin-Chain-Infographic.jpg"
+image_credit: "Quantum (journal)"
+image_license: "Source image"
+image_source_url: "https://quantum-journal.org/papers/q-2026-11-20-2279/"
+image_source_label: "Quantum (journal)"
+
 ---
 <p class="synd-byline">From <a href="https://quantum-journal.org/">Quantum (journal)</a> &middot; November 20, 2026 &middot; via Quantum</p>
 

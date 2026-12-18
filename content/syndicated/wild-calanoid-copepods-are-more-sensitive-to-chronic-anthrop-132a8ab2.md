@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/focsu.2026.1843919"
 site: "https://www.frontiersin.org/journals/ocean-sustainability/"
 teaser: "Anthropogenic underwater sound is a growing global stressor, yet its chronic effects on zooplankton species remain poorly understood. This study examined the behavioral responses and survival rates of the calanoid copepod Calanus finmarchicus to long-term noise exposure, specifically comparing …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/wild-calanoid-copepods-are-more-sensitive-to-chronic-anthrop-132a8ab2/Sperm-whale-skeleton-Museum-of-the-World-Ocean-Kaliningrad.jpg"
+image_credit: "Vsatinet"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASperm_whale_skeleton%2C_Museum_of_the_World_Ocean%2C_Kaliningrad.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/ocean-sustainability/">Frontiers Media</a> &middot; November 24, 2026 &middot; via Frontiers in Ocean Sustainability</p>
 

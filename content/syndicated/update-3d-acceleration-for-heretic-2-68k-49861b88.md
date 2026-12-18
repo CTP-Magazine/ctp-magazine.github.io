@@ -9,6 +9,12 @@ original_url: "https://www.hyperion-entertainment.com/index.php/news/37-games/33
 site: "https://www.hyperion-entertainment.com/"
 teaser: "You can now enjoy 3D-accelerated graphics in the 68K version of Heretic 2. The update supports the minigl.library released for PiStorm, WinUAE, and other Warp3D-compatible systems, available on Aminet. It can even run on original 68K hardware with Warp3D support and RTG. Registered users can …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/update-3d-acceleration-for-heretic-2-68k-49861b88/Amiga-3000T-motherboard-with-annotations.jpg"
+image_credit: "Podstawko"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAmiga_3000T_motherboard_with_annotations.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.hyperion-entertainment.com/">Hyperion Entertainment</a> &middot; October 8, 2026 &middot; via Hyperion Entertainment</p>
 

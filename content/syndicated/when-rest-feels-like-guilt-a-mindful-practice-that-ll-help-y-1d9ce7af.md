@@ -9,6 +9,12 @@ original_url: "https://www.themindfulword.org/rest-guilt/"
 site: "https://themindfulword.org/"
 teaser: "It's a Sunday afternoon. The week is done, the house is quiet, and for the first time in days, there is nothing you have to do. You sit down. Within a minute or two, something starts to hum underneath the stillness. A list begins assembling itself: the email you could get ahead on, the closet you …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/when-rest-feels-like-guilt-a-mindful-practice-that-ll-help-y-1d9ce7af/woman-walking-autumn-phone.jpg"
+image_credit: "The Mindful Word"
+image_license: "Source image"
+image_source_url: "https://www.themindfulword.org/rest-guilt/"
+image_source_label: "The Mindful Word"
+
 ---
 <p class="synd-byline">From <a href="https://themindfulword.org/">The Mindful Word</a> &middot; December 3, 2026 &middot; via The Mindful Word</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/frobt.2026.1916398"
 site: "https://www.frontiersin.org/journals/robotics-and-ai/"
 teaser: "How is the concept of intelligence defined across disciplines? How does it function as a concept? What role does it play in science and technology? What does it mean to ask whether a system is intelligent? The paper addresses these questions and the problems on the way to find answers. One such big …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/what-is-intelligence-the-concept-its-definitions-and-its-tec-cd0689af/Artist-s-Concepts-for-Argo-Flickr-The-Central-Intelligence-Agency.jpg"
+image_credit: "Jack Kirby, The Central Intelligence Agency"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AArtist%E2%80%99s_Concepts_for_Argo_-_Flickr_-_The_Central_Intelligence_Agency.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/robotics-and-ai/">Frontiers Media</a> &middot; November 30, 2026 &middot; via Frontiers in Robotics and AI</p>
 

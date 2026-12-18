@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fevo.2026.2033528"
 site: "https://www.frontiersin.org/journals/ecology-and-evolution/"
 teaser: "Against the backdrop of rapidly expanding urban tourism, the coupling coordination between the tourism economy (TE) and ecological environment (EE) has become increasingly important in inland mountainous regions. Using Dazhou as a case study, this paper developed a 17-indicator evaluation framework …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/temporal-dynamics-and-associated-factors-of-tourism-ecologic-06272e2f/Hakalau-Forest-National-Wildlife-Refuge-8725681227-.jpg"
+image_credit: "USFWS Pacific"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHakalau_Forest_National_Wildlife_Refuge_%288725681227%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/ecology-and-evolution/">Frontiers Media</a> &middot; December 2, 2026 &middot; via Frontiers in Ecology and Evolution</p>
 

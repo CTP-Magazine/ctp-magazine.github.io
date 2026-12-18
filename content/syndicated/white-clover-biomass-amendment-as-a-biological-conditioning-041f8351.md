@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/frspt.2026.2013462"
 site: "https://www.frontiersin.org/journals/space-technologies/"
 teaser: "Long-duration human missions to Mars will require crop-production systems that reduce dependence on transported growth media and fertilizers. Martian regolith may provide a locally available mineral substrate, but its poor agronomic properties constrain direct agricultural use. This study evaluated …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/white-clover-biomass-amendment-as-a-biological-conditioning-041f8351/Comets-Kick-up-Dust-in-Helix-Nebula-PIA09178-.jpg"
+image_credit: "NASA/JPL-Caltech/Univ. of Ariz."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AComets_Kick_up_Dust_in_Helix_Nebula_%28PIA09178%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/space-technologies/">Frontiers Media</a> &middot; November 13, 2026 &middot; via Frontiers in Space Technologies</p>
 

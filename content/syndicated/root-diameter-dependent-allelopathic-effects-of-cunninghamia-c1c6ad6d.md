@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fevo.2026.2049700"
 site: "https://www.frontiersin.org/journals/ecology-and-evolution/"
 teaser: "IntroductionChinese fir (Cunninghamia lanceolata) is a fast-growing coniferous tree widely planted in subtropical China. The short-lived, non-woody, fine roots (5 mm). Their effects on seedling growth, root morphology, and physiological stress responses were analyzed.Results and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/root-diameter-dependent-allelopathic-effects-of-cunninghamia-c1c6ad6d/Hakalau-Forest-National-Wildlife-Refuge-8725681227-.jpg"
+image_credit: "USFWS Pacific"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHakalau_Forest_National_Wildlife_Refuge_%288725681227%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/ecology-and-evolution/">Frontiers Media</a> &middot; December 2, 2026 &middot; via Frontiers in Ecology and Evolution</p>
 

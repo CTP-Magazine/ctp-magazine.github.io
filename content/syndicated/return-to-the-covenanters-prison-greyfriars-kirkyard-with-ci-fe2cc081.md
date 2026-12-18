@@ -9,6 +9,12 @@ original_url: "https://www.spookyisles.com/greyfriars-kirkyard-covenanters-priso
 site: "https://www.spookyisles.com/"
 teaser: "Returning to Edinburgh's haunted Covenanters' Prison brings more unexplained encounters for JOHN AMBROSE MARTIN"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/return-to-the-covenanters-prison-greyfriars-kirkyard-with-ci-fe2cc081/House-Cemetery-Haunted-House-2187170.jpg"
+image_credit: "darksouls1"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHouse_Cemetery_Haunted_House-2187170.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.spookyisles.com/">Spooky Isles</a> &middot; December 7, 2026 &middot; via Spooky Isles</p>
 

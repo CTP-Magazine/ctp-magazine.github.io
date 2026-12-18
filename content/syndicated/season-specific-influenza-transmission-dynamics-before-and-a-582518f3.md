@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal
 site: "https://journals.plos.org/ploscompbiol/"
 teaser: "by Wasim Abbas, Yeonsu Lee, Sangil Kim, Yongin Choi, Hyojung Lee Influenza transmission varies across epidemic seasons, and these seasonal patterns may have been altered during and after the coronavirus disease 2019 (COVID-19) pandemic. Although absolute humidity (AH) is widely recognized as an …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/season-specific-influenza-transmission-dynamics-before-and-a-582518f3/image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014992"
+image_source_label: "PLOS"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/ploscompbiol/">PLOS</a> &middot; December 4, 2026 &middot; via PLOS Computational Biology</p>
 

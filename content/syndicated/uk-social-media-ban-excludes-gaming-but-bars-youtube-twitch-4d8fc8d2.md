@@ -9,6 +9,12 @@ original_url: "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming
 site: "https://www.gamesindustry.biz/"
 teaser: "The UK's social media ban will take effect on May 26, 2027. While gaming is excluded, under-16s will not be able to access Twitch, Discord, or YouTube."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-4d8fc8d2/jonas-leupe-o0A5BpHxziU-unsplash.jpg"
+image_credit: "GamesIndustry.biz"
+image_license: "Source image"
+image_source_url: "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s"
+image_source_label: "GamesIndustry.biz"
+
 ---
 <p class="synd-byline">From <a href="https://www.gamesindustry.biz/">GamesIndustry.biz</a> &middot; December 8, 2026 &middot; via GamesIndustry.biz</p>
 

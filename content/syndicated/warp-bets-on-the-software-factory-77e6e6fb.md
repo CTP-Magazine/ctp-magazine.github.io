@@ -9,6 +9,12 @@ original_url: "https://changelog.com/podcast/693"
 site: "https://changelog.com/"
 teaser: "Zach Lloyd, founder and CEO of Warp, is back to talk about what he calls the company's primary bet: Warp Factories, open infrastructure for running a cloud software factory, which he calls the new version of CI/CD. He explains factory as code, what's inside an agent trace, why self-improving …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/warp-bets-on-the-software-factory-77e6e6fb/img.jpg"
+image_credit: "The Changelog"
+image_license: "Source image"
+image_source_url: "https://changelog.com/podcast/693"
+image_source_label: "The Changelog"
+
 ---
 <p class="synd-byline">From <a href="https://changelog.com/">The Changelog</a> &middot; November 24, 2026 &middot; via The Changelog</p>
 

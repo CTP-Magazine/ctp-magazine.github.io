@@ -9,6 +9,12 @@ original_url: "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan
 site: "https://news.mit.edu/"
 teaser: "Over the past few years, machine learning and artificial intelligence have transformed how people write, code, and manage everyday tasks. But Kalyan Veeramachaneni, a principal research scientist at the MIT Laboratory for Information and Decision Systems (LIDS), believes another area is ripe for …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/seeing-the-future-with-enterprise-ai-9374edcf/Seeing-into-the-future-110412-F-AB123-001-.jpg"
+image_credit: "Wikimedia Commons contributor"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASeeing_into_the_future_%28110412-F-AB123-001%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.mit.edu/">MIT News</a> &middot; December 3, 2026 &middot; via MIT News — Artificial Intelligence</p>
 

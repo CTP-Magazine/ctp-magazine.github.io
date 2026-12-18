@@ -9,6 +9,12 @@ original_url: "https://sasquatchchronicles.com/retired-wildlife-biologist-who-be
 site: "https://sasquatchchronicles.com/"
 teaser: "After years of research and investigation, nobody has been able to find conclusive proof that Bigfoot, or 'Sasquatch', actually exists. Last month, the U.S. Forest Service released a small batch of declassified files pertaining to the Bigfoot phenomenon, a move that many hoped would finally lift …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/retired-wildlife-biologist-who-believes-in-sasquatch-67c8e484/Retired-USGS-biologist-Steve-Ahlstead-chats-with-Service-intern-Byron-Hamstead-8.jpg"
+image_credit: "U.S. Fish and Wildlife Service Southeast Region"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARetired_USGS_biologist_Steve_Ahlstead_chats_with_Service_intern_Byron_Hamstead_%288027060675%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://sasquatchchronicles.com/">Sasquatch Chronicles</a> &middot; December 7, 2026 &middot; via Sasquatch Chronicles</p>
 

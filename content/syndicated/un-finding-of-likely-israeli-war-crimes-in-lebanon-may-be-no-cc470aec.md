@@ -9,6 +9,12 @@ original_url: "https://theconversation.com/un-finding-of-likely-israeli-war-crim
 site: "https://theconversation.com/us/"
 teaser: "A United Nations armored vehicle drives past destroyed buildings in southern Lebanon on Nov. 24, 2026. Jalaa Marey/AFP via Getty Images There are reasonable grounds to believe Israel committed war crimes – and potentially crimes against humanity – in southern Lebanon. That is the verdict of the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-no-cc470aec/file-20261204-62-tc5h9.jpg"
+image_credit: "The Conversation"
+image_license: "Source image"
+image_source_url: "https://theconversation.com/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-non-binding-but-that-doesnt-mean-it-isnt-important-298121"
+image_source_label: "The Conversation"
+
 ---
 <p class="synd-byline">From <a href="https://theconversation.com/us/">The Conversation</a> &middot; December 5, 2026 &middot; via The Conversation — US</p>
 

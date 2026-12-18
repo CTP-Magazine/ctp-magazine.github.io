@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/frsus.2026.1914291"
 site: "https://www.frontiersin.org/journals/sustainability/"
 teaser: "BackgroundDigital platforms can support access to environmental certification information, but the associations between technological and regulatory perceptions and certification-related understanding remain insufficiently characterized in Latin American settings. This study determines the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/technological-and-regulatory-factors-associated-with-iso-and-637477cf/Major-Greenland-Glacier-Is-Growing.jpg"
+image_credit: "NASA Earth Observatory images by Joshua Stevens, using Landsat data from the U.S. Geological Survey, and data courtesy of Josh Willis/NASA JPL and the Oceans Melting Greenland (OMG) Program. Story by Kathryn Hansen."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMajor_Greenland_Glacier_Is_Growing.jpeg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/sustainability/">Frontiers Media</a> &middot; December 4, 2026 &middot; via Frontiers in Sustainability</p>
 

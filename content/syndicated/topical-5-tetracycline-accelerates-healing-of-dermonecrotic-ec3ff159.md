@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/plosntds/article?id=10.1371/journal.pnt
 site: "https://journals.plos.org/plosntds/"
 teaser: "by Priscila Hess Lopes, Mário Octávio Thá Marques, Jaqueline Fernanda Weber, Synthia Ferreira Campos, Carlos Eduardo M. Trufen, Denise V. Tambourgi Background Cutaneous loxoscelism is a tropical condition that causes dermonecrotic ulcers with prolonged healing and scarring. Management relies on …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/topical-5-tetracycline-accelerates-healing-of-dermonecrotic-ec3ff159/image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014909"
+image_source_label: "PLOS"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/plosntds/">PLOS</a> &middot; December 7, 2026 &middot; via PLOS Neglected Tropical Diseases</p>
 

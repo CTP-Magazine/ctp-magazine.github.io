@@ -9,6 +9,12 @@ original_url: "https://www.noaa.gov/news/thanksgiving-week-weather-potent-coasta
 site: "https://www.noaa.gov/"
 teaser: "Thanksgiving week weather: Potent coastal storms, rain and snow to impact travel An aerial view of a car driving on a winding mountain road inside a colorful autumn forest. (stock image) (Image credit: rusm/Getty Images) November 24, 2026 As millions of Americans hit the roads, rails and skies to …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/thanksgiving-week-weather-potent-coastal-storms-rain-and-sno-af77736f/Major-Greenland-Glacier-Is-Growing.jpg"
+image_credit: "NASA Earth Observatory images by Joshua Stevens, using Landsat data from the U.S. Geological Survey, and data courtesy of Josh Willis/NASA JPL and the Oceans Melting Greenland (OMG) Program. Story by Kathryn Hansen."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMajor_Greenland_Glacier_Is_Growing.jpeg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.noaa.gov/">NOAA</a> &middot; November 24, 2026 &middot; via NOAA — main news</p>
 

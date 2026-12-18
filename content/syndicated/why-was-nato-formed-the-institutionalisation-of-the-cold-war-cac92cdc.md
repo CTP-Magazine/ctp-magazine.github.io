@@ -9,6 +9,12 @@ original_url: "https://www.worldhistory.org/article/3041/why-was-nato-formed/"
 site: "https://www.worldhistory.org/"
 teaser: "NATO, the North Atlantic Treaty Organization, was formed in 1949 as Western European states, Canada, and the United States together sought mutual protection through collective defence. The USSR was seen as a particular threat as the Cold War developed. Other aims of NATO in 1949 besides defence …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/why-was-nato-formed-the-institutionalisation-of-the-cold-war-cac92cdc/The-Pyramid-of-Senwosret-I-area-of-pyramid-entrance-during-excavation-1933-34.jpg"
+image_credit: "Unknown photographer"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AThe_Pyramid_of_Senwosret_I%2C_area_of_pyramid_entrance_during_excavation_1933-34.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.worldhistory.org/">World History Encyclopedia</a> &middot; December 2, 2026 &middot; via World History Encyclopedia</p>
 

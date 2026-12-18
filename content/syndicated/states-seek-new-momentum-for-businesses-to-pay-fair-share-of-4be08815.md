@@ -9,6 +9,12 @@ original_url: "https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-sh
 site: "https://kffhealthnews.org/"
 teaser: "California may become the latest state to take a shot at penalizing companies with large numbers of workers enrolled in Medicaid as it tries to mitigate cuts from Republicans' One Big Beautiful Bill Act. Gov.-elect Xavier Becerra, a Democrat who led the Department of Health and Human Services under …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/states-seek-new-momentum-for-businesses-to-pay-fair-share-of-4be08815/Becerra.jpg"
+image_credit: "KFF Health News"
+image_license: "Source image"
+image_source_url: "https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/"
+image_source_label: "KFF Health News"
+
 ---
 <p class="synd-byline">From <a href="https://kffhealthnews.org/">KFF Health News</a> &middot; December 7, 2026 &middot; via KFF Health News</p>
 

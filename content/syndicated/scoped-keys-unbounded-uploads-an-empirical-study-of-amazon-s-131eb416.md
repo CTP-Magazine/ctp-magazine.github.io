@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fcomp.2026.2020795"
 site: "https://www.frontiersin.org/journals/computer-science/"
 teaser: "Presigned URLs give holders temporary, credential-free access to objects in Amazon S3. The authority each URL carries is fixed in application code when the URL is generated, where bucket-policy audits and cloud posture scanners cannot see it. A POST upload policy with a loose key condition can let …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/scoped-keys-unbounded-uploads-an-empirical-study-of-amazon-s-131eb416/Belgrad-Museum-of-Science-and-Technology-Bull-computer-rack.jpg"
+image_credit: "Александр Сигачёв"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABelgrad_-_Museum_of_Science_and_Technology_-_Bull_computer_rack.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/computer-science/">Frontiers Media</a> &middot; November 30, 2026 &middot; via Frontiers in Computer Science</p>
 

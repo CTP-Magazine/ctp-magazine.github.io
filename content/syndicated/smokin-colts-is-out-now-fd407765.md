@@ -9,6 +9,12 @@ original_url: "https://amitopia.com/smokin-colts-is-out-now/"
 site: "https://amitopia.com/"
 teaser: "This is NOT small news, World! Do you listen?… Red Dead for Amiga? Or what?.. Read on.. because this game is something unexpected … but its here out now.. WOW! Smokin' Colts is a full first-person western shooter for Amiga home computers with AGA and 68030 built by Fliegeralarm Games! This …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/smokin-colts-is-out-now-fd407765/smokinoutamiga.jpg"
+image_credit: "Amitopia"
+image_license: "Source image"
+image_source_url: "https://amitopia.com/smokin-colts-is-out-now/"
+image_source_label: "Amitopia"
+
 ---
 <p class="synd-byline">From <a href="https://amitopia.com/">Amitopia</a> &middot; October 16, 2026 &middot; via Amitopia</p>
 

@@ -118,8 +118,12 @@ def main():
         if prev:
             kept_count += 1
             entry = dict(prev)
-            entry["image"] = image
-            entry["image_usable"] = bool(image)
+            entry["magazine_url"] = f"https://ctp-magazine.github.io/syndicated/{path.stem}/"
+            # Dec 18, 2026 guard: an image once attached is never
+            # blanked by a regen (md may lag the index).
+            if image:
+                entry["image"] = image
+            entry["image_usable"] = bool(entry.get("image"))
             if fm.get("image_credit"):
                 entry["image_credit"] = fm["image_credit"]
             entries.append(entry)
@@ -129,6 +133,7 @@ def main():
         entries.append({
             "title": fm.get("title", ""),
             "link": link,
+            "magazine_url": f"https://ctp-magazine.github.io/syndicated/{path.stem}/",
             "source": publisher,
             "publisher": publisher,
             "feed": fm.get("feed", ""),
@@ -143,6 +148,20 @@ def main():
             "image_hero_eligible": False,
         })
 
+    # Dec 18, 2026 guard: index is CUMULATIVE and never shrinks.
+    # Old entries with no current .md page are kept (they are the
+    # 6,291-entry live index; dropping them was the Dec 17 clobber).
+    seen_links = {e.get("link") for e in entries}
+    for e in old:
+        if e.get("link") and e["link"] not in seen_links:
+            entries.append(e)
+            seen_links.add(e["link"])
+    old_images = sum(1 for e in old if e.get("image"))
+    new_images = sum(1 for e in entries if e.get("image"))
+    if len(entries) < len(old) or new_images < old_images:
+        print(f"ABORT: index would shrink {len(old)}->{len(entries)} "
+              f"entries, {old_images}->{new_images} images; not writing")
+        return 1
     # Newest first, matching the old file's order.
     entries.sort(key=lambda e: e.get("date", ""), reverse=True)
     OUT_JSON.write_text(

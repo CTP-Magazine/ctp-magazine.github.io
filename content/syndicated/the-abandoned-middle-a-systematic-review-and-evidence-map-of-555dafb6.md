@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fncom.2026.1996942"
 site: "https://www.frontiersin.org/journals/computational-neuroscience/"
 teaser: "BackgroundArtificial intelligence (AI) conversational agents are widely proposed as a route to scalable psychological support, and a substantial review literature now attests to their effects on depression and anxiety. Whether that evidence extends to posttraumatic stress is unknown, because …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-abandoned-middle-a-systematic-review-and-evidence-map-of-555dafb6/Bunch-of-CDs-abandoned-in-the-middle-of-the-street.jpg"
+image_credit: "KittyTeggie"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABunch_of_CDs_abandoned_in_the_middle_of_the_street.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/computational-neuroscience/">Frontiers Media</a> &middot; November 23, 2026 &middot; via Frontiers in Computational Neuroscience</p>
 

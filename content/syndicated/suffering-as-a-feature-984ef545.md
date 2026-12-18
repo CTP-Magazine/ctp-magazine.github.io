@@ -9,6 +9,12 @@ original_url: "https://blog.codinghorror.com/suffering-as-a-feature/"
 site: "https://blog.codinghorror.com/"
 teaser: "Have you seen this? If you haven't, you should. I think everyone needs to. Wealth inequality on a scale this extreme is almost impossible to explain. You have to experience it to understand. Go ahead. Try it out. Where is the top of this graph? Good question. Keep"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/suffering-as-a-feature-984ef545/dreamagainusa-graph-load-1.jpg"
+image_credit: "Coding Horror (Jeff Atwood)"
+image_license: "Source image"
+image_source_url: "https://blog.codinghorror.com/suffering-as-a-feature/"
+image_source_label: "Coding Horror (Jeff Atwood)"
+
 ---
 <p class="synd-byline">From <a href="https://blog.codinghorror.com/">Coding Horror (Jeff Atwood)</a> &middot; October 28, 2026 &middot; via Coding Horror</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fclim.2026.2023439"
 site: "https://www.frontiersin.org/journals/climate/"
 teaser: "IntroductionClimate finance is increasingly important for supporting global climate change mitigation and adaptation, particularly in agriculture, which faces growing climate related risks. However, research remains conceptually fragmented, with limited synthesis of its governance structures, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/trends-and-developments-in-agricultural-climate-finance-a-sy-e217a475/Oman-Trends-in-the-Human-Development-Index-1970-2010.jpg"
+image_credit: "UNDP"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AOman%2C_Trends_in_the_Human_Development_Index_1970-2010.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/climate/">Frontiers Media</a> &middot; December 2, 2026 &middot; via Frontiers in Climate</p>
 

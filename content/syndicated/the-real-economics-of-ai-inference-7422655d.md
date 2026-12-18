@@ -9,6 +9,12 @@ original_url: "https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-in
 site: "https://stackoverflow.blog/"
 teaser: "Ryan chats with Dan Fu, Senior Vice President of Research at Together AI, about why running AI day-to-day costs so much more than building it in the first place, how servers divide up the work of reading prompts and writing answers, and how smart shortcuts—like shrinking data, guessing upcoming …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-real-economics-of-ai-inference-7422655d/Real-estate-economics-increase-in-demand-in-short-run.jpg"
+image_credit: "Mydogategodshat at English Wikipedia"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AReal_estate_economics_-_increase_in_demand_in_short_run.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://stackoverflow.blog/">Stack Overflow</a> &middot; December 8, 2026 &middot; via Stack Overflow Blog</p>
 

@@ -1578,6 +1578,22 @@ def _attach_image(slug, title, link, topic, path, stats, results, log_entries,
                         'error': str(exc)[:160]})
         return
     status = entry.get('status')
+    # Dec 18, 2026 permanent guard: in GitHub Actions without a
+    # media-repo push token, staged image files die with the runner,
+    # so writing the media URL into front matter creates a 404.
+    # Queue instead: article stays imageless-but-queued in the log,
+    # and the Muse image-pipeline cron (local, pushes media first,
+    # verifies 200) attaches it. Never a broken image URL.
+    if status == 'ok' and os.environ.get('GITHUB_ACTIONS') == 'true' \
+            and not os.environ.get('CTP_MEDIA_PUSH_TOKEN'):
+        entry = dict(entry)
+        entry['status'] = 'queued_media_push'
+        stats.setdefault('queued', 0)
+        stats['queued'] += 1
+        log_entries.append(entry)
+        results.append({'slug': slug, 'status': 'queued_media_push',
+                        'source': entry.get('source')})
+        return
     if status == 'ok':
         try:
             mod.update_front_matter(path, entry['pages_url'],

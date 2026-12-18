@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/plosbiology/article?id=10.1371/journal.
 site: "https://journals.plos.org/plosbiology/"
 teaser: "by Kim Bartels, Katharina E. J. Jungnickel, Josi Steinke, Shindhuja Joel, Christian Löw Membrane transporters of the major facilitator superfamily (MFS) mediate uptake of diverse metabolites, yet the molecular basis of substrate recognition within many bacterial families remains unclear. The …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/structural-basis-of-substrate-recognition-and-transport-in-b-ecc91c9e/image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004132"
+image_source_label: "PLOS"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/plosbiology/">PLOS</a> &middot; December 3, 2026 &middot; via PLOS Biology</p>
 

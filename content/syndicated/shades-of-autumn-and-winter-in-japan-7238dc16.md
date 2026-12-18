@@ -9,6 +9,12 @@ original_url: "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn
 site: "https://www.nasa.gov/earth/"
 teaser: "Earth Observatory Science Earth Observatory Shades of Autumn and Winter in… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/shades-of-autumn-and-winter-in-japan-7238dc16/Shades-of-Autumn-and-Winter-in-Japan-1529740-lrg-.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AShades_of_Autumn_and_Winter_in_Japan_%281529740_-_lrg%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/earth/">NASA</a> &middot; December 2, 2026 &middot; via NASA Earth</p>
 

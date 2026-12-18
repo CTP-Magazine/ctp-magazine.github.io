@@ -9,6 +9,12 @@ original_url: "https://www.mdpi.com/2218-1997/12/12/383"
 site: "https://www.mdpi.com/"
 teaser: "Universe, Vol. 12, Pages 383: Properties of AstroSat UV-Bright Stars in the Andromeda Galaxy Using UVIT and HST Multiband Observations Universe doi: 10.3390/universe12120383 Authors: Denis Leahy Kienan Kleisinger Cameron Leahy Andrew M. Hopkins Surveys of the Andromeda galaxy (M31) have been …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/universe-vol-12-pages-383-properties-of-astrosat-uv-bright-s-9bc149f7/Fantastic-Universe-1956-10-vol.-8-no.-3-Do-Unseen-Powers-Direct-Our-Lives.jpg"
+image_credit: "Editor Hans Stefan Santesson"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFantastic_Universe_%281956-10%3B_vol._8%2C_no._3%29_-_Do_Unseen_Powers_Direct_Our_Lives.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.mdpi.com/">MDPI</a> &middot; December 6, 2026 &middot; via MDPI Universe</p>
 

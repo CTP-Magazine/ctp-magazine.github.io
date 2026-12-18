@@ -9,6 +9,12 @@ original_url: "https://arxiv.org/abs/2612.08172"
 site: "https://arxiv.org/"
 teaser: "arXiv:2612.08172v1 Announce Type: new Abstract: Modern digital substations increasingly integrate information and communication technologies (ICT) and cyber-physical systems (CPS) to enhance monitoring and control capabilities. However, this integration also exposes substations to a growing risk of …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/unsupervised-deep-lstm-autoencoder-for-anomaly-detection-in-27010293/Belgrad-Museum-of-Science-and-Technology-Bull-computer-rack.jpg"
+image_credit: "Александр Сигачёв"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABelgrad_-_Museum_of_Science_and_Technology_-_Bull_computer_rack.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://arxiv.org/">arXiv / Cornell</a> &middot; December 8, 2026 &middot; via arXiv — Computer Science, Cryptography and Security (cs.CR)</p>
 

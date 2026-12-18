@@ -9,6 +9,12 @@ original_url: "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socke
 site: "https://www.nasa.gov/earth/"
 teaser: "Earth Observatory Science Earth Observatory Shivelyuch Socked In Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat & Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow & Ice Water More Content Collections Global …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/shivelyuch-socked-in-0d4c44fc/Shivelyuch-Socked-In-1523630-lrg-.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AShivelyuch_Socked_In_%281523630_-_lrg%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/earth/">NASA</a> &middot; November 27, 2026 &middot; via NASA Earth</p>
 

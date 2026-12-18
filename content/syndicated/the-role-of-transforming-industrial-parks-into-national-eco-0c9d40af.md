@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fevo.2026.2026743"
 site: "https://www.frontiersin.org/journals/ecology-and-evolution/"
 teaser: "Promoting the ecological transformation of urban industrial structure (ETIS) is critical to reducing the environmental costs of economic growth and advancing sustainable urban development. Although China's traditional development zone policies have stimulated regional economic growth, they have …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-role-of-transforming-industrial-parks-into-national-eco-0c9d40af/Hakalau-Forest-National-Wildlife-Refuge-8725681227-.jpg"
+image_credit: "USFWS Pacific"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHakalau_Forest_National_Wildlife_Refuge_%288725681227%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/ecology-and-evolution/">Frontiers Media</a> &middot; December 2, 2026 &middot; via Frontiers in Ecology and Evolution</p>
 

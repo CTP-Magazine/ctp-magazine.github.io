@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fphy.2026.1957615"
 site: "https://www.frontiersin.org/journals/physics/"
 teaser: "IntroductionIn the dense, strongly magnetized plasmas of magnetic white dwarfs the electrons are degenerate, their motion across the field is quantized into Landau levels, and their wave-like nature enters through the Bohm potential. We study the nonlinear ion-acoustic waves that such a plasma …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-tantawy-technique-for-modeling-fractional-ion-acoustic-s-c07521e2/Compact-Linear-Accelerator-for-Research-and-Applications-CLARA-.jpg"
+image_credit: "D2theW"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACompact_Linear_Accelerator_for_Research_and_Applications_%28CLARA%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/physics/">Frontiers Media</a> &middot; December 2, 2026 &middot; via Frontiers in Physics</p>
 

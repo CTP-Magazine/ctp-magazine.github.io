@@ -9,6 +9,12 @@ original_url: "https://global.jaxa.jp/press/2026/12/20261203-1_e.html"
 site: "https://global.jaxa.jp/"
 teaser: "setTimeout(\"redirect()\", 3); function redirect(){location.href='https://www.jaxa.jp/press/"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/release-jaxa-and-digion-inc-begin-co-creation-activities-for-3df437f2/Mars-Blender-render-other-side.jpg"
+image_credit: "Wikideas1"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMars_Blender_render_other_side.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://global.jaxa.jp/">Japan Aerospace Exploration Agency</a> &middot; December 3, 2026 &middot; via JAXA Press (English)</p>
 

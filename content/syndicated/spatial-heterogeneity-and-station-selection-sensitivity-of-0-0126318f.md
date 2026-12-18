@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fmars.2026.1994759"
 site: "https://www.frontiersin.org/journals/marine-science/"
 teaser: "Sediment heterogeneity can make carbon-density estimates sensitive to station selection. We examined sediment organic carbon density, vertical profiles, and grain-size associations at six stations within subtropical Halophila ovalis habitat in Tieshangang Bay, China. One sediment core was collected …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/spatial-heterogeneity-and-station-selection-sensitivity-of-0-0126318f/Sperm-whale-skeleton-Museum-of-the-World-Ocean-Kaliningrad.jpg"
+image_credit: "Vsatinet"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASperm_whale_skeleton%2C_Museum_of_the_World_Ocean%2C_Kaliningrad.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/marine-science/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Marine Science</p>
 
