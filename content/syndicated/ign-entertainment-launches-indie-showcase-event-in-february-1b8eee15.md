@@ -9,6 +9,12 @@ original_url: "https://www.gamesindustry.biz/ign-entertainment-launches-indie-sh
 site: "https://www.gamesindustry.biz/"
 teaser: "IGN Entertainment, the parent company of GamesIndustry.biz, has announced a new February showcase dedicated to highlighting indie games via a showcase stream paired with coverage on IGN.com, Eurogamer and Rock Paper Shotgun. The news follows Valve's recent cancellation of the February Steam Next …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ign-entertainment-launches-indie-showcase-event-in-february-1b8eee15/Copy-of-IGN-Fan-Fest-2027-Sponsorship-Opportunities.jpg"
+image_credit: "GamesIndustry.biz"
+image_license: "Source image"
+image_source_url: "https://www.gamesindustry.biz/ign-entertainment-launches-indie-showcase-event-in-february-to-run-across-ign-eurogamer-and-rock-paper-shotgun"
+image_source_label: "GamesIndustry.biz"
+
 ---
 <p class="synd-byline">From <a href="https://www.gamesindustry.biz/">GamesIndustry.biz</a> &middot; December 8, 2026 &middot; via GamesIndustry.biz</p>
 

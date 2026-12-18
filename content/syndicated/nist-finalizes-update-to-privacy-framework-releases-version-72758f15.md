@@ -9,6 +9,12 @@ original_url: "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-upda
 site: "https://www.nist.gov/news-events/news/"
 teaser: "The finalized update to the NIST Privacy Framework will support organizations' use of the framework alongside NIST's Cybersecurity Framework."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nist-finalizes-update-to-privacy-framework-releases-version-72758f15/Privacy-20Framework-final-1.1-01.jpg"
+image_credit: "NIST"
+image_license: "Source image"
+image_source_url: "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11"
+image_source_label: "NIST"
+
 ---
 <p class="synd-byline">From <a href="https://www.nist.gov/news-events/news/">NIST</a> &middot; December 8, 2026 &middot; via NIST News</p>
 

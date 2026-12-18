@@ -9,6 +9,12 @@ original_url: "https://astrobiology.com/2026/12/08/similarities-between-distant-
 site: "https://astrobiology.com/"
 teaser: "[SWRI] A Southwest Research Institute-led study has found similarities between PDS 70, a young protoplanetary system 370 light years from Earth, and our own solar system in its early stages."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/similarities-between-distant-pds-70-solar-system-and-our-own-c25909e0/similarity.jpg"
+image_credit: "Astrobiology Web"
+image_license: "Source image"
+image_source_url: "https://astrobiology.com/2026/12/08/similarities-between-distant-pds-70-solar-system-and-our-own/"
+image_source_label: "Astrobiology Web"
+
 ---
 <p class="synd-byline">From <a href="https://astrobiology.com/">Astrobiology Web</a> &middot; December 8, 2026 &middot; via Astrobiology Magazine</p>
 

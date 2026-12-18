@@ -9,6 +9,12 @@ original_url: "https://astrobiology.com/2026/12/08/nasa-funded-study-finds-signs
 site: "https://astrobiology.com/"
 teaser: "[NASA]."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-funded-study-finds-signs-of-earth-s-oxygen-history-in-p-e9dd9b16/NASA-Funded-Study.jpg"
+image_credit: "Astrobiology Web"
+image_license: "Source image"
+image_source_url: "https://astrobiology.com/2026/12/08/nasa-funded-study-finds-signs-of-earths-oxygen-history-in-proteins/"
+image_source_label: "Astrobiology Web"
+
 ---
 <p class="synd-byline">From <a href="https://astrobiology.com/">Astrobiology Web</a> &middot; December 8, 2026 &middot; via Astrobiology Magazine</p>
 

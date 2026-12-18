@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/plosmedicine/article?id=10.1371/journal
 site: "https://journals.plos.org/plosmedicine/"
 teaser: "by Annika Jaitner, Robin N. Beaumont, Alice E. Hughes, Krasimira Tsaneva-Atanasova, Jack Bowden, Rachel M. Freathy Background Preeclampsia is a serious condition affecting 2%–4% of pregnancies globally. However, it is more common in pregnancies in individuals with diabetes (e.g., 15%–20% in Type 1 …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-role-of-placental-weight-in-the-link-between-maternal-gl-a9c67261/image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004869"
+image_source_label: "PLOS"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/plosmedicine/">PLOS</a> &middot; December 8, 2026 &middot; via PLOS Medicine</p>
 

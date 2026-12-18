@@ -9,6 +9,12 @@ original_url: "https://www.theguardian.com/culture/2026/dec/08/frank-miller-comi
 site: "https://www.theguardian.com/culture/"
 teaser: "The artist and author died Sunday at a New York hospital of atherosclerotic cardiovascular disease Frank Miller, the prolific comic book author whose stories across the DC and Marvel universes have been highly sought in Hollywood, has died at the age of 69. The author of Batman: The Dark Knight …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/frank-miller-comic-book-legend-behind-daredevil-batman-and-s-19707640/3069.jpg"
+image_credit: "The Guardian"
+image_license: "Source image"
+image_source_url: "https://www.theguardian.com/culture/2026/dec/08/frank-miller-comic-books-daredevil-batman-sin-city-dies"
+image_source_label: "The Guardian"
+
 ---
 <p class="synd-byline">From <a href="https://www.theguardian.com/culture/">The Guardian</a> &middot; December 8, 2026 &middot; via The Guardian — Culture</p>
 

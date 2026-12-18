@@ -9,6 +9,12 @@ original_url: "https://www.infoq.com/news/2026/12/cellgemma-google-deepmind/?utm
 site: "https://feed.infoq.com/"
 teaser: "Google DeepMind has open-sourced CellGemma, a biological foundation model that predicts how a cell's gene expression changes after a drug, gene edit, immune signal, or clinical treatment. The weights ship under Apache 2.0 on the Gemma 4 E4B architecture. Google DeepMind says the footprint is small …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/google-deepmind-open-sources-cellgemma-for-predicting-cell-r-62f8805c/generatedHeaderImage-1796752570830.jpg"
+image_credit: "InfoQ"
+image_license: "Source image"
+image_source_url: "https://www.infoq.com/news/2026/12/cellgemma-google-deepmind/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+image_source_label: "InfoQ"
+
 ---
 <p class="synd-byline">From <a href="https://feed.infoq.com/">InfoQ</a> &middot; December 8, 2026 &middot; via InfoQ</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.theguardian.com/tv-and-radio/2026/dec/08/pride-and-pr
 site: "https://www.theguardian.com/culture/"
 teaser: "Dolly Alderton's adaptation sidelines Mr Bennet, elevating his wife, played to perfection by Olivia Colman, to the ultimate arbiter of her family's fate. Surely Jane Austen would approve? One thing that's guaranteed to divide an audience is tearing apart classic literature. But Dolly Alderton's …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/pride-and-prejudice-just-got-given-a-new-ending-and-it-chang-df28450a/5838.jpg"
+image_credit: "The Guardian"
+image_license: "Source image"
+image_source_url: "https://www.theguardian.com/tv-and-radio/2026/dec/08/pride-and-prejudice-just-got-given-a-new-ending-and-it-changes-everything"
+image_source_label: "The Guardian"
+
 ---
 <p class="synd-byline">From <a href="https://www.theguardian.com/culture/">The Guardian</a> &middot; December 8, 2026 &middot; via The Guardian — Culture</p>
 

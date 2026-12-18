@@ -9,6 +9,12 @@ original_url: "https://feed.itsfoss.com/link/24361/17562030/minios"
 site: "https://itsfoss.com/"
 teaser: "MiniOS is built to live on a USB stick, and it does a fine job at that. But apps and multi-monitor setups are where it gets bumpy."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/i-am-running-this-mini-linux-distro-from-a-usb-drive-and-lov-288967bf/minios.jpg"
+image_credit: "It's FOSS"
+image_license: "Source image"
+image_source_url: "https://feed.itsfoss.com/link/24361/17562030/minios"
+image_source_label: "It's FOSS"
+
 ---
 <p class="synd-byline">From <a href="https://itsfoss.com/">It&#x27;s FOSS</a> &middot; December 8, 2026 &middot; via It&#x27;s FOSS</p>
 

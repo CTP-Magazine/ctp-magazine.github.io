@@ -9,6 +9,12 @@ original_url: "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-
 site: "https://www.eurogamer.net/"
 teaser: "Screenshots allegedly from the Star Wars: Knights of the Old Republic remake have appeared online ahead of the game's rumoured re-reveal at The Game Awards later this week."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/leaked-star-wars-kotor-remake-screenshots-appear-ahead-of-ru-f2998299/kotor-remake-trailer-revan.jpg"
+image_credit: "Eurogamer"
+image_license: "Source image"
+image_source_url: "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr"
+image_source_label: "Eurogamer"
+
 ---
 <p class="synd-byline">From <a href="https://www.eurogamer.net/">Eurogamer</a> &middot; December 8, 2026 &middot; via Eurogamer</p>
 

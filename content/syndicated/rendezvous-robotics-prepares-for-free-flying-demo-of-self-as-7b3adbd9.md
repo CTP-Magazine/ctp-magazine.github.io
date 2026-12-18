@@ -9,6 +9,12 @@ original_url: "https://aerospaceamerica.aiaa.org/rendezvous-robotics-prepares-fo
 site: "https://aerospaceamerica.aiaa.org/"
 teaser: "Spacecraft designers have always faced a basic constraint: Whatever they build must fit inside a rocket's payload fairing. Proposed solutions have ranged from 3D-printing spacecraft components on orbit to inflatable habitats that expand once deployed. Colorado startup Rendezvous Robotics, founded …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/rendezvous-robotics-prepares-for-free-flying-demo-of-self-as-7b3adbd9/Tiles-illust-scaled.jpg"
+image_credit: "AIAA"
+image_license: "Source image"
+image_source_url: "https://aerospaceamerica.aiaa.org/rendezvous-robotics-prepares-for-free-flying-demo-of-self-assembling-tiles/"
+image_source_label: "AIAA"
+
 ---
 <p class="synd-byline">From <a href="https://aerospaceamerica.aiaa.org/">AIAA</a> &middot; December 8, 2026 &middot; via Aerospace America</p>
 

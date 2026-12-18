@@ -9,6 +9,12 @@ original_url: "https://www.omgubuntu.co.uk/2026/12/firefox-162-released"
 site: "https://www.omgubuntu.co.uk/"
 teaser: "Firefox 162 has been released, the final major update of 2026, bringing a present one user has been waiting for since 2013. This update finally adds a --start-maximized flag, which will open the browser in a maximised window, some 13 years after a user first requested it. All good things, and, it …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/firefox-162-is-out-fulfils-a-13-year-old-feature-request-859a8060/firefox-162.jpg"
+image_credit: "OMG! Ubuntu"
+image_license: "Source image"
+image_source_url: "https://www.omgubuntu.co.uk/2026/12/firefox-162-released"
+image_source_label: "OMG! Ubuntu"
+
 ---
 <p class="synd-byline">From <a href="https://www.omgubuntu.co.uk/">OMG! Ubuntu</a> &middot; December 8, 2026 &middot; via OMG! Ubuntu</p>
 

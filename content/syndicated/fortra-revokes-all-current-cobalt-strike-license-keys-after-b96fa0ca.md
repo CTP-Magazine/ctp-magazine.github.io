@@ -9,6 +9,12 @@ original_url: "https://thehackernews.com/2026/12/fortra-revokes-all-current-coba
 site: "https://feeds.feedburner.com/TheHackersNews/"
 teaser: "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/fortra-revokes-all-current-cobalt-strike-license-keys-after-b96fa0ca/cobalt-popped.jpg"
+image_credit: "The Hacker News"
+image_license: "Source image"
+image_source_url: "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+image_source_label: "The Hacker News"
+
 ---
 <p class="synd-byline">From <a href="https://feeds.feedburner.com/TheHackersNews/">The Hacker News</a> &middot; December 8, 2026 &middot; via The Hacker News</p>
 

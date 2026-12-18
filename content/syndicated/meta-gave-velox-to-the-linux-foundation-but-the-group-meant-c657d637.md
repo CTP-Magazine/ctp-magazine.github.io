@@ -9,6 +9,12 @@ original_url: "https://feed.itsfoss.com/link/24361/17562031/meta-velox-linux-fou
 site: "https://itsfoss.com/"
 teaser: "This move matters most to developers and companies building data engines on the open source C++ library."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/meta-gave-velox-to-the-linux-foundation-but-the-group-meant-c657d637/velox.jpg"
+image_credit: "It's FOSS"
+image_license: "Source image"
+image_source_url: "https://feed.itsfoss.com/link/24361/17562031/meta-velox-linux-foundation"
+image_source_label: "It's FOSS"
+
 ---
 <p class="synd-byline">From <a href="https://itsfoss.com/">It&#x27;s FOSS</a> &middot; December 8, 2026 &middot; via It&#x27;s FOSS</p>
 

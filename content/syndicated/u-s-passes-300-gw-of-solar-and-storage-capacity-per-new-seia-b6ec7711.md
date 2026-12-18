@@ -9,6 +9,12 @@ original_url: "https://solarbuildermag.com/policy/u-s-passes-300-gw-of-solar-and
 site: "https://solarbuildermag.com/"
 teaser: "The U.S. hit a solar milestone in Q3 2026, surpassing 300 GWdc of cumulative solar capacity, according to new data from Wood Mackenzie and the Solar Energy Industries Association (SEIA)… View Article -- Solar Builder magazine"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/u-s-passes-300-gw-of-solar-and-storage-capacity-per-new-seia-b6ec7711/dreamstime_m_168788333-1.jpg"
+image_credit: "Solar Builder Magazine"
+image_license: "Source image"
+image_source_url: "https://solarbuildermag.com/policy/u-s-passes-300-gw-of-solar-and-storage-capacity-per-new-seia-report/"
+image_source_label: "Solar Builder Magazine"
+
 ---
 <p class="synd-byline">From <a href="https://solarbuildermag.com/">Solar Builder Magazine</a> &middot; December 8, 2026 &middot; via Solar Builder</p>
 

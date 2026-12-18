@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone
 site: "https://journals.plos.org/plosone/"
 teaser: "by Qian Xu, Yi Yun, Ling Liu Vitamin D deficiency has been linked to adolescent non-alcoholic fatty liver disease (NAFLD), but the underlying mechanisms remain unclear. We analyzed 2921 adolescents from NHANES 2013–2018, using HSI > 36 as a noninvasive surrogate for hepatic steatosis (hereafter …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/vitamin-d-insufficiency-is-associated-with-hepatic-steatosis-78499ae4/image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364409"
+image_source_label: "PLOS"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/plosone/">PLOS</a> &middot; December 8, 2026 &middot; via PLOS ONE</p>
 
