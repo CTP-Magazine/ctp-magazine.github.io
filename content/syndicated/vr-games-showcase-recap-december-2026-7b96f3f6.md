@@ -9,6 +9,11 @@ original_url: "https://www.uploadvr.com/vr-games-showcase-recap-december-2026/"
 site: "https://www.uploadvr.com/"
 teaser: "Here is a full rundown of everything announced at today's VR Games Showcase."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/vr-games-showcase-recap-december-2026-7b96f3f6/VRGS-Dec-2026-Roundup.jpg"
+image_credit: "UploadVR"
+image_license: "Source image"
+image_source_url: "https://www.uploadvr.com/vr-games-showcase-recap-december-2026/"
+image_source_label: "UploadVR"
 ---
 <p class="synd-byline">From <a href="https://www.uploadvr.com/">UploadVR</a> &middot; December 8, 2026 &middot; via UploadVR</p>
 

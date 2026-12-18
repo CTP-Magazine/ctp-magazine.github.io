@@ -9,6 +9,11 @@ original_url: "https://trellis.net/article/sustainable-ai-tools-frameworks-best-
 site: "https://trellis.net/"
 teaser: "Investors want AI governance; OpenAI talks up on-site generation; don't overlook electronic waste; a less chatty chatbot."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/updated-sustainable-ai-tools-frameworks-and-best-practices-a09ccc37/trellis_editorial_2026_AI_tools_1470x894.jpg"
+image_credit: "Trellis"
+image_license: "Source image"
+image_source_url: "https://trellis.net/article/sustainable-ai-tools-frameworks-best-practices/"
+image_source_label: "Trellis"
 ---
 <p class="synd-byline">From <a href="https://trellis.net/">Trellis</a> &middot; December 9, 2026 &middot; via Trellis (GreenBiz)</p>
 

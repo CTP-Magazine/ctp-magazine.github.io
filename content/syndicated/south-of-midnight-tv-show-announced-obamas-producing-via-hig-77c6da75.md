@@ -9,6 +9,11 @@ original_url: "https://www.gamespot.com/articles/south-of-midnight-tv-show-annou
 site: "https://www.gamespot.com/"
 teaser: "Compulsion Games has announced that its well-regarded action-adventure game South of Midnight has secured a transmedia deal for a TV version of the game. The Canadian studio partnered with Higher Ground and Undisputed Cinema for the project, with Gina Prince-Bythewood (Love & Basketball) and Greg …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/south-of-midnight-tv-show-announced-obamas-producing-via-hig-77c6da75/South-the-story-of-Shackleton-s-last-expedition-1914-1917-Midnight-off-the-new-l.jpg"
+image_credit: "Author Ernest Henry Shackleton Photograph by F. Hurley"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASouth_-_the_story_of_Shackleton%27s_last_expedition%2C_1914-1917_-_Midnight_off_the_new_land.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.gamespot.com/">GameSpot</a> &middot; December 8, 2026 &middot; via GameSpot</p>
 

@@ -9,6 +9,11 @@ original_url: "https://collider.com/anna-to-the-infinite-power-scifi-cloning-mic
 site: "https://collider.com/"
 teaser: "Robert Wiemer's Anna to the Infinite Power took on the perils of human cloning 40 years before Bong Joon Ho's Mickey 17."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/this-bold-trippy-sci-fi-thriller-from-the-80s-did-mickey-17-1ebaa70f/mky17_vert_main_2764x4096_dom.jpg"
+image_credit: "Collider"
+image_license: "Source image"
+image_source_url: "https://collider.com/anna-to-the-infinite-power-scifi-cloning-mickey-17/"
+image_source_label: "Collider"
 ---
 <p class="synd-byline">From <a href="https://collider.com/">Collider</a> &middot; December 9, 2026 &middot; via Collider</p>
 

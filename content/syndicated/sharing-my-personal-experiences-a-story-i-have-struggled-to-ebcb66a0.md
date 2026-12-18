@@ -9,6 +9,11 @@ original_url: "https://sasquatchchronicles.com/sharing-my-personal-experiences-a
 site: "https://sasquatchchronicles.com/"
 teaser: "A listener writes \"My story began in Melbourne, Australia, where I lived for 12 years before eventually moving to Alberta, Canada. At the time, my husband and I were living in a shared house. Following a disagreement between us and another housemate, we decided to move out along with one other …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/sharing-my-personal-experiences-a-story-i-have-struggled-to-ebcb66a0/Moonlit-Wardrobe-Mystery.jpg"
+image_credit: "Sasquatch Chronicles"
+image_license: "Source image"
+image_source_url: "https://sasquatchchronicles.com/sharing-my-personal-experiences-a-story-i-have-struggled-to-share/?utm_source=rss&utm_medium=rss&utm_campaign=sharing-my-personal-experiences-a-story-i-have-struggled-to-share"
+image_source_label: "Sasquatch Chronicles"
 ---
 <p class="synd-byline">From <a href="https://sasquatchchronicles.com/">Sasquatch Chronicles</a> &middot; December 8, 2026 &middot; via Sasquatch Chronicles</p>
 

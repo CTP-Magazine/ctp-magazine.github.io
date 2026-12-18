@@ -9,6 +9,11 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fnhum.2026.2031771"
 site: "https://www.frontiersin.org/journals/human-neuroscience/"
 teaser: "The effects of fatigue on temporal judgment remain inconsistent across studies. Differences in temporal scale, judgment orientation, task paradigm, outcome measure, and the timing of state measurements limit comparisons across studies. This critical narrative review draws on 146 search records …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/time-perception-in-fatigue-behavioral-evidence-neural-correl-18153502/Gross-pathology-of-normal-brain-and-brain-of-patient-treated-with-methylene-blue.jpg"
+image_credit: "Wikimedia Commons contributor"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AGross_pathology_of_normal_brain_and_brain_of_patient_treated_with_methylene_blue_before_death.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/human-neuroscience/">Frontiers Media</a> &middot; December 11, 2026 &middot; via Frontiers in Human Neuroscience</p>
 

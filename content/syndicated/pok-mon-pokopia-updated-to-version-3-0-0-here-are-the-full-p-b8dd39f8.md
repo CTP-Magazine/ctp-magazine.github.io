@@ -9,6 +9,11 @@ original_url: "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated
 site: "https://www.nintendolife.com/"
 teaser: "Free update, new graphics settings, DLC & more. Following some news last week about the ' Dazzling Decoration ' DLC and free update for Pokémon Pokopia, the relaxing life sim has officially been updated to Version 3.0.0. This includes all sorts of new features, the ability to adjust graphics …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/pok-mon-pokopia-updated-to-version-3-0-0-here-are-the-full-p-b8dd39f8/1280x720.jpg"
+image_credit: "Nintendo Life"
+image_license: "Source image"
+image_source_url: "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated-to-version-3-0-0-here-are-the-full-patch-notes"
+image_source_label: "Nintendo Life"
 ---
 <p class="synd-byline">From <a href="https://www.nintendolife.com/">Nintendo Life</a> &middot; December 9, 2026 &middot; via Nintendo Life</p>
 

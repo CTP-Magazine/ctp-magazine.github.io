@@ -9,6 +9,11 @@ original_url: "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehi
 site: "https://www.pcgamer.com/"
 teaser: "The suit says Huang and the Nvidia board breached their fiduciary duty by lying about his affair with a suspected Chinese intelligence asset, and then hiring him back without a proper investigation."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo-b10393b2/uGEZDfc6uNttbCcRJXCYQ4-2560-80.jpg"
+image_credit: "PC Gamer"
+image_license: "Source image"
+image_source_url: "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/"
+image_source_label: "PC Gamer"
 ---
 <p class="synd-byline">From <a href="https://www.pcgamer.com/">PC Gamer</a> &middot; December 8, 2026 &middot; via PC Gamer</p>
 

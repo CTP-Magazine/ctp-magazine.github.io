@@ -9,6 +9,11 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fnins.2026.2040052"
 site: "https://www.frontiersin.org/journals/neuroscience/"
 teaser: "Vestibular migraine (VM) in older adults may be complicated by sleep disturbances, emotional symptoms, persistent postural-perceptual dizziness (PPPD), and functional vulnerability. This review examines the relationships among VM, sleep, emotional burden, PPPD, and functional impairment, focusing …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/vestibular-migraine-in-older-adults-clinical-implications-of-92ba9929/Computed-tomography-of-human-brain-large.jpg"
+image_credit: "Department of Radiology, Uppsala University Hospital. Uploaded by Mikael Häggström."
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AComputed_tomography_of_human_brain_-_large.png"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/neuroscience/">Frontiers Media</a> &middot; December 11, 2026 &middot; via Frontiers in Neuroscience</p>
 

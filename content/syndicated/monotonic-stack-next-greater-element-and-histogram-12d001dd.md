@@ -9,6 +9,11 @@ original_url: "https://dev.to/codekairo/monotonic-stack-next-greater-element-and
 site: "https://dev.to/"
 teaser: "First published on CodeKairo, where the figures in this lesson are animated step by step. In short: A monotonic stack is a stack whose values are kept in sorted order — always increasing or always decreasing from bottom to top. Before pushing a new element you pop everything that would break the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/monotonic-stack-next-greater-element-and-histogram-12d001dd/https-3A-2F-2Fapi.codekairo.com-2Fapi-2Fseo-2Fcard.png-3Fpath-3D-252Froadmap-252.jpg"
+image_credit: "DEV Community"
+image_license: "Source image"
+image_source_url: "https://dev.to/codekairo/monotonic-stack-next-greater-element-and-histogram-1jd0"
+image_source_label: "DEV Community"
 ---
 <p class="synd-byline">From <a href="https://dev.to/">DEV Community</a> &middot; December 9, 2026 &middot; via DEV.to</p>
 

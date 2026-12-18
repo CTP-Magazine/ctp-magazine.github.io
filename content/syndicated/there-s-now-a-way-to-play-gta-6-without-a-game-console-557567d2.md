@@ -9,6 +9,11 @@ original_url: "https://kotaku.com/theres-now-a-way-to-play-gta-6-without-a-game-
 site: "https://kotaku.com/"
 teaser: "Xbox Cloud Gaming has brought the biggest release of 2026 to some TVs"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/there-s-now-a-way-to-play-gta-6-without-a-game-console-557567d2/gtajasoncal.jpg"
+image_credit: "Kotaku"
+image_license: "Source image"
+image_source_url: "https://kotaku.com/theres-now-a-way-to-play-gta-6-without-a-game-console-2001006292"
+image_source_label: "Kotaku"
 ---
 <p class="synd-byline">From <a href="https://kotaku.com/">Kotaku</a> &middot; December 8, 2026 &middot; via Kotaku</p>
 

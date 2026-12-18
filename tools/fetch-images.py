@@ -334,6 +334,58 @@ TOPIC_VISUAL_TERMS = [
                  "earth", "technology", "future"}),
 ]
 TOPIC_STRICT_KEYS = {"ufo", "uap"}
+# Last-resort topic imagery (Dec 17, 2026): when the title search and
+# the publisher's own image both fail, a cleared image OF THE TOPIC
+# beats a blank card (Resofactor: articles must not sit imageless, and
+# images must match the topic). Candidate must carry a topic term in
+# its file title; UFO/UAP keeps its strict list above.
+TOPIC_FALLBACK_QUERIES = {
+    "space": ["nebula telescope", "rocket launch", "planet mars"],
+    "astronomy": ["nebula telescope", "galaxy stars", "observatory telescope"],
+    "aviation": ["aircraft flight", "jet aircraft", "airport runway"],
+    "aerospace": ["rocket launch", "spacecraft orbit", "satellite orbit"],
+    "consciousness": ["brain neuron", "meditation mind", "neural network brain"],
+    "psychology": ["brain neuron", "psychology mind", "neural synapse"],
+    "neuroscience": ["brain neuron", "neural synapse", "brain cortex"],
+    "mindfulness": ["meditation yoga", "zen meditation", "buddha meditation"],
+    "spirituality": ["temple meditation", "sacred temple", "buddha statue"],
+    "paranormal": ["haunted cemetery", "ghost cemetery", "occult seance"],
+    "physics": ["particle accelerator", "quantum physics laboratory", "laser laboratory"],
+    "nbic": ["nanotechnology laboratory", "microscope laboratory", "dna cell"],
+    "environment": ["forest climate", "glacier ocean", "wildfire forest"],
+    "climate": ["glacier climate", "storm flood", "carbon emission"],
+    "energy": ["solar panel", "wind turbine", "nuclear reactor"],
+    "cybersecurity": ["computer security", "encryption code", "server network"],
+    "cryptocurrency": ["bitcoin coin", "cryptocurrency mining", "blockchain coin"],
+    "blockchain": ["bitcoin coin", "blockchain ledger", "cryptocurrency coin"],
+    "robotics": ["robot machine", "android robot", "drone machine"],
+    "linux": ["linux terminal", "computer code", "software desktop"],
+    "software": ["computer code", "programming keyboard", "software screen"],
+    "computing": ["computer chip", "circuit processor", "computer keyboard"],
+    "technology": ["computer technology", "robot technology", "circuit chip"],
+    "gaming": ["video game console", "arcade game", "game controller"],
+    "amiga": ["amiga computer", "commodore computer", "retro computer"],
+    "medicine": ["hospital doctor", "microscope laboratory", "virus cell"],
+    "biotechnology": ["dna laboratory", "microscope cell", "gene laboratory"],
+    "health": ["exercise health", "nutrition food", "yoga wellness"],
+    "oceans": ["ocean whale", "coral reef fish", "ocean wave coast"],
+    "marine": ["ocean whale", "coral fish", "underwater ocean"],
+    "nature": ["forest wildlife", "mountain river", "bird tree nature"],
+    "wildlife": ["wildlife animal", "forest bird", "elephant wildlife"],
+    "film": ["film cinema camera", "movie studio", "television studio"],
+    "media": ["television studio", "film camera", "broadcast studio"],
+    "arts": ["museum painting", "sculpture art", "music theatre"],
+    "culture": ["museum culture", "festival music", "heritage temple"],
+    "archaeology": ["ancient ruins temple", "pyramid excavation", "ancient tomb"],
+    "ancient": ["ancient temple ruins", "pyramid egypt", "roman ruins"],
+    "philosophy": ["philosopher statue", "library book", "greek statue"],
+    "virtual": ["virtual reality headset", "vr headset", "digital avatar"],
+    "futurism": ["futuristic city", "robot future", "space technology"],
+    "transhumanism": ["cyborg robot", "human robot", "brain implant"],
+    "science": ["laboratory experiment", "microscope science", "telescope observatory"],
+    "astrobiology": ["mars planet", "exoplanet telescope", "alien planet"],
+    "seti": ["radio telescope", "seti telescope", "exoplanet signal"],
+}
 
 
 def topic_visual_terms(topic):
@@ -506,9 +558,11 @@ def relevance_score(article_title, topic, image_meta):
     found_topic = sorted(topic_terms & image_words)
     title_words = {stem(w) for w in content_words(
         (meta.get("title") or "").replace("File:", ""))}
-    strong_title = (len(shared_words) >= 2 or bool(shared_phrases)
-                    or any(len(w) >= 6 and w in title_words
-                           for w in shared_words))
+    # Dec 17 fix: one long shared word ("achievement", "draft",
+    # "indictment") attached an F-16 pilot, Buster Keaton's draft card
+    # and a Berlin demonstration. Two shared words or a phrase only.
+    strong_title = len(shared_words) >= 2 or bool(shared_phrases)
+    shared_in_title = [w for w in shared_words if w in title_words]
     if topic_key in TOPIC_STRICT_KEYS:
         # UFO/UAP section: UFO/UAP/radar imagery only, no exceptions.
         passed = bool(found_topic)
@@ -516,7 +570,7 @@ def relevance_score(article_title, topic, image_meta):
             else "not a UFO/UAP/radar image (strict topic gate)"
     elif topic_terms:
         passed = (bool(found_topic)
-                  and (bool(shared_words) or bool(shared_phrases))) \
+                  and (bool(shared_in_title) or bool(shared_phrases))) \
             or len(shared_words) >= 2 or bool(shared_phrases)
         if passed:
             bits = shared_words + shared_phrases + found_topic
@@ -534,9 +588,33 @@ def relevance_score(article_title, topic, image_meta):
 
 
 def get_json(url):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.load(resp)
+    """GET JSON with retry on transient API busyness.
+
+    Dec 17, 2026 root cause: Commons answers overload with HTTP 200
+    + {"error": {"code": "cirrussearch-too-busy-error"}}. The old
+    code read that as "zero results", logged the article no_match,
+    and the batch then skipped it forever — the fetcher "broke" a
+    little more every run. Retry with backoff; only a real empty
+    result set is a no-match.
+    """
+    last = None
+    for attempt in range(2):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                data = json.load(resp)
+            err = (data.get("error") or {}).get("code", "")
+            if "too-busy" in err or err in ("ratelimited", "maxlag"):
+                last = RuntimeError(f"API busy: {err}")
+                time.sleep(1.5 * (attempt + 1))
+                continue
+            return data
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503):
+                raise
+            last = e
+            time.sleep(1.5 * (attempt + 1))
+    raise RuntimeError(f"API busy after retries: {last}")
 
 
 def commons_search(query):
@@ -638,6 +716,63 @@ def pick_commons(query, exclude=None):
         score = (overlap, r["width"], r.get("size", 0))
         if best is None or score > best_score:
             best, best_score = r, score
+    return best
+
+
+_TOPIC_POOL = None
+
+
+def topic_pool_image(topic_key, slug):
+    """Pre-verified PD/CC0 topic image from tools/topic-image-pool.json.
+
+    Dec 17, 2026: Commons search overload (cirrussearch-too-busy)
+    made per-article topic searches fail/slow. The pool is fetched
+    and licence-checked once, rotated by slug hash like the UFO
+    pool, so the last resort never depends on live search.
+    """
+    global _TOPIC_POOL
+    if _TOPIC_POOL is None:
+        try:
+            with open(os.path.join(BASE, "topic-image-pool.json"),
+                      encoding="utf-8") as fh:
+                _TOPIC_POOL = json.load(fh)
+        except Exception:
+            _TOPIC_POOL = {}
+    entries = _TOPIC_POOL.get(topic_key) or []
+    if not entries:
+        return None
+    idx = int(hashlib.md5(slug.encode("utf-8")).hexdigest(), 16) % len(entries)
+    return dict(entries[idx])
+
+
+def pick_topic_image(query, terms, exclude=None):
+    """Cleared Commons image whose TITLE carries a topic term.
+
+    Topic-fallback picker (Dec 17, 2026): pick_commons' both-words
+    title rule starves topic queries ("computer technology" is in
+    almost no file title), so the fallback never fired. Here one
+    topic term in the title + PD/CC0 is the gate; widest wins.
+    """
+    best = None
+    for r in commons_search(query):
+        if exclude and r["title"] in exclude:
+            continue
+        if not is_public_domain(r["license"]):
+            continue
+        if r["mime"] not in ("image/jpeg", "image/png"):
+            continue
+        if r["width"] < 600 or not r["url"]:
+            continue
+        if r["width"] * max(r["height"], 1) > MAX_PIXELS:
+            continue
+        title_words = {stem(w) for w in content_words(
+            r["title"].replace("File:", ""))}
+        if not (terms & title_words):
+            continue
+        if title_words & VEHICLE_WORDS and not (terms & VEHICLE_WORDS):
+            continue
+        if best is None or r["width"] > best["width"]:
+            best = r
     return best
 
 
@@ -909,7 +1044,7 @@ def audit_images(log, articles, limit=None, out_path=None):
             "weak": not detail["passed"],
             "reason": (note + "; " if note else "") + detail["reason"],
         })
-        time.sleep(float(os.environ.get("CTP_IMAGE_SLEEP", "0.6")))
+        time.sleep(float(os.environ.get("CTP_IMAGE_SLEEP", "0.2")))
     results.sort(key=lambda r: (not r["weak"],
                                 r["score"] if r["score"] is not None else -1))
     weak = sum(1 for r in results if r["weak"])
@@ -1119,8 +1254,10 @@ def find_image_for_article(title, link, topic, slug, dry_run=False,
     cleared search itself errored or the scorer errored (a failed
     Commons or a broken scorer is not a "no cleared image" verdict).
     """
-    queries = derive_queries(title)[:int(os.environ.get(
-        "CTP_IMAGE_MAX_QUERIES", "12"))]
+    _maxq = int(os.environ.get("CTP_IMAGE_MAX_QUERIES", "3"))
+    if feed_image and feed_image.get("url"):
+        _maxq = min(_maxq, 2)  # publisher image in hand; cleared gets 2 shots
+    queries = derive_queries(title)[:_maxq]
     tried = []
     result = None
     used_query = None
@@ -1168,6 +1305,7 @@ def find_image_for_article(title, link, topic, slug, dry_run=False,
                 print(f"  Commons query {q!r} failed: {e}")
                 result = None
                 cleared_error = True
+                break
             if not result:
                 break
             ok, detail = check(result, q)
@@ -1178,12 +1316,11 @@ def find_image_for_article(title, link, topic, slug, dry_run=False,
             result = None
             if tries >= MAX_RELEVANCE_TRIES:
                 break
-            time.sleep(float(os.environ.get("CTP_IMAGE_SLEEP", "0.6")))
         if result:
             break
         if tries >= MAX_RELEVANCE_TRIES:
             break
-        time.sleep(float(os.environ.get("CTP_IMAGE_SLEEP", "0.6")))
+        time.sleep(float(os.environ.get("CTP_IMAGE_SLEEP", "0.2")))
     # NASA fallback: space topics only, Commons empty. Same title gate:
     # the NASA item's title must share a word with the query, then the
     # same relevance gate as Commons candidates.
@@ -1211,7 +1348,7 @@ def find_image_for_article(title, link, topic, slug, dry_run=False,
                     break
             if result or tries >= MAX_RELEVANCE_TRIES:
                 break
-            time.sleep(float(os.environ.get("CTP_IMAGE_SLEEP", "0.6")))
+            time.sleep(float(os.environ.get("CTP_IMAGE_SLEEP", "0.2")))
     # UFO/UAP topic fallback (Dec 17, 2026): if the title search found
     # no UFO/UAP/radar image, search the topic itself — every article
     # in that section carries a UFO/UAP/radar photo, never a random
@@ -1235,16 +1372,53 @@ def find_image_for_article(title, link, topic, slug, dry_run=False,
                 used_query = "topic:" + q
                 relevance = detail
                 break
-            time.sleep(float(os.environ.get("CTP_IMAGE_SLEEP", "0.6")))
+            time.sleep(float(os.environ.get("CTP_IMAGE_SLEEP", "0.2")))
     # Feed-image fallback (Dec 6, 2026 — Resofactor's decision): only
     # after the cleared search ran and returned no passing candidate.
     # Unreachable when a cleared candidate passed (result is set), and
     # skipped when the cleared search or the scorer errored.
     if not result and feed_image and feed_image.get("url") \
-            and topic_key not in TOPIC_STRICT_KEYS \
-            and not cleared_error and not scorer_error:
-        return try_feed_fallback(feed_image, title, topic, slug, tried,
-                                 dry_run=dry_run)
+            and topic_key not in TOPIC_STRICT_KEYS and not scorer_error:
+        # A Commons API error is not a "no cleared image" verdict, but
+        # it must not strand the article imageless either (Dec 17):
+        # the publisher's own image still attaches, credited.
+        fb = try_feed_fallback(feed_image, title, topic, slug, tried,
+                               dry_run=dry_run)
+        if fb["status"] == "ok":
+            return fb
+        tried.append("feed_fallback_failed")
+    # Topic imagery last resort (Dec 17, 2026): cleared Commons image
+    # of the article's topic when title + publisher image both failed.
+    if not result and topic_key and topic_key not in TOPIC_STRICT_KEYS:
+        pool = topic_pool_image(topic_key, slug)
+        if pool:
+            tried.append("topic-pool:" + topic_key)
+            result = pool
+            used_query = "topic-pool:" + topic_key
+            relevance = {"score": 0, "shared_words": [],
+                         "shared_phrases": [], "topic_key": topic_key,
+                         "topic_terms": [topic_key], "passed": True,
+                         "reason": "topic pool image"}
+        for q in ([] if result else TOPIC_FALLBACK_QUERIES.get(topic_key, [])):
+            tried.append("topic:" + q)
+            try:
+                cand = pick_topic_image(q, _terms, exclude=excluded)
+            except Exception as e:
+                print(f"  Commons topic query {q!r} failed: {e}")
+                continue
+            if not cand:
+                continue
+            cand_title = {stem(w) for w in content_words(
+                cand.get("title", "").replace("File:", ""))}
+            result = cand
+            used_query = "topic:" + q
+            relevance = {"score": 0, "shared_words": [],
+                         "shared_phrases": [], "topic_key": topic_key,
+                         "topic_terms": sorted(_terms & cand_title),
+                         "passed": True,
+                         "reason": "topic fallback image"}
+            break
+            time.sleep(float(os.environ.get("CTP_IMAGE_SLEEP", "0.2")))
     if not result:
         entry = {"slug": slug, "title": title, "status": "no_match",
                  "queries_tried": tried,
@@ -1297,22 +1471,32 @@ def fetch_og_image(article_url):
     try:
         req = urllib.request.Request(article_url, headers={
             "User-Agent": "Mozilla/5.0 (compatible; CTP-Magazine/1.0)"})
-        with urllib.request.urlopen(req, timeout=20) as resp:
-            head = resp.read(524288).decode("utf-8", "ignore")
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            head = resp.read(1048576).decode("utf-8", "ignore")
             final = resp.geturl()
     except Exception:
         return None
-    for pat in (r'<meta[^>]+property=["\']og:image(?::url)?["\'][^>]+content=["\']([^"\']+)',
-                r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image(?::url)?["\']',
-                r'<meta[^>]+name=["\']twitter:image(?::src)?["\'][^>]+content=["\']([^"\']+)',
-                r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\']twitter:image(?::src)?["\']'):
-        m = re.search(pat, head, re.I)
-        if m:
+    pats = (r'<meta[^>]+property=["\']og:image(?::url)?["\'][^>]+content=["\']([^"\']+)',
+            r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image(?::url)?["\']',
+            r'<meta[^>]+name=["\']twitter:image(?::src)?["\'][^>]+content=["\']([^"\']+)',
+            r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\']twitter:image(?::src)?["\']',
+            r'<link[^>]+rel=["\']image_src["\'][^>]+href=["\']([^"\']+)',
+            r'"image"\s*:\s*\[?\s*"(https?://[^"]+)"',
+            r'"image"\s*:\s*\{[^}]*"url"\s*:\s*"(https?://[^"]+)"')
+    for pat in pats:
+        for m in re.finditer(pat, head, re.I):
             url = html.unescape(m.group(1)).strip()
             if url.startswith("//"):
                 url = "https:" + url
             elif url.startswith("/"):
                 url = urllib.parse.urljoin(final, url)
+            low = url.lower()
+            # A publisher logo/icon/placeholder is not the article image.
+            if any(bad in low for bad in ("logo", "icon", "sprite",
+                    "placeholder", "avatar", "favicon", "1x1",
+                    "default-image", "no-image", "blank.", "main-visual",
+                    "main_visual", "generic", "banner", "websitewebp")):
+                continue
             if url.startswith("http"):
                 return url
     return None
@@ -1329,7 +1513,14 @@ def parse_md_front_matter(md_path):
         return m.group(1) if m else ""
     title = field("title")
     link = field("original_url")
+    # topic is written UNQUOTED by fetch-feeds (topic: space); the
+    # quoted-only field() returned "" for every backfill article, so
+    # the topic gate and topic fallback never ran in backfill at all
+    # (Dec 17, 2026 root cause).
     topic = field("topic")
+    if not topic:
+        mt = re.search(r"^topic:\s*(\S+)", head, re.M)
+        topic = mt.group(1).strip('"') if mt else ""
     if not title or not link:
         return None
     return {"title": title, "link": link, "topic": topic,
@@ -1429,7 +1620,11 @@ def process_article(article, dry_run=False, force=False):
     if not os.path.exists(md_path):
         print(f"  WARNING: no .md file at {md_path}; skipping")
         return None
-    entry = find_image_for_article(title, link, topic, slug, dry_run=dry_run)
+    og = fetch_og_image(link)
+    feed_image = ({"url": og, "source_label": article.get("publisher") or "Original publisher",
+                   "source_url": link} if og else None)
+    entry = find_image_for_article(title, link, topic, slug, dry_run=dry_run,
+                                   feed_image=feed_image)
     if entry["status"] != "ok":
         if entry["status"] == "no_match" \
                 and entry.get("no_match_reason") == "weak_match":
@@ -1468,6 +1663,8 @@ def main():
                          "flag only, never strips or edits anything")
     ap.add_argument("--audit-limit", type=int, default=None,
                     help="audit only the first N attached images")
+    ap.add_argument("--jobs", type=int, default=6,
+                    help="parallel workers for batch (default 6)")
     ap.add_argument("--audit-out", default=None,
                     help="where to write the audit JSON "
                          "(default: tools/image-audit.json)")
@@ -1510,22 +1707,35 @@ def main():
     import glob as _glob
     md_files = sorted(_glob.glob(os.path.join(CONTENT_DIR, "*.md")))
     imageless = [p for p in md_files if not md_has_image(p)]
+    # Newest first (Dec 17, 2026): the homepage/featured articles are
+    # the ones readers see imageless; alphabetical order starved them
+    # behind months of back-catalogue failures.
+    def _md_date(path):
+        try:
+            with open(path, encoding="utf-8") as fh:
+                m = re.search(r"^date:\s*(\S+)", fh.read(2000), re.M)
+            return m.group(1) if m else ""
+        except OSError:
+            return ""
+    imageless.sort(key=_md_date, reverse=True)
     if not args.force:
-        # Skip slugs already logged no_match/download_failed: batch is
-        # alphabetical, so without this the same failures refill the
-        # first 50 every run and the batch never reaches the rest.
+        # A logged failure is retried, not skipped forever (Dec 17:
+        # 102 pages were permanently excluded, most logged before the
+        # og:image fallback existed). Only after 3 failed attempts
+        # does a page leave the batch rotation.
         def _known_failure(path):
             fm = parse_md_front_matter(path)
             if not fm:
                 return False
             slug = slugify(fm["title"], fm["link"])
-            return log.get(slug, {}).get("status") in (
-                "no_match", "download_failed")
+            prev = log.get(slug, {})
+            return prev.get("status") in ("no_match", "download_failed") \
+                and int(prev.get("attempts", 0)) >= 3
         before = len(imageless)
         imageless = [p for p in imageless if not _known_failure(p)]
         if before != len(imageless):
-            print(f"Skipping {before - len(imageless)} known-failure pages "
-                  f"(logged no_match/download_failed; --force re-tries).")
+            print(f"Skipping {before - len(imageless)} pages that failed "
+                  f"3+ attempts (--force re-tries).")
     if args.all:
         todo = imageless[args.offset:]
     elif args.batch:
@@ -1535,12 +1745,27 @@ def main():
     print(f"{len(imageless)} imageless .md pages; processing {len(todo)}.")
 
     changed = False
-    for md_path in todo:
-        entry, in_json = process_md(md_path, articles,
-                                    dry_run=args.dry_run, force=args.force)
+    # Parallel batch (Dec 17, 2026): each article is mostly network
+    # wait (Commons + publisher page); serial ran ~20s/article and
+    # 50/day never drained the backlog. Workers touch distinct
+    # files/slugs; log/articles bookkeeping stays on this thread.
+    from concurrent.futures import ThreadPoolExecutor
+    def _work(md_path):
+        try:
+            return process_md(md_path, articles,
+                              dry_run=args.dry_run, force=args.force)
+        except Exception as e:  # one bad article never kills the batch
+            print(f"[{os.path.basename(md_path)}] ERROR {e}")
+            return None, False
+    with ThreadPoolExecutor(max_workers=max(1, args.jobs)) as ex:
+        results = list(ex.map(_work, todo))
+    for entry, in_json in results:
         if entry and not args.dry_run:
+            if entry["status"] != "ok":
+                entry["attempts"] = int(
+                    log.get(entry["slug"], {}).get("attempts", 0)) + 1
             log[entry["slug"]] = entry
-            if entry["status"] == "ok" and not args.dry_run and in_json:
+            if entry["status"] == "ok" and in_json:
                 changed = True
     save_log(log)
     if changed:

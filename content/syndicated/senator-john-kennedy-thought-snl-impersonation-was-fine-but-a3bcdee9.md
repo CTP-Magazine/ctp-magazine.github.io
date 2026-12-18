@@ -9,6 +9,11 @@ original_url: "https://deadline.com/2026/12/senator-john-kennedy-snl-impersonati
 site: "https://deadline.com/"
 teaser: "Louisiana Senator John Kennedy went viral last week for his questioning of Nvidia CEO Jensen Huang, and Saturday Night Live took aim at the hearing during its cold open. Andrew Dismukes impersonated Kennedy in the late-night sketch show, which also featured Kate McKinnon as Sen. Elizabeth Warren …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/senator-john-kennedy-thought-snl-impersonation-was-fine-but-a3bcdee9/William-Barr-and-John-Kennedy.jpg"
+image_credit: "Office of Senator John Kennedy"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AWilliam_Barr_and_John_Kennedy.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://deadline.com/">Deadline</a> &middot; December 9, 2026 &middot; via Deadline</p>
 

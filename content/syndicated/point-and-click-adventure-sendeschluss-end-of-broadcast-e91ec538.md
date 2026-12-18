@@ -9,6 +9,11 @@ original_url: "https://www.amiga-news.de/en/news/AN-2026-12-00062-EN.html"
 site: "https://amigadex.com/"
 teaser: "\"Friday, October 31, 1986. The night shift. Jan Brenner hosts 'Brenner by Night' - music for insomniacs - from the broadcast studio on the Ring. He's been alone in the building since midnight. Almost alone. At 3:14 a.m., the phone rings and the voice on the other end of the line is his own.\" …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/point-and-click-adventure-sendeschluss-end-of-broadcast-e91ec538/Rent-A-Hitman.com-Your-Point-Click-Solution-.jpg"
+image_credit: "Artificial intelligence model:"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ARent-A-Hitman.com%2C_Your_Point_%26_Click_Solution%21.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://amigadex.com/">Amigadex</a> &middot; December 9, 2026 &middot; via Amigadex</p>
 

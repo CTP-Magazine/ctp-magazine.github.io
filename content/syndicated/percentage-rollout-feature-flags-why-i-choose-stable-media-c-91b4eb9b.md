@@ -9,6 +9,11 @@ original_url: "https://dev.to/lorenzholm3752/percentage-rollout-feature-flags-wh
 site: "https://dev.to/"
 teaser: "Use percentage rollout feature flags with stable tenant hashing when comparing a media experiment across tenant cohorts, and keep the assignment rule separate from the measurements used to judge the experiment. The deciding constraint is signal quality: a release percentage controls exposure, but …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/percentage-rollout-feature-flags-why-i-choose-stable-media-c-91b4eb9b/https-3A-2F-2Fdev-to-uploads.s3.us-east-2.amazonaws.com-2Fuploads-2Farticles-2F2.jpg"
+image_credit: "DEV Community"
+image_license: "Source image"
+image_source_url: "https://dev.to/lorenzholm3752/percentage-rollout-feature-flags-why-i-choose-stable-media-cohorts-1aba"
+image_source_label: "DEV Community"
 ---
 <p class="synd-byline">From <a href="https://dev.to/">DEV Community</a> &middot; December 9, 2026 &middot; via DEV.to</p>
 

@@ -9,6 +9,11 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fnmol.2026.2016815"
 site: "https://www.frontiersin.org/journals/molecular-neuroscience/"
 teaser: "IntroductionOpioid use disorder (OUD) remains a major public health concern, with potent synthetic opioids driving overdose deaths. Understanding how synthetic opioids like fentanyl alter brain circuits to promote persistent use is critical for advancing OUD treatment. The ventral tegmental area …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/projection-defined-ventral-tegmental-area-neurons-exhibit-di-cfe2f55b/OpenAI-brain-network-visualization.jpg"
+image_credit: "ChatGPT"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AOpenAI_brain_network_visualization.png"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/molecular-neuroscience/">Frontiers Media</a> &middot; December 11, 2026 &middot; via Frontiers in Molecular Neuroscience</p>
 

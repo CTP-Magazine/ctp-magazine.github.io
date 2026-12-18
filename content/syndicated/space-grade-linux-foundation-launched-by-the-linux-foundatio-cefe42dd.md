@@ -9,6 +9,11 @@ original_url: "https://www.phoronix.com/news/Space-Grade-Linux-Foundation"
 site: "https://www.phoronix.com/rss.php/"
 teaser: "The Linux Foundation used their Open Source Summit Japan in Tokyo to announced the creation of the Space Grade Linux Foundation. The focus with this new foundation is on governing and maintaining this Yocto-based Linux flavor intended for space systems…"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/space-grade-linux-foundation-launched-by-the-linux-foundatio-cefe42dd/Academic-Integrity-5705480123-.jpg"
+image_credit: "Giulia Forsythe"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAcademic_Integrity_%285705480123%29.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.phoronix.com/rss.php/">Phoronix</a> &middot; December 9, 2026 &middot; via Phoronix</p>
 

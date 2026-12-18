@@ -9,6 +9,11 @@ original_url: "https://www.thewrap.com/creative-content/tv-shows/ncis-origins-zi
 site: "https://www.thewrap.com/"
 teaser: "The fan-favorite agent joins Mark Harmon's Gibbs as a present-day mystery unfolds"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ncis-origins-recruits-cote-de-pablo-s-ziva-for-final-episode-354b18e8/ncis-origins-cote-de-pablo-mark-harmon-cbs.jpg"
+image_credit: "The Wrap"
+image_license: "Source image"
+image_source_url: "https://www.thewrap.com/creative-content/tv-shows/ncis-origins-ziva-cote-de-pablo-season-3-guest-star/"
+image_source_label: "The Wrap"
 ---
 <p class="synd-byline">From <a href="https://www.thewrap.com/">The Wrap</a> &middot; December 9, 2026 &middot; via The Wrap</p>
 

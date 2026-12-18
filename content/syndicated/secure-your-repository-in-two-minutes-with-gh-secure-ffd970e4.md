@@ -9,6 +9,11 @@ original_url: "https://blog.github.com/security/secure-your-repository-in-two-mi
 site: "https://github.blog/"
 teaser: "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/secure-your-repository-in-two-minutes-with-gh-secure-ffd970e4/header.jpg"
+image_credit: "GitHub"
+image_license: "Source image"
+image_source_url: "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/"
+image_source_label: "GitHub"
 ---
 <p class="synd-byline">From <a href="https://github.blog/">GitHub</a> &middot; December 8, 2026 &middot; via GitHub Blog</p>
 

@@ -9,6 +9,11 @@ original_url: "https://arxiv.org/abs/2612.15629"
 site: "https://arxiv.org/"
 teaser: "arXiv:2612.15629v1 Announce Type: new Abstract: Data-driven approaches demonstrate significant potential in comprehending complex traffic scenarios and endowing driving with advanced intelligence. However, deploying agents trained exclusively on clean datasets, without sufficient exposure to …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ood-aware-joint-prediction-and-planning-for-autonomous-drivi-e3193c66/Afghans-learn-counter-improvised-explosive-device-tactics-120405-M-GN937-005.jpg"
+image_credit: "Cpl. Kenneth Jasik"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAfghans_learn_counter-improvised_explosive_device_tactics_120405-M-GN937-005.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://arxiv.org/">arXiv / Cornell</a> &middot; December 11, 2026 &middot; via arXiv — Computer Science, Robotics (cs.RO)</p>
 

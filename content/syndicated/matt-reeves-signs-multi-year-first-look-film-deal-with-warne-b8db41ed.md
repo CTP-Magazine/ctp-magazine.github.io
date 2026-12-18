@@ -9,6 +9,11 @@ original_url: "https://www.indiewire.com/news/general-news/matt-reeves-warner-br
 site: "https://www.indiewire.com/"
 teaser: "The deal keeps Reeves at his \"The Batman\" studio for the foreseeable future."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/matt-reeves-signs-multi-year-first-look-film-deal-with-warne-b8db41ed/GettyImages-1393879904.jpg"
+image_credit: "IndieWire"
+image_license: "Source image"
+image_source_url: "https://www.indiewire.com/news/general-news/matt-reeves-warner-bros-production-deal-1235234625/"
+image_source_label: "IndieWire"
 ---
 <p class="synd-byline">From <a href="https://www.indiewire.com/">IndieWire</a> &middot; December 9, 2026 &middot; via IndieWire</p>
 

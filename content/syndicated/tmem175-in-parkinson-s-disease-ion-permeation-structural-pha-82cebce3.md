@@ -9,6 +9,11 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fphar.2026.1982104"
 site: "https://www.frontiersin.org/journals/pharmacology/"
 teaser: "Parkinson's disease (PD) is primarily characterized by the progressive degeneration of substantia nigra dopaminergic neurons and pathological aggregation of α-synuclein (α-syn). Lysosomal dysfunction can compromise protein clearance and organelle quality control, contributing to neuronal …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/tmem175-in-parkinson-s-disease-ion-permeation-structural-pha-82cebce3/Biology-Labouratory-St.-Augustine-College-of-Education-Akoka.jpg"
+image_credit: "Ourlib"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABiology_Labouratory%2C_St._Augustine_College_of_Education%2C_Akoka.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/pharmacology/">Frontiers Media</a> &middot; December 11, 2026 &middot; via Frontiers in Pharmacology</p>
 

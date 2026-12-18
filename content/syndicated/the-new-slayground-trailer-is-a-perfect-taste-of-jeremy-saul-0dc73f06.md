@@ -9,6 +9,11 @@ original_url: "https://www.slashfilm.com/2340556/slayground-trailer-cory-michael
 site: "https://www.slashfilm.com/"
 teaser: "Green Room and Rebel Ridge director Jeremy Saulnier is back with Slayground, an A24 thriller that just dropped a new trailer."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-new-slayground-trailer-is-a-perfect-taste-of-jeremy-saul-0dc73f06/l-intro-1796924529.jpg"
+image_credit: "SlashFilm"
+image_license: "Source image"
+image_source_url: "https://www.slashfilm.com/2340556/slayground-trailer-cory-michael-smith-jeremy-saulnier-movie/"
+image_source_label: "SlashFilm"
 ---
 <p class="synd-byline">From <a href="https://www.slashfilm.com/">SlashFilm</a> &middot; December 9, 2026 &middot; via SlashFilm</p>
 

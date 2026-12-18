@@ -9,6 +9,11 @@ original_url: "https://kotaku.com/like-a-dragon-but-stranger-than-heavens-musica
 site: "https://kotaku.com/"
 teaser: "Cabaret 2.0"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/stranger-than-heaven-s-musical-management-sim-is-what-i-m-mo-38afe93a/showbiz-1.jpg"
+image_credit: "Kotaku"
+image_license: "Source image"
+image_source_url: "https://kotaku.com/like-a-dragon-but-stranger-than-heavens-musical-management-sim-2001006249"
+image_source_label: "Kotaku"
 ---
 <p class="synd-byline">From <a href="https://kotaku.com/">Kotaku</a> &middot; December 8, 2026 &middot; via Kotaku</p>
 

@@ -9,6 +9,11 @@ original_url: "https://variety.com/2026/film/news/dhurandhar-revenge-pritam-pedr
 site: "https://variety.com/"
 teaser: "Ranveer Singh's \"Dhurandhar The Revenge\" has been named the most popular Indian movie of 2026 by IMDb, with \"Pritam and Pedro,\" Rajkumar Hirani's first streaming series, taking first place among Indian series in the Amazon-owned database's year-end rankings. Both lists draw on traffic from the more …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ranveer-singh-s-dhurandhar-the-revenge-pritam-and-pedro-top-b1ff16d9/Dhurandhar-The-Revenge.jpg"
+image_credit: "Variety"
+image_license: "Source image"
+image_source_url: "https://variety.com/2026/film/news/dhurandhar-revenge-pritam-pedro-top-imdb-india-2026-lists-1236967514/"
+image_source_label: "Variety"
 ---
 <p class="synd-byline">From <a href="https://variety.com/">Variety</a> &middot; December 9, 2026 &middot; via Variety</p>
 

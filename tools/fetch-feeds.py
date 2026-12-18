@@ -1621,8 +1621,14 @@ def _retry_eligible(slug, had_image, image_log):
     """
     if had_image:
         return False
-    return image_log.get(slug, {}).get('status') not in (
-        'no_match', 'download_failed')
+    # Dec 17, 2026: a logged failure retries (the og/topic fallbacks
+    # did not exist when most failures were logged); only 3+ failed
+    # attempts leave the rotation, so a broken fetcher self-heals on
+    # the next run instead of stranding articles imageless forever.
+    prev = image_log.get(slug, {})
+    if prev.get('status') in ('no_match', 'download_failed'):
+        return int(prev.get('attempts', 0)) < 3
+    return True
 
 
 def main():
@@ -1826,6 +1832,9 @@ def main():
                 if entry.get('status') == 'skipped_by_cap' and \
                         log.get(entry['slug'], {}).get('status') == 'ok':
                     continue
+                if entry.get('status') != 'ok':
+                    entry['attempts'] = int(
+                        log.get(entry['slug'], {}).get('attempts', 0)) + 1
                 log[entry['slug']] = entry
             with open(log_path, 'w', encoding='utf-8') as fh:
                 json.dump(log, fh, indent=1, ensure_ascii=False)

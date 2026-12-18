@@ -9,6 +9,11 @@ original_url: "https://www.gamespot.com/articles/warframes-rebb-ford-talks-survi
 site: "https://www.gamespot.com/"
 teaser: "These days, live-service titles rarely die of old age. Instead, they burn out--oftentimes in a blaze of crunch, overly-optimistic roadmaps, and severed community trust. Yet nearly 14 years after Warframe first arrived onto PC as a scrappy, free-to-play \"Hail Mary\" from Digital Extremes, the game …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/warframe-s-rebb-ford-talks-surviving-live-service-challenges-1991b07f/2012-Jeep-GC-Adaptive-Cruise-Control-sensor.jpg"
+image_credit: "CZmarlin — Christopher Ziemnowicz, releases all rights. A photo credit would be appreciated if this image is used anywhere other than Wikipedia. Please leave a note at Wikipedia here. Thank you!"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A2012_Jeep_GC_Adaptive_Cruise_Control_sensor.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.gamespot.com/">GameSpot</a> &middot; December 8, 2026 &middot; via GameSpot</p>
 

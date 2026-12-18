@@ -9,6 +9,11 @@ original_url: "https://www.omgubuntu.co.uk/2026/12/openshot-4-3-vulkan-gpu-accel
 site: "https://www.omgubuntu.co.uk/"
 teaser: "A new version of open source video editor OpenShot is out with GPU-accelerated video effects via Vulkan, which should make working with them much faster. OpenShot 4.3 can accelerate 35 effects and 24 blend modes on your graphics card, rather than your CPU as before. This delivers a notable boost in …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/openshot-4-3-released-with-gpu-accelerated-video-effects-4d2d88e7/openshot-43-gpu-vulkan.jpg"
+image_credit: "OMG! Ubuntu"
+image_license: "Source image"
+image_source_url: "https://www.omgubuntu.co.uk/2026/12/openshot-4-3-vulkan-gpu-acceleration"
+image_source_label: "OMG! Ubuntu"
 ---
 <p class="synd-byline">From <a href="https://www.omgubuntu.co.uk/">OMG! Ubuntu</a> &middot; December 8, 2026 &middot; via OMG! Ubuntu</p>
 

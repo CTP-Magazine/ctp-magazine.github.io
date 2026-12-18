@@ -9,6 +9,11 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2038362"
 site: "https://www.frontiersin.org/journals/psychology/sections/consciousness-research/"
 teaser: "ObjectivesConsecration (prana pratishtha) is a ceremonial process that, within Isha yoga, is intended to make a physical form or space conducive to well-being and spiritual growth. This study prospectively examined psychological, experiential, physiological, and biochemical changes associated with …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/participation-in-a-yogic-consecration-is-associated-with-gre-5e4d66f1/Seasons-on-Earth.jpg"
+image_credit: "Картографическое заведение А. Ильина"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASeasons_on_Earth.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/psychology/sections/consciousness-research/">Frontiers Media</a> &middot; December 11, 2026 &middot; via Frontiers in Psychology — Consciousness Research</p>
 

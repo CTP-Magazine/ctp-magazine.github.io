@@ -9,6 +9,11 @@ original_url: "https://dzone.com/articles/ai-coding-delivery-bottlenecks"
 site: "https://feeds.dzone.com/"
 teaser: "AI Productivity Myths: Lessons From the Real World #2 Why coding is not the bottleneck and why speeding it up will not move an actual delivery. A few weeks ago I was at a company social event, one of those informal ones where people drift between conversations with drinks in hand. I'd gone along …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/mistaking-coding-speed-for-delivery-speed-ai-productivity-my-0e32fd53/Uncle-Sam-says-garden-to-cut-food-costs-LCCN00653180.jpg"
+image_credit: "Unknown authorUnknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AUncle_Sam_says_-_garden_to_cut_food_costs_LCCN00653180.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://feeds.dzone.com/">DZone</a> &middot; December 8, 2026 &middot; via DZone</p>
 

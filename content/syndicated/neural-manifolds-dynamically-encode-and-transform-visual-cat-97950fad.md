@@ -9,6 +9,11 @@ original_url: "https://journals.plos.org/plosbiology/article?id=10.1371/journal.
 site: "https://journals.plos.org/plosbiology/"
 teaser: "by Jie Zhang, Shuo Wang Goal-directed visual behaviors arise from the coordinated interplay of attention, memory, and visual representations within high-dimensional neural populations. However, how these interacting cognitive variables are jointly encoded and dynamically transformed at the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/neural-manifolds-dynamically-encode-and-transform-visual-cat-97950fad/image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004097"
+image_source_label: "PLOS"
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/plosbiology/">PLOS</a> &middot; December 10, 2026 &middot; via PLOS Biology</p>
 

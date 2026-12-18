@@ -9,6 +9,11 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fimmu.2026.1929648"
 site: "https://www.frontiersin.org/journals/immunology/"
 teaser: "IntroductionOlmutinib, a well-known third-generation epidermal growth factor receptor (EGFR) inhibitor initially approved in South Korea for non-small cell lung cancer (NSCLC), targets a receptor tyrosine kinase in the ErbB family that governs cell proliferation, differentiation, and survival via …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-egfr-inhibitor-olmutinib-attenuates-lps-induced-neuroinf-14f05d40/Specific-immune-response-rus-.jpg"
+image_credit: "Dirkb"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASpecific_immune_response_%28rus%29.png"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/immunology/">Frontiers Media</a> &middot; December 11, 2026 &middot; via Frontiers in Immunology</p>
 

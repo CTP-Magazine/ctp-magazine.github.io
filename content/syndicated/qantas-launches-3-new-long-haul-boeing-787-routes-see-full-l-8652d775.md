@@ -9,6 +9,11 @@ original_url: "https://simpleflying.com/qantas-3-new-long-haul-boeing-787-routes
 site: "https://simpleflying.com/"
 teaser: "Sydney to Cape Town opens a 14 hour 25 minute nonstop bridge on 787-9s adding 30,000 seasonal seats between nations."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/qantas-launches-3-new-long-haul-boeing-787-routes-see-full-l-8652d775/shutterstock_2400013027-golden_cropped.jpg"
+image_credit: "Simple Flying"
+image_license: "Source image"
+image_source_url: "https://simpleflying.com/qantas-3-new-long-haul-boeing-787-routes/"
+image_source_label: "Simple Flying"
 ---
 <p class="synd-byline">From <a href="https://simpleflying.com/">Simple Flying</a> &middot; December 9, 2026 &middot; via Simple Flying</p>
 

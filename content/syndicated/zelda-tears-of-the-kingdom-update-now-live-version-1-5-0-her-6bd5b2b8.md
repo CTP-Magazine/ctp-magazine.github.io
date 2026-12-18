@@ -9,6 +9,11 @@ original_url: "https://www.nintendolife.com/news/2026/12/zelda-tears-of-the-king
 site: "https://www.nintendolife.com/"
 teaser: "A small but welcome patch. This week, Nintendo has released what's likely the final update for The Legend of Zelda: Tears of the Kingdom in 2026. This patch bumps the game up to Version 1.5.0 and adds \"Thai\" as a supported langauge to the title. It's worth noting that this does not include …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/zelda-tears-of-the-kingdom-update-now-live-version-1-5-0-her-6bd5b2b8/1280x720.jpg"
+image_credit: "Nintendo Life"
+image_license: "Source image"
+image_source_url: "https://www.nintendolife.com/news/2026/12/zelda-tears-of-the-kingdom-update-now-live-version-1-5-0-here-are-the-patch-notes"
+image_source_label: "Nintendo Life"
 ---
 <p class="synd-byline">From <a href="https://www.nintendolife.com/">Nintendo Life</a> &middot; December 9, 2026 &middot; via Nintendo Life</p>
 

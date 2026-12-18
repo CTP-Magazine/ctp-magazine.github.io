@@ -9,6 +9,11 @@ original_url: "https://www.hollywoodreporter.com/movies/movie-news/taylor-swift-
 site: "https://www.hollywoodreporter.com/"
 teaser: "The superstar singer mingled with guests like Jessica Alba, Rita Wilson and Leslie Mann while spending time with the Academy's Gold Fellowship recipients on a sunny Tuesday in Los Angeles."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/taylor-swift-makes-surprise-appearance-at-academy-women-s-lu-c1957754/2308914561.jpg"
+image_credit: "The Hollywood Reporter"
+image_license: "Source image"
+image_source_url: "https://www.hollywoodreporter.com/movies/movie-news/taylor-swift-appearance-academy-womens-luncheon-chanel-1236772552/"
+image_source_label: "The Hollywood Reporter"
 ---
 <p class="synd-byline">From <a href="https://www.hollywoodreporter.com/">The Hollywood Reporter</a> &middot; December 9, 2026 &middot; via The Hollywood Reporter</p>
 

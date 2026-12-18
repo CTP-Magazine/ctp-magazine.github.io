@@ -9,6 +9,11 @@ original_url: "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-ser
 site: "https://cointelegraph.com/"
 teaser: "Megaport acquired Latitude.sh, a major infrastructure provider for Solana validators, in November 2025 in a deal worth up to $300 million."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/megaport-confirms-5-latitude-sh-servers-breached-amid-crypto-3f0b26dc/mwallet-1.jpg"
+image_credit: "Cointelegraph"
+image_license: "Source image"
+image_source_url: "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+image_source_label: "Cointelegraph"
 ---
 <p class="synd-byline">From <a href="https://cointelegraph.com/">Cointelegraph</a> &middot; December 9, 2026 &middot; via Cointelegraph</p>
 

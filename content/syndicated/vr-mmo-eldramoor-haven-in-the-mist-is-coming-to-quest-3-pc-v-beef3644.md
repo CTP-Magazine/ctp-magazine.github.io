@@ -9,6 +9,11 @@ original_url: "https://www.uploadvr.com/vr-mmo-eldramoor-haven-in-the-mist-is-co
 site: "https://www.uploadvr.com/"
 teaser: "VR MMORPG Eldramoor: Haven in the Mist is coming to Quest & PC VR in Early Access in March 2027."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/vr-mmo-eldramoor-haven-in-the-mist-is-coming-to-quest-3-pc-v-beef3644/_Eldramoor_Capsule_fullsize_2.jpg"
+image_credit: "UploadVR"
+image_license: "Source image"
+image_source_url: "https://www.uploadvr.com/vr-mmo-eldramoor-haven-in-the-mist-is-coming-to-quest-3-pc-vr-in-march-2027/"
+image_source_label: "UploadVR"
 ---
 <p class="synd-byline">From <a href="https://www.uploadvr.com/">UploadVR</a> &middot; December 8, 2026 &middot; via UploadVR</p>
 
