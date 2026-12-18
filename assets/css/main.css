@@ -94,6 +94,25 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
       }
       .col { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
       .col-right { position: relative; }
+      /* Column balance (Dec 18, 2026): centre content never runs past
+         the left/right column, whichever is longer. column-balance.js
+         caps the centre column at the longer sidebar's height; if the
+         centre content is longer than that, it scrolls inside itself
+         instead of trailing past the rails. Children must not shrink
+         to fit the cap — they keep their natural height and the column
+         scrolls. No cap on mobile, where the columns stack. */
+      .col-center.is-column-capped {
+        overflow-y: auto; overflow-x: hidden; min-height: 0;
+        overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
+        scrollbar-width: thin; scrollbar-color: var(--blue-mid) transparent;
+      }
+      .col-center.is-column-capped > * { flex: 0 0 auto; }
+      .col-center.is-column-capped::-webkit-scrollbar { width: 10px; }
+      .col-center.is-column-capped::-webkit-scrollbar-track { background: transparent; }
+      .col-center.is-column-capped::-webkit-scrollbar-thumb { background: var(--blue-mid); border-radius: 5px; }
+      @media (max-width: 720px) {
+        .col-center.is-column-capped { max-height: none !important; overflow: visible; }
+      }
 
       /* ---------- Module boxes (Nuke style) ---------- */
       .module { background: var(--surface); border: 1px solid var(--border-soft); min-width: 0; }
