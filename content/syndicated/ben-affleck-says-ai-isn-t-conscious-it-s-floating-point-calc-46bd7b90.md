@@ -9,6 +9,11 @@ original_url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ3JKeXBwckhz
 site: "https://news.google.com/search?q=consciousness&hl=en-US&gl=US&ceid=US:en"
 teaser: "474 Business Insider"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ben-affleck-says-ai-isn-t-conscious-it-s-floating-point-calc-46bd7b90/Ben-Affleck-at-85th-Acamdey-Awards.jpg"
+image_credit: "Staff Sgt. Addie Zinone"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABen_Affleck_at_85th_Acamdey_Awards.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=consciousness&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 17, 2026 &middot; via Google News — consciousness</p>
 

@@ -9,6 +9,11 @@ original_url: "https://cryptoslate.com/eu-threatens-court-action-against-poland-
 site: "https://cryptoslate.com/"
 teaser: "The EU gave both governments two months to respond. For customers, the route starts with the company holding their Bitcoin. 3001 Understand the crypto stories that matter and what to watch next. 3002"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/eu-threatens-court-action-against-poland-and-romania-over-un-446bdbff/Afghans-learn-counter-improvised-explosive-device-tactics-120405-M-GN937-005.jpg"
+image_credit: "Cpl. Kenneth Jasik"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAfghans_learn_counter-improvised_explosive_device_tactics_120405-M-GN937-005.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://cryptoslate.com/">CryptoSlate</a> &middot; December 17, 2026 &middot; via CryptoSlate</p>
 

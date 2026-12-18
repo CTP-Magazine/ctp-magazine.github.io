@@ -9,6 +9,11 @@ original_url: "https://www.tomshardware.com/video-games/grand-theft-auto-and-oca
 site: "https://www.tomshardware.com/"
 teaser: "Video game sales rebounded after an otherwise stagnant year due to the launch of Grand Theft Auto VI and The Legend of Zelda: Ocarina of Time in November. Console and accessory sales also increased year-over-year, though the Nintendo Switch 2 maintained its title as the best-selling console of 2026."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/grand-theft-auto-and-ocarina-of-time-broke-video-game-record-2cdece49/Grand-Theft-Auto-Vice-City-Stories-VCS-logo.jpg"
+image_credit: "YHSJKSLALDJH"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AGrand_Theft_Auto_Vice_City_Stories_%28VCS%29_logo.png"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.tomshardware.com/">Tom&#x27;s Hardware (Future plc)</a> &middot; December 17, 2026 &middot; via Tom&#x27;s Hardware</p>
 

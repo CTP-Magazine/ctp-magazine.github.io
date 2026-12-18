@@ -9,6 +9,11 @@ original_url: "https://unchainedcrypto.com/kucoin-vows-eu-court-fight-over-trans
 site: "https://unchainedcrypto.com/"
 teaser: "KuCoin says the EU measure against its global platform is a transaction ban rather than an asset freeze, and that users outside the bloc are not affected."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/kucoin-vows-eu-court-fight-over-transaction-ban-asks-eu-user-37cffa0b/2026-12-17-kucoin-eu-ban-statement.jpg"
+image_credit: "Unchained"
+image_license: "Source image"
+image_source_url: "https://unchainedcrypto.com/kucoin-vows-eu-court-fight-over-transaction-ban-asks-eu-users-to-pull-funds-before-jan-7/"
+image_source_label: "Unchained"
 ---
 <p class="synd-byline">From <a href="https://unchainedcrypto.com/">Unchained</a> &middot; December 17, 2026 &middot; via Unchained</p>
 

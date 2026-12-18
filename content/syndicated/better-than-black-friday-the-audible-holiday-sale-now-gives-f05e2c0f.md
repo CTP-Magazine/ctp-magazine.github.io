@@ -9,6 +9,11 @@ original_url: "https://www.ign.com/articles/audible-holiday-sale-2026"
 site: "https://feeds.ign.com/ign/all/"
 teaser: "Also get $20 in bonus Audible credit good for your next audiobook purchase."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/better-than-black-friday-the-audible-holiday-sale-now-gives-f05e2c0f/amazonaudible-1796687421540.jpg"
+image_credit: "IGN"
+image_license: "Source image"
+image_source_url: "https://www.ign.com/articles/audible-holiday-sale-2026"
+image_source_label: "IGN"
 ---
 <p class="synd-byline">From <a href="https://feeds.ign.com/ign/all/">IGN</a> &middot; December 17, 2026 &middot; via IGN</p>
 

@@ -9,6 +9,11 @@ original_url: "https://www.popsci.com/science/prehistoric-human-skull-scalping-g
 site: "https://www.popsci.com/"
 teaser: "The prehistoric remains were likely someone's trophy."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/7-000-year-old-human-skull-shows-signs-of-expert-scalping-88cdd47e/Scalping-Skull-Photo.jpg"
+image_credit: "Popular Science"
+image_license: "Source image"
+image_source_url: "https://www.popsci.com/science/prehistoric-human-skull-scalping-germany/"
+image_source_label: "Popular Science"
 ---
 <p class="synd-byline">From <a href="https://www.popsci.com/">Popular Science</a> &middot; December 17, 2026 &middot; via Popular Science</p>
 

@@ -9,6 +9,11 @@ original_url: "https://www.caltech.edu/about/news/caltech-holds-undergraduate-tu
 site: "https://www.caltech.edu/news/"
 teaser: "Caltech has announced that it will hold undergraduate tuition steady for the upcoming 2027–28 academic year. The decision reflects the Institute's investment in training future science and technology leaders and complements ongoing efforts to enhance affordability for low- and middle-income …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/caltech-holds-undergraduate-tuition-steady-for-2027-28-acade-52fbf044/Caltech-Tuition-Freeze-V1-NEWS-WEB.49770054.width-600.jpg"
+image_credit: "Caltech"
+image_license: "Source image"
+image_source_url: "https://www.caltech.edu/about/news/caltech-holds-undergraduate-tuition-steady-for-2027-28-academic-year"
+image_source_label: "Caltech"
 ---
 <p class="synd-byline">From <a href="https://www.caltech.edu/news/">Caltech</a> &middot; December 17, 2026 &middot; via Caltech News</p>
 

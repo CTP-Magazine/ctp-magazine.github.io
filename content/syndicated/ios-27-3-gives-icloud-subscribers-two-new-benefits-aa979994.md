@@ -9,6 +9,11 @@ original_url: "https://9to5mac.com/2026/12/17/ios-27-3-gives-icloud-subscribers-
 site: "https://9to5mac.com/"
 teaser: "iCloud+ keeps adding new perks for subscribers, including two that are available with the recently released iOS 27.3. 2764"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ios-27-3-gives-icloud-subscribers-two-new-benefits-aa979994/icloud-ios-27-blue.jpg"
+image_credit: "9to5Mac"
+image_license: "Source image"
+image_source_url: "https://9to5mac.com/2026/12/17/ios-27-3-gives-icloud-subscribers-two-new-benefits/"
+image_source_label: "9to5Mac"
 ---
 <p class="synd-byline">From <a href="https://9to5mac.com/">9to5Mac</a> &middot; December 17, 2026 &middot; via 9to5Mac</p>
 

@@ -9,6 +9,11 @@ original_url: "https://gamerant.com/witcher-4-sequels-ciri-trilogy-story-foresha
 site: "https://gamerant.com/"
 teaser: "If a character disappears halfway through The Witcher 4, how will you know if you missed a quest or if their story continues in The Witcher 5?"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-the-witcher-4-is-setting-up-ciri-s-new-trilogy-adf43617/ciri-illuminating-a-dark-area-with-a-burning-torch-in-the-witcher-4.jpg"
+image_credit: "GameRant"
+image_license: "Source image"
+image_source_url: "https://gamerant.com/witcher-4-sequels-ciri-trilogy-story-foreshadowing-witcher-5/"
+image_source_label: "GameRant"
 ---
 <p class="synd-byline">From <a href="https://gamerant.com/">GameRant</a> &middot; December 17, 2026 &middot; via GameRant</p>
 

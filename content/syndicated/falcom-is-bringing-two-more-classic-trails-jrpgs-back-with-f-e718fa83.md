@@ -9,6 +9,11 @@ original_url: "https://www.dualshockers.com/falcom-is-bringing-two-more-classic-
 site: "https://www.dualshockers.com/"
 teaser: "There are few things JRPG fans love more than getting another excuse to revisit a world they've spent dozens of hours exploring. And when a developer decides to bring an older adventure back with a fresh coat of paint, it can be the perfect opportunity for newcomers to discover a classic while …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/falcom-is-bringing-two-more-classic-trails-jrpgs-back-with-f-e718fa83/ceeadab61849971e-falcom-is-bringing-two-more-classic-trails-jrpgs-back-with-full.jpg"
+image_credit: "DualShockers"
+image_license: "Source image"
+image_source_url: "https://www.dualshockers.com/falcom-is-bringing-two-more-classic-trails-jrpgs-back-with-full-remakes/"
+image_source_label: "DualShockers"
 ---
 <p class="synd-byline">From <a href="https://www.dualshockers.com/">DualShockers</a> &middot; December 17, 2026 &middot; via DualShockers</p>
 

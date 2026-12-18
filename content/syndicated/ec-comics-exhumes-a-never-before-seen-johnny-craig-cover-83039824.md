@@ -9,6 +9,11 @@ original_url: "https://boingboing.net/2026/12/17/ec-comics-exhumes-a-never-befor
 site: "https://boingboing.net/"
 teaser: "1946 One thing I've loved about the resurrection of 1947 by 1948 is that, beyond introducing a new generation of comics nerds to the EC brand of joyfully twisted storytelling, it's a chance to celebrate the extraordinary artistic talent that made these 1950s comics so special in the first …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ec-comics-exhumes-a-never-before-seen-johnny-craig-cover-83039824/Contractor-to-Civil-Servant-NASA-Welcomes-Jeret-Howard-SSC-20260727-s00768-.jpg"
+image_credit: "NASA Stennis Space Center / Danny Nowlin"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AContractor_to_Civil_Servant-_NASA_Welcomes_Jeret_Howard_%28SSC-20260727-s00768%29.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://boingboing.net/">Boing Boing</a> &middot; December 17, 2026 &middot; via Boing Boing</p>
 

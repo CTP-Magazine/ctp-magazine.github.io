@@ -9,6 +9,11 @@ original_url: "https://yro.slashdot.org/story/26/12/17/1727259/california-police
 site: "https://slashdot.org/"
 teaser: "Southern California police recovered an estimated $200 million worth of stolen Nvidia chips following a freeway chase involving a stolen tractor-trailer, leading to two arrests and the discovery of a second stolen truck. \"Investigators are trying to determine whether the heist near Los Angeles was …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/california-police-chase-uncovers-more-than-200-million-worth-1998adb3/crime_64.jpg"
+image_credit: "Slashdot"
+image_license: "Source image"
+image_source_url: "https://yro.slashdot.org/story/26/12/17/1727259/california-police-chase-uncovers-more-than-200-million-worth-of-stolen-nvidia-chips?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+image_source_label: "Slashdot"
 ---
 <p class="synd-byline">From <a href="https://slashdot.org/">Slashdot</a> &middot; December 17, 2026 &middot; via Slashdot</p>
 

@@ -9,6 +9,11 @@ original_url: "https://www.siliconera.com/disgaea-7-getting-crossover-character-
 site: "https://www.siliconera.com/"
 teaser: "Disgaea 7 Even More Stories crossover DLC is out now alongside a new Ultimate Edition for different platforms."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/disgaea-7-getting-crossover-character-dlc-and-ultimate-editi-10869525/COMPUTER-CONTROL-EQUIPMENT-IN-HYBRID-COMPUTATION-CENTER-NARA-17470801.jpg"
+image_credit: "Martin Brown"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACOMPUTER_CONTROL_EQUIPMENT_IN_HYBRID_COMPUTATION_CENTER_-_NARA_-_17470801.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.siliconera.com/">Siliconera</a> &middot; December 17, 2026 &middot; via Siliconera</p>
 

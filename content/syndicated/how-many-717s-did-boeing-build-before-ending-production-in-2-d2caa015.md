@@ -9,6 +9,11 @@ original_url: "https://simpleflying.com/how-many-717s-boeing-build-ending-produc
 site: "https://simpleflying.com/"
 teaser: "Boeing built 156 717s before ending production in 2006. Discover the jet's MD-95 origins, final deliveries and remaining operators."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-many-717s-did-boeing-build-before-ending-production-in-2-d2caa015/1797358614898.jpg"
+image_credit: "Simple Flying"
+image_license: "Source image"
+image_source_url: "https://simpleflying.com/how-many-717s-boeing-build-ending-production-2006/"
+image_source_label: "Simple Flying"
 ---
 <p class="synd-byline">From <a href="https://simpleflying.com/">Simple Flying</a> &middot; December 17, 2026 &middot; via Simple Flying</p>
 

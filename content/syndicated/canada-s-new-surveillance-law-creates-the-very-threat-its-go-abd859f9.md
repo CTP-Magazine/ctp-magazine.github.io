@@ -9,6 +9,11 @@ original_url: "https://news.slashdot.org/story/26/12/17/1855227/canadas-new-surv
 site: "https://slashdot.org/"
 teaser: "\"Canada's Bill C-22 became law over the objections of privacy advocates,\" writes longtime Slashdot reader sandbagger, sharing an article by University of Ottawa law professor Michael Geist. The Carney government presented a false dilemma, sandbagger argues, noting that \"the alternative was never …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/canada-s-new-surveillance-law-creates-the-very-threat-its-go-abd859f9/canada_64.jpg"
+image_credit: "Slashdot"
+image_license: "Source image"
+image_source_url: "https://news.slashdot.org/story/26/12/17/1855227/canadas-new-surveillance-law-creates-the-very-threat-its-government-warns-about?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+image_source_label: "Slashdot"
 ---
 <p class="synd-byline">From <a href="https://slashdot.org/">Slashdot</a> &middot; December 17, 2026 &middot; via Slashdot</p>
 

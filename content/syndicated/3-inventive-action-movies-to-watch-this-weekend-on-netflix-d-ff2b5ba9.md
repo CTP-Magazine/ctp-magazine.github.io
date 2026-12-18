@@ -9,6 +9,11 @@ original_url: "https://www.makeuseof.com/inventive-action-movies-watch-weekend-n
 site: "https://www.makeuseof.com/"
 teaser: "This weekend, Netflix is delivering one completely original masterpiece-in-the-making as well as multiple overlooked classics."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/3-inventive-action-movies-to-watch-this-weekend-on-netflix-d-ff2b5ba9/68bf44752abfe-Dan-20Selcke.jpg"
+image_credit: "MakeUseOf"
+image_license: "Source image"
+image_source_url: "https://www.makeuseof.com/inventive-action-movies-watch-weekend-netflix-ray-gunn-evangelion/"
+image_source_label: "MakeUseOf"
 ---
 <p class="synd-byline">From <a href="https://www.makeuseof.com/">MakeUseOf</a> &middot; December 17, 2026 &middot; via MakeUseOf</p>
 

@@ -9,6 +9,11 @@ original_url: "https://dev.to/codelong888/i-re-checked-41-places-to-launch-a-sid
 site: "https://dev.to/"
 teaser: "After reading the pricing pages of 41 launch sites twice, my honest summary of the word \"free\" is this: free, if you pay in something other than money. Some context. In October I 2579. The list kept growing after that, so on 10 December I went through all of it again: each site's public submit or …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/i-re-checked-41-places-to-launch-a-side-project-here-s-what-e78a2e0b/https-3A-2F-2Fdev-to-uploads.s3.us-east-2.amazonaws.com-2Fuploads-2Farticles-2Fh.jpg"
+image_credit: "DEV Community"
+image_license: "Source image"
+image_source_url: "https://dev.to/codelong888/i-re-checked-41-places-to-launch-a-side-project-heres-what-free-actually-costs-52mi"
+image_source_label: "DEV Community"
 ---
 <p class="synd-byline">From <a href="https://dev.to/">DEV Community</a> &middot; December 17, 2026 &middot; via DEV.to</p>
 

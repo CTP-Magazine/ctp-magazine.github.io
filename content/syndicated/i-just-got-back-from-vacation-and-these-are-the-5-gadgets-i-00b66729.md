@@ -9,6 +9,11 @@ original_url: "https://www.makeuseof.com/i-just-got-back-from-vacation-and-these
 site: "https://www.makeuseof.com/"
 teaser: "My vacations and work trips involve packing clothes, toiletries, and tech, and I just added 5 new gadgets to my carry-on."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/i-just-got-back-from-vacation-and-these-are-the-5-gadgets-i-00b66729/travel-gadgets-feature.jpg"
+image_credit: "MakeUseOf"
+image_license: "Source image"
+image_source_url: "https://www.makeuseof.com/i-just-got-back-from-vacation-and-these-are-the-5-gadgets-id-pack-again-tomorrow/"
+image_source_label: "MakeUseOf"
 ---
 <p class="synd-byline">From <a href="https://www.makeuseof.com/">MakeUseOf</a> &middot; December 17, 2026 &middot; via MakeUseOf</p>
 

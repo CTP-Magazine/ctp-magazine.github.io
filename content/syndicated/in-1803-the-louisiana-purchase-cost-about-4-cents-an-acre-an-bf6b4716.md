@@ -9,6 +9,11 @@ original_url: "https://www.earth.com/earth-science/louisiana-purchase-transfer-c
 site: "https://www.earth.com/"
 teaser: "On Dec. 20, 1803, France handed Louisiana to the United States at the Cabildo in New Orleans, 20 days after Spain returned it. In April 2026, a Louisiana Purchase document went on display in Baton Rouge."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/in-1803-the-louisiana-purchase-cost-about-4-cents-an-acre-an-bf6b4716/Examples-of-Climate-Change-Vulnerability.jpg"
+image_credit: "United States Environmental Protection Agency"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AExamples_of_Climate_Change_Vulnerability.png"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.earth.com/">Earth.com</a> &middot; December 17, 2026 &middot; via Earth.com</p>
 

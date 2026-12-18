@@ -9,6 +9,11 @@ original_url: "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvi
 site: "https://www.wired.com/"
 teaser: "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren't buying it."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyone-330f33e2/GettyImages-2310361638.jpg"
+image_credit: "Wired (Condé Nast)"
+image_license: "Source image"
+image_source_url: "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/"
+image_source_label: "Wired (Condé Nast)"
 ---
 <p class="synd-byline">From <a href="https://www.wired.com/">Wired (Condé Nast)</a> &middot; December 17, 2026 &middot; via Wired</p>
 

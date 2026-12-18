@@ -9,6 +9,11 @@ original_url: "https://variety.com/2026/film/box-office/avengers-doomsday-box-of
 site: "https://variety.com/"
 teaser: "The Avengers are assembling some truly heroic box office grosses. Disney and Marvel's \"Avengers: Doomsday\" has generated a massive $101.3 million from 28 international markets on Wednesday, its first day of release. Top territories are China with $39.1 million, the United Kingdom with $15.4 …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/box-office-avengers-doomsday-crosses-100-million-internation-77354804/North-American-Domestic-Box-Office.jpg"
+image_credit: "Philip Terry Graham"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ANorth_American_Domestic_Box_Office.png"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://variety.com/">Variety</a> &middot; December 17, 2026 &middot; via Variety</p>
 

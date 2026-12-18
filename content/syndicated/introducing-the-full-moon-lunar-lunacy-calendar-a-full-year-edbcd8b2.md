@@ -9,6 +9,11 @@ original_url: "https://www.denofgeek.com/movies/full-moon-lunar-lunacy-calendar-
 site: "https://www.denofgeek.com/"
 teaser: "This article is sponsored by Full Moon Features. Before the smorgasbord of big budget franchise entertainment. Before corporate mergers and billionaire executives were making messes of your favorite IP at any given moment. Before \"elevated horror\" (whatever the hell that means). What was a …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/introducing-the-full-moon-lunar-lunacy-calendar-a-full-year-edbcd8b2/Full-Moon-Lunar-Lunacy-Calendar.jpg"
+image_credit: "Den of Geek"
+image_license: "Source image"
+image_source_url: "https://www.denofgeek.com/movies/full-moon-lunar-lunacy-calendar-deals-giveaways-events/"
+image_source_label: "Den of Geek"
 ---
 <p class="synd-byline">From <a href="https://www.denofgeek.com/">Den of Geek</a> &middot; December 17, 2026 &middot; via Den of Geek</p>
 

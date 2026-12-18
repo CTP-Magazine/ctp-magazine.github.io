@@ -9,6 +9,11 @@ original_url: "https://www.gamespot.com/articles/clutch-wants-to-be-forza-horizo
 site: "https://www.gamespot.com/"
 teaser: "Clutch is Forza Horizon meets Fast Five. It has Hollywood spectacles mixed with racing melodrama that requires leaving all logic at the door. And the spectacle part makes a lot of sense--Clutch is being developed by Maverick Games, a studio founded by Horizon 5 director Mike Brown, who serves as …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/clutch-struggles-to-pair-forza-horizon-with-a-fast-and-furio-13c55df4/Human-Givens-therapeutic-model.jpg"
+image_credit: "Snowpeek"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHuman_Givens_therapeutic_model.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.gamespot.com/">GameSpot (Fandom)</a> &middot; December 17, 2026 &middot; via GameSpot</p>
 

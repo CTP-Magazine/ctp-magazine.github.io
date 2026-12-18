@@ -9,6 +9,11 @@ original_url: "https://gameinformer.com/preview/2026/12/17/ready-at-the-starting
 site: "https://www.gameinformer.com/"
 teaser: "Platform: PlayStation 5, Xbox Series X/S, PC Publisher: Focus Entertainment Developer: Maverick Games Release: March 8, 2027 Rating: Teen The 2022 announcement that a former Forza Horizon director had founded a new studio called Maverick Games to develop a narrative-driven spiritual successor to …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/clutch-preview-ready-at-the-starting-line-32cf704d/clutch_tga_1.jpg.jpg"
+image_credit: "Game Informer"
+image_license: "Source image"
+image_source_url: "https://gameinformer.com/preview/2026/12/17/ready-at-the-starting-line"
+image_source_label: "Game Informer"
 ---
 <p class="synd-byline">From <a href="https://www.gameinformer.com/">Game Informer</a> &middot; December 17, 2026 &middot; via Game Informer</p>
 

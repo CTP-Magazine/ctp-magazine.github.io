@@ -9,6 +9,11 @@ original_url: "https://www.theguardian.com/us-news/2026/dec/17/illinois-bayer-in
 site: "https://www.theguardian.com/environment/"
 teaser: "Action focuses on neonicotinoid chemicals, which critics say harm bees and other pollinators and possibly humans Bayer has engaged in consumer fraud in its sales and marketing of seeds coated with insecticides, 745 filed in St Clair county circuit court on Wednesday by the Illinois attorney …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/illinois-accuses-bayer-of-fraud-over-sales-of-insecticide-co-3bad7f9e/3334.jpg"
+image_credit: "The Guardian"
+image_license: "Source image"
+image_source_url: "https://www.theguardian.com/us-news/2026/dec/17/illinois-bayer-insecticide-seeds-neonicotinoid-lawsuit"
+image_source_label: "The Guardian"
 ---
 <p class="synd-byline">From <a href="https://www.theguardian.com/environment/">The Guardian</a> &middot; December 17, 2026 &middot; via The Guardian — Environment</p>
 

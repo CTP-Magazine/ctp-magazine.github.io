@@ -9,6 +9,11 @@ original_url: "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-
 site: "https://arstechnica.com/"
 teaser: "With AIbyME, the new monitors can have an area dedicated to a chatbot."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/lg-announces-ai-sidekick-software-for-its-2027-monitors-63757e91/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797.jpg"
+image_credit: "Ars Technica (Condé Nast)"
+image_license: "Source image"
+image_source_url: "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/"
+image_source_label: "Ars Technica (Condé Nast)"
 ---
 <p class="synd-byline">From <a href="https://arstechnica.com/">Ars Technica (Condé Nast)</a> &middot; December 17, 2026 &middot; via Ars Technica</p>
 

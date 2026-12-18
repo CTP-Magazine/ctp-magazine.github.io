@@ -9,6 +9,11 @@ original_url: "https://blog.google/innovation-and-ai/technology/health/embedding
 site: "https://blog.google/technology/ai/"
 teaser: "EmbeddingGemma for Biomedicine"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/introducing-embeddinggemma-for-biomedicine-659b5fc0/FINAL__2_-__A__BLOG-IMG__EmbeddingGemma-Biome.width-1300.jpg"
+image_credit: "Google AI Blog"
+image_license: "Source image"
+image_source_url: "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+image_source_label: "Google AI Blog"
 ---
 <p class="synd-byline">From <a href="https://blog.google/technology/ai/">Google AI Blog</a> &middot; December 17, 2026 &middot; via Google AI Blog</p>
 

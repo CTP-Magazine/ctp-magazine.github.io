@@ -9,6 +9,11 @@ original_url: "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-m
 site: "https://www.gamesindustry.biz/"
 teaser: "The analytics firm Ampere Analysis has conducted a study of the games that players switched over from to play Grand Theft Auto 6 on its launch in November. 3052"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/gta-6-stole-the-most-players-from-minecraft-9caf1664/collage-maker-1.jpg"
+image_credit: "GamesIndustry.biz"
+image_license: "Source image"
+image_source_url: "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft"
+image_source_label: "GamesIndustry.biz"
 ---
 <p class="synd-byline">From <a href="https://www.gamesindustry.biz/">GamesIndustry.biz</a> &middot; December 17, 2026 &middot; via GamesIndustry.biz</p>
 

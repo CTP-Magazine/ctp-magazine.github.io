@@ -9,6 +9,11 @@ original_url: "https://cryptobriefing.com/glassnode-bitcoin-selling-urgency-fade
 site: "https://cryptobriefing.com/"
 teaser: "Read this story on 3011. Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: 3012"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/glassnode-says-bitcoin-sellers-showed-less-urgency-in-drop-b-c0a8c6ee/EOD-airmen-train-with-robot-technology-120723-F-GR962-206.jpg"
+image_credit: "Staff Sgt. Stefanie Torres"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AEOD_airmen_train_with_robot_technology_120723-F-GR962-206.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://cryptobriefing.com/">Crypto Briefing</a> &middot; December 17, 2026 &middot; via Crypto Briefing</p>
 

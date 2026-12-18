@@ -9,6 +9,11 @@ original_url: "https://www.psypost.org/elite-basketball-players-brains-show-a-di
 site: "https://www.psypost.org/"
 teaser: "Even at rest, elite basketball players showed more activity in brain regions tied to vision and movement than non-athletes. Regions involved in higher-order thinking were quieter, which researchers interpreted as a sign of more efficient processing."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/elite-basketball-players-brains-show-a-distinct-pattern-at-r-8cca0c0f/Anti-drug-sign-in-Lipa-City.jpg"
+image_credit: "Fiszi37"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAnti-drug_sign_in_Lipa_City.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.psypost.org/">PsyPost</a> &middot; December 17, 2026 &middot; via PsyPost</p>
 

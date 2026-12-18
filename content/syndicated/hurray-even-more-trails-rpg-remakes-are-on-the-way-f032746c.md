@@ -9,6 +9,11 @@ original_url: "https://kotaku.com/falcom-rpg-trails-remakes-3rd-beyond-horizon-2
 site: "https://kotaku.com/"
 teaser: "Falcom revealed its upcoming roadmap for the sprawling series"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/hurray-even-more-trails-rpg-remakes-are-on-the-way-f032746c/trails-3.jpg"
+image_credit: "Kotaku"
+image_license: "Source image"
+image_source_url: "https://kotaku.com/falcom-rpg-trails-remakes-3rd-beyond-horizon-2001010357"
+image_source_label: "Kotaku"
 ---
 <p class="synd-byline">From <a href="https://kotaku.com/">Kotaku</a> &middot; December 17, 2026 &middot; via Kotaku</p>
 

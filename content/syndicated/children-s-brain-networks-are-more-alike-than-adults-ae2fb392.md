@@ -9,6 +9,11 @@ original_url: "https://neurosciencenews.com/childrens-brain-networks-unique-3249
 site: "https://neurosciencenews.com/"
 teaser: "450How does a child's brain become uniquely individualized over time? A research team applied precision functional mapping to 12 children ages 8 to 12, discovering that children's functional brain networks share more common ground than adults' before branching outward in a starburst pattern."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/children-s-brain-networks-are-more-alike-than-adults-ae2fb392/child-brain-unique-neuroscience.jpg"
+image_credit: "Neuroscience News"
+image_license: "Source image"
+image_source_url: "https://neurosciencenews.com/childrens-brain-networks-unique-32496/"
+image_source_label: "Neuroscience News"
 ---
 <p class="synd-byline">From <a href="https://neurosciencenews.com/">Neuroscience News</a> &middot; December 17, 2026 &middot; via Neuroscience News</p>
 

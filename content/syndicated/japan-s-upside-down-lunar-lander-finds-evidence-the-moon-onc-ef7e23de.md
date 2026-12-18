@@ -9,6 +9,11 @@ original_url: "https://www.sciencealert.com/japans-upside-down-lunar-lander-find
 site: "https://www.sciencealert.com/"
 teaser: "Proof you can land on your nose and still be useful! 221"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/japan-s-upside-down-lunar-lander-finds-evidence-the-moon-onc-ef7e23de/Kouign-Amann-sold-in-Tokyo-bakery-upside-down-.jpg"
+image_credit: "Syced"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AKouign_Amann_sold_in_Tokyo_bakery_%28upside_down%29.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.sciencealert.com/">ScienceAlert</a> &middot; December 17, 2026 &middot; via ScienceAlert</p>
 

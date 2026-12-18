@@ -9,6 +9,11 @@ original_url: "https://thenextweb.com/news/mark-zuckerberg-third-richest-larry-p
 site: "https://thenextweb.com/"
 teaser: "Mark Zuckerberg is the world's third-richest person, ahead of Google co-founder Larry Page. That is the order on the Forbes Real-Time Billionaires list. At 1:30pm New York time on Thursday, Forbes put the Meta chief at $243bn. Page stood at $230.5bn. Zuckerberg first moved into third place last …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/mark-zuckerberg-is-worth-243bn-12-5bn-more-than-larry-page-s-b0b6906d/mark-zuckerberg-on-stage-meta-connect-2026.jpg"
+image_credit: "The Next Web"
+image_license: "Source image"
+image_source_url: "https://thenextweb.com/news/mark-zuckerberg-third-richest-larry-page-forbes"
+image_source_label: "The Next Web"
 ---
 <p class="synd-byline">From <a href="https://thenextweb.com/">The Next Web</a> &middot; December 17, 2026 &middot; via The Next Web</p>
 

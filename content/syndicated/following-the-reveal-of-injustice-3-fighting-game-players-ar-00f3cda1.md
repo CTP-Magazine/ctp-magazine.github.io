@@ -9,6 +9,11 @@ original_url: "https://www.eurogamer.net/injustice-3-fighting-game-players-look-
 site: "https://www.eurogamer.net/"
 teaser: "One of the biggest reveals during The Game Awards 2026 3033, with NetherRealm chief creative officer Ed Boon walking on stage and giving the world the first official look at the studio's next DC fighter. In the wake of this announcement, fighting game fans are looking back at the series' most …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/following-the-reveal-of-injustice-3-fighting-game-players-ar-00f3cda1/injustice-3-looking-back-custom-header.jpg"
+image_credit: "Eurogamer"
+image_license: "Source image"
+image_source_url: "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series"
+image_source_label: "Eurogamer"
 ---
 <p class="synd-byline">From <a href="https://www.eurogamer.net/">Eurogamer</a> &middot; December 17, 2026 &middot; via Eurogamer</p>
 

@@ -9,6 +9,11 @@ original_url: "https://variety.com/2026/tv/news/hulu-paradise-premiere-date-thir
 site: "https://variety.com/"
 teaser: "The third and final season of Hulu's postapocalyptic drama \"Paradise\" has a return date: April 26, 2027. The streamer announced Thursday that the show will return with three episodes that day, followed by new episodes weekly. \"'Paradise' fans, SKB here, and I'm here to let you know that the wait is …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/hulu-announces-paradise-premiere-date-for-third-and-final-se-82f3d880/178582_0229_V1.jpg"
+image_credit: "Variety"
+image_license: "Source image"
+image_source_url: "https://variety.com/2026/tv/news/hulu-paradise-premiere-date-third-final-season-1236978232/"
+image_source_label: "Variety"
 ---
 <p class="synd-byline">From <a href="https://variety.com/">Variety</a> &middot; December 17, 2026 &middot; via Variety</p>
 

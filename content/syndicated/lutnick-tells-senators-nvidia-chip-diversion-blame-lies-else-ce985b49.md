@@ -9,6 +9,11 @@ original_url: "https://cryptobriefing.com/lutnick-senators-nvidia-megaspeed-chip
 site: "https://cryptobriefing.com/"
 teaser: "Read this story on 3013. Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: 3014"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/lutnick-tells-senators-nvidia-chip-diversion-blame-lies-else-ce985b49/Uncle-Sam-says-garden-to-cut-food-costs-LCCN00653180.jpg"
+image_credit: "Unknown authorUnknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AUncle_Sam_says_-_garden_to_cut_food_costs_LCCN00653180.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://cryptobriefing.com/">Crypto Briefing</a> &middot; December 17, 2026 &middot; via Crypto Briefing</p>
 

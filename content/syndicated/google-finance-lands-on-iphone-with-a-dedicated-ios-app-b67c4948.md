@@ -9,6 +9,11 @@ original_url: "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-
 site: "https://techcrunch.com/"
 teaser: "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/google-finance-lands-on-iphone-with-a-dedicated-ios-app-b67c4948/Screenshot-2026-12-17-at-1.47.23-PM.jpg"
+image_credit: "TechCrunch"
+image_license: "Source image"
+image_source_url: "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/"
+image_source_label: "TechCrunch"
 ---
 <p class="synd-byline">From <a href="https://techcrunch.com/">TechCrunch</a> &middot; December 17, 2026 &middot; via TechCrunch</p>
 

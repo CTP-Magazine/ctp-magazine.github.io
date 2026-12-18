@@ -9,6 +9,11 @@ original_url: "https://www.eurogamer.net/clutch-forza-horizon-devs-preview"
 site: "https://www.eurogamer.net/"
 teaser: "Clutch is bringing story to racing games. I'd say it's bringing story back to racing games but I'm scratching my head to remember any racing games with stories in. 3035 series, maybe? They had some bad ones. But Maverick Games - a studio founded by 3036 developers - has recognised a hole in …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/clutch-is-a-triple-threat-three-racing-games-in-one-eccentri-4502fb73/Clutch-header-preview.jpg"
+image_credit: "Eurogamer"
+image_license: "Source image"
+image_source_url: "https://www.eurogamer.net/clutch-forza-horizon-devs-preview"
+image_source_label: "Eurogamer"
 ---
 <p class="synd-byline">From <a href="https://www.eurogamer.net/">Eurogamer</a> &middot; December 17, 2026 &middot; via Eurogamer</p>
 

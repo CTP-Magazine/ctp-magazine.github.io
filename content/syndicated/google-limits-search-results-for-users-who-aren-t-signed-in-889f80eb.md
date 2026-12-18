@@ -9,6 +9,11 @@ original_url: "https://tech.slashdot.org/story/26/12/17/1659225/google-limits-se
 site: "https://slashdot.org/"
 teaser: "Google has reportedly begun limiting signed-out desktop users to the first three pages of Search results, requiring them to sign in to \"verify you're a human\" before viewing more. The restrictions, which also apply to incognito and guest modes but appear to exclude mobile browsers, are likely …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/google-limits-search-results-for-users-who-aren-t-signed-in-889f80eb/topicgoogle_fb.jpg"
+image_credit: "Slashdot"
+image_license: "Source image"
+image_source_url: "https://tech.slashdot.org/story/26/12/17/1659225/google-limits-search-results-for-users-who-arent-signed-in?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+image_source_label: "Slashdot"
 ---
 <p class="synd-byline">From <a href="https://slashdot.org/">Slashdot</a> &middot; December 17, 2026 &middot; via Slashdot</p>
 

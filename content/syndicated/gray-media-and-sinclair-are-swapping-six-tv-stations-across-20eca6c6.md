@@ -9,6 +9,11 @@ original_url: "https://cordcuttersnews.com/gray-media-and-sinclair-are-swapping-
 site: "https://cordcuttersnews.com/"
 teaser: "Gray Media and Sinclair are trading six local television stations across six U.S. markets in a deal that will reshape both broadcasters' station portfolios. The agreement involves several ABC, NBC, and Fox affiliates, with neither company expected to pay cash as part of the exchange. The companies …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/gray-media-and-sinclair-are-swapping-six-tv-stations-across-20eca6c6/69c1c602-4321-4d48-ba56-2a0036713027.jpg"
+image_credit: "Cord Cutters News"
+image_license: "Source image"
+image_source_url: "https://cordcuttersnews.com/gray-media-and-sinclair-are-swapping-six-tv-stations-across-these-six-markets/"
+image_source_label: "Cord Cutters News"
 ---
 <p class="synd-byline">From <a href="https://cordcuttersnews.com/">Cord Cutters News</a> &middot; December 17, 2026 &middot; via Cord Cutters News</p>
 

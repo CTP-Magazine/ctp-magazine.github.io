@@ -9,6 +9,11 @@ original_url: "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-r
 site: "https://cointelegraph.com/"
 teaser: "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/bitcoin-holds-above-45k-as-tech-stocks-rally-ecb-raises-rate-8a571982/hi-can-bitcoins-hard-cap-be-changed-3.jpg"
+image_credit: "Cointelegraph"
+image_license: "Source image"
+image_source_url: "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+image_source_label: "Cointelegraph"
 ---
 <p class="synd-byline">From <a href="https://cointelegraph.com/">Cointelegraph</a> &middot; December 17, 2026 &middot; via Cointelegraph</p>
 

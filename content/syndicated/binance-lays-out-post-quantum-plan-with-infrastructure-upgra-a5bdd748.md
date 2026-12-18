@@ -9,6 +9,11 @@ original_url: "https://www.theblock.co/news/business/2026-12-17-binance-post-qua
 site: "https://www.theblock.co/"
 teaser: "Binance has set early 2027 deadlines for its post-quantum infrastructure and cold-wallet security upgrades."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/binance-lays-out-post-quantum-plan-with-infrastructure-upgra-a5bdd748/GettyImages-2302659435-scaled.jpg"
+image_credit: "The Block"
+image_license: "Source image"
+image_source_url: "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008"
+image_source_label: "The Block"
 ---
 <p class="synd-byline">From <a href="https://www.theblock.co/">The Block</a> &middot; December 17, 2026 &middot; via The Block</p>
 

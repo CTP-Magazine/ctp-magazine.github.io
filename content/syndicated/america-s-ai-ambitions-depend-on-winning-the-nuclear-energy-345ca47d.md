@@ -9,6 +9,11 @@ original_url: "https://oilprice.com/Alternative-Energy/Nuclear-Power/Americas-AI
 site: "https://oilprice.com/"
 teaser: "The competition between the United States and China will be decided by more than artificial intelligence (AI), advanced computing and military technology. It will also be determined by who can generate the electricity needed to power them. America has the world's leading technology companies, but …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/america-s-ai-ambitions-depend-on-winning-the-nuclear-energy-345ca47d/2026-12-17_xpmeotqyz0.jpg"
+image_credit: "Oilprice.com"
+image_license: "Source image"
+image_source_url: "https://oilprice.com/Alternative-Energy/Nuclear-Power/Americas-AI-Ambitions-Depend-on-Winning-the-Nuclear-Energy-Race.html"
+image_source_label: "Oilprice.com"
 ---
 <p class="synd-byline">From <a href="https://oilprice.com/">Oilprice.com</a> &middot; December 17, 2026 &middot; via Oilprice.com</p>
 

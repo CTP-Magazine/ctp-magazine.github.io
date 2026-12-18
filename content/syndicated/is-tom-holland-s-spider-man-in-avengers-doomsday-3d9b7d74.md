@@ -9,6 +9,11 @@ original_url: "https://decider.com/2026/12/17/is-tom-holland-in-avengers-doomsda
 site: "https://decider.com/"
 teaser: "Does this Avengers reunion include Spidey, or not?"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/is-tom-holland-s-spider-man-in-avengers-doomsday-3d9b7d74/Spider-man-Tom-Holland-logo-red.jpg"
+image_credit: "The Walt Disney Company"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASpider-man_Tom_Holland_logo_red.png"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://decider.com/">Decider</a> &middot; December 17, 2026 &middot; via Decider</p>
 

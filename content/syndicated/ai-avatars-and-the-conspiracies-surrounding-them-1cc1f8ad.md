@@ -9,6 +9,11 @@ original_url: "https://www.psychologytoday.com/us/blog/mood-disorders/202612/ai-
 site: "https://www.psychologytoday.com/us/front/"
 teaser: "The internet does not know what to make of high-profile mental health crises. Sometimes confronting the delusion is better than excessive affirmation."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ai-avatars-and-the-conspiracies-surrounding-them-1cc1f8ad/lanju-fotografie-ecnp7at02a4-unsplash.jpg"
+image_credit: "Psychology Today"
+image_license: "Source image"
+image_source_url: "https://www.psychologytoday.com/us/blog/mood-disorders/202612/ai-avatars-and-the-conspiracies-surrounding-them"
+image_source_label: "Psychology Today"
 ---
 <p class="synd-byline">From <a href="https://www.psychologytoday.com/us/front/">Psychology Today</a> &middot; December 17, 2026 &middot; via Psychology Today</p>
 

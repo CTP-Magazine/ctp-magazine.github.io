@@ -9,6 +9,11 @@ original_url: "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZUFFeU1ybEh2
 site: "https://news.google.com/search?q=archaeology&hl=en-US&gl=US&ceid=US:en"
 teaser: "536 Archaeology News Online Magazine"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ice-age-cave-floor-in-spain-reveals-how-people-lived-and-ate-8829a3fe/Ice-Age-mammals.jpg"
+image_credit: "After Capitan and Breuil"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AIce_Age_mammals.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=archaeology&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 17, 2026 &middot; via Google News — archaeology</p>
 

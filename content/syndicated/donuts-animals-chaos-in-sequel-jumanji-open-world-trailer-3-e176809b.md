@@ -9,6 +9,11 @@ original_url: "https://www.firstshowing.net/2026/donuts-animals-chaos-in-sequel-
 site: "https://www.firstshowing.net/"
 teaser: "\"If we don't win the game, there won't be a home to go back to – no reset, no second chance.\" Is everyone ready for more Jumanji humor? In theaters at Christmastime next week! Sony Pictures revealed their third and final trailer for Jumanji: Open World, the third and final (hopefully) live-action …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/donuts-animals-chaos-in-sequel-jumanji-open-world-trailer-3-e176809b/jumanjiopenfinalxmasbigpostw2.jpg"
+image_credit: "FirstShowing.net"
+image_license: "Source image"
+image_source_url: "https://www.firstshowing.net/2026/donuts-animals-chaos-in-sequel-jumanji-open-world-final-trailer/"
+image_source_label: "FirstShowing.net"
 ---
 <p class="synd-byline">From <a href="https://www.firstshowing.net/">FirstShowing.net</a> &middot; December 17, 2026 &middot; via FirstShowing.net</p>
 

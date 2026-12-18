@@ -9,6 +9,11 @@ original_url: "https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is
 site: "https://bitcoinmagazine.com/.rss/full/"
 teaser: "2987 2988 2989 Bitcoin journalist and Fedi content producer Frank Corva explains why the Bitcoin community feels like it is in an existential crisis. This post 2990 first appeared on 2991 and is written by 2992."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/bitcoin-s-existential-crisis-is-a-buying-opportunity-frank-c-3fce792f/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva-Rx_RkcfdUjc.jpg"
+image_credit: "Bitcoin Magazine"
+image_license: "Source image"
+image_source_url: "https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva"
+image_source_label: "Bitcoin Magazine"
 ---
 <p class="synd-byline">From <a href="https://bitcoinmagazine.com/.rss/full/">Bitcoin Magazine</a> &middot; December 17, 2026 &middot; via Bitcoin Magazine</p>
 

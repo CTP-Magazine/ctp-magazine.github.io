@@ -9,6 +9,11 @@ original_url: "https://www.flyingmag.com/flexjet-1st-delivery-embraer-praetor-50
 site: "https://www.flyingmag.com/"
 teaser: "Private jet operator is fleet launch customer for both next-generation business jets, unveiled in February."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/flexjet-takes-delivery-of-first-embraer-praetor-500e-46bd74e4/Flexjet-Praetor-500E-2.jpg"
+image_credit: "Flying Media"
+image_license: "Source image"
+image_source_url: "https://www.flyingmag.com/flexjet-1st-delivery-embraer-praetor-500e-jet/"
+image_source_label: "Flying Media"
 ---
 <p class="synd-byline">From <a href="https://www.flyingmag.com/">Flying Media</a> &middot; December 17, 2026 &middot; via Flying Magazine</p>
 

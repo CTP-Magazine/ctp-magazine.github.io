@@ -9,6 +9,11 @@ original_url: "https://www.purexbox.com/news/2026/12/itll-make-people-afraid-of-
 site: "https://www.purexbox.com/"
 teaser: "Yet he insists scaredy-cats can still play it. There's a fool's chance we're just weeks away from learning more about Hideo Kojima's upcoming horror game, 3113. The legendary creator of 3114 and 3115 is notorious for keeping his cards close to his chest during development, so details about …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/it-ll-make-people-afraid-of-the-sound-of-knocking-hideo-koji-5df1f5a9/1280x720.jpg"
+image_credit: "Pure Xbox"
+image_license: "Source image"
+image_source_url: "https://www.purexbox.com/news/2026/12/itll-make-people-afraid-of-the-sound-of-knocking-hideo-kojima-says-od-is-entering-polishing-phase"
+image_source_label: "Pure Xbox"
 ---
 <p class="synd-byline">From <a href="https://www.purexbox.com/">Pure Xbox</a> &middot; December 17, 2026 &middot; via Pure Xbox</p>
 

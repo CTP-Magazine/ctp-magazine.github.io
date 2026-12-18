@@ -9,6 +9,11 @@ original_url: "https://www.laphamsquarterly.org/roundtable/dreams-better-life"
 site: "https://www.laphamsquarterly.org/"
 teaser: "The dissident science of ignoring reality."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/dreams-of-a-better-life-cc8c9aa7/I-dream-of-a-better-world-graffiti.jpg"
+image_credit: "An antifascist and anarchist in France (https://www.tiktok.com/@melou671)"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AI_dream_of_a_better_world_graffiti.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.laphamsquarterly.org/">Lapham&#x27;s Quarterly</a> &middot; via Lapham&#x27;s Quarterly</p>
 

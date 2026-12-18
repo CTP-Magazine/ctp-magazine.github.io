@@ -9,6 +9,11 @@ original_url: "https://dzone.com/articles/a2a-agent-communication"
 site: "https://feeds.dzone.com/"
 teaser: "AI-assisted coding started with tools like GitHub Copilot, which completed the line you were typing, and chat assistants like ChatGPT, which you could ask about your code. They became far more useful once models could call tools: read a file, run the tests, query the issue tracker. At first every …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a2a-in-action-agents-from-three-teams-vet-one-dependency-ce1a87a1/38-Open-Source-Day-Prashant-Mishra-Google-Antigravity-Slide-1.jpg"
+image_credit: "Gkm563"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A38_Open_Source_Day_Prashant_Mishra_Google_Antigravity_Slide_1.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://feeds.dzone.com/">DZone</a> &middot; December 17, 2026 &middot; via DZone</p>
 

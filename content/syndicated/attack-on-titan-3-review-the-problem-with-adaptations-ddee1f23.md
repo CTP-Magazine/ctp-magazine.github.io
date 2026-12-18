@@ -9,6 +9,11 @@ original_url: "https://gameinformer.com/review/attack-on-titan-3/the-problem-wit
 site: "https://www.gameinformer.com/"
 teaser: "Reviewed on: PlayStation 5 Platform: PlayStation 5, Xbox Series X/S, PC Publisher: Koei Tecmo Developer: Koei Tecmo Release: December 10, 2026 Rating: Mature It's a tall order to adapt anything into a video game. It's a Titan-sized order to adapt Attack on Titan, one of the best stories in anime, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/attack-on-titan-3-review-the-problem-with-adaptations-ddee1f23/Attack-on-Titan-cosplayers-at-PF34-20210501c.jpg"
+image_credit: "玄史生"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAttack_on_Titan_cosplayers_at_PF34_20210501c.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.gameinformer.com/">Game Informer</a> &middot; December 17, 2026 &middot; via Game Informer</p>
 

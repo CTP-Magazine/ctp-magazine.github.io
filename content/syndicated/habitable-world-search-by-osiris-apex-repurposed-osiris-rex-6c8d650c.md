@@ -9,6 +9,11 @@ original_url: "https://astrobiology.com/2026/12/17/habitable-world-search-by-osi
 site: "https://astrobiology.com/"
 teaser: "[University of Arizona] Light reflected from shimmering seas of exoplanets could signal habitability. Scientists tested the technique by turning the robotic gaze of NASA's OSIRIS-APEX spacecraft to Earth. The results […]"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/habitable-world-search-by-osiris-apex-repurposed-osiris-rex-6c8d650c/Habitable.jpg"
+image_credit: "Astrobiology Web"
+image_license: "Source image"
+image_source_url: "https://astrobiology.com/2026/12/17/habitable-world-search-by-osiris-apex-repurposed-osiris-rex/"
+image_source_label: "Astrobiology Web"
 ---
 <p class="synd-byline">From <a href="https://astrobiology.com/">Astrobiology Web</a> &middot; December 17, 2026 &middot; via Astrobiology Magazine</p>
 

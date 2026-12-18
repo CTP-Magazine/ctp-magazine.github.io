@@ -9,6 +9,11 @@ original_url: "https://www.dexerto.com/entertainment/influencers-fake-robbery-pr
 site: "https://www.dexerto.com/"
 teaser: "An influencer attempting to film a fake robbery on a subway in Brazil got more than he bargained for when an off-duty police officer pulled a gun on him."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/influencer-s-fake-robbery-prank-backfires-as-off-duty-cop-pu-b0ca45f6/instagram-prankster-gun-offduty-cop.jpg"
+image_credit: "Dexerto"
+image_license: "Source image"
+image_source_url: "https://www.dexerto.com/entertainment/influencers-fake-robbery-prank-backfires-as-off-duty-cop-pulls-gun-on-him-3437830/"
+image_source_label: "Dexerto"
 ---
 <p class="synd-byline">From <a href="https://www.dexerto.com/">Dexerto</a> &middot; December 17, 2026 &middot; via Dexerto</p>
 

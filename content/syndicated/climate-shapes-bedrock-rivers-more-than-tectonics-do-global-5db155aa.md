@@ -9,6 +9,11 @@ original_url: "https://phys.org/news/2026-12-climate-bedrock-rivers-tectonics-gl
 site: "https://phys.org/earth-news/"
 teaser: "New research suggests that the bedrock rivers that carve through the world's hills and mountains are mainly shaped by climate rather than tectonics."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/climate-shapes-bedrock-rivers-more-than-tectonics-do-global-5db155aa/NOAA-Satellites-29832073925-.jpg"
+image_credit: "NOAASatellites"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ANOAA_Satellites_%2829832073925%29.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://phys.org/earth-news/">Science X</a> &middot; December 17, 2026 &middot; via Phys.org — Earth News</p>
 

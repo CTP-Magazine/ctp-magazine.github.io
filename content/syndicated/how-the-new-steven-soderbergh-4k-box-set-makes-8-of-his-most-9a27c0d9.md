@@ -9,6 +9,11 @@ original_url: "https://www.indiewire.com/features/interviews/steven-soderbergh-4
 site: "https://www.indiewire.com/"
 teaser: "Soderbergh's longtime sound editor, re-recording mixer, and archivist Larry Blake discusses his work remastering seven — with an asterisk — of the director's best movies for the superb new \"Soderbergh's 7*\" 4K UHD boxed set."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-the-new-steven-soderbergh-4k-box-set-makes-8-of-his-most-9a27c0d9/Schizopolis_Still_01.06.15.15-1.jpg"
+image_credit: "IndieWire"
+image_license: "Source image"
+image_source_url: "https://www.indiewire.com/features/interviews/steven-soderbergh-4k-box-set-remastered-movies-1235237191/"
+image_source_label: "IndieWire"
 ---
 <p class="synd-byline">From <a href="https://www.indiewire.com/">IndieWire</a> &middot; December 17, 2026 &middot; via IndieWire</p>
 

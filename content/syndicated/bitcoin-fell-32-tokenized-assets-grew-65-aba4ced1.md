@@ -9,6 +9,11 @@ original_url: "https://www.theblock.co/newsletters/tokenization-briefing/2026-12
 site: "https://www.theblock.co/"
 teaser: "The SEC Sets a Two-Year Course for Tokenized Markets The SEC's top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Division of Trading and Markets, told a Dec 9 policy summit that his agenda centers on two parts of the market. He advocated …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/bitcoin-fell-32-tokenized-assets-grew-65-aba4ced1/20230606_GeneralFeaturedImage.jpg"
+image_credit: "The Block"
+image_license: "Source image"
+image_source_url: "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688"
+image_source_label: "The Block"
 ---
 <p class="synd-byline">From <a href="https://www.theblock.co/">The Block</a> &middot; December 17, 2026 &middot; via The Block</p>
 

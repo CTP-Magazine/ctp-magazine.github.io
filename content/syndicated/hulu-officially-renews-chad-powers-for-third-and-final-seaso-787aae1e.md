@@ -9,6 +9,11 @@ original_url: "https://www.tvline.com/2349121/chad-powers-renewed-final-season-3
 site: "https://tvline.com/"
 teaser: "Glen Powell's sports comedy Chad Powers will be back for one last season at Hulu - get details."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/hulu-officially-renews-chad-powers-for-third-and-final-seaso-787aae1e/l-intro-1793046069.jpg"
+image_credit: "TVLine"
+image_license: "Source image"
+image_source_url: "https://www.tvline.com/2349121/chad-powers-renewed-final-season-3-ending-glen-powell/"
+image_source_label: "TVLine"
 ---
 <p class="synd-byline">From <a href="https://tvline.com/">TVLine</a> &middot; December 17, 2026 &middot; via TVLine</p>
 

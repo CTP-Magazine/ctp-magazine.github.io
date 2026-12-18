@@ -906,6 +906,115 @@ def existing_images(out_path: Path) -> dict:
     return found
 
 
+def merge_cumulative(articles, out_path):
+    """Keep articles.json cumulative (Dec 17, 2026 night fix).
+
+    The aggregator capped the index at the newest 300 feed items and
+    overwrote articles.json with only those — all imageless, because
+    uncleared feed images are blanked and the backfill attaches images
+    to the syndicated .md pages, not to these entries. The front page
+    therefore showed 287 articles with zero images while thousands of
+    published pages (most with images) existed. Merge in (1) every
+    previous articles.json entry and (2) an entry for every syndicated
+    .md page, deduped by link and normalised title, newest first.
+    New feed entries win on conflict, but inherit an image from the
+    merged entry when they have none.
+    """
+    def norm_title(t):
+        return re.sub(r"[^a-z0-9]+", " ", (t or "").lower()).strip()
+
+    by_link = {}
+    by_title = {}
+    for a in articles:
+        if a.get("link"):
+            by_link[a["link"]] = a
+        by_title[norm_title(a.get("title"))] = a
+
+    extra = []
+    try:
+        for a in json.loads(Path(out_path).read_text(encoding="utf-8")):
+            if isinstance(a, dict) and a.get("title"):
+                extra.append(a)
+    except Exception:
+        pass
+    synd = BASE / "content" / "syndicated"
+    try:
+        for md in synd.glob("*.md"):
+            head = md.read_text(encoding="utf-8", errors="ignore")[:3000]
+            def field(name, head=head):
+                m = re.search(rf'^{name}: "(.*)"$', head, re.M)
+                if m:
+                    return m.group(1)
+                m = re.search(rf"^{name}: (\S+)$", head, re.M)
+                return m.group(1) if m else ""
+            title, link = field("title"), field("original_url")
+            if not title or not link:
+                continue
+            extra.append({
+                "title": title,
+                "link": link,
+                "magazine_url":
+                    f"https://ctp-magazine.github.io/syndicated/{md.stem}/",
+                "source": field("publisher"),
+                "publisher": field("publisher"),
+                "feed": field("feed"),
+                "topic": {
+                    "aggregator": "Science & the Future",
+                    "general": "Science & the Future",
+                    "consciousness": "Consciousness",
+                    "space": "Space & Astronomy",
+                    "technology-ai": "Technology & AI",
+                    "ufo": "UFOs & UAPs (CTPcraft)",
+                    "environment-climate": "Environment & Climate",
+                    "nbic": "NBIC",
+                    "mindfulness": "Mindfulness",
+                    "oceans-marine": "Oceans & Marine",
+                    "arts-culture": "Arts & Culture",
+                    "philosophy-ethics": "Philosophy & Ethics",
+                    "energy-sustainability": "Energy & Sustainability",
+                    "archaeology-ancient-history":
+                        "Archaeology & Ancient History",
+                    "physics": "Physics & Preprints",
+                    "futurism-transhumanism": "Futurism & Transhumanism",
+                    "health-wellness": "Health & Wellness",
+                    "contemporary-spirituality":
+                        "Contemporary Spirituality",
+                    "nature-wildlife": "Nature & Wildlife",
+                }.get(field("topic"), field("topic")
+                      or "Science & the Future"),
+                "date": field("date"),
+                "excerpt": field("teaser"),
+                "terms": "excerpt",
+                "attribution": f"Credit {field('publisher')} + link",
+                "image": field("image"),
+                "image_usable": bool(field("image")),
+                "image_credit": field("image_credit"),
+                "image_license": field("image_license"),
+                "image_source_url": field("image_source_url"),
+                "image_source_label": field("image_source_label"),
+                "image_hero_eligible": False,
+            })
+    except Exception:
+        pass
+
+    merged = list(articles)
+    for a in extra:
+        hit = by_link.get(a.get("link")) or by_title.get(norm_title(a.get("title")))
+        if hit is not None:
+            if a.get("image") and not hit.get("image"):
+                for k in ("image", "image_credit", "image_license",
+                          "image_source_url", "image_source_label"):
+                    if a.get(k):
+                        hit[k] = a[k]
+                hit["image_usable"] = True
+            continue
+        by_link[a.get("link")] = a
+        by_title[norm_title(a.get("title"))] = a
+        merged.append(a)
+    merged.sort(key=lambda e: e.get("date", ""), reverse=True)
+    return merged[:8000]
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="CTP Magazine RSS aggregator")
     ap.add_argument("--feeds", default=str(FEEDS_MD))
@@ -1059,6 +1168,9 @@ def main() -> int:
                 "date_checked": checked,
             })
 
+    articles = merge_cumulative(articles, Path(args.out))
+    print(f"Cumulative index: {len(articles)} articles, "
+          f"{sum(1 for a in articles if a.get('image'))} with images")
     Path(args.out).write_text(
         json.dumps(articles, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8")

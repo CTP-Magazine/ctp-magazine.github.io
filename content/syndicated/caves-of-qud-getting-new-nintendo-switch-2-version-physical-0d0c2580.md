@@ -9,6 +9,11 @@ original_url: "https://nintendoeverything.com/caves-of-qud-getting-new-nintendo-
 site: "https://nintendoeverything.com/"
 teaser: "September 30: Caves of Qud was previously released on Nintendo Switch, but a new Switch 2 version has now been announced. A release date wasn't provided. Caves of Qud will offer the same science fantasy roguelike epic adventure gameplay on Nintendo Switch 2. However, it's unclear what this version …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/caves-of-qud-getting-new-nintendo-switch-2-version-physical-0d0c2580/Caves-of-Qud-Sw-2.jpg"
+image_credit: "Nintendo Everything"
+image_license: "Source image"
+image_source_url: "https://nintendoeverything.com/caves-of-qud-getting-new-nintendo-switch-2-version-physical-release-confirmed/"
+image_source_label: "Nintendo Everything"
 ---
 <p class="synd-byline">From <a href="https://nintendoeverything.com/">Nintendo Everything</a> &middot; December 17, 2026 &middot; via Nintendo Everything</p>
 

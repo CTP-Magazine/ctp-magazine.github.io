@@ -9,6 +9,11 @@ original_url: "https://unchainedcrypto.com/justin-drake-says-ethereum-foundation
 site: "https://unchainedcrypto.com/"
 teaser: "The Ethereum Foundation researcher told an institutional webinar not to panic, but said large holders with exposed keys and Tornado Cash users should move funds soon."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/justin-drake-says-ethereum-foundation-team-has-an-unreleased-46ba6457/2026-12-17-ethereum-institutional-pqai-drake.jpg"
+image_credit: "Unchained"
+image_license: "Source image"
+image_source_url: "https://unchainedcrypto.com/justin-drake-says-ethereum-foundation-team-has-an-unreleased-elliptic-curve-attack/"
+image_source_label: "Unchained"
 ---
 <p class="synd-byline">From <a href="https://unchainedcrypto.com/">Unchained</a> &middot; December 17, 2026 &middot; via Unchained</p>
 

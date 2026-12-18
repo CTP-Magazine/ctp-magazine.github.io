@@ -9,6 +9,11 @@ original_url: "https://www.defensenews.com/video/2026/12/17/congress-passes-swee
 site: "https://www.defensenews.com/"
 teaser: "The House passed the Major Richard Star Take Care of America's Veterans Act with a vote of 372-51, clearing the measure for President Trump's signature."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/congress-passes-sweeping-veterans-benefits-bill-58cae805/US_Capitol_1920x1080.jpg"
+image_credit: "Sightline Media"
+image_license: "Source image"
+image_source_url: "https://www.defensenews.com/video/2026/12/17/congress-passes-sweeping-veterans-benefits-bill/"
+image_source_label: "Sightline Media"
 ---
 <p class="synd-byline">From <a href="https://www.defensenews.com/">Sightline Media</a> &middot; December 17, 2026 &middot; via Defense News</p>
 

@@ -9,6 +9,11 @@ original_url: "https://gizmodo.com/after-starting-a-weight-loss-drug-a-man-could
 site: "https://gizmodo.com/"
 teaser: "A recent case report illustrates how GLP-1 use can contribute to dangerous and potentially life-threatening nutritional deficiencies."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/after-starting-a-weight-loss-drug-a-man-couldn-t-stop-vomiti-d52aa048/The-propellers-just-starting-the-weight-not-yet-dropped-LCCN2002721852.jpg"
+image_credit: "Miscellaneous Items in High Demand, PPOC, Library of Congress"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AThe_propellers_just_starting%2C_the_weight_not_yet_dropped_LCCN2002721852.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://gizmodo.com/">Gizmodo</a> &middot; December 17, 2026 &middot; via Gizmodo</p>
 

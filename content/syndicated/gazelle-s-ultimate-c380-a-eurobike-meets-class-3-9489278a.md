@@ -9,6 +9,11 @@ original_url: "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-
 site: "https://arstechnica.com/"
 teaser: "Is it worth putting some extra power into a standard commuter bike package?"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/gazelle-s-ultimate-c380-a-eurobike-meets-class-3-9489278a/IMG_2111-1152x648.jpg"
+image_credit: "Ars Technica (Condé Nast)"
+image_license: "Source image"
+image_source_url: "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/"
+image_source_label: "Ars Technica (Condé Nast)"
 ---
 <p class="synd-byline">From <a href="https://arstechnica.com/">Ars Technica (Condé Nast)</a> &middot; December 17, 2026 &middot; via Ars Technica</p>
 

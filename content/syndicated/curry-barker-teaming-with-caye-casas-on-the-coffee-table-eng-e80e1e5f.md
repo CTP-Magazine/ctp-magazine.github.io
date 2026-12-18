@@ -9,6 +9,11 @@ original_url: "https://deadline.com/2026/12/curry-barker-the-coffee-table-englis
 site: "https://deadline.com/"
 teaser: "EXCLUSIVE: Curry Barker, the filmmaker behind this year's horror sensation Obsession, is teaming with Spanish filmmaker Caye Casas and A24 to develop an English-language remake of The Coffee Table (La Mesita del Comedor), the darkly comedic 2022 horror film from Casas. We understand that Casas will …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/curry-barker-teaming-with-caye-casas-on-the-coffee-table-eng-e80e1e5f/BFI-Presents-Obsession-QA-With-Curry-Barker-1000.jpg"
+image_credit: "Deadline"
+image_license: "Source image"
+image_source_url: "https://deadline.com/2026/12/curry-barker-the-coffee-table-english-remake-a24-caye-casas-1237253297/"
+image_source_label: "Deadline"
 ---
 <p class="synd-byline">From <a href="https://deadline.com/">Deadline</a> &middot; December 17, 2026 &middot; via Deadline</p>
 

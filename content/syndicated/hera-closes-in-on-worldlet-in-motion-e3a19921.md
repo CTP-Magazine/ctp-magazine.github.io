@@ -9,6 +9,11 @@ original_url: "https://phys.org/news/2026-12-hera-worldlet-motion.html"
 site: "https://phys.org/space-news/"
 teaser: "The smaller Dimorphos, 151 m (495 feet) in diameter, orbits about a kilometer (0.6 miles) away from the main body, Didymos, which is 730 m (2,400 feet) in diameter. ESA's Hera spacecraft was about 17 km (11 miles) away when it took this monochrome Asteroid Framing Camera image on Dec. 13, providing …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/hera-closes-in-on-worldlet-in-motion-e3a19921/Medical-complications-of-obesity.jpg"
+image_credit: "CDC"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMedical_complications_of_obesity.png"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://phys.org/space-news/">Science X</a> &middot; December 17, 2026 &middot; via Phys.org — Space News</p>
 

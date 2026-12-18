@@ -9,6 +9,11 @@ original_url: "https://www.geekwire.com/2026/aws-discloses-role-in-openai-contai
 site: "https://www.geekwire.com/"
 teaser: "Amazon Web Services says it helped OpenAI test whether its most powerful AI models could break out of the AWS systems where they're trained. In early rounds, agents reached an outside target, AWS told GeekWire. By the final rounds, they couldn't reach it. 2727"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/aws-discloses-role-in-openai-containment-testing-amid-broade-fbeccb39/EOD-airmen-train-with-robot-technology-120723-F-GR962-206.jpg"
+image_credit: "Staff Sgt. Stefanie Torres"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AEOD_airmen_train_with_robot_technology_120723-F-GR962-206.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.geekwire.com/">GeekWire</a> &middot; December 17, 2026 &middot; via GeekWire</p>
 

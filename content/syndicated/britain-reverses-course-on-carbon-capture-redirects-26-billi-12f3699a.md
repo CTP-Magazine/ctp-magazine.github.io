@@ -9,6 +9,11 @@ original_url: "https://oilprice.com/Latest-Energy-News/World-News/Britain-Revers
 site: "https://oilprice.com/"
 teaser: "Britain is pulling £20 billion ($26 billion) in planned funding from carbon capture projects and redirecting it to public housing, reversing a major part of its energy policy just two years after committing billions to make the country a global leader in the technology. Prime Minister Andy Burnham …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/britain-reverses-course-on-carbon-capture-redirects-26-billi-12f3699a/2026-12-17_xvnarwspqm.jpg"
+image_credit: "Oilprice.com"
+image_license: "Source image"
+image_source_url: "https://oilprice.com/Latest-Energy-News/World-News/Britain-Reverses-Course-on-Carbon-Capture-Redirects-26-Billion-to-Housing.html"
+image_source_label: "Oilprice.com"
 ---
 <p class="synd-byline">From <a href="https://oilprice.com/">Oilprice.com</a> &middot; December 17, 2026 &middot; via Oilprice.com</p>
 

@@ -9,6 +9,11 @@ original_url: "https://www.firstshowing.net/2026/exclusive-teaser-for-a-safe-dis
 site: "https://www.firstshowing.net/"
 teaser: "\"I don't want this to be the last time we see each other…\" \"It won't be.\" FS is proud to exclusively debut the first teaser trailer for Drafthouse Films and Vortex Media's survival thriller film titled A Safe Distance, a Canadian indie survival film from filmmaker Gloria Mercer. This initially …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/exclusive-teaser-for-a-safe-distance-survival-starring-betha-573b4c29/asafedistancepostermainbigtw2.jpg"
+image_credit: "FirstShowing.net"
+image_license: "Source image"
+image_source_url: "https://www.firstshowing.net/2026/exclusive-teaser-for-a-safe-distance-survival-starring-bethany-brown/"
+image_source_label: "FirstShowing.net"
 ---
 <p class="synd-byline">From <a href="https://www.firstshowing.net/">FirstShowing.net</a> &middot; December 17, 2026 &middot; via FirstShowing.net</p>
 

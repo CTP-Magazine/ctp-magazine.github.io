@@ -9,6 +9,11 @@ original_url: "https://www.artforum.com/news/aric-chen-to-exit-zaha-hadid-founda
 site: "https://www.artforum.com/"
 teaser: "The Zaha Hadid Foundation has announced the departure of director Aric Chen. Chen, an American curator and writer whose role at the London-based foundation began in July 2025, will step down on December 18. In a statement Chen said: \"It has been a great honor to serve as director of the foundation …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/aric-chen-exits-zaha-hadid-foundation-dd21f091/Aric_Chen_Q131555886.jpg"
+image_credit: "Artforum"
+image_license: "Source image"
+image_source_url: "https://www.artforum.com/news/aric-chen-to-exit-zaha-hadid-foundation-1234766175/"
+image_source_label: "Artforum"
 ---
 <p class="synd-byline">From <a href="https://www.artforum.com/">Artforum</a> &middot; December 17, 2026 &middot; via Artforum</p>
 

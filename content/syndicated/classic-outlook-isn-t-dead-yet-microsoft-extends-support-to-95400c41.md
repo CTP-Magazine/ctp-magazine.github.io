@@ -9,6 +9,11 @@ original_url: "https://www.pcworld.com/article/3316348/microsoft-backs-down-clas
 site: "https://www.pcworld.com/"
 teaser: "Classic Outlook is here to stay… at least until 2035. That's because Microsoft finally caved in to user demands. This means the planned mandatory migration in March 2027 is no longer happening. According to a 2668 in the Microsoft 365 Admin Center (MC1594989 – Microsoft Outlook for Windows: …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/classic-outlook-isn-t-dead-yet-microsoft-extends-support-to-95400c41/3286960-0-04564900-1794860848-4_dcbd3d.jpg"
+image_credit: "PCWorld"
+image_license: "Source image"
+image_source_url: "https://www.pcworld.com/article/3316348/microsoft-backs-down-classic-outlook-will-remain-in-use-until-2035.html"
+image_source_label: "PCWorld"
 ---
 <p class="synd-byline">From <a href="https://www.pcworld.com/">PCWorld</a> &middot; December 17, 2026 &middot; via PCWorld</p>
 

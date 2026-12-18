@@ -9,6 +9,11 @@ original_url: "https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsole
 site: "https://www.macrumors.com/"
 teaser: "Apple today added two iPhones to its 2739. The iPhone 6s Plus and the iPhone XS Max are now considered obsolete and are no longer eligible for service. A device is added to the vintage list when it's been five years since it was last distributed for sale, and the obsolete list at the seven-year …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/iphone-6s-plus-and-iphone-xs-max-now-obsolete-c10cac67/iPhone-XS-Max-Black-Background.jpg"
+image_credit: "MacRumors"
+image_license: "Source image"
+image_source_url: "https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsolete/"
+image_source_label: "MacRumors"
 ---
 <p class="synd-byline">From <a href="https://www.macrumors.com/">MacRumors</a> &middot; December 17, 2026 &middot; via MacRumors</p>
 

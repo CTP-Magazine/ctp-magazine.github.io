@@ -9,6 +9,11 @@ original_url: "https://kotaku.com/injustice-3-characters-release-date-roster-tra
 site: "https://kotaku.com/"
 teaser: "NetherRealm is heading back to the DC universe next year"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/everything-we-know-about-injustice-3-e5df3d00/Everything-you-need-to-know-about-Hyphens-.jpg"
+image_credit: "Smsonger914"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AEverything_you_need_to_know_about_Hyphens%21.png"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://kotaku.com/">Kotaku</a> &middot; December 17, 2026 &middot; via Kotaku</p>
 

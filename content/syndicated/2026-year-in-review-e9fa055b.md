@@ -9,6 +9,11 @@ original_url: "https://www.caltech.edu/about/news/2026-year-in-review"
 site: "https://www.caltech.edu/news/"
 teaser: "A year in which Caltech scientists, engineers, academics, and students make headline-grabbing discoveries and advances is, well, just another year at Caltech. And yet, by any standards, 2026 featured a remarkable array of breakthroughs from the Institute: breathtaking new images of the cosmos; a …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/2026-year-in-review-e9fa055b/2026-Year-in-Review-Breakthroughs-Car.37a663a9.width-600.jpg"
+image_credit: "Caltech"
+image_license: "Source image"
+image_source_url: "https://www.caltech.edu/about/news/2026-year-in-review"
+image_source_label: "Caltech"
 ---
 <p class="synd-byline">From <a href="https://www.caltech.edu/news/">Caltech</a> &middot; December 17, 2026 &middot; via Caltech News</p>
 

@@ -9,6 +9,11 @@ original_url: "https://thenewstack.io/hydrolix-searchable-security-data/"
 site: "https://thenewstack.io/"
 teaser: "Hydrolix Field CISO Matteo Rebeschini explains why affordable access to historical security data is becoming essential to effective threat detection, incident investigation, and agentic security operations."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/hydrolix-wants-to-give-ai-security-agents-a-longer-searchabl-cad99495/COMPUTER-CONTROL-EQUIPMENT-IN-HYBRID-COMPUTATION-CENTER-NARA-17470801.jpg"
+image_credit: "Martin Brown"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACOMPUTER_CONTROL_EQUIPMENT_IN_HYBRID_COMPUTATION_CENTER_-_NARA_-_17470801.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://thenewstack.io/">The New Stack</a> &middot; December 17, 2026 &middot; via The New Stack</p>
 

@@ -9,6 +9,11 @@ original_url: "https://www.macrumors.com/2026/12/17/apple-seeds-first-ios-27-4-p
 site: "https://www.macrumors.com/"
 teaser: "Apple today seeded the first betas of iOS 27.4, iPadOS 27.4, 2744 27.4, tvOS 27.4, and watchOS 27.4. The new software comes two days after Apple released the betas for developers. iOS 27.4 is a smaller update with limited new features. It introduces a new Safari Image Search option for uploading …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/first-ios-27-4-and-macos-golden-gate-27-4-public-betas-now-a-ba30919e/iOS-27.4-General-Feature.jpg"
+image_credit: "MacRumors"
+image_license: "Source image"
+image_source_url: "https://www.macrumors.com/2026/12/17/apple-seeds-first-ios-27-4-public-beta/"
+image_source_label: "MacRumors"
 ---
 <p class="synd-byline">From <a href="https://www.macrumors.com/">MacRumors</a> &middot; December 17, 2026 &middot; via MacRumors</p>
 

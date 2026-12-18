@@ -9,6 +9,11 @@ original_url: "https://www.destructoid.com/best-players-for-fc-27-overlap-expres
 site: "https://www.destructoid.com/"
 teaser: "From the sides!"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/best-players-for-fc-27-overlap-express-evolution-eb5d95e7/EOD-airmen-train-with-robot-technology-120723-F-GR962-206.jpg"
+image_credit: "Staff Sgt. Stefanie Torres"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AEOD_airmen_train_with_robot_technology_120723-F-GR962-206.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.destructoid.com/">Destructoid</a> &middot; December 17, 2026 &middot; via Destructoid</p>
 
