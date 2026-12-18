@@ -9,6 +9,11 @@ original_url: "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo
 site: "https://electrek.co/"
 teaser: "Tesla says its driverless \"Robotaxi\" fleet has injured zero people. Count its crashes the way Waymo counts its own, and Tesla has two injury crashes. That puts the two companies at practically the same rate: 0.64 injury crashes per million miles for Tesla and 0.63 for Waymo. But Waymo has 339 …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/tesla-claims-zero-robotaxi-injuries-but-waymo-s-rules-would-ccfa400e/tesla-cybercab-waymo-ojai-robotaxi-safety.jpg"
+image_credit: "Electrek"
+image_license: "Source image"
+image_source_url: "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/"
+image_source_label: "Electrek"
 ---
 <p class="synd-byline">From <a href="https://electrek.co/">Electrek</a> &middot; December 17, 2026 &middot; via Electrek</p>
 

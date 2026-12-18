@@ -9,6 +9,11 @@ original_url: "https://www.pcworld.com/article/3313432/rtx-spark-laptops-are-bui
 site: "https://www.pcworld.com/"
 teaser: "Find your RTX Spark laptop One laptop for editing, running AI, and gaming 2655 (function () {document.querySelector(\"#sticky-promo-block a\").addEventListener(\"click\", function(e) {const debug = document.location.host.search(/lndo.site|go-vip.net/)!== -1; const text = …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/rtx-spark-laptops-are-built-for-creating-local-ai-and-gaming-d6f4effd/3313432-0-01374500-1797535826-1-NVIDIA-RTX-Spark-Launch-Key-Visual-blog.jpg"
+image_credit: "PCWorld"
+image_license: "Source image"
+image_source_url: "https://www.pcworld.com/article/3313432/rtx-spark-laptops-are-built-for-creating-local-ai-and-gaming-heres-how.html"
+image_source_label: "PCWorld"
 ---
 <p class="synd-byline">From <a href="https://www.pcworld.com/">PCWorld</a> &middot; December 17, 2026 &middot; via PCWorld</p>
 

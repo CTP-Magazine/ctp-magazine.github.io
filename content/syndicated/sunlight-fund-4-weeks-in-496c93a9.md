@@ -9,6 +9,11 @@ original_url: "https://www.lesswrong.com/posts/xPerFCDkQskDgcoCs/sunlight-fund-4
 site: "https://www.lesswrong.com/"
 teaser: "We recently 1805, a new fund for AI safety grants. Sunlight aims to be fast (<1 week turnaround), transparent (proposals and grant rationales in public), and early-stage (for projects that are just starting out.) Over 4 weeks, we've given out $122k across 13 grants. At this rate, we can operate …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/sunlight-fund-4-weeks-in-496c93a9/EOD-airmen-train-with-robot-technology-120723-F-GR962-206.jpg"
+image_credit: "Staff Sgt. Stefanie Torres"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AEOD_airmen_train_with_robot_technology_120723-F-GR962-206.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.lesswrong.com/">LessWrong</a> &middot; December 17, 2026 &middot; via LessWrong</p>
 

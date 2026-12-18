@@ -9,6 +9,11 @@ original_url: "https://www.utilitydive.com/news/states-file-ferc-complaint-over-
 site: "https://www.utilitydive.com/"
 teaser: "Mary Yang, an energy lawyer who previously worked as external counsel for PJM, told Utility Dive that regulators would likely be receptive to the states' arguments, but the filing could also be part of a negotiation strategy."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/states-file-ferc-complaint-over-pjm-governance-citing-permit-67e29b9c/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTY3ODQ4MjQ5LmpwZw.jpg"
+image_credit: "Utility Dive (Informa)"
+image_license: "Source image"
+image_source_url: "https://www.utilitydive.com/news/states-file-ferc-complaint-over-pjm-governance-citing-permitting-reform-law/886137/"
+image_source_label: "Utility Dive (Informa)"
 ---
 <p class="synd-byline">From <a href="https://www.utilitydive.com/">Utility Dive (Informa)</a> &middot; December 17, 2026 &middot; via Utility Dive</p>
 

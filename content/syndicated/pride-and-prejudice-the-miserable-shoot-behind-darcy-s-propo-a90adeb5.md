@@ -9,6 +9,11 @@ original_url: "https://collider.com/video/pride-and-prejudice-the-miserable-shoo
 site: "https://collider.com/"
 teaser: "Netflix's Pride and Prejudice brings Jane Austen's beloved romance to life with extraordinary attention to detail, but filming Elizabeth Bennet and Mr. Darcy's story wasn't always romantic. From unbearable heat and a flea-infested filming location to an accidental callback to Colin Firth's iconic …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/pride-and-prejudice-the-miserable-shoot-behind-darcy-s-propo-a90adeb5/collider-scripted-hosted-pride-and-prejudice-01.jpg"
+image_credit: "Collider"
+image_license: "Source image"
+image_source_url: "https://collider.com/video/pride-and-prejudice-the-miserable-shoot-behind-darcy-s-proposal/"
+image_source_label: "Collider"
 ---
 <p class="synd-byline">From <a href="https://collider.com/">Collider</a> &middot; December 17, 2026 &middot; via Collider</p>
 

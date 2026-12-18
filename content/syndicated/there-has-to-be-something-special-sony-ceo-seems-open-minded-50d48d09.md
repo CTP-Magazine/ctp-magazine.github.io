@@ -9,6 +9,11 @@ original_url: "https://www.pushsquare.com/news/2026/12/there-has-to-be-something
 site: "https://www.pushsquare.com/"
 teaser: "\"People are drawn to the stories of the artists\". Sony is increasingly positioning itself as an entertainment company, and you'd hope it would understand the importance of human creativity as a result. In an 3065 with Mizuho Securities analyst Yasuo Nakane, CEO Hiroki Totoki seemed open-minded …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/there-has-to-be-something-special-sony-ceo-seems-open-minded-50d48d09/Something-Special-For-Someone-Special-main-menu-alert.jpg"
+image_credit: "Valve Corporation / Tabs"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASomething_Special_For_Someone_Special_main_menu_alert.png"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.pushsquare.com/">Push Square</a> &middot; December 17, 2026 &middot; via Push Square</p>
 

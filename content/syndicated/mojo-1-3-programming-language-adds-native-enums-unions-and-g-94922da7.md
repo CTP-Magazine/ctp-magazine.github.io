@@ -9,6 +9,11 @@ original_url: "https://linuxiac.com/mojo-1-3-programming-language-released-with-
 site: "https://linuxiac.com/"
 teaser: "Mojo 1.3 adds native enums, unions, pattern matching, guard statements, improved memory safety, typed exception handling, and faster compilation."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/mojo-1-3-programming-language-adds-native-enums-unions-and-g-94922da7/mojo13.jpg"
+image_credit: "Linuxiac"
+image_license: "Source image"
+image_source_url: "https://linuxiac.com/mojo-1-3-programming-language-released-with-pattern-matching/"
+image_source_label: "Linuxiac"
 ---
 <p class="synd-byline">From <a href="https://linuxiac.com/">Linuxiac</a> &middot; December 17, 2026 &middot; via Linuxiac</p>
 

@@ -9,6 +9,11 @@ original_url: "https://www.theverge.com/ai-artificial-intelligence/1058421/anthr
 site: "https://www.theverge.com/"
 teaser: "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/you-can-use-claude-to-dictate-text-in-other-apps-and-website-c0926e8e/claude-quick-write-beta.jpg"
+image_credit: "The Verge (Vox Media)"
+image_license: "Source image"
+image_source_url: "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+image_source_label: "The Verge (Vox Media)"
 ---
 <p class="synd-byline">From <a href="https://www.theverge.com/">The Verge (Vox Media)</a> &middot; December 17, 2026 &middot; via The Verge</p>
 

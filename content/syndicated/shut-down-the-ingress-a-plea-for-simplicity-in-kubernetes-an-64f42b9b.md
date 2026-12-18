@@ -9,6 +9,11 @@ original_url: "https://dev.to/appexuk/shut-down-the-ingress-a-plea-for-simplicit
 site: "https://dev.to/"
 teaser: "It's 2 a.m. Something is leaking traffic through the ingress. The fix is one tiny change: disable a bad route, scale the service to zero, or shut the ingress down entirely. A simple operation, an urgent need. Here's how that change goes in a \"mature\" GitOps platform today: Open the config repo. …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/shut-down-the-ingress-a-plea-for-simplicity-in-kubernetes-an-64f42b9b/https-3A-2F-2Fdev-to-uploads.s3.us-east-2.amazonaws.com-2Fuploads-2Farticles-2F1.jpg"
+image_credit: "DEV Community"
+image_license: "Source image"
+image_source_url: "https://dev.to/appexuk/shut-down-the-ingress-a-plea-for-simplicity-in-kubernetes-and-devops-4eio"
+image_source_label: "DEV Community"
 ---
 <p class="synd-byline">From <a href="https://dev.to/">DEV Community</a> &middot; December 17, 2026 &middot; via DEV.to</p>
 

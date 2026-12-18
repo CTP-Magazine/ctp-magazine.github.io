@@ -9,6 +9,11 @@ original_url: "https://medicalxpress.com/news/2026-12-based-doesnt-healthier-gut
 site: "https://www.medicalxpress.com/"
 teaser: "Choosing plant-based protein doesn't automatically mean making a healthier choice, particularly for the estimated 180,000 Australians living with inflammatory bowel disease (IBD), according to Monash University researchers. Their review published in JGH Open suggests that diets high in …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/plant-based-doesn-t-always-mean-healthier-for-your-gut-32bee11d/Babybel-plant-based-vegan-cheese.jpg"
+image_credit: "Mx. Granger"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABabybel_plant-based_vegan_cheese.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.medicalxpress.com/">Medical Xpress (Science X)</a> &middot; December 17, 2026 &middot; via Medical Xpress</p>
 

@@ -9,6 +9,11 @@ original_url: "https://www.gamespot.com/articles/the-best-steam-winter-sale-game
 site: "https://www.gamespot.com/"
 teaser: "Steam's 2026 Winter Sale is now live. We've written a great deal about how many games are now flooding Steam at all times, which makes the prospect of picking out good deals during a Steam sale all the more challenging. We're here to help. Below, you'll find picks for some of what we feel are the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-best-steam-winter-sale-games-to-buy-right-now-4fbf0bf2/Great-Central-Winter-Steam-Gala.jpg"
+image_credit: "@lbion2012"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AGreat_Central_Winter_Steam_Gala.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.gamespot.com/">GameSpot (Fandom)</a> &middot; December 17, 2026 &middot; via GameSpot</p>
 

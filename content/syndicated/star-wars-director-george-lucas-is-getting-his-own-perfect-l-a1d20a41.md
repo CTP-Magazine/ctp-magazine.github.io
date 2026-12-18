@@ -9,6 +9,11 @@ original_url: "https://www.slashfilm.com/2349698/star-wars-director-george-lucas
 site: "https://www.slashfilm.com/"
 teaser: "George Lucas is getting a new Star Wars action figure, inspired by his look when directing the sci-fi movie back in 1977. Here's how and when you can buy it."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/star-wars-director-george-lucas-is-getting-his-own-perfect-l-a1d20a41/l-intro-1797532504.jpg"
+image_credit: "SlashFilm"
+image_license: "Source image"
+image_source_url: "https://www.slashfilm.com/2349698/star-wars-director-george-lucas-action-figure/"
+image_source_label: "SlashFilm"
 ---
 <p class="synd-byline">From <a href="https://www.slashfilm.com/">SlashFilm</a> &middot; December 17, 2026 &middot; via SlashFilm</p>
 

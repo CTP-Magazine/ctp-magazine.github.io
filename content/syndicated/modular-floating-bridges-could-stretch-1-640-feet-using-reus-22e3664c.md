@@ -9,6 +9,11 @@ original_url: "https://interestingengineering.com/transportation/nibulon-floatin
 site: "https://interestingengineering.com/"
 teaser: "Ukrainian firm NIBULON has developed a system of modular pontoons that can be assembled to…"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/modular-floating-bridges-could-stretch-1-640-feet-using-reus-22e3664c/Interesting-Enginnering.jpg"
+image_credit: "Interesting Engineering"
+image_license: "Source image"
+image_source_url: "https://interestingengineering.com/transportation/nibulon-floating-bridge-system-rapid-deployment"
+image_source_label: "Interesting Engineering"
 ---
 <p class="synd-byline">From <a href="https://interestingengineering.com/">Interesting Engineering</a> &middot; December 17, 2026 &middot; via Interesting Engineering</p>
 

@@ -9,6 +9,11 @@ original_url: "https://www.cbr.com/star-wars-from-the-ashes-andor-prequel-book-d
 site: "https://www.cbr.com/"
 teaser: "A highly anticipated Star Wars prequel novel won't be ready in time for the franchise's 50th anniversary."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/star-wars-quietly-delays-long-awaited-prequel-novel-out-of-2-d2a98ee9/diego-luna-as-cassian-andor-in-the-disney-plus-series.jpg"
+image_credit: "CBR"
+image_license: "Source image"
+image_source_url: "https://www.cbr.com/star-wars-from-the-ashes-andor-prequel-book-delayed-2028/"
+image_source_label: "CBR"
 ---
 <p class="synd-byline">From <a href="https://www.cbr.com/">CBR</a> &middot; December 17, 2026 &middot; via CBR (Comic Book Resources)</p>
 

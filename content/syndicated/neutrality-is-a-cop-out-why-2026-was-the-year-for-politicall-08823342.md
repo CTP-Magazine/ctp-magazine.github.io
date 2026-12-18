@@ -9,6 +9,11 @@ original_url: "https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-m
 site: "https://www.theguardian.com/culture/"
 teaser: "Olivia Rodrigo, Bad Bunny and Billie Eilish spoke out on ICE while Macklemore emerged as the year's unlikely comrade One of the most talked-about moments at the 1970 came when 1971 accepted her award for song of the year. \"I honestly don't feel like I need to say anything but: no one is illegal …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/neutrality-is-a-cop-out-why-2026-was-the-year-for-politicall-08823342/3557.jpg"
+image_credit: "The Guardian"
+image_license: "Source image"
+image_source_url: "https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music"
+image_source_label: "The Guardian"
 ---
 <p class="synd-byline">From <a href="https://www.theguardian.com/culture/">The Guardian</a> &middot; December 17, 2026 &middot; via The Guardian — Culture</p>
 

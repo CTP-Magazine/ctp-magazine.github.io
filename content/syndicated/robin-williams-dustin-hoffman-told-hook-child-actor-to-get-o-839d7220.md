@@ -9,6 +9,11 @@ original_url: "https://www.hollywoodreporter.com/movies/movie-news/robin-william
 site: "https://www.hollywoodreporter.com/"
 teaser: "\"I guess I ended up taking their advice,\" said Charlie Korsmo, who's now a lawyer, in a recent interview."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/robin-williams-dustin-hoffman-told-hook-child-actor-to-get-o-839d7220/MSDHOOK_EC006-H-2026.jpg"
+image_credit: "The Hollywood Reporter"
+image_license: "Source image"
+image_source_url: "https://www.hollywoodreporter.com/movies/movie-news/robin-williams-dustin-hoffman-hook-child-actor-hollywood-1236779345/"
+image_source_label: "The Hollywood Reporter"
 ---
 <p class="synd-byline">From <a href="https://www.hollywoodreporter.com/">The Hollywood Reporter</a> &middot; December 17, 2026 &middot; via The Hollywood Reporter</p>
 

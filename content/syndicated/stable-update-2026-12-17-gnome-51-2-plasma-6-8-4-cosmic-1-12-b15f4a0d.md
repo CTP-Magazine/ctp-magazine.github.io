@@ -9,6 +9,11 @@ original_url: "https://forum.manjaro.org/t/stable-update-2026-12-17-gnome-51-2-p
 site: "https://forum.manjaro.org/c/"
 teaser: "Hello Manjaro community! Welcome to the first point release of Manjaro Caldonia including GNOME 51.2, KDE Plasma 6.8.4, COSMIC 1.12.0 and more Cinnamon 6.8 updates. 2079 has been hard at work with updates to Pamac (aka Add/Remove Software) and a new package manager called Piko. Be sure and review …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/stable-update-2026-12-17-gnome-51-2-plasma-6-8-4-cosmic-1-12-b15f4a0d/2012-Jeep-GC-Adaptive-Cruise-Control-sensor.jpg"
+image_credit: "CZmarlin — Christopher Ziemnowicz, releases all rights. A photo credit would be appreciated if this image is used anywhere other than Wikipedia. Please leave a note at Wikipedia here. Thank you!"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A2012_Jeep_GC_Adaptive_Cruise_Control_sensor.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://forum.manjaro.org/c/">Manjaro</a> &middot; December 17, 2026 &middot; via Manjaro</p>
 

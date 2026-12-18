@@ -9,6 +9,11 @@ original_url: "https://nasawatch.com/2026/12/17/nasa-exploration-architecture-up
 site: "https://nasawatch.com/"
 teaser: "NASA released 11 updated and new human exploration architecture documents Thursday that identify 13 priority data gaps for its Moon Base and seek missions, payloads or existing data sets that could close them. The documents refine and replace the agency's previous Moon to Mars architecture …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-exploration-architecture-update-lists-13-moon-base-data-b1b71085/Human-Exploration-Rover-Challenge-2025-NASA-KenHall-1672-.jpg"
+image_credit: "NASA Marshall Space Flight Center / Ken Hall"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHuman_Exploration_Rover_Challenge_2025_%28NASA_KenHall_1672%29.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://nasawatch.com/">NASA Watch</a> &middot; December 17, 2026 &middot; via NASA Watch</p>
 

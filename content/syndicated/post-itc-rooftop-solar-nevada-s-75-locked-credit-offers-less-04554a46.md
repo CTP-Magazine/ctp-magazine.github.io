@@ -9,6 +9,11 @@ original_url: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQW1vVmExdFRS
 site: "https://news.google.com/search?q=renewable%20energy&hl=en-US&gl=US&ceid=US:en"
 teaser: "529 Utility Dive"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/post-itc-rooftop-solar-nevada-s-75-locked-credit-offers-less-04554a46/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc-s0-w.jpg"
+image_credit: "Google News"
+image_license: "Source image"
+image_source_url: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQW1vVmExdFRSbWZEdHVVa0ZJTGJ1bEVuVFpvWmw2dFpPN2FubGlSclNzdG15LXhZbENpQ25CZHdlOEt6dFJjQ3hBNnNtcFNVWmIzRElTOTFfcW11dW1taUwyMXc4RlJ4QXdCdG15YnhLTkdGX1VEaXduWnRxdFgzZWw3V0pQblVRVUJmQ29rcnJGRFRKaHlDdjVxVWdsa0Nxdy1hX3Q2cDRSYUU?oc=5"
+image_source_label: "Google News"
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=renewable%20energy&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 17, 2026 &middot; via Google News — renewable energy</p>
 

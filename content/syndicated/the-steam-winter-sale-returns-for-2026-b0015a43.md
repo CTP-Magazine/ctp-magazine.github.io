@@ -9,6 +9,11 @@ original_url: "https://www.pcgamer.com/games/steam-winter-sale-2026-live/"
 site: "https://www.pcgamer.com/"
 teaser: "Big discounts on thousands of games, plus Steam Award voting and more."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-steam-winter-sale-returns-for-2026-b0015a43/G7NbZ2yghHahJFD5etbckd-2560-80.jpg"
+image_credit: "PC Gamer"
+image_license: "Source image"
+image_source_url: "https://www.pcgamer.com/games/steam-winter-sale-2026-live/"
+image_source_label: "PC Gamer"
 ---
 <p class="synd-byline">From <a href="https://www.pcgamer.com/">PC Gamer</a> &middot; December 17, 2026 &middot; via PC Gamer</p>
 

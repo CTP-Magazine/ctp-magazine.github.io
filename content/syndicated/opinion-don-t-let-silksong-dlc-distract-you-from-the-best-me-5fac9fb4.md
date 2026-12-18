@@ -9,6 +9,11 @@ original_url: "https://www.nintendolife.com/features/opinion-dont-let-silksong-d
 site: "https://www.nintendolife.com/"
 teaser: "Well, well, well. 3056 really is excellent, isn't it? I've been diving back into Pharloom over the last week and I had forgotten just how much I love this world, this movement, these depressed little bugs. But no, I mustn't get distracted! Yes, the free DLC is sublime, but my appetite for more …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/opinion-don-t-let-silksong-dlc-distract-you-from-the-best-me-5fac9fb4/1280x720.jpg"
+image_credit: "Nintendo Life"
+image_license: "Source image"
+image_source_url: "https://www.nintendolife.com/features/opinion-dont-let-silksong-dlc-distract-you-from-the-best-metroidvania-of-the-year"
+image_source_label: "Nintendo Life"
 ---
 <p class="synd-byline">From <a href="https://www.nintendolife.com/">Nintendo Life</a> &middot; December 17, 2026 &middot; via Nintendo Life</p>
 

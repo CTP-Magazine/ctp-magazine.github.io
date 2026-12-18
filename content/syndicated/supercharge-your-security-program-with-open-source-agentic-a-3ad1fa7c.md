@@ -9,6 +9,11 @@ original_url: "https://www.tenable.com/blog/meet-the-2026-agentic-cyber-award-wi
 site: "https://www.tenable.com/blog/"
 teaser: "Discover how the winning open-source AI agents, skills, and MCP servers of the inaugural Agentic Cyber Awards can help your team codify security expertise, empower AI to reason across your security data, and orchestrate multi-step agentic workflows end-to-end. Key takeaways The Agentic Cyber Awards …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/supercharge-your-security-program-with-open-source-agentic-a-3ad1fa7c/Supercharge-20your-20security-20program-20with-20open-source-20agentic-20AI-20Me.jpg"
+image_credit: "Tenable Blog"
+image_license: "Source image"
+image_source_url: "https://www.tenable.com/blog/meet-the-2026-agentic-cyber-award-winners"
+image_source_label: "Tenable Blog"
 ---
 <p class="synd-byline">From <a href="https://www.tenable.com/blog/">Tenable Blog</a> &middot; December 17, 2026 &middot; via Tenable Blog</p>
 

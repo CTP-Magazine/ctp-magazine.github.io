@@ -9,6 +9,11 @@ original_url: "https://medicalxpress.com/news/2026-12-overlooked-role-oral-healt
 site: "https://www.medicalxpress.com/"
 teaser: "Bleeding gums, a persistently dry mouth or a burning sensation on the tongue might not immediately strike women as symptoms associated with hormonal changes. Yet the hormones that influence so many aspects of women's health can also affect their mouths."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-overlooked-role-of-oral-health-in-women-s-hormonal-well-2f810bbc/Overdose-a-fot-sok-k-z-tt.jpg"
+image_credit: "Kispados"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AOverdose_a_fot%C3%B3sok_k%C3%B6z%C3%B6tt.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.medicalxpress.com/">Medical Xpress (Science X)</a> &middot; December 17, 2026 &middot; via Medical Xpress</p>
 

@@ -9,6 +9,11 @@ original_url: "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epste
 site: "https://rss.dw.com/xml/rss-en-all/"
 teaser: "The vote in the Senate completes the bipartisan congressional rebuke of Donald Trump, after the House had overridden his veto. The votes are a clear sign of Trump's diminished influence in Washington."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/us-congress-overrides-trump-s-veto-of-epstein-files-bill-8e9a97ed/80238187_6.jpg"
+image_credit: "Deutsche Welle"
+image_license: "Source image"
+image_source_url: "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-xml-mrss"
+image_source_label: "Deutsche Welle"
 ---
 <p class="synd-byline">From <a href="https://rss.dw.com/xml/rss-en-all/">Deutsche Welle</a> &middot; December 17, 2026 &middot; via Deutsche Welle (all)</p>
 

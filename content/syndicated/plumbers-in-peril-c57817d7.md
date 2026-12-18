@@ -9,6 +9,11 @@ original_url: "https://www.lesswrong.com/posts/79sqCfrPT9BDne4SC/plumbers-in-per
 site: "https://www.lesswrong.com/"
 teaser: "Why the trades may be affected by AI quicker than you think In alignment with our 1751, the Pangram score of 1752: 100% human. There's an old joke about someone asking a handyman for an itemized bill, saying \"you only tapped in one nail!\", to which the handyman writes out: $1: tapping in one …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/plumbers-in-peril-c57817d7/COMPUTER-CONTROL-EQUIPMENT-IN-HYBRID-COMPUTATION-CENTER-NARA-17470801.jpg"
+image_credit: "Martin Brown"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACOMPUTER_CONTROL_EQUIPMENT_IN_HYBRID_COMPUTATION_CENTER_-_NARA_-_17470801.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.lesswrong.com/">LessWrong</a> &middot; December 17, 2026 &middot; via LessWrong</p>
 

@@ -9,6 +9,11 @@ original_url: "https://www.howtogeek.com/openai-new-hardware-device-details-donu
 site: "https://www.howtogeek.com/"
 teaser: "I'm calling ahead of time that its name will be \"Donut.\""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/new-details-show-that-openai-s-new-hardware-device-is-a-donu-34881ff0/aa2jcofj.jpg"
+image_credit: "How-To Geek (Static Media)"
+image_license: "Source image"
+image_source_url: "https://www.howtogeek.com/openai-new-hardware-device-details-donut-shaped-speaker/"
+image_source_label: "How-To Geek (Static Media)"
 ---
 <p class="synd-byline">From <a href="https://www.howtogeek.com/">How-To Geek (Static Media)</a> &middot; December 17, 2026 &middot; via How-To Geek</p>
 

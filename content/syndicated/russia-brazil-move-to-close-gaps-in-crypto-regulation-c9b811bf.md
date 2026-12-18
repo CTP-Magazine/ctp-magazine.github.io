@@ -9,6 +9,11 @@ original_url: "https://cointelegraph.com/news/russia-brazil-move-close-gaps-cryp
 site: "https://cointelegraph.com/"
 teaser: "Russian lawmakers approved a stablecoin tax exemption, while Brazil's Senate passed a bill to shield customers' crypto assets from corporate creditors."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/russia-brazil-move-to-close-gaps-in-crypto-regulation-c9b811bf/book-regulation-lawnew.jpg"
+image_credit: "Cointelegraph"
+image_license: "Source image"
+image_source_url: "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+image_source_label: "Cointelegraph"
 ---
 <p class="synd-byline">From <a href="https://cointelegraph.com/">Cointelegraph</a> &middot; December 17, 2026 &middot; via Cointelegraph</p>
 

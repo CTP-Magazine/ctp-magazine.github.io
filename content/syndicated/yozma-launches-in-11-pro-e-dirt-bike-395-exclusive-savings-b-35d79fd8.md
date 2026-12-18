@@ -9,6 +9,11 @@ original_url: "https://electrek.co/2026/12/17/yozma-launches-in-11-pro-electric-
 site: "https://electrek.co/"
 teaser: "Leading out deals today is the exclusive 1607. Behind that we have two power station deals, the first being 1608, while 1609 offers up to $679 savings on DELTA 3 and DELTA 3 Max bundles. We've also got some new lows hitting Worx's 12A 7.5-inch edger and the 20V Cordless Wet/Dry Vacuum, as …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/yozma-launches-in-11-pro-e-dirt-bike-395-exclusive-savings-b-35d79fd8/Yozma-Bluetti-EcoFlow-Worx-GDs-FI.jpg"
+image_credit: "Electrek"
+image_license: "Source image"
+image_source_url: "https://electrek.co/2026/12/17/yozma-launches-in-11-pro-electric-dirt-bike/"
+image_source_label: "Electrek"
 ---
 <p class="synd-byline">From <a href="https://electrek.co/">Electrek</a> &middot; December 17, 2026 &middot; via Electrek</p>
 

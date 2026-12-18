@@ -9,6 +9,11 @@ original_url: "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-
 site: "https://www.aljazeera.com/xml/"
 teaser: "Protesters denounce political repression, rising living costs and deteriorating public services."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/we-want-life-tunisians-rally-against-saied-on-uprising-anniv-cb5b9517/image00014-1797529882.jpg"
+image_credit: "Al Jazeera"
+image_license: "Source image"
+image_source_url: "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss"
+image_source_label: "Al Jazeera"
 ---
 <p class="synd-byline">From <a href="https://www.aljazeera.com/xml/">Al Jazeera</a> &middot; December 17, 2026 &middot; via Al Jazeera</p>
 

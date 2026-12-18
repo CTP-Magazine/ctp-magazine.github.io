@@ -9,6 +9,11 @@ original_url: "https://gizmodo.com/the-play-house-trailer-opens-a-pandoras-box-o
 site: "https://gizmodo.com/"
 teaser: "Focus Features hopes first-time feature director Nicolas Curcio's micro-budget horror will be its next 'Obsession.'"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-play-house-trailer-opens-a-pandora-s-box-of-cursed-vhs-t-0d69d1dc/Play_House-1200x675.jpg"
+image_credit: "Gizmodo"
+image_license: "Source image"
+image_source_url: "https://gizmodo.com/the-play-house-trailer-opens-a-pandoras-box-of-cursed-vhs-tapes-2000853876"
+image_source_label: "Gizmodo"
 ---
 <p class="synd-byline">From <a href="https://gizmodo.com/">Gizmodo</a> &middot; December 17, 2026 &middot; via Gizmodo</p>
 

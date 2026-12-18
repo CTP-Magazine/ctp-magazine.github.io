@@ -9,6 +9,11 @@ original_url: "https://thenextweb.com/news/fonus-global-phone-plan-100-countries
 site: "https://thenextweb.com/"
 teaser: "Three countries in two weeks now routinely means three travel eSIMs. Travelers pick a data package for their first stop, estimate how many days of coverage they will need, scan a QR code, and toggle profiles in their settings—repeating the process at each border, or topping up if a trip runs long. …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/tired-of-roaming-fees-and-travel-esims-this-carrier-phone-pl-32511855/airport-gate-travelers-using-phones.jpg"
+image_credit: "The Next Web"
+image_license: "Source image"
+image_source_url: "https://thenextweb.com/news/fonus-global-phone-plan-100-countries-travel-esim"
+image_source_label: "The Next Web"
 ---
 <p class="synd-byline">From <a href="https://thenextweb.com/">The Next Web</a> &middot; December 17, 2026 &middot; via The Next Web</p>
 

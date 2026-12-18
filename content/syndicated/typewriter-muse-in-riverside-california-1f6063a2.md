@@ -9,6 +9,11 @@ original_url: "https://www.atlasobscura.com/places/typewriter-muse"
 site: "https://www.atlasobscura.com/"
 teaser: "Typewriter Muse is a place with a single devotion: reconditioning manual typewriters. Visitors are greeted by the smell of fresh coffee, the symphony of tinkering from the line of workbenches in the back, and a showroom featuring row upon row of fully functional, ready to take home, vintage writing …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/typewriter-muse-in-riverside-california-1f6063a2/US-Navy-110419-N-YM863-069-Lt.-Jay-Zulueta-hands-out-a-certificate-of-attendance.jpg"
+image_credit: "U.S. Navy photo by Mass Communication Specialist 1st Class Eli J. Medellin"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AUS_Navy_110419-N-YM863-069_Lt._Jay_Zulueta_hands_out_a_certificate_of_attendance_to_a_parent_who_attended_a_CPR_class_during_a_Pacific_Partnership.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.atlasobscura.com/">Atlas Obscura</a> &middot; December 17, 2026 &middot; via Atlas Obscura</p>
 

@@ -9,6 +9,11 @@ original_url: "https://www.laphamsquarterly.org/roundtable/silence-agamemnon"
 site: "https://www.laphamsquarterly.org/"
 teaser: "Since antiquity, artists have depicted figures hiding their faces or covering their eyes. What does it mean when we turn away?"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-silence-of-agamemnon-f426dee5/teaseroct18.jpg"
+image_credit: "Lapham's Quarterly"
+image_license: "Source image"
+image_source_url: "https://www.laphamsquarterly.org/roundtable/silence-agamemnon"
+image_source_label: "Lapham's Quarterly"
 ---
 <p class="synd-byline">From <a href="https://www.laphamsquarterly.org/">Lapham&#x27;s Quarterly</a> &middot; via Lapham&#x27;s Quarterly</p>
 

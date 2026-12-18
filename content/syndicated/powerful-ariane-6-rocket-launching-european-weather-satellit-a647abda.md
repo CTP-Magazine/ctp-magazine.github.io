@@ -9,6 +9,11 @@ original_url: "https://www.space.com/space-exploration/launches-spacecraft/arian
 site: "https://www.space.com/"
 teaser: "Europe's Ariane 6 heavy-lifter is scheduled to launch the Metop-SGB1 weather satellite to orbit this evening (Dec. 17), and you can watch the action live."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/powerful-ariane-6-rocket-launching-european-weather-satellit-a647abda/ariane-5-with-james-webb-space-telescope-prelaunch.jpg"
+image_credit: "NASA/Bill Ingalls"
+image_license: "Public domain"
+image_source_url: "https://images.nasa.gov/details/NHQ202112230020"
+image_source_label: "NASA Image Library"
 ---
 <p class="synd-byline">From <a href="https://www.space.com/">Future plc</a> &middot; December 17, 2026 &middot; via Space.com</p>
 

@@ -9,6 +9,11 @@ original_url: "https://www.nintendolife.com/news/2026/12/professor-layton-and-th
 site: "https://www.nintendolife.com/"
 teaser: "Adjustments, bug fixes, and more. Level-5 has released a new update for 3059 for PS5 and Steam, with Switch 1 and 2 expected to arrive at a later date thanks to differences in update schedules. It's not a massive one: some puzzle text and illustrations have been adjusted, while several bugs have …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/professor-layton-and-the-new-world-of-steam-update-incoming-cb6f78bb/1280x720.jpg"
+image_credit: "Nintendo Life"
+image_license: "Source image"
+image_source_url: "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-incoming-here-are-the-patch-notes"
+image_source_label: "Nintendo Life"
 ---
 <p class="synd-byline">From <a href="https://www.nintendolife.com/">Nintendo Life</a> &middot; December 17, 2026 &middot; via Nintendo Life</p>
 

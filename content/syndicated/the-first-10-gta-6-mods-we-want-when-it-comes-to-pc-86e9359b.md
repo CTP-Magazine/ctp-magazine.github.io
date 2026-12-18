@@ -9,6 +9,11 @@ original_url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/"
 site: "https://www.pcgamer.com/"
 teaser: "Fully unlocked cheats, restrictions removed from photomode, and more mods we hope to see after the GTA 6 PC launch."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-first-10-gta-6-mods-we-want-when-it-comes-to-pc-86e9359b/GiHMgpjWfcavDaW57cSuHF-2560-80.jpg"
+image_credit: "PC Gamer"
+image_license: "Source image"
+image_source_url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/"
+image_source_label: "PC Gamer"
 ---
 <p class="synd-byline">From <a href="https://www.pcgamer.com/">PC Gamer</a> &middot; December 17, 2026 &middot; via PC Gamer</p>
 

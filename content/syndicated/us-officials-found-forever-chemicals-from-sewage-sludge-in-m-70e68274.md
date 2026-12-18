@@ -9,6 +9,11 @@ original_url: "https://news.mongabay.com/short-article/2026/12/us-officials-foun
 site: "https://news.mongabay.com/"
 teaser: "Toxic chemicals in sewage sludge that farmers use as fertilizer have gotten into food. The extent of the problem is unclear, partly because federal regulators haven't comprehensively measured the contamination or its health consequences. The pollutants are known as PFAS, or forever chemicals. …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/us-officials-found-forever-chemicals-from-sewage-sludge-in-m-70e68274/AP24107677450143.jpg"
+image_credit: "Mongabay"
+image_license: "Source image"
+image_source_url: "https://news.mongabay.com/short-article/2026/12/us-officials-found-forever-chemicals-from-sewage-sludge-in-milk-and-beef-they-downplayed-the-risk/"
+image_source_label: "Mongabay"
 ---
 <p class="synd-byline">From <a href="https://news.mongabay.com/">Mongabay</a> &middot; December 17, 2026 &middot; via Mongabay</p>
 

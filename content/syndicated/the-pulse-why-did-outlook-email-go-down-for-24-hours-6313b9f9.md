@@ -9,6 +9,11 @@ original_url: "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outl
 site: "https://newsletter.pragmaticengineer.com/"
 teaser: "Inside Microsoft's largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp's biggest-ever outage & security incident, and more"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-pulse-why-did-outlook-email-go-down-for-24-hours-6313b9f9/https-3A-2F-2Fsubstack-post-media.s3.amazonaws.com-2Fpublic-2Fimages-2Fea9485d9-.jpg"
+image_credit: "The Pragmatic Engineer"
+image_license: "Source image"
+image_source_url: "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go"
+image_source_label: "The Pragmatic Engineer"
 ---
 <p class="synd-byline">From <a href="https://newsletter.pragmaticengineer.com/">The Pragmatic Engineer</a> &middot; December 17, 2026 &middot; via The Pragmatic Engineer</p>
 

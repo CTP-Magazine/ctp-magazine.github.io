@@ -9,6 +9,11 @@ original_url: "https://www.theregister.com/security/2026/12/17/oracle-squashes-c
 site: "https://www.theregister.com/"
 teaser: "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/oracle-squashes-critical-database-bug-that-s-been-lurking-si-82072e0b/228993.jpg"
+image_credit: "The Register"
+image_license: "Source image"
+image_source_url: "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373"
+image_source_label: "The Register"
 ---
 <p class="synd-byline">From <a href="https://www.theregister.com/">The Register</a> &middot; December 17, 2026 &middot; via The Register</p>
 

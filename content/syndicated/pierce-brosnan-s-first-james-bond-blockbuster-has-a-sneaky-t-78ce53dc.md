@@ -9,6 +9,11 @@ original_url: "https://screenrant.com/goldeneye-moonraker-secret-tribute/"
 site: "https://screenrant.com/"
 teaser: "GoldenEye brought James Bond into the 1990s with Pierce Brosnan becoming a great 007, but there was also a subtle nod to Roger Moore's Moonraker."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/pierce-brosnan-s-first-james-bond-blockbuster-has-a-sneaky-t-78ce53dc/Pierce-Brosnan.jpg"
+image_credit: "Jay Godwin"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APierce_Brosnan.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://screenrant.com/">Screen Rant</a> &middot; December 17, 2026 &middot; via Screen Rant</p>
 

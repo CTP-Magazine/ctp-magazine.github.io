@@ -9,6 +9,11 @@ original_url: "https://www.mbari.org/news/mbari-technology-tracks-how-ocean-pred
 site: "https://www.mbari.org/"
 teaser: "Autonomous surveys with MBARI's Piscivore system are revealing changes to populations of predators and prey in Monterey Bay waters during El Niño."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/mbari-technology-tracks-how-ocean-predators-respond-to-el-ni-891d22c4/Mola_mola_Piscivore_Nov30_deployment_2026-12-02_074311PT_Makai_PC4_fwd_1800.jpg"
+image_credit: "Monterey Bay Aquarium Research Institute"
+image_license: "Source image"
+image_source_url: "https://www.mbari.org/news/mbari-technology-tracks-how-ocean-predators-respond-to-el-nino/"
+image_source_label: "Monterey Bay Aquarium Research Institute"
 ---
 <p class="synd-byline">From <a href="https://www.mbari.org/">Monterey Bay Aquarium Research Institute</a> &middot; December 17, 2026 &middot; via MBARI</p>
 

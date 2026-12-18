@@ -9,6 +9,11 @@ original_url: "https://www.firstshowing.net/2026/rob-lowe-crispin-glover-in-the-
 site: "https://www.firstshowing.net/"
 teaser: "\"Don't tell anyone about him…\" Who is he?! Or rather: what is he exactly?! Bleecker Street revealed their full official trailer for a peculiar new horror movie called The Third Parent, the latest inspired-by-the-internet horror flick on the docket for early 2027. After a few release delays before, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/rob-lowe-crispin-glover-in-the-third-parent-freaky-horror-tr-442c5517/thethirdparenteyemainbigimgtw2.jpg"
+image_credit: "FirstShowing.net"
+image_license: "Source image"
+image_source_url: "https://www.firstshowing.net/2026/rob-lowe-crispin-glover-in-the-third-parent-freaky-horror-trailer/"
+image_source_label: "FirstShowing.net"
 ---
 <p class="synd-byline">From <a href="https://www.firstshowing.net/">FirstShowing.net</a> &middot; December 17, 2026 &middot; via FirstShowing.net</p>
 

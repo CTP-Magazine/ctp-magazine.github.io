@@ -9,6 +9,11 @@ original_url: "https://www.thegamer.com/uplift-desk-v3-review-premium-standing-d
 site: "https://www.thegamer.com/"
 teaser: "After months of daily use, the Uplift Desk V3 delivers excellent ergonomics, stability, customization, and accessibility for gaming and work."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/uplift-desk-v3-review-a-premium-standing-desk-gaming-and-wor-03733da8/desk-uplift-thumbnail-1.jpg"
+image_credit: "TheGamer"
+image_license: "Source image"
+image_source_url: "https://www.thegamer.com/uplift-desk-v3-review-premium-standing-desk-for-gaming-and-work/"
+image_source_label: "TheGamer"
 ---
 <p class="synd-byline">From <a href="https://www.thegamer.com/">TheGamer</a> &middot; December 17, 2026 &middot; via TheGamer</p>
 

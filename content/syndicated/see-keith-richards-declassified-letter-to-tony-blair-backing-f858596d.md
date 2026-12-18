@@ -9,6 +9,11 @@ original_url: "https://www.rollingstone.com/music/music-news/keith-richards-lett
 site: "https://www.rollingstone.com/movies/"
 teaser: "\"Tony, you must now stick to your guns!\" Rolling Stones guitarist wrote to then-British prime minister in 2003, hours after band's Tokyo concert. \"Someone has to do it!\""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/see-keith-richards-declassified-letter-to-tony-blair-backing-f858596d/keith-richards-2003-blair-letter.jpg"
+image_credit: "Rolling Stone"
+image_license: "Source image"
+image_source_url: "https://www.rollingstone.com/music/music-news/keith-richards-letter-tony-blair-uk-role-iraq-war-1235678318/"
+image_source_label: "Rolling Stone"
 ---
 <p class="synd-byline">From <a href="https://www.rollingstone.com/movies/">Rolling Stone</a> &middot; December 17, 2026 &middot; via Rolling Stone — Movies</p>
 

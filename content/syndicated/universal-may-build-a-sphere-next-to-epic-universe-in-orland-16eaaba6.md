@@ -9,6 +9,11 @@ original_url: "https://boingboing.net/2026/12/17/universal-may-build-a-sphere-ne
 site: "https://boingboing.net/"
 teaser: "1937 A new Sphere, the giant spherical, technologically advanced music and entertainment arena, may be coming to Universal Orlando Resort's newest theme park, Epic Universe. One Sphere currently stands in Las Vegas, which opened in 2023 to great acclaim. This new Orlando Sphere would have a …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/universal-may-build-a-sphere-next-to-epic-universe-in-orland-16eaaba6/I-want-you-for-U.S.-Army-3b48465u-edit.jpg"
+image_credit: "James Montgomery Flagg"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AI_want_you_for_U.S._Army_3b48465u_edit.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://boingboing.net/">Boing Boing</a> &middot; December 17, 2026 &middot; via Boing Boing</p>
 

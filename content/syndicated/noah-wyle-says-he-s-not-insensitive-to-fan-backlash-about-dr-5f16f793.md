@@ -9,6 +9,11 @@ original_url: "https://www.thewrap.com/creative-content/tv-shows/noah-wyle-respo
 site: "https://www.thewrap.com/"
 teaser: "\"I was disappointed to hear that,\" the \"Pitt\" actor and co-creator adds"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/noah-wyle-says-he-s-not-insensitive-to-fan-backlash-about-dr-5f16f793/Copy-of-Image-21.jpg"
+image_credit: "The Wrap"
+image_license: "Source image"
+image_source_url: "https://www.thewrap.com/creative-content/tv-shows/noah-wyle-responds-fan-backlash-dr-robby-treatment-of-women/"
+image_source_label: "The Wrap"
 ---
 <p class="synd-byline">From <a href="https://www.thewrap.com/">The Wrap</a> &middot; December 17, 2026 &middot; via The Wrap</p>
 

@@ -9,6 +9,11 @@ original_url: "https://www.phoronix.com/news/Ubuntu-27.04-Snapshot-2"
 site: "https://www.phoronix.com/rss.php/"
 teaser: "Ubuntu 27.04 \"second T-Rex\" Snapshot 2 is now available for testing as the newest monthly snapshot of this next Ubuntu Linux release…"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ubuntu-27-04-snapshot-2-released-for-testing-3a67e637/Academic-Integrity-5705480123-.jpg"
+image_credit: "Giulia Forsythe"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAcademic_Integrity_%285705480123%29.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.phoronix.com/rss.php/">Phoronix</a> &middot; December 17, 2026 &middot; via Phoronix</p>
 

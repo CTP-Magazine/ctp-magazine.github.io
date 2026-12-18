@@ -9,6 +9,11 @@ original_url: "https://www.hollywoodreporter.com/movies/movie-news/matthew-mccon
 site: "https://www.hollywoodreporter.com/"
 teaser: "Emma Holly Jones helms the feature from a script by former Obama staffer Pat Cunnane."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/matthew-mcconaughey-sets-rom-com-return-to-play-president-fo-0e88c0e7/Matthew-McConaughey-and-Rosamund-Pike-Split-Getty-H-2026.jpg"
+image_credit: "The Hollywood Reporter"
+image_license: "Source image"
+image_source_url: "https://www.hollywoodreporter.com/movies/movie-news/matthew-mcconaughey-rom-com-netflix-affairs-of-state-pike-1236779401/"
+image_source_label: "The Hollywood Reporter"
 ---
 <p class="synd-byline">From <a href="https://www.hollywoodreporter.com/">The Hollywood Reporter</a> &middot; December 17, 2026 &middot; via The Hollywood Reporter</p>
 

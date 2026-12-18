@@ -9,6 +9,11 @@ original_url: "https://collider.com/ncis-season-24-ziva-david-not-returning-cbs-
 site: "https://collider.com/"
 teaser: "Despite reuniting in NCIS: Tony & Ziva, CBS confirmed Cote de Pablo's Ziva David won't appear in NCIS Season 24 with Michael Weatherly's Tony DiNozzo."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ncis-just-made-its-most-frustrating-choice-with-season-24-e203997d/ncis-tony-and-ziva.jpg"
+image_credit: "Collider"
+image_license: "Source image"
+image_source_url: "https://collider.com/ncis-season-24-ziva-david-not-returning-cbs-cote-de-pablo/"
+image_source_label: "Collider"
 ---
 <p class="synd-byline">From <a href="https://collider.com/">Collider</a> &middot; December 17, 2026 &middot; via Collider</p>
 

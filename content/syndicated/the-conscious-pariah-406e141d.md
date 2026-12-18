@@ -9,6 +9,11 @@ original_url: "https://www.laphamsquarterly.org/roundtable/conscious-pariah"
 site: "https://www.laphamsquarterly.org/"
 teaser: "Hannah Arendt never defined herself as a Zionist. Or as an anti-Zionist. About Israel, what did she believe?"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-conscious-pariah-406e141d/dybbuk-2.jpg"
+image_credit: "Lapham's Quarterly"
+image_license: "Source image"
+image_source_url: "https://www.laphamsquarterly.org/roundtable/conscious-pariah"
+image_source_label: "Lapham's Quarterly"
 ---
 <p class="synd-byline">From <a href="https://www.laphamsquarterly.org/">Lapham&#x27;s Quarterly</a> &middot; via Lapham&#x27;s Quarterly</p>
 

@@ -9,6 +9,11 @@ original_url: "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-on
 site: "https://cryptoslate.com/"
 teaser: "If all three January escrows complete, Ripple would need to re-lock 700 million XRP to match its 2026 monthly net. 2999 Understand the crypto stories that matter and what to watch next. 3000"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ripple-released-3-6-billion-xrp-during-one-of-the-token-s-to-35acba5f/Tide-predicting-machine.jpg"
+image_credit: "Reinraum"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ATide-predicting_machine.JPG"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://cryptoslate.com/">CryptoSlate</a> &middot; December 17, 2026 &middot; via CryptoSlate</p>
 

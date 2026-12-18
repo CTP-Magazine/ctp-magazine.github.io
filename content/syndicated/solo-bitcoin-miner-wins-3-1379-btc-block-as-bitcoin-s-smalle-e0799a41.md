@@ -9,6 +9,11 @@ original_url: "https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-b
 site: "https://bitcoinmagazine.com/.rss/full/"
 teaser: "2982 2983 A solo miner running a Bitaxe, an open-source home mining device, found Bitcoin block 980,373 through Public Pool at 12:56 a.m. ET on Wednesday and collected the full reward of 3.13790601 BTC, worth about $141,000 at the time, against odds of about 1 in 402 million per block. The …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/solo-bitcoin-miner-wins-3-1379-btc-block-as-bitcoin-s-smalle-e0799a41/Solo-Bitcoin-Miner-Wins-3.1379-BTC-Block-as-Bitcoins-Smallest-Rigs-Beat-Long-Odd.jpg"
+image_credit: "Bitcoin Magazine"
+image_license: "Source image"
+image_source_url: "https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block"
+image_source_label: "Bitcoin Magazine"
 ---
 <p class="synd-byline">From <a href="https://bitcoinmagazine.com/.rss/full/">Bitcoin Magazine</a> &middot; December 17, 2026 &middot; via Bitcoin Magazine</p>
 

@@ -9,6 +9,11 @@ original_url: "https://www.bleepingcomputer.com/news/security/redis-suffers-secu
 site: "https://www.bleepingcomputer.com/"
 teaser: "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. […]"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/redis-suffers-security-breach-exposing-customer-database-bac-913b19c7/redis.jpg"
+image_credit: "BleepingComputer"
+image_license: "Source image"
+image_source_url: "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+image_source_label: "BleepingComputer"
 ---
 <p class="synd-byline">From <a href="https://www.bleepingcomputer.com/">BleepingComputer</a> &middot; December 17, 2026 &middot; via BleepingComputer</p>
 

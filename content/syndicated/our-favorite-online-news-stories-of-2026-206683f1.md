@@ -9,6 +9,11 @@ original_url: "https://www.science.org/content/article/our-favorite-online-news-
 site: "https://www.science.org/"
 teaser: "A countdown of quirky and compelling articles that resonated with our readers and staff"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/our-favorite-online-news-stories-of-2026-206683f1/West-Coast-Stories-Online-banner.jpg"
+image_credit: "Mike Dickison"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AWest_Coast_Stories_Online_banner.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.science.org/">AAAS / Science</a> &middot; via Science Magazine — News</p>
 

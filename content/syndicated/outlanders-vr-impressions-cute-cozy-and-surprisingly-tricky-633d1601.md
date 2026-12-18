@@ -9,6 +9,11 @@ original_url: "https://www.uploadvr.com/outlanders-vr-impressions-cute-cozy-and-
 site: "https://www.uploadvr.com/"
 teaser: "Outlanders VR's soothing, cozy atmosphere belies a surprisingly challenging town-builder."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/outlanders-vr-impressions-cute-cozy-and-surprisingly-tricky-633d1601/Outlanders-VR-Key-Art.jpg"
+image_credit: "UploadVR"
+image_license: "Source image"
+image_source_url: "https://www.uploadvr.com/outlanders-vr-impressions-cute-cozy-and-surprisingly-tricky/"
+image_source_label: "UploadVR"
 ---
 <p class="synd-byline">From <a href="https://www.uploadvr.com/">UploadVR</a> &middot; December 17, 2026 &middot; via UploadVR</p>
 

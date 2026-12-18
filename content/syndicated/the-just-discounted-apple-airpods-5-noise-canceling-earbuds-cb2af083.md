@@ -9,6 +9,11 @@ original_url: "https://www.ign.com/articles/apple-airpods-5-noise-canceling-earb
 site: "https://feeds.ign.com/ign/all/"
 teaser: "The least expensive AirPods you can get with active noise cancelation."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-just-discounted-apple-airpods-5-noise-canceling-earbuds-cb2af083/appleairpods5-1796667386121.jpg"
+image_credit: "IGN"
+image_license: "Source image"
+image_source_url: "https://www.ign.com/articles/apple-airpods-5-noise-canceling-earbuds-deal-december-2026"
+image_source_label: "IGN"
 ---
 <p class="synd-byline">From <a href="https://feeds.ign.com/ign/all/">IGN</a> &middot; December 17, 2026 &middot; via IGN</p>
 

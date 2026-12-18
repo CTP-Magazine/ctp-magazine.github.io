@@ -9,6 +9,11 @@ original_url: "https://3quarksdaily.com/3quarksdaily/2026/12/the-full-bill-gates
 site: "https://www.3quarksdaily.com/"
 teaser: ""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-full-bill-gates-interview-the-ai-risks-no-government-is-21e12b71/hqdefault.jpg"
+image_credit: "3 Quarks Daily"
+image_license: "Source image"
+image_source_url: "https://3quarksdaily.com/3quarksdaily/2026/12/the-full-bill-gates-interview-the-ai-risks-no-government-is-ready-for-the-economist.html"
+image_source_label: "3 Quarks Daily"
 ---
 <p class="synd-byline">From <a href="https://www.3quarksdaily.com/">3 Quarks Daily</a> &middot; December 17, 2026 &middot; via 3 Quarks Daily</p>
 

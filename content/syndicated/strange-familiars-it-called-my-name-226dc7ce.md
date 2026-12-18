@@ -9,6 +9,11 @@ original_url: "https://sasquatchchronicles.com/strange-familiars-it-called-my-na
 site: "https://sasquatchchronicles.com/"
 teaser: "Strange Familiars writes \"Andrew shares stories of a strange orb, a haunted house, an unsettling morning of hunting, and other ghostly activity. \""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/strange-familiars-it-called-my-name-226dc7ce/strange-300.jpg"
+image_credit: "Sasquatch Chronicles"
+image_license: "Source image"
+image_source_url: "https://sasquatchchronicles.com/strange-familiars-it-called-my-name/?utm_source=rss&utm_medium=rss&utm_campaign=strange-familiars-it-called-my-name"
+image_source_label: "Sasquatch Chronicles"
 ---
 <p class="synd-byline">From <a href="https://sasquatchchronicles.com/">Sasquatch Chronicles</a> &middot; December 17, 2026 &middot; via Sasquatch Chronicles</p>
 

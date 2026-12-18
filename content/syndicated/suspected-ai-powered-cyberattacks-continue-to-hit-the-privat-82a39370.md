@@ -9,6 +9,11 @@ original_url: "https://the-decoder.com/suspected-ai-powered-cyberattacks-continu
 site: "https://the-decoder.com/"
 teaser: "US insurer Allstate attributes weeks of IT disruptions to suspected AI-powered cyberattacks that hit customer service and new business. Meanwhile, a wave of intrusions exploiting a Microsoft IIS vulnerability has affected around 80 US agencies, including NASA and the Justice Department. Forensic …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/suspected-ai-powered-cyberattacks-continue-to-hit-the-privat-82a39370/cybersecurity_kraken-1.jpg"
+image_credit: "The Decoder"
+image_license: "Source image"
+image_source_url: "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/"
+image_source_label: "The Decoder"
 ---
 <p class="synd-byline">From <a href="https://the-decoder.com/">The Decoder</a> &middot; December 17, 2026 &middot; via The Decoder</p>
 

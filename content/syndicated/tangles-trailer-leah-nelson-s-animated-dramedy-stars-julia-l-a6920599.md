@@ -9,6 +9,11 @@ original_url: "https://theplaylist.net/tangles-trailer-leah-nelsons-animated-dra
 site: "https://theplaylist.net/"
 teaser: "31653166 When it comes to the best animated films of 2026, don't sleep on \"Tangles,\" the feature debut of Leah Nelson. Fresh off buzzy screenings at Cannes and TIFF, Nelson's heartwarming film features a boast-worthy ensemble voice cast led by Julia Louis-Dreyfus, Abbi Jacobson, and Bryan …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/tangles-trailer-leah-nelson-s-animated-dramedy-stars-julia-l-a6920599/Software-Aisle-Best-Buy-Edmonton-2020.jpg"
+image_credit: "Rowanswiki"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASoftware_Aisle_Best_Buy_Edmonton_2020.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://theplaylist.net/">The Playlist</a> &middot; December 17, 2026 &middot; via The Playlist</p>
 

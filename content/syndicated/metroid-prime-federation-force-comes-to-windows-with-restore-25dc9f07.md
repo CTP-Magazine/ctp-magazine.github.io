@@ -9,6 +9,11 @@ original_url: "https://www.generationamiga.com/2026/12/17/metroid-prime-federati
 site: "https://amigadex.com/"
 teaser: "Metroid Prime: Federation Force, one of the more unusual entries in Nintendo's science-fiction series, can now be played natively on Windows thanks to Recomp Force. Developed by gminustwo, the project introduces enhanced graphics, mouse aiming, widescreen support and restored online multiplayer. …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/metroid-prime-federation-force-comes-to-windows-with-restore-25dc9f07/Metroid-Prime-Federation-Force-comes-to-Windows-with-restored-online-multiplayer.jpg"
+image_credit: "Amigadex"
+image_license: "Source image"
+image_source_url: "https://www.generationamiga.com/2026/12/17/metroid-prime-federation-force-comes-to-windows-with-restored-online-multiplayer/"
+image_source_label: "Amigadex"
 ---
 <p class="synd-byline">From <a href="https://amigadex.com/">Amigadex</a> &middot; December 17, 2026 &middot; via Amigadex</p>
 

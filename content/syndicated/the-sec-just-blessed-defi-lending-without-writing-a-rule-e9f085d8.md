@@ -9,6 +9,11 @@ original_url: "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-w
 site: "https://decrypt.co/"
 teaser: "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos reshaping crypto rules without binding force."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-sec-just-blessed-defi-lending-without-writing-a-rule-e9f085d8/bitcoin.jpg"
+image_credit: "Decrypt"
+image_license: "Source image"
+image_source_url: "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule"
+image_source_label: "Decrypt"
 ---
 <p class="synd-byline">From <a href="https://decrypt.co/">Decrypt</a> &middot; December 17, 2026 &middot; via Decrypt</p>
 

@@ -9,6 +9,11 @@ original_url: "https://www.ign.com/articles/path-of-exile-2-patch-should-make-yo
 site: "https://feeds.ign.com/ign/all/"
 teaser: "Path of Exile 2 is fresh off of a monumental launch, peaking at nearly a million concurrent players. After teasing some of the things it was working on, Grinding Gear Games released its first major patch of the 1.0 release late last night."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/path-of-exile-2-patch-should-make-your-armies-much-less-expe-59b7c5e0/poe-br-1797400418647.jpg"
+image_credit: "IGN"
+image_license: "Source image"
+image_source_url: "https://www.ign.com/articles/path-of-exile-2-patch-should-make-your-armies-much-less-expensive"
+image_source_label: "IGN"
 ---
 <p class="synd-byline">From <a href="https://feeds.ign.com/ign/all/">IGN</a> &middot; December 17, 2026 &middot; via IGN</p>
 

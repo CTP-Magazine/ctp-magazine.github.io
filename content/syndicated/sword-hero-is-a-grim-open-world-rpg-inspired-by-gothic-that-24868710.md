@@ -9,6 +9,11 @@ original_url: "https://www.rockpapershotgun.com/sword-hero-is-a-grim-open-world-
 site: "https://www.rockpapershotgun.com/"
 teaser: "Sword Hero is an open world fantasy RPG inspired by the crusty 3043 series, in which you explore a weather-beaten island contested by three factions. You'll visit hardscrabble medieval towns, roam a wilderness of burnable vegetation, and poke into the catacombs. You'll build a reputation with …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-that-24868710/Screenshot-2026-12-17-162049.jpg"
+image_credit: "Rock Paper Shotgun"
+image_license: "Source image"
+image_source_url: "https://www.rockpapershotgun.com/sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-thats-much-more-intriguing-than-its-tepid-title-suggests"
+image_source_label: "Rock Paper Shotgun"
 ---
 <p class="synd-byline">From <a href="https://www.rockpapershotgun.com/">Rock Paper Shotgun</a> &middot; December 17, 2026 &middot; via Rock Paper Shotgun</p>
 

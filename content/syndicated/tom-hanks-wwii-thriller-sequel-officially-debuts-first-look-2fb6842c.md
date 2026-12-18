@@ -9,6 +9,11 @@ original_url: "https://collider.com/tom-hanks-greyhound-2-first-images/"
 site: "https://collider.com/"
 teaser: "Tom Hanks' Greyhound 2 has finally debuted its first images from the Apple TV sequel. See them here!"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/tom-hanks-wwii-thriller-sequel-officially-debuts-first-look-2fb6842c/greyhound-tom-hanks.jpg"
+image_credit: "Collider"
+image_license: "Source image"
+image_source_url: "https://collider.com/tom-hanks-greyhound-2-first-images/"
+image_source_label: "Collider"
 ---
 <p class="synd-byline">From <a href="https://collider.com/">Collider</a> &middot; December 17, 2026 &middot; via Collider</p>
 

@@ -9,6 +9,11 @@ original_url: "https://www.psychologytoday.com/us/blog/decoding-shame/202612/why
 site: "https://www.psychologytoday.com/us/front/"
 teaser: "Why do Christmas trees bring so much joy? Science points to soft fascination, pine scent, holiday brain activity, and family rituals that connect us to who we've been."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/why-christmas-trees-make-us-happy-f927c38c/pexels-yankrukov-6209496.jpg"
+image_credit: "Psychology Today"
+image_license: "Source image"
+image_source_url: "https://www.psychologytoday.com/us/blog/decoding-shame/202612/why-christmas-trees-make-us-happy"
+image_source_label: "Psychology Today"
 ---
 <p class="synd-byline">From <a href="https://www.psychologytoday.com/us/front/">Psychology Today</a> &middot; December 17, 2026 &middot; via Psychology Today</p>
 

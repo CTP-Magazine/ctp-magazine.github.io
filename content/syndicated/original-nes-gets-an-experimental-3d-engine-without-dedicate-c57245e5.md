@@ -9,6 +9,11 @@ original_url: "https://www.generationamiga.com/2026/12/17/original-nes-gets-an-e
 site: "https://amigadex.com/"
 teaser: "A little gnome running across a three-dimensional landscape with a rotating camera is probably the last thing I'd expect from an 8-bit Nintendo Entertainment System. Yet that's precisely what Benj Edwards has been experimenting with through BX3D, a new graphics engine designed for the original NES. …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/original-nes-gets-an-experimental-3d-engine-without-dedicate-c57245e5/Original-NES-gets-an-experimental-3D-engine-without-dedicated-graphics-accelerat.jpg"
+image_credit: "Amigadex"
+image_license: "Source image"
+image_source_url: "https://www.generationamiga.com/2026/12/17/original-nes-gets-an-experimental-3d-engine-without-dedicated-graphics-acceleration/"
+image_source_label: "Amigadex"
 ---
 <p class="synd-byline">From <a href="https://amigadex.com/">Amigadex</a> &middot; December 17, 2026 &middot; via Amigadex</p>
 

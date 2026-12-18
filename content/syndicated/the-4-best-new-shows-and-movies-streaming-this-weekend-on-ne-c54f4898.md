@@ -9,6 +9,11 @@ original_url: "https://www.gamesradar.com/entertainment/streaming-services/the-4
 site: "https://www.gamesradar.com/"
 teaser: "Kings and coyotes and ray guns at the ready – here's everything worth streaming this week"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-4-best-new-shows-and-movies-streaming-this-weekend-on-ne-c54f4898/yVGBfAwweyEzvFa5kHu3E-1920-80.jpg"
+image_credit: "GamesRadar"
+image_license: "Source image"
+image_source_url: "https://www.gamesradar.com/entertainment/streaming-services/the-4-best-new-shows-and-movies-streaming-this-weekend-on-netflix-hulu-paramount-december-18-december-21/"
+image_source_label: "GamesRadar"
 ---
 <p class="synd-byline">From <a href="https://www.gamesradar.com/">GamesRadar</a> &middot; December 17, 2026 &middot; via GamesRadar</p>
 

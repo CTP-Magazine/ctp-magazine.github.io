@@ -9,6 +9,11 @@ original_url: "https://www.dualshockers.com/tabletop-simulator-review-bombed-aft
 site: "https://www.dualshockers.com/"
 teaser: "Tabletop Simulator's 2.0 overhaul has broken a large portion of the game's user-created content, and users suspect vibe-coding is involved."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/tabletop-simulator-review-bombed-after-alleged-ai-filled-upd-0f4d91bb/d7836ca0e24ea13c-ss-dc99100692352a237cc720b1c2be7d1a65fd6ccd-1920x1080.jpg"
+image_credit: "DualShockers"
+image_license: "Source image"
+image_source_url: "https://www.dualshockers.com/tabletop-simulator-review-bombed-after-alleged-ai-filled-update-breaks-mods/"
+image_source_label: "DualShockers"
 ---
 <p class="synd-byline">From <a href="https://www.dualshockers.com/">DualShockers</a> &middot; December 17, 2026 &middot; via DualShockers</p>
 

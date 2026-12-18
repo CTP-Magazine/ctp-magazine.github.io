@@ -9,6 +9,11 @@ original_url: "https://www.thewrap.com/media-platforms/politics/senate-overrides
 site: "https://www.thewrap.com/"
 teaser: "The vote comes hours after the House overrode the president's veto in a 415-5 vote"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/senate-votes-98-1-to-override-trump-s-veto-of-epstein-files-31543fe7/capitol-building-1.jpg"
+image_credit: "The Wrap"
+image_license: "Source image"
+image_source_url: "https://www.thewrap.com/media-platforms/politics/senate-overrides-trump-veto-epstein-files-bill/"
+image_source_label: "The Wrap"
 ---
 <p class="synd-byline">From <a href="https://www.thewrap.com/">The Wrap</a> &middot; December 17, 2026 &middot; via The Wrap</p>
 

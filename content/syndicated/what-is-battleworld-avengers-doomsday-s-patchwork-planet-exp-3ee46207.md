@@ -9,6 +9,11 @@ original_url: "https://www.polygon.com/avengers-doomsdaywhat-is-battleworld-secr
 site: "https://www.polygon.com/"
 teaser: "Everything to know about Battleworld, the patchwork planet revealed in Avengers: Doomsday's finale."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/what-is-battleworld-avengers-doomsday-s-patchwork-planet-exp-3ee46207/doomsday-poster.jpg"
+image_credit: "Polygon (Vox Media)"
+image_license: "Source image"
+image_source_url: "https://www.polygon.com/avengers-doomsdaywhat-is-battleworld-secret-wars-comics/"
+image_source_label: "Polygon (Vox Media)"
 ---
 <p class="synd-byline">From <a href="https://www.polygon.com/">Polygon (Vox Media)</a> &middot; December 17, 2026 &middot; via Polygon</p>
 

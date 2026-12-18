@@ -9,6 +9,11 @@ original_url: "https://dev.to/fengjia666/repair-bench-keeping-three-rush-repairs
 site: "https://dev.to/"
 teaser: "This is a submission for the 2573. What it does The zipper volunteer calls in sick for the first half hour. The cape needs a zipper before curtain call. Moving it to the other zipper specialist displaces a skirt, and moving the skirt displaces a satchel. Repair Bench gives a costume clinic …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/repair-bench-keeping-three-rush-repairs-on-time-with-opencla-86129edd/https-3A-2F-2Fdev-to-uploads.s3.us-east-2.amazonaws.com-2Fuploads-2Farticles-2F1.jpg"
+image_credit: "DEV Community"
+image_license: "Source image"
+image_source_url: "https://dev.to/fengjia666/repair-bench-keeping-three-rush-repairs-on-time-with-openclaw-1ibn"
+image_source_label: "DEV Community"
 ---
 <p class="synd-byline">From <a href="https://dev.to/">DEV Community</a> &middot; December 17, 2026 &middot; via DEV.to</p>
 
