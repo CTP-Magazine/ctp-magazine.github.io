@@ -9,6 +9,12 @@ original_url: "https://www.hyperion-entertainment.com/index.php/news/36-amigaos-
 site: "https://www.hyperion-entertainment.com/"
 teaser: "Brussels – June 14, 2026 An updated and significantly improved Software Development Kit (SDK) for AmigaOS 4.1 Final Edition is now available. The update brings the SDK up the baseline of Update 3 that was released in October last year. The SDK contains everything needed for the development of …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/new-software-development-kit-sdk-available-for-amigaos-4-1-f-caf047cd/Traditional-software-development-life-cycle-diagram.jpg"
+image_credit: "J. Arthur"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ATraditional_software_development_life_cycle_diagram.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.hyperion-entertainment.com/">Hyperion Entertainment</a> &middot; June 14, 2026 &middot; via Hyperion Entertainment</p>
 

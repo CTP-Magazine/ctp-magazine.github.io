@@ -9,6 +9,12 @@ original_url: "https://quantum-journal.org/papers/q-2026-11-19-2278/"
 site: "https://quantum-journal.org/"
 teaser: "Quantum 10, 2278 (2026). https://doi.org/10.22331/q-2026-11-19-2278 The unitary cluster Jastrow (UCJ) ansatz and its variant known as local UCJ (LUCJ) are promising choices for variational quantum algorithms for chemistry due to their combination of physical motivation and hardware efficiency. The …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/improved-parameter-initialization-for-the-local-unitary-clus-d887fcd9/quantum-image.jpg"
+image_credit: "Quantum (journal)"
+image_license: "Source image"
+image_source_url: "https://quantum-journal.org/papers/q-2026-11-19-2278/"
+image_source_label: "Quantum (journal)"
+
 ---
 <p class="synd-byline">From <a href="https://quantum-journal.org/">Quantum (journal)</a> &middot; November 19, 2026 &middot; via Quantum</p>
 

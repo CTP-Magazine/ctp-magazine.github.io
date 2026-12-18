@@ -9,6 +9,12 @@ original_url: "https://www.easa.europa.eu/newsroom-and-events/news/easa-and-euro
 site: "https://www.easa.europa.eu/en/newsroom-and-events/news/"
 teaser: "EUROCONTROL teamed up with EASA to leverage actual flight data to validate, refine and calibrate the gate-to-gate CO₂ emissions estimation capability based on actual fuel burn."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/easa-and-eurocontrol-publish-an-updated-assessment-of-gate-t-38364fdf/Stargazer-and-Pegasus-F43-in-flight-over-Atlantic-KSC-20161212-PH-LAL01-0009-.jpg"
+image_credit: "NASA/Lori Losey"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AStargazer_and_Pegasus_F43_in_flight_over_Atlantic_%28KSC-20161212-PH_LAL01_0009%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.easa.europa.eu/en/newsroom-and-events/news/">European Union Aviation Safety Agency</a> &middot; December 6, 2026 &middot; via EASA</p>
 

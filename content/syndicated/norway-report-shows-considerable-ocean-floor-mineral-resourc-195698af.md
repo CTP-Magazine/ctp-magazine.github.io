@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVdrMnNJZEdF
 site: "https://news.google.com/search?q=deep%20sea%20mining&hl=en-US&gl=US&ceid=US:en"
 teaser: "Norway Report Shows 'Considerable' Ocean Floor Mineral Resources Bloomberg.com"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/norway-report-shows-considerable-ocean-floor-mineral-resourc-195698af/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc-s0-w.jpg"
+image_credit: "Google News"
+image_license: "Source image"
+image_source_url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVdrMnNJZEdFUXR2SGFvRmVCR0xuVFJZZXdDSHBISVRrdUtET0hjZVo0R0JnYmxOMkUxSTJJV3A1ejlONzhKNFNNOVBoRUQwOWVxUXAtZnFFUTgxaXNXMUg4NUhhRUdSV2Z2cTFzVEw2LVpsaEhzam55c0tPNU43MUozRzJQamZ3Tk5qeThwRGw2eE1QbDk2VmZ2VXVEQ3ZsMDhsMEJKeTVEVjFQa3VNN1RVUQ?oc=5"
+image_source_label: "Google News"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=deep%20sea%20mining&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 8, 2026 &middot; via Google News — deep sea mining</p>
 

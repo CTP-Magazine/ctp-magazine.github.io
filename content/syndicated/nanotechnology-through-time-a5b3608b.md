@@ -9,6 +9,12 @@ original_url: "https://www.nano.gov/nanotechnology-through-time/"
 site: "https://www.nano.gov/"
 teaser: "NANOTECHNOLOGY THROUGH TIME ‹ › Disclaimer: Reference to any product, service, enterprise, or individual, including any written works (i.e., books, articles, papers) is not an endorsement and does not imply official U.S. government sanction or endorsement of those entities or their views. Links to …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nanotechnology-through-time-a5b3608b/timeline-coverimage.jpg"
+image_credit: "National Nanotechnology Initiative / US government"
+image_license: "Source image"
+image_source_url: "https://www.nano.gov/nanotechnology-through-time/"
+image_source_label: "National Nanotechnology Initiative / US government"
+
 ---
 <p class="synd-byline">From <a href="https://www.nano.gov/">National Nanotechnology Initiative / US government</a> &middot; April 18, 2026 &middot; via National Nanotechnology Initiative (NNI)</p>
 

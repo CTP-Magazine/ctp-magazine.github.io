@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/frsus.2026.1977755"
 site: "https://www.frontiersin.org/journals/sustainability/"
 teaser: "Standard input–output tables bury logistics inside a wider transport and postal category, which hides how a national logistics system is tied into cross-border production. We separate logistics into seven freight sub-sectors in the 2014 World Input–Output Database, using China's 2018 national table …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/linkage-dependence-and-ripple-effects-in-china-s-logistics-i-474f9d2c/Major-Greenland-Glacier-Is-Growing.jpg"
+image_credit: "NASA Earth Observatory images by Joshua Stevens, using Landsat data from the U.S. Geological Survey, and data courtesy of Josh Willis/NASA JPL and the Oceans Melting Greenland (OMG) Program. Story by Kathryn Hansen."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMajor_Greenland_Glacier_Is_Growing.jpeg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/sustainability/">Frontiers Media</a> &middot; November 25, 2026 &middot; via Frontiers in Sustainability</p>
 

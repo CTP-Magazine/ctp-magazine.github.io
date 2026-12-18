@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fenvs.2026.1843380"
 site: "https://www.frontiersin.org/journals/environmental-science/"
 teaser: "IntroductionWhether digital infrastructure generates environmental gains depends not only on policy implementation, but also on cities. structural conditions. This study examines the effect of digital infrastructure on urban synergistic pollution and carbon reduction efficiency (SPCR), with …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/digital-infrastructure-and-urban-green-transition-gains-adju-14e3a345/Major-Greenland-Glacier-Is-Growing.jpg"
+image_credit: "NASA Earth Observatory images by Joshua Stevens, using Landsat data from the U.S. Geological Survey, and data courtesy of Josh Willis/NASA JPL and the Oceans Melting Greenland (OMG) Program. Story by Kathryn Hansen."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMajor_Greenland_Glacier_Is_Growing.jpeg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/environmental-science/">Frontiers Media</a> &middot; December 2, 2026 &middot; via Frontiers in Environmental Science</p>
 

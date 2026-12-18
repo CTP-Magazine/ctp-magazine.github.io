@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fnano.2026.1984510"
 site: "https://www.frontiersin.org/journals/nanotechnology/"
 teaser: "Epigallocatechin gallate (EGCG) is a polyphenolic flavan-3-ol with broad experimental bioactivity, but oral translation is constrained by chemical lability, restricted intestinal transport, active efflux, extensive presystemic metabolism, and highly variable systemic exposure. Nanocarriers can …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/epigallocatechin-gallate-nanocarriers-from-physicochemical-d-435d91b3/Epigallocatechin-gallate-3D-Xtal-SF.jpg"
+image_credit: "Chemligand"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AEpigallocatechin_gallate_3D_Xtal_SF.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/nanotechnology/">Frontiers Media</a> &middot; November 16, 2026 &middot; via Frontiers in Nanotechnology</p>
 

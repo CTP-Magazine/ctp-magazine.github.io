@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone
 site: "https://journals.plos.org/plosone/"
 teaser: "by Kateryna Metersky, Jasleen Chaira, Alexandra Harris, Julie McShane, Sasha Miles, Hollie Mullins, Susana Neves-Silva Background Post-pandemic concerns persist that new graduate nurses lack adequate preparedness to enter the nursing profession compared to pre-pandemic cohorts, hindering their …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/exploring-the-impact-of-longitudinal-nursing-placements-to-s-6b07ed53/Histology-of-thalamic-neuron.jpg"
+image_credit: "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.Consent note: Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features (List of HIPAA identifiers) in the media and case information (See also HIPAA case reports guidance)."
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHistology_of_thalamic_neuron.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/plosone/">PLOS</a> &middot; December 8, 2026 &middot; via PLOS ONE</p>
 

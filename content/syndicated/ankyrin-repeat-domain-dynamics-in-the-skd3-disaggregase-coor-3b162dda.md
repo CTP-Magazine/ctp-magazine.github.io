@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/plosbiology/article?id=10.1371/journal.
 site: "https://journals.plos.org/plosbiology/"
 teaser: "by Seowhang Lee, Dongyoung Kim, Hyunwoo Kim, Hyun Kyu Song, Youngsoo Jun, Hyun-Woo Rhee, Eunhee Kim, Changwook Lee The mitochondrial AAA+ ATPase SKD3 plays a crucial role in solubilizing protein aggregates and refolding client proteins in the intermembrane space. Previous cryo-electron microscopy …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ankyrin-repeat-domain-dynamics-in-the-skd3-disaggregase-coor-3b162dda/image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004126"
+image_source_label: "PLOS"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/plosbiology/">PLOS</a> &middot; December 4, 2026 &middot; via PLOS Biology</p>
 

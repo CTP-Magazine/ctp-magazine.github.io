@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fpsyt.2026.1971132"
 site: "https://www.frontiersin.org/journals/psychiatry/"
 teaser: "ObjectiveThis study mapped global publication trends, collaboration patterns, thematic communities, and translational gaps in research linking sleep problems with suicide-related outcomes.MethodsWe searched the Web of Science Core Collection, Scopus, and PubMed for English-language journal articles …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/global-research-trends-and-thematic-structure-in-sleep-disor-83424d0a/Hairstylist-and-Global-Trends-Forecaster-Tom-Smith.jpg"
+image_credit: "Oscar Beagle"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHairstylist_and_Global_Trends_Forecaster_Tom_Smith.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/psychiatry/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Psychiatry</p>
 

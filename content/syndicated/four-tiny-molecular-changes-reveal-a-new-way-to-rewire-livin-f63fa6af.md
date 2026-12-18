@@ -9,6 +9,12 @@ original_url: "https://www.sciencedaily.com/releases/2026/12/261207182451.htm"
 site: "https://www.sciencedaily.com/"
 teaser: "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its catalytic ability. The breakthrough could pave the way for more precise control over cellular behavior and new strategies for treating cancer and other diseases."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/four-tiny-molecular-changes-reveal-a-new-way-to-rewire-livin-f63fa6af/prashant-jain-examines-crystal-structure-of-kinase-complex.jpg"
+image_credit: "ScienceDaily LLC"
+image_license: "Source image"
+image_source_url: "https://www.sciencedaily.com/releases/2026/12/261207182451.htm"
+image_source_label: "ScienceDaily LLC"
+
 ---
 <p class="synd-byline">From <a href="https://www.sciencedaily.com/">ScienceDaily LLC</a> &middot; December 8, 2026 &middot; via ScienceDaily — Health &amp; Medicine</p>
 

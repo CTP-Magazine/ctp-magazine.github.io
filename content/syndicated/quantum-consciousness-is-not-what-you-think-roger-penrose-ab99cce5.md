@@ -9,6 +9,12 @@ original_url: "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1316
 site: "https://www.bing.com/news/search?q=consciousness"
 teaser: "Where does consciousness come from? Nobel prizewinning physicist Roger Penrose believes the answer lies not simply in quantum …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/quantum-consciousness-is-not-what-you-think-roger-penrose-ab99cce5/new-scientist-social-meta-image.jpg"
+image_credit: "Bing News"
+image_license: "Source image"
+image_source_url: "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13163e262b43949d792cd3d75eea43&url=https%3a%2f%2fwww.newscientist.com%2fvideo%2f2602761-quantum-consciousness-is-not-what-you-think-roger-penrose%2f&c=6347151787647623177&mkt=en-us"
+image_source_label: "Bing News"
+
 ---
 <p class="synd-byline">From <a href="https://www.bing.com/news/search?q=consciousness">Bing News</a> &middot; December 4, 2026 &middot; via Bing News — consciousness</p>
 

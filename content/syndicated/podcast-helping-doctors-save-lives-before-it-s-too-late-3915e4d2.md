@@ -9,6 +9,12 @@ original_url: "https://www.nsf.gov/news/podcast-helping-doctors-save-lives-its-t
 site: "https://www.nsf.gov/"
 teaser: "NSF-supported researcher Suchi Saria discusses the development and implementation of a real-time super intelligence system that is saving lives by monitoring for signs of sepsis…"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/podcast-helping-doctors-save-lives-before-it-s-too-late-3915e4d2/sepsis-podcast-thumb_0.jpg"
+image_credit: "US National Science Foundation"
+image_license: "Source image"
+image_source_url: "https://www.nsf.gov/news/podcast-helping-doctors-save-lives-its-too-late"
+image_source_label: "US National Science Foundation"
+
 ---
 <p class="synd-byline">From <a href="https://www.nsf.gov/">US National Science Foundation</a> &middot; November 23, 2026 &middot; via NSF News</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.madinamerica.com/2026/12/lessons-from-brazil-demedica
 site: "https://www.madinamerica.com/"
 teaser: "A growing demedicalization movement in Brazil is a model for radical change in psychiatry."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/lessons-from-brazil-demedicalization-is-a-rallying-cry-for-s-5d9a0460/crowd-shot-copy2-scaled.jpg"
+image_credit: "Mad in America"
+image_license: "Source image"
+image_source_url: "https://www.madinamerica.com/2026/12/lessons-from-brazil-demedicalization-is-a-rallying-cry-for-systemic-change/"
+image_source_label: "Mad in America"
+
 ---
 <p class="synd-byline">From <a href="https://www.madinamerica.com/">Mad in America</a> &middot; December 5, 2026 &middot; via Mad in America</p>
 

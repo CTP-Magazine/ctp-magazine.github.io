@@ -9,6 +9,12 @@ original_url: "https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-i
 site: "https://kffhealthnews.org/"
 teaser: "KFF Health News Midwest correspondent Cara Anthony discussed caregiving on WFAE's Charlotte Talks With Mike Collins on Nov. 27. Anthony also discussed social stays in hospitals on St. Louis Public Radio's St. Louis on the Air on Nov. 24. Click here to hear Anthony on Charlotte Talks With Mike …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/journalists-discuss-iowa-lead-detonation-medicare-for-all-an-418b7db2/Public-forum-Eric-Grimwade-journalist-and-commentator-will-discuss-focal-points-.jpg"
+image_credit: "Work Projects Administration Poster Collection"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APublic_forum_-_Eric_Grimwade%2C_journalist_and_commentator%2C_will_discuss_focal_points_of_the_world_crisis_LCCN98510251.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://kffhealthnews.org/">KFF Health News</a> &middot; December 5, 2026 &middot; via KFF Health News</p>
 

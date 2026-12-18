@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fphy.2026.2013228"
 site: "https://www.frontiersin.org/journals/physics/"
 teaser: "Reliable neutron-induced reaction data require nuclear-model calculations that reproduce experimental excitation functions while retaining physically consistent model parameters. In this study, twelve selected parameters of the Koning–Delaroche neutron optical model potential implemented in TALYS …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/optimization-of-talys-model-parameters-for-52-53-54cr-n-p-re-27c1578b/Compact-Linear-Accelerator-for-Research-and-Applications-CLARA-.jpg"
+image_credit: "D2theW"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACompact_Linear_Accelerator_for_Research_and_Applications_%28CLARA%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/physics/">Frontiers Media</a> &middot; December 4, 2026 &middot; via Frontiers in Physics</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/frobt.2026.1959286"
 site: "https://www.frontiersin.org/journals/robotics-and-ai/"
 teaser: "When several joints of a limb are simultaneously impaired, which joint must be relieved to restore function is a recurring question in rehabilitation, and it can be posed under fully controlled conditions in a simulated controller. We applied two joint-level impedance perturbations to the hip, knee …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ankle-inclusive-relief-is-necessary-but-not-sufficient-to-re-fe31d7af/Belgrad-Museum-of-Science-and-Technology-Bull-computer-rack.jpg"
+image_credit: "Александр Сигачёв"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABelgrad_-_Museum_of_Science_and_Technology_-_Bull_computer_rack.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/robotics-and-ai/">Frontiers Media</a> &middot; December 1, 2026 &middot; via Frontiers in Robotics and AI</p>
 

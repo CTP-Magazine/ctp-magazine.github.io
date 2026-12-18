@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/feart.2026.2021846"
 site: "https://www.frontiersin.org/journals/earth-science/"
 teaser: "The Xinzhuang uranium deposit in the south-western margin of Ordos Basin is a typical area with major exploration breakthrough of exudation-type sandstone-hosted uranium deposit in the Lower Cretaceous Luohe Formation. A total of 159 core samples from boreholes ZK3 were collected for …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/geochemical-and-clay-mineral-responses-of-oxidation-reductio-6cfc13f0/Major-Greenland-Glacier-Is-Growing.jpg"
+image_credit: "NASA Earth Observatory images by Joshua Stevens, using Landsat data from the U.S. Geological Survey, and data courtesy of Josh Willis/NASA JPL and the Oceans Melting Greenland (OMG) Program. Story by Kathryn Hansen."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMajor_Greenland_Glacier_Is_Growing.jpeg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/earth-science/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Earth Science</p>
 

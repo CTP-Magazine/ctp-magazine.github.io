@@ -9,6 +9,12 @@ original_url: "https://www.easa.europa.eu/newsroom-and-events/news/easa-launches
 site: "https://www.easa.europa.eu/en/newsroom-and-events/news/"
 teaser: "Artificial intelligence is becoming part of everyday life, and aviation is no exception. EASA has launched a new survey, primarily addressed to passengers, to gather their views on the future possible use of artificial intelligence in air travel. Respondents are invited to imagine a flight in which …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/easa-launches-passenger-survey-on-ethics-in-ai-for-aviation-135ae915/Stargazer-and-Pegasus-F43-in-flight-over-Atlantic-KSC-20161212-PH-LAL01-0009-.jpg"
+image_credit: "NASA/Lori Losey"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AStargazer_and_Pegasus_F43_in_flight_over_Atlantic_%28KSC-20161212-PH_LAL01_0009%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.easa.europa.eu/en/newsroom-and-events/news/">European Union Aviation Safety Agency</a> &middot; December 2, 2026 &middot; via EASA</p>
 

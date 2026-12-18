@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fimmu.2026.1953845"
 site: "https://www.frontiersin.org/journals/immunology/"
 teaser: "IntroductionPeanut allergy represents a major food-allergy burden, raising concerns about food processing and novel dietary products. Current diagnostics primarily assess allergic endpoints rather than immune mechanisms initiating and maintaining type 2 inflammation, particularly DC2-mediated Th2 …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ex-vivo-autologous-immune-cell-assay-to-study-modulation-of-7c50ba9a/View-of-scientist-looking-at-a-Surveyor-III-components-with-a-microscope-in-a-Lu.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AView_of_scientist_looking_at_a_Surveyor_III_components_with_a_microscope_in_a_Lunar_Receiving_Laboratory_sterile_vacuum_cabinet_%28s70-22401%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/immunology/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Immunology</p>
 

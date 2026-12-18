@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone
 site: "https://journals.plos.org/plosone/"
 teaser: "by Xi'an Han Repeated curvature-constrained editing requires simultaneous control movements to remain admissible under a fixed displacement budget. We construct joint neighborhoods for planar quintic Bézier curves with fixed endpoint positions and first derivatives. Interval Bernstein bounds …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/joint-bernstein-certification-preserves-curvature-monotonici-41502a51/image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364279"
+image_source_label: "PLOS"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/plosone/">PLOS</a> &middot; December 4, 2026 &middot; via PLOS ONE</p>
 

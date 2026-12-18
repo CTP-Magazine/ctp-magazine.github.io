@@ -9,6 +9,12 @@ original_url: "https://www.nano.gov/opportunities-for-teachers/"
 site: "https://www.nano.gov/"
 teaser: "PROFESSIONAL DEVELOPMENT AND TRAINING OPPORTUNITIES The NNI research infrastructure supports a wide network of research experiences and professional development opportunities for teachers. PROFESSIONAL DEVELOPMENT OPPORTUNITIES National Nanotechnology Coordinated Infrastructure Materials Research …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/professional-development-and-training-opportunities-for-teac-ba27d214/opportunities-for-teachers.jpg"
+image_credit: "National Nanotechnology Initiative / US government"
+image_license: "Source image"
+image_source_url: "https://www.nano.gov/opportunities-for-teachers/"
+image_source_label: "National Nanotechnology Initiative / US government"
+
 ---
 <p class="synd-byline">From <a href="https://www.nano.gov/">National Nanotechnology Initiative / US government</a> &middot; December 9, 2025 &middot; via National Nanotechnology Initiative (NNI)</p>
 

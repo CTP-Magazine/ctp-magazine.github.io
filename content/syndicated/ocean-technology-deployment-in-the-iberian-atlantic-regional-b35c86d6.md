@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/focsu.2026.1920259"
 site: "https://www.frontiersin.org/journals/ocean-sustainability/"
 teaser: "IntroductionThe deployment of ocean technologies (OT) and testing infrastructures is increasingly important for sustainable Blue Economy (BE) development, yet integrated assessments of their spatial distribution, innovation capacity and policy context remain limited.MethodsWe combined an inventory …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ocean-technology-deployment-in-the-iberian-atlantic-regional-b35c86d6/Sperm-whale-skeleton-Museum-of-the-World-Ocean-Kaliningrad.jpg"
+image_credit: "Vsatinet"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASperm_whale_skeleton%2C_Museum_of_the_World_Ocean%2C_Kaliningrad.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/ocean-sustainability/">Frontiers Media</a> &middot; November 23, 2026 &middot; via Frontiers in Ocean Sustainability</p>
 

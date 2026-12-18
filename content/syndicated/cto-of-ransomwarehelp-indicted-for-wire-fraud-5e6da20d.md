@@ -9,6 +9,12 @@ original_url: "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicte
 site: "https://krebsonsecurity.com/"
 teaser: "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/cto-of-ransomwarehelp-indicted-for-wire-fraud-5e6da20d/Collage-for-security-method-of-applying-glitter-nail-varnish-to-computer-screws.jpg"
+image_credit: "MarkJFernandes"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACollage_for_security_method_of_applying_glitter_nail_varnish_to_computer_screws.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://krebsonsecurity.com/">Krebs on Security</a> &middot; November 21, 2026 &middot; via Krebs on Security</p>
 

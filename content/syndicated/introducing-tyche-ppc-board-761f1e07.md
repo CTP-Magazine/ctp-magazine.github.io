@@ -9,6 +9,12 @@ original_url: "http://www.acube-systems.biz/news.php?id=173"
 site: "https://www.acube-systems.biz/inc/rss.php/"
 teaser: "Power Progress Community and ACube Systems are happy to announce the new Powerboard Tyche motherboard. This board was created to bring 64-bit Power Architecture performance to the desktops of enthusiasts, developers, and supporters of the Open Source Hardware movement. Based around the NXP T2080 …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/introducing-tyche-ppc-board-761f1e07/Amiga-3000T-motherboard-with-annotations.jpg"
+image_credit: "Podstawko"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAmiga_3000T_motherboard_with_annotations.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.acube-systems.biz/inc/rss.php/">ACube Systems</a> &middot; September 26, 2026 &middot; via ACube Systems</p>
 

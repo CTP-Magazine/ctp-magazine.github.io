@@ -9,6 +9,12 @@ original_url: "https://elifesciences.org/articles/110199"
 site: "https://elifesciences.org/"
 teaser: "Cueing paradigms are commonly used to study the neural mechanisms of visual spatial attention control. In these paradigms, each trial starts with an external cue, which instructs the subject to pay covert attention to a spatial location in anticipation of an impending stimulus (instructed …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/neural-mechanisms-of-willed-attention-control-32948ebc/Histology-of-thalamic-neuron.jpg"
+image_credit: "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.Consent note: Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features (List of HIPAA identifiers) in the media and case information (See also HIPAA case reports guidance)."
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHistology_of_thalamic_neuron.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://elifesciences.org/">eLife</a> &middot; December 7, 2026 &middot; via eLife — Neuroscience</p>
 

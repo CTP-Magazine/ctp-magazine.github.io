@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/frsc.2026.2016433"
 site: "https://www.frontiersin.org/journals/sustainable-cities/"
 teaser: "Cities are increasingly exposed to intensifying heat extremes, yet current adaptation approaches remain predominantly land-based, relying on green and blue infrastructure such as urban vegetation and freshwater bodies. While these measures provide important local cooling benefits, they often …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/let-the-ocean-in-harnessing-oceanic-cooling-and-human-center-d5641505/Major-Greenland-Glacier-Is-Growing.jpg"
+image_credit: "NASA Earth Observatory images by Joshua Stevens, using Landsat data from the U.S. Geological Survey, and data courtesy of Josh Willis/NASA JPL and the Oceans Melting Greenland (OMG) Program. Story by Kathryn Hansen."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMajor_Greenland_Glacier_Is_Growing.jpeg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/sustainable-cities/">Frontiers Media</a> &middot; November 27, 2026 &middot; via Frontiers in Sustainable Cities</p>
 

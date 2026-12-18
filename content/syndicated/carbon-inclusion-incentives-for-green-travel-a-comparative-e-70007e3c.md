@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fenvs.2026.2002070"
 site: "https://www.frontiersin.org/journals/environmental-science/"
 teaser: "Decarbonizing urban passenger transport requires policymakers to choose among environmental policy instruments that differ in how they encourage green travel adoption and its broader diffusion. This study provides a comparative evaluation of five carbon inclusion incentive schemes—Carbon Credit …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/carbon-inclusion-incentives-for-green-travel-a-comparative-e-70007e3c/Major-Greenland-Glacier-Is-Growing.jpg"
+image_credit: "NASA Earth Observatory images by Joshua Stevens, using Landsat data from the U.S. Geological Survey, and data courtesy of Josh Willis/NASA JPL and the Oceans Melting Greenland (OMG) Program. Story by Kathryn Hansen."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMajor_Greenland_Glacier_Is_Growing.jpeg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/environmental-science/">Frontiers Media</a> &middot; December 2, 2026 &middot; via Frontiers in Environmental Science</p>
 

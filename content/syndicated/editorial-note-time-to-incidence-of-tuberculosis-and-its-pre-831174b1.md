@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/globalpublichealth/article?id=10.1371/j
 site: "https://journals.plos.org/globalpublichealth/"
 teaser: "by The PLOS Global Public Health Editors"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/editorial-note-time-to-incidence-of-tuberculosis-and-its-pre-831174b1/og_image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0007704"
+image_source_label: "PLOS"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/globalpublichealth/">PLOS</a> &middot; December 7, 2026 &middot; via PLOS Global Public Health</p>
 

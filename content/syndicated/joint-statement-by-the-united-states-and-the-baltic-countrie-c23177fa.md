@@ -9,6 +9,12 @@ original_url: "https://www.energy.gov/articles/joint-statement-united-states-and
 site: "https://www.energy.gov/"
 teaser: "Joint Declaration of the Ministers for Energy of the Visegrad Group Countries and the Secretary of Energy of the United States of America"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/joint-statement-by-the-united-states-and-the-baltic-countrie-c23177fa/United-States-Secretary-of-State-Antony-Blinken-participates-in-a-family-photo-w.jpg"
+image_credit: "U.S. Department of State from United States"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AUnited_States_Secretary_of_State_Antony_Blinken_participates_in_a_family_photo_with_Commercial_Spyware_Joint_Statement_Signatories_in_Seoul%2C_Republic_of_Korea_on_March_18%2C_2024.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.energy.gov/">US Department of Energy</a> &middot; November 19, 2026 &middot; via US Department of Energy — main news</p>
 

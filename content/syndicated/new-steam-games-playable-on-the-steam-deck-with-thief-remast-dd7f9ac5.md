@@ -9,6 +9,12 @@ original_url: "https://boilingsteam.com/new-steam-games-playable-on-the-steam-de
 site: "https://boilingsteam.com/"
 teaser: "Between 2026-11-28 and 2026-12-05 we selected 11 newly released games that are rated as Verified or Playable on the Steam Deck, and meeting specific criteria in terms of user ratings. No huge release except maybe Rayman Legends Retold, that has had less than a stellar launch, with Denuvo DRM, and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/new-steam-games-playable-on-the-steam-deck-with-thief-remast-dd7f9ac5/book_nook.jpg"
+image_credit: "Boiling Steam"
+image_license: "Source image"
+image_source_url: "https://boilingsteam.com/new-steam-games-playable-on-the-steam-deck-2026-12-05-edition/index.html"
+image_source_label: "Boiling Steam"
+
 ---
 <p class="synd-byline">From <a href="https://boilingsteam.com/">Boiling Steam</a> &middot; December 6, 2026 &middot; via Boiling Steam</p>
 

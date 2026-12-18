@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fnano.2026.1905571"
 site: "https://www.frontiersin.org/journals/nanotechnology/"
 teaser: "IntroductionIn this study, five nano-fertilizer formulations (Nano-P, Nano-Zn, Nano-NPK, Nano Micro Mix, and Agrosatva) were evaluated for their effects on growth, physiology, grain quality, and elemental composition of the salinity-tolerant rice cultivar Panvel 1 under the System of Rice …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nano-fertilizer-formulations-differentially-affect-growth-nu-f4226bc0/Micro-and-Nanotechnology-Laboratory-UIUC-UIUC-DSC09169.jpg"
+image_credit: "Daderot"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMicro_and_Nanotechnology_Laboratory_-_UIUC_-_UIUC_-_DSC09169.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/nanotechnology/">Frontiers Media</a> &middot; November 10, 2026 &middot; via Frontiers in Nanotechnology</p>
 

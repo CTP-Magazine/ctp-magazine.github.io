@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/feart.2026.1920681"
 site: "https://www.frontiersin.org/journals/earth-science/"
 teaser: "Scientific Knowledge (SK) is widely used to assess disturbance impacts on ecosystems, but it often overlooks Local and Indigenous Knowledge (LIK), which is crucial for understanding nature-society interactions in human-populated riparian ecosystems. This Study adopted a Hylemorphic/Hylormophic …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/extending-the-hylemorphic-framework-of-integrating-local-and-e7f96fe4/Major-Greenland-Glacier-Is-Growing.jpg"
+image_credit: "NASA Earth Observatory images by Joshua Stevens, using Landsat data from the U.S. Geological Survey, and data courtesy of Josh Willis/NASA JPL and the Oceans Melting Greenland (OMG) Program. Story by Kathryn Hansen."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMajor_Greenland_Glacier_Is_Growing.jpeg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/earth-science/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Earth Science</p>
 

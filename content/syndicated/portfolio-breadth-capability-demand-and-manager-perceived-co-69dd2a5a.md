@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/frsus.2026.2008458"
 site: "https://www.frontiersin.org/journals/sustainability/"
 teaser: "Firms face overlapping pressures to digitalize, improve sustainability practices, and engage stakeholders; however, the ways in which these activities align with perceived organizational value and implementation requirements remain poorly understood. We examined associations among cross-domain …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/portfolio-breadth-capability-demand-and-manager-perceived-co-69dd2a5a/Major-Greenland-Glacier-Is-Growing.jpg"
+image_credit: "NASA Earth Observatory images by Joshua Stevens, using Landsat data from the U.S. Geological Survey, and data courtesy of Josh Willis/NASA JPL and the Oceans Melting Greenland (OMG) Program. Story by Kathryn Hansen."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMajor_Greenland_Glacier_Is_Growing.jpeg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/sustainability/">Frontiers Media</a> &middot; November 25, 2026 &middot; via Frontiers in Sustainability</p>
 

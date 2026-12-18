@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fbioe.2026.1989698"
 site: "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/"
 teaser: "Antimicrobial agents targeting bacterial membranes attract increasing interest as alternatives to conventional antibiotics. Amongst many, single polypeptide chain bacteriocins occupy a particular niche. These are evolutionarily conserved small proteins secreted by bacteria to outcompete other …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/automated-cell-free-synthesis-of-a-bacteriocin-fold-51c7a4ea/Micro-and-Nanotechnology-Laboratory-UIUC-UIUC-DSC09169.jpg"
+image_credit: "Daderot"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMicro_and_Nanotechnology_Laboratory_-_UIUC_-_UIUC_-_DSC09169.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/bioengineering-and-biotechnology/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Bioengineering and Biotechnology</p>
 

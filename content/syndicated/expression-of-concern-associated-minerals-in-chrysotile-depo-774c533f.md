@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fpubh.2026.2077373"
 site: "https://www.frontiersin.org/journals/public-health/"
 teaser: ""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/expression-of-concern-associated-minerals-in-chrysotile-depo-774c533f/Men-examining-ledgers-with-two-men-to-side-one-wearing-expression-of-concern-LCC.jpg"
+image_credit: "H.A. Thomas &amp; Wylie."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMen_examining_ledgers_with_two_men_to_side%2C_one_wearing_expression_of_concern_LCCN2014636836.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/public-health/">Frontiers Media</a> &middot; December 8, 2026 &middot; via Frontiers in Public Health</p>
 

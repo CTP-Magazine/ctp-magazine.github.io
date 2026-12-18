@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fspas.2026.2019748"
 site: "https://www.frontiersin.org/journals/astronomy-and-space-sciences/"
 teaser: "Identifying unambiguous biomarkers in extraterrestrial environments, such as icy worlds, is challenging because biotic and abiotic processes can yield identical molecules in prebiotic or degraded settings. Therefore, exploration must focus on molecular properties such as chirality and complexity, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/immunodetection-of-short-peptides-with-stereochemical-select-e2ffb107/Compact-Linear-Accelerator-for-Research-and-Applications-CLARA-.jpg"
+image_credit: "D2theW"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACompact_Linear_Accelerator_for_Research_and_Applications_%28CLARA%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/astronomy-and-space-sciences/">Frontiers Media</a> &middot; December 3, 2026 &middot; via Frontiers — Astronomy and Space Sciences</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.schneier.com/blog/archives/2026/12/privacy-violations
 site: "https://www.schneier.com/"
 teaser: "Turns out LLMs regularly violate privacy: We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. Over a …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/privacy-violations-in-llms-58e61b47/Collage-for-security-method-of-applying-glitter-nail-varnish-to-computer-screws.jpg"
+image_credit: "MarkJFernandes"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACollage_for_security_method_of_applying_glitter_nail_varnish_to_computer_screws.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.schneier.com/">Schneier on Security</a> &middot; December 7, 2026 &middot; via Schneier on Security</p>
 

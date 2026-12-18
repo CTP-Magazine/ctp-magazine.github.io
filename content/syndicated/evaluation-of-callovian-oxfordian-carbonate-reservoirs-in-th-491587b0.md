@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/feart.2026.2019587"
 site: "https://www.frontiersin.org/journals/earth-science/"
 teaser: "The Gokmiyar Gas Field lies in the eastern part of Block B on the right bank of the Amu Darya River, and its Callovian–Oxfordian carbonate reservoir constitutes the primary target interval for gas field development. To address the challenges in this area—including strong reservoir heterogeneity, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/evaluation-of-callovian-oxfordian-carbonate-reservoirs-in-th-491587b0/Major-Greenland-Glacier-Is-Growing.jpg"
+image_credit: "NASA Earth Observatory images by Joshua Stevens, using Landsat data from the U.S. Geological Survey, and data courtesy of Josh Willis/NASA JPL and the Oceans Melting Greenland (OMG) Program. Story by Kathryn Hansen."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMajor_Greenland_Glacier_Is_Growing.jpeg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/earth-science/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Earth Science</p>
 

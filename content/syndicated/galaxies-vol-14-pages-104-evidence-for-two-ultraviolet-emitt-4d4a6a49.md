@@ -9,6 +9,12 @@ original_url: "https://www.mdpi.com/2075-4434/14/6/104"
 site: "https://www.mdpi.com/"
 teaser: "Galaxies, Vol. 14, Pages 104: Evidence for Two Ultraviolet-Emitting Stellar Populations in Quenched Galaxies Galaxies doi: 10.3390/galaxies14060104 Authors: André L. B. Ribeiro Nathália M. N. da Rocha We analyse a sample of 15,746 quenched galaxies using GALEX far- and near-ultraviolet (FUV, NUV) …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/galaxies-vol-14-pages-104-evidence-for-two-ultraviolet-emitt-4d4a6a49/Comets-Kick-up-Dust-in-Helix-Nebula-PIA09178-.jpg"
+image_credit: "NASA/JPL-Caltech/Univ. of Ariz."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AComets_Kick_up_Dust_in_Helix_Nebula_%28PIA09178%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.mdpi.com/">MDPI</a> &middot; November 24, 2026 &middot; via MDPI Galaxies</p>
 

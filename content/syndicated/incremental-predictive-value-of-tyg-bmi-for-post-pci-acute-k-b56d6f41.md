@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fendo.2026.1993341"
 site: "https://www.frontiersin.org/journals/endocrinology/"
 teaser: "BackgroundPost-PCI acute kidney injury (AKI) is an important complication of percutaneous coronary intervention (PCI). We assessed whether the triglyceride-glucose body mass index (TyG-BMI) adds predictive information beyond pre-PCI clinical factors in patients with acute myocardial infarction …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/incremental-predictive-value-of-tyg-bmi-for-post-pci-acute-k-b56d6f41/View-of-scientist-looking-at-a-Surveyor-III-components-with-a-microscope-in-a-Lu.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AView_of_scientist_looking_at_a_Surveyor_III_components_with_a_microscope_in_a_Lunar_Receiving_Laboratory_sterile_vacuum_cabinet_%28s70-22401%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/endocrinology/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Endocrinology</p>
 

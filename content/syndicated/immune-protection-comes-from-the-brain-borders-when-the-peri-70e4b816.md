@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/plosbiology/article?id=10.1371/journal.
 site: "https://journals.plos.org/plosbiology/"
 teaser: "by Antoine Louveau The dura hosts large populations of B cells, including progenitors, yet the response of this immunological niche to peripheral infection has remained unaddressed. A new study in PLOS Biology interrogates the niche-specific response of dural B cells to parasitic infection. The …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/immune-protection-comes-from-the-brain-borders-when-the-peri-70e4b816/image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004118"
+image_source_label: "PLOS"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/plosbiology/">PLOS</a> &middot; December 4, 2026 &middot; via PLOS Biology</p>
 

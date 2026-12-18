@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fclim.2026.1983424"
 site: "https://www.frontiersin.org/journals/climate/"
 teaser: "IntroductionThis study was conducted to describe the socio-economic characteristics of farmers in the study area, assess farmers' perceptions of the impact of climate variability on yam crop production, evaluate the adaptation strategies employed by farmers to mitigate the effects of climate …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/exploring-the-adaptation-strategies-employed-by-farmers-to-m-de3d68eb/Major-Greenland-Glacier-Is-Growing.jpg"
+image_credit: "NASA Earth Observatory images by Joshua Stevens, using Landsat data from the U.S. Geological Survey, and data courtesy of Josh Willis/NASA JPL and the Oceans Melting Greenland (OMG) Program. Story by Kathryn Hansen."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMajor_Greenland_Glacier_Is_Growing.jpeg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/climate/">Frontiers Media</a> &middot; November 30, 2026 &middot; via Frontiers in Climate</p>
 

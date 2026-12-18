@@ -9,6 +9,12 @@ original_url: "https://www.hyperion-entertainment.com/index.php/news/38-corporat
 site: "https://www.hyperion-entertainment.com/"
 teaser: "Brussels – August 4, 2026 Hyperion Entertainment BV and Amiga Corporation reach settlement – all ongoing legal disputes ended Hyperion Entertainment BV and Amiga Corporation have, after several months of intense negotiations, reached a new settlement agreement that puts an end to the ongoing legal …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/hyperion-entertainment-bv-and-amiga-corporation-reach-settle-f775dba7/Amiga-3000T-motherboard-with-annotations.jpg"
+image_credit: "Podstawko"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAmiga_3000T_motherboard_with_annotations.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.hyperion-entertainment.com/">Hyperion Entertainment</a> &middot; August 4, 2026 &middot; via Hyperion Entertainment</p>
 

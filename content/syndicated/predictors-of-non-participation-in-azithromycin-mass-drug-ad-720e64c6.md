@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/globalpublichealth/article?id=10.1371/j
 site: "https://journals.plos.org/globalpublichealth/"
 teaser: "by Carolyn Brandt, Ahmed M. Arzika, Abdou Amza, Ramatou Maliki, Alio Mankara, Nasser Gallo, Abdoul Naser Harouna, Diallo Beidi, Elodie Lebas, Brittany Peterson, Benjamin F. Arnold, Thomas M. Lietman, Kieran S. O'Brien, the AVENIR Study Group The World Health Organization recommends biannual …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/predictors-of-non-participation-in-azithromycin-mass-drug-ad-720e64c6/og_image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0006014"
+image_source_label: "PLOS"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/globalpublichealth/">PLOS</a> &middot; December 7, 2026 &middot; via PLOS Global Public Health</p>
 

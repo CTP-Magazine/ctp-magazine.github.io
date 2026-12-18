@@ -9,6 +9,12 @@ original_url: "https://cnes.fr/en-bref"
 site: "https://www.cnes.fr/en/"
 teaser: "CNES at a glance CNES (Centre National d'Etudes Spatiales) is the French space agency, tasked with: informing the government's national space strategy executing this strategy deploying public policies that require the space sector's support (defence, land management, agriculture, health, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/le-cnes-en-bref-4a7ac4ac/planete-terre-P42260.jpg"
+image_credit: "CNES (French Space Agency)"
+image_license: "Source image"
+image_source_url: "https://cnes.fr/en-bref"
+image_source_label: "CNES (French Space Agency)"
+
 ---
 <p class="synd-byline">From <a href="https://www.cnes.fr/en/">CNES (French Space Agency)</a> &middot; May 14, 2024 &middot; via CNES</p>
 

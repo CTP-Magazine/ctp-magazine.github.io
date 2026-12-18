@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fcomp.2026.2001093"
 site: "https://www.frontiersin.org/journals/computer-science/"
 teaser: "Large language model (LLM) agents may select tools whose declared privilege tier understates their executed effect. In a synthetic benchmark modeling an air-gapped financial-operations setting, we quantify what mock-execution observation contributes beyond a declared-tier selection log. The …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/measuring-what-selection-logs-miss-a-deterministic-benchmark-a92df0ab/Belgrad-Museum-of-Science-and-Technology-Bull-computer-rack.jpg"
+image_credit: "Александр Сигачёв"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABelgrad_-_Museum_of_Science_and_Technology_-_Bull_computer_rack.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/computer-science/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Computer Science</p>
 

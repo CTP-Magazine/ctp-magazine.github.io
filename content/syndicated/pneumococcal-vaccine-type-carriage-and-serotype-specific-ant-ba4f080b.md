@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/plosmedicine/article?id=10.1371/journal
 site: "https://journals.plos.org/plosmedicine/"
 teaser: "by Akuzike Kalizang'oma, Todd D. Swarthout, Mike N. Chisema, Gift Kawalazira, Roseline Nyirenda, Edwin Bulla, Farouck Bonomali, Comfort Brown, Lyona Kalua, Charles B. Nkhata, Ken Malisita, Thandie Mwalukomo, Charles Mwansambo, Ana Ibarz-Pavon, Stephen B. Gordon, James Chirombo, Emma Pearce, Brenda …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/pneumococcal-vaccine-type-carriage-and-serotype-specific-ant-ba4f080b/image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005127"
+image_source_label: "PLOS"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/plosmedicine/">PLOS</a> &middot; December 7, 2026 &middot; via PLOS Medicine</p>
 

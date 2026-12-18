@@ -9,6 +9,12 @@ original_url: "https://amigablogs.net/feed/2026/12/miradlna-12-dlna-media-player
 site: "https://amigablogs.net/"
 teaser: "Got a NAS or a media server full of films and music, and want to use it from your MorphOS machine? MiraDLNA 1.2 is a new native MorphOS (MUI) media player for DLNA and UPnP servers. It finds the servers on your network, lets you browse their folders and plays music and video through MPlayer or …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/miradlna-1-2-a-dlna-media-player-and-server-for-morphos-c1c5834e/Amiga-3000T-motherboard-with-annotations.jpg"
+image_credit: "Podstawko"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAmiga_3000T_motherboard_with_annotations.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://amigablogs.net/">AmigaBlogs</a> &middot; December 6, 2026 &middot; via AmigaBlogs</p>
 

@@ -9,6 +9,12 @@ original_url: "http://www.RoboticsTomorrow.com/news/2026/12/08/festo-gives-cobot
 site: "https://www.roboticstomorrow.com/"
 teaser: "The complete HPSX family expands automation from delicate peaches and pears to glass and fragile packages."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/festo-gives-cobots-a-softer-touch-for-handling-delicate-food-1c2d908c/Hello-Robot-exhibition-Vitra-2023-02.jpg"
+image_credit: "Gryffindor"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHello%2C_Robot_exhibition_Vitra_2023_02.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.roboticstomorrow.com/">RoboticsTomorrow</a> &middot; December 8, 2026 &middot; via RoboticsTomorrow</p>
 

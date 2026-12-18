@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fncom.2026.2009875"
 site: "https://www.frontiersin.org/journals/computational-neuroscience/"
 teaser: "Parkinson's disease (PD), a neurodegenerative disorder affecting millions worldwide, is characterized by elevated intracellular calcium (Ca2+) levels in astrocytes and pronounced astrocytic morphological atrophy, leading to impaired intercellular communication driven by neuronal excitotoxicity and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/modeling-parkinson-s-disease-in-astrocytes-a-simulation-mode-07e564d2/Micro-and-Nanotechnology-Laboratory-UIUC-UIUC-DSC09169.jpg"
+image_credit: "Daderot"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMicro_and_Nanotechnology_Laboratory_-_UIUC_-_UIUC_-_DSC09169.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/computational-neuroscience/">Frontiers Media</a> &middot; November 23, 2026 &middot; via Frontiers in Computational Neuroscience</p>
 

@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/water/article?id=10.1371/journal.pwat.0
 site: "https://journals.plos.org/water/"
 teaser: "by Henk Ovink"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/from-convening-to-governing-a-call-for-water-multilateralism-75873027/Sperm-whale-skeleton-Museum-of-the-World-Ocean-Kaliningrad.jpg"
+image_credit: "Vsatinet"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASperm_whale_skeleton%2C_Museum_of_the_World_Ocean%2C_Kaliningrad.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/water/">PLOS</a> &middot; December 4, 2026 &middot; via PLOS Water</p>
 

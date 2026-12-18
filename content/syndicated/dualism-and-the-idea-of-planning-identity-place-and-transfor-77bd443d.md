@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/climate/article?id=10.1371/journal.pclm
 site: "https://journals.plos.org/climate/"
 teaser: "by Sarah Kehler, Stephen Jeff Birchall The impacts of climate change are intensifying, and ecological systems are becoming increasingly unstable, necessitating transformation of human systems. Planning for adaptation and resilience has the potential to support human well-being through the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/dualism-and-the-idea-of-planning-identity-place-and-transfor-77bd443d/image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0001121"
+image_source_label: "PLOS"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/climate/">PLOS</a> &middot; December 3, 2026 &middot; via PLOS Climate</p>
 

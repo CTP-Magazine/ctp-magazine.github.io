@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/frspt.2026.1918293"
 site: "https://www.frontiersin.org/journals/space-technologies/"
 teaser: "IntroductionThe rapid growth of CubeSat deployments in Low Earth Orbit (LEO) has intensified the need for reliable end-of-life disposal strategies to mitigate the accumulation of space debris. This present study proposes an Earth-rotation-aware burn longitude methodology for targeted atmospheric …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/earth-rotation-aware-burn-longitude-guidance-for-targeted-at-8e3a7a05/Comets-Kick-up-Dust-in-Helix-Nebula-PIA09178-.jpg"
+image_credit: "NASA/JPL-Caltech/Univ. of Ariz."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AComets_Kick_up_Dust_in_Helix_Nebula_%28PIA09178%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/space-technologies/">Frontiers Media</a> &middot; October 30, 2026 &middot; via Frontiers in Space Technologies</p>
 

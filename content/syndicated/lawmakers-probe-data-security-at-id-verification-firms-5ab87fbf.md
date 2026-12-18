@@ -9,6 +9,12 @@ original_url: "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security
 site: "https://krebsonsecurity.com/"
 teaser: "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/lawmakers-probe-data-security-at-id-verification-firms-5ab87fbf/Collage-for-security-method-of-applying-glitter-nail-varnish-to-computer-screws.jpg"
+image_credit: "MarkJFernandes"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACollage_for_security_method_of_applying_glitter_nail_varnish_to_computer_screws.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://krebsonsecurity.com/">Krebs on Security</a> &middot; December 2, 2026 &middot; via Krebs on Security</p>
 

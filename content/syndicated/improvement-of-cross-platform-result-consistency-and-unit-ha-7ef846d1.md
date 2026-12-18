@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fmed.2026.2005267"
 site: "https://www.frontiersin.org/journals/medicine/"
 teaser: "BackgroundGlycated serum protein (GSP) testing in clinical laboratories has long been hampered by an incomplete standardization framework and by the coexistence of two reporting units, mmol/L and μmol/L, resulting in poor comparability of results among reagent kits from different manufacturers. …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/improvement-of-cross-platform-result-consistency-and-unit-ha-7ef846d1/Lassa-virus-budding-off-a-Vero-cell.jpg"
+image_credit: "NIH"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALassa_virus_budding_off_a_Vero_cell.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/medicine/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Medicine</p>
 

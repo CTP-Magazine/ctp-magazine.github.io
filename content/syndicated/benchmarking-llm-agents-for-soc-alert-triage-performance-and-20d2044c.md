@@ -9,6 +9,12 @@ original_url: "https://arxiv.org/abs/2612.08243"
 site: "https://arxiv.org/"
 teaser: "arXiv:2612.08243v1 Announce Type: new Abstract: Tool-using large language model (LLM) agents are being explored for security operations, yet how different reasoning strategies perform and fail in end-to-end security operations center (SOC) alert triage remains unclear. A detector alert rarely …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/benchmarking-llm-agents-for-soc-alert-triage-performance-and-20d2044c/Belgrad-Museum-of-Science-and-Technology-Bull-computer-rack.jpg"
+image_credit: "Александр Сигачёв"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABelgrad_-_Museum_of_Science_and_Technology_-_Bull_computer_rack.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://arxiv.org/">arXiv / Cornell</a> &middot; December 8, 2026 &middot; via arXiv — Computer Science, Cryptography and Security (cs.CR)</p>
 

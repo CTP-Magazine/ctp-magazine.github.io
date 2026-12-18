@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/focsu.2026.1861504"
 site: "https://www.frontiersin.org/journals/ocean-sustainability/"
 teaser: "The private sector is increasingly engaging to achieve global sustainability environmental goals, particularly those related to climate and, at a more incipient stage, biodiversity. Nevertheless, an assessment, assisted by natural language processing and artificial intelligence processes, of 2,451 …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ocean-stewardship-commitment-across-global-businesses-0b8c10a9/Sperm-whale-skeleton-Museum-of-the-World-Ocean-Kaliningrad.jpg"
+image_credit: "Vsatinet"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASperm_whale_skeleton%2C_Museum_of_the_World_Ocean%2C_Kaliningrad.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/ocean-sustainability/">Frontiers Media</a> &middot; November 11, 2026 &middot; via Frontiers in Ocean Sustainability</p>
 

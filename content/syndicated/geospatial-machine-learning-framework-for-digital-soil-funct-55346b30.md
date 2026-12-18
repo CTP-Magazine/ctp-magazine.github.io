@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fenvs.2026.1988905"
 site: "https://www.frontiersin.org/journals/environmental-science/"
 teaser: "Soil degradation and declining ecosystem function are major challenges in arid and semi-arid regions, especially under increasing climate variability and land-use pressure. Traditional soil quality assessment methods are limited because they rely on static indicators and cannot capture complex …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/geospatial-machine-learning-framework-for-digital-soil-funct-55346b30/Major-Greenland-Glacier-Is-Growing.jpg"
+image_credit: "NASA Earth Observatory images by Joshua Stevens, using Landsat data from the U.S. Geological Survey, and data courtesy of Josh Willis/NASA JPL and the Oceans Melting Greenland (OMG) Program. Story by Kathryn Hansen."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMajor_Greenland_Glacier_Is_Growing.jpeg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/environmental-science/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Environmental Science</p>
 

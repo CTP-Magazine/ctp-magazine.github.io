@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fcomp.2026.1978148"
 site: "https://www.frontiersin.org/journals/computer-science/"
 teaser: "In neuroimaging, precise segmentation of brain lesions remains challenging, especially for small and heterogeneous abnormalities in multimodal magnetic resonance imaging (MRI), and no single automated method has become standard. This study introduces Parallel Autoencoder Gateways for Orthogonally …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/multimodal-mri-brain-lesion-segmentation-using-parallel-auto-0c9747c1/Belgrad-Museum-of-Science-and-Technology-Bull-computer-rack.jpg"
+image_credit: "Александр Сигачёв"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABelgrad_-_Museum_of_Science_and_Technology_-_Bull_computer_rack.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/computer-science/">Frontiers Media</a> &middot; December 2, 2026 &middot; via Frontiers in Computer Science</p>
 

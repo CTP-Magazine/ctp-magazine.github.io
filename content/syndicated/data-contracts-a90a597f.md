@@ -9,6 +9,12 @@ original_url: "https://martinfowler.com/articles/data-contracts.html"
 site: "https://martinfowler.com/"
 teaser: "Data contracts are a way to describe the contents and guarantees of datasets. Simon Harrer and Arif Wider describe in detail what they are and how to use them. They apply practices from API design to data by treating them as data-providing services - such as data products - whose interfaces we want …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/data-contracts-a90a597f/Chip-computer-part.jpg"
+image_credit: "Paolo Neo"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AChip_computer_part.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://martinfowler.com/">Martin Fowler</a> &middot; November 18, 2026 &middot; via Martin Fowler</p>
 

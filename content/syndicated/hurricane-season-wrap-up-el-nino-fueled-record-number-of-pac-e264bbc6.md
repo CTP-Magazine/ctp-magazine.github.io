@@ -9,6 +9,12 @@ original_url: "https://www.noaa.gov/news-release/hurricane-season-wrap-up-el-nin
 site: "https://www.noaa.gov/"
 teaser: "Hurricane season wrap-up: El Nino fueled record number of Pacific storms but calmed Atlantic November 24, 2026 A NOAA satellite view of the eye of Hurricane Isaias approaching the U.S. Gulf coast in daytime on October 9, 2026. (Image credit: NOAA Satellites) Download Image The 2026 hurricane …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/hurricane-season-wrap-up-el-nino-fueled-record-number-of-pac-e264bbc6/2024-Atlantic-Hurricane-Season-Wraps-Up-NESDIS-2024-11-25-.jpg"
+image_credit: "NOAA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A2024_Atlantic_Hurricane_Season_Wraps_Up_%28NESDIS_2024-11-25%29.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.noaa.gov/">NOAA</a> &middot; November 24, 2026 &middot; via NOAA — main news</p>
 

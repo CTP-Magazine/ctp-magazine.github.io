@@ -9,6 +9,12 @@ original_url: "https://www.energy.gov/articles/joint-statement-us-energy-secreta
 site: "https://www.energy.gov/"
 teaser: "Statement on the strategic importance of transatlantic energy cooperation in advancing national security, economic prosperity, industrial competitiveness, and access to affordable, reliable energy."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/joint-statement-from-u-s-energy-secretary-chris-wright-and-p-6523dda5/Joint-Statement-of-the-fourth-Ukraine-Nordic-Summit-in-Reykjavik-on-28-October-2.jpg"
+image_credit: "President Of Ukraine"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AJoint_Statement_of_the_fourth_Ukraine_-_Nordic_Summit_in_Reykjavik_on_28_October_2024_-_5.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.energy.gov/">US Department of Energy</a> &middot; November 19, 2026 &middot; via US Department of Energy — main news</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/focsu.2026.1952609"
 site: "https://www.frontiersin.org/journals/ocean-sustainability/"
 teaser: "IntroductionTranslating complex research into public and K-12 curricula comprises a significant component of science education and outreach. This paper examines the topics and experiences that are the focus of marine science education outreach.MethodsSurveys were administered to marine science …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/exploring-pathways-to-science-interest-and-ocean-education-p-dc81d390/Sperm-whale-skeleton-Museum-of-the-World-Ocean-Kaliningrad.jpg"
+image_credit: "Vsatinet"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASperm_whale_skeleton%2C_Museum_of_the_World_Ocean%2C_Kaliningrad.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/ocean-sustainability/">Frontiers Media</a> &middot; October 29, 2026 &middot; via Frontiers in Ocean Sustainability</p>
 

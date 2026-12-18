@@ -9,6 +9,12 @@ original_url: "https://www.rogerebert.com/streaming/only-murders-in-the-building
 site: "https://www.rogerebert.com/"
 teaser: "It doesn't help that this year's mystery is the least interesting of the six to date, leaving even the undeniably talented leads a bit stranded, hundreds of miles from home."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/only-murders-in-the-building-loses-some-of-its-charm-by-leav-d850971b/Movie-Town-Haikou-studio-buildings-01.jpg"
+image_credit: "Anna Frodesiak"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMovie_Town_Haikou_-_studio_buildings_-_01.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.rogerebert.com/">RogerEbert.com</a> &middot; December 7, 2026 &middot; via RogerEbert.com</p>
 

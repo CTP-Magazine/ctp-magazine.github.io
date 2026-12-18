@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fevo.2026.1979945"
 site: "https://www.frontiersin.org/journals/ecology-and-evolution/"
 teaser: "Ecosystem health (EH) is a key indicator of ecological sustainability in rapidly urbanizing regions, yet its multiscale spatial patterns and configurational relationships with socioeconomic and natural conditions remain insufficiently understood. Taking Nanchang City, China, as a case study, this …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/multiscale-spatial-patterns-and-configurational-pathways-ass-627ee81d/Hakalau-Forest-National-Wildlife-Refuge-8725681227-.jpg"
+image_credit: "USFWS Pacific"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHakalau_Forest_National_Wildlife_Refuge_%288725681227%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/ecology-and-evolution/">Frontiers Media</a> &middot; December 2, 2026 &middot; via Frontiers in Ecology and Evolution</p>
 

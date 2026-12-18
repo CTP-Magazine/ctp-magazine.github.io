@@ -9,6 +9,12 @@ original_url: "https://elifesciences.org/articles/112654"
 site: "https://elifesciences.org/"
 teaser: "Beyond its critical roles in development and tissue homeostasis, TGFβ signaling promotes key aspects of cancer progression and is a primary driver of fibrosis. Although blocking TGFβ signaling has great therapeutic potential for cancer and fibrotic diseases such as idiopathic pulmonary fibrosis …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-targeted-bispecific-tgfbr2-antagonist-antibody-demonstrate-c9e8d285/View-of-scientist-looking-at-a-Surveyor-III-components-with-a-microscope-in-a-Lu.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AView_of_scientist_looking_at_a_Surveyor_III_components_with_a_microscope_in_a_Lunar_Receiving_Laboratory_sterile_vacuum_cabinet_%28s70-22401%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://elifesciences.org/">eLife</a> &middot; December 3, 2026 &middot; via eLife — Medicine</p>
 

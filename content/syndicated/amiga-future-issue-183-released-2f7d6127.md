@@ -9,6 +9,12 @@ original_url: "https://amigaworld.net/modules/news/article.php?storyid=9326"
 site: "https://amigaworld.net/modules/newsfeed/news_rss.php/"
 teaser: "Amiga Future Issue 183 released [img]https://www.amigafuture.de/app.php/gallery/image/39770/mini[/img] The English and German issue 183 (November/December 2026) of our print magazine Amiga Future has been distributed today, and can also be ordered directly from our editorial office at Amiga Future, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/amiga-future-issue-183-released-2f7d6127/Amiga-3000T-motherboard-with-annotations.jpg"
+image_credit: "Podstawko"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAmiga_3000T_motherboard_with_annotations.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://amigaworld.net/modules/newsfeed/news_rss.php/">AmigaWorld</a> &middot; November 20, 2026 &middot; via AmigaWorld</p>
 

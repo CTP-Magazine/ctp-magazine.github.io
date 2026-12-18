@@ -9,6 +9,12 @@ original_url: "https://martinfowler.com/fragments/2026-12-05.html"
 site: "https://martinfowler.com/"
 teaser: "I've been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I've monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/fragments-december-5-d9b28b7b/Chip-computer-part.jpg"
+image_credit: "Paolo Neo"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AChip_computer_part.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://martinfowler.com/">Martin Fowler</a> &middot; December 5, 2026 &middot; via Martin Fowler</p>
 

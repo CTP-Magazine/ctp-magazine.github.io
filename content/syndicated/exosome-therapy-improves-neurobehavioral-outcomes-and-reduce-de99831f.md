@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fphar.2026.1969288"
 site: "https://www.frontiersin.org/journals/pharmacology/"
 teaser: "Introduction Intracerebral hemorrhage (ICH) is a devastating form of stroke with limited treatment options. Exosome-based interventions have shown therapeutic potential in experimental ICH, but their overall efficacy and optimal treatment strategies remain unclear.MethodsWe systematically …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/exosome-therapy-improves-neurobehavioral-outcomes-and-reduce-de99831f/View-of-scientist-looking-at-a-Surveyor-III-components-with-a-microscope-in-a-Lu.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AView_of_scientist_looking_at_a_Surveyor_III_components_with_a_microscope_in_a_Lunar_Receiving_Laboratory_sterile_vacuum_cabinet_%28s70-22401%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/pharmacology/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Pharmacology</p>
 

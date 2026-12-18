@@ -9,6 +9,12 @@ original_url: "https://www.essentiafoundation.org/a-fragile-epistemology-on-the-
 site: "https://www.essentiafoundation.org/"
 teaser: "In this personal, existentialist essay, Prof. Moreira argues that our knowledge of consciousness rests on a single directly accessible instance—one's own—so the boundary between conscious and unconscious things, and the hard problem built upon it, may be less secure than assumed. Refusing to let …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-fragile-epistemology-on-the-limits-of-knowledge-the-myster-f139f3bc/shutterstock_2503734957-scaled.jpg"
+image_credit: "Essentia Foundation"
+image_license: "Source image"
+image_source_url: "https://www.essentiafoundation.org/a-fragile-epistemology-on-the-limits-of-knowledge-the-mysteries-of-consciousness-and-the-necessity-of-hope/reading/"
+image_source_label: "Essentia Foundation"
+
 ---
 <p class="synd-byline">From <a href="https://www.essentiafoundation.org/">Essentia Foundation</a> &middot; November 20, 2026 &middot; via Essentia Foundation</p>
 

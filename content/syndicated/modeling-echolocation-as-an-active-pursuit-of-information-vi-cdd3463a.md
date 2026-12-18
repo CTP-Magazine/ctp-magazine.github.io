@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal
 site: "https://journals.plos.org/ploscompbiol/"
 teaser: "by Wu-Jung Lee, John R. Buck, Peter L. Tyack Echolocation is a closed-loop active sensing modality in which animals not only choose how they move to acquire information, but also actively modulate incoming sensory (echo) information by shaping the acoustic signals they emit to probe the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/modeling-echolocation-as-an-active-pursuit-of-information-vi-cdd3463a/image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014983"
+image_source_label: "PLOS"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/ploscompbiol/">PLOS</a> &middot; December 2, 2026 &middot; via PLOS Computational Biology</p>
 

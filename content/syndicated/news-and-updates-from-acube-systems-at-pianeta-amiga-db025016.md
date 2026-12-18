@@ -9,6 +9,12 @@ original_url: "http://www.acube-systems.biz/news.php?id=174"
 site: "https://www.acube-systems.biz/inc/rss.php/"
 teaser: "During the latest edition of the Pianeta Amiga event, held on September 26 and 27, ACube Systems presented a significant range of software updates, drivers, and components to the public, designed to substantially improve the performance, stability, and compatibility of their PowerPC boards. The new …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/news-and-updates-from-acube-systems-at-pianeta-amiga-db025016/Amiga-3000T-motherboard-with-annotations.jpg"
+image_credit: "Podstawko"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAmiga_3000T_motherboard_with_annotations.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.acube-systems.biz/inc/rss.php/">ACube Systems</a> &middot; September 27, 2026 &middot; via ACube Systems</p>
 

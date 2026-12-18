@@ -9,6 +9,12 @@ original_url: "https://www.nsf.gov/news/podcast-laser-could-break-laws-physics"
 site: "https://www.nsf.gov/"
 teaser: "U.S. National Science Foundation-supported researcher Jonathan Zuegel discusses the future of high-powered laser research in the United States, the ambitious NSF Optical Parametric Amplifier Line (NSF OPAL) laser facility. NSF OPAL is designed to…"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/podcast-the-laser-that-could-break-the-laws-of-physics-b55e6f9f/DFPod_GraphicForNSFNews_NSFOPAL_240x160.jpg"
+image_credit: "US National Science Foundation"
+image_license: "Source image"
+image_source_url: "https://www.nsf.gov/news/podcast-laser-could-break-laws-physics"
+image_source_label: "US National Science Foundation"
+
 ---
 <p class="synd-byline">From <a href="https://www.nsf.gov/">US National Science Foundation</a> &middot; November 2, 2026 &middot; via NSF News</p>
 

@@ -9,6 +9,12 @@ original_url: "https://arxiv.org/abs/2612.08034"
 site: "https://arxiv.org/"
 teaser: "arXiv:2612.08034v1 Announce Type: new Abstract: With the remarkable advancements in Multimodal Large Language Models (MLLMs) in perception and generation, utilizing them as the central \"brain\" for embodied agents has emerged as a promising paradigm toward General Artificial Intelligence. While …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/eribench-a-comprehensive-benchmark-for-embodied-reference-in-8254917e/Belgrad-Museum-of-Science-and-Technology-Bull-computer-rack.jpg"
+image_credit: "Александр Сигачёв"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABelgrad_-_Museum_of_Science_and_Technology_-_Bull_computer_rack.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://arxiv.org/">arXiv / Cornell</a> &middot; December 8, 2026 &middot; via arXiv — Computer Science, Robotics (cs.RO)</p>
 

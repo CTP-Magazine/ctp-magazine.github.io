@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fncom.2026.2031299"
 site: "https://www.frontiersin.org/journals/computational-neuroscience/"
 teaser: "IntroductionRapidly adapting type 1 (RA) afferent neurons are thought to support tactile perception through precise spike timing. Accordingly, RA computational models and artificial mechanoreceptors should reproduce this timing accurately, yet the required temporal precision remains unclear. This …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/first-spike-latency-errors-may-distort-spatiotemporal-respon-68d52cbc/Micro-and-Nanotechnology-Laboratory-UIUC-UIUC-DSC09169.jpg"
+image_credit: "Daderot"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMicro_and_Nanotechnology_Laboratory_-_UIUC_-_UIUC_-_DSC09169.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/computational-neuroscience/">Frontiers Media</a> &middot; November 27, 2026 &middot; via Frontiers in Computational Neuroscience</p>
 

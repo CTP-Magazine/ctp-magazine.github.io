@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/frobt.2026.2017965"
 site: "https://www.frontiersin.org/journals/robotics-and-ai/"
 teaser: "Adaptive dynamic programming (ADP) has emerged as a powerful bridging framework between optimal control theory and reinforcement learning (RL), offering a principled methodology for designing approximately optimal controllers for nonlinear robotic systems with unknown or partially known dynamics. …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-mini-review-of-adaptive-dynamic-programming-based-reinforc-8ac56a43/Belgrad-Museum-of-Science-and-Technology-Bull-computer-rack.jpg"
+image_credit: "Александр Сигачёв"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABelgrad_-_Museum_of_Science_and_Technology_-_Bull_computer_rack.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/robotics-and-ai/">Frontiers Media</a> &middot; November 23, 2026 &middot; via Frontiers in Robotics and AI</p>
 

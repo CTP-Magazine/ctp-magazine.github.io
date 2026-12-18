@@ -9,6 +9,12 @@ original_url: "https://archlinux.org/news/mkinitcpio-42-requires-manual-interven
 site: "https://archlinux.org/"
 teaser: "Starting with package version 42-1, the mkinitcpio systemd hook now includes systemd-pcrosseparator.service (as intended by systemd v261 ). This affects the measurements of PCR values 0-7, 9 and 12-14. If you configured the systemd hook and unlock LUKS partitions, that depend on these values, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/mkinitcpio-42-requires-manual-intervention-for-tpm2-based-un-148e8cbe/Strinova-prohibited-software-and-hardware.jpg"
+image_credit: "iDreamSky"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AStrinova_prohibited_software_and_hardware.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://archlinux.org/">Arch Linux</a> &middot; September 22, 2026 &middot; via Arch Linux</p>
 

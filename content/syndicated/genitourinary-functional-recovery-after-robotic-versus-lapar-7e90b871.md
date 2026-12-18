@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fmed.2026.1981235"
 site: "https://www.frontiersin.org/journals/medicine/"
 teaser: "BackgroundMinimally invasive rectal cancer surgery is technically demanding in patients with visceral obesity, and whether robotic assistance is associated with better postoperative functional recovery in this population remains uncertain. We compared urinary and sexual recovery after robotic and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/genitourinary-functional-recovery-after-robotic-versus-lapar-7e90b871/View-of-scientist-looking-at-a-Surveyor-III-components-with-a-microscope-in-a-Lu.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AView_of_scientist_looking_at_a_Surveyor_III_components_with_a_microscope_in_a_Lunar_Receiving_Laboratory_sterile_vacuum_cabinet_%28s70-22401%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/medicine/">Frontiers Media</a> &middot; December 8, 2026 &middot; via Frontiers in Medicine</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.mdpi.com/2075-4434/14/6/103"
 site: "https://www.mdpi.com/"
 teaser: "Galaxies, Vol. 14, Pages 103: Coordinate Frame Acceleration: Fitting Cosmological Observations Without Dark Energy Galaxies doi: 10.3390/galaxies14060103 Authors: John Herbert Marr The speed of light, c, remains constant everywhere along the geodesic within an expanding universe, suggesting that …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/galaxies-vol-14-pages-103-coordinate-frame-acceleration-fitt-7ac20c49/Space-Shuttle-Columbia-launching.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASpace_Shuttle_Columbia_launching.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.mdpi.com/">MDPI</a> &middot; November 21, 2026 &middot; via MDPI Galaxies</p>
 

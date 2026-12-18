@@ -9,6 +9,12 @@ original_url: "https://www.amigafuture.de/app.php/newsportal/?ulg=en&news_id=436
 site: "https://www.amigafuture.de/app.php/rss_en/"
 teaser: "Author: AndreasM Press Release: More than three decades after helping to define word processing on the Commodore Amiga, Ian Potts, the original author of Digita Wordworth, today announces the official launch of WrightType 1.0. WrightType is a modern, browser-based word processor that combines …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/original-wordworth-author-returns-with-wrighttype-a-new-gene-eb04547a/Amiga-3000T-motherboard-with-annotations.jpg"
+image_credit: "Podstawko"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAmiga_3000T_motherboard_with_annotations.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.amigafuture.de/app.php/rss_en/">Amiga Future</a> &middot; December 7, 2026 &middot; via Amiga Future (English)</p>
 

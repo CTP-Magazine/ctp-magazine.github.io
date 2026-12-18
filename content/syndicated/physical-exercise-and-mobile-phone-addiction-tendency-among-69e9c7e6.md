@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fnbeh.2026.1955948"
 site: "https://www.frontiersin.org/journals/behavioral-neuroscience/"
 teaser: "ObjectivesThis study examined the associations between physical exercise (PE) and mobile phone addiction tendency (MPAT) among college students and assessed the distinct and combined indirect associations involving depression, anxiety, and stress.MethodsA total of 909 college students participated …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/physical-exercise-and-mobile-phone-addiction-tendency-among-69e9c7e6/US-Navy-040311-N-5319A-003-Explosive-Ordnance-Disposal-Mobile-Unit-Six-EODMU-6-h.jpg"
+image_credit: "U.S. Navy photo by Photographers Mate 1st Class Brien Aho."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AUS_Navy_040311-N-5319A-003_Explosive_Ordnance_Disposal_Mobile_Unit_Six_%28EODMU_6%29_holds_physical_training_in_the_hanger_bay_of_USS_George_Washington_%28CVN_73%29_while_operating_in_the_Arabian_Gulf.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/behavioral-neuroscience/">Frontiers Media</a> &middot; December 1, 2026 &middot; via Frontiers in Behavioral Neuroscience</p>
 

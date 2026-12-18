@@ -9,6 +9,12 @@ original_url: "https://www.nano.gov/draft-compilation-nni-nanoplastics-databases
 site: "https://www.nano.gov/"
 teaser: ""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/draft-compilation-nni-nanoplastics-databases-page-59e6a4da/National-Nanotechnology-Coordination-Office_Seal_1.jpg"
+image_credit: "National Nanotechnology Initiative / US government"
+image_license: "Source image"
+image_source_url: "https://www.nano.gov/draft-compilation-nni-nanoplastics-databases-page/"
+image_source_label: "National Nanotechnology Initiative / US government"
+
 ---
 <p class="synd-byline">From <a href="https://www.nano.gov/">National Nanotechnology Initiative / US government</a> &middot; April 2, 2026 &middot; via National Nanotechnology Initiative (NNI)</p>
 

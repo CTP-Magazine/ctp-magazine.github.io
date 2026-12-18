@@ -9,6 +9,12 @@ original_url: "https://www.astrologyzone.com/getting-your-child-enthusiastic-abo
 site: "https://astrologyzone.com/"
 teaser: "After a long pandemic and having become accustomed to doing remote learning, some children might be a little hesitant about leaving home and going back to the classroom, especially if…"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/getting-your-child-enthusiastic-about-going-back-to-the-clas-9100a31c/Shaolin-Meditation-Temple-Springfield-Massachusetts-DSC02470.jpg"
+image_credit: "Daderot"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AShaolin_Meditation_Temple_-_Springfield%2C_Massachusetts_-_DSC02470.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://astrologyzone.com/">Astrology Zone</a> &middot; August 31, 2022 &middot; via Astrology Zone</p>
 

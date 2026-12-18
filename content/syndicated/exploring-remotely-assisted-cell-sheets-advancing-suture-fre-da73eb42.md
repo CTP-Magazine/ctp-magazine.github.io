@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fbioe.2026.1895055"
 site: "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/"
 teaser: "Tendon injuries and degenerative conditions remain a substantial challenge for both clinicians and researchers. This study investigates for the first time the impact of remotely actuated magnetic cell sheet patches in a rat tenotopic defect model (a localised, punch-induced defect within tendon …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/exploring-remotely-assisted-cell-sheets-advancing-suture-fre-da73eb42/Micro-and-Nanotechnology-Laboratory-UIUC-UIUC-DSC09169.jpg"
+image_credit: "Daderot"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMicro_and_Nanotechnology_Laboratory_-_UIUC_-_UIUC_-_DSC09169.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/bioengineering-and-biotechnology/">Frontiers Media</a> &middot; December 2, 2026 &middot; via Frontiers in Bioengineering and Biotechnology</p>
 

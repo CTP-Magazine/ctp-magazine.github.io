@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fphar.2026.1969553"
 site: "https://www.frontiersin.org/journals/pharmacology/"
 teaser: "BackgroundPostmarketing evidence on systemic antifungals in children is dispersed across drugs and clinical settings. We characterized pediatric reports in the U.S. Food and Drug Administration Adverse Event Reporting System (FAERS), evaluated reporting disproportionality at the preferred term (PT) …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/pediatric-reporting-patterns-for-systemic-antifungals-in-fae-8e336015/View-of-scientist-looking-at-a-Surveyor-III-components-with-a-microscope-in-a-Lu.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AView_of_scientist_looking_at_a_Surveyor_III_components_with_a_microscope_in_a_Lunar_Receiving_Laboratory_sterile_vacuum_cabinet_%28s70-22401%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/pharmacology/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Pharmacology</p>
 

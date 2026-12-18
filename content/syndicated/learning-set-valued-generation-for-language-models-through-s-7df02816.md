@@ -9,6 +9,12 @@ original_url: "https://arxiv.org/abs/2612.08167"
 site: "https://arxiv.org/"
 teaser: "arXiv:2612.08167v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) improves the reasoning capabilities of large language models through outcome-based supervision and has achieved substantial success on tasks with a single verifiable answer. However, some …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/learning-set-valued-generation-for-language-models-through-s-7df02816/Buffalo-Creek-Cadets-learning-how-to-set-up-camping-tents.jpg"
+image_credit: "BuffaloCreekCadets"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABuffalo_Creek_Cadets_learning_how_to_set_up_camping_tents.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://arxiv.org/">arXiv / Cornell</a> &middot; December 8, 2026 &middot; via arXiv — Computer Science, Computation and Language (cs.CL)</p>
 

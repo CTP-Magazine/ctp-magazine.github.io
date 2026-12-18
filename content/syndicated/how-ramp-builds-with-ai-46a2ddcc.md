@@ -9,6 +9,12 @@ original_url: "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-a
 site: "https://newsletter.pragmaticengineer.com/"
 teaser: "Ramp's CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-ramp-builds-with-ai-46a2ddcc/wFj0jbgSJmU.jpg"
+image_credit: "The Pragmatic Engineer"
+image_license: "Source image"
+image_source_url: "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai"
+image_source_label: "The Pragmatic Engineer"
+
 ---
 <p class="synd-byline">From <a href="https://newsletter.pragmaticengineer.com/">The Pragmatic Engineer</a> &middot; December 2, 2026 &middot; via The Pragmatic Engineer</p>
 

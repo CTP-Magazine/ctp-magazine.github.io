@@ -9,6 +9,12 @@ original_url: "https://www.sciencedaily.com/releases/2026/12/261203013104.htm"
 site: "https://www.sciencedaily.com/"
 teaser: "Scientists discovered that sucralose and stevia can disrupt gut bacteria and alter metabolic health markers in mice, with some effects persisting for two generations. Sucralose produced particularly lasting changes linked to inflammation and impaired blood sugar regulation, raising questions about …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/popular-sweeteners-may-have-hidden-effects-that-last-for-gen-f48a93f5/sugar-spoon-sweetener-swirl.jpg"
+image_credit: "ScienceDaily LLC"
+image_license: "Source image"
+image_source_url: "https://www.sciencedaily.com/releases/2026/12/261203013104.htm"
+image_source_label: "ScienceDaily LLC"
+
 ---
 <p class="synd-byline">From <a href="https://www.sciencedaily.com/">ScienceDaily LLC</a> &middot; December 8, 2026 &middot; via ScienceDaily — Health &amp; Medicine</p>
 

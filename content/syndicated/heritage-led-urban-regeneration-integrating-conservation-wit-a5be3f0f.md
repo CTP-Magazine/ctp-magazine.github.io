@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/frsc.2026.1938202"
 site: "https://www.frontiersin.org/journals/sustainable-cities/"
 teaser: "This research examines the regeneration of Vellore Fort Precinct in a strategic manner as a model for integrating heritage conservation with sustainable urban tourism development. This study operationalises heritage assets as a means to achieve urban sustainability development goal 11 (Sustainable …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/heritage-led-urban-regeneration-integrating-conservation-wit-a5be3f0f/Major-Greenland-Glacier-Is-Growing.jpg"
+image_credit: "NASA Earth Observatory images by Joshua Stevens, using Landsat data from the U.S. Geological Survey, and data courtesy of Josh Willis/NASA JPL and the Oceans Melting Greenland (OMG) Program. Story by Kathryn Hansen."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMajor_Greenland_Glacier_Is_Growing.jpeg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/sustainable-cities/">Frontiers Media</a> &middot; December 1, 2026 &middot; via Frontiers in Sustainable Cities</p>
 

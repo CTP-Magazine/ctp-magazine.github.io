@@ -9,6 +9,12 @@ original_url: "https://martinfowler.com/fragments/2026-11-20.html"
 site: "https://martinfowler.com/"
 teaser: "Marcus Borg recounts an experiment to investigate if healthy code was cheaper for agents to review. Between a typical unhealthy pull request (CodeHealth 2.8) and a typical healthy one (9.7), that adds up to 22 to 35%. The measures of health come from CodeScene. The experiment looked at three LLMs, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/fragments-november-20-be6b7cf4/Chip-computer-part.jpg"
+image_credit: "Paolo Neo"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AChip_computer_part.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://martinfowler.com/">Martin Fowler</a> &middot; November 20, 2026 &middot; via Martin Fowler</p>
 

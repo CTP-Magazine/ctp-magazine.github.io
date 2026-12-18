@@ -9,6 +9,12 @@ original_url: "https://www.nano.gov/nanotechnology-timeline/"
 site: "https://www.nano.gov/"
 teaser: "Nanotechnology Through Time Nanotechnology has roots dating back to the 4th century and has evolved significantly over time. These examples highlight key moments in its development. Early Examples of Nanostructured Materials Long before modern science, artisans developed techniques that unknowingly …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nanotechnology-timeline-821136b2/NNI.jpg"
+image_credit: "National Nanotechnology Initiative / US government"
+image_license: "Source image"
+image_source_url: "https://www.nano.gov/nanotechnology-timeline/"
+image_source_label: "National Nanotechnology Initiative / US government"
+
 ---
 <p class="synd-byline">From <a href="https://www.nano.gov/">National Nanotechnology Initiative / US government</a> &middot; November 25, 2025 &middot; via National Nanotechnology Initiative (NNI)</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-
 site: "https://www.biblicalarchaeology.org/"
 teaser: "There are lots of miracles in the Book of Acts."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/paul-the-superhero-421a8f93/2_Paul-the-Apostle-healing-a-disabled-man-at-Lystra-square.jpg"
+image_credit: "Biblical Archaeology Society"
+image_license: "Source image"
+image_source_url: "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/paul-the-superhero/"
+image_source_label: "Biblical Archaeology Society"
+
 ---
 <p class="synd-byline">From <a href="https://www.biblicalarchaeology.org/">Biblical Archaeology Society</a> &middot; December 4, 2026 &middot; via Biblical Archaeology Society</p>
 

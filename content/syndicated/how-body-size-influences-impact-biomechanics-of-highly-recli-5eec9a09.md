@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fbioe.2026.1994673"
 site: "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/"
 teaser: "PurposeAutonomous driving is reshaping in-cabin layouts, where zero-gravity and highly-reclined seats may introduce safety issues due to under-constrained occupant ride-down. FE-HBMs are promising surrogates for studying occupant biomechanics, but conventional approaches do not readily generalize …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-body-size-influences-impact-biomechanics-of-highly-recli-5eec9a09/Micro-and-Nanotechnology-Laboratory-UIUC-UIUC-DSC09169.jpg"
+image_credit: "Daderot"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMicro_and_Nanotechnology_Laboratory_-_UIUC_-_UIUC_-_DSC09169.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/bioengineering-and-biotechnology/">Frontiers Media</a> &middot; December 7, 2026 &middot; via Frontiers in Bioengineering and Biotechnology</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.noaa.gov/news/join-us-for-coralsweek-2026-ext"
 site: "https://www.noaa.gov/"
 teaser: "Join us for #CoralsWeek 2026 Embrace the beauty and importance of coral reef ecosystems A group of parrotfish swim over a healthy coral reef at Wake Atoll in the western Pacific Ocean. (Image credit: NOAA Pacific Islands Fisheries Science Center) Download Image December 4, 2026 Ocean & Coasts …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/join-us-for-coralsweek-2026-d27c627e/Major-Greenland-Glacier-Is-Growing.jpg"
+image_credit: "NASA Earth Observatory images by Joshua Stevens, using Landsat data from the U.S. Geological Survey, and data courtesy of Josh Willis/NASA JPL and the Oceans Melting Greenland (OMG) Program. Story by Kathryn Hansen."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMajor_Greenland_Glacier_Is_Growing.jpeg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.noaa.gov/">NOAA</a> &middot; December 4, 2026 &middot; via NOAA — main news</p>
 

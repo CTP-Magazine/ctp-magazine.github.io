@@ -9,6 +9,12 @@ original_url: "https://machinelearning.apple.com/research/hypertransport-amortiz
 site: "https://machinelearning.apple.com/"
 teaser: "As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical. Fine-tuning these models can be costly, and while prompting can be practical for controllability, it offers no continuous, interpretable control over the strength of a requested …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/hypertransport-amortized-conditioning-of-t2i-generative-mode-82e2a39e/Home_1200x630_48225d82e9.jpg"
+image_credit: "Apple"
+image_license: "Source image"
+image_source_url: "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning"
+image_source_label: "Apple"
+
 ---
 <p class="synd-byline">From <a href="https://machinelearning.apple.com/">Apple</a> &middot; December 3, 2026 &middot; via Apple Machine Learning Journal</p>
 

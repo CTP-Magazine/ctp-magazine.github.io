@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fnins.2026.1944037"
 site: "https://www.frontiersin.org/journals/neuroscience/"
 teaser: "IntroductionStroboscopic vision (SV) alters visual input during sport-specific movements, but its acute effects on lower-limb biomechanics and anticipatory muscle activity during basketball crossover cutting remain unclear.MethodsTwenty elite male basketball players performed crossover-cutting …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/acute-biomechanical-and-neuromuscular-responses-to-strobosco-f2d8fc6c/Histology-of-thalamic-neuron.jpg"
+image_credit: "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.Consent note: Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features (List of HIPAA identifiers) in the media and case information (See also HIPAA case reports guidance)."
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHistology_of_thalamic_neuron.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/neuroscience/">Frontiers Media</a> &middot; December 2, 2026 &middot; via Frontiers in Neuroscience</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fbioe.2026.1868196"
 site: "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/"
 teaser: "ObjectiveTo conduct two complementary but analytically distinct exploratory analyses using a public non-invasive prenatal testing (NIPT) dataset: (1) to characterize longitudinal associations of male-fetus Y-chromosome fraction with gestational age and maternal body mass index (BMI) and derive …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/exploratory-study-on-bmi-stratified-nipt-timing-and-classifi-b67cd2e8/Micro-and-Nanotechnology-Laboratory-UIUC-UIUC-DSC09169.jpg"
+image_credit: "Daderot"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMicro_and_Nanotechnology_Laboratory_-_UIUC_-_UIUC_-_DSC09169.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/bioengineering-and-biotechnology/">Frontiers Media</a> &middot; December 2, 2026 &middot; via Frontiers in Bioengineering and Biotechnology</p>
 

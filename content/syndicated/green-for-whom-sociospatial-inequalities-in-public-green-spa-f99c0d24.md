@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/frsc.2026.1925722"
 site: "https://www.frontiersin.org/journals/sustainable-cities/"
 teaser: "Public green spaces are essential for urban well-being, social inclusion, and environmental sustainability. However, access to these spaces is often unevenly distributed, particularly in large, consolidated cities. This study examines environmental justice in access to public green spaces in the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/green-for-whom-sociospatial-inequalities-in-public-green-spa-f99c0d24/Major-Greenland-Glacier-Is-Growing.jpg"
+image_credit: "NASA Earth Observatory images by Joshua Stevens, using Landsat data from the U.S. Geological Survey, and data courtesy of Josh Willis/NASA JPL and the Oceans Melting Greenland (OMG) Program. Story by Kathryn Hansen."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMajor_Greenland_Glacier_Is_Growing.jpeg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/sustainable-cities/">Frontiers Media</a> &middot; November 27, 2026 &middot; via Frontiers in Sustainable Cities</p>
 

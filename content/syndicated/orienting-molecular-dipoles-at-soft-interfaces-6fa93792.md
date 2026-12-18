@@ -9,6 +9,12 @@ original_url: "https://www.nature.com/articles/s41560-026-02170-y"
 site: "https://www.nature.com/"
 teaser: "Nature Energy, Published online: 02 December 2026; doi:10.1038/s41560-026-02170-y Interfacial dipoles in cathode interlayers are crucial for high-performance organic solar cells, yet reliably orienting interlayer molecules at soft photoactive interfaces remains a key challenge. Now, researchers use …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/orienting-molecular-dipoles-at-soft-interfaces-6fa93792/41560_2026_2170_Fig1_HTML.jpg"
+image_credit: "Nature Portfolio"
+image_license: "Source image"
+image_source_url: "https://www.nature.com/articles/s41560-026-02170-y"
+image_source_label: "Nature Portfolio"
+
 ---
 <p class="synd-byline">From <a href="https://www.nature.com/">Nature Portfolio</a> &middot; December 2, 2026 &middot; via Nature Energy</p>
 

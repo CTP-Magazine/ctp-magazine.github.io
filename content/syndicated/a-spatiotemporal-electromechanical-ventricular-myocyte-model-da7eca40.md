@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal
 site: "https://journals.plos.org/ploscompbiol/"
 teaser: "by Yuan-Xun Xia, Jingwu Pan, Yucheng Zhang, Zhen Song Intracellular calcium (Ca 2+ ) dynamics plays a central role in cardiac excitation-contraction coupling and arrhythmias. Ca 2+ release from discrete Ca 2+ release units (CRUs) gives rise to stochastic spatiotemporal Ca 2+ signals, ranging from …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-spatiotemporal-electromechanical-ventricular-myocyte-model-da7eca40/image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014972"
+image_source_label: "PLOS"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/ploscompbiol/">PLOS</a> &middot; December 2, 2026 &middot; via PLOS Computational Biology</p>
 

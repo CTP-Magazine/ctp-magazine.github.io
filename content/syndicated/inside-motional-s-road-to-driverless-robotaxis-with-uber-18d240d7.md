@@ -9,6 +9,12 @@ original_url: "https://www.therobotreport.com/inside-motionals-road-to-driverles
 site: "https://www.roboticsbusinessreview.com/"
 teaser: "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/inside-motional-s-road-to-driverless-robotaxis-with-uber-18d240d7/Hello-Robot-exhibition-Vitra-2023-02.jpg"
+image_credit: "Gryffindor"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHello%2C_Robot_exhibition_Vitra_2023_02.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.roboticsbusinessreview.com/">Robotics Business Review</a> &middot; December 7, 2026 &middot; via Robotics Business Review</p>
 

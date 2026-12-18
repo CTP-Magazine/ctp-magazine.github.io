@@ -9,6 +9,12 @@ original_url: "https://journals.plos.org/climate/article?id=10.1371/journal.pclm
 site: "https://journals.plos.org/climate/"
 teaser: "by Kristen D. Landreville, Caitlin M. Ryan, Corrine N. Knapp, Rebecca Witinok-Huber Like many Intermountain West environments in the US, Wyoming's water resources and climate are changing, producing higher risks of flood, drought, wildfire, and extreme heat. While only four out of ten of Wyoming's …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/intentions-to-participate-in-community-water-planning-guidin-f192d3cb/image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0001097"
+image_source_label: "PLOS"
+
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/climate/">PLOS</a> &middot; December 3, 2026 &middot; via PLOS Climate</p>
 

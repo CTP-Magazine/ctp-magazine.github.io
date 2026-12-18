@@ -9,6 +9,12 @@ original_url: "https://www.amigafuture.de/app.php/newsportal/?ulg=en&news_id=436
 site: "https://www.amigafuture.de/app.php/rss_en/"
 teaser: "Author: HelmutH The new version 0.9.3 beta of the Quasar web browser was released yesterday These are the changes - The X1000 error has finally been identified and rectified - Pages load noticeably faster, especially YouTube - If a server doesn't respond, the whole page no longer freezes straight …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/quasar-0-9-3-beta-has-been-released-4688a4f4/Amiga-3000T-motherboard-with-annotations.jpg"
+image_credit: "Podstawko"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAmiga_3000T_motherboard_with_annotations.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.amigafuture.de/app.php/rss_en/">Amiga Future</a> &middot; December 6, 2026 &middot; via Amiga Future (English)</p>
 

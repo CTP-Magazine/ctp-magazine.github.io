@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fncom.2026.1979172"
 site: "https://www.frontiersin.org/journals/computational-neuroscience/"
 teaser: "Neural organoids can be combined with recording, stimulation, computation, other neural systems, and transplantation. These arrangements bring together ethical questions from organoid research, neurotechnology, animal research, data governance, and implantable neural devices. This article proposes …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/governing-neural-organoid-interface-systems-a-layered-framew-d1b9ea58/Micro-and-Nanotechnology-Laboratory-UIUC-UIUC-DSC09169.jpg"
+image_credit: "Daderot"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMicro_and_Nanotechnology_Laboratory_-_UIUC_-_UIUC_-_DSC09169.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/computational-neuroscience/">Frontiers Media</a> &middot; November 24, 2026 &middot; via Frontiers in Computational Neuroscience</p>
 

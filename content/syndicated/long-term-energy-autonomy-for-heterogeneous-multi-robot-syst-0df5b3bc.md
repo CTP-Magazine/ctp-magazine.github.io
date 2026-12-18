@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/frobt.2026.1953854"
 site: "https://www.frontiersin.org/journals/robotics-and-ai/"
 teaser: "Long-term autonomy in heterogeneous multi-robot systems is limited by finite onboard energy and the need to coordinate charging without disrupting mission execution. This challenge becomes more complex when mobile charging stations rely on spatially and temporally varying solar energy while …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/long-term-energy-autonomy-for-heterogeneous-multi-robot-syst-0df5b3bc/La-Posa-Long-Term-Visitor-Area-40650453470-.jpg"
+image_credit: "BLMArizona"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALa_Posa_Long_Term_Visitor_Area_%2840650453470%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/robotics-and-ai/">Frontiers Media</a> &middot; November 30, 2026 &middot; via Frontiers in Robotics and AI</p>
 

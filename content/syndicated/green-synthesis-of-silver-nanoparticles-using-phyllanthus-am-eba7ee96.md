@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fnano.2026.2009231"
 site: "https://www.frontiersin.org/journals/nanotechnology/"
 teaser: "Green synthesis of AgNPs by using the extracts from plants is one way of making silver nanoparticles that could be used as an alternative to traditional methods. The current work deals with the synthesis of silver nanoparticles by the leaves extract of Phyllanthus amarus followed by …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/green-synthesis-of-silver-nanoparticles-using-phyllanthus-am-eba7ee96/Micro-and-Nanotechnology-Laboratory-UIUC-UIUC-DSC09169.jpg"
+image_credit: "Daderot"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMicro_and_Nanotechnology_Laboratory_-_UIUC_-_UIUC_-_DSC09169.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/nanotechnology/">Frontiers Media</a> &middot; November 17, 2026 &middot; via Frontiers in Nanotechnology</p>
 

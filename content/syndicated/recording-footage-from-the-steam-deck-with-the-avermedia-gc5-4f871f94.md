@@ -9,6 +9,12 @@ original_url: "https://boilingsteam.com/avermedia-gc515-steam-deck-accessory-rev
 site: "https://boilingsteam.com/"
 teaser: "So we met with the Avermedia team at the Tokyo Games Show 2026 a few months back. They were demonstrating on their booth several video capture related devices (this is the meat of their business), and one of them caught our attention: the GC515 which is a small, dock-like piece of hardware, that is …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/recording-footage-from-the-steam-deck-with-the-avermedia-gc5-4f871f94/avermedia-gc515-unit.jpg"
+image_credit: "Boiling Steam"
+image_license: "Source image"
+image_source_url: "https://boilingsteam.com/avermedia-gc515-steam-deck-accessory-review/index.html"
+image_source_label: "Boiling Steam"
+
 ---
 <p class="synd-byline">From <a href="https://boilingsteam.com/">Boiling Steam</a> &middot; December 7, 2026 &middot; via Boiling Steam</p>
 
