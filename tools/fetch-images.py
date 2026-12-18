@@ -87,9 +87,31 @@ import urllib.request
 
 try:
     from PIL import Image
-except ImportError:  # GitHub Actions workflow is stdlib-only (no Pillow
-    Image = None      # install step) — download_and_store falls back to
-                      # storing the already-sized source bytes as-is.
+except ImportError:
+    # The GitHub Actions workflow (.github/workflows/fetch-feeds.yml)
+    # has no Pillow install step, and the API token used for pushes
+    # lacks the `workflow` scope needed to add one. Bootstrap it here
+    # instead: pip-install Pillow into the running interpreter (the
+    # Actions runner has network + pip), then import again. If that
+    # fails for any reason, fall back to Image = None and
+    # download_and_store stores the already-sized source bytes as-is.
+    Image = None
+    try:
+        import subprocess
+        print("Pillow not found — installing it now (pip install Pillow)…",
+              file=sys.stderr)
+        subprocess.run(
+            [sys.executable, "-m", "pip", "install", "--quiet",
+             "--disable-pip-version-check", "Pillow"],
+            timeout=300, check=False)
+        import importlib
+        importlib.invalidate_caches()
+        from PIL import Image
+        print("Pillow installed.", file=sys.stderr)
+    except Exception as _pillow_exc:  # never let the bootstrap break a run
+        print(f"Pillow bootstrap failed ({_pillow_exc}); "
+              "continuing without downscaling.", file=sys.stderr)
+        Image = None
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 HUGO_ROOT = os.path.dirname(BASE)
