@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17T17:28:07.042161+00:00",
-  "date_checked": "2026-12-17",
+  "generated": "2026-12-18T03:04:39.047058+00:00",
+  "date_checked": "2026-12-18",
   "feeds_total": 772,
-  "feeds_succeeded": 721,
+  "feeds_succeeded": 685,
   "feeds_failed": [
     {
       "num": 17,
@@ -35,27 +35,9 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 35,
-      "feed": "arXiv — Quantum Physics (quant-ph)",
-      "url": "http://arxiv.org/rss/quant-ph",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
       "num": 57,
       "feed": "Everyday Astronaut",
       "url": "https://www.everydayastronaut.com/feed/",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 58,
-      "feed": "Space Policy Online",
-      "url": "https://www.spacepolicyonline.com/feed/",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 59,
-      "feed": "Open Minds",
-      "url": "https://www.openminds.tv/feed/",
       "error": "ValueError: returned an HTML page, not a feed"
     },
     {
@@ -65,10 +47,10 @@
       "error": "ValueError: returned an HTML page, not a feed"
     },
     {
-      "num": 61,
-      "feed": "The Sol Foundation",
-      "url": "https://thesolfoundation.org/feed/",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "num": 73,
+      "feed": "Fermilab News",
+      "url": "https://news.fnal.gov/feed/",
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "num": 75,
@@ -89,112 +71,16 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 143,
-      "feed": "Neuroscience News",
-      "url": "https://neurosciencenews.com/feed/",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 144,
-      "feed": "On Being",
-      "url": "https://onbeing.org/feed",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 173,
-      "feed": "Uplift Connect",
-      "url": "https://upliftconnect.com/feed",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 183,
-      "feed": "The Register",
-      "url": "https://www.theregister.com/headlines.atom",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "num": 187,
-      "feed": "The Decoder",
-      "url": "https://the-decoder.com/feed",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "num": 201,
-      "feed": "Hakai Magazine",
-      "url": "https://hakaimagazine.com/feed",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 202,
-      "feed": "Schmidt Ocean Institute",
-      "url": "https://schmidtocean.org/feed",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 207,
-      "feed": "Next Big Future",
-      "url": "https://www.nextbigfuture.com/feed",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
       "num": 224,
       "feed": "Sky & Telescope",
       "url": "https://www.skyandtelescope.org/feed/",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 225,
-      "feed": "NASA Spaceflight",
-      "url": "https://www.nasaspaceflight.com/feed/",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "num": 230,
-      "feed": "Somewhere in the Skies",
-      "url": "https://www.somewhereintheskies.com/feed",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "num": 232,
-      "feed": "CUFOS",
-      "url": "https://www.cufos.org/feed",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 235,
-      "feed": "Paranormal Daily News",
-      "url": "https://www.paranormaldailynews.com/feed",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
-      "num": 243,
-      "feed": "White Crow Books",
-      "url": "https://whitecrowbooks.com/feed",
-      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
-    },
-    {
-      "num": 245,
-      "feed": "DESY",
-      "url": "https://www.desy.de/rss.xml",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
       "num": 246,
       "feed": "Symmetry Magazine",
       "url": "https://www.symmetrymagazine.org/feed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "num": 249,
-      "feed": "Quantum Diaries",
-      "url": "https://www.quantumdiaries.org/feed",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 258,
-      "feed": "Skeptiko",
-      "url": "https://www.skeptiko.com/feed",
-      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "num": 259,
@@ -221,16 +107,16 @@
       "error": "ValueError: returned an HTML page, not a feed"
     },
     {
-      "num": 311,
-      "feed": "Marine Conservation Institute",
-      "url": "https://marine-conservation.org/feed",
-      "error": "ValueError: returned an HTML page, not a feed"
+      "num": 308,
+      "feed": "Woods Hole Oceanographic Institution",
+      "url": "https://www.whoi.edu/feed",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
-      "num": 328,
-      "feed": "Public Books",
-      "url": "https://www.publicbooks.org/feed/",
-      "error": "ValueError: returned an HTML page, not a feed"
+      "num": 321,
+      "feed": "Erraticus",
+      "url": "https://erraticus.co/feed",
+      "error": "EOFError: Compressed file ended before the end-of-stream marker was reached"
     },
     {
       "num": 344,
@@ -239,70 +125,400 @@
       "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
-      "num": 381,
-      "feed": "arXiv — Computer Science, Computation and Language (cs.CL)",
-      "url": "https://arxiv.org/rss/cs.CL",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
       "num": 383,
       "feed": "arXiv — Computer Science, Cryptography and Security (cs.CR)",
       "url": "https://arxiv.org/rss/cs.CR",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 386,
-      "feed": "The Cool Down",
-      "url": "https://www.thecooldown.com/feed/",
-      "error": "TimeoutError: The read operation timed out"
+      "num": 483,
+      "feed": "The Robot Report",
+      "url": "https://www.therobotreport.com/feed/",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 449,
-      "feed": "CSS-Tricks",
-      "url": "https://css-tricks.com/rss",
-      "error": "ValueError: returned an HTML page, not a feed"
+      "num": 525,
+      "feed": "Robotics Business Review",
+      "url": "https://www.roboticsbusinessreview.com/feed/",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 516,
-      "feed": "OM Times",
-      "url": "https://omtimes.com/feed/",
-      "error": "ValueError: returned an HTML page, not a feed"
+      "num": 531,
+      "feed": "FlightGlobal",
+      "url": "https://www.flightglobal.com/rss",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 518,
-      "feed": "Mystic Mamma",
-      "url": "https://www.mysticmamma.com/feed/",
-      "error": "ValueError: returned an HTML page, not a feed"
+      "num": 546,
+      "feed": "The ELF New Worlds Institute",
+      "url": "https://newworldsinstitute.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 548,
-      "feed": "Whitley Strieber's Unknown Country",
-      "url": "https://unknowncountry.com/feed/",
-      "error": "ValueError: returned an HTML page, not a feed"
+      "num": 547,
+      "feed": "Alien UFO Sightings",
+      "url": "https://alienufosightings.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 549,
+      "feed": "Cosmic Companion",
+      "url": "https://cosmiccompanion.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 550,
+      "feed": "Boring Astronomy",
+      "url": "https://boringastronomy.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 551,
+      "feed": "Forty Suns",
+      "url": "https://fortysuns.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 552,
+      "feed": "Pradeep's Space Newsletter",
+      "url": "https://pradx.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 553,
+      "feed": "Custodians of Disclosure",
+      "url": "https://custodianmatt.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 554,
+      "feed": "Political Saucer",
+      "url": "https://politicalsaucer.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 555,
+      "feed": "Kaney's Weird Files",
+      "url": "https://kaneysweirdfiles.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 556,
+      "feed": "Nick Cook's Rogue Icons",
+      "url": "https://nickcook.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 557,
+      "feed": "Bernard Baars",
+      "url": "https://bernardbaars.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 558,
+      "feed": "Pax Orbis",
+      "url": "https://paxorbis.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 559,
+      "feed": "Richard S. Kerr",
+      "url": "https://richardskerr.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 560,
+      "feed": "Brendan D. Murphy",
+      "url": "https://brendandmurphy.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 561,
+      "feed": "Are You Okay?",
+      "url": "https://lucymcbride.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 562,
+      "feed": "HealthHippieMD",
+      "url": "https://healthhippiemd.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 563,
+      "feed": "Nest Wellness",
+      "url": "https://nestwellness.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 564,
+      "feed": "The Green Nurse",
+      "url": "https://thegreennurse.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 565,
+      "feed": "Your Meditation",
+      "url": "https://yourmeditation.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 566,
+      "feed": "Dr. Tom Pollak",
+      "url": "https://drtompollak.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 567,
+      "feed": "Maia Duerr",
+      "url": "https://maiaduerr.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "num": 568,
       "feed": "Sasha Chapin",
       "url": "https://sachachapin.substack.com/feed",
-      "error": "HTTPError: HTTP Error 404: Not Found"
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 680,
-      "feed": "RoboDK",
-      "url": "https://robodk.com/blog/feed",
-      "error": "ValueError: returned an HTML page, not a feed"
+      "num": 569,
+      "feed": "HEATED",
+      "url": "https://heated.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 706,
-      "feed": "OSTechNix",
-      "url": "https://ostechnix.com/feed/",
-      "error": "ValueError: returned an HTML page, not a feed"
+      "num": 570,
+      "feed": "The Crucial Years",
+      "url": "https://billmckibben.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 724,
-      "feed": "Bankless",
-      "url": "https://www.bankless.com/feed",
-      "error": "ValueError: returned an HTML page, not a feed"
+      "num": 572,
+      "feed": "Bright Spots",
+      "url": "https://brightspots.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 573,
+      "feed": "Green Central Banking",
+      "url": "https://greencentralbanking.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 574,
+      "feed": "One Useful Thing",
+      "url": "https://oneusefulthing.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 575,
+      "feed": "Import AI",
+      "url": "https://importai.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 576,
+      "feed": "Don't Worry About the Vase",
+      "url": "https://thezvi.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 579,
+      "feed": "ChinAI Newsletter",
+      "url": "https://chinai.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 580,
+      "feed": "Epoch AI",
+      "url": "https://epochai.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 581,
+      "feed": "Last Week in AI",
+      "url": "https://lastweekinai.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 584,
+      "feed": "John Hawks",
+      "url": "https://johnhawks.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 585,
+      "feed": "Academic Archaeologist",
+      "url": "https://academicarchaeologist.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 586,
+      "feed": "Southeast Asian Archaeology",
+      "url": "https://southeastasianarchaeology.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 587,
+      "feed": "Michael Tomasik",
+      "url": "https://michaeltomasik.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 588,
+      "feed": "Paul Seaburn",
+      "url": "https://paulseaburn.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 589,
+      "feed": "A Haunting We Will Go",
+      "url": "https://ahauntingwewillgo.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 591,
+      "feed": "Energy Expert Insights",
+      "url": "https://energyexpertinsights.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 592,
+      "feed": "Doomberg",
+      "url": "https://doomberg.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 593,
+      "feed": "Blue Tomorrow",
+      "url": "https://robverchick.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 594,
+      "feed": "Seaking Blue",
+      "url": "https://seakingblue.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 595,
+      "feed": "This Ocean Planet",
+      "url": "https://thisoceanplanet.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 596,
+      "feed": "Ocean Policy",
+      "url": "https://oceanpolicy.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 597,
+      "feed": "Cosmopolity",
+      "url": "https://cosmopolity.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 598,
+      "feed": "Astral Codex Ten",
+      "url": "https://astralcodexten.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 599,
+      "feed": "Intrinsic Perspective",
+      "url": "https://erikhoel.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 600,
+      "feed": "Figs in Winter",
+      "url": "https://figsinwinter.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 601,
+      "feed": "Classical Wisdom",
+      "url": "https://classicalwisdom.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 602,
+      "feed": "Gregory B. Sadler",
+      "url": "https://gregorybsadler.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 603,
+      "feed": "After Dinner Conversation",
+      "url": "https://afterdinnerconversation.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 604,
+      "feed": "Mini Philosophy",
+      "url": "https://miniphilosophy.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 605,
+      "feed": "Fake Noûs",
+      "url": "https://fakenous.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 606,
+      "feed": "Simply Neuroscience",
+      "url": "https://simplyneuroscience.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 607,
+      "feed": "BioMedWorks",
+      "url": "https://biomedworks.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 608,
+      "feed": "Cosmobiota",
+      "url": "https://cosmobiota.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 609,
+      "feed": "Bleeding Edge Biology",
+      "url": "https://bleedingedgebiology.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 610,
+      "feed": "Robert A. Sherwood",
+      "url": "https://robertasherwood.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 627,
+      "feed": "Coming Home",
+      "url": "https://cominghomechannel.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 628,
+      "feed": "Grief 2 Growth",
+      "url": "https://grief2growth.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 629,
+      "feed": "Tammi Spring",
+      "url": "https://tammispring.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 638,
+      "feed": "Neurotech Futures",
+      "url": "https://neurotechnology.substack.com/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "num": 730,
@@ -311,172 +527,145 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
-  "items_fetched": 12462,
-  "duplicates_removed": 423,
-  "near_duplicates_removed": 16,
+  "items_fetched": 11707,
+  "duplicates_removed": 384,
+  "near_duplicates_removed": 13,
   "near_duplicate_groups": [
     {
-      "kept_title": "How much power does Germany's first AfD state premier have?",
-      "kept_feed": "Deutsche Welle (all)",
-      "kept_link": "https://www.dw.com/en/how-much-power-does-germany-s-first-afd-state-premier-have/a-80255079?maca=en-rss-en-all-1573-xml-mrss",
-      "dropped_title": "How much power does Germany's first AfD state premier have?",
-      "dropped_feed": "Deutsche Welle Top Stories",
-      "dropped_link": "https://www.dw.com/en/how-much-power-does-germany-s-first-afd-state-premier-have/a-80255079?maca=en-rss-en-top-1022-xml-mrss",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Germany: Former transport minister sentenced for deceiving parliament",
-      "kept_feed": "Deutsche Welle (all)",
-      "kept_link": "https://www.dw.com/en/germany-former-transport-minister-sentenced-for-deceiving-parliament/a-80259282?maca=en-rss-en-all-1573-xml-mrss",
-      "dropped_title": "Germany: Former transport minister sentenced for deceiving parliament",
-      "dropped_feed": "Deutsche Welle Top Stories",
-      "dropped_link": "https://www.dw.com/en/germany-former-transport-minister-sentenced-for-deceiving-parliament/a-80259282?maca=en-rss-en-top-1022-xml-mrss",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Hulu Officially Confirms the End of Glen Powell’s ‘Chad Powers’",
-      "kept_feed": "Collider",
-      "kept_link": "https://collider.com/glen-powell-chad-powers-season-3-renewed-hulu/",
-      "dropped_title": "Glen Powell's Chad Powers Season 3 Fate Officially Decided By Hulu",
-      "dropped_feed": "Screen Rant",
-      "dropped_link": "https://screenrant.com/glen-powell-chad-powers-season-3-renewal-final-one-hulu/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "How to find a Leonida Black Panther in GTA 6",
-      "kept_feed": "GamesRadar",
-      "kept_link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-leonida-black-panther/",
-      "dropped_title": "How to find a Black Fox in GTA 6",
-      "dropped_feed": "GamesRadar",
-      "dropped_link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-black-fox/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours",
-      "kept_feed": "Live Science",
-      "kept_link": "https://www.livescience.com/planet-earth/nuclear-energy/nuclear-fusion-record-smashed-as-chinese-company-sustains-superhot-plasma-for-5-5-hours",
-      "dropped_title": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours - Live Science",
-      "dropped_feed": "Google News — fusion energy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV19kekhhaGVxMzE2b0Z1cmNXXzJpa3FmWXo0eWpsWTZxWERFb2YzemtuaTNzWldzaHJ5MjBJNTVoNjV5ZkxJbE5ITkRHNXJKd1ZHMFM1R0tidFRLSzlSWFNNcTlJZDEzbEZ1TnpGRS1pLWJwV1pSOTA3V3N0aURBRm5MQUZmS3E1ZEdGdDBFQ25ZTW1TS2ZFY0dCSTNTTTdxcW8tMG80bGFiMzF4TUhQcEk1LW1FTnczYXpDV2J4QVIyQ2Q4bk54TklwaE9MQWNvQXVVM0hNRExoc28?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Tom Brady To Narrate ‘Escape From Extinction: Regenesis’ Documentary From Global Humane Society - Deadline",
+      "kept_title": "There's no way to 'de‑extinct' lost species—and it distracts from the urgency of saving living ones - Phys.org",
       "kept_feed": "Google News — endangered species",
-      "kept_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYS1Ka2RXTDFsZldpUzA2QmxreW9tWnlFaF9CUEFmbkUtREhtOFdlWjV5cUJOSTBGRmpHMzlZcXZmRmV5NzdSaFRlX0E5TUpETHZJaFFDXzNVdk5yOEdoLXlXemM0el9CTzBhN3lFV2JTM3ROWGx5cnlvU2tFRUY1Q0Vmc0o3c2tSUk5mLVJUY1I2UTB1ZkZWNGtIUQ?oc=5",
-      "dropped_title": "Tom Brady to Narrate Global Humane Society Documentary ‘Escape from Extinction: Regenesis’",
-      "dropped_feed": "Variety",
-      "dropped_link": "https://variety.com/2026/film/news/tom-brady-global-humane-society-documentary-1236977751/",
+      "kept_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaXRfUVlFZlkxeG5yRTVFSVlmdTFnajlENTVIb1p1N3R4V0tOWTI4N05NeEtrdVJnNUtMNTZBTTVCUVpsQ1hNUG5xTmZkaUVFdUktb2xWMlJRRzFma0lVWnJXcmZxTktBdy10X0FMMGl2bmgxYlluOHhIb1hIX2ZPUA?oc=5",
+      "dropped_title": "There's no way to 'de‑extinct' lost species—and it distracts from the urgency of saving living ones",
+      "dropped_feed": "Phys.org — all science",
+      "dropped_link": "https://phys.org/news/2026-12-deextinct-lost-species-distracts-urgency.html",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Tom Brady To Narrate ‘Escape From Extinction: Regenesis’ Documentary From Global Humane Society - Deadline",
-      "kept_feed": "Google News — endangered species",
-      "kept_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYS1Ka2RXTDFsZldpUzA2QmxreW9tWnlFaF9CUEFmbkUtREhtOFdlWjV5cUJOSTBGRmpHMzlZcXZmRmV5NzdSaFRlX0E5TUpETHZJaFFDXzNVdk5yOEdoLXlXemM0el9CTzBhN3lFV2JTM3ROWGx5cnlvU2tFRUY1Q0Vmc0o3c2tSUk5mLVJUY1I2UTB1ZkZWNGtIUQ?oc=5",
-      "dropped_title": "Tom Brady To Narrate ‘Escape From Extinction: Regenesis’ Documentary From Global Humane Society",
-      "dropped_feed": "Deadline",
-      "dropped_link": "https://deadline.com/2026/12/tom-brady-narrate-escape-from-extinction-regenesis-doc-1237252986/",
+      "kept_title": "AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates",
+      "kept_feed": "Phys.org — Space News",
+      "kept_link": "https://phys.org/news/2026-12-ai-celestial-mechanics-asteroid-sightings.html",
+      "dropped_title": "AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates - Phys.org",
+      "dropped_feed": "Google News — astronomy",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONlUxSFZPc0tvcWJVZmZoZFBtMGljRk5Xam5FX3h6UkppZ2piM1cyVnVJR2hmVDIzQ1JHSDhuUzEyajZGWkpKd29CRFc4RXZqV1RXOXA1OFRnLTNkV3RpVjlHOHNFV2E2WHVzNk1LZExvb2cwMUV3Q1lKU3FZNFAtQk53?oc=5",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Netflix’s ‘Saturn Return,’ Starring Rachel Brosnahan, Charles Melton and Will Poulter, Lands Sundance Closing Night Slot",
+      "kept_title": "Justin Timberlake Reveals He Was Sexually Abused as a Child: ‘I Didn’t Know How to Process What Had Happened to Me’",
       "kept_feed": "Variety",
-      "kept_link": "https://variety.com/2026/film/news/netflix-saturn-return-sundance-closing-night-film-1236977583/",
-      "dropped_title": "Netflix’s ‘Saturn Return’ Starring Rachel Brosnahan, Charles Melton and Will Poulter to Close Sundance",
+      "kept_link": "https://variety.com/2026/music/news/justin-timberlake-child-abuse-documentary-1236978217/",
+      "dropped_title": "Justin Timberlake Reveals He Was Sexually Abused as a Toddler",
       "dropped_feed": "The Hollywood Reporter",
-      "dropped_link": "https://www.hollywoodreporter.com/movies/movie-news/sundance-film-festival-2027-schedule-closing-night-film-1236778964/",
+      "dropped_link": "https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-childhood-sexual-abuse-docuseries-1236776583/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Glen Powell’s ‘Chad Powers’ Renewed For Third & Final Season At Hulu",
-      "kept_feed": "Deadline",
-      "kept_link": "https://deadline.com/2026/12/glen-powell-chad-powers-renewed-third-final-season-hulu-1237252748/",
-      "dropped_title": "Glen Powell’s ‘Chad Powers’ Lands 3rd and Final Season at Hulu",
-      "dropped_feed": "The Wrap",
-      "dropped_link": "https://www.thewrap.com/creative-content/tv-shows/glen-powell-chad-powers-season-3-renewal-hulu/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Glen Powell’s ‘Chad Powers’ Renewed For Third & Final Season At Hulu",
-      "kept_feed": "Deadline",
-      "kept_link": "https://deadline.com/2026/12/glen-powell-chad-powers-renewed-third-final-season-hulu-1237252748/",
-      "dropped_title": "Hulu Officially Renews Chad Powers For Third And Final Season",
-      "dropped_feed": "TVLine",
-      "dropped_link": "https://www.tvline.com/2349121/chad-powers-renewed-final-season-3-ending-glen-powell/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Netflix’s ‘Saturn Return,’ Starring Rachel Brosnahan, Charles Melton and Will Poulter, Lands Sundance Closing Night Slot",
+      "kept_title": "Justin Timberlake Reveals He Was Sexually Abused as a Child: ‘I Didn’t Know How to Process What Had Happened to Me’",
       "kept_feed": "Variety",
-      "kept_link": "https://variety.com/2026/film/news/netflix-saturn-return-sundance-closing-night-film-1236977583/",
-      "dropped_title": "‘Saturn Return’ With Rachel Brosnahan & Charles Melton Is Sundance’s First Closing Night Film Since 2018",
-      "dropped_feed": "The Playlist",
-      "dropped_link": "https://theplaylist.net/saturn-return-rachel-brosnahan-charles-melton-sundance-closing-night-film-2027-20261217/",
+      "kept_link": "https://variety.com/2026/music/news/justin-timberlake-child-abuse-documentary-1236978217/",
+      "dropped_title": "Justin Timberlake Reveals He Was Abused as a Child: ‘I Didn’t Know How to Process [It]’",
+      "dropped_feed": "Rolling Stone — Movies",
+      "dropped_link": "https://www.rollingstone.com/music/music-news/justin-timberlake-child-abuse-victim-allegations-1235676772/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "kept_feed": "NASA Breaking News",
-      "kept_link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-      "dropped_title": "NASA Updates Exploration Architecture to Align with Space Policy - NASA (.gov)",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTBidTZDa2NlQVNPOHdlTVl5bFhEZ2d1ekFUaVlMYjBGYW1SaGExWTM2YXRpeHk2T1hGdjZJd2ZEQmJSMnhPV25LSHNrdFN2R0ZlT01wY1ZoZmNRUFFpTlBndmZjTVg0aUo3U25yOXJCMjV2TlB1cG52ZUZsRTh0WFBmcVBLRUJWSm1BQVMtakdwOUtWWko2OUhB?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Live updates: House overrides Trump veto on Epstein bill; Lutnick clashes with Senate Republicans, Democrats",
-      "kept_feed": "The Hill",
-      "kept_link": "https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/",
-      "dropped_title": "US House overrides Trump veto of Epstein bill",
-      "dropped_feed": "Deutsche Welle (all)",
-      "dropped_link": "https://www.dw.com/en/us-house-overrides-trump-veto-of-epstein-bill/a-80257955?maca=en-rss-en-all-1573-xml-mrss",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Live updates: House overrides Trump veto on Epstein bill; Lutnick clashes with Senate Republicans, Democrats",
-      "kept_feed": "The Hill",
-      "kept_link": "https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/",
-      "dropped_title": "US House overrides Trump veto of Epstein bill",
+      "kept_title": "New York: 15-year-old girl bailed in Jacky Liang murder case",
+      "kept_feed": "Deutsche Welle (all)",
+      "kept_link": "https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-all-1573-xml-mrss",
+      "dropped_title": "New York: 15-year-old girl bailed in Jacky Liang murder case",
       "dropped_feed": "Deutsche Welle Top Stories",
-      "dropped_link": "https://www.dw.com/en/us-house-overrides-trump-veto-of-epstein-bill/a-80257955?maca=en-rss-en-top-1022-xml-mrss",
+      "dropped_link": "https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-top-1022-xml-mrss",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "EPA Rolls Back Climate Protections As Scientists Uncover Even Greater Health Risks",
-      "kept_feed": "SciTechDaily",
-      "kept_link": "https://scitechdaily.com/epa-rolls-back-climate-protections-as-scientists-uncover-even-greater-health-risks/",
-      "dropped_title": "EPA Rolls Back Climate Protections As Scientists Uncover Even Greater Health Risks - SciTechDaily",
-      "dropped_feed": "Google News — climate change",
-      "dropped_link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMWtIR2hIeW5sMmx3RERHOFJKdXZFZWVFQWtQdUtmUGZVQ0xoNnJ2QjJHRW94T1A4Q2FHYVk4QU1RamlVU3BOSjluMWlXbnoxb3cwNkR2OGFFalNxaWpIbkpFTjBlSFRBTFFZNTliam9ZbVBsYnJsTk4xTWlaT29hZnc3QWwwSlRnSDZGTExNazcyN21GQzVRVFFYcl9yMFUwTURxdHA1Uk1jckg5?oc=5",
+      "kept_title": "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line",
+      "kept_feed": "Variety",
+      "kept_link": "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610/",
+      "dropped_title": "The Hidden: Robert Pattinson & Matt Reeves to produce remake of sci-fi classic",
+      "dropped_feed": "JoBlo",
+      "dropped_link": "https://www.joblo.com/the-hidden-robert-pattinson-matt-reeves-remake/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Far from passive, sea sponges actively sense ocean currents",
+      "kept_title": "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line",
+      "kept_feed": "Variety",
+      "kept_link": "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610/",
+      "dropped_title": "Pattinson, Reeves To Remake “The Hidden”",
+      "dropped_feed": "Dark Horizons",
+      "dropped_link": "https://www.darkhorizons.com/pattinson-reeves-to-remake-the-hidden/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Some Twitch chats resemble Joyce's streams of consciousness",
       "kept_feed": "Phys.org — all science",
-      "kept_link": "https://phys.org/news/2026-12-passive-sea-sponges-ocean-currents.html",
-      "dropped_title": "Far from passive, sea sponges actively sense ocean currents - Phys.org",
-      "dropped_feed": "Google News — ocean",
-      "dropped_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjcGctWU5ZSHJFdHpfeDVaVUQxZjhnV2NFNTVFdGpLelFIZ1RzS3diMEU4T1BadDRON1d1b0VqR0Nwc1BFT0owMHBCMnhLWk8zWHNhWURjaEVqS3pGaC1EM1NrYVEtcE01Tjd4XzcweE8xNEV0bm4tWA?oc=5",
+      "kept_link": "https://phys.org/news/2026-12-twitch-chats-resemble-joyce-streams.html",
+      "dropped_title": "Some Twitch chats resemble Joyce's streams of consciousness - Phys.org",
+      "dropped_feed": "Google News — consciousness",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FR1RzUm5KSGJ4OFFLMGJ5Z2NIMkVUYkRFSGo3a1lZbDZxb2dFQnViN2VrRWs4YWJpNTBzczI2eVVkeUR4bXFXUGdIMU96ZE04OHBrZ29IUkhMOTRRblYzZURLalZCSDM0ZVJxR1FJRjFTRk9hQmc0WVVB?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Guess who made the first confirmed trek across L.A.’s new wildlife crossing - Los Angeles Times",
+      "kept_feed": "Google News — wildlife",
+      "kept_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLVQxUzV1aXZ4WDNkcnBJSkszaXpTWTlpR0x3UWRPbFg5QTFtc0lVbFFPRzI2MFlzX0NhOUdpZFdBZTNCcGdoX00wUEtsb3kwZlpsVGx2NG14T3lrSjI4ai1iVjdGVElacTFzcjd3ZF9pQ081eDBiWU5ucDNhMG04ZDduME9YWEhHVmZfcE03aXF0ZTg0Y3ZKYXJqTlc4eWx5TUhPNDVjck0zUFI2RWc?oc=5",
+      "dropped_title": "Coyote Beats Mountain Lions To Major Milestone At 101 Freeway Wildlife Crossing - Patch",
+      "dropped_feed": "Google News — wildlife",
+      "dropped_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaHcyMWNjLXNVNmRfM280aFA4bzBjOUxtN2h6R21CUWo3NkhzWk5obWxXVmh5bndfbl9yR2VOamxrUmRtVE9GYmo5eE9KMTdlNVh3WS1RanJUejJ0LUdtbUVDUUpZcWtRZlJTTGtYTm5aSlVjVk5LMW1XYUVNUHJZSDlUVElkQ29VeWJwMEFQeDBTZFljV1VId2lsOW5PZ1R1c0hCOFJ5YTB0UUNZa1ZYN2hGaXbSAc4BQVVfeXFMTUFIbTJRN05udDhVbmZaSFowam1lTXludHRKZVItRmhUbXRBaXRjcmh4LWo2cTNicXNwRGFwUTllRURzSkxDZ2R3Tmk3X3ZyNkVnT1VtSHMxT004Z0hPemJ2bWc0aXZxRHJYd0FLM2xRZ2lmWmJNamc5OURpSkNlbGQyTDlXS3YwR25qU0FGb2R4ejMtSjdkQUR0ZDJWNVk0ZE1SblY2Q05oTkQxbmM5MV9uT0h4WVVBOW43VTAyV1R4cGZxX3Q3ZjNsNFRGdGc?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "December 18 Birthday Horoscope 2026",
+      "kept_feed": "Cafe Astrology",
+      "kept_link": "https://cafeastrology.com/birthday/december18-2026.html",
+      "dropped_title": "Daily Horoscope for December 18, 2026 - Orlando Sentinel",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVE4xbVU3WXB6a2FpSmxVbHJYaENNZERKNGdwcmd5SllVa2lRVkVSNzNHdlJ4NEgxQ0I0RVBOc1JlNm5rRHRlYjZaTERuQ25zWjVIV1ZUR0tsU0hGNW5DSXcyTWEtWXZWSWlGbi1CQkVfRlF2Rk5kQ0IweGt0WmV4eU0yQ1d2UTg?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Avengers: Doomsday Post-Credits Scenes, Explained",
+      "kept_feed": "Kotaku",
+      "kept_link": "https://kotaku.com/avengers-doomsday-post-credits-scene-infinity-vision-2001010455",
+      "dropped_title": "Avengers: Doomsday Post-Credits Scene Explained: A Whole New World",
+      "dropped_feed": "SlashFilm",
+      "dropped_link": "https://www.slashfilm.com/2348672/avengers-doomsday-post-credits-scene-explained/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy - CleanTechnica",
+      "kept_feed": "Google News — renewable energy",
+      "kept_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbmlCZUdKRjRsRnVvUDUwZGh5WVdBSm82YjRkeldmUUctTjdiS1V5eWVhNG1tMFhpZUxNd1B5YVJQc19iQ3JhMWdRdWR5Y1h4SDlSdE9KRUlSM1MwdEpOQ2owN2RPQTh4enNFaWZPNnZsREpoNjY3UEJDem5JS3NxamJvNTAtYWJwVzlpMDlKQzZ6YkxkNWVvQzVNNjhiMGREWXBuUXBEcVA5R2h5RUlJbEIta1JnZw?oc=5",
+      "dropped_title": "New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy",
+      "dropped_feed": "CleanTechnica",
+      "dropped_link": "https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi - Space",
+      "kept_feed": "Google News — space",
+      "kept_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2RGM2NKSURRSURRZVBCWFdzckh3eHNoQ0JubjV1dzk3aVNoTWdrS3Zxa25WbFdHR183ZGxBalVWSXNEWld2M2lVcmhIa0Z5UkdCbktVV0FIVHA2YUhCT05IWDVkdE9VNXhIcVZyT2NuSU56UVVRVmRfSkFRdmRrbFFURmEzb250UXdoVGlGOHB4bDNOOHR4SWwyTkxYMWJQYzdOSXpUVFVoZDdBMGFpWF9vLWUzaXlxTkRWa1dDTWh2c0Z4RDk5bW5ENTVyRzNNV1JSVVJn?oc=5",
+      "dropped_title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
+      "dropped_feed": "Space.com",
+      "dropped_link": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
       "signal": "title-similarity"
     }
   ],
-  "articles_written": 284,
+  "articles_written": 287,
   "excerpt_over_limit": 0,
-  "images_logged": 218,
-  "images_usable": 2,
-  "images_hero_eligible": 2,
+  "images_logged": 203,
+  "images_usable": 0,
+  "images_hero_eligible": 0,
   "terms_breakdown": {
-    "full_text": 2,
+    "full_text": 0,
     "abstract": 0,
-    "excerpt": 282
+    "excerpt": 287
   },
   "topic_breakdown": {
     "Archaeology & Ancient History": 0,
     "Arts & Culture": 0,
-    "Consciousness": 3,
-    "Contemporary Spirituality": 1,
+    "Consciousness": 2,
+    "Contemporary Spirituality": 2,
     "Energy & Sustainability": 0,
-    "Environment & Climate": 0,
+    "Environment & Climate": 2,
     "Futurism & Transhumanism": 0,
     "Health & Wellness": 0,
     "Mindfulness": 0,
@@ -487,10 +676,10 @@
     "Paranormal & Psychic": 1,
     "Philosophy & Ethics": 0,
     "Physics & Preprints": 0,
-    "Science & the Future": 275,
-    "Space & Astronomy": 4,
+    "Science & the Future": 271,
+    "Space & Astronomy": 6,
     "Technology & AI": 0,
-    "UFOs & UAPs": 0
+    "UFOs & UAPs": 3
   },
   "articles_without_topic": 0
 }
