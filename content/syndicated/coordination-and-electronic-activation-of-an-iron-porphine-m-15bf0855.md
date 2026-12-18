@@ -9,6 +9,11 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fphy.2026.2038800"
 site: "https://www.frontiersin.org/journals/physics/"
 teaser: "To investigate the coordination and electronic activation of heme toward four representative α,β-unsaturated aldehydes, namely, crotonaldehyde (CRA), malondialdehyde (MDA), acrolein (ACR), and methacrolein (MACR), density functional theory (DFT) calculations were performed. Geometry optimizations, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/coordination-and-electronic-activation-of-an-iron-porphine-m-15bf0855/Scanning-the-cliffs-near-Logan-Pass-for-mountain-goats-Citizen-Science-442739912.jpg"
+image_credit: "GlacierNPS"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AScanning_the_cliffs_near_Logan_Pass_for_mountain_goats_%28Citizen_Science%29_%284427399123%29.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/physics/">Frontiers Media</a> &middot; December 11, 2026 &middot; via Frontiers in Physics</p>
 

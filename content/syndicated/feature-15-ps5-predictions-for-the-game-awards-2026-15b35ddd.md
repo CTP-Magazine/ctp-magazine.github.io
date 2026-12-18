@@ -9,6 +9,11 @@ original_url: "https://www.pushsquare.com/features/15-ps5-predictions-for-the-ga
 site: "https://www.pushsquare.com/"
 teaser: "Keighley cometh. The Game Awards is later this week, promising another evening of world premieres and award acceptance speeches. Geoff Keighley will no doubt find himself close to tears at times, as he espouses the joys of our favourite pastime."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/feature-15-ps5-predictions-for-the-game-awards-2026-15b35ddd/1280x720.jpg"
+image_credit: "Push Square"
+image_license: "Source image"
+image_source_url: "https://www.pushsquare.com/features/15-ps5-predictions-for-the-game-awards-2026"
+image_source_label: "Push Square"
 ---
 <p class="synd-byline">From <a href="https://www.pushsquare.com/">Push Square</a> &middot; December 8, 2026 &middot; via Push Square</p>
 

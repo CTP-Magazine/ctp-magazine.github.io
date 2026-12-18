@@ -9,6 +9,11 @@ original_url: "https://www.uploadvr.com/ghosts-of-tabor-fury-is-a-standalone-pvp
 site: "https://www.uploadvr.com/"
 teaser: "Ghosts of Tabor: Fury is a new standalone PvP spin-off of Ghosts of Tabor which brings team deathmatch, bomb defusal, and free-for-all combat to Quest next week."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ghosts-of-tabor-fury-is-a-standalone-pvp-spin-off-coming-to-43733831/ghosts-of-tabor.jpg"
+image_credit: "UploadVR"
+image_license: "Source image"
+image_source_url: "https://www.uploadvr.com/ghosts-of-tabor-fury-is-a-standalone-pvp-spin-off-coming-to-quest-next-week/"
+image_source_label: "UploadVR"
 ---
 <p class="synd-byline">From <a href="https://www.uploadvr.com/">UploadVR</a> &middot; December 8, 2026 &middot; via UploadVR</p>
 

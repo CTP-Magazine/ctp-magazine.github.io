@@ -9,6 +9,11 @@ original_url: "https://decrypt.co/384843/google-launches-nano-banana-3-openai-ph
 site: "https://decrypt.co/"
 teaser: "Google's latest image model introduces editable layers, precise color and typography controls, and more as the AI image generation race shifts toward professional design and editing."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/google-launches-nano-banana-3-taking-on-openai-and-photoshop-a7937882/google-decrypt-style-2-gID_7.jpg"
+image_credit: "Decrypt"
+image_license: "Source image"
+image_source_url: "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop"
+image_source_label: "Decrypt"
 ---
 <p class="synd-byline">From <a href="https://decrypt.co/">Decrypt</a> &middot; December 8, 2026 &middot; via Decrypt</p>
 

@@ -9,6 +9,11 @@ original_url: "https://arxiv.org/abs/2612.15508"
 site: "https://arxiv.org/"
 teaser: "arXiv:2612.15508v1 Announce Type: new Abstract: Every production tool-calling stack validates tool names against a registry, so \"check the list\" sounds like a solved problem. We show it is not, on a deployed drug-discovery agent over an authoritative 41-tool registry. Putting the complete registry …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-list-a-model-may-read-is-not-a-lookup-in-context-tool-regi-2a4e2fca/Afghans-learn-counter-improvised-explosive-device-tactics-120405-M-GN937-005.jpg"
+image_credit: "Cpl. Kenneth Jasik"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAfghans_learn_counter-improvised_explosive_device_tactics_120405-M-GN937-005.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://arxiv.org/">arXiv / Cornell</a> &middot; December 11, 2026 &middot; via arXiv — Computer Science, Computation and Language (cs.CL)</p>
 

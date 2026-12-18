@@ -9,6 +9,11 @@ original_url: "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-b
 site: "https://www.theblock.co/"
 teaser: "The video game retailer liquidated its entire bitcoin treasury during the quarter ended Oct. 31, selling roughly 3,858 BTC for $328.7 million."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/gamestop-empties-bitcoin-treasury-selling-3-858-btc-at-85-20-011eeae3/gamestop-getty-crop.jpg"
+image_credit: "The Block"
+image_license: "Source image"
+image_source_url: "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545"
+image_source_label: "The Block"
 ---
 <p class="synd-byline">From <a href="https://www.theblock.co/">The Block</a> &middot; December 9, 2026 &middot; via The Block</p>
 

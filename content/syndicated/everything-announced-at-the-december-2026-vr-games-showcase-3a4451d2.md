@@ -9,6 +9,11 @@ original_url: "https://roadtovr.com/everything-announced-vrgs-dec-2026-quest-ste
 site: "https://www.roadtovr.com/"
 teaser: "The VR Games Showcase's final show of 2026 just wrapped up, delivering new game announcements and a look at what's to come in 2027. Missed the show? Fear not – we've wrapped up every announcement for you right here, including all trailers show in both the main and pre-show. Enjoy! VR Games Showcase …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/everything-announced-at-the-december-2026-vr-games-showcase-3a4451d2/VRGS-Dec-2026-Roundup.jpg"
+image_credit: "Road to VR"
+image_license: "Source image"
+image_source_url: "https://roadtovr.com/everything-announced-vrgs-dec-2026-quest-steamvr-psvr-2/"
+image_source_label: "Road to VR"
 ---
 <p class="synd-byline">From <a href="https://www.roadtovr.com/">Road to VR</a> &middot; December 8, 2026 &middot; via Road to VR</p>
 

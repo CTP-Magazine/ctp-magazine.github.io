@@ -9,6 +9,11 @@ original_url: "https://www.hollywoodreporter.com/lifestyle/shopping/iris-van-her
 site: "https://www.hollywoodreporter.com/"
 teaser: "The couturier behind some of Hollywood's most memorable red carpet looks explores art, Champagne and fine dining at Design Miami."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/iris-van-herpen-brought-her-otherworldly-couture-aesthetic-t-1133c937/Iris-Van-Harpen-x-Perrier-Jouet.jpg"
+image_credit: "The Hollywood Reporter"
+image_license: "Source image"
+image_source_url: "https://www.hollywoodreporter.com/lifestyle/shopping/iris-van-herpen-perrier-jouet-miami-art-week-2026-1236772222/"
+image_source_label: "The Hollywood Reporter"
 ---
 <p class="synd-byline">From <a href="https://www.hollywoodreporter.com/">The Hollywood Reporter</a> &middot; December 9, 2026 &middot; via The Hollywood Reporter</p>
 

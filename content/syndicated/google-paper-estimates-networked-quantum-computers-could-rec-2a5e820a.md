@@ -9,6 +9,11 @@ original_url: "https://unchainedcrypto.com/google-paper-estimates-networked-quan
 site: "https://unchainedcrypto.com/"
 teaser: "The theoretical study from Google Quantum AI and KTH researchers describes no working machine, and a Bitcoin security group says nothing changes for the network today."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/google-paper-estimates-networked-quantum-computers-could-rec-2a5e820a/bull-reads-plan-2-20261209-143104.jpg"
+image_credit: "Unchained"
+image_license: "Source image"
+image_source_url: "https://unchainedcrypto.com/google-paper-estimates-networked-quantum-computers-could-recover-bitcoin-keys-in-21-seconds/"
+image_source_label: "Unchained"
 ---
 <p class="synd-byline">From <a href="https://unchainedcrypto.com/">Unchained</a> &middot; December 9, 2026 &middot; via Unchained</p>
 

@@ -9,6 +9,11 @@ original_url: "https://www.infoq.com/news/2026/12/google-ai-studio-full-stack-ap
 site: "https://feed.infoq.com/"
 teaser: "Google has enhanced its browser-based Android development environment, Google AI Studio, to enable generating production-ready Kotlin Android apps featuring data persistence, user authentication, and AI capabilities. Based on a user's prompt, the Google AI Studio build agent generates clean, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/google-extends-ai-studio-to-support-full-stack-firebase-powe-7f51c1b1/cloudflare-ai-search-1796753669113.jpg"
+image_credit: "InfoQ"
+image_license: "Source image"
+image_source_url: "https://www.infoq.com/news/2026/12/google-ai-studio-full-stack-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+image_source_label: "InfoQ"
 ---
 <p class="synd-byline">From <a href="https://feed.infoq.com/">InfoQ</a> &middot; December 8, 2026 &middot; via InfoQ</p>
 

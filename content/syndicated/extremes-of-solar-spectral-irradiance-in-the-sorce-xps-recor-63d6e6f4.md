@@ -9,6 +9,11 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fspas.2026.1970861"
 site: "https://www.frontiersin.org/journals/astronomy-and-space-sciences/"
 teaser: "Extreme changes in space mission solar irradiance records are difficult to quantify because these records are finite, instrument dependent, and affected by observational gaps and time varying measurement quality. We analyzed extreme daily logarithmic changes in the band integrated irradiance of …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/extremes-of-solar-spectral-irradiance-in-the-sorce-xps-recor-63d6e6f4/Infrared-measurements-detect-boundary-of-Gulf-Stream-the-forerunner-of-today-s-s.jpg"
+image_credit: "NOAA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AInfrared_measurements_detect_boundary_of_Gulf_Stream_-_the_forerunner_of_today%27s_sea_surface_temperature_mapping_derived_from_infrared_sensing_data_%282282-5%29.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/astronomy-and-space-sciences/">Frontiers Media</a> &middot; December 11, 2026 &middot; via Frontiers — Astronomy and Space Sciences</p>
 

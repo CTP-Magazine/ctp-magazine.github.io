@@ -9,6 +9,11 @@ original_url: "https://www.flyingmag.com/jeppesen-foreflight-optimized-crew-trac
 site: "https://www.flyingmag.com/"
 teaser: "Optimizer uses automation to generate multiple viable recovery options that controllers can compare and choose between."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/jeppesen-foreflight-adds-optimized-crew-tracking-solution-53994ffe/6b18079d97773c010bca646c_CrewTrackingOpt.jpg"
+image_credit: "Flying Media"
+image_license: "Source image"
+image_source_url: "https://www.flyingmag.com/jeppesen-foreflight-optimized-crew-tracking/"
+image_source_label: "Flying Media"
 ---
 <p class="synd-byline">From <a href="https://www.flyingmag.com/">Flying Media</a> &middot; December 8, 2026 &middot; via Flying Magazine</p>
 

@@ -9,6 +9,11 @@ original_url: "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-
 site: "https://cointelegraph.com/"
 teaser: "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/gamestop-empties-bitcoin-holdings-less-than-18-months-after-6ae8a853/hi-how-to-buy-bitcoin-gamestop.jpg"
+image_credit: "Cointelegraph"
+image_license: "Source image"
+image_source_url: "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+image_source_label: "Cointelegraph"
 ---
 <p class="synd-byline">From <a href="https://cointelegraph.com/">Cointelegraph</a> &middot; December 8, 2026 &middot; via Cointelegraph</p>
 

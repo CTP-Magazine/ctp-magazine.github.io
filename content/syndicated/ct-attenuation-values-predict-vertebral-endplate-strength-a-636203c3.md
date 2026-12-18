@@ -9,6 +9,11 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fbioe.2026.1894618"
 site: "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/"
 teaser: "BackgroundLumbar interbody fusion relies on the mechanical integrity of vertebral endplates. Implant subsidence caused by endplate weakness remains a common complication. Conventional imaging modalities cannot effectively quantify the regional mechanical heterogeneity of the dome-shaped vertebral …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ct-attenuation-values-predict-vertebral-endplate-strength-a-636203c3/Man-playing-an-acoustic-brazilian-guitar-Viol-o-on-Marco-Zero-Square-Refice-Pern.jpg"
+image_credit: "Wilfredo Rodríguez (Wilfredor)"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMan_playing_an_acoustic_brazilian_guitar_%28Viol%C3%A3o%29_on_Marco_Zero_Square%2C_Refice%2C_Pernambuco%2C_Brazil.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/bioengineering-and-biotechnology/">Frontiers Media</a> &middot; December 11, 2026 &middot; via Frontiers in Bioengineering and Biotechnology</p>
 

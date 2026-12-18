@@ -9,6 +9,11 @@ original_url: "https://arxiv.org/abs/2612.15511"
 site: "https://arxiv.org/"
 teaser: "arXiv:2612.15511v1 Announce Type: new Abstract: Temporal questions fail when retrieval loses one entity, metric, or period even though the corpus contains every required fact. Pooled queries favor dominant passages, while early conflict resolution can collapse revisions, guidance, or historical …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/chronorag-g-slot-grounded-temporal-evidence-resolution-with-b8625410/EOD-airmen-train-with-robot-technology-120723-F-GR962-206.jpg"
+image_credit: "Staff Sgt. Stefanie Torres"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AEOD_airmen_train_with_robot_technology_120723-F-GR962-206.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://arxiv.org/">arXiv / Cornell</a> &middot; December 11, 2026 &middot; via arXiv — Computer Science, Computation and Language (cs.CL)</p>
 

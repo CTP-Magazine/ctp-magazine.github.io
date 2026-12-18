@@ -9,6 +9,11 @@ original_url: "https://www.gamespot.com/articles/first-trailer-for-fallout-reali
 site: "https://www.gamespot.com/"
 teaser: "Prime Video has released the first trailer for Fallout Shelter: The Experiment, an upcoming reality competition series where 30 people take part in various post-apocalyptic drills until one person remains. That person will win $1 million. The series features 30 people, and they're divided into two …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/first-trailer-for-fallout-reality-show-has-30-people-competi-7ca220a3/Academic-Integrity-5705480123-.jpg"
+image_credit: "Giulia Forsythe"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAcademic_Integrity_%285705480123%29.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.gamespot.com/">GameSpot</a> &middot; December 8, 2026 &middot; via GameSpot</p>
 

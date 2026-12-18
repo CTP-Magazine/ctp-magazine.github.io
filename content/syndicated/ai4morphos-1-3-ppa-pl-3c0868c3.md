@@ -9,6 +9,11 @@ original_url: "https://www.ppa.pl/aktualnosci/ai4morphos-1-3.html"
 site: "https://amigadex.com/"
 teaser: "Dostępna jest aktualizacja klienta AI AI4MorphOS przeznaczonego dla systemu MorphOS. Umożliwia prowadzenie rozmowy z modelem Claude, a także z dowolnym innym zgodnym z OpenAI. Agent potrafi również czytać, zapisywać i uruchamiać rzeczy bezpośrednio w systemie MorphOS: bezpiecznie, z zatwierdzaniem …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ai4morphos-1-3-ppa-pl-3c0868c3/ai4morphos.jpg"
+image_credit: "Amigadex"
+image_license: "Source image"
+image_source_url: "https://www.ppa.pl/aktualnosci/ai4morphos-1-3.html"
+image_source_label: "Amigadex"
 ---
 <p class="synd-byline">From <a href="https://amigadex.com/">Amigadex</a> &middot; December 9, 2026 &middot; via Amigadex</p>
 

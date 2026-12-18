@@ -9,6 +9,11 @@ original_url: "https://www.tvline.com/2340434/chicago-fire-spoilers-novak-vasque
 site: "https://tvline.com/"
 teaser: "Chicago Fire's fall finale will bring a new twist in Novak and Vasquez's romantic roller coaster - showrunner Victor Teran teases what's ahead."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/chicago-fire-boss-teases-turning-point-for-novak-and-vasquez-58052223/l-intro-1796787962.jpg"
+image_credit: "TVLine"
+image_license: "Source image"
+image_source_url: "https://www.tvline.com/2340434/chicago-fire-spoilers-novak-vasquez-season-15-episode-8/"
+image_source_label: "TVLine"
 ---
 <p class="synd-byline">From <a href="https://tvline.com/">TVLine</a> &middot; December 9, 2026 &middot; via TVLine</p>
 

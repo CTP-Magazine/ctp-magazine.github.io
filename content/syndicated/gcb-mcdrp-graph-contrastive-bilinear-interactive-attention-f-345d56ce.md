@@ -9,6 +9,11 @@ original_url: "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal
 site: "https://journals.plos.org/ploscompbiol/"
 teaser: "by BingWei Zhou, Hao Zhang, Xingmingyue Chen, XiTing Cai, Bo Liu, HaiXia Long Accurate prediction of drug responses in cancer cell lines is important for identifying effective therapeutic compounds and improving drug screening in precision oncology. We propose GCB-MCDRP, a graph contrastive …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/gcb-mcdrp-graph-contrastive-bilinear-interactive-attention-f-345d56ce/image.jpg"
+image_credit: "PLOS"
+image_license: "Source image"
+image_source_url: "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015009"
+image_source_label: "PLOS"
 ---
 <p class="synd-byline">From <a href="https://journals.plos.org/ploscompbiol/">PLOS</a> &middot; December 9, 2026 &middot; via PLOS Computational Biology</p>
 

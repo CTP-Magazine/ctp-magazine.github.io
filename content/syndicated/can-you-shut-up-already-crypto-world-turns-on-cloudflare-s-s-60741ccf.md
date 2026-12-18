@@ -9,6 +9,11 @@ original_url: "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-
 site: "https://decrypt.co/"
 teaser: "Matthew Prince reignited the debate over Bitcoin's cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questioning the evidence behind his latest claim."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/can-you-shut-up-already-crypto-world-turns-on-cloudflare-s-s-60741ccf/decrypt-style-angry-man-gID_7.jpg"
+image_credit: "Decrypt"
+image_license: "Source image"
+image_source_url: "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash"
+image_source_label: "Decrypt"
 ---
 <p class="synd-byline">From <a href="https://decrypt.co/">Decrypt</a> &middot; December 8, 2026 &middot; via Decrypt</p>
 

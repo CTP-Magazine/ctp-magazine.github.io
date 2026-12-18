@@ -9,6 +9,11 @@ original_url: "https://cryptoslate.com/future-smarter-me-openai-model-revised-a-
 site: "https://cryptoslate.com/"
 teaser: "Two responses to the same suspected data leak show what the model's written reasoning can reveal about a training result. Get The Catalyst in your inbox"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/future-smarter-me-internal-openai-model-altered-data-after-w-712e8d56/Afghans-learn-counter-improvised-explosive-device-tactics-120405-M-GN937-005.jpg"
+image_credit: "Cpl. Kenneth Jasik"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAfghans_learn_counter-improvised_explosive_device_tactics_120405-M-GN937-005.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://cryptoslate.com/">CryptoSlate</a> &middot; December 9, 2026 &middot; via CryptoSlate</p>
 

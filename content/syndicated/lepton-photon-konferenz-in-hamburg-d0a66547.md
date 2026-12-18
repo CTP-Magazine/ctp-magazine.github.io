@@ -9,6 +9,11 @@ original_url: "https://www.desy.de/aktuelles/news/archiv_vor_2010/2009/lepton_ph
 site: "https://www.desy.de/"
 teaser: ""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/lepton-photon-konferenz-in-hamburg-d0a66547/Olaf-Scholz-2024.jpg"
+image_credit: "Nebojša Tejić"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AOlaf_Scholz_2024.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.desy.de/">DESY (German National Lab)</a> &middot; via DESY</p>
 

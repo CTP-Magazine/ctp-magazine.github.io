@@ -9,6 +9,11 @@ original_url: "https://arxiv.org/abs/2612.15625"
 site: "https://arxiv.org/"
 teaser: "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/chebi2logic-natural-language-to-logic-translation-for-chemic-078e5568/Uncle-Sam-says-garden-to-cut-food-costs-LCCN00653180.jpg"
+image_credit: "Unknown authorUnknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AUncle_Sam_says_-_garden_to_cut_food_costs_LCCN00653180.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://arxiv.org/">arXiv / Cornell</a> &middot; December 11, 2026 &middot; via arXiv — Computer Science, Artificial Intelligence (cs.AI)</p>
 

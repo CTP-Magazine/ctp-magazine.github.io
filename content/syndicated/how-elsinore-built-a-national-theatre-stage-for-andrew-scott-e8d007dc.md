@@ -9,6 +9,11 @@ original_url: "https://www.indiewire.com/features/craft/elsinore-national-theatr
 site: "https://www.indiewire.com/"
 teaser: "Production designer Helen Scott tells IndieWire about constructing a 3D puzzle to bring the 1989 production of \"Hamlet\" to life in \"Elsinore.\""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-elsinore-built-a-national-theatre-stage-for-andrew-scott-e8d007dc/MCDELSI_UC011.jpg"
+image_credit: "IndieWire"
+image_license: "Source image"
+image_source_url: "https://www.indiewire.com/features/craft/elsinore-national-theatre-production-design-1235233476/"
+image_source_label: "IndieWire"
 ---
 <p class="synd-byline">From <a href="https://www.indiewire.com/">IndieWire</a> &middot; December 8, 2026 &middot; via IndieWire</p>
 

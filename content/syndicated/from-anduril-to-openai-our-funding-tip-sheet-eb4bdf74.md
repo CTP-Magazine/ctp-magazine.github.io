@@ -9,6 +9,11 @@ original_url: "https://www.theinformation.com/articles/anduril-openai-funding-ti
 site: "https://www.theinformation.com/"
 teaser: "We're almost at year-end, a time to look at the deals that could have been—or still might be! Over the last 11 months, we and others have reported on dozens of funding rounds in the works. While many startups have announced new raises at increasingly high valuations, some remain in limbo or have …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/from-anduril-to-openai-our-funding-tip-sheet-eb4bdf74/Afghans-learn-counter-improvised-explosive-device-tactics-120405-M-GN937-005.jpg"
+image_credit: "Cpl. Kenneth Jasik"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAfghans_learn_counter-improvised_explosive_device_tactics_120405-M-GN937-005.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.theinformation.com/">The Information</a> &middot; December 9, 2026 &middot; via The Information</p>
 

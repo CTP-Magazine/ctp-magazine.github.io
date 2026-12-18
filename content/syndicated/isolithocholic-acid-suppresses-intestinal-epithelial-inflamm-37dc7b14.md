@@ -9,6 +9,11 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fphar.2026.1966511"
 site: "https://www.frontiersin.org/journals/pharmacology/"
 teaser: "IntroductionIsolithocholic acid (isoLCA), a microbiota-derived secondary bile acid, has recognized immunomodulatory activity, yet its epithelial targets and mechanism of action remain poorly defined.MethodsTo test whether isoLCA couples epithelial transport to inflammatory restraint, we integrated …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/isolithocholic-acid-suppresses-intestinal-epithelial-inflamm-37dc7b14/Pacific-Partnership-2023-Medical-Staff-Participate-in-Lymphatic-Filariasis-Mass-.jpg"
+image_credit: "U.S. Navy photo by Petty Officer 2nd Class Deirdre Marsac"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APacific_Partnership_2023_Medical_Staff_Participate_in_Lymphatic_Filariasis_Mass_Drug_Administration_Event_%288029057%29.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/pharmacology/">Frontiers Media</a> &middot; December 11, 2026 &middot; via Frontiers in Pharmacology</p>
 

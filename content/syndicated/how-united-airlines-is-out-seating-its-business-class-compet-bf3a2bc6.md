@@ -9,6 +9,11 @@ original_url: "https://simpleflying.com/how-united-airlines-outseating-business-
 site: "https://simpleflying.com/"
 teaser: "Two Star Alliance carriers go head-to-head on this route."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-united-airlines-is-out-seating-its-business-class-compet-bf3a2bc6/UNITED-AIRLINES-FLIGHT-233.jpg"
+image_credit: "NTSB"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AUNITED_AIRLINES_FLIGHT_233.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://simpleflying.com/">Simple Flying</a> &middot; December 9, 2026 &middot; via Simple Flying</p>
 

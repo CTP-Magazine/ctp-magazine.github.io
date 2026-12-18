@@ -9,6 +9,11 @@ original_url: "https://simpleflying.com/how-american-airlines-carries-most-passe
 site: "https://simpleflying.com/"
 teaser: "How is it possible to beat passenger number records, but not top the airline revenue leaderboards?"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-american-airlines-carries-the-most-passengers-in-the-us-acfbfbf4/1796218760608.jpg"
+image_credit: "Simple Flying"
+image_license: "Source image"
+image_source_url: "https://simpleflying.com/how-american-airlines-carries-most-passengers-us-isnt-most-pofitable/"
+image_source_label: "Simple Flying"
 ---
 <p class="synd-byline">From <a href="https://simpleflying.com/">Simple Flying</a> &middot; December 9, 2026 &middot; via Simple Flying</p>
 

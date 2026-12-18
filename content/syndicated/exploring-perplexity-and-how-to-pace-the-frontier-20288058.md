@@ -9,6 +9,11 @@ original_url: "https://www.lesswrong.com/posts/DmhuPxLFGGuM2fkrZ/exploring-perpl
 site: "https://www.lesswrong.com/"
 teaser: "Two days ago AB 1 and SB 27 were introduced in California. I did an emergency RTFB (read the bill) and am happy to endorse both measures. There is still much that needs to be ironed out or improved in both bills, especially SB 27. This post goes into some more detail about that. Another great …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/exploring-perplexity-and-how-to-pace-the-frontier-20288058/38-Open-Source-Day-Prashant-Mishra-Google-Antigravity-Slide-1.jpg"
+image_credit: "Gkm563"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A38_Open_Source_Day_Prashant_Mishra_Google_Antigravity_Slide_1.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.lesswrong.com/">LessWrong</a> &middot; December 9, 2026 &middot; via LessWrong</p>
 

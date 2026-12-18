@@ -9,6 +9,11 @@ original_url: "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-
 site: "https://www.pcgamer.com/"
 teaser: "His influence spread throughout popular culture."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/frank-miller-creator-of-batman-the-dark-knight-returns-has-d-1beebdec/G7MsBeTFv5BfuivrZGPBv6-1920-80.jpg"
+image_credit: "PC Gamer"
+image_license: "Source image"
+image_source_url: "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died/"
+image_source_label: "PC Gamer"
 ---
 <p class="synd-byline">From <a href="https://www.pcgamer.com/">PC Gamer</a> &middot; December 9, 2026 &middot; via PC Gamer</p>
 

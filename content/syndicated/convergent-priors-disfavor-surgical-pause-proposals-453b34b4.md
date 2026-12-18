@@ -9,6 +9,11 @@ original_url: "https://www.lesswrong.com/posts/caHZb3eWd3QzpjAiE/convergent-prio
 site: "https://www.lesswrong.com/"
 teaser: "[Epistemic status: overriding impression from life, and effective action seeming a lot about decisivesness and rubicon-crossing. I don't have technical background. Reacting to exponentials.] On priors I think we should find the proposition that surgical/edging-sorta pause proposals (as opposed to …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/convergent-priors-disfavor-surgical-pause-proposals-453b34b4/Uncle-Sam-says-garden-to-cut-food-costs-LCCN00653180.jpg"
+image_credit: "Unknown authorUnknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AUncle_Sam_says_-_garden_to_cut_food_costs_LCCN00653180.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.lesswrong.com/">LessWrong</a> &middot; December 9, 2026 &middot; via LessWrong</p>
 

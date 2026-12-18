@@ -9,6 +9,11 @@ original_url: "https://www.theinformation.com/articles/elon-musk-part-coming-tel
 site: "https://www.theinformation.com/"
 teaser: "We're in the phase of the year where people—mostly reporters—start making prognostications about next year. We got an interesting one today from AT&T CEO John Stankey, who told the UBS telecom conference that we may see one or two \"transactions\" of \"some meaningful size\" in the telecommunications …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/elon-musk-could-be-part-of-coming-telecom-deal-era-2331b624/Elon-Musk-Colorado-2022-cropped2-.jpg"
+image_credit: "U.S. Air Force / Trevor Cokley"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AElon_Musk_Colorado_2022_%28cropped2%29.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.theinformation.com/">The Information</a> &middot; December 9, 2026 &middot; via The Information</p>
 

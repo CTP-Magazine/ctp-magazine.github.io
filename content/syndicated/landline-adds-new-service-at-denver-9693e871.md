@@ -9,6 +9,11 @@ original_url: "https://airlinegeeks.com/2026/12/09/landline-adds-new-service-at-
 site: "https://airlinegeeks.com/"
 teaser: "The ground connection starts Dec. 13."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/landline-adds-new-service-at-denver-9693e871/shutterstock_2558264103.jpg"
+image_credit: "AirlineGeeks"
+image_license: "Source image"
+image_source_url: "https://airlinegeeks.com/2026/12/09/landline-adds-new-service-at-denver/"
+image_source_label: "AirlineGeeks"
 ---
 <p class="synd-byline">From <a href="https://airlinegeeks.com/">AirlineGeeks</a> &middot; December 9, 2026 &middot; via AirlineGeeks</p>
 

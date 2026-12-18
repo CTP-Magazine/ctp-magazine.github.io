@@ -9,6 +9,11 @@ original_url: "https://www.frontiersin.org/articles/10.3389/frobt.2026.1958210"
 site: "https://www.frontiersin.org/journals/robotics-and-ai/"
 teaser: "Motor-output ablation studies on trained locomotion policies have identified small numbers of disproportionately critical network units, but the analogous question for sensory input—how much proprioceptive information can be lost before a policy fails, and whether this loss is distributed evenly …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/extensive-but-anatomically-structured-sensory-redundancy-in-f87163d4/Khandaker-Abdul-Muktadir-at-BGMEA-Complex-industrial-employment-and-skills-devel.jpg"
+image_credit: "Press Information Department"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AKhandaker_Abdul_Muktadir_at_BGMEA_Complex_industrial_employment_and_skills_development_discussion%2C_Dhaka%2C_2026-06-27.jpg"
+image_source_label: "Wikimedia Commons"
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/robotics-and-ai/">Frontiers Media</a> &middot; December 11, 2026 &middot; via Frontiers in Robotics and AI</p>
 

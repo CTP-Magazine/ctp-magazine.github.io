@@ -9,6 +9,11 @@ original_url: "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-sig
 site: "https://www.theblock.co/"
 teaser: "CFTC Chair Michael Selig said the agency plans to finalize ongoing rules while also putting in place a software developer framework."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/cftc-chair-selig-signals-more-crypto-regulation-ahead-pledge-2905f269/gettyimages-2291184836-594x594-1.jpg"
+image_credit: "The Block"
+image_license: "Source image"
+image_source_url: "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540"
+image_source_label: "The Block"
 ---
 <p class="synd-byline">From <a href="https://www.theblock.co/">The Block</a> &middot; December 9, 2026 &middot; via The Block</p>
 

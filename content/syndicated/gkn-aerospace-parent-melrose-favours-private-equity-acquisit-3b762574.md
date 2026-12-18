@@ -9,6 +9,11 @@ original_url: "https://www.flightglobal.com/aerospace/2026/12/gkn-aerospace-pare
 site: "https://www.flightglobal.com/"
 teaser: "Turnaround specialist adopted long-term ownership view after taking over UK aerostructures firm. Melrose Industries, the parent of the UK's GKN Aerospace, has indicated that it would support a private equity acquisition proposal by a group of investors including Advent International and Bain …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/gkn-aerospace-parent-melrose-favours-private-equity-acquisit-3b762574/GKN-Aerospace-c-GKN-Aerospace-copy.jpg"
+image_credit: "FlightGlobal"
+image_license: "Source image"
+image_source_url: "https://www.flightglobal.com/aerospace/2026/12/gkn-aerospace-parent-melrose-favours-private-equity-acquisition-proposal/"
+image_source_label: "FlightGlobal"
 ---
 <p class="synd-byline">From <a href="https://www.flightglobal.com/">FlightGlobal</a> &middot; December 9, 2026 &middot; via FlightGlobal</p>
 

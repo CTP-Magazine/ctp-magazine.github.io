@@ -9,6 +9,11 @@ original_url: "https://www.freecodecamp.org/news/how-to-manage-context-for-long-
 site: "https://www.freecodecamp.org/news/"
 teaser: "If your agent has ever forgotten one of your earlier requirements, then you'll know how much of a pain it is to have to repeat yourself. You could just paste the instruction back into the chat to remi"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-to-manage-context-for-long-running-ai-agents-9f947e02/0ff26382-5886-4157-8fa1-fd963132532e.jpg"
+image_credit: "freeCodeCamp"
+image_license: "Source image"
+image_source_url: "https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/"
+image_source_label: "freeCodeCamp"
 ---
 <p class="synd-byline">From <a href="https://www.freecodecamp.org/news/">freeCodeCamp</a> &middot; December 8, 2026 &middot; via freeCodeCamp News</p>
 

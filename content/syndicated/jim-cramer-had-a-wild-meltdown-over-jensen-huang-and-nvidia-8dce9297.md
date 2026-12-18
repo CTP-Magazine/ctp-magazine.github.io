@@ -9,6 +9,11 @@ original_url: "https://kotaku.com/jim-cramer-had-a-wild-meltdown-over-jensen-hua
 site: "https://kotaku.com/"
 teaser: "'What kind of horrible advice is this man getting? Or is he ignoring the good advice?'"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/jim-cramer-had-a-wild-meltdown-over-jensen-huang-and-nvidia-8dce9297/jimcramermeltdown-1200x675.jpg"
+image_credit: "Kotaku"
+image_license: "Source image"
+image_source_url: "https://kotaku.com/jim-cramer-had-a-wild-meltdown-over-jensen-huang-and-nvidia-they-are-not-trying-to-give-you-the-congressional-medal-of-gpus-2001006303"
+image_source_label: "Kotaku"
 ---
 <p class="synd-byline">From <a href="https://kotaku.com/">Kotaku</a> &middot; December 8, 2026 &middot; via Kotaku</p>
 
