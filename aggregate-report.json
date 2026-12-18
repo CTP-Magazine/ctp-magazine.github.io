@@ -1,9 +1,45 @@
 {
-  "generated": "2026-12-18T03:04:39.047058+00:00",
+  "generated": "2026-12-18T17:03:42.212411+00:00",
   "date_checked": "2026-12-18",
   "feeds_total": 772,
-  "feeds_succeeded": 685,
+  "feeds_succeeded": 681,
   "feeds_failed": [
+    {
+      "num": 1,
+      "feed": "NASA Breaking News",
+      "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 2,
+      "feed": "NASA Image of the Day",
+      "url": "https://www.nasa.gov/rss/dyn/lg_image_of_the_day.rss",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 3,
+      "feed": "NASA — main news feed",
+      "url": "https://www.nasa.gov/feed/",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 4,
+      "feed": "NASA — International Space Station",
+      "url": "https://www.nasa.gov/missions/station/feed/",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 5,
+      "feed": "NASA — Artemis",
+      "url": "https://www.nasa.gov/missions/artemis/feed/",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "num": 6,
+      "feed": "NASA — Technology",
+      "url": "https://www.nasa.gov/technology/feed/",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
     {
       "num": 17,
       "feed": "Space Daily",
@@ -35,6 +71,12 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
+      "num": 35,
+      "feed": "arXiv — Quantum Physics (quant-ph)",
+      "url": "http://arxiv.org/rss/quant-ph",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
       "num": 57,
       "feed": "Everyday Astronaut",
       "url": "https://www.everydayastronaut.com/feed/",
@@ -44,13 +86,7 @@
       "num": 60,
       "feed": "UFO Joe",
       "url": "https://www.ufojoe.net/feed/",
-      "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 73,
-      "feed": "Fermilab News",
-      "url": "https://news.fnal.gov/feed/",
-      "error": "TimeoutError: The read operation timed out"
+      "error": "ValueError: empty response"
     },
     {
       "num": 75,
@@ -105,18 +141,6 @@
       "feed": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/",
       "error": "ValueError: returned an HTML page, not a feed"
-    },
-    {
-      "num": 308,
-      "feed": "Woods Hole Oceanographic Institution",
-      "url": "https://www.whoi.edu/feed",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "num": 321,
-      "feed": "Erraticus",
-      "url": "https://erraticus.co/feed",
-      "error": "EOFError: Compressed file ended before the end-of-stream marker was reached"
     },
     {
       "num": 344,
@@ -527,159 +551,141 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
-  "items_fetched": 11707,
-  "duplicates_removed": 384,
-  "near_duplicates_removed": 13,
+  "items_fetched": 11633,
+  "duplicates_removed": 360,
+  "near_duplicates_removed": 11,
   "near_duplicate_groups": [
     {
-      "kept_title": "There's no way to 'de‑extinct' lost species—and it distracts from the urgency of saving living ones - Phys.org",
-      "kept_feed": "Google News — endangered species",
-      "kept_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaXRfUVlFZlkxeG5yRTVFSVlmdTFnajlENTVIb1p1N3R4V0tOWTI4N05NeEtrdVJnNUtMNTZBTTVCUVpsQ1hNUG5xTmZkaUVFdUktb2xWMlJRRzFma0lVWnJXcmZxTktBdy10X0FMMGl2bmgxYlluOHhIb1hIX2ZPUA?oc=5",
-      "dropped_title": "There's no way to 'de‑extinct' lost species—and it distracts from the urgency of saving living ones",
-      "dropped_feed": "Phys.org — all science",
-      "dropped_link": "https://phys.org/news/2026-12-deextinct-lost-species-distracts-urgency.html",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates",
+      "kept_title": "Peripheral expansion coexists with central rotation in Carina molecular cloud",
       "kept_feed": "Phys.org — Space News",
-      "kept_link": "https://phys.org/news/2026-12-ai-celestial-mechanics-asteroid-sightings.html",
-      "dropped_title": "AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates - Phys.org",
+      "kept_link": "https://phys.org/news/2026-12-peripheral-expansion-coexists-central-rotation.html",
+      "dropped_title": "Peripheral expansion coexists with central rotation in Carina molecular cloud - Phys.org",
       "dropped_feed": "Google News — astronomy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONlUxSFZPc0tvcWJVZmZoZFBtMGljRk5Xam5FX3h6UkppZ2piM1cyVnVJR2hmVDIzQ1JHSDhuUzEyajZGWkpKd29CRFc4RXZqV1RXOXA1OFRnLTNkV3RpVjlHOHNFV2E2WHVzNk1LZExvb2cwMUV3Q1lKU3FZNFAtQk53?oc=5",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMEs5Q1F2c0E4eHlFYVZjU2M4M1JITkhvOXVXUTE0RjlJSDlGX2l5U0t4U01Nb0hRWS1LeEM2UDFGT0JYb2F5YWlsNS10STgzYktGclVnNkRnNXFGVHdnRl9YcVhYUWJjc0tNMlBPdTFmMVg4RGl2NlFqZ2Z5UmZnS21zS1A5UEpo?oc=5",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Justin Timberlake Reveals He Was Sexually Abused as a Child: ‘I Didn’t Know How to Process What Had Happened to Me’",
+      "kept_title": "In 1996, Scientists Released A Tracer 4,000 Meters Below The Ocean Surface, Exposing A “Chimney” Of Antarctic Water Rising In The Atlantic - IFLScience",
+      "kept_feed": "Google News — ocean",
+      "kept_link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQlpYSkI1cWhHNjBfanVNS05ZUzVadjVUME5FRHJRa3MyM3FLU3VVQ183emRSRUg1UFFxRThnOFhoWEJQdnpObXFXN3pfUE9OZkxRek9ORzNxV01GcHdiV2NsNTEwU0tWS0stNTN0QUpzQmRza29uOTZKQ3FGeDgzNXFOOWpSblgxME5Uc3hkM3dLX01KRlltOFh1UGlHLVdXb2hoSFlUYnpMTDd3RDFfMjUwVl8zSlJVZEdFNXhrS25Zc2o5VTEyeVkzejg2RXB5VkVDME1kbklyd0ROVDNzcjRJVmtGU2V4VlgzMTZRSmFjdTNOMlpaNWVR?oc=5",
+      "dropped_title": "In 1996, Scientists Released A Tracer 4,000 Meters Below The Ocean Surface, Exposing A “Chimney” Of Antarctic Water Rising In The Atlantic",
+      "dropped_feed": "IFLScience",
+      "dropped_link": "https://www.iflscience.com/in-1996-scientists-released-a-tracer-4000-meters-below-the-ocean-surface-exposing-a-chimney-of-antarctic-water-rising-in-the-atlantic-85496",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "A New Era Begins For Sabrina The Teenage Witch After Aunt Zelda & Hilda Recast - ScreenRant",
+      "kept_feed": "Google News — afterlife",
+      "kept_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVF9kNmVGS0dYUkVhaHBIRTlpT0hvVFhiMUZXaW1LQUl6MkhrTktURDFXTzEyZHdKQXJ1RmhrOGEtem5QSjhudDIwUjhVWEtWRElvajNfd0ZNOFNlV1l5ZUFXbG0zZHdzaEhTdFR1M3laVmlJNXRxbTBPNFhHODVNTGNWWk1tZWk4Y2hMbkcwdW9vVmU2WV9iU2JQWVZlSEU?oc=5",
+      "dropped_title": "A New Era Begins For Sabrina The Teenage Witch After Aunt Zelda & Hilda Recast",
+      "dropped_feed": "Screen Rant",
+      "dropped_link": "https://screenrant.com/sabrina-the-teenage-witch-aunt-zelda-hilda-recasting-afterlife-with-archie/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Kate Hudson to Lead Amazon Crime Thriller Series ‘Calamities’ From David Weil, Glen Powell",
       "kept_feed": "Variety",
-      "kept_link": "https://variety.com/2026/music/news/justin-timberlake-child-abuse-documentary-1236978217/",
-      "dropped_title": "Justin Timberlake Reveals He Was Sexually Abused as a Toddler",
-      "dropped_feed": "The Hollywood Reporter",
-      "dropped_link": "https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-childhood-sexual-abuse-docuseries-1236776583/",
+      "kept_link": "https://variety.com/2026/tv/news/kate-hudson-amazon-series-calamities-david-weil-glen-powell-1236978830/",
+      "dropped_title": "Kate Hudson To Star In Prime Video Thriller Drama Series ‘Calamities’ From David Weil & Glen Powell",
+      "dropped_feed": "Deadline",
+      "dropped_link": "https://deadline.com/2026/12/kate-hudson-prime-video-drama-calamities-glen-powell-1237253857/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Justin Timberlake Reveals He Was Sexually Abused as a Child: ‘I Didn’t Know How to Process What Had Happened to Me’",
-      "kept_feed": "Variety",
-      "kept_link": "https://variety.com/2026/music/news/justin-timberlake-child-abuse-documentary-1236978217/",
-      "dropped_title": "Justin Timberlake Reveals He Was Abused as a Child: ‘I Didn’t Know How to Process [It]’",
-      "dropped_feed": "Rolling Stone — Movies",
-      "dropped_link": "https://www.rollingstone.com/music/music-news/justin-timberlake-child-abuse-victim-allegations-1235676772/",
+      "kept_title": "Writing the next chapter on neuroplasticity - The Transmitter: Neuroscience News and Perspectives",
+      "kept_feed": "Google News — neuroscience",
+      "kept_link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNzI2VEpCT1NCRFg4NlZKUVhfT09EbHh2SDJETjBJQ1FrNmtPNU5sRnM4NXhiUE1MNEZjRUF4VzlFeW5xbkx5bk10eUtsMzRFdG5FZ2l5U3FtNUd2QlU1bG9URUJzVXpoMXFmaDROeFQxSUhoVnZDN0FzRWthN1NtOE9mV21ORFI2WFhrSElBNA?oc=5",
+      "dropped_title": "Writing the next chapter on neuroplasticity",
+      "dropped_feed": "The Transmitter",
+      "dropped_link": "https://www.thetransmitter.org/plasticity/writing-the-next-chapter-on-neuroplasticity/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "New York: 15-year-old girl bailed in Jacky Liang murder case",
+      "kept_title": "France drops 'conjugal duty' from civil code",
       "kept_feed": "Deutsche Welle (all)",
-      "kept_link": "https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-all-1573-xml-mrss",
-      "dropped_title": "New York: 15-year-old girl bailed in Jacky Liang murder case",
+      "kept_link": "https://www.dw.com/en/france-drops-conjugal-duty-from-civil-code/a-80263733?maca=en-rss-en-all-1573-xml-mrss",
+      "dropped_title": "France drops 'conjugal duty' from civil code",
       "dropped_feed": "Deutsche Welle Top Stories",
-      "dropped_link": "https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-top-1022-xml-mrss",
+      "dropped_link": "https://www.dw.com/en/france-drops-conjugal-duty-from-civil-code/a-80263733?maca=en-rss-en-top-1022-xml-mrss",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line",
-      "kept_feed": "Variety",
-      "kept_link": "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610/",
-      "dropped_title": "The Hidden: Robert Pattinson & Matt Reeves to produce remake of sci-fi classic",
-      "dropped_feed": "JoBlo",
-      "dropped_link": "https://www.joblo.com/the-hidden-robert-pattinson-matt-reeves-remake/",
+      "kept_title": "Box Office: ‘Avengers: Doomsday’ Earns Record-Breaking $75 Million in Previews",
+      "kept_feed": "IndieWire",
+      "kept_link": "https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-record-breaking-75-million-in-previews-dune-3-1235238067/",
+      "dropped_title": "‘Avengers: Doomsday’ Tops ‘Brand New Day’ Box Office Preview Record With $75 Million",
+      "dropped_feed": "The Wrap",
+      "dropped_link": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-tops-brand-new-day-box-office-preview-record-with-75-million/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line",
-      "kept_feed": "Variety",
-      "kept_link": "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610/",
-      "dropped_title": "Pattinson, Reeves To Remake “The Hidden”",
-      "dropped_feed": "Dark Horizons",
-      "dropped_link": "https://www.darkhorizons.com/pattinson-reeves-to-remake-the-hidden/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Some Twitch chats resemble Joyce's streams of consciousness",
-      "kept_feed": "Phys.org — all science",
-      "kept_link": "https://phys.org/news/2026-12-twitch-chats-resemble-joyce-streams.html",
-      "dropped_title": "Some Twitch chats resemble Joyce's streams of consciousness - Phys.org",
-      "dropped_feed": "Google News — consciousness",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FR1RzUm5KSGJ4OFFLMGJ5Z2NIMkVUYkRFSGo3a1lZbDZxb2dFQnViN2VrRWs4YWJpNTBzczI2eVVkeUR4bXFXUGdIMU96ZE04OHBrZ29IUkhMOTRRblYzZURLalZCSDM0ZVJxR1FJRjFTRk9hQmc0WVVB?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Guess who made the first confirmed trek across L.A.’s new wildlife crossing - Los Angeles Times",
-      "kept_feed": "Google News — wildlife",
-      "kept_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLVQxUzV1aXZ4WDNkcnBJSkszaXpTWTlpR0x3UWRPbFg5QTFtc0lVbFFPRzI2MFlzX0NhOUdpZFdBZTNCcGdoX00wUEtsb3kwZlpsVGx2NG14T3lrSjI4ai1iVjdGVElacTFzcjd3ZF9pQ081eDBiWU5ucDNhMG04ZDduME9YWEhHVmZfcE03aXF0ZTg0Y3ZKYXJqTlc4eWx5TUhPNDVjck0zUFI2RWc?oc=5",
-      "dropped_title": "Coyote Beats Mountain Lions To Major Milestone At 101 Freeway Wildlife Crossing - Patch",
-      "dropped_feed": "Google News — wildlife",
-      "dropped_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaHcyMWNjLXNVNmRfM280aFA4bzBjOUxtN2h6R21CUWo3NkhzWk5obWxXVmh5bndfbl9yR2VOamxrUmRtVE9GYmo5eE9KMTdlNVh3WS1RanJUejJ0LUdtbUVDUUpZcWtRZlJTTGtYTm5aSlVjVk5LMW1XYUVNUHJZSDlUVElkQ29VeWJwMEFQeDBTZFljV1VId2lsOW5PZ1R1c0hCOFJ5YTB0UUNZa1ZYN2hGaXbSAc4BQVVfeXFMTUFIbTJRN05udDhVbmZaSFowam1lTXludHRKZVItRmhUbXRBaXRjcmh4LWo2cTNicXNwRGFwUTllRURzSkxDZ2R3Tmk3X3ZyNkVnT1VtSHMxT004Z0hPemJ2bWc0aXZxRHJYd0FLM2xRZ2lmWmJNamc5OURpSkNlbGQyTDlXS3YwR25qU0FGb2R4ejMtSjdkQUR0ZDJWNVk0ZE1SblY2Q05oTkQxbmM5MV9uT0h4WVVBOW43VTAyV1R4cGZxX3Q3ZjNsNFRGdGc?oc=5",
+      "kept_title": "Pyramids FC vs. Omdurman (19 Dec, 2026) Live Score - ESPN",
+      "kept_feed": "Google News — pyramids",
+      "kept_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXanpEWDAwS3BDOTIydlFRa1J6QmluLXdZSWlhQW1YSVZQWmdnQU5pcEUyX1JBRW5UV0VCeXROZUNLYlJ3N3ktUm5Zc1RGTURvMEZEUi0tdU40Y2Z4SFNLUlFkbkdpbkZn?oc=5",
+      "dropped_title": "Pyramids FC vs. Omdurman (18 Dec, 2026) Live Score - ESPN India",
+      "dropped_feed": "Google News — pyramids",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYaU95WFpKUTBHOXZ6X1pwRnpuX0xja2VoTXhrclBrYlkxaHhpeEZZQk9aRmljLWo2MnlNZnRjSVBjWnhKZm41TzRQSUU5S1JLRGVPcUhNUTJJaDY1dFB1OXFWRQ?oc=5",
       "signal": "aggregator-event"
     },
     {
-      "kept_title": "December 18 Birthday Horoscope 2026",
-      "kept_feed": "Cafe Astrology",
-      "kept_link": "https://cafeastrology.com/birthday/december18-2026.html",
-      "dropped_title": "Daily Horoscope for December 18, 2026 - Orlando Sentinel",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVE4xbVU3WXB6a2FpSmxVbHJYaENNZERKNGdwcmd5SllVa2lRVkVSNzNHdlJ4NEgxQ0I0RVBOc1JlNm5rRHRlYjZaTERuQ25zWjVIV1ZUR0tsU0hGNW5DSXcyTWEtWXZWSWlGbi1CQkVfRlF2Rk5kQ0IweGt0WmV4eU0yQ1d2UTg?oc=5",
+      "kept_title": "Ancient galaxy offers clues to how the universe's first stars formed",
+      "kept_feed": "Phys.org — Space News",
+      "kept_link": "https://phys.org/news/2026-12-ancient-galaxy-clues-universe-stars.html",
+      "dropped_title": "Ancient galaxy offers clues to how the universe's first stars formed - Phys.org",
+      "dropped_feed": "Google News — astronomy",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zdk9lSlU1QVVOQ0IzajIxUlR6UnNtQ1hCajFkaDkwWW8yRjB1enU3MzVpa2lYLWZFVjZVY0JwM0lVNTVTcjNjZ0s5VkN4NDBLUTFjTnZMVlkycDBEY05Pejg4NTl1NndLaTh6b2huYXN4T1hfT3M4eXZn?oc=5",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Avengers: Doomsday Post-Credits Scenes, Explained",
-      "kept_feed": "Kotaku",
-      "kept_link": "https://kotaku.com/avengers-doomsday-post-credits-scene-infinity-vision-2001010455",
-      "dropped_title": "Avengers: Doomsday Post-Credits Scene Explained: A Whole New World",
-      "dropped_feed": "SlashFilm",
-      "dropped_link": "https://www.slashfilm.com/2348672/avengers-doomsday-post-credits-scene-explained/",
+      "kept_title": "OpenAI adds live video chat to ChatGPT with GPT-Live-1.2",
+      "kept_feed": "Crypto Briefing",
+      "kept_link": "https://cryptobriefing.com/openai-gpt-live-video-chat-chatgpt/",
+      "dropped_title": "OpenAI Upgrades ChatGPT’s Live Video With GPT-Live-1.2",
+      "dropped_feed": "The Defiant",
+      "dropped_link": "https://thedefiant.io/frontier/ai/openai-upgrades-chatgpt-s-live-video-with-gpt-live-1-2",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy - CleanTechnica",
-      "kept_feed": "Google News — renewable energy",
-      "kept_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbmlCZUdKRjRsRnVvUDUwZGh5WVdBSm82YjRkeldmUUctTjdiS1V5eWVhNG1tMFhpZUxNd1B5YVJQc19iQ3JhMWdRdWR5Y1h4SDlSdE9KRUlSM1MwdEpOQ2owN2RPQTh4enNFaWZPNnZsREpoNjY3UEJDem5JS3NxamJvNTAtYWJwVzlpMDlKQzZ6YkxkNWVvQzVNNjhiMGREWXBuUXBEcVA5R2h5RUlJbEIta1JnZw?oc=5",
-      "dropped_title": "New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy",
-      "dropped_feed": "CleanTechnica",
-      "dropped_link": "https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi - Space",
-      "kept_feed": "Google News — space",
-      "kept_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2RGM2NKSURRSURRZVBCWFdzckh3eHNoQ0JubjV1dzk3aVNoTWdrS3Zxa25WbFdHR183ZGxBalVWSXNEWld2M2lVcmhIa0Z5UkdCbktVV0FIVHA2YUhCT05IWDVkdE9VNXhIcVZyT2NuSU56UVVRVmRfSkFRdmRrbFFURmEzb250UXdoVGlGOHB4bDNOOHR4SWwyTkxYMWJQYzdOSXpUVFVoZDdBMGFpWF9vLWUzaXlxTkRWa1dDTWh2c0Z4RDk5bW5ENTVyRzNNV1JSVVJn?oc=5",
-      "dropped_title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
-      "dropped_feed": "Space.com",
-      "dropped_link": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
+      "kept_title": "Every Free Game Released On The Epic Games Store (December 2026)",
+      "kept_feed": "GameRant",
+      "kept_link": "https://gamerant.com/epic-games-store-free-games-list/",
+      "dropped_title": "Epic Games Store: Every Free Game In The 2026 Holiday Sale",
+      "dropped_feed": "TheGamer",
+      "dropped_link": "https://www.thegamer.com/every-free-game-epic-games-stores-2026-holiday-sale/",
       "signal": "title-similarity"
     }
   ],
-  "articles_written": 287,
+  "articles_written": 8000,
   "excerpt_over_limit": 0,
-  "images_logged": 203,
-  "images_usable": 0,
-  "images_hero_eligible": 0,
+  "images_logged": 227,
+  "images_usable": 2134,
+  "images_hero_eligible": 1,
   "terms_breakdown": {
-    "full_text": 0,
+    "full_text": 2,
     "abstract": 0,
-    "excerpt": 287
+    "excerpt": 7998
   },
   "topic_breakdown": {
-    "Archaeology & Ancient History": 0,
-    "Arts & Culture": 0,
-    "Consciousness": 2,
-    "Contemporary Spirituality": 2,
-    "Energy & Sustainability": 0,
-    "Environment & Climate": 2,
-    "Futurism & Transhumanism": 0,
-    "Health & Wellness": 0,
-    "Mindfulness": 0,
-    "Nature & Wildlife": 0,
-    "NBIC": 0,
-    "Near-Death Experiences": 0,
-    "Oceans & Marine": 0,
-    "Paranormal & Psychic": 1,
-    "Philosophy & Ethics": 0,
-    "Physics & Preprints": 0,
-    "Science & the Future": 271,
-    "Space & Astronomy": 6,
-    "Technology & AI": 0,
-    "UFOs & UAPs": 3
+    "Archaeology & Ancient History": 109,
+    "Arts & Culture": 168,
+    "Consciousness": 353,
+    "Contemporary Spirituality": 110,
+    "Energy & Sustainability": 225,
+    "Environment & Climate": 368,
+    "Futurism & Transhumanism": 62,
+    "Health & Wellness": 97,
+    "Mindfulness": 119,
+    "Nature & Wildlife": 112,
+    "NBIC": 231,
+    "Near-Death Experiences": 3,
+    "Oceans & Marine": 149,
+    "Paranormal & Psychic": 2,
+    "Philosophy & Ethics": 110,
+    "Physics & Preprints": 215,
+    "Science & the Future": 1926,
+    "Space & Astronomy": 518,
+    "Technology & AI": 357,
+    "UFOs & UAPs": 1
   },
   "articles_without_topic": 0
 }
