@@ -9,6 +9,12 @@ original_url: "https://carbontracker.org/oils-growth-engine-is-changing-and-so-a
 site: "https://carbontracker.org/"
 teaser: "Carbon Tracker response to IEA World Energy Outlook 2026 \"The oil industry is not disappearing. But…"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/oil-s-growth-engine-is-changing-and-so-are-the-risks-of-new-55b616db/Power-County-Wind-Farm-002.jpg"
+image_credit: "ENERGY.GOV"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APower_County_Wind_Farm_002.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://carbontracker.org/">Carbon Tracker Initiative</a> &middot; November 19, 2026 &middot; via Carbon Tracker</p>
 

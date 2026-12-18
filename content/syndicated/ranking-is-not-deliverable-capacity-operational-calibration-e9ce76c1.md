@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fenrg.2026.1936410"
 site: "https://www.frontiersin.org/journals/energy-research/"
 teaser: "IntroductionSichuan's fine-grained load-management program has established a regulatable resource library of approximately 9 GW, with 26 virtual power plants connected to the provincial dispatch platform as of July 2025. This study examines whether accurate resource ranking supports reliable …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ranking-is-not-deliverable-capacity-operational-calibration-e9ce76c1/Power-County-Wind-Farm-002.jpg"
+image_credit: "ENERGY.GOV"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APower_County_Wind_Farm_002.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/energy-research/">Frontiers Media</a> &middot; December 2, 2026 &middot; via Frontiers in Energy Research</p>
 

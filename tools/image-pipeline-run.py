@@ -163,9 +163,17 @@ def main():
         dirs = [slug_dir]
         if m and "/images/" in m.group(1):
             dirs.append(STORE / "images" / m.group(1).split("/images/")[1].split("/")[0])
+        # Only the CURRENT image + variants, never stale files left
+        # in the slug dir by an earlier quarantined attempt.
+        _fn = m.group(1).rsplit("/", 1)[-1] if m else ""
+        _stem = re.sub(r"\.(jpg|jpeg|png)$", "", _fn, flags=re.I)
         for d in dirs:
             if d.is_dir():
                 for f in sorted(d.iterdir()):
+                    if _stem and not re.match(
+                            re.escape(_stem) + r"(-400|-800)?\.(jpg|jpeg|png)$",
+                            f.name, re.I):
+                        continue
                     rel = str(f.relative_to(STORE))
                     if rel not in media_files:
                         media_files.append(rel)

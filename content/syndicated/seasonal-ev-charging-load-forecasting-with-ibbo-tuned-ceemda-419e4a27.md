@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fenrg.2026.1977456"
 site: "https://www.frontiersin.org/journals/energy-research/"
 teaser: "Short-term EV charging-load forecasting is challenging because charging demand exhibits pronounced nonstationarity, abrupt fluctuations, and strong temporal variability. To improve forecasting accuracy under such complex operating conditions, this study proposes an IBBO-CEEMDAN-CBAM-Informer …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/seasonal-ev-charging-load-forecasting-with-ibbo-tuned-ceemda-419e4a27/Power-County-Wind-Farm-002.jpg"
+image_credit: "ENERGY.GOV"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APower_County_Wind_Farm_002.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/energy-research/">Frontiers Media</a> &middot; December 2, 2026 &middot; via Frontiers in Energy Research</p>
 

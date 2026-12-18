@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fenrg.2026.1954898"
 site: "https://www.frontiersin.org/journals/energy-research/"
 teaser: "The Blade Element Momentum (BEM) method is widely used for wind turbine aerodynamic analysis due to its computational efficiency and acceptable engineering accuracy. However, the iterative solution in conventional BEM can suffer from convergence issues, leading to prolonged computation times and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-non-iterative-blade-element-momentum-method-for-wind-turbi-087e3afa/Power-County-Wind-Farm-002.jpg"
+image_credit: "ENERGY.GOV"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APower_County_Wind_Farm_002.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/energy-research/">Frontiers Media</a> &middot; December 2, 2026 &middot; via Frontiers in Energy Research</p>
 
