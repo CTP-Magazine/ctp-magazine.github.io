@@ -9,6 +9,12 @@ original_url: "https://www.sciencealert.com/study-of-30000-people-reveals-which-
 site: "https://www.sciencealert.com/"
 teaser: "Three options stood out. 110"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/study-of-30-000-people-reveals-which-antidepressants-work-be-e04d0b94/GettyImages-1029339748-2560x1440-1.jpg"
+image_credit: "ScienceAlert"
+image_license: "Source image"
+image_source_url: "https://www.sciencealert.com/study-of-30000-people-reveals-which-antidepressants-work-best-long-term"
+image_source_label: "ScienceAlert"
+
 ---
 <p class="synd-byline">From <a href="https://www.sciencealert.com/">ScienceAlert</a> &middot; December 19, 2026 &middot; via ScienceAlert</p>
 

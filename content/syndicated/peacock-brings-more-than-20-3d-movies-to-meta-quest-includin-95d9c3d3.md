@@ -9,6 +9,12 @@ original_url: "https://mixed-news.com/en/peacock-meta-quest-3s-3d-movies-jurassi
 site: "https://mixed-news.com/en/"
 teaser: "If you already pay for Peacock and own a Quest 3 or 3S, I'd check the app before renting a 3D movie for the weekend. NBCUniversal is bringing more than 20 of its films to the headset in 3D, including Jurassic Park, Shrek and Kung Fu Panda. You can also watch all three animated How 2223"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/peacock-brings-more-than-20-3d-movies-to-meta-quest-includin-95d9c3d3/nov6-quest-cinema-0.jpg"
+image_credit: "MIXED"
+image_license: "Source image"
+image_source_url: "https://mixed-news.com/en/peacock-meta-quest-3s-3d-movies-jurassic-park-hbo-max/"
+image_source_label: "MIXED"
+
 ---
 <p class="synd-byline">From <a href="https://mixed-news.com/en/">MIXED</a> &middot; December 19, 2026 &middot; via MIXED</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.space.com/news/live/spacex-starship-flight-16-live-up
 site: "https://www.space.com/"
 teaser: "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/spacex-starship-flight-16-live-updates-starship-prepares-for-dbc09f57/Starship-Sixth-Flight-Test-From-SpaceX-CIRA-2024-11-19-.jpg"
+image_credit: "GOES imagery: CSU/CIRA &amp; NOAA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AStarship_Sixth_Flight_Test_From_SpaceX_%28CIRA_2024-11-19%29.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.space.com/">Future plc</a> &middot; December 19, 2026 &middot; via Space.com</p>
 

@@ -9,6 +9,12 @@ original_url: "https://nintendoeverything.com/nintendo-switch-eshop-charts-decem
 site: "https://nintendoeverything.com/"
 teaser: "The latest Nintendo Switch eShop charts for the week of December 19, 2026 are now available. Since the launch of BioShock: Legacy Collection several days ago, it's been proving popular. It almost takes the top spot, but Super Smash Bros. Ultimate holds on to No. 1. Below are the full Nintendo …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nintendo-switch-eshop-charts-december-19-2026-smash-bros-ult-915b4073/Smash-Bros-3.jpg"
+image_credit: "Nintendo Everything"
+image_license: "Source image"
+image_source_url: "https://nintendoeverything.com/nintendo-switch-eshop-charts-december-19-2026/"
+image_source_label: "Nintendo Everything"
+
 ---
 <p class="synd-byline">From <a href="https://nintendoeverything.com/">Nintendo Everything</a> &middot; December 19, 2026 &middot; via Nintendo Everything</p>
 

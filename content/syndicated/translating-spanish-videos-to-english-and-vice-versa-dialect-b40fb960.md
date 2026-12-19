@@ -9,6 +9,12 @@ original_url: "https://dev.to/fastlog/translating-spanish-videos-to-english-and-
 site: "https://dev.to/"
 teaser: "Disclosure: I work on 1570, a pay-as-you-go browser studio for video transcription, subtitle translation, MP4 burn-in, and AI dubbing across 31 languages. Every credit rate, file limit, and workflow detail below reflects our production system as of December 2026. Translating a 45-minute Spanish …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/translating-spanish-videos-to-english-and-vice-versa-dialect-b40fb960/https-3A-2F-2Fdev-to-uploads.s3.us-east-2.amazonaws.com-2Fuploads-2Farticles-2Fo.jpg"
+image_credit: "DEV Community"
+image_license: "Source image"
+image_source_url: "https://dev.to/fastlog/translating-spanish-videos-to-english-and-vice-versa-dialect-drift-subtitle-expansion-ratios-41ec"
+image_source_label: "DEV Community"
+
 ---
 <p class="synd-byline">From <a href="https://dev.to/">DEV Community</a> &middot; December 19, 2026 &middot; via DEV.to</p>
 

@@ -9,6 +9,12 @@ original_url: "https://gamerant.com/pokemon-go-tour-ultra-necrozma-silvally/"
 site: "https://gamerant.com/"
 teaser: "Pokemon GO reveals new details for Silvally and in the process may have confirmed Ultra Necrozma is coming to the game."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/pokemon-go-secretly-confirms-one-of-its-strongest-pokemon-is-ba0e1624/pokemon-go-tour-hint-ultra-necrozma.jpg"
+image_credit: "GameRant"
+image_license: "Source image"
+image_source_url: "https://gamerant.com/pokemon-go-tour-ultra-necrozma-silvally/"
+image_source_label: "GameRant"
+
 ---
 <p class="synd-byline">From <a href="https://gamerant.com/">GameRant</a> &middot; December 19, 2026 &middot; via GameRant</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.amigafuture.de/app.php/newsportal/?ulg=en&news_id=436
 site: "https://www.amigafuture.de/app.php/rss_en/"
 teaser: "Author: AndreasM The OS4 Depot is a collection of software for the AmigaOS 4 and can be found via the URL http://www.os4depot.net. With more than 3,000 files, it should now be the largest collection of software titles for the AmigaOS 4. As in Aminet, the software is usually released by the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/new-uploads-in-os4-depot-38c68fde/Amiga-3000T-motherboard-with-annotations.jpg"
+image_credit: "Podstawko"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAmiga_3000T_motherboard_with_annotations.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.amigafuture.de/app.php/rss_en/">Amiga Future</a> &middot; December 19, 2026 &middot; via Amiga Future (English)</p>
 

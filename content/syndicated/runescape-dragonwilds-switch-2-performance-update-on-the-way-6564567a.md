@@ -9,6 +9,12 @@ original_url: "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-s
 site: "https://www.nintendolife.com/"
 teaser: "Update 1.1.1 arrives next month. 2658 developer Jagex launched its new open-world survival game 2659 on the Switch 2 in September, and while it wasn't exactly 2660, it has slowly updated this version. As part of its end of year post (and January 2027 preview), the developer has now announced …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/runescape-dragonwilds-switch-2-performance-update-on-the-way-6564567a/1280x720.jpg"
+image_credit: "Nintendo Life"
+image_license: "Source image"
+image_source_url: "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way"
+image_source_label: "Nintendo Life"
+
 ---
 <p class="synd-byline">From <a href="https://www.nintendolife.com/">Nintendo Life</a> &middot; December 19, 2026 &middot; via Nintendo Life</p>
 

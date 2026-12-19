@@ -9,6 +9,12 @@ original_url: "https://www.pcworld.com/article/3314002/quickbooks-desktop-pro-pl
 site: "https://www.pcworld.com/"
 teaser: "TL;DR: 1672 is small business accounting software for Windows, and a 1-year subscription is $289.97 (reg. $536). A spreadsheet is enough to track a small business until invoices, receipts, and vendor bills start showing up every week. After that, keeping the numbers straight takes time away from …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/quickbooks-desktop-pro-plus-2024-drops-to-289-97-for-a-year-c63537a9/3314002-0-57312100-1797667256-Intuit.jpg"
+image_credit: "PCWorld"
+image_license: "Source image"
+image_source_url: "https://www.pcworld.com/article/3314002/quickbooks-desktop-pro-plus-2024-drops-to-289-97-for-a-year-of-bookkeeping.html"
+image_source_label: "PCWorld"
+
 ---
 <p class="synd-byline">From <a href="https://www.pcworld.com/">PCWorld</a> &middot; December 19, 2026 &middot; via PCWorld</p>
 

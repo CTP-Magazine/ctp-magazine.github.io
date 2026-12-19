@@ -9,6 +9,12 @@ original_url: "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_c
 site: "https://feed.infoq.com/"
 teaser: "At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing. OpenAI needed about six years to reach one million pull requests and about six months to reach two million, and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/openai-at-qcon-ai-ny-2026-how-ai-reshapes-organizations-7a1c3069/zhou-header-1200x630-1797448164974.jpg"
+image_credit: "InfoQ"
+image_license: "Source image"
+image_source_url: "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+image_source_label: "InfoQ"
+
 ---
 <p class="synd-byline">From <a href="https://feed.infoq.com/">InfoQ</a> &middot; December 19, 2026 &middot; via InfoQ</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.darkhorizons.com/skydance-sets-halo-movie-warcraft-se
 site: "https://www.darkhorizons.com/"
 teaser: "Skydance has set a deal with Xbox, resulting in new screen adaptations of two of Microsoft's biggest gaming franchises – \"Halo\" and \"Warcraft\". Under the deal, \"Halo\" will be turned into a new feature film while \"Warcraft\" will be made into a TV series. Both properties scored screen adaptations …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/skydance-sets-halo-movie-warcraft-series-5cbc0777/skydance-sets-halo-movie-warcraft-series.jpg"
+image_credit: "Dark Horizons"
+image_license: "Source image"
+image_source_url: "https://www.darkhorizons.com/skydance-sets-halo-movie-warcraft-series/"
+image_source_label: "Dark Horizons"
+
 ---
 <p class="synd-byline">From <a href="https://www.darkhorizons.com/">Dark Horizons</a> &middot; December 19, 2026 &middot; via Dark Horizons</p>
 

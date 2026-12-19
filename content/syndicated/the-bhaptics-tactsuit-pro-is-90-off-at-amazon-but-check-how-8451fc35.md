@@ -9,6 +9,12 @@ original_url: "https://mixed-news.com/en/bhaptics-tactsuit-pro-32-motor-vr-vest-
 site: "https://mixed-news.com/en/"
 teaser: "There's a good question to ask before spending $509 on a haptic vest. When someone shoots you in the back in your favorite VR game, will you feel the hit between your shoulder blades, or will the vest just vibrate in time with the gunshot? Both are possible with the bHaptics TactSuit Pro, currently …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-bhaptics-tactsuit-pro-is-90-off-at-amazon-but-check-how-8451fc35/71zzM1ifQ2L.jpg"
+image_credit: "MIXED"
+image_license: "Source image"
+image_source_url: "https://mixed-news.com/en/bhaptics-tactsuit-pro-32-motor-vr-vest-90-off-amazon/"
+image_source_label: "MIXED"
+
 ---
 <p class="synd-byline">From <a href="https://mixed-news.com/en/">MIXED</a> &middot; December 19, 2026 &middot; via MIXED</p>
 

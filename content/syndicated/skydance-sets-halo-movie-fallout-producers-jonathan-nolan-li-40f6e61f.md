@@ -9,6 +9,12 @@ original_url: "https://theplaylist.net/skydance-halo-movie-warcraft-tv-series-jo
 site: "https://theplaylist.net/"
 teaser: "27882789 Hollywood's video game adaptation gold rush continues, and David Ellison is doubling down on two franchises that have already stumbled in Hollywood. Skydance and Xbox announced an expanded partnership Friday evening that will see \"Halo\" receive its first-ever feature film and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/skydance-sets-halo-movie-fallout-producers-jonathan-nolan-li-40f6e61f/Movie-Town-Haikou-studio-buildings-02.jpg"
+image_credit: "Anna Frodesiak"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMovie_Town_Haikou_-_studio_buildings_-_02.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://theplaylist.net/">The Playlist</a> &middot; December 19, 2026 &middot; via The Playlist</p>
 

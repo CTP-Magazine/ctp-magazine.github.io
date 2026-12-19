@@ -9,6 +9,12 @@ original_url: "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-
 site: "https://www.nasaspaceflight.com/"
 teaser: "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, as Booster…"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/starship-flight-16-moves-to-pad-2-as-booster-24-completes-fi-c8deeb3b/Starship-Flight-8-after-loss-of-the-vehicle.jpg"
+image_credit: "NASA/JSC/Don Pettit"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AStarship_Flight_8_after_loss_of_the_vehicle.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasaspaceflight.com/">NASA Spaceflight</a> &middot; December 19, 2026 &middot; via NASA Spaceflight</p>
 

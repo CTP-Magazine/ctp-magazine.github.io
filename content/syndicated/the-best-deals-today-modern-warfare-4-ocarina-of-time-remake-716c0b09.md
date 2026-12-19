@@ -9,6 +9,12 @@ original_url: "https://www.ign.com/articles/best-deals-for-december-19-2026"
 site: "https://feeds.ign.com/ign/all/"
 teaser: "A new weekend brings great new savings on games, anime, and more. Today, you can save big on Call of Duty: Modern Warfare 4, Hyrule Warriors: Age of Imprisonment, Lego Batman: Legacy of the Dark Knight, AirPods Pro 3, Metaphor: ReFantazio, and more. Check out our top picks for Saturday, December …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-best-deals-today-modern-warfare-4-ocarina-of-time-remake-716c0b09/codwf4dmz-blogroll-1792622752717.jpg"
+image_credit: "IGN"
+image_license: "Source image"
+image_source_url: "https://www.ign.com/articles/best-deals-for-december-19-2026"
+image_source_label: "IGN"
+
 ---
 <p class="synd-byline">From <a href="https://feeds.ign.com/ign/all/">IGN</a> &middot; December 19, 2026 &middot; via IGN</p>
 

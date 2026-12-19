@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYjBldTBOQUww
 site: "https://news.google.com/search?q=marine%20biology&hl=en-US&gl=US&ceid=US:en"
 teaser: "270 Oregon Public Broadcasting - OPB"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/oregon-s-brown-pelicans-are-starving-experts-expect-more-dea-a202b998/Pelicans-overwintering-at-Oregon-Coast-NWR-6366883889-.jpg"
+image_credit: "U.S. Fish and Wildlife Service Headquarters"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APelicans_overwintering_at_Oregon_Coast_NWR_%286366883889%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=marine%20biology&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 19, 2026 &middot; via Google News — marine biology</p>
 

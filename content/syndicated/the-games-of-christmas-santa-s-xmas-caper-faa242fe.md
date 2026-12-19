@@ -9,6 +9,12 @@ original_url: "https://amigablogs.net/feed/2026/12/games-christmas-%E2%80%93-san
 site: "https://amigablogs.net/"
 teaser: "The Games of Christmas - Santa's Xmas Caper… Santa's Xmas Caper is very much a budget title, but that isn't necessarily a bad thing. Budget games often get an unfair reputation. Sometimes they're forgettable, but every now and then you stumble upon something surprisingly entertaining. Fortunately, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-games-of-christmas-santa-s-xmas-caper-faa242fe/Wikiproject-video-games-Christmas-card.jpg"
+image_credit: "Panini!"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AWikiproject_video_games_Christmas_card.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://amigablogs.net/">AmigaBlogs</a> &middot; December 19, 2026 &middot; via AmigaBlogs</p>
 

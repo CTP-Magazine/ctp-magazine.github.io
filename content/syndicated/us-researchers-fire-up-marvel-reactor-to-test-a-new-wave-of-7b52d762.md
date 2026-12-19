@@ -9,6 +9,12 @@ original_url: "https://interestingengineering.com/energy/marvel-microreactor-ach
 site: "https://interestingengineering.com/"
 teaser: "Nuclear reactors are usually associated with massive power stations, complicated cooling systems, and years of…"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/us-researchers-fire-up-marvel-reactor-to-test-a-new-wave-of-7b52d762/MARVEL-microreactor.jpg"
+image_credit: "Interesting Engineering"
+image_license: "Source image"
+image_source_url: "https://interestingengineering.com/energy/marvel-microreactor-achieves-criticality"
+image_source_label: "Interesting Engineering"
+
 ---
 <p class="synd-byline">From <a href="https://interestingengineering.com/">Interesting Engineering</a> &middot; December 19, 2026 &middot; via Interesting Engineering</p>
 

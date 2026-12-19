@@ -9,6 +9,12 @@ original_url: "https://www.lesswrong.com/posts/vhtTJ6XqwqzaKsFEj/towards-scalabl
 site: "https://www.lesswrong.com/"
 teaser: "TLDR We introduce SEAM (Sparse wEight Associative Memory), a weight-sparse sequence modeling architecture which maintains an mjx-container[jax=\"CHTML\"] {line-height: 0; } mjx-container [space=\"1\"] {margin-left: .111em; } mjx-container [space=\"2\"] {margin-left: .167em; } mjx-container [space=\"3\"] …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/towards-scalable-weight-sparse-models-c5de1657/heraekbn3ibmaivilidf.jpg"
+image_credit: "LessWrong"
+image_license: "Source image"
+image_source_url: "https://www.lesswrong.com/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models"
+image_source_label: "LessWrong"
+
 ---
 <p class="synd-byline">From <a href="https://www.lesswrong.com/">LessWrong</a> &middot; December 19, 2026 &middot; via LessWrong</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-
 site: "https://rss.dw.com/xml/rss-en-top/"
 teaser: "The US is moving to deport Somalis who arrived as refugees but who have not yet acquired green cards. Critics say many Somalis have waited for months on green cards that federal authorities \"have refused to process.\""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/trump-administration-moves-to-deport-4-400-somali-refugees-7e949741/Trump-administration-list-of-demands-to-Columbia-University-02.jpg"
+image_credit: "USGov-HHS, USGov-ED, USGov-GSA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ATrump_administration_list_of_demands_to_Columbia_University_02.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://rss.dw.com/xml/rss-en-top/">Deutsche Welle Top Stories</a> &middot; December 19, 2026 &middot; via Deutsche Welle Top Stories</p>
 

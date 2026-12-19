@@ -9,6 +9,12 @@ original_url: "https://www.gamespot.com/articles/best-family-friendly-video-game
 site: "https://www.gamespot.com/"
 teaser: "The holidays are upon us, and for many, it's time to dust off your spare controllers and fire up some games with your non-gamer siblings, cousins, and other family members at the next gathering. Or maybe you're like me and my family, a group composed of enthusiastic gamers all the way down the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-12-best-family-friendly-video-games-of-2026-to-play-with-31ee1df8/Arcade-video-game-buttons.jpg"
+image_credit: "Xdgx at English Wikipedia"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AArcade_video_game_buttons.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.gamespot.com/">GameSpot (Fandom)</a> &middot; December 19, 2026 &middot; via GameSpot</p>
 

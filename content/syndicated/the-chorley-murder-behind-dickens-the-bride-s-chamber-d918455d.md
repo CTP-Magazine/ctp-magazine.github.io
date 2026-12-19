@@ -9,6 +9,12 @@ original_url: "https://www.spookyisles.com/the-real-murder-behind-the-brides-cha
 site: "https://www.spookyisles.com/"
 teaser: "A Victorian murder in Lancashire offers a possible inspiration for Charles Dickens' ghost story The Bride's Chamber, writes CHRIS NEWTON"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-chorley-murder-behind-dickens-the-bride-s-chamber-d918455d/House-Cemetery-Haunted-House-2187170.jpg"
+image_credit: "darksouls1"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHouse_Cemetery_Haunted_House-2187170.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.spookyisles.com/">Spooky Isles</a> &middot; December 19, 2026 &middot; via Spooky Isles</p>
 

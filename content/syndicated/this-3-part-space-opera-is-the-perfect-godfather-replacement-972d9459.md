@@ -9,6 +9,12 @@ original_url: "https://collider.com/dune-part-3-trilogy-perfect-better-than-godf
 site: "https://collider.com/"
 teaser: "As the Dune trilogy comes to a close, a pattern emerges that draws parallels between Denis Villeneuve's film and a gangster classic."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/this-3-part-space-opera-is-the-perfect-godfather-replacement-972d9459/dune-3-anya-taylor-joy-2.jpg"
+image_credit: "Collider"
+image_license: "Source image"
+image_source_url: "https://collider.com/dune-part-3-trilogy-perfect-better-than-godfather/"
+image_source_label: "Collider"
+
 ---
 <p class="synd-byline">From <a href="https://collider.com/">Collider</a> &middot; December 19, 2026 &middot; via Collider</p>
 

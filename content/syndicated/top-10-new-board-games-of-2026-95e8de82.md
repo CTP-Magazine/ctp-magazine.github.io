@@ -9,6 +9,12 @@ original_url: "https://www.gamespot.com/articles/top-10-new-board-games-of-2026/
 site: "https://www.gamespot.com/"
 teaser: "This story is part of 2679, in which we look back on our favorite games, moments, characters, and more. People can't just stop themselves when it comes to enjoying delightful, colorful cardboard, and 2026 saw the release of some amazing new board games. These included games that can be enjoyed by …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/top-10-new-board-games-of-2026-95e8de82/Circuit-board-in-Wii-balance-board.jpg"
+image_credit: "Joyful spherical creature"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACircuit_board_in_Wii_balance_board.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.gamespot.com/">GameSpot (Fandom)</a> &middot; December 19, 2026 &middot; via GameSpot</p>
 

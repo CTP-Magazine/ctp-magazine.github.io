@@ -1,0 +1,22 @@
+---
+title: "National wildlife refuge ‘decimated’ by border wall construction, protesters say - KXAN Austin"
+date: 2026-12-19T14:25:51+00:00
+publisher: "Google News"
+feed: "Google News — wildlife"
+topic: science-the-future
+class: "EXCERPT + LINK"
+original_url: "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQmhYMElUQjdYcWhXcS14ekJjMjlsX29ZdDYzSU5SdUJnVjc2RzQ5ek8yUERicGRMaGpwaEduQi1LRHhhUEkzRG5fcmc3eWRVUENadlJyQXVpSnJLVENTRWZIOUIweXk0VlNsNmZ6ZmYtSGRvb1pScXFZOXg4aWRldGxYM3Ywdk9pRmMtTEZfYi11U1NYNEY1RUNNWXVpby1OSnVsNElqTdIBrAFBVV95cUxNVlowQmVEcEpKbHJGSUV5bTRMeEpZa0xKMHgxODZhT1RFd3hxYlZUWkJGaXdTU1R6cEdIemxqRFdGcWtuT2xnTXB6WUFPTi1sTGRVdGFvdlNRWmVmN0lGZUtObG9SY2RaMHJNVG5ycndzNTRLQURyUG01RkU4VzE0TWRobTJYcEtMR0xweVVoWUF2T2F0NVB3S051dGJPUWZ0cFdqVzFzSWJ5WFpS?oc=5"
+teaser: "National wildlife refuge ‘decimated’ by border wall construction, protesters say KXAN Austin"
+draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/national-wildlife-refuge-decimated-by-border-wall-constructi-4964554a/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc-s0-w.jpg"
+image_credit: "Google News"
+image_license: "Source image"
+image_source_url: "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQmhYMElUQjdYcWhXcS14ekJjMjlsX29ZdDYzSU5SdUJnVjc2RzQ5ek8yUERicGRMaGpwaEduQi1LRHhhUEkzRG5fcmc3eWRVUENadlJyQXVpSnJLVENTRWZIOUIweXk0VlNsNmZ6ZmYtSGRvb1pScXFZOXg4aWRldGxYM3Ywdk9pRmMtTEZfYi11U1NYNEY1RUNNWXVpby1OSnVsNElqTdIBrAFBVV95cUxNVlowQmVEcEpKbHJGSUV5bTRMeEpZa0xKMHgxODZhT1RFd3hxYlZUWkJGaXdTU1R6cEdIemxqRFdGcWtuT2xnTXB6WUFPTi1sTGRVdGFvdlNRWmVmN0lGZUtObG9SY2RaMHJNVG5ycndzNTRLQURyUG01RkU4VzE0TWRobTJYcEtMR0xweVVoWUF2T2F0NVB3S051dGJPUWZ0cFdqVzFzSWJ5WFpS?oc=5"
+image_source_label: "Google News"
+
+---
+<p class="synd-byline">From Google News &middot; via Google News — wildlife</p>
+
+<p>National wildlife refuge ‘decimated’ by border wall construction, protesters say KXAN Austin</p>
+
+<p class="synd-source">Originally published by Google News. Read the full story at <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQQmhYMElUQjdYcWhXcS14ekJjMjlsX29ZdDYzSU5SdUJnVjc2RzQ5ek8yUERicGRMaGpwaEduQi1LRHhhUEkzRG5fcmc3eWRVUENadlJyQXVpSnJLVENTRWZIOUIweXk0VlNsNmZ6ZmYtSGRvb1pScXFZOXg4aWRldGxYM3Ywdk9pRmMtTEZfYi11U1NYNEY1RUNNWXVpby1OSnVsNElqTdIBrAFBVV95cUxNVlowQmVEcEpKbHJGSUV5bTRMeEpZa0xKMHgxODZhT1RFd3hxYlZUWkJGaXdTU1R6cEdIemxqRFdGcWtuT2xnTXB6WUFPTi1sTGRVdGFvdlNRWmVmN0lGZUtObG9SY2RaMHJNVG5ycndzNTRLQURyUG01RkU4VzE0TWRobTJYcEtMR0xweVVoWUF2T2F0NVB3S051dGJPUWZ0cFdqVzFzSWJ5WFpS?oc=5">Google News</a>.</p>

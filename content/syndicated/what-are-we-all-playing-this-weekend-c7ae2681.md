@@ -9,6 +9,12 @@ original_url: "https://www.rockpapershotgun.com/what-are-we-all-playing-this-wee
 site: "https://www.rockpapershotgun.com/"
 teaser: "Things are winding down for the holiday break here in the Treehouse. Most of the team finished for the holidays yesterday, packing up their suitcases with gaming-related knick knacks and heading out into the cold winter winds to spend time with their \"loved ones\". Those of us that are left will …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/what-are-we-all-playing-this-weekend-c7ae2681/President-Gerald-R.-Ford-Playing-Tennis-During-a-Father-s-Day-Weekend-Trip-to-Ca.jpg"
+image_credit: "Unknown authorUnknown author or not provided"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APresident_Gerald_R._Ford_Playing_Tennis_During_a_Father%E2%80%99s_Day_Weekend_Trip_to_Camp_David_-_NARA_-_45644349.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.rockpapershotgun.com/">Rock Paper Shotgun</a> &middot; December 19, 2026 &middot; via Rock Paper Shotgun</p>
 

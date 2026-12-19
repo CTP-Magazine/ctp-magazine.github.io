@@ -9,6 +9,12 @@ original_url: "https://www.purexbox.com/features/poll-its-time-to-vote-for-the-p
 site: "https://www.purexbox.com/"
 teaser: "Get 'em in! It's that time of year again! We're looking to crown a Pure Xbox Game of the Year for 2026, and in order to do that, we're going to need you to vote for the best Xbox games of the past 12 months — only the top ten will make the final cut! Last year's winner ended up being 2735, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/poll-it-s-time-to-vote-for-the-pure-xbox-game-of-the-year-8370ecbe/1280x720.jpg"
+image_credit: "Pure Xbox"
+image_license: "Source image"
+image_source_url: "https://www.purexbox.com/features/poll-its-time-to-vote-for-the-pure-xbox-game-of-the-year"
+image_source_label: "Pure Xbox"
+
 ---
 <p class="synd-byline">From <a href="https://www.purexbox.com/">Pure Xbox</a> &middot; December 19, 2026 &middot; via Pure Xbox</p>
 

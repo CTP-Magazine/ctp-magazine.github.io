@@ -9,6 +9,12 @@ original_url: "https://www.rollingstone.com/tv-movies/tv-movie-news/scrubs-produ
 site: "https://www.rollingstone.com/movies/"
 teaser: "66-year-old writer and producer faces life in prison after being found guilty of forcible rape, sexual battery and sexual penetration by force"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/scrubs-producer-eric-weinberg-convicted-of-11-felony-counts-2d38078d/GettyImages-1244223274.jpg"
+image_credit: "Rolling Stone"
+image_license: "Source image"
+image_source_url: "https://www.rollingstone.com/tv-movies/tv-movie-news/scrubs-producer-eric-weinberg-convicted-rape-sexual-assault-1235680099/"
+image_source_label: "Rolling Stone"
+
 ---
 <p class="synd-byline">From <a href="https://www.rollingstone.com/movies/">Rolling Stone</a> &middot; December 19, 2026 &middot; via Rolling Stone — Movies</p>
 

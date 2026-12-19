@@ -9,6 +9,12 @@ original_url: "https://lifeboat.com/blog/2026/12/quid-and-primer-founder-sean-go
 site: "https://lifeboat.com/blog/"
 teaser: "\"Prediction is just a parlor trick. Manipulation is much more interesting.\" Sean Gourley wrote that in 2013. In the same piece, he predicted that 2016 would be the first \"persuasion election\": algorithms that seek out the voters who disagree with you and craft each of them a custom narrative until …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/quid-and-primer-founder-sean-gourley-if-you-don-t-own-the-al-30d2f248/quid-and-primer-founder-sean-gourley-if-you-dont-own-the-algorithm-the-algorithm.jpg"
+image_credit: "Lifeboat Foundation"
+image_license: "Source image"
+image_source_url: "https://lifeboat.com/blog/2026/12/quid-and-primer-founder-sean-gourley-if-you-dont-own-the-algorithm-the-algorithm-owns-you"
+image_source_label: "Lifeboat Foundation"
+
 ---
 <p class="synd-byline">From <a href="https://lifeboat.com/blog/">Lifeboat Foundation</a> &middot; December 19, 2026 &middot; via Lifeboat Foundation</p>
 

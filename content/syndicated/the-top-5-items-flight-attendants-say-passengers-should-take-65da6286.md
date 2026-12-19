@@ -9,6 +9,12 @@ original_url: "https://simpleflying.com/top-5-items-flight-attendants-say-passen
 site: "https://simpleflying.com/"
 teaser: "Good advice when plans change last minute."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-top-5-items-flight-attendants-say-passengers-should-take-65da6286/Flight-Attendants-DPLA-2f272720a5fed3af65d1f966460ed771.jpg"
+image_credit: "Department of Labor. 1913"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFlight_Attendants_-_DPLA_-_2f272720a5fed3af65d1f966460ed771.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://simpleflying.com/">Simple Flying</a> &middot; December 19, 2026 &middot; via Simple Flying</p>
 

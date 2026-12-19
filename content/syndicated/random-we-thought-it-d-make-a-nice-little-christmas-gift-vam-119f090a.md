@@ -9,6 +9,12 @@ original_url: "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-m
 site: "https://www.nintendolife.com/"
 teaser: "Inspired by titles like Crash Bash and Poy Poy. Poncle, the developer behind the hit title 1999 (and the more recent release 2000) has this week surprised fans with the release of the four-player \"couch party\" title, Vampire Party. It's only available on the PC right now, but if you're a fan of …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/random-we-thought-it-d-make-a-nice-little-christmas-gift-vam-119f090a/1280x720.jpg"
+image_credit: "Nintendo Life"
+image_license: "Source image"
+image_source_url: "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party"
+image_source_label: "Nintendo Life"
+
 ---
 <p class="synd-byline">From <a href="https://www.nintendolife.com/">Nintendo Life</a> &middot; December 19, 2026 &middot; via Nintendo Life</p>
 

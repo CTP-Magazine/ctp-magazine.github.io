@@ -9,6 +9,12 @@ original_url: "http://www.vulture.com/article/the-2026-housewives-institute-rook
 site: "https://feeds.feedburner.com/nymag/vulture/"
 teaser: "The Housewives Institute tracks the newcomers who revitalized New York City and put Rhode Island on the Bravo map."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-2026-housewives-rookies-of-the-year-345ff37f/03682b92144cb28b6a621d04d30db01069-GettyImages-2280596002.1x.rsocial.w1200.jpg"
+image_credit: "Vulture"
+image_license: "Source image"
+image_source_url: "http://www.vulture.com/article/the-2026-housewives-institute-rookies-of-the-year.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part"
+image_source_label: "Vulture"
+
 ---
 <p class="synd-byline">From <a href="https://feeds.feedburner.com/nymag/vulture/">Vulture</a> &middot; December 19, 2026 &middot; via Vulture</p>
 

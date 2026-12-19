@@ -9,6 +9,12 @@ original_url: "https://www.amigafuture.de/app.php/newsportal/?ulg=en&news_id=436
 site: "https://www.amigafuture.de/app.php/rss_en/"
 teaser: "Author: AndreasM WHDLoad is a program for using disk games and demos installed on harddisk. Therefor you need so called install packs and the original disks. The install packs can be downloaded here: http://www.whdload.de kostenlos geladen werden. These packs have been added since last news: 1540 …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/whdload-new-packets-online-9fc091ce/Amiga-3000T-motherboard-with-annotations.jpg"
+image_credit: "Podstawko"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAmiga_3000T_motherboard_with_annotations.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.amigafuture.de/app.php/rss_en/">Amiga Future</a> &middot; December 19, 2026 &middot; via Amiga Future (English)</p>
 

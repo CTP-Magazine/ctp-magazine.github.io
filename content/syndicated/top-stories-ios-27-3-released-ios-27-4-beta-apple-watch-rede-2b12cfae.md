@@ -9,6 +9,12 @@ original_url: "https://www.macrumors.com/2026/12/19/top-stories-ios-27-3-release
 site: "https://www.macrumors.com/"
 teaser: "Barring any last-minute surprises, Apple's final releases of 2026 arrived this week in the form of iOS 27.3 and related updates. The updates delivered a number of new features, although a couple of Apple Watch features from the betas didn't make it into the public release. This week also saw the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/top-stories-ios-27-3-released-ios-27-4-beta-apple-watch-rede-2b12cfae/top-stories-2026-12-19a.jpg"
+image_credit: "MacRumors"
+image_license: "Source image"
+image_source_url: "https://www.macrumors.com/2026/12/19/top-stories-ios-27-3-released/"
+image_source_label: "MacRumors"
+
 ---
 <p class="synd-byline">From <a href="https://www.macrumors.com/">MacRumors</a> &middot; December 19, 2026 &middot; via MacRumors</p>
 
