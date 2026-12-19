@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQ1ZHQWZRZWs3
 site: "https://news.google.com/search?q=ocean&hl=en-US&gl=US&ceid=US:en"
 teaser: "431 Futura, le média qui explore le monde"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/in-mars-s-northern-lowlands-researchers-mapped-what-looks-li-b0bbba30/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc-s0-w.jpg"
+image_credit: "Google News"
+image_license: "Source image"
+image_source_url: "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQ1ZHQWZRZWs3aGNUanRTSlNlRmFwZ2NPTXMybFJTWFlVcy0xT1RMQzB4TWVabkE3VmR4VzVBUXpaeVJRWTdKZDBtX2VJSE00LU9BdDh3YklNSWRuMUt6N1lYd0xKWlZvSGl5NFZpeU9WWkdRTEo1ZEozcGpRd2g4MmpCd0JFTHRaY1pMUlhibmVoMGVBWE4ybjRIRVRfUUhzNG9pUTFVaF9RUDlUWnNsVE9mNzU5LUI2eHBLYzdkb3RaZTdnYjZYb1FnMHpUZmE5R3FQMU9qejVET3ZKNGxxSC1XaFM5SlMxeWFSWmZEUl9pa2h0Yk1VY0JXYUU1YWFiYUhaZXhnUmx4R2NO?oc=5"
+image_source_label: "Google News"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=ocean&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 17, 2026 &middot; via Google News — ocean</p>
 

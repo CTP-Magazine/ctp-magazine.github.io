@@ -9,6 +9,12 @@ original_url: "https://www.theinformation.com/articles/software-giants-squeezing
 site: "https://www.theinformation.com/"
 teaser: "Few companies in AI inspired more copycats than Glean. The nearly eight-year-old firm pioneered an app that used AI—and eventually large language models—to help employees find information within their company to fix software bugs, improve sales pitches and analyze financial performance and, later, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-software-giants-are-squeezing-glean-b78fd17d/Belgrad-Museum-of-Science-and-Technology-Bull-computer-rack.jpg"
+image_credit: "Александр Сигачёв"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABelgrad_-_Museum_of_Science_and_Technology_-_Bull_computer_rack.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.theinformation.com/">The Information</a> &middot; December 17, 2026 &middot; via The Information</p>
 

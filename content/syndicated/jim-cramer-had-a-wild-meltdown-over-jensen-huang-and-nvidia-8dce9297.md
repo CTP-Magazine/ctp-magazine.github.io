@@ -14,6 +14,7 @@ image_credit: "Kotaku"
 image_license: "Source image"
 image_source_url: "https://kotaku.com/jim-cramer-had-a-wild-meltdown-over-jensen-huang-and-nvidia-they-are-not-trying-to-give-you-the-congressional-medal-of-gpus-2001006303"
 image_source_label: "Kotaku"
+
 ---
 <p class="synd-byline">From <a href="https://kotaku.com/">Kotaku</a> &middot; December 8, 2026 &middot; via Kotaku</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.computerworld.com/article/4262867/classic-outlook-get
 site: "https://www.computerworld.com/"
 teaser: "Enterprises using classic Microsoft Outlook are getting a six-year reprieve. Redmond 2009 that it is extending the support timeline for classic Outlook for Windows from 2029 to \"at least 2035.\" It will also scrap plans to automatically migrate users to new Outlook in March 2027, even though it …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/classic-outlook-gets-a-new-lease-on-life-as-microsoft-delays-79d98dd5/4249607-0-34151100-1794913675-shutterstock_2108335628.jpg"
+image_credit: "Computerworld"
+image_license: "Source image"
+image_source_url: "https://www.computerworld.com/article/4262867/classic-outlook-gets-a-new-lease-on-life-as-microsoft-delays-its-retirement.html"
+image_source_label: "Computerworld"
+
 ---
 <p class="synd-byline">From <a href="https://www.computerworld.com/">Computerworld</a> &middot; December 18, 2026 &middot; via Computerworld</p>
 

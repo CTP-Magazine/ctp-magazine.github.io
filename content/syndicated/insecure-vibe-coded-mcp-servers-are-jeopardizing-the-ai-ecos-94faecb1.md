@@ -14,6 +14,7 @@ image_credit: "Mvolz"
 image_license: "CC0"
 image_source_url: "https://commons.wikimedia.org/wiki/File%3AJack_Clark%2C_co-founder_of_Anthropic%2C_giving_a_talk_on_AI_at_the_Schwarzman_Centre_in_Oxford.jpg"
 image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.darkreading.com/">Dark Reading</a> &middot; December 8, 2026 &middot; via Dark Reading</p>
 

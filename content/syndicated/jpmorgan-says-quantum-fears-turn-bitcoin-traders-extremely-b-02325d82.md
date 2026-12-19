@@ -9,6 +9,12 @@ original_url: "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan
 site: "https://www.theblock.co/"
 teaser: "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/jpmorgan-says-quantum-fears-turn-bitcoin-traders-extremely-b-02325d82/GettyImages-473006008-scaled.jpg"
+image_credit: "The Block"
+image_license: "Source image"
+image_source_url: "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033"
+image_source_label: "The Block"
+
 ---
 <p class="synd-byline">From <a href="https://www.theblock.co/">The Block</a> &middot; December 18, 2026 &middot; via The Block</p>
 

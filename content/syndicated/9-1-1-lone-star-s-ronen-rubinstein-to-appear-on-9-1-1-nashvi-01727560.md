@@ -9,6 +9,12 @@ original_url: "https://www.tvline.com/2350132/911-nashville-ronen-rubinstein-fir
 site: "https://tvline.com/"
 teaser: "It's official: Ronen Rubinstein will appear as 9-1-1: Lone Star's T.K. on an upcoming episode of ABC's 9-1-1: Nashville. Get your first look."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/9-1-1-lone-star-s-ronen-rubinstein-to-appear-on-9-1-1-nashvi-01727560/l-intro-1797567947.jpg"
+image_credit: "TVLine"
+image_license: "Source image"
+image_source_url: "https://www.tvline.com/2350132/911-nashville-ronen-rubinstein-first-look-911-lone-star-tk/"
+image_source_label: "TVLine"
+
 ---
 <p class="synd-byline">From <a href="https://tvline.com/">TVLine</a> &middot; December 18, 2026 &middot; via TVLine</p>
 

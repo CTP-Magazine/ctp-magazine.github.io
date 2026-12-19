@@ -9,6 +9,12 @@ original_url: "https://www.mindful.org/hope-or-acceptance-how-mindfulness-helps-
 site: "https://www.mindful.org/"
 teaser: "Hope and acceptance don't have to compete. Hope helps us imagine what might still be possible; acceptance helps us see what is true right now. Mindfulness can help us hold both, so we can keep taking meaningful action without exhausting ourselves trying to control an outcome."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/hope-or-acceptance-how-mindfulness-helps-you-hold-both-63b905bb/Article-header_Hope-or-Acceptance-How-Mindfulness-Helps-You-Hold-Both.jpg"
+image_credit: "Mindful.org"
+image_license: "Source image"
+image_source_url: "https://www.mindful.org/hope-or-acceptance-how-mindfulness-helps-you-hold-both/"
+image_source_label: "Mindful.org"
+
 ---
 <p class="synd-byline">From <a href="https://www.mindful.org/">Mindful.org</a> &middot; December 18, 2026 &middot; via Mindful.org</p>
 

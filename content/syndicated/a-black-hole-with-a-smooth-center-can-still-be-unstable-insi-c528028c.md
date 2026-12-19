@@ -9,6 +9,12 @@ original_url: "https://phys.org/news/2026-12-black-hole-smooth-center-unstable.h
 site: "https://phys.org/space-news/"
 teaser: "Can a black hole have a smooth center and still fall apart inside? In Einstein's general relativity, a black hole hides a singularity where curvature runs to infinity and the theory fails. Many quantum-gravity proposals replace that point with a smooth core, forming a regular black hole. In our …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-black-hole-with-a-smooth-center-can-still-be-unstable-insi-c528028c/Space-Shuttle-Columbia-launching.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASpace_Shuttle_Columbia_launching.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://phys.org/space-news/">Science X</a> &middot; December 17, 2026 &middot; via Phys.org — Space News</p>
 

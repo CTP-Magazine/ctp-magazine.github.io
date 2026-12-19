@@ -9,6 +9,12 @@ original_url: "https://www.gamespot.com/articles/gta-6-dslr-camera-secret-hidden
 site: "https://www.gamespot.com/"
 teaser: "Fancy some new items in 3072? Jason and Lucia have various tools at their disposal, such as flashlights, binoculars, and even fishing rods. But there's one item--the DSLR camera--that's not sold in any store. If you do manage to snag it from certain NPCs, though, it will be yours permanently. In …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-to-unlock-the-dslr-camera-in-gta-6-815c6008/Nintendo-Switch-Pro-Controller-FL.jpg"
+image_credit: "Evan-Amos"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ANintendo-Switch-Pro-Controller-FL.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.gamespot.com/">GameSpot (Fandom)</a> &middot; December 17, 2026 &middot; via GameSpot</p>
 

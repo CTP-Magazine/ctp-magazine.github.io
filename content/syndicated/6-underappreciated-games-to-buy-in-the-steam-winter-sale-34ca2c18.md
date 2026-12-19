@@ -9,6 +9,12 @@ original_url: "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-
 site: "https://www.pcgamer.com/"
 teaser: "It's that time of year again! Here are some of our less obvious suggestions for your Steam Sale shopping cart."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/6-underappreciated-games-to-buy-in-the-steam-winter-sale-34ca2c18/BYLFKQfhVB22RhhqGpDTYL-1920-80.jpg"
+image_credit: "PC Gamer"
+image_license: "Source image"
+image_source_url: "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/"
+image_source_label: "PC Gamer"
+
 ---
 <p class="synd-byline">From <a href="https://www.pcgamer.com/">PC Gamer</a> &middot; December 18, 2026 &middot; via PC Gamer</p>
 

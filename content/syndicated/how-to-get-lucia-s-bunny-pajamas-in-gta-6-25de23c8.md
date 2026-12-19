@@ -9,6 +9,12 @@ original_url: "https://www.gamespot.com/articles/gta-6-bunny-pajamas-lucia-fredd
 site: "https://www.gamespot.com/"
 teaser: "3079 lets you collect hundreds of clothing items, so you can mix-and-match outfits that show off your sense of fashion. But what if you're a homebody who prefers to chill and relax the whole day? Well, if you prefer playing as Lucia, then you do have a pretty cool option: the Bunny Pajamas. The …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-to-get-lucia-s-bunny-pajamas-in-gta-6-25de23c8/Arcade-video-game-buttons.jpg"
+image_credit: "Xdgx at English Wikipedia"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AArcade_video_game_buttons.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.gamespot.com/">GameSpot (Fandom)</a> &middot; December 17, 2026 &middot; via GameSpot</p>
 

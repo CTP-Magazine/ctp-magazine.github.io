@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fmed.2026.1964060"
 site: "https://www.frontiersin.org/journals/medicine/"
 teaser: "Biomedical technologies are rapidly diversifying not only in their clinical purposes and engineering implementations, but also in how they become associated with the body and participate in physiological control. Existing classifications based on disease, anatomical target, or device type remain …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/embodiment-and-control-a-two-dimensional-map-for-biomedical-e7ffeecd/View-of-scientist-looking-at-a-Surveyor-III-components-with-a-microscope-in-a-Lu.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AView_of_scientist_looking_at_a_Surveyor_III_components_with_a_microscope_in_a_Lunar_Receiving_Laboratory_sterile_vacuum_cabinet_%28s70-22401%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/medicine/">Frontiers Media</a> &middot; December 18, 2026 &middot; via Frontiers in Medicine</p>
 

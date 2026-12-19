@@ -9,6 +9,12 @@ original_url: "https://thehackernews.com/2026/12/1password-hack-began-with-fake-
 site: "https://feeds.feedburner.com/TheHackersNews/"
 teaser: "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/1password-hack-began-with-a-fake-job-interview-and-led-to-cu-0d14d561/1PASS.jpg"
+image_credit: "The Hacker News"
+image_license: "Source image"
+image_source_url: "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+image_source_label: "The Hacker News"
+
 ---
 <p class="synd-byline">From <a href="https://feeds.feedburner.com/TheHackersNews/">The Hacker News</a> &middot; December 18, 2026 &middot; via The Hacker News</p>
 

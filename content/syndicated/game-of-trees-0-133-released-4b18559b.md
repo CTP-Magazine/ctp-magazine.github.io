@@ -9,6 +9,12 @@ original_url: "https://undeadly.org/cgi?action=article;sid=20261218062326"
 site: "https://undeadly.org/cgi/"
 teaser: "1844 of 1845 has been released (and the port updated). The changes are: 1846"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/game-of-trees-0-133-released-4b18559b/Spanning-tree-game-crop.jpg"
+image_credit: "Kobi Zatlawey"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASpanning_tree_game_crop.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://undeadly.org/cgi/">Undeadly</a> &middot; December 18, 2026 &middot; via Undeadly (OpenBSD Journal)</p>
 

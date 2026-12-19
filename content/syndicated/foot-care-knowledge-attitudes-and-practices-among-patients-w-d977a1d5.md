@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fendo.2026.2014117"
 site: "https://www.frontiersin.org/journals/endocrinology/"
 teaser: "IntroductionDiabetic foot ulcers are associated with substantial risks of recurrence, amputation, and mortality, and appropriate foot self-care is essential for preventing related complications. However, substantial individual variation exists in patients' knowledge, attitudes, and practices (KAP) …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/foot-care-knowledge-attitudes-and-practices-among-patients-w-d977a1d5/US-Navy-100811-N-8361C-002-Dr.-Dawn-Bell-explains-the-importance-of-proper-foot-.jpg"
+image_credit: "U.S. Navy photo by Mass Communications Specialist 2nd Class Riza Caparros"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AUS_Navy_100811-N-8361C-002_Dr._Dawn_Bell_explains_the_importance_of_proper_foot_care_to_a_group_of_diabetic_children.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/endocrinology/">Frontiers Media</a> &middot; December 18, 2026 &middot; via Frontiers in Endocrinology</p>
 

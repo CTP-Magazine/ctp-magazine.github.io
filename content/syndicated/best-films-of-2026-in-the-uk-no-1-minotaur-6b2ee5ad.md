@@ -9,6 +9,12 @@ original_url: "https://www.theguardian.com/film/2026/dec/18/best-films-of-2026-i
 site: "https://www.theguardian.com/film/"
 teaser: "The ever-remarkable Andrey Zvyagintsev cuts deep with a superlative drama about a provincial, white-collar Russian couple whose lives have absorbed the grim violence and bad faith of the war effort 3234 3235 Russia's war on Ukraine is now into its fifth year, with no end in sight: a military …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/best-films-of-2026-in-the-uk-no-1-minotaur-6b2ee5ad/Festival-international-films-de-femmes-2024-de-Cotonou-B-nin-05.jpg"
+image_credit: "Romario COFFI"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFestival_international_films_de_femmes_2024_de_Cotonou_-_B%C3%A9nin_05.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.theguardian.com/film/">The Guardian</a> &middot; December 18, 2026 &middot; via The Guardian — Film</p>
 

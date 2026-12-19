@@ -9,6 +9,12 @@ original_url: "https://news.berkeley.edu/2026/12/17/her-research-challenges-the-
 site: "https://news.berkeley.edu/"
 teaser: "Iris Mauss, a UC Berkeley professor of psychology, studies the profound and often paradoxical effects that emotions can have on our lives."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/her-research-challenges-the-pursuit-of-happiness-4d59a439/Mauss5-scaled.jpg"
+image_credit: "UC Berkeley"
+image_license: "Source image"
+image_source_url: "https://news.berkeley.edu/2026/12/17/her-research-challenges-the-pursuit-of-happiness/"
+image_source_label: "UC Berkeley"
+
 ---
 <p class="synd-byline">From <a href="https://news.berkeley.edu/">UC Berkeley</a> &middot; December 17, 2026 &middot; via Berkeley News</p>
 

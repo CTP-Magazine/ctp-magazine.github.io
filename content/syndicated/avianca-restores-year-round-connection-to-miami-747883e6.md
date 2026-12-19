@@ -9,6 +9,12 @@ original_url: "https://airlinegeeks.com/2026/12/17/avianca-restores-year-round-c
 site: "https://airlinegeeks.com/"
 teaser: "The carrier will offer seven flights per week for most of the year."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/avianca-restores-year-round-connection-to-miami-747883e6/Avianca-Airbus-A320-214-HK-5421-4-29-23.jpg"
+image_credit: "AirlineGeeks"
+image_license: "Source image"
+image_source_url: "https://airlinegeeks.com/2026/12/17/avianca-restores-year-round-connection-to-miami/"
+image_source_label: "AirlineGeeks"
+
 ---
 <p class="synd-byline">From <a href="https://airlinegeeks.com/">AirlineGeeks</a> &middot; December 17, 2026 &middot; via AirlineGeeks</p>
 

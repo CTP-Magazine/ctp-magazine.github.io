@@ -9,6 +9,12 @@ original_url: "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-pro
 site: "https://huggingface.co/blog/"
 teaser: ""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/arabic-asr-with-nvidia-nemotron-3-5-transcribe-why-the-promp-ebca92d3/b7s-be0ljn8ThuMAeMc-f.jpg"
+image_credit: "Hugging Face"
+image_license: "Source image"
+image_source_url: "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+image_source_label: "Hugging Face"
+
 ---
 <p class="synd-byline">From <a href="https://huggingface.co/blog/">Hugging Face</a> &middot; December 18, 2026 &middot; via Hugging Face Blog</p>
 

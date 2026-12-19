@@ -9,6 +9,12 @@ original_url: "https://www.csoonline.com/article/4262857/cisco-patched-a-major-v
 site: "https://www.csoonline.com/"
 teaser: "Cisco on Wednesday issued an advisory about an ultra-severe authentication hole, with a CVSS score of 10.0, that allowed unauthenticated access via its VPN. Cisco also said that the bug was being actively exploited as of an unspecified date in November. The good news is that Cisco had already …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/cisco-patched-a-major-vpn-security-hole-in-september-but-did-e3b297d4/4242420-0-19757000-1793302310-shutterstock_180216653.jpg"
+image_credit: "CSO Online"
+image_license: "Source image"
+image_source_url: "https://www.csoonline.com/article/4262857/cisco-patched-a-major-vpn-security-hole-in-september-but-didnt-tell-customers-until-mid-december.html"
+image_source_label: "CSO Online"
+
 ---
 <p class="synd-byline">From <a href="https://www.csoonline.com/">CSO Online</a> &middot; December 18, 2026 &middot; via CSO Online</p>
 

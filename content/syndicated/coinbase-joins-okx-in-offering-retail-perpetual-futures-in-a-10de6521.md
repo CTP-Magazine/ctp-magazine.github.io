@@ -9,6 +9,12 @@ original_url: "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-ret
 site: "https://cointelegraph.com/"
 teaser: "The launch adds to competition among crypto exchanges racing to become \"everything exchanges\" in Australia and globally."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-a-10de6521/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg"
+image_credit: "Cointelegraph"
+image_license: "Source image"
+image_source_url: "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+image_source_label: "Cointelegraph"
+
 ---
 <p class="synd-byline">From <a href="https://cointelegraph.com/">Cointelegraph</a> &middot; December 18, 2026 &middot; via Cointelegraph</p>
 

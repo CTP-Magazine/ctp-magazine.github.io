@@ -9,6 +9,12 @@ original_url: "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bit
 site: "https://cointelegraph.com/"
 teaser: "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ether-reclaims-no-2-spot-from-usdt-as-bitcoin-slips-below-45-c9a4822f/hi-ethereum-eth-vs-tether.jpg"
+image_credit: "Cointelegraph"
+image_license: "Source image"
+image_source_url: "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+image_source_label: "Cointelegraph"
+
 ---
 <p class="synd-byline">From <a href="https://cointelegraph.com/">Cointelegraph</a> &middot; December 18, 2026 &middot; via Cointelegraph</p>
 

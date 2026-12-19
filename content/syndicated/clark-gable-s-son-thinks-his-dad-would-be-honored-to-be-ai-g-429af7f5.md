@@ -9,6 +9,12 @@ original_url: "http://www.vulture.com/article/clark-gable-ai-generated-micro-ser
 site: "https://feeds.feedburner.com/nymag/vulture/"
 teaser: "Gable's image has been licensed to AI filmmakers."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/clark-gable-s-son-thinks-his-dad-would-be-honored-to-be-ai-g-429af7f5/3796428d9e30a444f49f96e3fabe99f5e6-clarkgable.1x.rsocial.w1200.jpg"
+image_credit: "Vulture"
+image_license: "Source image"
+image_source_url: "http://www.vulture.com/article/clark-gable-ai-generated-micro-series.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part"
+image_source_label: "Vulture"
+
 ---
 <p class="synd-byline">From <a href="https://feeds.feedburner.com/nymag/vulture/">Vulture</a> &middot; December 18, 2026 &middot; via Vulture</p>
 

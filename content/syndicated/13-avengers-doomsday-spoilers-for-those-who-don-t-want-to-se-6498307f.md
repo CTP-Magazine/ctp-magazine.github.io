@@ -9,6 +9,12 @@ original_url: "https://kotaku.com/avengers-doomsday-spoilers-deaths-doctor-doom-
 site: "https://kotaku.com/"
 teaser: "For those who haven't watched since Endgame but are curious"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/13-avengers-doomsday-spoilers-for-those-who-don-t-want-to-se-6498307f/doomsday-1200x675.jpg"
+image_credit: "Kotaku"
+image_license: "Source image"
+image_source_url: "https://kotaku.com/avengers-doomsday-spoilers-deaths-doctor-doom-tony-stark-iron-man-variant-2001010457"
+image_source_label: "Kotaku"
+
 ---
 <p class="synd-byline">From <a href="https://kotaku.com/">Kotaku</a> &middot; December 18, 2026 &middot; via Kotaku</p>
 

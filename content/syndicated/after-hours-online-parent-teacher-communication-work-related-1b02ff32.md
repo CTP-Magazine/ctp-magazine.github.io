@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fpubh.2026.2039724"
 site: "https://www.frontiersin.org/journals/public-health/"
 teaser: "IntroductionDigital platforms have made communication between preschools and families more efficient, yet parent messages that continue beyond regular hours may intrude on teachers' family and recovery time. This study examined associations of after-hours online parent-teacher communication (AHC) …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/after-hours-online-parent-teacher-communication-work-related-1b02ff32/Lassa-virus-budding-off-a-Vero-cell.jpg"
+image_credit: "NIH"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALassa_virus_budding_off_a_Vero_cell.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/public-health/">Frontiers Media</a> &middot; December 18, 2026 &middot; via Frontiers in Public Health</p>
 

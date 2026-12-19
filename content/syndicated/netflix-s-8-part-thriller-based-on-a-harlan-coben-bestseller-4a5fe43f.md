@@ -9,6 +9,12 @@ original_url: "https://screenrant.com/stay-close-netflix-harlan-coben-bestsellin
 site: "https://screenrant.com/"
 teaser: "Netflix's Stay Close adapts Harlan Coben's bestselling mystery novel into an 8-part thriller with a 92% RT score that's perfect for a weekend binge."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/netflix-s-8-part-thriller-based-on-a-harlan-coben-bestseller-4a5fe43f/stay-close-netflix.jpg"
+image_credit: "Screen Rant"
+image_license: "Source image"
+image_source_url: "https://screenrant.com/stay-close-netflix-harlan-coben-bestselling-thriller-series-weekend-binge/"
+image_source_label: "Screen Rant"
+
 ---
 <p class="synd-byline">From <a href="https://screenrant.com/">Screen Rant</a> &middot; December 18, 2026 &middot; via Screen Rant</p>
 

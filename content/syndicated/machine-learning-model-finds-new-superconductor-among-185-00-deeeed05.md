@@ -9,6 +9,12 @@ original_url: "https://interestingengineering.com/science/new-superconductor-fam
 site: "https://interestingengineering.com/"
 teaser: "Researchers have developed a machine-learning model that predicted the superconducting transition temperature of a previously…"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/machine-learning-model-finds-new-superconductor-among-185-00-deeeed05/Workflow-of-a-machine-learning-based-AI-system.jpg"
+image_credit: "Generated and edited with Genspark (Nano Banana 2); prompt drafted with assistance from ChatGPT 5.2"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AWorkflow_of_a_machine-learning-based_AI_system.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://interestingengineering.com/">Interesting Engineering</a> &middot; December 18, 2026 &middot; via Interesting Engineering</p>
 

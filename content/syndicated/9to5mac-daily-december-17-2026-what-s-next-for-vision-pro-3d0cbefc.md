@@ -9,6 +9,12 @@ original_url: "https://9to5mac.com/2026/12/17/daily-december-17-2026/"
 site: "https://9to5mac.com/"
 teaser: "Listen to a recap of the top stories of the day from 9to5Mac. 9to5Mac Daily is available 2101, 2102, 2103, 2104, or through our 2105 for Overcast and other podcast players. 2106 Meet Lexar Muse, the world's thinnest portable SSD, featuring a sleek, MagSafe-compatible design, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/9to5mac-daily-december-17-2026-what-s-next-for-vision-pro-3d0cbefc/9to5Mac-Daily-art-lead.jpg"
+image_credit: "9to5Mac"
+image_license: "Source image"
+image_source_url: "https://9to5mac.com/2026/12/17/daily-december-17-2026/"
+image_source_label: "9to5Mac"
+
 ---
 <p class="synd-byline">From <a href="https://9to5mac.com/">9to5Mac</a> &middot; December 17, 2026 &middot; via 9to5Mac</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fpubh.2026.2012491"
 site: "https://www.frontiersin.org/journals/public-health/"
 teaser: "IntroductionHealthcare consumption is a core pillar of China's domestic demand expansion and public well-being improvement. Digital inclusive finance, as an emerging inclusive financial model powered by digital technologies, has reshaped household financial access and consumption patterns. However, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/digital-inclusive-finance-and-residents-healthcare-consumpti-cb9a37c0/View-of-scientist-looking-at-a-Surveyor-III-components-with-a-microscope-in-a-Lu.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AView_of_scientist_looking_at_a_Surveyor_III_components_with_a_microscope_in_a_Lunar_Receiving_Laboratory_sterile_vacuum_cabinet_%28s70-22401%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/public-health/">Frontiers Media</a> &middot; December 18, 2026 &middot; via Frontiers in Public Health</p>
 

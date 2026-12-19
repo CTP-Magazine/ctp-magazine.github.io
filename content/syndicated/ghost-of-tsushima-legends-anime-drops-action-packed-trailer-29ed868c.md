@@ -14,6 +14,7 @@ image_credit: "Variety"
 image_license: "Source image"
 image_source_url: "https://variety.com/2026/tv/news/tv-news-roundup-dec-7-2026-1236968333/"
 image_source_label: "Variety"
+
 ---
 <p class="synd-byline">From <a href="https://variety.com/">Variety</a> &middot; December 9, 2026 &middot; via Variety</p>
 

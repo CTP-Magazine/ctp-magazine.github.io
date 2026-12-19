@@ -9,6 +9,12 @@ original_url: "https://www.thewrap.com/creative-content/tv-shows/kimmel-claims-m
 site: "https://www.thewrap.com/"
 teaser: "\"Better ten years late than never,\" the late night host quips about Republicans defying Trump"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/kimmel-claims-maga-fever-has-finally-broken-after-gop-overri-8104e2a2/jimmy-kimmel-monologue-dec-17-2026.jpg"
+image_credit: "The Wrap"
+image_license: "Source image"
+image_source_url: "https://www.thewrap.com/creative-content/tv-shows/kimmel-claims-maga-fever-has-finally-broken-after-gop-overrides-trumps-veto/"
+image_source_label: "The Wrap"
+
 ---
 <p class="synd-byline">From <a href="https://www.thewrap.com/">The Wrap</a> &middot; December 18, 2026 &middot; via The Wrap</p>
 

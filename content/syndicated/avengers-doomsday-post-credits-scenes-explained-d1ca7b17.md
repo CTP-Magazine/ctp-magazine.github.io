@@ -9,6 +9,12 @@ original_url: "https://kotaku.com/avengers-doomsday-post-credits-scene-infinity-
 site: "https://kotaku.com/"
 teaser: "We'll break down the 'exclusive' one for those who couldn't see it"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/avengers-doomsday-post-credits-scenes-explained-d1ca7b17/doomsday-1200x675.jpg"
+image_credit: "Kotaku"
+image_license: "Source image"
+image_source_url: "https://kotaku.com/avengers-doomsday-post-credits-scene-infinity-vision-2001010455"
+image_source_label: "Kotaku"
+
 ---
 <p class="synd-byline">From <a href="https://kotaku.com/">Kotaku</a> &middot; December 18, 2026 &middot; via Kotaku</p>
 

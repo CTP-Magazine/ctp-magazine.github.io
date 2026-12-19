@@ -9,6 +9,12 @@ original_url: "https://www.spreaker.com/episode/ep-316-ufos-over-kuala-lumpur-a-
 site: "https://www.spreaker.com/show/3395068/episodes/"
 teaser: "Throwbacks are where I re-release old episodes from the archives. So don't worry if you have heard it already, as 'New episodes' will continue to come out on Sundays. To get some of the old episodes heard. ~~~ The first of two guests tonight is Ana, coming to us from Saudi Arabia, sharing her UFO …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ep-316-ufos-over-kuala-lumpur-a-i-p-throwback-0e240e36/Doctored-image-purportedly-showing-a-UFO-sighting-published-in-the-Centralian-Ad.jpg"
+image_credit: "Jim Bowditch"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ADoctored_image_purportedly_showing_a_UFO_sighting%2C_published_in_the_Centralian_Advocate_on_5_February_1954.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.spreaker.com/show/3395068/episodes/">UFO Chronicles Podcast (Nik Hunter)</a> &middot; December 18, 2026 &middot; via UFO Chronicles Podcast</p>
 

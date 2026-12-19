@@ -9,6 +9,12 @@ original_url: "https://www.sciencealert.com/massive-first-physicists-achieve-rec
 site: "https://www.sciencealert.com/"
 teaser: "In triplicate! 127"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/breaking-physicists-achieve-record-breaking-superconductivit-342b0c2f/diamond-anvil-cell.jpg"
+image_credit: "ScienceAlert"
+image_license: "Source image"
+image_source_url: "https://www.sciencealert.com/massive-first-physicists-achieve-record-breaking-superconductivity-at-temperatures-close-to-freezing"
+image_source_label: "ScienceAlert"
+
 ---
 <p class="synd-byline">From <a href="https://www.sciencealert.com/">ScienceAlert</a> &middot; December 18, 2026 &middot; via ScienceAlert</p>
 

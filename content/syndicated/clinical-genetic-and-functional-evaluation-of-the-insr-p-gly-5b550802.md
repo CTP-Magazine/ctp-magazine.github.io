@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fendo.2026.2011043"
 site: "https://www.frontiersin.org/journals/endocrinology/"
 teaser: "PurposeTo comprehensively evaluate the clinical, genetic, and functional significance of the INSR p.Gly373Val variant identified in an adolescent with severe insulin resistance.MethodsA 15-year-old male patient with severe insulin resistance underwent comprehensive clinical evaluation and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/clinical-genetic-and-functional-evaluation-of-the-insr-p-gly-5b550802/View-of-scientist-looking-at-a-Surveyor-III-components-with-a-microscope-in-a-Lu.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AView_of_scientist_looking_at_a_Surveyor_III_components_with_a_microscope_in_a_Lunar_Receiving_Laboratory_sterile_vacuum_cabinet_%28s70-22401%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/endocrinology/">Frontiers Media</a> &middot; December 18, 2026 &middot; via Frontiers in Endocrinology</p>
 

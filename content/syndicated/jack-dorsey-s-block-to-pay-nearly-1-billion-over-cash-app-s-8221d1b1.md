@@ -9,6 +9,12 @@ original_url: "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-
 site: "https://decrypt.co/"
 teaser: "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/jack-dorsey-s-block-to-pay-nearly-1-billion-over-cash-app-s-8221d1b1/jack-dorsey-twitter-square-bitcoin-decrypt-style-gID_7.jpg"
+image_credit: "Decrypt"
+image_license: "Source image"
+image_source_url: "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures"
+image_source_label: "Decrypt"
+
 ---
 <p class="synd-byline">From <a href="https://decrypt.co/">Decrypt</a> &middot; December 17, 2026 &middot; via Decrypt</p>
 

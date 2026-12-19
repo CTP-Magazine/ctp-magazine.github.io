@@ -9,6 +9,12 @@ original_url: "https://www.chainalysis.com/blog/european-union-22nd-russia-sanct
 site: "https://www.chainalysis.com/blog/"
 teaser: "Summary The EU's 22nd sanctions package imposes transaction bans on additional crypto service providers, payment networks, credit institutions, and companies…"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/eu-22nd-russia-sanctions-package-targets-kucoin-kyrgyzstan-b-088e6f53/2026-12-eu-sanctions.jpg"
+image_credit: "Chainalysis Blog"
+image_license: "Source image"
+image_source_url: "https://www.chainalysis.com/blog/european-union-22nd-russia-sanctions-packages-crypto/"
+image_source_label: "Chainalysis Blog"
+
 ---
 <p class="synd-byline">From <a href="https://www.chainalysis.com/blog/">Chainalysis Blog</a> &middot; December 17, 2026 &middot; via Chainalysis Blog</p>
 

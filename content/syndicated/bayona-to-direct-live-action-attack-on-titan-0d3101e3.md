@@ -9,6 +9,12 @@ original_url: "https://www.darkhorizons.com/bayona-to-direct-live-action-attack-
 site: "https://www.darkhorizons.com/"
 teaser: "Oscar-nominated filmmaker J.A. Bayona (\"Society of the Snow,\" \"Jurassic World: Fallen Kingdom\") is set to direct and produce a live-action film adaptation of the bestselling Japanese manga and anime franchise \"Attack on Titan\" at Warner Bros. Pictures. The action is set a century after the sudden …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/bayona-to-direct-live-action-attack-on-titan-0d3101e3/bayona-to-direct-live-action-attack-on-titan.jpg"
+image_credit: "Dark Horizons"
+image_license: "Source image"
+image_source_url: "https://www.darkhorizons.com/bayona-to-direct-live-action-attack-on-titan/"
+image_source_label: "Dark Horizons"
+
 ---
 <p class="synd-byline">From <a href="https://www.darkhorizons.com/">Dark Horizons</a> &middot; December 17, 2026 &middot; via Dark Horizons</p>
 

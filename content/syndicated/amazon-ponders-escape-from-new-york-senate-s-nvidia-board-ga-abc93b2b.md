@@ -9,6 +9,12 @@ original_url: "https://www.theinformation.com/articles/amazon-ponders-escape-new
 site: "https://www.theinformation.com/"
 teaser: "If you're wondering what 2027 holds, pay attention to this story: The New York City Council on Thursday passed a new law, the Delivery Protection Act, which will impose tough restrictions on how Amazon and other companies handle deliveries (912). Amazon CEO Andy Jassy 913 that passage of the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/amazon-ponders-escape-from-new-york-senate-s-nvidia-board-ga-abc93b2b/Belgrad-Museum-of-Science-and-Technology-Bull-computer-rack.jpg"
+image_credit: "Александр Сигачёв"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABelgrad_-_Museum_of_Science_and_Technology_-_Bull_computer_rack.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.theinformation.com/">The Information</a> &middot; December 18, 2026 &middot; via The Information</p>
 

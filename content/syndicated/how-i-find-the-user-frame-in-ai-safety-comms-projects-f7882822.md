@@ -9,6 +9,12 @@ original_url: "https://www.lesswrong.com/posts/JcnJSjDc8cBb2FzTX/how-i-find-the-
 site: "https://www.lesswrong.com/"
 teaser: "I work on the Lightcone team and I designed the side-panel for AI-2040. 1228 My colleague Ronny seemed interested in how I approach making public-facing AI projects \"user-centered\", so I wrote this for him: 1. Find the user-frame Projects usually start with a mission-frame. Something like: …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-i-find-the-user-frame-in-ai-safety-comms-projects-f7882822/new_mississippi_river_fjdmww.jpg"
+image_credit: "LessWrong"
+image_license: "Source image"
+image_source_url: "https://www.lesswrong.com/posts/JcnJSjDc8cBb2FzTX/how-i-find-the-user-frame-in-ai-safety-comms-projects"
+image_source_label: "LessWrong"
+
 ---
 <p class="synd-byline">From <a href="https://www.lesswrong.com/">LessWrong</a> &middot; December 18, 2026 &middot; via LessWrong</p>
 

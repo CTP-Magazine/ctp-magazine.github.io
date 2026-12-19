@@ -9,6 +9,12 @@ original_url: "https://www.howtogeek.com/6-android-features-that-were-quietly-ki
 site: "https://www.howtogeek.com/"
 teaser: "Google shut down six of these Android features this year."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/6-android-features-that-were-quietly-killed-in-2026-fe6266a5/an-android-phone-with-the-google-assistant-window-visible-at-the-bottom-of-the-s.jpg"
+image_credit: "How-To Geek (Static Media)"
+image_license: "Source image"
+image_source_url: "https://www.howtogeek.com/6-android-features-that-were-quietly-killed-in-2026/"
+image_source_label: "How-To Geek (Static Media)"
+
 ---
 <p class="synd-byline">From <a href="https://www.howtogeek.com/">How-To Geek (Static Media)</a> &middot; December 18, 2026 &middot; via How-To Geek</p>
 

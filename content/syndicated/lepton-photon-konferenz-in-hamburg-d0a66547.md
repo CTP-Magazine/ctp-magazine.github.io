@@ -14,6 +14,7 @@ image_credit: "Nebojša Tejić"
 image_license: "Public domain"
 image_source_url: "https://commons.wikimedia.org/wiki/File%3AOlaf_Scholz_2024.jpg"
 image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.desy.de/">DESY (German National Lab)</a> &middot; via DESY</p>
 

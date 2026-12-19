@@ -9,6 +9,12 @@ original_url: "https://www.macrumors.com/2026/12/17/iphone-18e-larger-display-dy
 site: "https://www.macrumors.com/"
 teaser: "The iPhone 18e will have a larger display and a 2081 that replaces the notch, according to dummy model images shared by Max Tech's Vadim Yuryev. There may be few design differences between the 2082 and the iPhone 18e, based on the leaked dummies. It looks like the iPhone 18e will adopt the same …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/iphone-18e-could-get-6-3-inch-display-and-dynamic-island-a21e514d/iphone-18e-dummy-model.jpg"
+image_credit: "MacRumors"
+image_license: "Source image"
+image_source_url: "https://www.macrumors.com/2026/12/17/iphone-18e-larger-display-dynamic-island/"
+image_source_label: "MacRumors"
+
 ---
 <p class="synd-byline">From <a href="https://www.macrumors.com/">MacRumors</a> &middot; December 18, 2026 &middot; via MacRumors</p>
 

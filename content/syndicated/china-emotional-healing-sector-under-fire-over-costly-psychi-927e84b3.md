@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdWRSSGZhandE
 site: "https://news.google.com/search?q=psychic&hl=en-US&gl=US&ceid=US:en"
 teaser: "525 South China Morning Post"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/china-emotional-healing-sector-under-fire-over-costly-psychi-927e84b3/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc-s0-w.jpg"
+image_credit: "Google News"
+image_license: "Source image"
+image_source_url: "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdWRSSGZhandEaXpXX2x6Y0JzQ1RBWGxyeW9ZRjVKaGhkZ1ZzSUoydWx1MTdhQk9VM1g4TWtUVC1SZGJocndCTDNuNmlzZ2NXRUhMempPNmdDQmh4MHRYOVRickxJcTY4NVQ3R0tTTUZ5V0YybFdieG1lMkp1Ym90emNCVS1vY3BNYUwteHAzcWFUaTdDYndBMDdzRktGUVNhUVJJN1FqOXljMU85SXlWamtyUnNQTkE5UzlrNHpFelp6Ujg4QXpGNnA4cXdwclp3WXp3WVlWaGd6eU5XdnlQbFpnOUFXT03SAecBQVVfeXFMTWtIRFlHUXJfM1RoS0x1UkI2dlRkUktiMUtkRkhvRWFkaThJSFdQY2lpeTlrX3FUaDNxZHFTazBtOG5aVWY3RTIxeXJVSUJvUTJzNnZ3UHd0X1V3QkhFUFJNdjlPcnlRZ21ibUZvajNaUHdKS21Xck9pUzJmejdrMFc3NDFBNWlKTFVSZmdGVjFac21vLS1ya0kzcXhTek16SnJrTjM0T29RcXNiZTZjRGs1T29DX0ZGTHBXQmhQZGV0eWI4NEJ2bFNfQjBxam1UZHA0em5XOGozMXAyMjdBYzk1M0RHc0pz?oc=5"
+image_source_label: "Google News"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=psychic&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 18, 2026 &middot; via Google News — psychic</p>
 

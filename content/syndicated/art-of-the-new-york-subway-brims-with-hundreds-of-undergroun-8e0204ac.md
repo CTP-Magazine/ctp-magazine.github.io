@@ -9,6 +9,12 @@ original_url: "https://www.thisiscolossal.com/2026/12/art-of-the-new-york-subway
 site: "https://www.thisiscolossal.com/"
 teaser: "Adrian Margaret Brune's new book explores installations in nearly 200 MTA stations. Do stories and artists like this matter to you? Become a 1274 today and support independent arts publishing for as little as $7 per month."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/art-of-the-new-york-subway-brims-with-hundreds-of-undergroun-8e0204ac/subway-10.jpg"
+image_credit: "Colossal"
+image_license: "Source image"
+image_source_url: "https://www.thisiscolossal.com/2026/12/art-of-the-new-york-subway-book-adrian-brune/"
+image_source_label: "Colossal"
+
 ---
 <p class="synd-byline">From <a href="https://www.thisiscolossal.com/">Colossal</a> &middot; December 17, 2026 &middot; via Colossal</p>
 

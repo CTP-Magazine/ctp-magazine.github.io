@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fpubh.2026.1990903"
 site: "https://www.frontiersin.org/journals/public-health/"
 teaser: "BackgroundThe Phase III HARMONi-6 trial demonstrated that ivonescimab plus chemotherapy yields significant survival benefits over tislelizumab plus chemotherapy in advanced squamous non-small-cell lung cancer (sq-NSCLC). However, its high acquisition cost raises concerns regarding economic …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/cost-effectiveness-analysis-of-ivonescimab-plus-chemotherapy-01ba407e/View-of-scientist-looking-at-a-Surveyor-III-components-with-a-microscope-in-a-Lu.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AView_of_scientist_looking_at_a_Surveyor_III_components_with_a_microscope_in_a_Lunar_Receiving_Laboratory_sterile_vacuum_cabinet_%28s70-22401%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/public-health/">Frontiers Media</a> &middot; December 18, 2026 &middot; via Frontiers in Public Health</p>
 

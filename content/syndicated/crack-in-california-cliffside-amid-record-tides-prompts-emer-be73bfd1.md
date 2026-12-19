@@ -9,6 +9,12 @@ original_url: "https://www.theguardian.com/us-news/2026/dec/17/california-cliffs
 site: "https://www.theguardian.com/environment/"
 teaser: "Ritz-Carlton, Laguna Nigel, which is perched on top of the cliff, owns the slope where the crack appeared An alarming crack in a southern California cliffside below a luxury hotel has prompted emergency repair work, as record high tides and storms continue to hit the region's shoreline during an El …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/crack-in-california-cliffside-amid-record-tides-prompts-emer-be73bfd1/845.jpg"
+image_credit: "The Guardian"
+image_license: "Source image"
+image_source_url: "https://www.theguardian.com/us-news/2026/dec/17/california-cliffside-crack-el-nino-ritz-carlton"
+image_source_label: "The Guardian"
+
 ---
 <p class="synd-byline">From <a href="https://www.theguardian.com/environment/">The Guardian</a> &middot; December 18, 2026 &middot; via The Guardian — Environment</p>
 

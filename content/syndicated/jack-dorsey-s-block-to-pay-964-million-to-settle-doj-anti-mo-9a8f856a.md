@@ -9,6 +9,12 @@ original_url: "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-bl
 site: "https://www.theblock.co/"
 teaser: "The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the terms of the agreement."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/jack-dorsey-s-block-to-pay-964-million-to-settle-doj-anti-mo-9a8f856a/GettyImages-1321753374-scaled.jpg"
+image_credit: "The Block"
+image_license: "Source image"
+image_source_url: "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074"
+image_source_label: "The Block"
+
 ---
 <p class="synd-byline">From <a href="https://www.theblock.co/">The Block</a> &middot; December 18, 2026 &middot; via The Block</p>
 

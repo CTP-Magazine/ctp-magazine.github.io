@@ -9,6 +9,12 @@ original_url: "https://www.nintendolife.com/news/2026/12/injustice-3-first-broad
 site: "https://www.nintendolife.com/"
 teaser: "The resistance needs you! The next entry in NetherRealm's DC Comic book fighter series got announced at The Game Awards last week, locking in a release for Switch 2 and other platforms on 27th April 2027. Fortunately, it seems we won't have to wait long to find out more, with NetherRealm today …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/injustice-3-first-broadcast-teased-for-january-2027-c3f93d45/1280x720.jpg"
+image_credit: "Nintendo Life"
+image_license: "Source image"
+image_source_url: "https://www.nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027"
+image_source_label: "Nintendo Life"
+
 ---
 <p class="synd-byline">From <a href="https://www.nintendolife.com/">Nintendo Life</a> &middot; December 18, 2026 &middot; via Nintendo Life</p>
 

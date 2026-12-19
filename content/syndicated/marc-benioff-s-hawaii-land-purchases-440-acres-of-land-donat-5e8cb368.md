@@ -9,6 +9,12 @@ original_url: "https://hackernoon.com/marc-benioffs-hawaii-land-purchases-440-ac
 site: "https://hackernoon.com/"
 teaser: "A timeline of Marc Benioff's Hawaii land purchases, 440 acres donated for affordable housing, and more than $250 million in philanthropy."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/marc-benioff-s-hawaii-land-purchases-440-acres-of-land-donat-5e8cb368/N0ENUd29UdNJCFcl7GnmZHdk2fA2-f983aks.jpg"
+image_credit: "Hacker Noon"
+image_license: "Source image"
+image_source_url: "https://hackernoon.com/marc-benioffs-hawaii-land-purchases-440-acres-of-land-donations-and-$250-million-in-philanthropy?source=rss"
+image_source_label: "Hacker Noon"
+
 ---
 <p class="synd-byline">From <a href="https://hackernoon.com/">Hacker Noon</a> &middot; December 17, 2026 &middot; via Hacker Noon</p>
 

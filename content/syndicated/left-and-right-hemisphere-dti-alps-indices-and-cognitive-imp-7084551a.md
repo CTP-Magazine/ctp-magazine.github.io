@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fneur.2026.2014240"
 site: "https://www.frontiersin.org/journals/neurology/"
 teaser: "BackgroundDTI-ALPS characterizes directional water diffusivity in perivascular white matter regions, but most CSVD studies have relied on either a bilateral mean or a single-hemisphere measurement. How left- and right-hemisphere ALPS indices compare with the bilateral mean in their associations …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/left-and-right-hemisphere-dti-alps-indices-and-cognitive-imp-7084551a/Left-vs.-Right-Hemispheres-During-Semantic-Processing.jpg"
+image_credit: "Mevli"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALeft_vs._Right_Hemispheres_During_Semantic_Processing.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/neurology/">Frontiers Media</a> &middot; December 18, 2026 &middot; via Frontiers in Neurology</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.hollywoodreporter.com/music/film-tv-music-news/justin
 site: "https://www.hollywoodreporter.com/"
 teaser: "In his Apple TV docuseries, 'Timberlake,' his mother and his father revisit the church daycare case that, as he puts it, \"sent a shock wave through our family.\""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/justin-timberlake-reveals-he-was-sexually-abused-as-a-toddle-8adab0ff/Timberlake_102_F10144F_f.jpg"
+image_credit: "The Hollywood Reporter"
+image_license: "Source image"
+image_source_url: "https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-childhood-sexual-abuse-docuseries-1236776583/"
+image_source_label: "The Hollywood Reporter"
+
 ---
 <p class="synd-byline">From <a href="https://www.hollywoodreporter.com/">The Hollywood Reporter</a> &middot; December 18, 2026 &middot; via The Hollywood Reporter</p>
 

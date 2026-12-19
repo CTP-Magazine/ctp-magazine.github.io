@@ -9,6 +9,12 @@ original_url: "https://therecord.media/crypto-thefts-hit-record-ten-billion"
 site: "https://therecord.media/"
 teaser: "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/crypto-thefts-top-record-10-billion-in-2026-with-north-korea-a6b91d18/1027143190_e8b07f0d7d_o_418d2c924a.jpg"
+image_credit: "The Record"
+image_license: "Source image"
+image_source_url: "https://therecord.media/crypto-thefts-hit-record-ten-billion"
+image_source_label: "The Record"
+
 ---
 <p class="synd-byline">From <a href="https://therecord.media/">The Record</a> &middot; December 18, 2026 &middot; via The Record</p>
 

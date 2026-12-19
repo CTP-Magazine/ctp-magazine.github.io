@@ -9,6 +9,12 @@ original_url: "https://www.theguardian.com/film/2026/dec/18/minotaur-star-iris-l
 site: "https://www.theguardian.com/film/"
 teaser: "The Russian actor and breakout star of the Guardian's No 1 film of 2026 on her role in Andrey Zvyagintsev's remake of An Unfaithful Woman, moving to Dubai and the war in Ukraine 3239 3240 3241 Minotaur centres on a wealthy Russian couple at the outbreak of the Ukraine conflict. Husband Gleb …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/minotaur-star-iris-lebedeva-i-was-thirsty-for-my-life-to-cha-0f6b92f8/6242.jpg"
+image_credit: "The Guardian"
+image_license: "Source image"
+image_source_url: "https://www.theguardian.com/film/2026/dec/18/minotaur-star-iris-lebedeva-russian-ukraine"
+image_source_label: "The Guardian"
+
 ---
 <p class="synd-byline">From <a href="https://www.theguardian.com/film/">The Guardian</a> &middot; December 18, 2026 &middot; via The Guardian — Film</p>
 

@@ -9,6 +9,12 @@ original_url: "https://cleantechnica.com/2026/12/17/new-software-tis-the-season/
 site: "https://cleantechnica.com/"
 teaser: "Holiday Mode brings festive touches to your Rivian, plus new cold-weather comfort for winter driving. The holidays have a way of filling the calendar: the tree to haul, the relatives to pick up, the long drive home. We can't clear your schedule, but we can make the ride a little … [continued]"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/new-software-tis-the-season-a09ecf0f/Rivian-winter-update-1.jpg"
+image_credit: "CleanTechnica"
+image_license: "Source image"
+image_source_url: "https://cleantechnica.com/2026/12/17/new-software-tis-the-season/"
+image_source_label: "CleanTechnica"
+
 ---
 <p class="synd-byline">From <a href="https://cleantechnica.com/">CleanTechnica</a> &middot; December 18, 2026 &middot; via CleanTechnica</p>
 

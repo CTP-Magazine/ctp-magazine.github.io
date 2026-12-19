@@ -9,6 +9,12 @@ original_url: "https://www.slashfilm.com/2338447/dune-part-three-guild-navigator
 site: "https://www.slashfilm.com/"
 teaser: "Perhaps the weirdest character in the film, Dune: Part Three's enigmatic Guild Navigator plays a key role in the movement to take down Paul Atreides."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/dune-part-three-s-mysterious-guild-navigator-explained-b3ce36eb/l-intro-1796671525.jpg"
+image_credit: "SlashFilm"
+image_license: "Source image"
+image_source_url: "https://www.slashfilm.com/2338447/dune-part-three-guild-navigator-explained/"
+image_source_label: "SlashFilm"
+
 ---
 <p class="synd-byline">From <a href="https://www.slashfilm.com/">SlashFilm</a> &middot; December 18, 2026 &middot; via SlashFilm</p>
 

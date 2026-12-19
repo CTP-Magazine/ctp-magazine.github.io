@@ -9,6 +9,12 @@ original_url: "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-
 site: "https://deadline.com/"
 teaser: "EXCLUSIVE: Disney/Marvel Studio's Avengers: Doomsday has broken its first major domestic record at the box office according to sources with the Russo Brothers directed movie counting the best preview night ever with $72M+. While Sony/Marvel Studio's Spider-Man: Brand New Day set the previous record …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/avengers-doomsday-conquers-all-time-preview-record-with-72m-ab74f473/Avengers-Doomsday-and-Dune-Part-Three.jpg"
+image_credit: "Deadline"
+image_license: "Source image"
+image_source_url: "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
+image_source_label: "Deadline"
+
 ---
 <p class="synd-byline">From <a href="https://deadline.com/">Deadline</a> &middot; December 18, 2026 &middot; via Deadline</p>
 

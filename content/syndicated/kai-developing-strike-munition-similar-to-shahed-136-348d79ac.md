@@ -9,6 +9,12 @@ original_url: "https://www.flightglobal.com/military-uavs/2026/12/kai-developing
 site: "https://www.flightglobal.com/"
 teaser: "South Korea follows in the footsteps of other nations with its own copy of the infamous Iranian system. Korea Aerospace Industries (KAI) is developing a new long-range strike munition that that resembles Iran's Shahed-136 one-way attack drone. The company designates the system as KAI-LUCAS. In …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/kai-developing-strike-munition-similar-to-shahed-136-348d79ac/KAI-LUCAS.jpg"
+image_credit: "FlightGlobal"
+image_license: "Source image"
+image_source_url: "https://www.flightglobal.com/military-uavs/2026/12/kai-developing-strike-munition-similar-to-shahed-136/"
+image_source_label: "FlightGlobal"
+
 ---
 <p class="synd-byline">From <a href="https://www.flightglobal.com/">FlightGlobal</a> &middot; December 18, 2026 &middot; via FlightGlobal</p>
 

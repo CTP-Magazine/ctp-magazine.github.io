@@ -9,6 +9,12 @@ original_url: "https://cordcuttersnews.com/adult-swim-is-losing-one-of-its-most-
 site: "https://cordcuttersnews.com/"
 teaser: "Adult Swim is set to lose American Dad! from its lineup after the series' final scheduled reruns air on December 31, ending a run of roughly 21 years on the network. Schedule trackers reported the change in mid-December 2026, noting that the longtime late-night staple will no longer appear in Adult …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/adult-swim-is-losing-one-of-its-most-popular-shows-1807aaaf/maxresdefault-3.jpg"
+image_credit: "Cord Cutters News"
+image_license: "Source image"
+image_source_url: "https://cordcuttersnews.com/adult-swim-is-losing-one-of-its-most-popular-shows/"
+image_source_label: "Cord Cutters News"
+
 ---
 <p class="synd-byline">From <a href="https://cordcuttersnews.com/">Cord Cutters News</a> &middot; December 18, 2026 &middot; via Cord Cutters News</p>
 

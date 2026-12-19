@@ -9,6 +9,12 @@ original_url: "https://gizmodo.com/grid-operator-warns-if-power-outages-hit-data
 site: "https://gizmodo.com/"
 teaser: "Or they just get ahead of the problem and shut them off now."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/grid-operator-warns-if-power-outages-hit-data-centers-will-g-83f3ad5d/data-center-1200x675.jpg"
+image_credit: "Gizmodo"
+image_license: "Source image"
+image_source_url: "https://gizmodo.com/grid-operator-warns-if-power-outages-hit-data-centers-will-get-their-lights-turned-off-2000854013"
+image_source_label: "Gizmodo"
+
 ---
 <p class="synd-byline">From <a href="https://gizmodo.com/">Gizmodo</a> &middot; December 18, 2026 &middot; via Gizmodo</p>
 

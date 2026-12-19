@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1969765"
 site: "https://www.frontiersin.org/journals/psychology/"
 teaser: "IntroductionThe Faith in Intuition (FI) subscale of the Rational–Experiential Inventory combines intuitive judgment with mental imagery and rhythmic ability, and its authors later separated these into distinct subdimensions.MethodsThis study evaluated an Arabic conceptual translation of the 12-item …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/beyond-model-fit-assessing-structural-stability-of-the-arabi-d6533157/Histology-of-thalamic-neuron.jpg"
+image_credit: "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.Consent note: Consent from the patient or patient's relatives is regarded as redundant, because of absence of identifiable features (List of HIPAA identifiers) in the media and case information (See also HIPAA case reports guidance)."
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AHistology_of_thalamic_neuron.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/psychology/">Frontiers Media</a> &middot; December 18, 2026 &middot; via Frontiers in Psychology</p>
 

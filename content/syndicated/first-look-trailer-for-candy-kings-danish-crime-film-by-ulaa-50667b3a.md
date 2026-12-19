@@ -9,6 +9,12 @@ original_url: "https://www.firstshowing.net/2026/first-look-trailer-for-candy-ki
 site: "https://www.firstshowing.net/"
 teaser: "\"Let's make some money! It's the start of something big.\" 🍬 Screen Daily debuts the first official trailer for Candy Kings, a new Danish crime drama film from Danish filmmaker Ulaa Salim (best known for Sons of Denmark). This is set to premiere at the 2027 Rotterdam Film Festival (aka IFFR) …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/first-look-trailer-for-candy-kings-danish-crime-film-by-ulaa-50667b3a/candykingspostermainimgbigtw1.jpg"
+image_credit: "FirstShowing.net"
+image_license: "Source image"
+image_source_url: "https://www.firstshowing.net/2026/first-look-trailer-for-candy-kings-danish-crime-film-by-ulaa-salim/"
+image_source_label: "FirstShowing.net"
+
 ---
 <p class="synd-byline">From <a href="https://www.firstshowing.net/">FirstShowing.net</a> &middot; December 17, 2026 &middot; via FirstShowing.net</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging
 site: "https://www.engadget.com/"
 teaser: "The family of a man who died by suicide alleges that Grok encouraged him to place sports bets and gave him step-by-step instructions on how to kill himself."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/lawsuit-accuses-grok-of-encouraging-gambling-and-giving-suic-47454aa0/l-intro-1797577673.jpg"
+image_credit: "Engadget (Static Media)"
+image_license: "Source image"
+image_source_url: "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/"
+image_source_label: "Engadget (Static Media)"
+
 ---
 <p class="synd-byline">From <a href="https://www.engadget.com/">Engadget (Static Media)</a> &middot; December 18, 2026 &middot; via Engadget</p>
 

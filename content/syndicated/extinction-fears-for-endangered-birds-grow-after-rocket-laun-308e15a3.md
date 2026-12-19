@@ -9,6 +9,12 @@ original_url: "https://www.theguardian.com/australia-news/2026/dec/18/extinction
 site: "https://www.theguardian.com/environment/"
 teaser: "Advocates say state took 'quite extreme steps' to bypass heritage agreement for space project expected to seriously affect Eyre peninsula southern emu-wren and Mallee whipbird Get our 621, 622 or 623 Conservationists have accused the South Australian government of \"significantly increasing\" …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/extinction-fears-for-endangered-birds-grow-after-rocket-laun-308e15a3/5256.jpg"
+image_credit: "The Guardian"
+image_license: "Source image"
+image_source_url: "https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa"
+image_source_label: "The Guardian"
+
 ---
 <p class="synd-byline">From <a href="https://www.theguardian.com/environment/">The Guardian</a> &middot; December 18, 2026 &middot; via The Guardian — Environment</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.dexerto.com/sports/kawhi-leonards-latest-knee-surgery
 site: "https://www.dexerto.com/"
 teaser: "Toronto Raptors forward Kawhi Leonard underwent an arthroscopic procedure on his left knee on December 17 and will miss at least 8-10 weeks."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/kawhi-leonard-s-latest-knee-surgery-pushes-his-return-past-t-258b9229/kawhi-leonard.jpg"
+image_credit: "Dexerto"
+image_license: "Source image"
+image_source_url: "https://www.dexerto.com/sports/kawhi-leonards-latest-knee-surgery-pushes-his-return-past-the-all-star-break-3437871/"
+image_source_label: "Dexerto"
+
 ---
 <p class="synd-byline">From <a href="https://www.dexerto.com/">Dexerto</a> &middot; December 18, 2026 &middot; via Dexerto</p>
 

@@ -14,6 +14,7 @@ image_credit: "Rock Paper Shotgun"
 image_license: "Source image"
 image_source_url: "https://www.rockpapershotgun.com/guns-of-eschaton-the-occultic-western-soulslike-fps-from-the-late-art-director-of-half-life-2-and-dishonored-is-out-now"
 image_source_label: "Rock Paper Shotgun"
+
 ---
 <p class="synd-byline">From <a href="https://www.rockpapershotgun.com/">Rock Paper Shotgun</a> &middot; December 8, 2026 &middot; via Rock Paper Shotgun</p>
 

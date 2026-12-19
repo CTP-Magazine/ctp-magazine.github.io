@@ -9,6 +9,12 @@ original_url: "https://www.psychologytoday.com/us/blog/worry-wise/202612/how-to-
 site: "https://www.psychologytoday.com/us/front/"
 teaser: "Emotional navigation isn't about feeling less or acting more—it's about balance. The best approach honors both our feelings and our ability to interpret life events meaningfully."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-to-not-get-parked-in-your-emotions-f40be621/istock-2297713124.jpg"
+image_credit: "Psychology Today"
+image_license: "Source image"
+image_source_url: "https://www.psychologytoday.com/us/blog/worry-wise/202612/how-to-not-get-parked-in-your-emotions"
+image_source_label: "Psychology Today"
+
 ---
 <p class="synd-byline">From <a href="https://www.psychologytoday.com/us/front/">Psychology Today</a> &middot; December 18, 2026 &middot; via Psychology Today</p>
 

@@ -9,6 +9,12 @@ original_url: "https://science.slashdot.org/story/26/12/17/2334241/nasa-discover
 site: "https://slashdot.org/"
 teaser: "\"NASA's Chandra telescope discovered two black holes sitting just 570 light-years apart following a merger between their host galaxies,\" writes longtime Slashdot reader Fjunqueira. Live Science reports: The two behemoths … date back to when the universe was just 2 billion years old, or less than …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-discovers-a-record-breaking-pair-of-black-holes-in-the-9dd46f22/NASA-s-Chandra-Confirms-Record-Breaking-Black-Hole-Pair-Illustration-of-MG-B2016.jpg"
+image_credit: "NASA/CXC/SAO/M.Weiss"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ANASA%27s_Chandra_Confirms_Record-Breaking_Black_Hole_Pair_%28Illustration_of_MG_B2016%2B112%2C_Unlabeled%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://slashdot.org/">Slashdot</a> &middot; December 18, 2026 &middot; via Slashdot</p>
 

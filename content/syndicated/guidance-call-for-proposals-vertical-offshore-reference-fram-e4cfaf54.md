@@ -14,6 +14,7 @@ image_credit: "UK Space Agency"
 image_license: "Source image"
 image_source_url: "https://www.gov.uk/government/publications/call-for-proposals-vertical-offshore-reference-frame-vorf-project"
 image_source_label: "UK Space Agency"
+
 ---
 <p class="synd-byline">From <a href="https://www.gov.uk/government/organisations/">UK Space Agency</a> &middot; December 9, 2026 &middot; via UK Space Agency</p>
 

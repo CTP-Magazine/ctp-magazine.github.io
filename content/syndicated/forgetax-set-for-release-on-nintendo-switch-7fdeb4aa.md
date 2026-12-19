@@ -9,6 +9,12 @@ original_url: "https://nintendoeverything.com/forgetax-set-for-release-on-ninten
 site: "https://nintendoeverything.com/"
 teaser: "Today, Dark Product and GraveYardDev announced a new partnership that will see ForgeTax release on consoles. The game heads to Nintendo Switch in 2027. ForgeTax is a first-person forging roguelite. In it, you'll take on the role of a blacksmith imprisoned by a dragon, forging swords to pay their …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/forgetax-set-for-release-on-nintendo-switch-7fdeb4aa/ForgeTax.jpg"
+image_credit: "Nintendo Everything"
+image_license: "Source image"
+image_source_url: "https://nintendoeverything.com/forgetax-set-for-release-on-nintendo-switch/"
+image_source_label: "Nintendo Everything"
+
 ---
 <p class="synd-byline">From <a href="https://nintendoeverything.com/">Nintendo Everything</a> &middot; December 18, 2026 &middot; via Nintendo Everything</p>
 

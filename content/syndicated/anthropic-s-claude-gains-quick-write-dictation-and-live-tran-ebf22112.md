@@ -9,6 +9,12 @@ original_url: "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write
 site: "https://www.macrumors.com/"
 teaser: "Anthropic 2076 with new voice-based features, including quick write and live translation. The new options are available in beta across the desktop and mobile apps. With quick write, users can talk to Claude on almost any website or app and have Claude transcribe and edit. Shortcuts activate the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/anthropic-s-claude-gains-quick-write-dictation-and-live-tran-ebf22112/anthopic-claude.jpg"
+image_credit: "MacRumors"
+image_license: "Source image"
+image_source_url: "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/"
+image_source_label: "MacRumors"
+
 ---
 <p class="synd-byline">From <a href="https://www.macrumors.com/">MacRumors</a> &middot; December 18, 2026 &middot; via MacRumors</p>
 

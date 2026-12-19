@@ -9,6 +9,12 @@ original_url: "https://news.mongabay.com/2026/12/nepals-pure-as-paradise-tourism
 site: "https://news.mongabay.com/"
 teaser: "POKHARA, Nepal — There are days, sometimes weeks, when the streets of Pokhara, Nepal's main tourism hub, are littered with piles of garbage. Visitors from around the world who flock here for the fresh Himalayan mountain air end up being hit with the stench of rotting garbage instead. Nepal promotes …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nepal-s-pure-as-paradise-tourism-hub-struggles-with-a-waste-04f0d0d7/photo-credit_yunish-Gurung-_Pokhara-scaled.jpg"
+image_credit: "Mongabay"
+image_license: "Source image"
+image_source_url: "https://news.mongabay.com/2026/12/nepals-pure-as-paradise-tourism-hub-struggles-with-a-waste-crisis/"
+image_source_label: "Mongabay"
+
 ---
 <p class="synd-byline">From <a href="https://news.mongabay.com/">Mongabay</a> &middot; December 18, 2026 &middot; via Mongabay</p>
 

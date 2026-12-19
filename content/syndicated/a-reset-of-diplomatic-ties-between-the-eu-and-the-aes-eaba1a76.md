@@ -9,6 +9,12 @@ original_url: "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-a
 site: "https://rss.dw.com/xml/rss-en-top/"
 teaser: "After several years of diplomatic tension, the EU appears to be making an effort to resume ties with the countries of the Alliance of Sahel States (AES). But can Europe succeed in its attempt at achieving rapprochement?"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-reset-of-diplomatic-ties-between-the-eu-and-the-aes-eaba1a76/56909238_6.jpg"
+image_credit: "Deutsche Welle Top Stories"
+image_license: "Source image"
+image_source_url: "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-aes/a-80230135?maca=en-rss-en-top-1022-xml-mrss"
+image_source_label: "Deutsche Welle Top Stories"
+
 ---
 <p class="synd-byline">From <a href="https://rss.dw.com/xml/rss-en-top/">Deutsche Welle Top Stories</a> &middot; December 18, 2026 &middot; via Deutsche Welle Top Stories</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.theguardian.com/film/2026/dec/18/john-leguizamo-the-o
 site: "https://www.theguardian.com/film/"
 teaser: "The Colombian-American actor rode the zeitgeist in 2026, starring in Christopher Nolan's smash hit and the record-breaking GTA VI. He discusses partying hard, fighting for Latin representation and coming to blows with Patrick Swayze One man connects the two biggest pop-culture smashes of 2026 – and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/i-sat-there-looking-like-an-old-testicle-john-leguizamo-on-t-299aaf67/5044.jpg"
+image_credit: "The Guardian"
+image_license: "Source image"
+image_source_url: "https://www.theguardian.com/film/2026/dec/18/john-leguizamo-the-odyssey-oscars-boycotting-you-can-see-everything"
+image_source_label: "The Guardian"
+
 ---
 <p class="synd-byline">From <a href="https://www.theguardian.com/film/">The Guardian</a> &middot; December 18, 2026 &middot; via The Guardian — Film</p>
 

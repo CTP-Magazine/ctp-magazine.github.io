@@ -9,6 +9,12 @@ original_url: "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed
 site: "https://bitcoinmagazine.com/.rss/full/"
 teaser: "2441 2442 2443 BitHedge founder and managing partner Daniel Holbrook explains why stress in commercial real estate could push capital toward Bitcoin. This post 2444 first appeared on 2445 and is written by 2446."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/daniel-holbrook-why-distressed-real-estate-capital-could-flo-d01cc660/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin-aeRmb.jpg"
+image_credit: "Bitcoin Magazine"
+image_license: "Source image"
+image_source_url: "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin"
+image_source_label: "Bitcoin Magazine"
+
 ---
 <p class="synd-byline">From <a href="https://bitcoinmagazine.com/.rss/full/">Bitcoin Magazine</a> &middot; December 17, 2026 &middot; via Bitcoin Magazine</p>
 

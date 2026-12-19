@@ -9,6 +9,12 @@ original_url: "https://www.darkhorizons.com/guy-ritchie-eddie-murphy-team-for-ch
 site: "https://www.darkhorizons.com/"
 teaser: "John-Henry Butterworth (\"The Agency,\" \"Nine Perfect Strangers\") and Georgia Lee (\"The Expanse,\" \"Carnival Row\") have been announced as the new showrunners of the Eddie Murphy-led drama series \"The Chairman\" at Peacock. In addition, filmmaker Guy Ritchie has also boarded the project as director and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/guy-ritchie-eddie-murphy-team-for-chairman-9d386e6e/guy-ritchie-eddie-murphy-team-for-chairman.jpg"
+image_credit: "Dark Horizons"
+image_license: "Source image"
+image_source_url: "https://www.darkhorizons.com/guy-ritchie-eddie-murphy-team-for-chairman/"
+image_source_label: "Dark Horizons"
+
 ---
 <p class="synd-byline">From <a href="https://www.darkhorizons.com/">Dark Horizons</a> &middot; December 18, 2026 &middot; via Dark Horizons</p>
 

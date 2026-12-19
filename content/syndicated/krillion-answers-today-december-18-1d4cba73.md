@@ -9,6 +9,12 @@ original_url: "https://gamerant.com/krillion-answers-today-december-18-dive-156/
 site: "https://gamerant.com/"
 teaser: "Check out today's Krillion prompts and rare answers, helping you dive deeper on December 18th, 2026: Dive #156."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/krillion-answers-today-december-18-1d4cba73/krillion-answers-today-1.jpg"
+image_credit: "GameRant"
+image_license: "Source image"
+image_source_url: "https://gamerant.com/krillion-answers-today-december-18-dive-156/"
+image_source_label: "GameRant"
+
 ---
 <p class="synd-byline">From <a href="https://gamerant.com/">GameRant</a> &middot; December 18, 2026 &middot; via GameRant</p>
 

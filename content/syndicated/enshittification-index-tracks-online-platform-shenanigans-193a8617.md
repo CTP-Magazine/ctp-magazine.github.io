@@ -9,6 +9,12 @@ original_url: "https://boingboing.net/2026/12/18/enshittification-index-tracks-o
 site: "https://boingboing.net/"
 teaser: "922 The 923 tracks tech services that gets worse after you sign up. At that point, of course, they've got you—and they've got whoever wants to get to you, too, which 924 that enshittification accomplishes on consumer and supplier alike. — 925"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/enshittification-index-tracks-online-platform-shenanigans-193a8617/Jan-Vermeer-The-Art-of-Painting-Google-Art-Project.jpg"
+image_credit: "Johannes Vermeer"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AJan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://boingboing.net/">Boing Boing</a> &middot; December 19, 2026 &middot; via Boing Boing</p>
 

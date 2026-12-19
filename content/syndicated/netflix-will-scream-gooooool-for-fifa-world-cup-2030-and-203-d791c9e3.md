@@ -9,6 +9,12 @@ original_url: "http://www.vulture.com/article/netflix-fifa-world-cup-exclusive.h
 site: "https://feeds.feedburner.com/nymag/vulture/"
 teaser: "The streamer gets exclusive rights to the biggest soccer tournament in the world."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/netflix-will-scream-gooooool-for-fifa-world-cup-2030-and-203-d791c9e3/8e669747e8b04b5e3a2e295f0785c67ef8-fifa-world-cup.1x.rsocial.w1200.jpg"
+image_credit: "Vulture"
+image_license: "Source image"
+image_source_url: "http://www.vulture.com/article/netflix-fifa-world-cup-exclusive.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part"
+image_source_label: "Vulture"
+
 ---
 <p class="synd-byline">From <a href="https://feeds.feedburner.com/nymag/vulture/">Vulture</a> &middot; December 17, 2026 &middot; via Vulture</p>
 

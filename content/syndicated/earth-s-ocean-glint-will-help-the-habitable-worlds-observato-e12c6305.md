@@ -9,6 +9,12 @@ original_url: "https://www.universetoday.com/articles/earths-ocean-glint-will-he
 site: "https://www.universetoday.com/"
 teaser: "When the Habitable Worlds Observatory begins its search for Earth-like worlds, it needs something to compare its observations to. NASA's OSIRIS-APEX mission, an extension of its OSIRIS-REx asteroid sampling mission, stepped in to help. During a slingshot flyby, it captured observations of Earth and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/earth-s-ocean-glint-will-help-the-habitable-worlds-observato-e12c6305/The-Moon-s-glint-beams-off-the-Pacific-Ocean-iss071e456772-.jpg"
+image_credit: "NASA Johnson Space Center"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AThe_Moon%27s_glint_beams_off_the_Pacific_Ocean_%28iss071e456772%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.universetoday.com/">Universe Today</a> &middot; December 17, 2026 &middot; via Universe Today</p>
 
