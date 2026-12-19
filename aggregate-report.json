@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-19T03:00:22.856582+00:00",
+  "generated": "2026-12-19T16:14:31.814115+00:00",
   "date_checked": "2026-12-19",
   "feeds_total": 772,
-  "feeds_succeeded": 685,
+  "feeds_succeeded": 682,
   "feeds_failed": [
     {
       "num": 17,
@@ -77,12 +77,6 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 244,
-      "feed": "Quantum",
-      "url": "https://quantum-journal.org/feed/",
-      "error": "TimeoutError: The read operation timed out"
-    },
-    {
       "num": 246,
       "feed": "Symmetry Magazine",
       "url": "https://www.symmetrymagazine.org/feed",
@@ -119,10 +113,10 @@
       "error": "ValueError: returned an HTML page, not a feed"
     },
     {
-      "num": 321,
-      "feed": "Erraticus",
-      "url": "https://erraticus.co/feed",
-      "error": "EOFError: Compressed file ended before the end-of-stream marker was reached"
+      "num": 319,
+      "feed": "Blog of the APA",
+      "url": "https://blog.apaonline.org/feed/",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "num": 344,
@@ -131,22 +125,40 @@
       "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
+      "num": 362,
+      "feed": "JAXA Press (English)",
+      "url": "https://global.jaxa.jp/rss/press.rdf",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 381,
+      "feed": "arXiv — Computer Science, Computation and Language (cs.CL)",
+      "url": "https://arxiv.org/rss/cs.CL",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 382,
+      "feed": "arXiv — Computer Science, Robotics (cs.RO)",
+      "url": "https://arxiv.org/rss/cs.RO",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
       "num": 383,
       "feed": "arXiv — Computer Science, Cryptography and Security (cs.CR)",
       "url": "https://arxiv.org/rss/cs.CR",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
+      "num": 386,
+      "feed": "The Cool Down",
+      "url": "https://www.thecooldown.com/feed/",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
       "num": 531,
       "feed": "FlightGlobal",
       "url": "https://www.flightglobal.com/rss",
       "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "num": 545,
-      "feed": "Amigadex",
-      "url": "https://amigadex.com/news.rss",
-      "error": "TimeoutError: The read operation timed out"
     },
     {
       "num": 546,
@@ -521,129 +533,108 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
+      "num": 649,
+      "feed": "ScienceDaily — Top Environment",
+      "url": "https://www.sciencedaily.com/rss/top/environment.xml",
+      "error": "ParseError: junk after document element: line 440, column 46"
+    },
+    {
       "num": 730,
       "feed": "U.Today",
       "url": "https://u.today/rss",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
-  "items_fetched": 11634,
-  "duplicates_removed": 391,
-  "near_duplicates_removed": 12,
+  "items_fetched": 11549,
+  "duplicates_removed": 365,
+  "near_duplicates_removed": 9,
   "near_duplicate_groups": [
     {
-      "kept_title": "NASA and Christmas cheer: ‘Holidays in Space’ drone show at KSC Visitor Complex - Florida Today",
-      "kept_feed": "Google News — space",
-      "kept_link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObVN6OHIySEJDQmJsTnZrV21zMGRFVmpzQnk5elIxdzZwWlk0TjBGZGwtME1RTW1pa3V6M3hqbUZmMnJ1MWsyYm42RWFtalJpRkV2b0pORnI1SVQ4dTRtQW5jdmdtcDJOWjNkX1owcVBxbDM0YkNzSFVmOTJpVU1aWjZkUTFVZ2JmTkcwOEI5UU5KMHVibU9BNUpYclhYSHRpbnh6WkIzQXN5V2V4NWZwVnhnanJ4TVB1ZHBPZEhFXzFBeTR2MXdOb1lKNzl3TWM5Q1lVXzVBOW9FWk9TTEFxRGRzM2hYbWc5djMybklB?oc=5",
-      "dropped_title": "Kennedy Space Center Visitor Complex shows off 'Holidays in Space' drone show - Florida Today",
+      "kept_title": "Every Free Game Released On The Epic Games Store (December 2026)",
+      "kept_feed": "GameRant",
+      "kept_link": "https://gamerant.com/epic-games-store-free-games-list/",
+      "dropped_title": "Epic Games Store: Every Free Game In The 2026 Holiday Sale",
+      "dropped_feed": "TheGamer",
+      "dropped_link": "https://www.thegamer.com/every-free-game-epic-games-stores-2026-holiday-sale/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Lithuania: Parked Ryanair jet hit by cigarette-smuggling balloon",
+      "kept_feed": "Deutsche Welle (all)",
+      "kept_link": "https://www.dw.com/en/lithuania-parked-ryanair-jet-hit-by-cigarette-smuggling-balloon/a-80266622?maca=en-rss-en-all-1573-xml-mrss",
+      "dropped_title": "Lithuania: Parked Ryanair jet hit by cigarette-smuggling balloon",
+      "dropped_feed": "Deutsche Welle Top Stories",
+      "dropped_link": "https://www.dw.com/en/lithuania-parked-ryanair-jet-hit-by-cigarette-smuggling-balloon/a-80266622?maca=en-rss-en-top-1022-xml-mrss",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "FDA clears cancer blood test, but does it save lives?",
+      "kept_feed": "Deutsche Welle (all)",
+      "kept_link": "https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-all-1573-xml-mrss",
+      "dropped_title": "FDA clears cancer blood test, but does it save lives?",
+      "dropped_feed": "Deutsche Welle Top Stories",
+      "dropped_link": "https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-top-1022-xml-mrss",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Thomas Müller wins 36th career trophy with MLS Cup victory",
+      "kept_feed": "Deutsche Welle (all)",
+      "kept_link": "https://www.dw.com/en/thomas-müller-wins-36th-career-trophy-with-mls-cup-victory/a-80266482?maca=en-rss-en-all-1573-xml-mrss",
+      "dropped_title": "Thomas Müller wins 36th career trophy with MLS Cup victory",
+      "dropped_feed": "Deutsche Welle Top Stories",
+      "dropped_link": "https://www.dw.com/en/thomas-müller-wins-36th-career-trophy-with-mls-cup-victory/a-80266482?maca=en-rss-en-top-1022-xml-mrss",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
+      "dropped_title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos) - Space",
       "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRzh1ZlQ2cXdNUWhxYmVoVmpsRDhnYVhfdHgwWUlpdEg3c3pzVHdLT0hPUHhwZGJjcGVfYzNVWjZOYUhYN2VpaERTV0VIVXdDc2paOXctUWh3N2Q3Sk1KX0Jzb0o2a3l5dmludjItMzdITHFLWHBWYW5PbnJyTEQtdl9vUjNkQk81QUxRUWI4MkozRldUd3MxdWdFYVdJNzVaNHdCNXB6a1pBTGh3QkJ0RDNVNXJpZG1QdlhGSGZVNWZGd0lhTGJHVDZFZ1V2SXVyQTF2Z2l0ekY5MUlNT0xtSFJNTHZhekMxcVJMUm1rcUJRUHgzYThj?oc=5",
-      "signal": "aggregator-event"
+      "dropped_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEIyTU5WYWx3VThZdTJKdFJTMmg0Y0FUVW15MDNoVGlhd2tmYVFjX0JIUkp5TlItbktQbTZZcVZWY1J1SXAzb0xjeWprMEUyX0VKZTc3R21JaFl0cTdudGowSk9CakxUSWtmZDR4MGVwUFhkZTNZN25mSWpjS2VCd2FKTGN5VjhIRC1vcDNiZ0xQVndwVUhlNGw1M1BucXJVWEkxOGxkTkRWcFBudFduUHhUajJpZGEybVE?oc=5",
+      "signal": "title-similarity"
     },
     {
-      "kept_title": "Did Frank Ocean Just Tease His Comeback With Two Words? - The Early Registration",
+      "kept_title": "El Niño is moving ocean heat around, and the effects reach far beyond the Pacific - Earth.com",
       "kept_feed": "Google News — ocean",
-      "kept_link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdmxpdFhPMTJsLVlMeXZQUEN0U0tyYWFKQVJyMVhSaHp2S2VCYURiMzlTYUhLOHBRaDNxbWw2aVJNZGRWQWlNTndKZWZhY1ZOVjJHV3U5dEladVNHbUw4R3lUaVRuY0NqeGg0VjFlb0s4NmhtWHYybnZ0TFg0RWhuQktQTzRMRGQ4aThQM0ZQak9KcEZQT0IzMGtZRHNpcWN5?oc=5",
-      "dropped_title": "Frank Ocean Shares Cryptic 'Remember Me' Post Amid Christmas Album and Film Rumors: What We Know - Complex",
-      "dropped_feed": "Google News — ocean",
-      "dropped_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYlM2MEU4Z3M3bzJPRkdJbHZCVmwwNW5HS2VvcEhuY1JYM2NKdjJDdGU0TW41ZlVxTWlSQXVtVEY5T09qSF9HMjRUUFFSak5TTkpqV2N3ektvMjhtWWNMSzBmMEpLQ2xRSnp4M1ZDUEJGXy1OekNaNlNfN3ZQS2J4bG83NE9Ycm92cy00NnNxMmtIb2s?oc=5",
+      "kept_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaGpmN3ZKWmxlMzdHTzYycEF2b0ZWNUx1RkNhWHN5R29NZlpUaExxZG5iaWhSSDktWVp1a01KdGRSN0lHZnk5ZGRxczBWNFVHNTB3LVd1UW9CYXhXWGRqRV95TEl1WjNISzZGbkNxeng0U2lFajFmLXhTWDhRLUJKeC1DQVFsM281bTRmQjdZQzlzMC1QTXRGeVgyQVU4M2NkamtHXy15NmVHVVo1Y2R0RA?oc=5",
+      "dropped_title": "El Niño is moving ocean heat around, and the effects reach far beyond the Pacific",
+      "dropped_feed": "Earth.com",
+      "dropped_link": "https://www.earth.com/climate/el-nino-is-moving-ocean-heat-around-and-the-effects-reach-far-beyond-the-pacific/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Will we ever be able to accurately predict the northern lights?",
+      "kept_feed": "Space.com",
+      "kept_link": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
+      "dropped_title": "Will we ever be able to accurately predict the northern lights? - Space",
+      "dropped_feed": "Google News — space",
+      "dropped_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZFoxNXY4MGFqaEJFTUQyUl9ma1FmQU5WektFSXo0ZG5ncE9oT1gwQ0lJQnNsRFR2cll1b2NzU01FRU1yQ05SejA5T0JPeTFvZHN6VjVSRXcwaFlIZkZKOUhnRlpCWUQwOHpLVmVUdEVRdk9La0dvcGZPUkVWREJESmpjMXlEbVVoOXdiRTJfX1RYZTctaVlXR1hRbTJ2Tk4wb1JNV0ZB?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "FAA Officials Quietly Pushing For AI To Take Over Air Traffic Control Duties",
+      "kept_feed": "One Mile at a Time",
+      "kept_link": "https://onemileatatime.com/news/faa-officials-pushing-ai-take-over-air-traffic-control-duties/",
+      "dropped_title": "FAA officials advocate for AI to take over some air traffic control duties: Report",
+      "dropped_feed": "The Hill",
+      "dropped_link": "https://thehill.com/policy/transportation/6292601-faa-ai-controllers-report/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "National wildlife refuge ‘decimated’ by border wall construction, protesters say - KXAN Austin",
+      "kept_feed": "Google News — wildlife",
+      "kept_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQmhYMElUQjdYcWhXcS14ekJjMjlsX29ZdDYzSU5SdUJnVjc2RzQ5ek8yUERicGRMaGpwaEduQi1LRHhhUEkzRG5fcmc3eWRVUENadlJyQXVpSnJLVENTRWZIOUIweXk0VlNsNmZ6ZmYtSGRvb1pScXFZOXg4aWRldGxYM3Ywdk9pRmMtTEZfYi11U1NYNEY1RUNNWXVpby1OSnVsNElqTdIBrAFBVV95cUxNVlowQmVEcEpKbHJGSUV5bTRMeEpZa0xKMHgxODZhT1RFd3hxYlZUWkJGaXdTU1R6cEdIemxqRFdGcWtuT2xnTXB6WUFPTi1sTGRVdGFvdlNRWmVmN0lGZUtObG9SY2RaMHJNVG5ycndzNTRLQURyUG01RkU4VzE0TWRobTJYcEtMR0xweVVoWUF2T2F0NVB3S051dGJPUWZ0cFdqVzFzSWJ5WFpS?oc=5",
+      "dropped_title": "Wildlife experts say sea and shorebirds losing habitats as building surge increases across Miami-Dade County - WSVN",
+      "dropped_feed": "Google News — wildlife",
+      "dropped_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WTzRpRVBjQ1JfVGZ2N2FROGVSVjJrT3ZzUVhJUFBCM20zTWRKMUlnUC1IbXhDWFlLbm5YbTNiaExRd2dyeHIwLUVlWDl0SGZhU3Y1dWhYOXV6Mkx2TWZ5RVJTY1R3ZC1aRFJFOGZZSWk1WDRHRk9V?oc=5",
       "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
-      "kept_feed": "Engadget",
-      "kept_link": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
-      "dropped_title": "Meta to Use Muse AI Chats for Facebook and Instagram Ads",
-      "dropped_feed": "MacRumors",
-      "dropped_link": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "US soldier convicted of fraud over Polymarket bets on Maduro's capture",
-      "kept_feed": "Deutsche Welle (all)",
-      "kept_link": "https://www.dw.com/en/us-soldier-convicted-of-fraud-over-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-xml-mrss",
-      "dropped_title": "US soldier convicted of fraud over Polymarket bets on Maduro's capture",
-      "dropped_feed": "Deutsche Welle Top Stories",
-      "dropped_link": "https://www.dw.com/en/us-soldier-convicted-of-fraud-over-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-top-1022-xml-mrss",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
-      "kept_feed": "IGN",
-      "kept_link": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
-      "dropped_title": "Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show",
-      "dropped_feed": "Variety",
-      "dropped_link": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
-      "kept_feed": "IGN",
-      "kept_link": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
-      "dropped_title": "Skydance, Xbox Expand Partnership for Halo Movie, Warcraft TV Series",
-      "dropped_feed": "The Wrap",
-      "dropped_link": "https://www.thewrap.com/media-platforms/tv/skydance-xbox-partnership-halo-film-warcraft-tv/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Ecuador Extreme Weather - WV News",
-      "kept_feed": "Google News — extreme weather",
-      "kept_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVNVMzhtOWZNbWR2LTl5cG5qcUw3V1FxMGhoUDJ2OXdkRF9Ea2RlTjZLOHJLaE80T2JWeFR2aXhDYnVoc01OMnJENVN2MnRHS3lmSVFuWkFxOUx4THl0ZE9CR29NVmNoZTVNekx1bHlpOWRrUUphQ0RYUkROamFVd3Rqc2dxRW9SMVQ2elU3Wlc3Z1F5V1p1R0lJa3RHNDhWbFNjYWtIcVRkY0N3RUE?oc=5",
-      "dropped_title": "Ecuador Extreme Weather - Messenger-Inquirer",
-      "dropped_feed": "Google News — extreme weather",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRi1EeVJPaURuQTltQnAzVjdoWndKYjB0eEtMY2lEelZ1Y21KWnEwZ0RldUhHeDUwa3RVWlhObG5tMVluSnVSUktWVnpDcGdvalZXaDI0N3pFU3VsN29aTk5sY0huQm5lVk5XSDBPZ3BxZWZGVVItSC13cmJJWkl2WjFJV2s2d0JjYXFhSGVqaEJJWTZBRjlaME5UM3BoU3lmNndydmJJR0djOTNDa2RCOGxHaEZGdXJJbVBGS0ViNEVnR0tJNHAta042aw?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Ecuador Extreme Weather - WV News",
-      "kept_feed": "Google News — extreme weather",
-      "kept_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVNVMzhtOWZNbWR2LTl5cG5qcUw3V1FxMGhoUDJ2OXdkRF9Ea2RlTjZLOHJLaE80T2JWeFR2aXhDYnVoc01OMnJENVN2MnRHS3lmSVFuWkFxOUx4THl0ZE9CR29NVmNoZTVNekx1bHlpOWRrUUphQ0RYUkROamFVd3Rqc2dxRW9SMVQ2elU3Wlc3Z1F5V1p1R0lJa3RHNDhWbFNjYWtIcVRkY0N3RUE?oc=5",
-      "dropped_title": "Ecuador Extreme Weather - The Batesville Daily Guard",
-      "dropped_feed": "Google News — extreme weather",
-      "dropped_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSkJfNTJMY1A0bGk0ZUMwN2c3SDhaeWItMko1QUhxRDEyOURRZHBxN3d1STNEWGJqc1ZkaDFaS2JlU3FBUnpBUnczc0lOenNIRzJjbkdMN1BJSkNDZ083RjVBUDdZUXREQ0RZRE5KTVFsNzRaTnk1Tm5ST29wVHE2aVB2NlA1MmZrQ1ZSZUhDZmI4TzZDeTdRUnlOLVZqVDlnRldpaGJpcS0zWjdSLXow?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer - KOB 4",
-      "kept_feed": "Google News — quantum computing",
-      "kept_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdktzQjRMQVQyR0J3WF9sS0FuVnJDZFBBQzR2RG5nUjloV3gtME41VFQtbkNWdzZ6b0IzeWlaLXIzdEc3VlFaRVQyUW5qdGIxMXRzM0VxdXptTVhxUzRrQ0k2eF9kS05JRWhtemQwYWl1NTRHZlg5MThrdjdEbURYS1pOVlR3Z2NfOUZiRUd5ZG1wQnM3Q2RHYUVZT0c0QU0?oc=5",
-      "dropped_title": "New Mexico quantum computer plans raise encryption security concerns - KOB 4",
-      "dropped_feed": "Google News — quantum computing",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVWRaelJYVmk5dHdMVlpBSTV4ejdnNnFGLXlDOUNrTWZNZklFcG9mbldUZEwtb1FBNlBDcEFlZmlKMDBiWGRoOUNHUUdnc0ZiXzBjRzAyYmsyT1FjWWgyVW52ZFJ1ZC1fbVhYYUI2ZVRJend3TzBaNElQb3J0a3lYcGhxRW8xU0Itc0xjOHRlMzZNREhtUUFteHpMdklCVkljWkE?oc=5",
-      "signal": "aggregator-event"
-    },
-    {
-      "kept_title": "December 19 Birthday Horoscope 2026",
-      "kept_feed": "Cafe Astrology",
-      "kept_link": "https://cafeastrology.com/birthday/december19-2026.html",
-      "dropped_title": "Daily Horoscope for December 19, 2026 - Orlando Sentinel",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZldzRHBodEhzQU5GQXRDM2lqQXVmcVlLRmRlRkY1ZENrQ1kwbXpOMlRzNnFzZm9IV0JHaDlvSDM4YWdHeWNOZm9xYVpMclZpU2pCdGcwa0pUMDMwUnFBelg2eTZjX1JsNWNkQmx0WVdVNmNiN1hLMkRBQV8zd1ZUYjFQdG10Vms?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Trump calls Taiwan-made chips 'made in China'",
-      "kept_feed": "Deutsche Welle (all)",
-      "kept_link": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-xml-mrss",
-      "dropped_title": "Trump calls Taiwan-made chips 'made in China'",
-      "dropped_feed": "Deutsche Welle Top Stories",
-      "dropped_link": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-top-1022-xml-mrss",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "December 19 Birthday Horoscope 2026",
-      "kept_feed": "Cafe Astrology",
-      "kept_link": "https://cafeastrology.com/birthday/december19-2026.html",
-      "dropped_title": "Daily Horoscope for December 19, 2026 - New York Daily News",
-      "dropped_feed": "Google News — astrology",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ2YzbndlcW0wOGt0LTctSXcyc2RwY0NwWDZqVEZHeDlIWWVJUFZzSnVDLUxJaFZZQUxaT0lHSFJISktMMy1uY01BWTBMZXotZGZUU2c2UU5OWFByWjRyckk1UjV4S0gxaE8zOG5LSzlqMTByaHk5bXpTbnNlS3NIZVhB?oc=5",
-      "signal": "title-similarity"
     }
   ],
   "articles_written": 8000,
   "excerpt_over_limit": 0,
-  "images_logged": 180,
-  "images_usable": 2502,
+  "images_logged": 205,
+  "images_usable": 2790,
   "images_hero_eligible": 2,
   "terms_breakdown": {
     "full_text": 3,
@@ -651,26 +642,26 @@
     "excerpt": 7997
   },
   "topic_breakdown": {
-    "Archaeology & Ancient History": 110,
-    "Arts & Culture": 168,
-    "Consciousness": 359,
-    "Contemporary Spirituality": 109,
-    "Energy & Sustainability": 225,
-    "Environment & Climate": 371,
-    "Futurism & Transhumanism": 62,
-    "Health & Wellness": 97,
-    "Mindfulness": 119,
-    "Nature & Wildlife": 112,
-    "NBIC": 231,
+    "Archaeology & Ancient History": 103,
+    "Arts & Culture": 202,
+    "Consciousness": 290,
+    "Contemporary Spirituality": 88,
+    "Energy & Sustainability": 249,
+    "Environment & Climate": 377,
+    "Futurism & Transhumanism": 57,
+    "Health & Wellness": 93,
+    "Mindfulness": 105,
+    "Nature & Wildlife": 92,
+    "NBIC": 214,
     "Near-Death Experiences": 3,
-    "Oceans & Marine": 148,
-    "Paranormal & Psychic": 2,
-    "Philosophy & Ethics": 110,
-    "Physics & Preprints": 215,
-    "Science & the Future": 1917,
-    "Space & Astronomy": 517,
-    "Technology & AI": 356,
-    "UFOs & UAPs": 6
+    "Oceans & Marine": 101,
+    "Paranormal & Psychic": 3,
+    "Philosophy & Ethics": 84,
+    "Physics & Preprints": 208,
+    "Science & the Future": 2191,
+    "Space & Astronomy": 430,
+    "Technology & AI": 330,
+    "UFOs & UAPs": 9
   },
   "articles_without_topic": 0
 }
