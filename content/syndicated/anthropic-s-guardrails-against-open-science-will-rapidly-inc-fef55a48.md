@@ -9,6 +9,12 @@ original_url: "https://www.interconnects.ai/p/anthropics-guardrails-against-open
 site: "https://www.interconnects.ai/"
 teaser: "Dear Anthropic: Knowledge in your hands isn't safer than knowledge in ours. Safety is a problem you cannot solve on your own."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/anthropic-s-guardrails-against-open-science-will-rapidly-inc-fef55a48/https-3A-2F-2Fsubstack-post-media.s3.amazonaws.com-2Fpublic-2Fimages-2Ffb245597-.jpg"
+image_credit: "Nathan Lambert"
+image_license: "Source image"
+image_source_url: "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+image_source_label: "Nathan Lambert"
+
 ---
 <p class="synd-byline">From <a href="https://www.interconnects.ai/">Nathan Lambert</a> &middot; December 19, 2026 &middot; via Interconnects</p>
 

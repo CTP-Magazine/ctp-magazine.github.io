@@ -9,6 +9,12 @@ original_url: "https://cleantechnica.com/2026/12/19/wind-power-diptyque-cargo-sh
 site: "https://cleantechnica.com/"
 teaser: "Next-generation sailing technology leverages wind power to cut carbon emissions from cargo ships."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/diptyque-is-just-the-tip-of-the-wind-power-iceberg-8c83be9c/vela-wind-power-cargo-ships.jpg"
+image_credit: "CleanTechnica"
+image_license: "Source image"
+image_source_url: "https://cleantechnica.com/2026/12/19/wind-power-diptyque-cargo-shipping-emissions-vela-norsepower-neoline-gtwings/"
+image_source_label: "CleanTechnica"
+
 ---
 <p class="synd-byline">From <a href="https://cleantechnica.com/">CleanTechnica</a> &middot; December 19, 2026 &middot; via CleanTechnica</p>
 

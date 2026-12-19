@@ -9,6 +9,12 @@ original_url: "https://decider.com/2026/12/19/college-football-playoffs-today-sc
 site: "https://decider.com/"
 teaser: "Saturday delivers three college football games and two NFL matchups!"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/college-football-playoffs-schedule-channel-where-to-watch-to-a243dcff/KNBR-at-the-College-Football-Playoff-National-Championship-Playoff-Fan-Central-J.jpg"
+image_credit: "Thomson200"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AKNBR_at_the_College_Football_Playoff_National_Championship_Playoff_Fan_Central%2C_Jan_2018.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://decider.com/">Decider</a> &middot; December 19, 2026 &middot; via Decider</p>
 

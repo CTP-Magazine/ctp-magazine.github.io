@@ -9,6 +9,12 @@ original_url: "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecill
 site: "https://the-decoder.com/"
 teaser: "After breaking the previous benchmark through reward hacking, OpenAI's GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six times as much as Claude Fable 5.2's, this time without exploiting any glitches, according to Andon Labs. The benchmark …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-expl-385510da/vending-bench-reward-hacking.jpg"
+image_credit: "The Decoder"
+image_license: "Source image"
+image_source_url: "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/"
+image_source_label: "The Decoder"
+
 ---
 <p class="synd-byline">From <a href="https://the-decoder.com/">The Decoder</a> &middot; December 19, 2026 &middot; via The Decoder</p>
 

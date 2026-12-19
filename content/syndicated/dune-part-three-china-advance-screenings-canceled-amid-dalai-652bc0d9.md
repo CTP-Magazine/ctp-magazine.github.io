@@ -9,6 +9,12 @@ original_url: "https://variety.com/2026/film/news/dune-part-three-china-previews
 site: "https://variety.com/"
 teaser: "China's film regulator has halted all promotion for \"Dune: Part Three,\" according to an industry source, after weekend advance screenings were canceled amid online speculation linking the move to costume designer Jacqueline West's remarks that star Timothee Chalamet's look in the film drew on the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/dune-part-three-china-advance-screenings-canceled-amid-dalai-652bc0d9/DUN3-24749-1.jpg"
+image_credit: "Variety"
+image_license: "Source image"
+image_source_url: "https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/"
+image_source_label: "Variety"
+
 ---
 <p class="synd-byline">From <a href="https://variety.com/">Variety</a> &middot; December 19, 2026 &middot; via Variety</p>
 

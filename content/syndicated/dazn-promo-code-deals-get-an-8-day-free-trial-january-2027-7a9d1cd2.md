@@ -9,6 +9,12 @@ original_url: "https://www.wired.com/story/dazn-promo-code/"
 site: "https://www.wired.com/"
 teaser: "Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/dazn-promo-code-deals-get-an-8-day-free-trial-january-2027-7a9d1cd2/WIRED-Coupons-R2_17.jpg"
+image_credit: "Wired (Condé Nast)"
+image_license: "Source image"
+image_source_url: "https://www.wired.com/story/dazn-promo-code/"
+image_source_label: "Wired (Condé Nast)"
+
 ---
 <p class="synd-byline">From <a href="https://www.wired.com/">Wired (Condé Nast)</a> &middot; December 19, 2026 &middot; via Wired</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.uploadvr.com/metas-realistic-hologram-avatars-begin-r
 site: "https://www.uploadvr.com/"
 teaser: "Meta's realistic Hologram avatars are now rolling out in Early Access to Meta Ray-Ban Display owners in the US, initially for WhatsApp video calls."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/meta-s-realistic-hologram-avatars-begin-rolling-out-on-meta-ba7de980/thumb-1.jpg"
+image_credit: "UploadVR"
+image_license: "Source image"
+image_source_url: "https://www.uploadvr.com/metas-realistic-hologram-avatars-begin-rolling-out-on-meta-ray-ban-display-in-the-us/"
+image_source_label: "UploadVR"
+
 ---
 <p class="synd-byline">From <a href="https://www.uploadvr.com/">UploadVR</a> &middot; December 19, 2026 &middot; via UploadVR</p>
 

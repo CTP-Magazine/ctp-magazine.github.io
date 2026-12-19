@@ -9,6 +9,12 @@ original_url: "https://www.generationamiga.com/2026/12/19/amigavision-update-add
 site: "https://amigadex.com/"
 teaser: "AmigaVision has received another substantial update, and I'm particularly excited about a feature that has been missing from its impressive Amiga games collection: global search. With individually optimised configurations for 3,402 games and 1,302 demos, finding a particular title is about to …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/amigavision-update-adds-global-search-50-fps-classics-and-an-f50fcef7/AmigaVision-update-adds-global-search-50-fps-classics-and-an-improved-launcher-r.jpg"
+image_credit: "Amigadex"
+image_license: "Source image"
+image_source_url: "https://www.generationamiga.com/2026/12/19/amigavision-update-adds-global-search-50-fps-classics-and-an-improved-launcher/"
+image_source_label: "Amigadex"
+
 ---
 <p class="synd-byline">From <a href="https://amigadex.com/">Amigadex</a> &middot; December 19, 2026 &middot; via Amigadex</p>
 

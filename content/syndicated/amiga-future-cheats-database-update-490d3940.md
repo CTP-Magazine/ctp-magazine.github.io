@@ -9,6 +9,12 @@ original_url: "https://www.amigafuture.de/app.php/newsportal/?ulg=en&news_id=436
 site: "https://www.amigafuture.de/app.php/rss_en/"
 teaser: "Author: AndreasM The cheats database of Amiga Future is updates weekly by David Jahn, even at first sight if it is not immediately apparent. The cheat database on the Amiga Future webpage is probably the biggest German collection for the Amiga. This is not just about cheats. Many solutions, tips …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/amiga-future-cheats-database-update-490d3940/Commodore-64-Computer-BL.jpg"
+image_credit: "Evan-Amos"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACommodore-64-Computer-BL.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.amigafuture.de/app.php/rss_en/">Amiga Future</a> &middot; December 19, 2026 &middot; via Amiga Future (English)</p>
 

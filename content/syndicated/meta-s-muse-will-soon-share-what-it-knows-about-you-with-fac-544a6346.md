@@ -9,6 +9,12 @@ original_url: "https://www.digitaltrends.com/computing/metas-muse-will-soon-shar
 site: "https://www.digitaltrends.com/"
 teaser: "Meta's Muse AI agent will share a summary of your interests from chats with Facebook and Instagram to personalize ads, switched on by default for new users"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/meta-s-muse-will-soon-share-what-it-knows-about-you-with-fac-544a6346/Muse-ai-mascot.jpg"
+image_credit: "Digital Trends"
+image_license: "Source image"
+image_source_url: "https://www.digitaltrends.com/computing/metas-muse-will-soon-share-what-it-knows-about-you-with-facebook-and-instagram/"
+image_source_label: "Digital Trends"
+
 ---
 <p class="synd-byline">From <a href="https://www.digitaltrends.com/">Digital Trends</a> &middot; December 19, 2026 &middot; via Digital Trends</p>
 

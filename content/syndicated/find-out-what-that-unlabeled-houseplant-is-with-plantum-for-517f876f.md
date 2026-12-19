@@ -9,6 +9,12 @@ original_url: "https://boingboing.net/2026/12/19/find-out-what-that-unlabeled-ho
 site: "https://boingboing.net/"
 teaser: "516 TL;DR: Identify plants, diagnose sick leaves, and get watering reminders with a 517 (reg. $59.99) when you use code GIFT30. Plants from a friend's cutting, a grocery store shelf, or a neighbor's yard sale rarely come with a tag. — 518"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/find-out-what-that-unlabeled-houseplant-is-with-plantum-for-517f876f/Jan-Vermeer-The-Art-of-Painting-Google-Art-Project.jpg"
+image_credit: "Johannes Vermeer"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AJan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://boingboing.net/">Boing Boing</a> &middot; December 19, 2026 &middot; via Boing Boing</p>
 

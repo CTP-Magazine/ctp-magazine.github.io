@@ -9,6 +9,12 @@ original_url: "https://www.slashfilm.com/2343220/jack-titanic-line-life-greatest
 site: "https://www.slashfilm.com/"
 teaser: "James Cameron's Titanic was a massive movie that became a massive box office hit, influencing pop culture for years to come."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/29-years-later-jack-s-titanic-line-on-life-remains-the-great-1c38f849/l-intro-1796997508.jpg"
+image_credit: "SlashFilm"
+image_license: "Source image"
+image_source_url: "https://www.slashfilm.com/2343220/jack-titanic-line-life-greatest-quote-movie-history/"
+image_source_label: "SlashFilm"
+
 ---
 <p class="synd-byline">From <a href="https://www.slashfilm.com/">SlashFilm</a> &middot; December 19, 2026 &middot; via SlashFilm</p>
 

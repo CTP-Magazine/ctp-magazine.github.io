@@ -9,6 +9,12 @@ original_url: "https://mixed-news.com/en/cave-crave-vr-tham-luang-rescue-diver-s
 site: "https://mixed-news.com/en/"
 teaser: "One of the voices you'll hear as you swim through the flooded tunnels of Tham Luang in Cave Crave VR belongs to John Volanthen. He was one of the first two divers to reach the youth soccer team trapped inside the cave in northern Thailand in 2018. Volanthen guides you through the underwater …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-diver-who-found-the-boys-trapped-in-thailand-s-tham-luang-fdb9e84e/ss_0715f12f644cf2b7d142df823e216b6be68190bf.1920x1080.jpg"
+image_credit: "MIXED"
+image_license: "Source image"
+image_source_url: "https://mixed-news.com/en/cave-crave-vr-tham-luang-rescue-diver-steam-quest-crossplay/"
+image_source_label: "MIXED"
+
 ---
 <p class="synd-byline">From <a href="https://mixed-news.com/en/">MIXED</a> &middot; December 19, 2026 &middot; via MIXED</p>
 

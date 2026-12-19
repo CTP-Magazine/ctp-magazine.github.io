@@ -9,6 +9,12 @@ original_url: "https://nintendoeverything.com/massive-nintendo-switch-2-and-swit
 site: "https://nintendoeverything.com/"
 teaser: "To celebrate the holiday season, Aspyr kicked off a new sale on the Nintendo eShop, which features massive discounts for Tomb Raider, Middle-earth, and more with titles at their lowest prices ever. Right now you can nab Tomb Raider 1-3 Remastered for just $3, which is a 90 percent discount. All …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/massive-nintendo-switch-2-and-switch-discounts-live-for-tomb-1af23f3f/Tomb-Raider-Middle-earth-Switch-2-Switch-sale.jpg"
+image_credit: "Nintendo Everything"
+image_license: "Source image"
+image_source_url: "https://nintendoeverything.com/massive-nintendo-switch-2-and-switch-discounts-live-for-tomb-raider-middle-earth-and-more-save-up-to-90-in-new-sale/"
+image_source_label: "Nintendo Everything"
+
 ---
 <p class="synd-byline">From <a href="https://nintendoeverything.com/">Nintendo Everything</a> &middot; December 19, 2026 &middot; via Nintendo Everything</p>
 

@@ -9,6 +9,12 @@ original_url: "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wall
 site: "https://decrypt.co/"
 teaser: "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/base-and-arbitrum-race-to-quantum-proof-your-crypto-wallet-b-293230bd/quantum-decrypt-style-gID_7.jpg"
+image_credit: "Decrypt"
+image_license: "Source image"
+image_source_url: "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027"
+image_source_label: "Decrypt"
+
 ---
 <p class="synd-byline">From <a href="https://decrypt.co/">Decrypt</a> &middot; December 19, 2026 &middot; via Decrypt</p>
 

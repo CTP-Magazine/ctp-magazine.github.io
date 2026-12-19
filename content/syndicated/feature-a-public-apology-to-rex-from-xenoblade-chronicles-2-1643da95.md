@@ -9,6 +9,12 @@ original_url: "https://www.nintendolife.com/features/a-public-apology-to-rex-fro
 site: "https://www.nintendolife.com/"
 teaser: "He showed me a thing or three. If you've played 2656, you probably remember its most famous scene. During a crucial moment in Chapter 7, Nia opens up to Rex, revealing herself to be a Flesh Eater, and professes her love for her friend. Rex is the person who helped Nia accept herself and gave her …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/feature-a-public-apology-to-rex-from-xenoblade-chronicles-2-1643da95/1280x720.jpg"
+image_credit: "Nintendo Life"
+image_license: "Source image"
+image_source_url: "https://www.nintendolife.com/features/a-public-apology-to-rex-from-xenoblade-chronicles-2"
+image_source_label: "Nintendo Life"
+
 ---
 <p class="synd-byline">From <a href="https://www.nintendolife.com/">Nintendo Life</a> &middot; December 19, 2026 &middot; via Nintendo Life</p>
 

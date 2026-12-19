@@ -9,6 +9,12 @@ original_url: "https://www.laphamsquarterly.org/roundtable/dear-lewis-dear-annie
 site: "https://www.laphamsquarterly.org/"
 teaser: "A writer, recently returned from the Galápagos, corresponds with her assigning editor."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/dear-lewis-dear-annie-5e7c5db2/teaser_dillard_with_bird.jpg"
+image_credit: "Lapham's Quarterly"
+image_license: "Source image"
+image_source_url: "https://www.laphamsquarterly.org/roundtable/dear-lewis-dear-annie"
+image_source_label: "Lapham's Quarterly"
+
 ---
 <p class="synd-byline">From <a href="https://www.laphamsquarterly.org/">Lapham&#x27;s Quarterly</a> &middot; via Lapham&#x27;s Quarterly</p>
 

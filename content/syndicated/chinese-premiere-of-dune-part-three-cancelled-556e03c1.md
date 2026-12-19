@@ -9,6 +9,12 @@ original_url: "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&a
 site: "https://feeds.bbci.co.uk/news/entertainment_and_arts/"
 teaser: "Cinemas in several Chinese cities have also pulled advance screenings."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/chinese-premiere-of-dune-part-three-cancelled-556e03c1/Dune-2-premiere-hosted-by-SFW.jpg"
+image_credit: "MspreilsCN"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ADune_2_premiere_hosted_by_SFW.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://feeds.bbci.co.uk/news/entertainment_and_arts/">BBC</a> &middot; December 19, 2026 &middot; via BBC Culture</p>
 

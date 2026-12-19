@@ -9,6 +9,12 @@ original_url: "https://collider.com/batman-begins-michael-caine-alfred-best-quot
 site: "https://collider.com/"
 teaser: "Throughout Christopher Nolan's Dark Knight trilogy, one quote would come to define Batman's crusade for justice."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/21-years-later-no-batman-movie-has-ever-topped-this-iconic-q-726a974c/the-dark-knight-rises-2012-1.jpg"
+image_credit: "Collider"
+image_license: "Source image"
+image_source_url: "https://collider.com/batman-begins-michael-caine-alfred-best-quote/"
+image_source_label: "Collider"
+
 ---
 <p class="synd-byline">From <a href="https://collider.com/">Collider</a> &middot; December 19, 2026 &middot; via Collider</p>
 

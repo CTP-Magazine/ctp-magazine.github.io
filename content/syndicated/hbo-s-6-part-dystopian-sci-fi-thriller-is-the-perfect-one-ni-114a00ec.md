@@ -9,6 +9,12 @@ original_url: "https://screenrant.com/years-and-years-hbo-dystopian-sci-fi-thril
 site: "https://screenrant.com/"
 teaser: "HBO's Years and Years is a 6-part dystopian sci-fi thriller from Russell T Davies that follows a British family through 15 years of societal upheaval."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/hbo-s-6-part-dystopian-sci-fi-thriller-is-the-perfect-one-ni-114a00ec/years-and-years-emma-thompson.jpg"
+image_credit: "Screen Rant"
+image_license: "Source image"
+image_source_url: "https://screenrant.com/years-and-years-hbo-dystopian-sci-fi-thriller-perfect-weekend-binge/"
+image_source_label: "Screen Rant"
+
 ---
 <p class="synd-byline">From <a href="https://screenrant.com/">Screen Rant</a> &middot; December 19, 2026 &middot; via Screen Rant</p>
 

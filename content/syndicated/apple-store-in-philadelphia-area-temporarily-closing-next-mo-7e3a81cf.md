@@ -9,6 +9,12 @@ original_url: "https://www.macrumors.com/2026/12/19/apple-store-king-of-prussia-
 site: "https://www.macrumors.com/"
 teaser: "Apple has 1866 that its retail store at the King of Prussia shopping mall in the Philadelphia, Pennsylvania area will temporarily close for renovations on Saturday, January 9 at 9 p.m. local time. Opened in 2002, Apple King of Prussia still has a classic design. Apple has yet to announce a …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/apple-store-in-philadelphia-area-temporarily-closing-next-mo-7e3a81cf/Apple-Store-Philadelphia.jpg"
+image_credit: "Ii2nmd"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AApple_Store_Philadelphia.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.macrumors.com/">MacRumors</a> &middot; December 19, 2026 &middot; via MacRumors</p>
 

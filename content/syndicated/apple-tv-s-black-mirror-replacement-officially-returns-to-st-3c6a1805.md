@@ -9,6 +9,12 @@ original_url: "https://collider.com/severance-streaming-hit-apple-tv-december-20
 site: "https://collider.com/"
 teaser: "Apple TV's genius two-part sci-fi series, Severance, is back among the streaming best ahead of Season 3. Read on for more."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/apple-tv-s-black-mirror-replacement-officially-returns-to-st-3c6a1805/672e5041bbbde-Jake-Headshot-20-281-29.jpg"
+image_credit: "Collider"
+image_license: "Source image"
+image_source_url: "https://collider.com/severance-streaming-hit-apple-tv-december-2026/"
+image_source_label: "Collider"
+
 ---
 <p class="synd-byline">From <a href="https://collider.com/">Collider</a> &middot; December 19, 2026 &middot; via Collider</p>
 

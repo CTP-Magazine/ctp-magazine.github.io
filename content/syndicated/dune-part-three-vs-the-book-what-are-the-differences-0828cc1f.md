@@ -9,6 +9,12 @@ original_url: "https://www.denofgeek.com/movies/dune-part-three-vs-the-book-what
 site: "https://www.denofgeek.com/"
 teaser: "This article contains massive spoilers for Dune: Part Three, not to mention the book. Writer-director Denis Villeneuve once told me that he suspects Dune Messiah is the least popular of the Dune novels written by Frank Herbert. It's a curious statement considering the Canadian filmmaker often cites …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/dune-part-three-vs-the-book-what-are-the-differences-0828cc1f/Zendaya-and-Twins-in-Dune-Part-Three.jpg"
+image_credit: "Den of Geek"
+image_license: "Source image"
+image_source_url: "https://www.denofgeek.com/movies/dune-part-three-vs-the-book-what-are-the-differences/"
+image_source_label: "Den of Geek"
+
 ---
 <p class="synd-byline">From <a href="https://www.denofgeek.com/">Den of Geek</a> &middot; December 19, 2026 &middot; via Den of Geek</p>
 

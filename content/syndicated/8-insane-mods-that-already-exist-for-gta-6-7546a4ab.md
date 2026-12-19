@@ -9,6 +9,12 @@ original_url: "https://www.dualshockers.com/insane-mods-that-already-exist-for-g
 site: "https://www.dualshockers.com/"
 teaser: "Shortly after it was released, 2727 was ported over to PC by fans. This opened the window for people to start downloading the game on PC, get it running properly, and then installing mods on it. Now, not only is it possible to play the game on PC in a limited capacity, but you can start modding …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/8-insane-mods-that-already-exist-for-gta-6-7546a4ab/f3df6292d6a34b5b-gta-6-insane-mods-mandy-phone-with-contract-and-ps2-emulator.jpg"
+image_credit: "DualShockers"
+image_license: "Source image"
+image_source_url: "https://www.dualshockers.com/insane-mods-that-already-exist-for-gta-6/"
+image_source_label: "DualShockers"
+
 ---
 <p class="synd-byline">From <a href="https://www.dualshockers.com/">DualShockers</a> &middot; December 19, 2026 &middot; via DualShockers</p>
 

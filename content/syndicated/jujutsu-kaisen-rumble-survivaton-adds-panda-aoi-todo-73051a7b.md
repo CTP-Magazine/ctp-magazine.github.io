@@ -9,6 +9,12 @@ original_url: "https://www.gematsu.com/2026/12/jujutsu-kaisen-rumble-survivaton-
 site: "https://www.gematsu.com/"
 teaser: "Panda and Aoi Todo will be playable characters in multiplayer survival game Jujutsu Kaisen Rumble: …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/jujutsu-kaisen-rumble-survivaton-adds-panda-aoi-todo-73051a7b/Jujutsu-Kaisen-PV_12-19-26.jpg"
+image_credit: "Gematsu"
+image_license: "Source image"
+image_source_url: "https://www.gematsu.com/2026/12/jujutsu-kaisen-rumble-survivaton-adds-panda-aoi-todo"
+image_source_label: "Gematsu"
+
 ---
 <p class="synd-byline">From <a href="https://www.gematsu.com/">Gematsu</a> &middot; December 19, 2026 &middot; via Gematsu</p>
 

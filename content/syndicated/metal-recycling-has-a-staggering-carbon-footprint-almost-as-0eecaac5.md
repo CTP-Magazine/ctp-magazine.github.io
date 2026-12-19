@@ -9,6 +9,12 @@ original_url: "https://www.sciencealert.com/metal-recycling-has-a-staggering-car
 site: "https://www.sciencealert.com/"
 teaser: "And it's not shared out fairly. 111"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/metal-recycling-has-a-staggering-carbon-footprint-almost-as-0eecaac5/RecyclingMetal-1200x675.jpg"
+image_credit: "ScienceAlert"
+image_license: "Source image"
+image_source_url: "https://www.sciencealert.com/metal-recycling-has-a-staggering-carbon-footprint-almost-as-big-as-japans-global-study-finds"
+image_source_label: "ScienceAlert"
+
 ---
 <p class="synd-byline">From <a href="https://www.sciencealert.com/">ScienceAlert</a> &middot; December 19, 2026 &middot; via ScienceAlert</p>
 

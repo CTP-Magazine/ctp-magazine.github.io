@@ -9,6 +9,12 @@ original_url: "https://screenrant.com/marvel-bringing-tarantula-back-spider-man-
 site: "https://screenrant.com/"
 teaser: "Spider-Man is battling his first-ever monstrous villain in a brand-new series that has refused to relent regarding its gruesome body horror."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/marvel-is-bringing-back-spider-man-s-dark-opposite-with-mons-42bf8362/midnight-spider-man-1.jpg"
+image_credit: "Screen Rant"
+image_license: "Source image"
+image_source_url: "https://screenrant.com/marvel-bringing-tarantula-back-spider-man-opposite/"
+image_source_label: "Screen Rant"
+
 ---
 <p class="synd-byline">From <a href="https://screenrant.com/">Screen Rant</a> &middot; December 19, 2026 &middot; via Screen Rant</p>
 

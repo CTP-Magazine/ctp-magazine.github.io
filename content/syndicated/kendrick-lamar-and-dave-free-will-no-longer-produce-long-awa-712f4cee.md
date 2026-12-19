@@ -9,6 +9,12 @@ original_url: "https://www.rollingstone.com/tv-movies/tv-movie-news/kendrick-lam
 site: "https://www.rollingstone.com/movies/"
 teaser: "The musical, titled Whitney Springs, has suffered several delays"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/kendrick-lamar-and-dave-free-will-no-longer-produce-long-awa-712f4cee/kendrick-lamar-dave-free-southpark.jpg"
+image_credit: "Rolling Stone"
+image_license: "Source image"
+image_source_url: "https://www.rollingstone.com/tv-movies/tv-movie-news/kendrick-lamar-dave-free-movie-south-park-creators-1235680092/"
+image_source_label: "Rolling Stone"
+
 ---
 <p class="synd-byline">From <a href="https://www.rollingstone.com/movies/">Rolling Stone</a> &middot; December 19, 2026 &middot; via Rolling Stone — Movies</p>
 

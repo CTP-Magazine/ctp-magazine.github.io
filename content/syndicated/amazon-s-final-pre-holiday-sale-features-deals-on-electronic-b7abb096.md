@@ -9,6 +9,12 @@ original_url: "https://www.macrumors.com/2026/12/19/amazons-super-saturday-sale/
 site: "https://www.macrumors.com/"
 teaser: "Amazon today kicked off its 1827, which marks the final Saturday for holiday shopping before Christmas arrives next week. This event is full of gift ideas across numerous categories, with discounts on TVs, chargers, headphones, video games, toys, and much more. TVs and Monitors Note: MacRumors is …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/amazon-s-final-pre-holiday-sale-features-deals-on-electronic-b7abb096/sony-black-friday-audio.jpg"
+image_credit: "MacRumors"
+image_license: "Source image"
+image_source_url: "https://www.macrumors.com/2026/12/19/amazons-super-saturday-sale/"
+image_source_label: "MacRumors"
+
 ---
 <p class="synd-byline">From <a href="https://www.macrumors.com/">MacRumors</a> &middot; December 19, 2026 &middot; via MacRumors</p>
 

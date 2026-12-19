@@ -9,6 +9,12 @@ original_url: "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-1
 site: "https://www.astronomy.com/"
 teaser: "Colonial American astronomer John Winthrop was born on Dec. 19, 1714. After graduating at the top of his class from Harvard College in 1732, Winthrop became the Hollis Professor of Mathematics and Natural Philosophy there only six years later. He would hold the position for 40 years, until his …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/dec-19-1714-the-birth-of-john-winthrop-76aac15d/JohnWinthrop-square.jpg"
+image_credit: "Astronomy (Kalmbach)"
+image_license: "Source image"
+image_source_url: "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-19-1714-the-birth-of-john-winthrop/"
+image_source_label: "Astronomy (Kalmbach)"
+
 ---
 <p class="synd-byline">From <a href="https://www.astronomy.com/">Astronomy (Kalmbach)</a> &middot; December 19, 2026 &middot; via Astronomy Magazine</p>
 

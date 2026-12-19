@@ -9,6 +9,12 @@ original_url: "https://www.cbr.com/naruto-shadow-rising-manga-2027/"
 site: "https://www.cbr.com/"
 teaser: "After 12 years, Masashi Kishimoto is officially returning to Weekly Shonen Jump with a new Naruto manga."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/naruto-officially-returns-in-2027-with-new-series-by-masashi-c1e8dfc1/Naruto-Shippuden-VS-Part-1-featured-image.jpg"
+image_credit: "CBR"
+image_license: "Source image"
+image_source_url: "https://www.cbr.com/naruto-shadow-rising-manga-2027/"
+image_source_label: "CBR"
+
 ---
 <p class="synd-byline">From <a href="https://www.cbr.com/">CBR</a> &middot; December 19, 2026 &middot; via CBR (Comic Book Resources)</p>
 

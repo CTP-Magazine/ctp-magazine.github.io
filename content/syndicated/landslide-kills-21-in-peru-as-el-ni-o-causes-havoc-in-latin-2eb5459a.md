@@ -9,6 +9,12 @@ original_url: "https://www.theguardian.com/environment/2026/dec/18/landslide-kil
 site: "https://www.theguardian.com/environment/"
 teaser: "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/landslide-kills-21-in-peru-as-el-ni-o-causes-havoc-in-latin-2eb5459a/5574.jpg"
+image_credit: "The Guardian"
+image_license: "Source image"
+image_source_url: "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+image_source_label: "The Guardian"
+
 ---
 <p class="synd-byline">From <a href="https://www.theguardian.com/environment/">The Guardian</a> &middot; December 19, 2026 &middot; via The Guardian — Environment</p>
 

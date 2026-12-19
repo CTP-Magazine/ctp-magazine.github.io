@@ -9,6 +9,12 @@ original_url: "https://electrek.co/2026/12/19/i-turned-a-shipping-container-into
 site: "https://electrek.co/"
 teaser: "Shipping containers are one of the most useful pieces of international standardization of the last century, going far beyond their original intended purpose of global cargo. The rugged, watertight boxes are perfect for cheap, simple storage sheds and workshops, and the internet is full of creative …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/i-turned-a-shipping-container-into-an-off-grid-solar-powered-09cd4cce/Premature-ripening-of-bananas-during-oversea-transport-from-Ecuador-to-Egypt-due.jpg"
+image_credit: "Scot Nelson from Honolulu, Hawaii, USA"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APremature_ripening_of_bananas_during_oversea_transport_from_Ecuador_to_Egypt_due_to_high_air_temperature_in_shipping_container_%2814906550275%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://electrek.co/">Electrek</a> &middot; December 19, 2026 &middot; via Electrek</p>
 

@@ -9,6 +9,12 @@ original_url: "https://cryptopotato.com/ethereum-drops-23-proposals-from-hegota-
 site: "https://cryptopotato.com/"
 teaser: "Bittensor's validators already sign blocks with post-quantum keys, while regular wallet stay classical, backed by an emergency brake."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ethereum-drops-23-proposals-from-hegot-to-focus-on-quantum-d-1be75970/Yaroslav-Ivanov-Co-Founder-and-CVO-of-ALTA-Blockchain-Labs-in-Consensus-2024-by-.jpg"
+image_credit: "Jeremy Allenovsky"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AYaroslav_Ivanov%2C_Co-Founder_and_CVO_of_ALTA_Blockchain_Labs_in_Consensus_2024_by_CoinDesk_%2854820486293%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://cryptopotato.com/">CryptoPotato</a> &middot; December 19, 2026 &middot; via CryptoPotato</p>
 

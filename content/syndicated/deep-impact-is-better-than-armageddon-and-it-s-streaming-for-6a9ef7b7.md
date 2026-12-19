@@ -9,6 +9,12 @@ original_url: "https://www.polygon.com/deep-impact-free-streaming-tubi/"
 site: "https://www.polygon.com/"
 teaser: "The 1998 disaster movie Deep Impact is a better movie than Armageddon, check it our for free on Tubi"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/deep-impact-is-better-than-armageddon-and-it-s-streaming-for-6a9ef7b7/msddeim_ec005.jpg"
+image_credit: "Polygon (Vox Media)"
+image_license: "Source image"
+image_source_url: "https://www.polygon.com/deep-impact-free-streaming-tubi/"
+image_source_label: "Polygon (Vox Media)"
+
 ---
 <p class="synd-byline">From <a href="https://www.polygon.com/">Polygon (Vox Media)</a> &middot; December 19, 2026 &middot; via Polygon</p>
 

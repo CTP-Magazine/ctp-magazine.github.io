@@ -9,6 +9,12 @@ original_url: "https://interestingengineering.com/science/bell-frog-iridescent-s
 site: "https://interestingengineering.com/"
 teaser: "University of Newcastle researchers say the endangered green and golden bell frog has iridescent skin…"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/color-shifting-skin-frog-s-hidden-blue-thighs-changes-to-gre-2cd9a070/color-shifting-frog.jpg"
+image_credit: "Interesting Engineering"
+image_license: "Source image"
+image_source_url: "https://interestingengineering.com/science/bell-frog-iridescent-skin-discovery"
+image_source_label: "Interesting Engineering"
+
 ---
 <p class="synd-byline">From <a href="https://interestingengineering.com/">Interesting Engineering</a> &middot; December 19, 2026 &middot; via Interesting Engineering</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.amigafuture.de/app.php/newsportal/?ulg=en&news_id=436
 site: "https://www.amigafuture.de/app.php/rss_en/"
 teaser: "Author: AndreasM AmiBerry released in Version 8.6.0. Windows release binaries are signed with a Certum open source code signing certificate. See the Code signing policy: https://amiberry.com/code-signing-policy Highlights *On hosts with at least two CPU cores, 68020 to 68060 configurations at the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/amiberry-8-6-0-released-d1b84280/Amiga-3000T-motherboard-with-annotations.jpg"
+image_credit: "Podstawko"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAmiga_3000T_motherboard_with_annotations.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.amigafuture.de/app.php/rss_en/">Amiga Future</a> &middot; December 19, 2026 &middot; via Amiga Future (English)</p>
 

@@ -9,6 +9,12 @@ original_url: "https://screenrant.com/anne-hathaway-interstellar-movie-masterpie
 site: "https://screenrant.com/"
 teaser: "Anne Hathaway's acclaimed sci-fi epic is back in the streaming spotlight, and its stunning visuals and emotional storytelling remain extraordinary."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/anne-hathaway-s-sci-fi-movie-that-s-now-a-streaming-hit-on-a-77c39300/anne-hathaway-posing-for-photos-on-the-mother-mary-red-carpet.jpg"
+image_credit: "Screen Rant"
+image_license: "Source image"
+image_source_url: "https://screenrant.com/anne-hathaway-interstellar-movie-masterpiece-stream-apple-tv-december-2026/"
+image_source_label: "Screen Rant"
+
 ---
 <p class="synd-byline">From <a href="https://screenrant.com/">Screen Rant</a> &middot; December 19, 2026 &middot; via Screen Rant</p>
 

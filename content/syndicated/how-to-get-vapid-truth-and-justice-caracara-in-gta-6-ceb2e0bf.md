@@ -9,6 +9,12 @@ original_url: "https://www.thegamer.com/grand-theft-auto-6-vapid-truth-justice-c
 site: "https://www.thegamer.com/"
 teaser: "It's a gas guzzler, but it'll get you where you need to go."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-to-get-vapid-truth-and-justice-caracara-in-gta-6-ceb2e0bf/gta-6-vapid-caracara.jpg"
+image_credit: "TheGamer"
+image_license: "Source image"
+image_source_url: "https://www.thegamer.com/grand-theft-auto-6-vapid-truth-justice-caracara-guide/"
+image_source_label: "TheGamer"
+
 ---
 <p class="synd-byline">From <a href="https://www.thegamer.com/">TheGamer</a> &middot; December 19, 2026 &middot; via TheGamer</p>
 

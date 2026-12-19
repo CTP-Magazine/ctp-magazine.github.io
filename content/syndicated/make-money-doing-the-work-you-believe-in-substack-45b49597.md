@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEdWhqQ3A0b2I2
 site: "https://news.google.com/search?q=psychic&hl=en-US&gl=US&ceid=US:en"
 teaser: "357 Substack"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/make-money-doing-the-work-you-believe-in-substack-45b49597/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc-s0-w.jpg"
+image_credit: "Google News"
+image_license: "Source image"
+image_source_url: "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEdWhqQ3A0b2I2TzZyUWZZaXl0eUFSejBKd19IdXg2NGFWS21PdWh5bUVPby1sWWJSLVRMVC0tTmktbUtRa3BhSzY5OUR2MGFIOGU2SXdpVVo5THNvTlNLakxn?oc=5"
+image_source_label: "Google News"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=psychic&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 19, 2026 &middot; via Google News — psychic</p>
 

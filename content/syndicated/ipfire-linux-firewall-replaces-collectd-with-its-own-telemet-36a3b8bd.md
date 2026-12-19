@@ -9,6 +9,12 @@ original_url: "https://linuxiac.com/ipfire-linux-firewall-replaces-collectd-with
 site: "https://linuxiac.com/"
 teaser: "IPFire 2.29 Core Update 207 adds built-in telemetry, improves VPN monitoring, strengthens wireless security, and updates Pakfire."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ipfire-linux-firewall-replaces-collectd-with-its-own-telemet-36a3b8bd/ipfire229-207.jpg"
+image_credit: "Linuxiac"
+image_license: "Source image"
+image_source_url: "https://linuxiac.com/ipfire-linux-firewall-replaces-collectd-with-its-own-telemetry-engine/"
+image_source_label: "Linuxiac"
+
 ---
 <p class="synd-byline">From <a href="https://linuxiac.com/">Linuxiac</a> &middot; December 19, 2026 &middot; via Linuxiac</p>
 

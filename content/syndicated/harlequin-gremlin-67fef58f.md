@@ -9,6 +9,12 @@ original_url: "http://www.whdload.de/games/Harlequin.html"
 site: "https://whdload.de/"
 teaser: "improved: 2nd button controls added"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/harlequin-gremlin-67fef58f/Amiga-3000T-motherboard-with-annotations.jpg"
+image_credit: "Podstawko"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAmiga_3000T_motherboard_with_annotations.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://whdload.de/">WHDLoad</a> &middot; December 19, 2026 &middot; via WHDLoad</p>
 

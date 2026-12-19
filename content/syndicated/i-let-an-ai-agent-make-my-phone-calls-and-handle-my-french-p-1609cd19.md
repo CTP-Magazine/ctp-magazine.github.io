@@ -9,6 +9,12 @@ original_url: "https://dev.to/yvoolab/i-let-an-ai-agent-make-my-phone-calls-and-
 site: "https://dev.to/"
 teaser: "I live in France. French admin is famous for a reason: everything goes by phone or by letter, the letters are in legal French, and every portal wants its own account. Since July, I have handed a good part of it to an AI agent (Claude Code) running on my own computer. I say what I want. It prepares, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/i-let-an-ai-agent-make-my-phone-calls-and-handle-my-french-p-1609cd19/https-3A-2F-2Fdev-to-uploads.s3.us-east-2.amazonaws.com-2Fuploads-2Farticles-2Fz.jpg"
+image_credit: "DEV Community"
+image_license: "Source image"
+image_source_url: "https://dev.to/yvoolab/i-let-an-ai-agent-make-my-phone-calls-and-handle-my-french-paperwork-for-six-months-45e2"
+image_source_label: "DEV Community"
+
 ---
 <p class="synd-byline">From <a href="https://dev.to/">DEV Community</a> &middot; December 19, 2026 &middot; via DEV.to</p>
 

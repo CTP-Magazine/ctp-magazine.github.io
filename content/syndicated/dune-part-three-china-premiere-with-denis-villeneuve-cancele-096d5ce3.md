@@ -9,6 +9,12 @@ original_url: "https://variety.com/2026/film/news/dune-part-three-china-premiere
 site: "https://variety.com/"
 teaser: "The China premiere of \"Dune: Part Three,\" which director Denis Villeneuve had been set to attend in Beijing on Dec. 21–22, has been canceled, a day after advance screenings were pulled across the country amid a row over costume designer Jacqueline West's Dalai Lama remarks. The film's official …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/dune-part-three-china-premiere-with-denis-villeneuve-cancele-096d5ce3/Dune-2-premiere-hosted-by-SFW.jpg"
+image_credit: "MspreilsCN"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ADune_2_premiere_hosted_by_SFW.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://variety.com/">Variety</a> &middot; December 19, 2026 &middot; via Variety</p>
 

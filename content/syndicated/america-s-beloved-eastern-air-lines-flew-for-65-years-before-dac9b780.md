@@ -9,6 +9,12 @@ original_url: "https://simpleflying.com/america-beloved-eastern-air-lines-flew-6
 site: "https://simpleflying.com/"
 teaser: "The story of Eastern Air Lines from its start in the 1920s to its dismantling and liquidation."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/america-s-beloved-eastern-air-lines-flew-for-65-years-before-dac9b780/1796899984295.jpg"
+image_credit: "Simple Flying"
+image_license: "Source image"
+image_source_url: "https://simpleflying.com/america-beloved-eastern-air-lines-flew-65-years-before-shutting-down-1991/"
+image_source_label: "Simple Flying"
+
 ---
 <p class="synd-byline">From <a href="https://simpleflying.com/">Simple Flying</a> &middot; December 19, 2026 &middot; via Simple Flying</p>
 

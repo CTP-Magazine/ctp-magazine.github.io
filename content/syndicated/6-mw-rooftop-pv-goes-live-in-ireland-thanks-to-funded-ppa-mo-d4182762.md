@@ -9,6 +9,12 @@ original_url: "https://www.pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-
 site: "https://www.pv-magazine.com/"
 teaser: "Activ8 Solar Energies CEO and founder Ciaran Marron told pv magazine how the company's funded PPA model works and the projects it has funded since it was introduced in May 2026."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-mo-d4182762/mannock-drone-7-scaled-1.jpg"
+image_credit: "PV Magazine"
+image_license: "Source image"
+image_source_url: "https://www.pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-model/"
+image_source_label: "PV Magazine"
+
 ---
 <p class="synd-byline">From <a href="https://www.pv-magazine.com/">PV Magazine</a> &middot; December 19, 2026 &middot; via PV Magazine</p>
 

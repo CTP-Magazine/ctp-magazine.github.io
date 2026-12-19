@@ -9,6 +9,12 @@ original_url: "https://www.generationamiga.com/2026/12/19/capcoms-arcade-shoot-e
 site: "https://amigadex.com/"
 teaser: "DecompRecomp has brought Giga Wing 2 to Windows through a decompilation of the original Sega NAOMI arcade game. Takumi's gloriously chaotic bullet hell shooter is now available as a native Windows port, complete with higher resolutions, configurable controls and save states. What makes this project …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/capcom-s-arcade-shoot-em-up-giga-wing-2-receives-a-native-wi-89a5e5c5/Capcoms-arcade-shoot-em-up-Giga-Wing-2-receives-a-native-Windows-port-retro-gami.jpg"
+image_credit: "Amigadex"
+image_license: "Source image"
+image_source_url: "https://www.generationamiga.com/2026/12/19/capcoms-arcade-shoot-em-up-giga-wing-2-receives-a-native-windows-port/"
+image_source_label: "Amigadex"
+
 ---
 <p class="synd-byline">From <a href="https://amigadex.com/">Amigadex</a> &middot; December 19, 2026 &middot; via Amigadex</p>
 

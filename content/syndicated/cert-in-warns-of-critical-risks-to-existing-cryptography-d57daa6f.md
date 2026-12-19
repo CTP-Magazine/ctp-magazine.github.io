@@ -9,6 +9,12 @@ original_url: "https://quantumzeitgeist.com/cert-warns-critical-risks-existing/"
 site: "https://quantumzeitgeist.com/"
 teaser: "CERT-In acknowledges emerging AI threats to current cryptography, raising risks of \"Harvest Now, Decrypt Later\" attacks."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/cert-in-warns-of-critical-risks-to-existing-cryptography-d57daa6f/cert-warns-critical-risks-existing-cryptography-1200x630.jpg"
+image_credit: "Quantum Zeitgeist"
+image_license: "Source image"
+image_source_url: "https://quantumzeitgeist.com/cert-warns-critical-risks-existing/"
+image_source_label: "Quantum Zeitgeist"
+
 ---
 <p class="synd-byline">From <a href="https://quantumzeitgeist.com/">Quantum Zeitgeist</a> &middot; December 19, 2026 &middot; via Quantum Zeitgeist</p>
 

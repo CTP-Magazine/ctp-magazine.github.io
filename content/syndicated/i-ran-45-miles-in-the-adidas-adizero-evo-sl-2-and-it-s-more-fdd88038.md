@@ -9,6 +9,12 @@ original_url: "https://www.tomsguide.com/wellness/running/adidas-adizero-evo-sl-
 site: "https://www.tomsguide.com/"
 teaser: "The Adidas Adizero Evo SL 2 addressed a key problem many runners had with its popular predecessor while retaining its speedy, versatile ride."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/i-ran-45-miles-in-the-adidas-adizero-evo-sl-2-and-it-s-more-fdd88038/sCLndbmCa85tgW5gUxHaN4-2560-80.jpg"
+image_credit: "Tom's Guide"
+image_license: "Source image"
+image_source_url: "https://www.tomsguide.com/wellness/running/adidas-adizero-evo-sl-2-review"
+image_source_label: "Tom's Guide"
+
 ---
 <p class="synd-byline">From <a href="https://www.tomsguide.com/">Tom&#x27;s Guide</a> &middot; December 19, 2026 &middot; via Tom&#x27;s Guide</p>
 

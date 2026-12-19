@@ -9,6 +9,12 @@ original_url: "https://decider.com/2026/12/19/mark-wahlberg-explains-why-he-said
 site: "https://decider.com/"
 teaser: "Mark Wahlberg is back as John in the Ted universe!"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/mark-wahlberg-explains-why-he-said-yes-to-ted-animated-serie-4d351ff6/MArk-queue-and-a.jpg"
+image_credit: "Decider"
+image_license: "Source image"
+image_source_url: "https://decider.com/2026/12/19/mark-wahlberg-explains-why-he-said-yes-to-ted-animated-series-10-years-after-ted-2/"
+image_source_label: "Decider"
+
 ---
 <p class="synd-byline">From <a href="https://decider.com/">Decider</a> &middot; December 19, 2026 &middot; via Decider</p>
 

@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5famFFbVFvcVh5
 site: "https://news.google.com/search?q=climate%20change&hl=en-US&gl=US&ceid=US:en"
 teaser: "369 BBC"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/christmas-tree-growers-look-to-nature-to-beat-climate-change-acec5e76/Photograph-of-First-Lady-Betty-Ford-Attending-the-Arrival-of-the-Blue-Room-Chris.jpg"
+image_credit: "Unknown authorUnknown author or not provided"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3APhotograph_of_First_Lady_Betty_Ford_Attending_the_Arrival_of_the_Blue_Room_Christmas_Tree_to_the_White_House%2C_Accompanied_by_its_Growers_Ed_and_Mardee_Cole_of_Ed-Mar_Tree_Farm%2C_in_the_White_House_South_Driveway_-_NARA_-_6926441.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=climate%20change&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 19, 2026 &middot; via Google News — climate change</p>
 

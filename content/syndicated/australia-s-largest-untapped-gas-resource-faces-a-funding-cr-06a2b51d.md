@@ -9,6 +9,12 @@ original_url: "https://oilprice.com/Energy/Energy-General/Australias-Largest-Unt
 site: "https://oilprice.com/"
 teaser: "Woodside got its Australian North West Shelf (NWS) Project operating license extended until 2070 last year, which could allow it to process third-party gas, such as from the Browse Basin, if broader development proposals are approved. However, environmentalists are concerned over what this …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/australia-s-largest-untapped-gas-resource-faces-a-funding-cr-06a2b51d/2026-12-17_liujk90bvz.jpg"
+image_credit: "Oilprice.com"
+image_license: "Source image"
+image_source_url: "https://oilprice.com/Energy/Energy-General/Australias-Largest-Untapped-Gas-Resource-Faces-a-Funding-Crunch.html"
+image_source_label: "Oilprice.com"
+
 ---
 <p class="synd-byline">From <a href="https://oilprice.com/">Oilprice.com</a> &middot; December 19, 2026 &middot; via Oilprice.com</p>
 
