@@ -1,0 +1,17 @@
+---
+title: "Neurite orientation dispersion and density imaging reveals brain microstructural alterations in ME/CFS and long COVID"
+date: 2026-12-18T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Neuroscience"
+topic: consciousness
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fnins.2026.1986467"
+site: "https://www.frontiersin.org/journals/neuroscience/"
+teaser: "IntroductionMyalgic Encephalomyelitis/ Chronic Fatigue Syndrome (ME/CFS) and long COVID are chronic multisystem diseases with shared symptoms. Neurite Orientation Dispersion and Density Imaging (NODDI), an advanced diffusion MRI model, uses multiple compartments to provide tissue microstructural …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/neuroscience/">Frontiers Media</a> &middot; December 18, 2026 &middot; via Frontiers in Neuroscience</p>
+
+IntroductionMyalgic Encephalomyelitis/ Chronic Fatigue Syndrome (ME/CFS) and long COVID are chronic multisystem diseases with shared symptoms. Neurite Orientation Dispersion and Density Imaging (NODDI), an advanced diffusion MRI model, uses multiple compartments to provide tissue microstructural information. No previous research has directly compared these two conditions using the NODDI model. Therefore, we aim to investigate the brain tissue microstructural alteration in people living with ME/CFS and long COVID using NODDI.MethodsWe recruited 38 ME/CFS participants meeting Canadian/International Consensus Criteria (CCC/ICC), 19 long COVID participants meeting the WHO case definition, and 32 healthy controls, and excluded participants with a history of other chronic conditions. Diffusion data were acquired using a 3Tesla MRI scanner with a multi-shell protocol and pre-processed using FSL software. Free Water Fraction (FWF), Neurite Density Index (NDI) and Orientation Dispersion Index (ODI) metrics were estimated using the NODDI toolbox in MATLAB R2025b. Voxel-based statistical analysis was performed using the Statistical Parametric Mapping (SPM) toolbox version 12.ResultsVoxel-based analysis of the NODDI metrics showed that people living with ME/CFS had significantly lower FWF in the left supplementary motor area and right precentral gyrus (all p-FDR<0.05) compared with healthy controls. People living with long COVID compared to healthy controls had significantly higher NDI in the bilateral pons and midbrain (all p-FDR<0.05) and significantly lower ODI in the right middle frontal gyrus (p-FDR<0.05). Compared with long COVID, ME/CFS had significantly reduced FWF in right superior parietal lobule and right insula; and significantly reduced NDI in bilateral pons (all p-FDR<0.05) and right amygdala (p-FDR<0.05). There was no association between NODDI metrics and clinical measures after multiple comparison correction in both ME/CFS or long COVID cohorts.ConclusionNODDI-derived diffusion MRI suggests possible brain microstructural alterations in both ME/CFS and long COVID, with preliminary differences between the two conditions despite substantial symptom overlap, supporting the potential utility of advanced diffusion MRI for further investigating these disorders.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/neuroscience/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fnins.2026.1986467">Frontiers Media</a>.</p>

@@ -1,0 +1,17 @@
+---
+title: "Online dialectical behavior therapy skills training versus psychoeducation for improving emotion dysregulation in Chinese university students: a study protocol for a randomized controlled trial"
+date: 2026-12-18T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Psychiatry"
+topic: psychology-neuroscience
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fpsyt.2026.1990074"
+site: "https://www.frontiersin.org/journals/psychiatry/"
+teaser: "BackgroundEmotion dysregulation is a transdiagnostic mechanism underlying various mental health problems in university students, yet access to evidence-based psychological services remains limited. Dialectical behavior therapy skills training (DBT-ST) has shown promise in improving emotion …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/psychiatry/">Frontiers Media</a> &middot; December 18, 2026 &middot; via Frontiers in Psychiatry</p>
+
+BackgroundEmotion dysregulation is a transdiagnostic mechanism underlying various mental health problems in university students, yet access to evidence-based psychological services remains limited. Dialectical behavior therapy skills training (DBT-ST) has shown promise in improving emotion regulation. However, to our knowledge, no randomized controlled trial in a non-clinical university student population has compared a fully online, complete four-module DBT-ST program with a psychoeducation comparator matched for session frequency, duration, and group format.MethodsThis is a two-arm, parallel-group, superiority randomized controlled trial in which outcome assessment staff and data analysts are blinded to allocation; participants and facilitators are necessarily unblinded, and all outcomes are participant self-reported. A total of 100 university students aged 18–25 years with emotion dysregulation (DERS score ≥ 80) will be recruited and randomly assigned in a 1:1 ratio to either an 8-week online DBT-ST group or an active control group (psychoeducation), with the two arms matched in session frequency (once weekly), duration (90 minutes), and online group format. The primary outcome is the change in DERS total score from baseline (T0) to post-intervention (T1, week 8). Secondary outcomes include depressive symptoms (PHQ-9), anxiety symptoms (GAD-7), psychological distress (K10), sleep quality (PSQI), and emotion regulation strategies (ERQ), assessed at baseline (T0), post-intervention (T1, week 8), and at 12-week post-intervention follow-up (T2, week 20) and 24-week post-intervention follow-up (T3, week 32). Data will be analyzed using linear mixed models following the intention-to-treat principle.DiscussionThis trial will provide evidence on the additive benefit of DBT-ST over a matched psychoeducation program for Chinese university students with emotion dysregulation. If effective, the online program could inform the integration of DBT skills training into university mental health services. The trial also evaluates the feasibility, acceptability, and adherence of this online delivery format.Clinical trial registrationhttp://www.chictr.org.cn, identifier ChiCTR2600123868.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/psychiatry/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fpsyt.2026.1990074">Frontiers Media</a>.</p>

@@ -1,0 +1,17 @@
+---
+title: "What data reveals and conceals: local authority evidence gaps and circular economy leakage from fly-tipping in Scotland"
+date: 2026-12-16T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Sustainability"
+topic: environment-climate
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/frsus.2026.2015241"
+site: "https://www.frontiersin.org/journals/sustainability/"
+teaser: "Fly-tipping (illegal waste dumping) represents an uncontrolled leakage of materials from Scotland's circular economy and is presented as a substantial and measurable environmental problem. However, a systematic assessment of underlying local authority data fundamental to national estimates of …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/sustainability/">Frontiers Media</a> &middot; December 16, 2026 &middot; via Frontiers in Sustainability</p>
+
+Fly-tipping (illegal waste dumping) represents an uncontrolled leakage of materials from Scotland's circular economy and is presented as a substantial and measurable environmental problem. However, a systematic assessment of underlying local authority data fundamental to national estimates of fly-tipping has never been considered. Freedom of information requests were submitted to all 32 Scottish local authorities, with 27 full and partial responses received. Analysis focused on data coverage, comparability, and variability. Responses revealed substantial differences in how fly-tipping incidents, waste composition, incident size, costs, enforcement activity, and household bulky waste kerbside collections were recorded. Comparable data were limited with gaps observed in cost, waste type, and incident size data. Despite these constraints, several patterns emerged. Reported fly-tipping incidents generally increase over the study period, while enforcement activity increased alongside a widening gap between municipal fines issued and those reported as paid. Comparable bulky waste collection data identified marked increases in conducted uplifts in two Scottish local authorities under different local circumstances. However, the available administrative data do not permit causal attribution of these changes to single indicators. Examination of local authority records indicate that national fly-tipping estimates cannot be independently substantiated using local authority administrative data alone. Variation in waste classification systems, the use of proxy measures for incident size, and the absence of consistently recorded cost information limit confidence in national estimates concerning material composition, tonnage, and economic impacts. The findings support ongoing policy commitments to improve data quality, consistency, and monitoring capabilities. This highlights the importance of minimum data standards for fly-tipping and household bulky waste services as a precondition for tracking circularity outcomes. Effective interventions require such standards alongside waste services that reflect household constraints. Reliance on enforcement and headline estimates alone risks perpetuating fly-tipping interventions unsupported by evidence.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/sustainability/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/frsus.2026.2015241">Frontiers Media</a>.</p>

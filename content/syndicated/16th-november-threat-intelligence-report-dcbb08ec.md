@@ -1,0 +1,17 @@
+---
+title: "16th November – Threat Intelligence Report"
+date: 2026-11-16T14:44:36+00:00
+publisher: "Check Point Research"
+feed: "Check Point Research"
+topic: cybersecurity-privacy
+class: "EXCERPT + LINK"
+original_url: "https://research.checkpoint.com/2026/16th-november-threat-intelligence-report/"
+site: "https://research.checkpoint.com/"
+teaser: "For the latest discoveries in cyber research for the week of 16th November, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES TSMC, a major Taiwanese semiconductor manufacturer, has confirmed a data breach at an unnamed cloud provider that exposed information about current …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://research.checkpoint.com/">Check Point Research</a> &middot; November 16, 2026 &middot; via Check Point Research</p>
+
+<p>For the latest discoveries in cyber research for the week of 16th November, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES TSMC, a major Taiwanese semiconductor manufacturer, has confirmed a data breach at an unnamed cloud provider that exposed information about current and former employees. A hacker advertised 6.9 GB of allegedly stolen […]</p>
+
+<p class="synd-source">Originally published by <a href="https://research.checkpoint.com/">Check Point Research</a>. Read the full story at <a href="https://research.checkpoint.com/2026/16th-november-threat-intelligence-report/">Check Point Research</a>.</p>

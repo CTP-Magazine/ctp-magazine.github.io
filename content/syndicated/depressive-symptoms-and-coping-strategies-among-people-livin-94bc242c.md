@@ -1,0 +1,18 @@
+---
+title: "Depressive symptoms and coping strategies among people living with HIV in Northwestern Nigeria: A multicentre cross-sectional study"
+date: 2026-12-18T14:00:00+00:00
+publisher: "PLOS"
+feed: "PLOS Global Public Health"
+topic: medicine-biotechnology
+class: "FULL TEXT"
+original_url: "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0007330"
+site: "https://journals.plos.org/globalpublichealth/"
+teaser: "by Abubakar Abba, Maxwell Ogochukwu Adibe, Abdulmuminu Isah, Deborah Oyine Aluh, Omokhudu Idogho, Muhammad Kabir Musa, Aminu Yusuf Faragai, Kabiru Abubakar Gulma, Auwal Sani Salihu, Abubakar Idris, Abah Joseph, Sirajo Isah Ismail, Dayyabu Yusuf, Yusuf Hassan Wada Background Depression remains a …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://journals.plos.org/globalpublichealth/">PLOS</a> &middot; December 18, 2026 &middot; via PLOS Global Public Health</p>
+
+<p>by Abubakar Abba, Maxwell Ogochukwu Adibe, Abdulmuminu Isah, Deborah Oyine Aluh, Omokhudu Idogho, Muhammad Kabir Musa, Aminu Yusuf Faragai, Kabiru Abubakar Gulma, Auwal Sani Salihu, Abubakar Idris, Abah Joseph, Sirajo Isah Ismail, Dayyabu Yusuf, Yusuf Hassan Wada</p>
+Background <p>Depression remains a major mental health concern among people living with HIV/AIDS (PLWHA), with implications for treatment adherence, quality of life, and long-term health outcomes. This study assessed the interplay between depressive symptoms and coping strategies among PLWHA in Nigeria.</p> Methods <p>A cross-sectional study was conducted among PLWHA in Nigeria. Depressive symptoms were assessed using the Patient Health Questionnaire-9 (PHQ-9), while coping strategies were measured using the 28-item Brief COPE scale. Sociodemographic characteristics, prevalence of depressive symptoms, coping patterns, and correlations between coping strategies and depressive symptoms were analysed.</p> Results <p>The study found that 37.2% of PLWHA had depressive symptoms, while 3.9% reported suicidal ideation. Female respondents were significantly more likely to have depressive symptoms, with females making up 70.6% of those affected (<i>p =</i> 0.004). Common coping strategies included acceptance (60.6%), religion (60.3%), self-distraction (52.6%), and active coping (43.0%). Adaptive coping was not significantly associated with depressive symptoms (r = -0.014, p = 0.680), but maladaptive coping showed a significant positive correlation (r = 0.230, p < 0.001), especially behavioural disengagement (r = 0.250, p < 0.001), denial (r = 0.114, p = 0.001), and self-blame (r = 0.094, p = 0.006). In the adjusted analysis, female participants had significantly higher odds of depressive symptoms than male participants (AOR = 1.61, 95% CI: 1.10–2.36; p = 0.013), while the other sociodemographic factors were not independently associated with depressive symptoms.</p> Conclusion <p>More than one-third of PLWHA in this study experienced depressive symptoms, with a small but clinically important proportion reporting suicidal ideation. Female respondents were significantly more affected. Although adaptive coping strategies such as acceptance, religion, and active coping were commonly used, maladaptive coping, particularly behavioural disengagement, denial, and self-blame, was significantly associated with depressive symptoms. These highlight the need to integrate routine depression screening, suicide risk assessment, and coping-focused psychosocial support into HIV care services in Nigeria.</p>
+
+<p class="synd-source">Originally published by <a href="https://journals.plos.org/globalpublichealth/">PLOS</a>. Read the original at <a href="https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0007330">PLOS</a>.</p>

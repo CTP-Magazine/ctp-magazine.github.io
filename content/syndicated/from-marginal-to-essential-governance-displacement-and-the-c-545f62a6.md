@@ -1,0 +1,17 @@
+---
+title: "From marginal to essential: governance, displacement, and the case for equity-first climate adaptation in urban leftover spaces"
+date: 2026-11-26T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Sustainable Cities"
+topic: environment-climate
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/frsc.2026.1889411"
+site: "https://www.frontiersin.org/journals/sustainable-cities/"
+teaser: "Urban leftover spaces, including vacant lots, brownfields, railroad corridors, and roadside verges, offer opportunities for climate adaptation in low-income, high-exposure neighborhoods. Yet greening these spaces can raise housing costs and intensify displacement pressures, leaving those most …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/sustainable-cities/">Frontiers Media</a> &middot; November 26, 2026 &middot; via Frontiers in Sustainable Cities</p>
+
+Urban leftover spaces, including vacant lots, brownfields, railroad corridors, and roadside verges, offer opportunities for climate adaptation in low-income, high-exposure neighborhoods. Yet greening these spaces can raise housing costs and intensify displacement pressures, leaving those most exposed unable to retain the benefits. Understanding how governance can reconcile adaptation effectiveness with social equity is therefore essential. This systematic review of 143 empirical studies (2015–2026; 127 in the quantitative synthesis) identified five types of governance arrangement. Community-based stewardship (success rate 71%; n = 24) and hybrid network approaches (67%; n = 21) were associated with higher reported success rates than resource-rich municipal (62%; n = 28) and public-private partnership models (58%; n = 32), although these differences are descriptive and may partly reflect differences in site scale and selection rather than governance form alone. The random-effects meta-analysis of blue-green infrastructure (n = 43) yielded a pooled cooling effect of −2.8 °C (95% CI −3.3° to −2.3°; I2 = 78%), with substantial heterogeneity that limits generalization across climates and morphologies. Despite the disparity in adaptation investment, wherein affluent communities allocate 3.4 times more per square meter than low-income communities (SD = 1.2, 18 studies), greening was associated with property-value increases of 18–34% within a 500 m radius, an observed association from predominantly non-experimental designs rather than an established causal effect. Drawing on microclimate modeling, landscape ecology, and stormwater engineering evidence, the study hypothesizes, pending empirical validation, that city-wide adaptation benefits may accelerate at around 20–30% green coverage. Using a four-dimensional equity coding framework, the review found equity to be less a barrier to urban climate adaptation than a condition associated with its effective and durable delivery, an inference that the largely observational evidence supports but cannot establish causally. Institutional safeguards, tenure security, and community governance emerge as preconditions for equitable nature-based adaptation.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/sustainable-cities/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/frsc.2026.1889411">Frontiers Media</a>.</p>

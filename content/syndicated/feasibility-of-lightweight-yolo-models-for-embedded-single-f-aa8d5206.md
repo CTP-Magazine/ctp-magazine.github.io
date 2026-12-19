@@ -1,0 +1,17 @@
+---
+title: "Feasibility of lightweight YOLO models for embedded single-fiber defect detection: a case study using the FrED extrusion platform"
+date: 2026-12-18T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Robotics and AI"
+topic: technology-ai
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/frobt.2026.1913519"
+site: "https://www.frontiersin.org/journals/robotics-and-ai/"
+teaser: "This study investigates the feasibility of integrating lightweight object detection models into a low-cost fiber extrusion platform for the in-process inspection of visually identifiable fiber abnormalities. Tiny YOLOv4 and YOLOv5n were implemented on a Raspberry Pi within the Fiber Extrusion …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/robotics-and-ai/">Frontiers Media</a> &middot; December 18, 2026 &middot; via Frontiers in Robotics and AI</p>
+
+This study investigates the feasibility of integrating lightweight object detection models into a low-cost fiber extrusion platform for the in-process inspection of visually identifiable fiber abnormalities. Tiny YOLOv4 and YOLOv5n were implemented on a Raspberry Pi within the Fiber Extrusion Device (FrED), a reconfigurable manufacturing platform used for experimentation and engineering education. A custom dataset was generated directly from FrED extrusion experiments and included normal fibers, glitter-induced abnormalities, twisting-related visual patterns, and blurred images representing image-quality disturbances. The images were manually annotated, and data augmentation was applied to increase sample variability under limited-data conditions. The trained models were subsequently deployed locally on the Raspberry Pi through OpenCV-compatible inference pipelines. The experimental results demonstrated that detector behavior was strongly affected by dataset composition and task formulation. Tiny YOLOv4 and YOLOv5n produced different mean average precision (mAP) values across the evaluated configurations, while the augmented-data configuration achieved improved performance relative to the corresponding original-data configuration. An additional evaluation using 30 images not included in the training or testing subsets revealed practical issues including missed detections, multiple bounding boxes, and confusion between visually normal fibers and subtle twisting-related patterns. These results are therefore interpreted as a feasibility assessment rather than as evidence of industrial reliability, complete real-time fiber coverage, or architectural superiority. The main contribution of this work is an end-to-end framework that combines controlled physical generation of fiber abnormalities, custom dataset construction, lightweight object detection, and embedded inference within a single low-cost manufacturing platform. FrED consequently provides a practical testbed for investigating embedded artificial intelligence, computer vision, and in-process quality inspection under resource-constrained conditions while also supporting project-based exploration of advanced manufacturing technologies.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/robotics-and-ai/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/frobt.2026.1913519">Frontiers Media</a>.</p>

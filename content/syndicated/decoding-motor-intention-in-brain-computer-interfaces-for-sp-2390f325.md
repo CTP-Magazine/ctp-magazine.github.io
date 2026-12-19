@@ -1,0 +1,17 @@
+---
+title: "Decoding motor intention in brain–computer interfaces for spinal cord and peripheral nerve injury: a narrative review toward clinical translation"
+date: 2026-12-14T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Human Neuroscience"
+topic: consciousness
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fnhum.2026.1989858"
+site: "https://www.frontiersin.org/journals/human-neuroscience/"
+teaser: "Brain–computer interfaces (BCIs) are emerging as a transformative strategy to restore voluntary movement after spinal cord injury (SCI) and peripheral nerve injury (PNI) by decoding motor intention and translating it into device control or stimulation. Rapid advances in neural recording …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/human-neuroscience/">Frontiers Media</a> &middot; December 14, 2026 &middot; via Frontiers in Human Neuroscience</p>
+
+Brain–computer interfaces (BCIs) are emerging as a transformative strategy to restore voluntary movement after spinal cord injury (SCI) and peripheral nerve injury (PNI) by decoding motor intention and translating it into device control or stimulation. Rapid advances in neural recording technologies have expanded the range of available recording modalities, each characterized by distinct trade-offs in signal fidelity, invasiveness, temporal and spatial resolution, wearability and clinical feasibility. This narrative review critically compares current non-invasive and invasive technologies for motor intention decoding through the perspective of clinical translation. Electroencephalography (EEG) currently represents the most mature non-invasive modality owing to its portability, low cost, real-time decoding capability and compatibility with wearable closed-loop rehabilitation systems, whereas functional near-infrared spectroscopy (fNIRS) provides complementary hemodynamic information whose greatest value is likely to reside within hybrid recording architectures. Invasive technologies, including electrocorticography (ECoG), intracortical microelectrode arrays and endovascular interfaces, achieve the highest decoding performance. They have enabled multidimensional neuroprosthetic control, high-speed communication and brain–spine interfaces, although their broader clinical adoption remains limited by surgical burden, long-term stability and maintenance requirements. Across all decoding modalities, successful translation depends not only on decoding performance but also on wearability, user-centered design, long-term reliability, rapid calibration and integration with restorative stimulation-based therapies. Evidence in SCI is more developed than in PNI, and outcomes should distinguish device-assisted performance from sustained recovery without device support. Future progress is therefore unlikely to rely on a single decoding technology but rather on tailored and hybrid solutions selected according to specific clinical objectives and acceptable levels of invasiveness. Advancing robust, user-friendly neural interfaces, together with dedicated clinical studies, will be essential to move BCIs from experimental proof-of-concept systems toward clinically and home deployable technologies to restore voluntary motor function.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/human-neuroscience/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fnhum.2026.1989858">Frontiers Media</a>.</p>

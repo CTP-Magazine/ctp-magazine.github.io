@@ -1,0 +1,17 @@
+---
+title: "Acupuncture and brainstem-spinal motor pathways for motor rehabilitation: a bibliometric-informed scoping review with term-frequency reflexivity analysis"
+date: 2026-12-18T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Neurology"
+topic: psychology-neuroscience
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fneur.2026.2031157"
+site: "https://www.frontiersin.org/journals/neurology/"
+teaser: "BackgroundAcupuncture and electroacupuncture are widely used for motor rehabilitation after stroke and spinal cord injury, yet the brainstem-spinal pathways through which acupuncture engages motor circuitry remain incompletely defined. We mapped the evidence base linking acupuncture, …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/neurology/">Frontiers Media</a> &middot; December 18, 2026 &middot; via Frontiers in Neurology</p>
+
+BackgroundAcupuncture and electroacupuncture are widely used for motor rehabilitation after stroke and spinal cord injury, yet the brainstem-spinal pathways through which acupuncture engages motor circuitry remain incompletely defined. We mapped the evidence base linking acupuncture, brainstem/spinal pathways, and motor function from 2000 to 2026 and identified circuit-level vocabulary gaps that may guide mechanism-of-action research.MethodsRecords were retrieved from Web of Science Core Collection (WoSCC; n = 251) and PubMed/MEDLINE (n = 277) with a three-concept Boolean search and reported following PRISMA 2020 and PRISMA-ScR. After deduplication and screening, 331 records were retained for descriptive context and 249 WoSCC records formed the structural corpus. Analyses included document co-citation with Leiden community detection, keyword co-occurrence, Kleinberg burst detection, Mann-Kendall trend testing, and a four-field term-frequency reflexivity analysis verified in two tiers against independent database queries. The protocol was registered on OSF and all analyses use public code.ResultsAnnual output increased significantly over 2000–2025 (Mann-Kendall tau = 0.67, S = 217, p = 1.6 × 10^-6), with year-to-year fluctuation. Co-citation analysis (N = 127 nodes, Q = 0.55) organized the knowledge base mainly around spinal cord injury repair and functional recovery; clustering is reported as exploratory because the largest connected component was 60.6%. Functional and clinical descriptors predominated (motor function 35.7% of records; locomotion 21.7%), whereas brainstem-spinal premotor and propriospinal circuitry terms were nearly absent: propriospinal and rubrospinal recorded zero occurrences across all four indexed bibliographic fields (title, abstract, author keywords, Keywords Plus) in all 249 records, reticulospinal one (0.4%), and circuit-tracing terms in at most one record.ConclusionThe literature contains a specific, quantifiable gap in the vocabulary of brainstem-spinal premotor/propriospinal circuitry and circuit-tracing methodology. By distinguishing a bibliographic absence from a mechanism, the review reframes the field from a functional-recovery literature toward testable mechanism-of-action questions.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/neurology/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fneur.2026.2031157">Frontiers Media</a>.</p>

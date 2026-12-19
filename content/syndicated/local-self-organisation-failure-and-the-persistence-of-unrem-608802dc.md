@@ -1,0 +1,17 @@
+---
+title: "Local self-organisation failure and the persistence of unremediated pollution: a revelatory case of sub-national governance in China"
+date: 2026-12-16T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Environmental Science"
+topic: environment-climate
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fenvs.2026.2012333"
+site: "https://www.frontiersin.org/journals/environmental-science/"
+teaser: "China maintains a comprehensive environmental regulatory apparatus, yet severe illegal pollution can persist for many years in rural and peri-urban jurisdictions, even when resident complaints are logged, routine environmental monitoring is conducted, and official administrative paperwork formally …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/environmental-science/">Frontiers Media</a> &middot; December 16, 2026 &middot; via Frontiers in Environmental Science</p>
+
+China maintains a comprehensive environmental regulatory apparatus, yet severe illegal pollution can persist for many years in rural and peri-urban jurisdictions, even when resident complaints are logged, routine environmental monitoring is conducted, and official administrative paperwork formally certifies completed site remediation. This article analyses a revelatory county-level case from eastern China, in which two unlicensed workshops discharged untreated industrial chemical wastewater into farmland drainage channels for more than a decade. Water-sample records show key pollutant concentrations reaching approximately seventy-times the national Class V surface-water quality standard. Sustained villager complaints and repeated official water-quality tests consistently documented violations, yet they failed to trigger genuine substantive enforcement action. Meaningful on-the-ground remediation was only mobilised after a high-profile national media investigation triggered rapid provincial-municipal joint intervention in May 2026. We interpret this puzzling outcome as local self-organisation failure: fragmented state actors spread across multiple administrative tiers cannot spontaneously integrate available information and delegated authority to pursue shared substantive regulatory objectives. Three mutually reinforcing mechanisms together sustain a stable performative-regulation equilibrium: vertical disarticulation, where information about violations travels upward while enforceable intervention authority does not descend to front-line agencies; horizontal dis-coordination, where split regulatory competencies lack binding institutional routines for mandatory cross-agency joint action; and temporal inconsistency, where bureaucratic procedural certification becomes decoupled from real-world environmental outcome verification. This self-reproducing equilibrium can only be disrupted by exogenous increases in political salience. Central environmental-protection inspections may temporarily suppress these failure patterns, yet they generally leave deep-seated underlying institutional conditions unchanged. Drawing primarily on publicly released investigative records, this analysis pursues analytical rather than statistical generalisation.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/environmental-science/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fenvs.2026.2012333">Frontiers Media</a>.</p>
