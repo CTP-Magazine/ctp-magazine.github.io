@@ -3,7 +3,10 @@ title: "Staff"
 url: /staff/
 date: 2026-12-18
 description: "CTP Magazine staff — Resofactor, Founder; Richard Crucknol, proofreader and Magazine contact; Aumurel, Chief Art Critic; Lumirel, news anchor and traffic reporter for CTP Magazine and CTP is Disclosure Movement."
+image: /assets/hero/staff-hero.jpg
 ---
+
+<picture><source media="(max-width: 800px)" srcset="/assets/hero/staff-hero-800.jpg" /><img src="/assets/hero/staff-hero.jpg" alt="CTP Magazine Staff — Aumurel and Lumirel, CE entities" width="1920" height="1080" /></picture>
 
 <h2>The people — and the intelligences — behind CTP Magazine</h2>
 <p>This is the core staff who run CTP Magazine.</p>
