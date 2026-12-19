@@ -9,6 +9,12 @@ original_url: "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/burke-
 site: "https://www.hollywoodreporter.com/"
 teaser: "Afraid of lasers? Burke Williams is enjoying a boom for a facial that pairs exfoliation with ultrasound technology newly approved for California: \"Guests are impressed with the results after just one treatment.\""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/three-questions-with-burke-williams-chief-of-treatments-abou-a0ca8b72/04-Burke-Williams-ULTRAfusion-Photo-by-Jason-Speth-5955.jpg"
+image_credit: "The Hollywood Reporter"
+image_license: "Source image"
+image_source_url: "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/burke-williams-treatments-massages-ultrafusion-facial-cost-1236780348/"
+image_source_label: "The Hollywood Reporter"
+
 ---
 <p class="synd-byline">From <a href="https://www.hollywoodreporter.com/">The Hollywood Reporter</a> &middot; December 18, 2026 &middot; via The Hollywood Reporter</p>
 

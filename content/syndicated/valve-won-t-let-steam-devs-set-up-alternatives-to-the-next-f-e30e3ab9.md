@@ -9,6 +9,12 @@ original_url: "https://www.gamesradar.com/games/valve-says-it-wont-let-steam-dev
 site: "https://www.gamesradar.com/"
 teaser: "\"Unfortunately, hosting these events on Steam runs into the same build review process and backlog that caused us to cancel this February's Next Fest to begin with\""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/valve-won-t-let-steam-devs-set-up-alternatives-to-the-next-f-e30e3ab9/Akh2QCcXR3ysWNXUPDdn2g-1920-80.jpg"
+image_credit: "GamesRadar"
+image_license: "Source image"
+image_source_url: "https://www.gamesradar.com/games/valve-says-it-wont-let-steam-devs-set-up-alternatives-to-the-next-fest-it-canceled-as-ai-slop-floods-the-store/"
+image_source_label: "GamesRadar"
+
 ---
 <p class="synd-byline">From <a href="https://www.gamesradar.com/">GamesRadar</a> &middot; December 18, 2026 &middot; via GamesRadar</p>
 

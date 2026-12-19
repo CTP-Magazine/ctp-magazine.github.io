@@ -9,6 +9,12 @@ original_url: "https://yro.slashdot.org/story/26/12/19/0052204/us-special-forces
 site: "https://slashdot.org/"
 teaser: "A federal jury has convicted U.S. Army Special Forces soldier Gannon Ken Van Dyke of wire fraud in the first insider trading prosecution involving a prediction market. He was acquitted of four other charges, including \"unlawful use of confidential government information, theft of nonpublic …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/us-special-forces-soldier-arrested-for-polymarket-bets-acqui-51ce757a/court_64.jpg"
+image_credit: "Slashdot"
+image_license: "Source image"
+image_source_url: "https://yro.slashdot.org/story/26/12/19/0052204/us-special-forces-soldier-arrested-for-polymarket-bets-acquitted-of-most-charges?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+image_source_label: "Slashdot"
+
 ---
 <p class="synd-byline">From <a href="https://slashdot.org/">Slashdot</a> &middot; December 19, 2026 &middot; via Slashdot</p>
 

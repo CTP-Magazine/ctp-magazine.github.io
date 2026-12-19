@@ -9,6 +9,12 @@ original_url: "https://www.dualshockers.com/viture-phantom-beast-xr-glasses-revi
 site: "https://www.dualshockers.com/"
 teaser: "I got to watch The Game Awards in good company this year. S-GAME Studio 's 2114 won Best Action Game despite having stiff competition, on top of being a runner-up for Game of the Year and three other categories. Great games getting awards is nothing new, but the difference between this year and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/viture-phantom-beast-xr-glasses-review-e31b7cfd/6be909898b87aa1f-viture-phantom-beast-xr-glasses-03.jpg"
+image_credit: "DualShockers"
+image_license: "Source image"
+image_source_url: "https://www.dualshockers.com/viture-phantom-beast-xr-glasses-review/"
+image_source_label: "DualShockers"
+
 ---
 <p class="synd-byline">From <a href="https://www.dualshockers.com/">DualShockers</a> &middot; December 19, 2026 &middot; via DualShockers</p>
 

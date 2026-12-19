@@ -9,6 +9,12 @@ original_url: "https://www.digitaltrends.com/social-media/x-money-is-finally-ope
 site: "https://www.digitaltrends.com/"
 teaser: "X Money made its debut in July and now lets everyone in the US sign up for the payment service."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/x-money-is-finally-open-to-all-us-users-you-don-t-need-x-pre-47b2021e/X-Money-featured.jpg"
+image_credit: "Digital Trends"
+image_license: "Source image"
+image_source_url: "https://www.digitaltrends.com/social-media/x-money-is-finally-open-to-all-us-users-x-premium-not-needed/"
+image_source_label: "Digital Trends"
+
 ---
 <p class="synd-byline">From <a href="https://www.digitaltrends.com/">Digital Trends</a> &middot; December 18, 2026 &middot; via Digital Trends</p>
 

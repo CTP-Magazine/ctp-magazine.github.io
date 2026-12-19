@@ -9,6 +9,12 @@ original_url: "https://screenrant.com/the-ark-stargate-creator-space-sci-fi-seri
 site: "https://screenrant.com/"
 teaser: "Stargate co-creator Dean Devlin's 36-episode space sci-fi series The Ark delivers a masterclass in suspense through its deep-space survival story."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/stargate-co-creator-s-36-part-space-sci-fi-epic-is-a-masterc-ecaa8fc3/the-ark-tiana-upcheva.jpg"
+image_credit: "Screen Rant"
+image_license: "Source image"
+image_source_url: "https://screenrant.com/the-ark-stargate-creator-space-sci-fi-series-masterclass-suspense/"
+image_source_label: "Screen Rant"
+
 ---
 <p class="synd-byline">From <a href="https://screenrant.com/">Screen Rant</a> &middot; December 18, 2026 &middot; via Screen Rant</p>
 

@@ -9,6 +9,12 @@ original_url: "https://deadline.com/2026/12/viu-microdrama-judian-group-hongzhou
 site: "https://deadline.com/"
 teaser: "Pan-regional streamer Viu is expanding its slate of premium microdramas and mid-form dramas through collaborations with Chinese studios Judian Group and Hongzhou Film and Television Culture. The Hong Kong-based streamer will roll out 20 exclusive original mid-form productions starting January 2027, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/viu-expands-microdrama-slate-through-deals-with-china-s-judi-8a871178/Trial-Marriage-Maid.jpg"
+image_credit: "Deadline"
+image_license: "Source image"
+image_source_url: "https://deadline.com/2026/12/viu-microdrama-judian-group-hongzhou-culture-1237254107/"
+image_source_label: "Deadline"
+
 ---
 <p class="synd-byline">From <a href="https://deadline.com/">Deadline</a> &middot; December 18, 2026 &middot; via Deadline</p>
 

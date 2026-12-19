@@ -9,6 +9,12 @@ original_url: "https://www.phoronix.com/news/Wine-12.0-rc3-Released"
 site: "https://www.phoronix.com/rss.php/"
 teaser: "Wine 12.0 is one step closer to releasing with today's Wine 12.0-rc3 test candidate…"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/wine-12-0-rc3-brings-50-bug-fixes-including-for-a-19-year-ol-551e85ac/Strinova-prohibited-software-and-hardware.jpg"
+image_credit: "iDreamSky"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AStrinova_prohibited_software_and_hardware.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.phoronix.com/rss.php/">Phoronix</a> &middot; December 18, 2026 &middot; via Phoronix</p>
 

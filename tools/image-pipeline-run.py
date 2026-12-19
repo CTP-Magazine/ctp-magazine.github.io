@@ -5,6 +5,14 @@ Resofactor's absolute order: never hundreds of imageless articles
 again, images must go into articles. This is the self-healing path
 that does NOT depend on a GitHub Actions media-push token:
 
+  0. Sync content/syndicated/*.md + tools/image-log.json from the
+     live repo (Dec 19, 2026 root cause: Actions had 9,475 pages,
+     this local tree had 2,057 — the pipeline reported 5 imageless
+     while the homepage top cards had no images), and materialise
+     a .md page for the newest imageless articles.json entries
+     that have none (aggregate.py takes 25/feed, fetch-feeds.py
+     only 3/feed, so high-volume-feed entries otherwise never get
+     a page and can never get an image).
   1. Snapshot counts (imageless .md, articles.json entries/images).
   2. Run fetch-images.py --batch N (relevance gate; topic pool
      disabled; feed logos rejected; UFO/UAP strict).
@@ -21,7 +29,8 @@ counts would drop, media push/verify fails, or Magazine push fails.
 Run by the Muse cron `magazine-daily-image-fetch` (06:00 ET) and
 manually for backfill:  python3 tools/image-pipeline-run.py --batch 400
 """
-import argparse, json, os, re, subprocess, sys, time, urllib.request
+import argparse, hashlib, html, json, os, re, shutil, subprocess, sys
+import tempfile, time, urllib.request
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent
@@ -44,9 +53,149 @@ def counts(entries):
 
 
 def fetch_live_index():
-    req = urllib.request.Request(LIVE_INDEX, headers={"User-Agent": "CTP-Magazine/1.0"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.load(r)
+    # Retry: Dec 19, 2026 run died on IncompleteRead (3.0MB of
+    # 8.3MB) AFTER media push+verify, stranding 377 attached
+    # images unpushed to the Magazine repo.
+    last = None
+    for attempt in range(5):
+        try:
+            # curl, not urllib: urllib truncates this 8.3MB file at
+            # ~2.9MB through the proxy (Dec 19, 2026, repeatedly);
+            # curl downloads it whole.
+            out = subprocess.run(
+                ["curl", "-sf", "--max-time", "120", LIVE_INDEX],
+                capture_output=True, timeout=150, check=True)
+            return json.loads(out.stdout)
+        except Exception as e:  # noqa: BLE001
+            last = e
+            time.sleep(5 * (attempt + 1))
+    raise last
+
+
+def slugify(title, link):
+    base = re.sub(r"[^a-z0-9]+", "-", (title or "").lower()).strip("-")
+    base = re.sub(r"-+", "-", base)[:60].strip("-") or "story"
+    return f"{base}-{hashlib.md5(link.encode('utf-8')).hexdigest()[:8]}"
+
+
+def _yaml_str(v):
+    return '"' + str(v or "").replace("\\", "\\\\").replace('"', '\\"') \
+        .replace("\n", " ") + '"'
+
+
+def materialise_md(entry, path):
+    """Write a syndicated .md page from an articles.json entry.
+
+    Only used when the live repo has no page for the entry (the
+    aggregate 25/feed vs fetch-feeds 3/feed gap). Excerpt + link
+    back, exactly the clearance class the entry already carries.
+    """
+    title = entry.get("title", "")
+    link = entry.get("link", "")
+    publisher = entry.get("publisher") or entry.get("source") or ""
+    feed = entry.get("feed") or publisher
+    topic = re.sub(r"[^a-z0-9]+", "-",
+                   (entry.get("topic") or "").lower()).strip("-") \
+        or "science-the-future"
+    excerpt = (entry.get("excerpt") or "").strip()
+    teaser = re.sub(r"\s+", " ", excerpt)[:300]
+    paras = [p.strip() for p in excerpt.split("\n\n") if p.strip()] \
+        or [title]
+    body = "\n\n".join(f"<p>{html.escape(p)}</p>" for p in paras)
+    date = entry.get("date") or ""
+    try:
+        from datetime import datetime, timezone
+        date = datetime.fromisoformat(
+            str(date).replace("Z", "+00:00")).astimezone(
+            timezone.utc).isoformat()
+    except Exception:
+        pass
+    text = (
+        "---\n"
+        f"title: {_yaml_str(title)}\n"
+        f"date: {date}\n"
+        f"publisher: {_yaml_str(publisher)}\n"
+        f"feed: {_yaml_str(feed)}\n"
+        f"topic: {topic}\n"
+        f"class: {_yaml_str('EXCERPT + LINK')}\n"
+        f"original_url: {_yaml_str(link)}\n"
+        f"teaser: {_yaml_str(teaser)}\n"
+        "draft: false\n"
+        "---\n"
+        f'<p class="synd-byline">From {html.escape(publisher)}'
+        f" &middot; via {html.escape(feed)}</p>\n\n"
+        f"{body}\n\n"
+        f'<p class="synd-source">Originally published by '
+        f"{html.escape(publisher)}. Read the full story at "
+        f'<a href="{html.escape(link, quote=True)}">'
+        f"{html.escape(publisher)}</a>.</p>\n")
+    path.write_text(text, encoding="utf-8")
+
+
+def sync_batch_pages(live_entries, batch):
+    """Ensure a local .md exists for the newest imageless entries.
+
+    Dec 19, 2026 root cause: this local tree held 2,057 syndicated
+    pages while Actions had written 9,475 to the live repo, so the
+    pipeline saw 5 imageless pages and declared success while the
+    homepage's newest cards (blanked by aggregate.py for uncleared
+    publishers) had no image. For each of the newest `batch`
+    imageless index entries with no local page: download the live
+    page if the repo has one, else materialise it from the index
+    entry. Returns (materialised_paths, synced_count).
+    """
+    import base64, concurrent.futures
+    sys.path.insert(0, str(Path.home() / "workspace"))
+    import push_files as pf
+
+    def _ts(e):
+        # Parse, don't string-sort: entries carry mixed UTC offsets
+        # (Ibn Arabi 2026-12-18T19:42-08:00 is NEWER than the
+        # 2026-12-19T02:58Z DEV.to entry above it on the homepage,
+        # which sorts by parsed date in articles.js).
+        try:
+            from datetime import datetime
+            return datetime.fromisoformat(
+                str(e.get("date", "")).replace("Z", "+00:00")).timestamp()
+        except Exception:
+            return 0
+    todo = []
+    for e in sorted(live_entries, key=_ts, reverse=True):
+        if e.get("image") or not e.get("link") or not e.get("title"):
+            continue
+        slug = slugify(e["title"], e["link"])
+        if (SYND / f"{slug}.md").exists():
+            continue
+        todo.append((slug, e))
+        if len(todo) >= batch:
+            break
+    if not todo:
+        print("sync: newest imageless entries all have local pages")
+        return [], 0
+
+    def fetch(item):
+        slug, e = item
+        try:
+            r = pf.api("/repos/CTP-Magazine/ctp-magazine.github.io"
+                       f"/contents/content/syndicated/{slug}.md")
+            return slug, e, base64.b64decode(r["content"])
+        except Exception:
+            return slug, e, None
+
+    materialised, synced = [], 0
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+        for slug, e, data in ex.map(fetch, todo):
+            path = SYND / f"{slug}.md"
+            if data:
+                path.write_bytes(data)
+                synced += 1
+            else:
+                materialise_md(e, path)
+                materialised.append(path)
+    print(f"sync: {synced} live pages downloaded, "
+          f"{len(materialised)} pages materialised from index "
+          f"(newest {len(todo)} imageless entries)")
+    return materialised, synced
 
 
 def head_ok(url):
@@ -107,8 +256,9 @@ def main():
                     help="also push pipeline code files")
     args = ap.parse_args()
 
-    before_imageless = imageless()
     live_before = fetch_live_index()
+    materialised, _synced = sync_batch_pages(live_before, args.batch)
+    before_imageless = imageless()
     print(f"BEFORE imageless_md={len(before_imageless)} "
           f"index={counts(live_before)}")
 
@@ -269,7 +419,8 @@ def main():
         json.dumps(live, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"index merged={merged} counts {counts(live_before)}->{counts(live)}")
 
-    files = [str(md.relative_to(BASE)) for md in changed] + \
+    files = sorted({str(md.relative_to(BASE))
+                    for md in changed + materialised}) + \
             ["articles.json", "tools/image-log.json"]
     if args.push_code:
         files += ["tools/fetch-images.py", "tools/fetch-feeds.py",

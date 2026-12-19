@@ -9,6 +9,12 @@ original_url: "https://theplaylist.net/justin-timberlake-documentary-fisher-stev
 site: "https://theplaylist.net/"
 teaser: "21782179 You may have noticed Justin Timberlake getting absolutel y roasted on social media this week. Since the premiere of Apple TV's \"Timberlake,\" a four-part documentary chronicling the singer's life and career, audiences have accused the former *NSYNC frontman of being narcissistic, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/timberlake-fisher-stevens-defends-justin-timberlake-against-92489750/ABC-TV-studio-at-Sandy-Bay-Road-Hobart-AB713-1-8232-.jpg"
+image_credit: "Education Department (TA63)"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AABC-TV_studio_at_Sandy_Bay_Road%2C_Hobart_%28AB713-1-8232%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://theplaylist.net/">The Playlist</a> &middot; December 19, 2026 &middot; via The Playlist</p>
 

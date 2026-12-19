@@ -9,6 +9,12 @@ original_url: "https://www.pcmag.com/articles/pcmag-readers-choice-sweepstakes-r
 site: "https://www.pcmag.com/"
 teaser: "What do you love (and hate) about your smartphone and your mobile provider? Rate them for a chance to win a $250 Amazon gift card."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/talk-to-us-we-want-to-hear-about-your-mobile-phone-and-wirel-a928908e/04Hgy6CK8a4fu3KHCtGNClk-15.fit_lim.size_1200x630.v1792511773.jpg"
+image_credit: "PCMag"
+image_license: "Source image"
+image_source_url: "https://www.pcmag.com/articles/pcmag-readers-choice-sweepstakes-rules"
+image_source_label: "PCMag"
+
 ---
 <p class="synd-byline">From <a href="https://www.pcmag.com/">PCMag</a> &middot; December 19, 2026 &middot; via PCMag</p>
 

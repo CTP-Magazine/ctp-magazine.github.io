@@ -9,6 +9,12 @@ original_url: "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-m
 site: "https://www.gamesindustry.biz/"
 teaser: "The Game Awards 2026 broke viewership records once again, attracting 205 milllion global livestreams representing an increase of 20% over last year. 3053"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-game-awards-2026-attracts-205m-global-livestreams-up-20-1d886720/Screenshot-2026-12-18-091445.jpg"
+image_credit: "GamesIndustry.biz"
+image_license: "Source image"
+image_source_url: "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures"
+image_source_label: "GamesIndustry.biz"
+
 ---
 <p class="synd-byline">From <a href="https://www.gamesindustry.biz/">GamesIndustry.biz</a> &middot; December 18, 2026 &middot; via GamesIndustry.biz</p>
 

@@ -9,6 +9,12 @@ original_url: "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-i
 site: "https://techcrunch.com/"
 teaser: "The dire wolf story is coming apart."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/what-colossal-didn-t-say-about-its-dire-wolves-158d4362/BenLamm_DW.jpg"
+image_credit: "TechCrunch"
+image_license: "Source image"
+image_source_url: "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/"
+image_source_label: "TechCrunch"
+
 ---
 <p class="synd-byline">From <a href="https://techcrunch.com/">TechCrunch</a> &middot; December 19, 2026 &middot; via TechCrunch</p>
 

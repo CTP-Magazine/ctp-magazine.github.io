@@ -9,6 +9,12 @@ original_url: "https://www.ign.com/articles/professor-layton-and-the-new-world-o
 site: "https://feeds.ign.com/ign/all/"
 teaser: "A brain teasing revival that's enjoyable, but doesn't quite live up to its legacy."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/professor-layton-and-the-new-world-of-steam-review-5b65f3b9/layton-br-1797036824394.jpg"
+image_credit: "IGN"
+image_license: "Source image"
+image_source_url: "https://www.ign.com/articles/professor-layton-and-the-new-world-of-steam-review"
+image_source_label: "IGN"
+
 ---
 <p class="synd-byline">From <a href="https://feeds.ign.com/ign/all/">IGN</a> &middot; December 19, 2026 &middot; via IGN</p>
 

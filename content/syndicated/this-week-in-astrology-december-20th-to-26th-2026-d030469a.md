@@ -9,6 +9,12 @@ original_url: "https://cafeastrology.com/this-week-astrology-december-20-26-2026
 site: "https://cafeastrology.com/"
 teaser: "This Week in Astrology: December 20-26, 2026 December 20th to 26th, 2026 On this Page: This week's Moon phase Planets in signs and by aspect Retrogrades This week's astrology calendar Timing with the Moon Romance & Relationship Report Daily Trends The Full MOON occurs on Wednesday, December 23rd, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/this-week-in-astrology-december-20th-to-26th-2026-d030469a/default.jpg"
+image_credit: "Cafe Astrology"
+image_license: "Source image"
+image_source_url: "https://cafeastrology.com/this-week-astrology-december-20-26-2026/"
+image_source_label: "Cafe Astrology"
+
 ---
 <p class="synd-byline">From <a href="https://cafeastrology.com/">Cafe Astrology</a> &middot; December 19, 2026 &middot; via Cafe Astrology</p>
 

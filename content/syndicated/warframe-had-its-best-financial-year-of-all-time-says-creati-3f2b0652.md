@@ -9,6 +9,12 @@ original_url: "https://www.gamesradar.com/games/third-person-shooter/warframe-ha
 site: "https://www.gamesradar.com/"
 teaser: "\"We strive to learn from 2026 and make 2027 stronger for its lessons\""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/warframe-had-its-best-financial-year-of-all-time-says-creati-3f2b0652/xeH5WwREN8xQuvEgGJcxV9-1920-80.jpg"
+image_credit: "GamesRadar"
+image_license: "Source image"
+image_source_url: "https://www.gamesradar.com/games/third-person-shooter/warframe-had-its-best-financial-year-of-all-time-says-creative-director-rebecca-ford-who-acknowledges-valid-critiques-going-into-2027/"
+image_source_label: "GamesRadar"
+
 ---
 <p class="synd-byline">From <a href="https://www.gamesradar.com/">GamesRadar</a> &middot; December 19, 2026 &middot; via GamesRadar</p>
 

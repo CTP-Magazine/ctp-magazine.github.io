@@ -9,6 +9,12 @@ original_url: "https://www.pushsquare.com/features/talking-point-what-are-you-pl
 site: "https://www.pushsquare.com/"
 teaser: "Like the white winged dove. It's the last WAYP before Xmas, so let's make this a very special issue. I'm sure some of you will have already finished work for the year, but if you haven't, I hope you have time to relax and enjoy some games this weekend. Graham Banas Now that classes are over, I've …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/talking-point-what-are-you-playing-this-weekend-issue-663-393523bf/1280x720.jpg"
+image_credit: "Push Square"
+image_license: "Source image"
+image_source_url: "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-663"
+image_source_label: "Push Square"
+
 ---
 <p class="synd-byline">From <a href="https://www.pushsquare.com/">Push Square</a> &middot; December 19, 2026 &middot; via Push Square</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.laphamsquarterly.org/roundtable/song-lost-world"
 site: "https://www.laphamsquarterly.org/"
 teaser: "Seven theses on resistance."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/song-of-a-lost-world-edd8cbcd/pieter-bruegelteaser.jpg"
+image_credit: "Lapham's Quarterly"
+image_license: "Source image"
+image_source_url: "https://www.laphamsquarterly.org/roundtable/song-lost-world"
+image_source_label: "Lapham's Quarterly"
+
 ---
 <p class="synd-byline">From <a href="https://www.laphamsquarterly.org/">Lapham&#x27;s Quarterly</a> &middot; via Lapham&#x27;s Quarterly</p>
 

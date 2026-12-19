@@ -9,6 +9,12 @@ original_url: "https://lifeboat.com/blog/2026/12/rock2-inhibitor-belumosudil-sup
 site: "https://lifeboat.com/blog/"
 teaser: "Division of Hematology-Oncology, Feinberg School of Medicine, Northwestern University, Chicago, Illinois, USA. 2Robert H. Lurie Comprehensive Cancer Center, Chicago, Illinois, USA. Address for correspondence: Thao D. Pham, 303 E. Superior Ave., Lurie 3–105, Chicago, Illinois 60,611, USA. Phone: …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/rock2-inhibitor-belumosudil-suppresses-m2-macrophage-polariz-08aea73c/rock2-inhibitor-belumosudil-suppresses-m2-macrophage-polarization-induced-by-kra.jpg"
+image_credit: "Lifeboat Foundation"
+image_license: "Source image"
+image_source_url: "https://lifeboat.com/blog/2026/12/rock2-inhibitor-belumosudil-suppresses-m2-macrophage-polarization-induced-by-kras-inhibitor-resistant-cancer-cells-and-overcomes-resistance-to-kras-inhibition-in-vivo"
+image_source_label: "Lifeboat Foundation"
+
 ---
 <p class="synd-byline">From <a href="https://lifeboat.com/blog/">Lifeboat Foundation</a> &middot; December 18, 2026 &middot; via Lifeboat Foundation</p>
 

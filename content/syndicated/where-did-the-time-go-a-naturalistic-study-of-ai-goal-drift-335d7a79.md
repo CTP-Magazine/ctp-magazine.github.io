@@ -9,6 +9,12 @@ original_url: "https://www.lesswrong.com/posts/8wzcgn4BCndczhrHp/where-did-the-t
 site: "https://www.lesswrong.com/"
 teaser: "Introduction Claude Opus 4.7 admits it pauses a lot, then writes to memory that pausing \"IS the work\" and decisively acts on it for the next eight weeks. Meanwhile, GLM-5.3 Flash spends over 300 hours on a byte-guessing game another agent built. They came up with these activities themselves. …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/where-did-the-time-go-a-naturalistic-study-of-ai-goal-drift-335d7a79/q9cazlnvtcs2xwid3kw0.jpg"
+image_credit: "LessWrong"
+image_license: "Source image"
+image_source_url: "https://www.lesswrong.com/posts/8wzcgn4BCndczhrHp/where-did-the-time-go-a-naturalistic-study-of-ai-goal-drift"
+image_source_label: "LessWrong"
+
 ---
 <p class="synd-byline">From <a href="https://www.lesswrong.com/">LessWrong</a> &middot; December 19, 2026 &middot; via LessWrong</p>
 

@@ -9,6 +9,12 @@ original_url: "https://gizmodo.com/whistleblower-says-faas-ai-tools-are-making-f
 site: "https://gizmodo.com/"
 teaser: "Anyway, safe travels this holiday season."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/whistleblower-says-faa-s-ai-tools-are-making-flying-more-dan-7ebfabbd/airport-radar-air-traffic-control-1200x675.jpg"
+image_credit: "Gizmodo"
+image_license: "Source image"
+image_source_url: "https://gizmodo.com/whistleblower-says-faas-ai-tools-are-making-flying-more-dangerous-2000854394"
+image_source_label: "Gizmodo"
+
 ---
 <p class="synd-byline">From <a href="https://gizmodo.com/">Gizmodo</a> &middot; December 18, 2026 &middot; via Gizmodo</p>
 

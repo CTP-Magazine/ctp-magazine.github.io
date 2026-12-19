@@ -9,6 +9,12 @@ original_url: "https://fedoramagazine.org/snow-and-santa-on-fedora-linux-install
 site: "https://fedoramagazine.org/"
 teaser: "As the holiday season arrives, your Fedora Linux desktop can join in the festivities too. If you are looking for a lightweight, fun, and completely open-source way to bring falling snow, Santa Claus, and winter cheer to your screen while you work or browse, there are two very simple solutions to …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/snow-and-santa-on-fedora-linux-installing-xsnow-and-gnomelet-53d49a42/xsnow.jpg"
+image_credit: "Fedora Magazine"
+image_license: "Source image"
+image_source_url: "https://fedoramagazine.org/snow-and-santa-on-fedora-linux-installing-xsnow-and-gnomelets/"
+image_source_label: "Fedora Magazine"
+
 ---
 <p class="synd-byline">From <a href="https://fedoramagazine.org/">Fedora Magazine</a> &middot; December 18, 2026 &middot; via Fedora Magazine</p>
 
