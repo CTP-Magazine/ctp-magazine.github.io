@@ -9,6 +9,12 @@ original_url: "https://cryptobriefing.com/tesla-and-spacex-arent-merging-reports
 site: "https://cryptobriefing.com/"
 teaser: "Read this story on 2478. Summaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: 2479"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/tesla-and-spacex-aren-t-merging-reports-say-d682eebe/Yaroslav-Ivanov-Co-Founder-and-CVO-of-ALTA-Blockchain-Labs-in-Consensus-2024-by-.jpg"
+image_credit: "Jeremy Allenovsky"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AYaroslav_Ivanov%2C_Co-Founder_and_CVO_of_ALTA_Blockchain_Labs_in_Consensus_2024_by_CoinDesk_%2854820486293%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://cryptobriefing.com/">Crypto Briefing</a> &middot; December 18, 2026 &middot; via Crypto Briefing</p>
 

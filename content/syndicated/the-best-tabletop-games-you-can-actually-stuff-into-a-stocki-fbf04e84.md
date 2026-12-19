@@ -9,6 +9,12 @@ original_url: "https://www.ign.com/articles/best-tabletop-games-for-stocking-stu
 site: "https://feeds.ign.com/ign/all/"
 teaser: "Tis the season for gift giving. As more and more types of media are going the way of digital only, board games and card games are still delight options to get someone, or fill out a stocking with. Whether you are looking for just a game to gather around the table to play with family or that \"one …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-best-tabletop-games-you-can-actually-stuff-into-a-stocki-fbf04e84/tabletop-stocking-stuffers-1797550257361.jpg"
+image_credit: "IGN"
+image_license: "Source image"
+image_source_url: "https://www.ign.com/articles/best-tabletop-games-for-stocking-stuffers"
+image_source_label: "IGN"
+
 ---
 <p class="synd-byline">From <a href="https://feeds.ign.com/ign/all/">IGN</a> &middot; December 18, 2026 &middot; via IGN</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.indiewire.com/features/craft/michael-editor-craft-rou
 site: "https://www.indiewire.com/"
 teaser: "At IndieWire's recent Craft Roundtables, John Ottoman recalled the legal problems that dramatically changed the movie he thought he was cutting."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-michael-editor-explains-how-he-kept-audiences-engaged-af-e27eb598/RP_B8568.jpg"
+image_credit: "IndieWire"
+image_license: "Source image"
+image_source_url: "https://www.indiewire.com/features/craft/michael-editor-craft-roundtables-1235237695/"
+image_source_label: "IndieWire"
+
 ---
 <p class="synd-byline">From <a href="https://www.indiewire.com/">IndieWire</a> &middot; December 18, 2026 &middot; via IndieWire</p>
 

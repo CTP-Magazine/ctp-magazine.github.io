@@ -9,6 +9,12 @@ original_url: "https://www.firstshowing.net/2026/watch-michael-b-jordan-meets-st
 site: "https://www.firstshowing.net/"
 teaser: "\"All art starts as a dream… And those dreams fill our streets, live in our movie screens, they play in our ears. We're surrounded by them 24/7.\" Amazon MGM debuted a new featurette to promote the movie The Thomas Crown Affair, the third version of the sneaky heist story. IMAX teamed up with …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/watch-michael-b-jordan-teaches-students-for-thomas-crown-aff-93de11cd/mbjthomascrownimaxstudentw1.jpg"
+image_credit: "FirstShowing.net"
+image_license: "Source image"
+image_source_url: "https://www.firstshowing.net/2026/watch-michael-b-jordan-meets-students-for-the-thomas-crown-affair/"
+image_source_label: "FirstShowing.net"
+
 ---
 <p class="synd-byline">From <a href="https://www.firstshowing.net/">FirstShowing.net</a> &middot; December 17, 2026 &middot; via FirstShowing.net</p>
 

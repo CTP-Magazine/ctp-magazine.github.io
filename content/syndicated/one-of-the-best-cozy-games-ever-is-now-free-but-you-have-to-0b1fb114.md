@@ -9,6 +9,12 @@ original_url: "https://www.dualshockers.com/one-of-the-best-cozy-games-ever-is-n
 site: "https://www.dualshockers.com/"
 teaser: "My Time at Sandrock is seriously cozy joy, especially when you can snag it for free! Hop onto Epic to do just that."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/one-of-the-best-cozy-games-ever-is-now-free-but-you-have-to-0b1fb114/my-time-at-sandrock-characters.jpg"
+image_credit: "DualShockers"
+image_license: "Source image"
+image_source_url: "https://www.dualshockers.com/one-of-the-best-cozy-games-ever-is-now-free-but-you-have-to-be-quick/"
+image_source_label: "DualShockers"
+
 ---
 <p class="synd-byline">From <a href="https://www.dualshockers.com/">DualShockers</a> &middot; December 18, 2026 &middot; via DualShockers</p>
 

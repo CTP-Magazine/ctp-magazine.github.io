@@ -9,6 +9,12 @@ original_url: "https://news.slashdot.org/story/26/12/17/1740259/us-population-gr
 site: "https://slashdot.org/"
 teaser: "An anonymous reader quotes a report from The New York Times: The American population grew at the slowest rate in history, new federal numbers show, driven by the Trump administration's sweeping crackdown on immigration. For the first time since the 1930s, more people left the country than arrived, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/us-population-grows-at-lowest-rate-in-history-census-numbers-443074fe/usa_64.jpg"
+image_credit: "Slashdot"
+image_license: "Source image"
+image_source_url: "https://news.slashdot.org/story/26/12/17/1740259/us-population-grows-at-lowest-rate-in-history-census-numbers-show?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+image_source_label: "Slashdot"
+
 ---
 <p class="synd-byline">From <a href="https://slashdot.org/">Slashdot</a> &middot; December 18, 2026 &middot; via Slashdot</p>
 

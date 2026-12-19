@@ -9,6 +9,12 @@ original_url: "https://www.gematsu.com/2026/12/rabi-x-laby-the-forgotten-story-l
 site: "https://www.gematsu.com/"
 teaser: "Rabi x Laby: The Forgotten Story, the full-scale remake of all four games in the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/rabi-x-laby-the-forgotten-story-launches-april-22-2027-in-ja-071ceb23/Rabi-x-Laby-Forgotten-Story_12-18-26.jpg"
+image_credit: "Gematsu"
+image_license: "Source image"
+image_source_url: "https://www.gematsu.com/2026/12/rabi-x-laby-the-forgotten-story-launches-april-22-2027-in-japan-for-switch-2"
+image_source_label: "Gematsu"
+
 ---
 <p class="synd-byline">From <a href="https://www.gematsu.com/">Gematsu</a> &middot; December 18, 2026 &middot; via Gematsu</p>
 

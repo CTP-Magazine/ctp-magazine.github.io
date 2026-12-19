@@ -14,6 +14,7 @@ image_credit: "SlashFilm"
 image_license: "Source image"
 image_source_url: "https://www.slashfilm.com/2340556/slayground-trailer-cory-michael-smith-jeremy-saulnier-movie/"
 image_source_label: "SlashFilm"
+
 ---
 <p class="synd-byline">From <a href="https://www.slashfilm.com/">SlashFilm</a> &middot; December 9, 2026 &middot; via SlashFilm</p>
 

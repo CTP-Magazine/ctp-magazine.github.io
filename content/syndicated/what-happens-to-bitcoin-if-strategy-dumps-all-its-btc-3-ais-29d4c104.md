@@ -9,6 +9,12 @@ original_url: "https://cryptopotato.com/what-happens-to-bitcoin-if-strategy-dump
 site: "https://cryptopotato.com/"
 teaser: "\"Once the panic selling is over, Bitcoin will still be Bitcoin,\" Perplexity said."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/what-happens-to-bitcoin-if-strategy-dumps-all-its-btc-3-ais-29d4c104/Yaroslav-Ivanov-Co-Founder-and-CVO-of-ALTA-Blockchain-Labs-in-Consensus-2024-by-.jpg"
+image_credit: "Jeremy Allenovsky"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AYaroslav_Ivanov%2C_Co-Founder_and_CVO_of_ALTA_Blockchain_Labs_in_Consensus_2024_by_CoinDesk_%2854820486293%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://cryptopotato.com/">CryptoPotato</a> &middot; December 18, 2026 &middot; via CryptoPotato</p>
 

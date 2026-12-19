@@ -9,6 +9,12 @@ original_url: "https://www.theguardian.com/science/2026/dec/18/woman-hibernation
 site: "https://www.theguardian.com/science/"
 teaser: "Scientists investigate patient who became torpid every winter and displayed traits found in hibernating animals In winter many animals go into hibernation, a state of reduced metabolic activity with markedly low body temperature. This adaptation helps them survive the cold weather and reduced food …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/woman-experienced-hibernation-like-state-in-winter-for-more-1f746957/3718.jpg"
+image_credit: "The Guardian"
+image_license: "Source image"
+image_source_url: "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter"
+image_source_label: "The Guardian"
+
 ---
 <p class="synd-byline">From <a href="https://www.theguardian.com/science/">The Guardian</a> &middot; December 18, 2026 &middot; via The Guardian — Science</p>
 

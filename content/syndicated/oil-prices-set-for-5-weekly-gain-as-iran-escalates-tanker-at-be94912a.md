@@ -9,6 +9,12 @@ original_url: "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set
 site: "https://oilprice.com/"
 teaser: "Intensifying attacks on tankers in the Strait of Hormuz this week prompted a reversal of a decline in crude oil prices from earlier this month, as glut predictions took a back seat to security of supply. At the time of writing, Brent crude was trading at $89.31 per barrel, and West Texas …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/oil-prices-set-for-5-weekly-gain-as-iran-escalates-tanker-at-be94912a/2026-12-17_cvqo8rony3.jpg"
+image_credit: "Oilprice.com"
+image_license: "Source image"
+image_source_url: "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html"
+image_source_label: "Oilprice.com"
+
 ---
 <p class="synd-byline">From <a href="https://oilprice.com/">Oilprice.com</a> &middot; December 18, 2026 &middot; via Oilprice.com</p>
 

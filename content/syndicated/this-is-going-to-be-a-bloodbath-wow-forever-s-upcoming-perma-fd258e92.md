@@ -9,6 +9,12 @@ original_url: "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-
 site: "https://www.pcgamer.com/"
 teaser: "The hardcore ruleset is available for testing right now before it launches next year."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/this-is-going-to-be-a-bloodbath-wow-forever-s-upcoming-perma-fd258e92/3yhvmXABMTiUYvTKkm3X27-1920-80.jpg"
+image_credit: "PC Gamer"
+image_license: "Source image"
+image_source_url: "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/"
+image_source_label: "PC Gamer"
+
 ---
 <p class="synd-byline">From <a href="https://www.pcgamer.com/">PC Gamer</a> &middot; December 17, 2026 &middot; via PC Gamer</p>
 

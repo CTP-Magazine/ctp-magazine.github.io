@@ -14,6 +14,7 @@ image_credit: "Petty Officer 1st Class Daniel Hinton"
 image_license: "Public domain"
 image_source_url: "https://commons.wikimedia.org/wiki/File%3ACJCS_talks_to_Washington_think_tank_141120-D-KC128-019.jpg"
 image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.defensenews.com/">Sightline Media</a> &middot; December 9, 2026 &middot; via Defense News</p>
 

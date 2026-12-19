@@ -9,6 +9,12 @@ original_url: "https://www.mindful.org/the-longest-night-a-10-minute-solstice-pr
 site: "https://www.mindful.org/"
 teaser: "On the darkest night of the year, nature isn't asking you to push harder. Here's a simple practice for meeting the dark with breath, softness and one small light to carry forward."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-longest-night-a-10-minute-solstice-practice-for-rest-883d4626/Article-header_The-Longest-Night.jpg"
+image_credit: "Mindful.org"
+image_license: "Source image"
+image_source_url: "https://www.mindful.org/the-longest-night-a-10-minute-solstice-practice-for-rest/"
+image_source_label: "Mindful.org"
+
 ---
 <p class="synd-byline">From <a href="https://www.mindful.org/">Mindful.org</a> &middot; December 18, 2026 &middot; via Mindful.org</p>
 

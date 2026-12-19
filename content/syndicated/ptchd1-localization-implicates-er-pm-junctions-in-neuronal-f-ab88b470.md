@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fgene.2026.2015656"
 site: "https://www.frontiersin.org/journals/genetics/"
 teaser: "Neurodevelopmental disorders can arise from the dysfunction of many different genes, revealing cellular processes critical for proper function of the nervous system. Previous work demonstrated neuronal and behavioral dysfunction in a mouse model of Ptchd1 deletion, a gene whose loss is associated …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ptchd1-localization-implicates-er-pm-junctions-in-neuronal-f-ab88b470/View-of-scientist-looking-at-a-Surveyor-III-components-with-a-microscope-in-a-Lu.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AView_of_scientist_looking_at_a_Surveyor_III_components_with_a_microscope_in_a_Lunar_Receiving_Laboratory_sterile_vacuum_cabinet_%28s70-22401%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/genetics/">Frontiers Media</a> &middot; December 18, 2026 &middot; via Frontiers in Genetics</p>
 

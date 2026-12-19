@@ -9,6 +9,12 @@ original_url: "https://cleantechnica.com/2026/12/17/rivian-point-to-point-your-q
 site: "https://cleantechnica.com/"
 teaser: "Most frequently asked questions about our most anticipated update yet There's been so much excitement since we debuted Point to Point at our Autonomy & AI Day event last week. Today, as we begin rolling out the feature through our Autonomy Early Access Program, we wanted to take a minute … …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/rivian-point-to-point-your-questions-answered-a93806a5/Rivian-self-driving-night-screen.jpg"
+image_credit: "CleanTechnica"
+image_license: "Source image"
+image_source_url: "https://cleantechnica.com/2026/12/17/rivian-point-to-point-your-questions-answered/"
+image_source_label: "CleanTechnica"
+
 ---
 <p class="synd-byline">From <a href="https://cleantechnica.com/">CleanTechnica</a> &middot; December 18, 2026 &middot; via CleanTechnica</p>
 

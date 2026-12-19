@@ -9,6 +9,12 @@ original_url: "https://www.ppa.pl/aktualnosci/zzap-amiga-30.html"
 site: "https://amigadex.com/"
 teaser: "Dostępny jest do nabycia trzydziesty numer dwumiesięcznika ZZap! Amiga. W numerze można znaleźć recenzje gier \"Lin City\", \"Bio Menace\", \"Ecliptic\", \"Railblaze\", \"Astronaut Jet Pac\" oraz portów gier tworzonych przez JOTD, takich jak \"Commando\", \"Vulgus\" i \"Rally-X\" wraz z wywiadem z tym koderem. …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/zzap-amiga-30-ppa-pl-1c955ceb/zzapamiga30.jpg"
+image_credit: "Amigadex"
+image_license: "Source image"
+image_source_url: "https://www.ppa.pl/aktualnosci/zzap-amiga-30.html"
+image_source_label: "Amigadex"
+
 ---
 <p class="synd-byline">From <a href="https://amigadex.com/">Amigadex</a> &middot; December 18, 2026 &middot; via Amigadex</p>
 

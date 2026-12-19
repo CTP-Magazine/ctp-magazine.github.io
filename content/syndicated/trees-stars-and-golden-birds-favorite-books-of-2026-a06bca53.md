@@ -9,6 +9,12 @@ original_url: "https://www.themarginalian.org/2026/12/17/best-books-2026/"
 site: "https://www.themarginalian.org/"
 teaser: "This year, the twentieth of The Marginalian, was a peculiar year. I spent much of it in the remote wilderness of the other hemisphere, so far from any library or bookstore that I didn't see a finished copy of my own book, seven years in the making, until long after its publication. The infinite …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/trees-stars-and-golden-birds-favorite-books-of-2026-a06bca53/books1.jpg"
+image_credit: "The Marginalian"
+image_license: "Source image"
+image_source_url: "https://www.themarginalian.org/2026/12/17/best-books-2026/"
+image_source_label: "The Marginalian"
+
 ---
 <p class="synd-byline">From <a href="https://www.themarginalian.org/">The Marginalian</a> &middot; December 17, 2026 &middot; via The Marginalian</p>
 

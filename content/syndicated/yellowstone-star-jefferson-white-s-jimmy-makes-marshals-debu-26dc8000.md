@@ -9,6 +9,12 @@ original_url: "https://decider.com/2026/12/17/yellowstone-star-jefferson-white-j
 site: "https://decider.com/"
 teaser: "Mark your calendars, Yellowstone fans! Jimmy is so back."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/yellowstone-star-jefferson-white-s-jimmy-makes-marshals-debu-26dc8000/marshals.jpg"
+image_credit: "Decider"
+image_license: "Source image"
+image_source_url: "https://decider.com/2026/12/17/yellowstone-star-jefferson-white-jimmy-marshals-season-2-episode-11-photos/"
+image_source_label: "Decider"
+
 ---
 <p class="synd-byline">From <a href="https://decider.com/">Decider</a> &middot; December 17, 2026 &middot; via Decider</p>
 

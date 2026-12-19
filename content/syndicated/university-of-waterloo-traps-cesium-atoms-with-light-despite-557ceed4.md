@@ -9,6 +9,12 @@ original_url: "https://quantumzeitgeist.com/traps-cesium-atoms-university-waterl
 site: "https://quantumzeitgeist.com/"
 teaser: "University of Waterloo researchers successfully used magneto-optical trapping to confine cesium atoms, even with a near-zero g-factor."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/university-of-waterloo-traps-cesium-atoms-with-light-despite-557ceed4/university-waterloo-traps-cesium-atoms-light-1200x630.jpg"
+image_credit: "Quantum Zeitgeist"
+image_license: "Source image"
+image_source_url: "https://quantumzeitgeist.com/traps-cesium-atoms-university-waterloo-light/"
+image_source_label: "Quantum Zeitgeist"
+
 ---
 <p class="synd-byline">From <a href="https://quantumzeitgeist.com/">Quantum Zeitgeist</a> &middot; December 17, 2026 &middot; via Quantum Zeitgeist</p>
 

@@ -9,6 +9,12 @@ original_url: "https://kotaku.com/steams-big-holiday-winter-sale-features-a-ton-
 site: "https://kotaku.com/"
 teaser: "You don't have to spend much on Steam to play games like Halo, Witcher 3, Mass Effect, Esoteric Ebb, Blue Prince, and GTA"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/steam-s-big-holiday-winter-sale-features-a-ton-of-great-game-92d75388/steam26-wintsale-1200x675.jpg"
+image_credit: "Kotaku"
+image_license: "Source image"
+image_source_url: "https://kotaku.com/steams-big-holiday-winter-sale-features-a-ton-of-great-games-under-20-2001010420"
+image_source_label: "Kotaku"
+
 ---
 <p class="synd-byline">From <a href="https://kotaku.com/">Kotaku</a> &middot; December 18, 2026 &middot; via Kotaku</p>
 

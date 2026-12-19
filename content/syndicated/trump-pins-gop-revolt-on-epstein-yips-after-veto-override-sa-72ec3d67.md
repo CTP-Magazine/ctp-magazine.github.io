@@ -9,6 +9,12 @@ original_url: "https://www.thewrap.com/media-platforms/politics/trump-pins-gop-r
 site: "https://www.thewrap.com/"
 teaser: "\"They can't sink a three-foot putt,\" the president adds"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/trump-pins-gop-revolt-on-epstein-yips-after-veto-override-sa-72ec3d67/donald-trump-G20-Leaders-Summit-2026.jpg"
+image_credit: "The Wrap"
+image_license: "Source image"
+image_source_url: "https://www.thewrap.com/media-platforms/politics/trump-pins-gop-revolt-on-epstein-yips-after-veto-override/"
+image_source_label: "The Wrap"
+
 ---
 <p class="synd-byline">From <a href="https://www.thewrap.com/">The Wrap</a> &middot; December 18, 2026 &middot; via The Wrap</p>
 

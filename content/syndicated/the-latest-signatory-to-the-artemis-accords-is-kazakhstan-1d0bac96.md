@@ -9,6 +9,12 @@ original_url: "https://www.universetoday.com/articles/the-latest-signatory-to-th
 site: "https://www.universetoday.com/"
 teaser: "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords, expanding the coalition of nations working alongside the U.S. to advance the goal of lunar exploration and development in a safe and transparent way."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-latest-signatory-to-the-artemis-accords-is-kazakhstan-1d0bac96/Comets-Kick-up-Dust-in-Helix-Nebula-PIA09178-.jpg"
+image_credit: "NASA/JPL-Caltech/Univ. of Ariz."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AComets_Kick_up_Dust_in_Helix_Nebula_%28PIA09178%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.universetoday.com/">Universe Today</a> &middot; December 17, 2026 &middot; via Universe Today</p>
 

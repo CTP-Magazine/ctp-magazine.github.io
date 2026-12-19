@@ -9,6 +9,12 @@ original_url: "https://cryptoslate.com/tether-destroys-474-million-in-iran-linke
 site: "https://cryptoslate.com/"
 teaser: "A nearly matching amount reached a wallet tagged Bitfinex minutes later, and payment to judgment creditors remains unconfirmed. 1957 Understand the crypto stories that matter and what to watch next. 1958"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/tether-destroys-474-million-in-iran-linked-usdt-after-us-cou-d98f8ee5/Yaroslav-Ivanov-Co-Founder-and-CVO-of-ALTA-Blockchain-Labs-in-Consensus-2024-by-.jpg"
+image_credit: "Jeremy Allenovsky"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AYaroslav_Ivanov%2C_Co-Founder_and_CVO_of_ALTA_Blockchain_Labs_in_Consensus_2024_by_CoinDesk_%2854820486293%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://cryptoslate.com/">CryptoSlate</a> &middot; December 19, 2026 &middot; via CryptoSlate</p>
 

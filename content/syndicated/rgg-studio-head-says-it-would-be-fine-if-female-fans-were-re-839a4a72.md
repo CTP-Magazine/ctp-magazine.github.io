@@ -9,6 +9,12 @@ original_url: "https://gameinformer.com/2026/12/17/rgg-studio-head-says-it-would
 site: "https://www.gameinformer.com/"
 teaser: "Ryu Ga Gotoku Studio (RGG Studio) has been one of the more prolific triple-A developers of the last couple of generations, releasing a wide range of games primarily in or connected to its popular Yakuza action/role-playing series. The series has long been a fan favorite, with 2015's 3123 serving …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/rgg-studio-head-says-it-would-be-fine-if-female-fans-were-re-839a4a72/Yokoyama.jpg.jpg"
+image_credit: "Game Informer"
+image_license: "Source image"
+image_source_url: "https://gameinformer.com/2026/12/17/rgg-studio-head-says-it-would-be-fine-if-female-fans-were-replaced-by-male-fans"
+image_source_label: "Game Informer"
+
 ---
 <p class="synd-byline">From <a href="https://www.gameinformer.com/">Game Informer</a> &middot; December 17, 2026 &middot; via Game Informer</p>
 

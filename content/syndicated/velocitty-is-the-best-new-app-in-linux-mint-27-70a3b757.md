@@ -9,6 +9,12 @@ original_url: "https://feed.itsfoss.com/link/24361/17572143/velocitty-terminal"
 site: "https://itsfoss.com/"
 teaser: "Linux Mint built a Ghostty-inspired terminal from scratch for Mint 27. I'm a Ghostty user and I'm not switching, but Mint users are sure getting some new, useful features."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/velocitty-is-the-best-new-app-in-linux-mint-27-70a3b757/linux-mint-new-terminal-1.jpg"
+image_credit: "It's FOSS"
+image_license: "Source image"
+image_source_url: "https://feed.itsfoss.com/link/24361/17572143/velocitty-terminal"
+image_source_label: "It's FOSS"
+
 ---
 <p class="synd-byline">From <a href="https://itsfoss.com/">It&#x27;s FOSS</a> &middot; December 18, 2026 &middot; via It&#x27;s FOSS</p>
 

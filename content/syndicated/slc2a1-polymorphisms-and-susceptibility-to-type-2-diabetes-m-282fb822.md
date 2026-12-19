@@ -9,6 +9,12 @@ original_url: "https://www.frontiersin.org/articles/10.3389/fgene.2026.2001176"
 site: "https://www.frontiersin.org/journals/genetics/"
 teaser: "BackgroundSolute carrier family 2 member 1 (SLC2A1) encodes encodes glucose transporter 1 (GLUT1), one of the major facilitative glucose transporters and plays an important role in glucose metabolism. However, few studies have reported the effect of SLC2A1 on type 2 diabetes mellitus (T2DM). This …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/slc2a1-polymorphisms-and-susceptibility-to-type-2-diabetes-m-282fb822/View-of-scientist-looking-at-a-Surveyor-III-components-with-a-microscope-in-a-Lu.jpg"
+image_credit: "NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AView_of_scientist_looking_at_a_Surveyor_III_components_with_a_microscope_in_a_Lunar_Receiving_Laboratory_sterile_vacuum_cabinet_%28s70-22401%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.frontiersin.org/journals/genetics/">Frontiers Media</a> &middot; December 18, 2026 &middot; via Frontiers in Genetics</p>
 

@@ -8,6 +8,12 @@ class: "EXCERPT + LINK"
 original_url: "https://dev.to/solobiztools/the-1-9-utilization-math-behind-an-800-fico-score-and-a-refinance-break-even-calculator-in-one-4gnk"
 teaser: "Two numbers explain most of the gap between a 720 and an 800+ FICO: utilization and months to break-even . Both are arithmetic, and both are easy to get wrong if you only look at the balance on the day you happen to open your banking app. This post walks through the math the way a credit report actu"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-1-9-utilization-math-behind-an-800-fico-score-and-a-refi-8016d296/Belgrad-Museum-of-Science-and-Technology-Electron-microscope-Siemens.jpg"
+image_credit: "Александр Сигачёв"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABelgrad_-_Museum_of_Science_and_Technology_-_Electron_microscope_Siemens.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From DEV Community &middot; via DEV.to</p>
 

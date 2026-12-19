@@ -9,6 +9,12 @@ original_url: "https://www.firstshowing.net/2026/official-us-trailer-for-alain-g
 site: "https://www.firstshowing.net/"
 teaser: "\"We ask that you bring them peace and watch over them.\" Janus Films revealed their official US trailer for an acclaimed film titled Dao, the latest film by French-Senegalese filmmaker Alain Gomis. It premiered at the 2026 Berlin Film Festival earlier this year, and it also showed up at the New York …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/official-us-trailer-for-alain-gomis-dao-acclaimed-african-fa-01bdb8bd/Movie-Town-Haikou-studio-buildings-02.jpg"
+image_credit: "Anna Frodesiak"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMovie_Town_Haikou_-_studio_buildings_-_02.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.firstshowing.net/">FirstShowing.net</a> &middot; December 17, 2026 &middot; via FirstShowing.net</p>
 

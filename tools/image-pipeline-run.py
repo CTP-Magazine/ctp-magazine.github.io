@@ -26,8 +26,15 @@ that does NOT depend on a GitHub Actions media-push token:
 
 Exit non-zero loudly if: attached == 0 while imageless remain,
 counts would drop, media push/verify fails, or Magazine push fails.
-Run by the Muse cron `magazine-daily-image-fetch` (06:00 ET) and
-manually for backfill:  python3 tools/image-pipeline-run.py --batch 400
+Run by the Muse cron `magazine-daily-image-fetch` (every 6 hours,
+batch 400 = 1,600/day capacity vs ~300/day inflow, Dec 19, 2026)
+and manually for backfill:
+  python3 tools/image-pipeline-run.py --batch 400
+
+Merge base is the union of the LIVE index and the repo-HEAD index:
+with a 2-3h Hugo deploy lag, merging against live alone would
+regress images already pushed to main but not yet deployed.
+A lockfile makes overlapping runs skip instead of colliding.
 """
 import argparse, hashlib, html, json, os, re, shutil, subprocess, sys
 import tempfile, time, urllib.request
@@ -38,6 +45,8 @@ SYND = BASE / "content" / "syndicated"
 STORE = BASE / "tools" / "image-store"
 PUSH = Path.home() / "workspace" / "push_files.py"
 LIVE_INDEX = "https://ctp-magazine.github.io/articles.json"
+HEAD_INDEX = ("https://raw.githubusercontent.com/CTP-Magazine/"
+              "ctp-magazine.github.io/main/articles.json")
 
 
 def imageless():
@@ -52,7 +61,7 @@ def counts(entries):
     return len(entries), sum(1 for e in entries if e.get("image"))
 
 
-def fetch_live_index():
+def _fetch_index(url):
     # Retry: Dec 19, 2026 run died on IncompleteRead (3.0MB of
     # 8.3MB) AFTER media push+verify, stranding 377 attached
     # images unpushed to the Magazine repo.
@@ -63,13 +72,65 @@ def fetch_live_index():
             # ~2.9MB through the proxy (Dec 19, 2026, repeatedly);
             # curl downloads it whole.
             out = subprocess.run(
-                ["curl", "-sf", "--max-time", "120", LIVE_INDEX],
+                ["curl", "-sf", "--max-time", "120", url],
                 capture_output=True, timeout=150, check=True)
             return json.loads(out.stdout)
         except Exception as e:  # noqa: BLE001
             last = e
             time.sleep(5 * (attempt + 1))
     raise last
+
+
+def fetch_live_index():
+    return _fetch_index(LIVE_INDEX)
+
+
+def entry_ts(e):
+    try:
+        from datetime import datetime
+        return datetime.fromisoformat(
+            str(e.get("date", "")).replace("Z", "+00:00")).timestamp()
+    except Exception:
+        return 0
+
+
+def fetch_base_index():
+    """Union of live + repo-HEAD indexes, newest image wins.
+
+    Dec 19, 2026: live read 8,372/2,610 while HEAD already held
+    8,372/2,988 (deploy queued). A frequent pipeline merging
+    against live alone could push an index that drops the 378
+    not-yet-deployed images — the homepage regression returning.
+    Union by link; an image from either side is kept.
+    """
+    live = fetch_live_index()
+    try:
+        head = _fetch_index(HEAD_INDEX)
+    except Exception as e:  # noqa: BLE001
+        print(f"HEAD index unavailable ({e}); using live only")
+        return live, counts(live), counts(live)
+    by_link = {}
+    for e in live + head:  # head second: its fields win ties
+        link = e.get("link")
+        if not link:
+            continue
+        prev = by_link.get(link)
+        if prev is None:
+            by_link[link] = dict(e)
+        else:
+            merged = dict(prev)
+            merged.update({k: v for k, v in e.items() if v})
+            if prev.get("image") and not e.get("image"):
+                for k in ("image", "image_credit", "image_license",
+                          "image_source_url", "image_source_label",
+                          "image_usable"):
+                    if prev.get(k):
+                        merged[k] = prev[k]
+            by_link[link] = merged
+    base = sorted(by_link.values(), key=entry_ts, reverse=True)
+    print(f"base index union live={counts(live)} head={counts(head)} "
+          f"union={counts(base)}")
+    return base, counts(live), counts(head)
 
 
 def slugify(title, link):
@@ -256,11 +317,22 @@ def main():
                     help="also push pipeline code files")
     args = ap.parse_args()
 
-    live_before = fetch_live_index()
+    # One run at a time: 6-hourly cron + manual runs must never
+    # interleave sync/fetch/push on the same tree.
+    import fcntl
+    lock_fh = open("/tmp/magazine-image-pipeline.lock", "w")
+    try:
+        fcntl.flock(lock_fh, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        print("SKIP: another image pipeline run is already running")
+        return 0
+
+    live_before, live_counts, head_counts = fetch_base_index()
     materialised, _synced = sync_batch_pages(live_before, args.batch)
     before_imageless = imageless()
     print(f"BEFORE imageless_md={len(before_imageless)} "
-          f"index={counts(live_before)}")
+          f"index={counts(live_before)} live={live_counts} "
+          f"head={head_counts}")
 
     r = subprocess.run(
         [sys.executable, "tools/fetch-images.py", "--batch", str(args.batch),
@@ -379,8 +451,10 @@ def main():
               f"not pushed: {pending[:5]}", file=sys.stderr)
         return 1
 
-    # Merge into LIVE cumulative index; never shrink.
-    live = fetch_live_index()
+    # Merge into cumulative index (live ∪ HEAD); never shrink
+    # against either. Re-fetch: aggregate may have pushed new
+    # entries while fetch-images ran.
+    live, _lc, _hc = fetch_base_index()
     by_url = {}
     for md in changed:
         head = md.read_text(encoding="utf-8", errors="ignore")[:3000]
@@ -401,18 +475,23 @@ def main():
     # Local regen (cumulative-guarded) may know entries live lacks.
     subprocess.run([sys.executable, "tools/regen-articles.py"], cwd=BASE)
     local = json.loads((BASE / "articles.json").read_text(encoding="utf-8"))
-    seen = {e.get("link") for e in live}
+    by_link = {e.get("link"): e for e in live if e.get("link")}
     for e in local:
-        if e.get("link") and e["link"] not in seen:
-            live.append(e); seen.add(e["link"])
-        elif e.get("image"):
-            for le in live:
-                if le.get("link") == e["link"] and not le.get("image"):
-                    le["image"] = e["image"]; le["image_usable"] = True
-    live.sort(key=lambda e: e.get("date", ""), reverse=True)
-    if counts(live)[0] < counts(live_before)[0] or \
-            counts(live)[1] < counts(live_before)[1]:
-        print(f"FAIL: index would shrink {counts(live_before)}->{counts(live)}",
+        link = e.get("link")
+        if not link:
+            continue
+        if link not in by_link:
+            live.append(e); by_link[link] = e
+        elif e.get("image") and not by_link[link].get("image"):
+            by_link[link]["image"] = e["image"]
+            by_link[link]["image_usable"] = True
+    # Parsed-date sort, not string: mixed UTC offsets otherwise
+    # bury newer entries (Ibn Arabi -08:00, Dec 19, 2026).
+    live.sort(key=entry_ts, reverse=True)
+    floor = (max(live_counts[0], head_counts[0], counts(live_before)[0]),
+             max(live_counts[1], head_counts[1], counts(live_before)[1]))
+    if counts(live)[0] < floor[0] or counts(live)[1] < floor[1]:
+        print(f"FAIL: index would shrink floor={floor}->{counts(live)}",
               file=sys.stderr)
         return 1
     (BASE / "articles.json").write_text(

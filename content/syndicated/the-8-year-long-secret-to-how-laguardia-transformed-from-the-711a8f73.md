@@ -9,6 +9,12 @@ original_url: "https://simpleflying.com/8-year-long-secret-laguardia-transformed
 site: "https://simpleflying.com/"
 teaser: "How NYC rescued its third hub from decay in a glow up story of epic proportions."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-8-year-long-secret-to-how-laguardia-transformed-from-the-711a8f73/1797096992924.jpg"
+image_credit: "Simple Flying"
+image_license: "Source image"
+image_source_url: "https://simpleflying.com/8-year-long-secret-laguardia-transformed-most-hated-one-of-americas-best-airports/"
+image_source_label: "Simple Flying"
+
 ---
 <p class="synd-byline">From <a href="https://simpleflying.com/">Simple Flying</a> &middot; December 18, 2026 &middot; via Simple Flying</p>
 

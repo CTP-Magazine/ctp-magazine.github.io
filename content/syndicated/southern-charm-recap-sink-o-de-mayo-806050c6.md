@@ -9,6 +9,12 @@ original_url: "http://www.vulture.com/article/southern-charm-recap-season-12-epi
 site: "https://feeds.feedburner.com/nymag/vulture/"
 teaser: "Shep's claims that he wants to settle down are interrogated by Austen and Craig."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/southern-charm-recap-sink-o-de-mayo-806050c6/ec4a9486546a29384e4d075eab55925ecb-southerncharm6.1x.rsocial.w1200.jpg"
+image_credit: "Vulture"
+image_license: "Source image"
+image_source_url: "http://www.vulture.com/article/southern-charm-recap-season-12-episode-6-bravo.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part"
+image_source_label: "Vulture"
+
 ---
 <p class="synd-byline">From <a href="https://feeds.feedburner.com/nymag/vulture/">Vulture</a> &middot; December 18, 2026 &middot; via Vulture</p>
 

@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMickFVX3lxTE5NTTRrdnYxOGNQ
 site: "https://news.google.com/search?q=paranormal&hl=en-US&gl=US&ceid=US:en"
 teaser: "522 Time Out Worldwide"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/paranormal-creatures-of-myth-explode-gallery-art-in-bangkok-3426f03c/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc-s0-w.jpg"
+image_credit: "Google News"
+image_license: "Source image"
+image_source_url: "https://news.google.com/rss/articles/CBMickFVX3lxTE5NTTRrdnYxOGNQVlRxNFdEOE1HSmduaDI3X002OHVkekhKX1ZHX0ZDMnNiQ1hjVUN4SUtIUHU1Zkl6STJlRk8tcTRuOEhqYjNhOGhQSVlfRTNxZmhKcmxBOUU3Sk5EQUFvWENoVGw3bWpVQQ?oc=5"
+image_source_label: "Google News"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=paranormal&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 18, 2026 &middot; via Google News — paranormal</p>
 

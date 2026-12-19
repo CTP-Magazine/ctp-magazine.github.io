@@ -9,6 +9,12 @@ original_url: "https://www.helpnetsecurity.com/2026/12/18/third-party-vendor-ris
 site: "https://www.helpnetsecurity.com/"
 teaser: "In this Help Net Security video, Phil Greenwood, founder of CodeIntero, looks at three incidents and what they show about third-party vendor risk. Greenwood says a questionnaire records what a vendor says on one day, but the software keeps changing after that. He covers three controls. The first is …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/three-controls-to-consider-for-third-party-vendor-risk-dca87d6e/supply-chain-risk.jpg"
+image_credit: "Help Net Security"
+image_license: "Source image"
+image_source_url: "https://www.helpnetsecurity.com/2026/12/18/third-party-vendor-risk-video/"
+image_source_label: "Help Net Security"
+
 ---
 <p class="synd-byline">From <a href="https://www.helpnetsecurity.com/">Help Net Security</a> &middot; December 18, 2026 &middot; via Help Net Security</p>
 

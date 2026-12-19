@@ -9,6 +9,12 @@ original_url: "https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-power
 site: "https://gizmodo.com/"
 teaser: "According to the Wall Street Journal, many recent attacks involve an agentic offensive framework called Artex."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directi-f180e76b/chase-bank-1200x675.jpg"
+image_credit: "Gizmodo"
+image_license: "Source image"
+image_source_url: "https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089"
+image_source_label: "Gizmodo"
+
 ---
 <p class="synd-byline">From <a href="https://gizmodo.com/">Gizmodo</a> &middot; December 18, 2026 &middot; via Gizmodo</p>
 

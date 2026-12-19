@@ -9,6 +9,12 @@ original_url: "https://gizmodo.com/winter-2027-anime-guide-what-to-watch-and-whe
 site: "https://earther.gizmodo.com/"
 teaser: "From 'The One Piece' to 'The Guy She Was Interested In Wasn't A Guy At All,' this winter's anime lineup promises action, romance (of dawn), and everything in between."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/your-winter-2027-anime-guide-what-to-watch-and-where-it-s-st-2b85e473/MarrriageToxin-The-One-Piece-The-Guy-She-Was-Interested-In-Wasnt-A-Guy-At-All-12.jpg"
+image_credit: "Earther"
+image_license: "Source image"
+image_source_url: "https://gizmodo.com/winter-2027-anime-guide-what-to-watch-and-where-its-streaming-2000853924"
+image_source_label: "Earther"
+
 ---
 <p class="synd-byline">From <a href="https://earther.gizmodo.com/">Earther</a> &middot; December 17, 2026 &middot; via Earther (Gizmodo)</p>
 

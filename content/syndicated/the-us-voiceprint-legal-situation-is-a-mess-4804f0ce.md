@@ -9,6 +9,12 @@ original_url: "https://www.lesswrong.com/posts/baCzM25rn7LEZWux3/the-us-voicepri
 site: "https://www.lesswrong.com/"
 teaser: "A week ago I 1233 for the Granola AI notetaker. Talking with friends, people have been surprised at the combination of (a) people really want this feature, (b) it's not built-in, and (c) I added it in under an hour with Fable. I think the reason we see all three of these is that the law around …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-us-voiceprint-legal-situation-is-a-mess-4804f0ce/new_mississippi_river_fjdmww.jpg"
+image_credit: "LessWrong"
+image_license: "Source image"
+image_source_url: "https://www.lesswrong.com/posts/baCzM25rn7LEZWux3/the-us-voiceprint-legal-situation-is-a-mess"
+image_source_label: "LessWrong"
+
 ---
 <p class="synd-byline">From <a href="https://www.lesswrong.com/">LessWrong</a> &middot; December 18, 2026 &middot; via LessWrong</p>
 

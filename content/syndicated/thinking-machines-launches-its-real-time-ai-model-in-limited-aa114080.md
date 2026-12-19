@@ -9,6 +9,12 @@ original_url: "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-
 site: "https://techcrunch.com/"
 teaser: "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/thinking-machines-launches-its-real-time-ai-model-in-limited-aa114080/GettyImages-1730510668.jpg"
+image_credit: "TechCrunch"
+image_license: "Source image"
+image_source_url: "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+image_source_label: "TechCrunch"
+
 ---
 <p class="synd-byline">From <a href="https://techcrunch.com/">TechCrunch</a> &middot; December 18, 2026 &middot; via TechCrunch</p>
 

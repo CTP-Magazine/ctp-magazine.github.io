@@ -9,6 +9,12 @@ original_url: "https://oilprice.com/Latest-Energy-News/World-News/Why-Oil-Prices
 site: "https://oilprice.com/"
 teaser: "Crude oil prices could remain elevated in 2027, with Brent crude ranging between $80 and $90 per barrel for most of the year, ICICI Bank has forecast, citing the war in the Middle East and the resulting supply disruption. According to the Indian lender, Brent may only dip below $80 per barrel …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/why-oil-prices-could-remain-stubbornly-high-in-2027-bc041aed/2026-12-18_gishkktocf.jpg"
+image_credit: "Oilprice.com"
+image_license: "Source image"
+image_source_url: "https://oilprice.com/Latest-Energy-News/World-News/Why-Oil-Prices-Could-Remain-Stubbornly-High-in-2027.html"
+image_source_label: "Oilprice.com"
+
 ---
 <p class="synd-byline">From <a href="https://oilprice.com/">Oilprice.com</a> &middot; December 18, 2026 &middot; via Oilprice.com</p>
 

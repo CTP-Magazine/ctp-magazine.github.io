@@ -9,6 +9,12 @@ original_url: "https://www.wired.com/story/the-gear-thats-helping-me-become-a-mi
 site: "https://www.wired.com/"
 teaser: "I haven't quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-gear-that-s-helping-me-become-a-minimalist-traveler-922ef1e6/The-Gear-That-E2-80-99s-Helping-Me-Become-a-Minimalist-Traveler.jpg"
+image_credit: "Wired (Condé Nast)"
+image_license: "Source image"
+image_source_url: "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/"
+image_source_label: "Wired (Condé Nast)"
+
 ---
 <p class="synd-byline">From <a href="https://www.wired.com/">Wired (Condé Nast)</a> &middot; December 17, 2026 &middot; via Wired</p>
 

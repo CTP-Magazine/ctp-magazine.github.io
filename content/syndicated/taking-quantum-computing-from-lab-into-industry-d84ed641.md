@@ -9,6 +9,12 @@ original_url: "https://www.newscientist.com/article/2604114-taking-quantum-compu
 site: "https://www.newscientist.com/"
 teaser: "CEO of Zurich Instruments explains what is required to take quantum science from the lab into industry."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/taking-quantum-computing-from-lab-into-industry-d84ed641/Quantum-Computing-AI-Lab.jpg"
+image_credit: "ManoBV16"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AQuantum_Computing_AI_Lab.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.newscientist.com/">New Scientist Ltd</a> &middot; December 18, 2026 &middot; via New Scientist</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.cbr.com/shang-chi-and-the-legend-of-the-ten-rings-fan
 site: "https://www.cbr.com/"
 teaser: "Simu Liu's fantastical action adventure is a streaming hit."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/simu-liu-s-132-minute-martial-arts-fantasy-is-a-global-strea-bd45565a/simu-liu-shang-chi-and-the-legend-of-the-ten-rings.jpg"
+image_credit: "CBR"
+image_license: "Source image"
+image_source_url: "https://www.cbr.com/shang-chi-and-the-legend-of-the-ten-rings-fantasy-disney-plus-success-december-2026/"
+image_source_label: "CBR"
+
 ---
 <p class="synd-byline">From <a href="https://www.cbr.com/">CBR</a> &middot; December 18, 2026 &middot; via CBR (Comic Book Resources)</p>
 

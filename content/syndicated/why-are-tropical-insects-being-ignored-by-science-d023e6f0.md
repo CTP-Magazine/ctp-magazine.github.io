@@ -9,6 +9,12 @@ original_url: "https://news.mongabay.com/short-article/2026/12/why-are-tropical-
 site: "https://news.mongabay.com/"
 teaser: "Roughly 80% of all insect species inhabit the tropics, yet global research, funding and conservation efforts remain overwhelmingly concentrated in temperate regions. In a recent study, researchers have identified why tropical insects remain poorly understood, reports Mongabay's Jeremy Hance. …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/why-are-tropical-insects-being-ignored-by-science-d023e6f0/Orange_oakleaf1_butterfly_Kallima_inachus_open_wing_position_revealing_dramatic_.jpg"
+image_credit: "Mongabay"
+image_license: "Source image"
+image_source_url: "https://news.mongabay.com/short-article/2026/12/why-are-tropical-insects-being-ignored-by-science/"
+image_source_label: "Mongabay"
+
 ---
 <p class="synd-byline">From <a href="https://news.mongabay.com/">Mongabay</a> &middot; December 18, 2026 &middot; via Mongabay</p>
 

@@ -9,6 +9,12 @@ original_url: "https://isc.sans.edu/diary/rss/33636"
 site: "https://isc.sans.edu/"
 teaser: "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&#;x26;#;39;s) are …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/proactive-leadership-communication-as-part-of-incident-manag-5965b577/Network-server-and-technician.jpg"
+image_credit: "Bill Branson (Photographer)"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ANetwork_server_and_technician.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://isc.sans.edu/">SANS Internet Storm Center</a> &middot; December 18, 2026 &middot; via SANS ISC Diary</p>
 

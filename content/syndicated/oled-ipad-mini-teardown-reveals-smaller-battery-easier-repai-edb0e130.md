@@ -9,6 +9,12 @@ original_url: "https://www.macrumors.com/2026/12/17/oled-ipad-mini-teardown/"
 site: "https://www.macrumors.com/"
 teaser: "Repair site iFixit today took apart the 2065 2066 to see how it differs from prior ‌iPad mini‌ models. Aside from an all-new ‌OLED‌ display panel and an acoustic display, the new ‌iPad mini‌ is easier to repair. It uses standard Phillips screws throughout, so one screwdriver works for every …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/oled-ipad-mini-teardown-reveals-smaller-battery-easier-repai-edb0e130/ipad-mini-8-black-friday.jpg"
+image_credit: "MacRumors"
+image_license: "Source image"
+image_source_url: "https://www.macrumors.com/2026/12/17/oled-ipad-mini-teardown/"
+image_source_label: "MacRumors"
+
 ---
 <p class="synd-byline">From <a href="https://www.macrumors.com/">MacRumors</a> &middot; December 18, 2026 &middot; via MacRumors</p>
 

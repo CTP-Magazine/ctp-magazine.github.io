@@ -9,6 +9,12 @@ original_url: "https://www.nintendolife.com/news/2026/12/nintendo-music-update-a
 site: "https://www.nintendolife.com/"
 teaser: "\"Chisel away at these songs\". 3058 has added a lot of albums in 2026, but it's not done just yet. Today the app has been updated with the soundtracks from 3059 (SNES) and 3060 (Game Boy). Both of these puzzle titles, developed by Ape and Jupiter, were released in 1995 and were composed by …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nintendo-music-update-adds-two-mario-picross-albums-here-s-e-0e41f4d4/1280x720.jpg"
+image_credit: "Nintendo Life"
+image_license: "Source image"
+image_source_url: "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included"
+image_source_label: "Nintendo Life"
+
 ---
 <p class="synd-byline">From <a href="https://www.nintendolife.com/">Nintendo Life</a> &middot; December 18, 2026 &middot; via Nintendo Life</p>
 

@@ -9,6 +9,12 @@ original_url: "https://electrek.co/2026/12/17/30000-ev-offers-most-value/"
 site: "https://electrek.co/"
 teaser: "You don't have to spend a fortune to get a good electric car anymore. The 1016, Chevy Bolt, and Nissan Leaf all make a compelling case starting at around $30,000, but which one gives you the most bang for your buck? 1017"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/which-30-000-ev-offers-the-most-value-460b8455/Best-30000-EV-value.jpg"
+image_credit: "Electrek"
+image_license: "Source image"
+image_source_url: "https://electrek.co/2026/12/17/30000-ev-offers-most-value/"
+image_source_label: "Electrek"
+
 ---
 <p class="synd-byline">From <a href="https://electrek.co/">Electrek</a> &middot; December 17, 2026 &middot; via Electrek</p>
 

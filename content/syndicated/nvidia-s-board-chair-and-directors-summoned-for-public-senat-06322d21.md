@@ -9,6 +9,12 @@ original_url: "https://gizmodo.com/nvidias-board-chair-and-directors-summoned-fo
 site: "https://gizmodo.com/"
 teaser: "You can thank Secretary of Commerce Howard Lutnick for that."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nvidia-s-board-chair-and-directors-summoned-for-public-senat-06322d21/jensen-testifies-1200x675.jpg"
+image_credit: "Gizmodo"
+image_license: "Source image"
+image_source_url: "https://gizmodo.com/nvidias-board-chair-and-directors-summoned-for-public-senate-hearing-and-its-stock-price-is-soaring-2000853962"
+image_source_label: "Gizmodo"
+
 ---
 <p class="synd-byline">From <a href="https://gizmodo.com/">Gizmodo</a> &middot; December 18, 2026 &middot; via Gizmodo</p>
 

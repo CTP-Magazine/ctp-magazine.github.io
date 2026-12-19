@@ -9,6 +9,12 @@ original_url: "https://www.ign.com/articles/why-the-harry-potter-tv-series-inclu
 site: "https://feeds.ign.com/ign/all/"
 teaser: "The Harry Potter HBO series adds a Hogwarts staff room with coffee and mugs. See what the producers say about showing the school beyond Harry's view."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/why-the-harry-potter-tv-series-includes-a-room-at-hogwarts-y-23420018/janet-mcteer-0-1796407983224.jpg"
+image_credit: "IGN"
+image_license: "Source image"
+image_source_url: "https://www.ign.com/articles/why-the-harry-potter-tv-series-includes-a-room-at-hogwarts-you-dont-see-in-the-movies"
+image_source_label: "IGN"
+
 ---
 <p class="synd-byline">From <a href="https://feeds.ign.com/ign/all/">IGN</a> &middot; December 18, 2026 &middot; via IGN</p>
 

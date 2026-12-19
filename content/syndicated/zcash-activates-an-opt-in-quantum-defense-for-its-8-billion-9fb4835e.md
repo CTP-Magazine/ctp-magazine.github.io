@@ -9,6 +9,12 @@ original_url: "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense
 site: "https://cryptoslate.com/"
 teaser: "ZEC rose about 11% over 24 hours, and holders need a compatible wallet and a new address to use the protection. 2468 Understand the crypto stories that matter and what to watch next. 2469"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-9fb4835e/Yaroslav-Ivanov-Co-Founder-and-CVO-of-ALTA-Blockchain-Labs-in-Consensus-2024-by-.jpg"
+image_credit: "Jeremy Allenovsky"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AYaroslav_Ivanov%2C_Co-Founder_and_CVO_of_ALTA_Blockchain_Labs_in_Consensus_2024_by_CoinDesk_%2854820486293%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://cryptoslate.com/">CryptoSlate</a> &middot; December 18, 2026 &middot; via CryptoSlate</p>
 

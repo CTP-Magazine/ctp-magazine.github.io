@@ -9,6 +9,12 @@ original_url: "https://www.dualshockers.com/pubg-mobile-global-championship-2026
 site: "https://www.dualshockers.com/"
 teaser: "Esports has become an incredibly fast-growing industry, with games such as 3156 and 3157 really bringing in record numbers. There's also one game that also competes for the top spot and is arguably the most popular mobile game for esports: 3158. While its PC and console counterpart still does …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/pubg-mobile-global-championship-2026-shows-how-esports-is-do-9195156b/324730824b8de065-pubgmobile-winners.jpg"
+image_credit: "DualShockers"
+image_license: "Source image"
+image_source_url: "https://www.dualshockers.com/pubg-mobile-global-championship-2026-roundup/"
+image_source_label: "DualShockers"
+
 ---
 <p class="synd-byline">From <a href="https://www.dualshockers.com/">DualShockers</a> &middot; December 18, 2026 &middot; via DualShockers</p>
 

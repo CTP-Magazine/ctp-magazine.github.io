@@ -9,6 +9,12 @@ original_url: "https://www.gamespot.com/articles/gta-6-best-snapmatic-posts-user
 site: "https://www.gamespot.com/"
 teaser: "You're probably one of millions of 3088 players who tend to browse Snapmatic. The app, which is the in-universe version of apps like TikTok, Instagram, is full of corporate advertising, hilarious \"3089\" posts, dozens of memes, and, of course, lewd thirst traps. But the app itself has a lot of …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-best-snapmatic-posts-and-users-to-follow-in-gta-6-b0d3a61a/Arcade-video-game-buttons.jpg"
+image_credit: "Xdgx at English Wikipedia"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AArcade_video_game_buttons.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.gamespot.com/">GameSpot (Fandom)</a> &middot; December 17, 2026 &middot; via GameSpot</p>
 

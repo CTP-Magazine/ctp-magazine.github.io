@@ -9,6 +9,12 @@ original_url: "https://www.bbc.co.uk/news/articles/ckdd189m9q6do?at_medium=RSS&a
 site: "https://feeds.bbci.co.uk/news/entertainment_and_arts/"
 teaser: "Tucked in on Ambleside's main street Fred's Bookshop has served the area for 70 years."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/tales-from-the-shelves-of-a-70-year-literary-legacy-35326d14/cad05070-fa0b-11f1-9bd3-41cc38a77406.jpg"
+image_credit: "BBC"
+image_license: "Source image"
+image_source_url: "https://www.bbc.co.uk/news/articles/ckdd189m9q6do?at_medium=RSS&at_campaign=rss"
+image_source_label: "BBC"
+
 ---
 <p class="synd-byline">From <a href="https://feeds.bbci.co.uk/news/entertainment_and_arts/">BBC</a> &middot; December 18, 2026 &middot; via BBC Culture</p>
 

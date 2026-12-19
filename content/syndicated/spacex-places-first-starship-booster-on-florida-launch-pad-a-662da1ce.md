@@ -9,6 +9,12 @@ original_url: "https://spaceflightnow.com/2026/12/18/spacex-places-first-starshi
 site: "https://spaceflightnow.com/"
 teaser: "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas. 302"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/spacex-places-first-starship-booster-on-florida-launch-pad-a-662da1ce/Comets-Kick-up-Dust-in-Helix-Nebula-PIA09178-.jpg"
+image_credit: "NASA/JPL-Caltech/Univ. of Ariz."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AComets_Kick_up_Dust_in_Helix_Nebula_%28PIA09178%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://spaceflightnow.com/">Spaceflight Now</a> &middot; December 18, 2026 &middot; via Spaceflight Now</p>
 

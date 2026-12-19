@@ -9,6 +9,12 @@ original_url: "https://tech.slashdot.org/story/26/12/17/1750259/when-claude-stil
 site: "https://slashdot.org/"
 teaser: "Randall Munroe's latest xkcd comic \"Internet Friends\" takes readers on a sprawling, nostalgic journey through decades of internet culture and the friendships forged online. It's \"what makes old user IDs chime in here,\" writes longtime Slashdot reader tinkerton. Techdirt's Mike Masnick has a nice …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/when-claude-still-meant-shannon-and-user-ids-were-small-67bf2dca/internet_64.jpg"
+image_credit: "Slashdot"
+image_license: "Source image"
+image_source_url: "https://tech.slashdot.org/story/26/12/17/1750259/when-claude-still-meant-shannon-and-user-ids-were-small?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+image_source_label: "Slashdot"
+
 ---
 <p class="synd-byline">From <a href="https://slashdot.org/">Slashdot</a> &middot; December 18, 2026 &middot; via Slashdot</p>
 
