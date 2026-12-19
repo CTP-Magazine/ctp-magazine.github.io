@@ -2,6 +2,12 @@
 
 The gaps, stated plainly. Each one is either decided and owed, waiting on a decision, or waiting on a back end.
 
+## Live status (dynamic — never hardcoded)
+
+The table below is fetched from the live site when this page loads (`docs/live-status.js`, same origin, `cache: no-store`, auto-refresh every 5 minutes). Article counts, imaged/imageless totals, newest-100 coverage, and key page availability are computed from the live `/articles.json` and live page checks at view time — they cannot go stale in this document. If the fetch fails, the panel says so instead of showing old numbers.
+
+<div id="ctp-live-status"><p><em>Loading live status…</em></p></div>
+
 ## The aggregator topic-page gap
 
 230 articles carry `topic: aggregator` and 95 carry `topic: general`, but there is no `/topics/aggregator/` page — it 404s — and only the 20 topic pages exist. The articles are live and listed under `/latest/`; they just have no topic page of their own. The fix needs Resofactor's call.
@@ -34,9 +40,9 @@ The privacy disclosure line for ShareThis is still owed: exact wording shown for
 
 Making the Magazine title black-or-white by contrast was floated December 5. The recommendation is to keep the colored title with the negative box. Undecided (Chapter 9).
 
-## LinkedIn API decision
+## LinkedIn — live, image download fixed December 19, 2026
 
-The Magazine's Community Management API request (submitted December 5) is still in review. The poster build stays paused until approval lands and Resofactor says so (Chapter 7).
+The Magazine LinkedIn poster is live (hourly posts, comment monitor — Chapter 16). December 19, 2026 the hourly post failed because Python `urllib` through the proxy truncated GitHub Pages image bodies; the poster now downloads curl-first with retries and byte verification, and moves to the next article instead of losing the hour if an image still fails.
 
 ## The UFO tranche audit fixes
 
@@ -52,6 +58,6 @@ Dev Record entries and the Friday articles only get an update when something maj
 
 ## December 19, 2026 gaps
 
-- Imageless backlog: ~5,384 index entries still imageless after the December 19 batch (+378 attached, 379/400); the 6-hourly 400 batch drains newest-first. Top cards are the priority — verify live after deploy.
+- Imageless backlog: see the live-status table at the top of this chapter — the count is computed from the live index at view time, never hardcoded here. The image pipeline runs 6-hourly, batch 400, newest-first, with the December 19, 2026 sync/materialise permanent fix (Chapter 3). Top cards are the priority.
 - Magazine Pages deploy decision still owed: stay on workflow builds (~2.5h) or switch to a legacy/gh-pages built tree after one full local build + full-tree push, making single-page local deploys live immediately. Do not switch without Resofactor's word.
 - X lane: posting blocked (403 bot wall); drafts logged, post only from a signed-in @resofactor browser.
