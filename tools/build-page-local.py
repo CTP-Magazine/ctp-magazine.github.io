@@ -39,6 +39,7 @@ for arg in sys.argv[1:]:
     if url == 'ctp-is-disclosure':
         content += disclosure_partial()
         content += disclosure_partial("magazine-linkedin-reporting.html", "magazine_linkedin.json")
+        content += (ROOT/"layouts/partials/magazine-ga-reporting.html").read_text()
     page = shell
     page = re.sub(r'<title>[^<]*</title>', f'<title>{html.escape(title)} — CTP Magazine</title>', page, 1)
     page = page.replace('<section class="module" aria-label="About the Magazine">',

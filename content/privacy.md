@@ -1,6 +1,6 @@
 ---
 title: "Privacy Policy"
-date: 2026-12-05
+date: 2026-12-19
 description: "CTP Magazine privacy policy — what the site collects, what the Magazine's LinkedIn syndication does with LinkedIn data, and how to contact us."
 draft: false
 ---
@@ -9,7 +9,13 @@ CTP Magazine is the magazine publication of the CTPVerse, covering science, cons
 
 ## What the site collects
 
-CTP Magazine is a static publication. It does not run accounts, logins, or subscriptions. It does not ask visitors for names, email addresses, or any personal information. It does not set tracking cookies of its own.
+CTP Magazine is a static publication. It does not run accounts, logins, or subscriptions. It does not ask visitors for names, email addresses, or any personal information.
+
+## Google Analytics
+
+CTP Magazine uses Google Analytics 4 to understand, in aggregate, how many people visit, which pages they read, where they arrive from, and what devices they use. Google Analytics sets cookies and processes usage data (such as pages viewed, approximate location, device and browser) on Google's systems. The Magazine only ever sees and publishes aggregate counts — no individual visitor is identified, and no names or email addresses are collected through analytics.
+
+You can opt out at any time with Google's [Analytics opt-out browser add-on](https://tools.google.com/dlpage/gaoptout), or by blocking cookies in your browser.
 
 The site is hosted on GitHub Pages, which may log standard web server information (such as the page requested and the time) as part of operating the hosting service. CTP Magazine does not receive or use that information.
 

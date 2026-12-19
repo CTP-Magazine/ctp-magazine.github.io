@@ -1,0 +1,118 @@
+<style>
+#magazine-ga-reporting a{overflow-wrap:anywhere}
+#magazine-ga-reporting .mgr-card{border:1px solid var(--border-soft);background:var(--surface);border-radius:10px;padding:14px 16px;margin:0 0 14px}
+#magazine-ga-reporting .mgr-card h3{margin:0 0 10px;font-size:17px;color:var(--heading);padding-bottom:8px;border-bottom:1px solid var(--border-soft)}
+#magazine-ga-reporting .mgr-card h3 span{color:var(--muted);font-weight:400;font-size:13px}
+#magazine-ga-reporting .mgr-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px 14px}
+#magazine-ga-reporting .mgr-stats>div{border:1px solid var(--border-soft);border-radius:12px;padding:12px 14px;background:var(--surface)}
+#magazine-ga-reporting .mgr-label{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
+#magazine-ga-reporting .mgr-value{font-size:30px;font-weight:700;line-height:1.15;color:var(--heading);overflow-wrap:anywhere}
+#magazine-ga-reporting .mgr-sub{font-size:12px;color:var(--muted)}
+#magazine-ga-reporting .mgr-note{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.5}
+#magazine-ga-reporting .mgr-lazy{border:1px dashed var(--border-soft);border-radius:10px;padding:22px 16px;text-align:center;color:var(--muted);line-height:1.55}
+#magazine-ga-reporting .mgr-lazy b{color:var(--heading)}
+#magazine-ga-reporting .mgr-chart{padding:18px 20px 14px;background:linear-gradient(180deg,var(--blue-wash),var(--surface) 55%)}
+#magazine-ga-reporting .mgr-chart-head{display:flex;justify-content:space-between;align-items:center;gap:10px 16px;flex-wrap:wrap;margin:0 0 8px}
+#magazine-ga-reporting .mgr-chart-head h3{margin:0;border:0;padding:0}
+#magazine-ga-reporting .mgr-chart svg{display:block;width:100%;height:auto}
+#magazine-ga-reporting .mgr-mode{display:inline-flex;margin-left:auto;flex:none}
+#magazine-ga-reporting .mgr-mode button{appearance:none;background:var(--btn-bg);color:var(--btn-text);border:1px solid var(--border-soft);font:inherit;font-weight:bold;font-size:12.5px;letter-spacing:.05em;padding:7px 14px;min-height:2.25rem;cursor:pointer}
+#magazine-ga-reporting .mgr-mode button:first-child{border-radius:4px 0 0 4px}
+#magazine-ga-reporting .mgr-mode button:last-child{border-radius:0 4px 4px 0;border-left:0}
+#magazine-ga-reporting .mgr-mode button[aria-pressed="true"]{background:var(--link);color:var(--surface);border-color:var(--link)}
+#magazine-ga-reporting .mgr-legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;padding-top:10px;border-top:1px solid var(--border-soft);font-size:12.5px;color:var(--muted)}
+#magazine-ga-reporting .mgr-legend span{display:inline-flex;align-items:center;gap:6px}
+#magazine-ga-reporting .mgr-swatch{display:inline-block;width:12px;height:12px;border:1px solid var(--border-soft)}
+#magazine-ga-reporting .mgr-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#magazine-ga-reporting .mgr-hbar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 10px;align-items:center;margin:0 0 9px;font-size:13px}
+#magazine-ga-reporting .mgr-hname{overflow-wrap:anywhere;color:var(--heading)}
+#magazine-ga-reporting .mgr-hcount{font-weight:700;color:var(--heading);white-space:nowrap}
+#magazine-ga-reporting .mgr-htrack{grid-column:1/-1;height:12px;border:1px solid var(--border-soft);border-radius:3px;background:var(--surface);overflow:hidden}
+#magazine-ga-reporting .mgr-hfill{height:100%;background:var(--link);border-radius:2px}
+@media (max-width:700px){#magazine-ga-reporting .mgr-grid{grid-template-columns:1fr}#magazine-ga-reporting .mgr-value{font-size:26px}#magazine-ga-reporting .mgr-chart{padding:14px 12px 10px}}
+</style>
+<section class="block" id="magazine-ga-reporting" aria-label="CTP Magazine Google Analytics Reporting">
+  <div class="block-title">Google Analytics Reporting &mdash; CTP Magazine</div>
+  <div class="block-body">
+    <p>CTP Magazine's own site traffic, straight from Google Analytics &mdash; visitors, sessions, pageviews, sources and devices. Loads only when opened, so this page stays light.</p>
+    <div id="mgr-panel"><div class="mgr-lazy"><b>Site traffic</b> &mdash; loads when opened.<br><button type="button" id="mgr-load" style="margin-top:10px;padding:9px 18px;font:inherit;font-weight:700;cursor:pointer">Load Google Analytics</button></div></div>
+  </div>
+</section>
+<script>
+(function(){
+  var panel=document.getElementById('mgr-panel'); if(!panel) return;
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function num(n){return Number(n||0).toLocaleString('en-US');}
+  function stat(label,value,sub){return '<div><div class="mgr-label">'+esc(label)+'</div><div class="mgr-value">'+esc(value)+'</div>'+(sub?'<div class="mgr-sub">'+esc(sub)+'</div>':'')+'</div>';}
+  function bars(title,rows,nameKey,valKey){
+    if(!rows||!rows.length) return '';
+    var max=Math.max.apply(null,rows.map(function(r){return Number(r[valKey]||0);}))||1;
+    var h='<div class="mgr-card"><h3>'+esc(title)+'</h3>';
+    rows.slice(0,10).forEach(function(r){
+      var v=Number(r[valKey]||0);
+      h+='<div class="mgr-hbar"><span class="mgr-hname">'+esc(r[nameKey]||'(not set)')+'</span><span class="mgr-hcount">'+num(v)+'</span><span class="mgr-htrack"><span class="mgr-hfill" style="display:block;width:'+Math.max(1,Math.round(v/max*100))+'%"></span></span></div>';
+    });
+    return h+'</div>';
+  }
+  function chart(daily,mode){
+    if(!daily||!daily.length) return '';
+    var W=720,H=240,P=34,series=[['activeUsers','Visitors','#38bdf8'],['sessions','Sessions','#f59e0b'],['screenPageViews','Pageviews','#34d399']];
+    var max=1; daily.forEach(function(d){series.forEach(function(s){max=Math.max(max,Number(d[s[0]]||0));});});
+    function X(i){return P+i*(W-2*P)/Math.max(1,daily.length-1);}
+    function Y(v){return H-P-(Number(v||0)/max)*(H-2*P);}
+    var svg='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Site traffic over time">';
+    svg+='<line x1="'+P+'" y1="'+(H-P)+'" x2="'+(W-P)+'" y2="'+(H-P)+'" stroke="currentColor" opacity=".35"/>';
+    svg+='<text x="'+P+'" y="18" fill="currentColor" font-size="12">max '+num(max)+'</text>';
+    if(mode==='bars'){
+      var bw=Math.max(2,(W-2*P)/daily.length/4);
+      daily.forEach(function(d,i){series.forEach(function(s,j){
+        var x=X(i)+(j-1)*bw, y=Y(d[s[0]]);
+        svg+='<rect x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+(H-P-y).toFixed(1)+'" fill="'+s[2]+'"><title>'+esc(d.date)+' '+esc(s[1])+' '+num(d[s[0]])+'</title></rect>';
+      });});
+    } else {
+      series.forEach(function(s){
+        var pts=daily.map(function(d,i){return X(i).toFixed(1)+','+Y(d[s[0]]).toFixed(1);}).join(' ');
+        svg+='<polyline fill="none" stroke="'+s[2]+'" stroke-width="2.5" points="'+pts+'"/>';
+      });
+    }
+    svg+='<text x="'+P+'" y="'+(H-8)+'" fill="currentColor" font-size="12">'+esc(daily[0].date)+'</text>';
+    svg+='<text x="'+(W-P)+'" y="'+(H-8)+'" fill="currentColor" font-size="12" text-anchor="end">'+esc(daily[daily.length-1].date)+'</text></svg>';
+    var legend=series.map(function(s){return '<span><i class="mgr-swatch" style="background:'+s[2]+'"></i>'+esc(s[1])+'</span>';}).join('');
+    return '<div class="mgr-card mgr-chart"><div class="mgr-chart-head"><h3>Site traffic over time</h3><span class="mgr-mode"><button type="button" data-mgr-mode="bars" aria-pressed="'+(mode==='bars')+'">Bars</button><button type="button" data-mgr-mode="lines" aria-pressed="'+(mode==='lines')+'">Lines</button></span></div>'+svg+'<div class="mgr-legend">'+legend+'</div></div>';
+  }
+  function render(d){
+    if(!d||d.status!=='ok'){
+      panel.innerHTML='<div class="mgr-card"><h3>Site performance <span>Google Analytics 4</span></h3><p class="mgr-note" style="margin-top:0">'+esc((d&&d.message)||'Google Analytics is being switched on for CTP Magazine and is collecting. Visitor, session, pageview, source and device numbers appear here from the daily Google Analytics pull &mdash; real GA data only, no placeholder figures.')+' See the <a href="/privacy/">privacy policy</a> for what is collected and how to opt out.</p></div>';
+      return;
+    }
+    var t=d.totals||{},s=d.summary||{};
+    var html='<div class="mgr-card"><h3>Site performance <span>Google Analytics 4 &mdash; '+esc(d.range||'last 28 days')+'</span></h3><div class="mgr-stats">'
+      +stat('Visitors',num(t.visitors))+stat('Sessions',num(t.sessions))+stat('Pageviews',num(t.pageviews))
+      +stat('New users',num(s.newUsers))+stat('Engaged sessions',num(s.engagedSessions))
+      +stat('Engagement rate',s.engagementRate!=null?(Number(s.engagementRate)*100).toFixed(1)+'%':'—')
+      +stat('Avg session',s.averageSessionDuration!=null?Math.round(Number(s.averageSessionDuration))+'s':'—')
+      +stat('Events',num(s.eventCount))
+      +'</div><p class="mgr-note">Updated '+esc(d.updated||'')+' &middot; Source: Google Analytics API &middot; <a href="/privacy/">Privacy policy</a></p></div>';
+    html+='<div id="mgr-chart">'+chart(d.daily,'bars')+'</div>';
+    html+='<div class="mgr-grid">'
+      +bars('Sources',d.sources,'source','sessions')
+      +bars('Top pages',d.top_pages,'page','screenPageViews')
+      +bars('Devices',d.devices,'device','activeUsers')
+      +bars('Channels',d.channels,'channel','sessions')
+      +bars('Countries',d.countries,'country','sessions')
+      +bars('Browsers',d.browsers,'browser','sessions')
+      +'</div>';
+    panel.innerHTML=html;
+    panel.onclick=function(e){
+      var b=e.target.closest?e.target.closest('[data-mgr-mode]'):null; if(!b) return;
+      document.getElementById('mgr-chart').innerHTML=chart(d.daily,b.getAttribute('data-mgr-mode'));
+    };
+  }
+  var btn=document.getElementById('mgr-load');
+  if(btn) btn.addEventListener('click',function(){
+    panel.innerHTML='<div class="mgr-lazy">Loading Google Analytics&hellip;</div>';
+    fetch('/data/site/ga.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+      .then(render).catch(function(){render({status:'collecting',message:'Google Analytics reporting is being switched on for CTP Magazine. Numbers appear here once the first daily pull lands — real GA data only, no placeholder figures.'});});
+  });
+})();
+</script>
