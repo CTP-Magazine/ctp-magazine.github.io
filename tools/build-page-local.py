@@ -21,11 +21,9 @@ def frontmatter(text):
         if ':' in line:
             k, v = line.split(':', 1); fm[k.strip()] = v.strip().strip('"')
     return fm, m.group(2)
-def disclosure_partial():
-    p = (ROOT/"layouts/partials/linkedin-reporting.html").read_text()
-    data = {}
-    for f in (ROOT/"data").glob("disclosure_meter.*"):
-        if f.suffix == ".json": data = json.loads(f.read_text())
+def disclosure_partial(partial="linkedin-reporting.html", datafile="disclosure_meter.json"):
+    p = (ROOT/"layouts/partials"/partial).read_text()
+    data = json.loads((ROOT/"data"/datafile).read_text())
     def sub(m):
         cur = data
         for k in m.group(1).split('.'):
@@ -38,7 +36,9 @@ for arg in sys.argv[1:]:
     fm, body = frontmatter((ROOT/arg).read_text())
     title, url = fm['title'], fm['url'].strip('/')
     content = markdown.markdown(body, extensions=['extra'])
-    if url == 'ctp-is-disclosure': content += disclosure_partial()
+    if url == 'ctp-is-disclosure':
+        content += disclosure_partial()
+        content += disclosure_partial("magazine-linkedin-reporting.html", "magazine_linkedin.json")
     page = shell
     page = re.sub(r'<title>[^<]*</title>', f'<title>{html.escape(title)} — CTP Magazine</title>', page, 1)
     page = page.replace('<section class="module" aria-label="About the Magazine">',
