@@ -10,6 +10,10 @@ shell = (ROOT/"public/about/index.html").read_text()
 # menu: CTP is Disclosure second under Home
 shell = shell.replace('<li><a href="#top">Home</a></li>',
  '<li><a href="#top">Home</a></li>\n            <li><a href="/ctp-is-disclosure/">CTP is Disclosure</a></li>', 1)
+# menu: Staff under About the Magazine
+if '/staff/' not in shell:
+    shell = shell.replace('<li><a href="/about/">About the Magazine</a></li>',
+     '<li><a href="/about/">About the Magazine</a></li>\n            <li><a href="/staff/">Staff</a></li>', 1)
 def frontmatter(text):
     m = re.match(r'---\n(.*?)\n---\n(.*)', text, re.S)
     fm = {}
