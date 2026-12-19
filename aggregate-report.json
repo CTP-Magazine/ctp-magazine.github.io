@@ -1,45 +1,9 @@
 {
-  "generated": "2026-12-18T17:03:42.212411+00:00",
-  "date_checked": "2026-12-18",
+  "generated": "2026-12-19T03:00:22.856582+00:00",
+  "date_checked": "2026-12-19",
   "feeds_total": 772,
-  "feeds_succeeded": 681,
+  "feeds_succeeded": 685,
   "feeds_failed": [
-    {
-      "num": 1,
-      "feed": "NASA Breaking News",
-      "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "num": 2,
-      "feed": "NASA Image of the Day",
-      "url": "https://www.nasa.gov/rss/dyn/lg_image_of_the_day.rss",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "num": 3,
-      "feed": "NASA — main news feed",
-      "url": "https://www.nasa.gov/feed/",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "num": 4,
-      "feed": "NASA — International Space Station",
-      "url": "https://www.nasa.gov/missions/station/feed/",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "num": 5,
-      "feed": "NASA — Artemis",
-      "url": "https://www.nasa.gov/missions/artemis/feed/",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "num": 6,
-      "feed": "NASA — Technology",
-      "url": "https://www.nasa.gov/technology/feed/",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
     {
       "num": 17,
       "feed": "Space Daily",
@@ -86,7 +50,7 @@
       "num": 60,
       "feed": "UFO Joe",
       "url": "https://www.ufojoe.net/feed/",
-      "error": "ValueError: empty response"
+      "error": "ValueError: returned an HTML page, not a feed"
     },
     {
       "num": 75,
@@ -113,6 +77,12 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
+      "num": 244,
+      "feed": "Quantum",
+      "url": "https://quantum-journal.org/feed/",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
       "num": 246,
       "feed": "Symmetry Magazine",
       "url": "https://www.symmetrymagazine.org/feed",
@@ -123,6 +93,12 @@
       "feed": "Mayo Clinic News Network",
       "url": "https://newsnetwork.mayoclinic.org/feed/",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 265,
+      "feed": "Zen Habits",
+      "url": "https://zenhabits.net/feed/",
+      "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
       "num": 276,
@@ -143,6 +119,12 @@
       "error": "ValueError: returned an HTML page, not a feed"
     },
     {
+      "num": 321,
+      "feed": "Erraticus",
+      "url": "https://erraticus.co/feed",
+      "error": "EOFError: Compressed file ended before the end-of-stream marker was reached"
+    },
+    {
       "num": 344,
       "feed": "Gentoo",
       "url": "https://www.gentoo.org/feed.xml",
@@ -155,22 +137,16 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
-      "num": 483,
-      "feed": "The Robot Report",
-      "url": "https://www.therobotreport.com/feed/",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "num": 525,
-      "feed": "Robotics Business Review",
-      "url": "https://www.roboticsbusinessreview.com/feed/",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
       "num": 531,
       "feed": "FlightGlobal",
       "url": "https://www.flightglobal.com/rss",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "num": 545,
+      "feed": "Amigadex",
+      "url": "https://amigadex.com/news.rss",
+      "error": "TimeoutError: The read operation timed out"
     },
     {
       "num": 546,
@@ -551,141 +527,150 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
-  "items_fetched": 11633,
-  "duplicates_removed": 360,
-  "near_duplicates_removed": 11,
+  "items_fetched": 11634,
+  "duplicates_removed": 391,
+  "near_duplicates_removed": 12,
   "near_duplicate_groups": [
     {
-      "kept_title": "Peripheral expansion coexists with central rotation in Carina molecular cloud",
-      "kept_feed": "Phys.org — Space News",
-      "kept_link": "https://phys.org/news/2026-12-peripheral-expansion-coexists-central-rotation.html",
-      "dropped_title": "Peripheral expansion coexists with central rotation in Carina molecular cloud - Phys.org",
-      "dropped_feed": "Google News — astronomy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMEs5Q1F2c0E4eHlFYVZjU2M4M1JITkhvOXVXUTE0RjlJSDlGX2l5U0t4U01Nb0hRWS1LeEM2UDFGT0JYb2F5YWlsNS10STgzYktGclVnNkRnNXFGVHdnRl9YcVhYUWJjc0tNMlBPdTFmMVg4RGl2NlFqZ2Z5UmZnS21zS1A5UEpo?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "In 1996, Scientists Released A Tracer 4,000 Meters Below The Ocean Surface, Exposing A “Chimney” Of Antarctic Water Rising In The Atlantic - IFLScience",
-      "kept_feed": "Google News — ocean",
-      "kept_link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQlpYSkI1cWhHNjBfanVNS05ZUzVadjVUME5FRHJRa3MyM3FLU3VVQ183emRSRUg1UFFxRThnOFhoWEJQdnpObXFXN3pfUE9OZkxRek9ORzNxV01GcHdiV2NsNTEwU0tWS0stNTN0QUpzQmRza29uOTZKQ3FGeDgzNXFOOWpSblgxME5Uc3hkM3dLX01KRlltOFh1UGlHLVdXb2hoSFlUYnpMTDd3RDFfMjUwVl8zSlJVZEdFNXhrS25Zc2o5VTEyeVkzejg2RXB5VkVDME1kbklyd0ROVDNzcjRJVmtGU2V4VlgzMTZRSmFjdTNOMlpaNWVR?oc=5",
-      "dropped_title": "In 1996, Scientists Released A Tracer 4,000 Meters Below The Ocean Surface, Exposing A “Chimney” Of Antarctic Water Rising In The Atlantic",
-      "dropped_feed": "IFLScience",
-      "dropped_link": "https://www.iflscience.com/in-1996-scientists-released-a-tracer-4000-meters-below-the-ocean-surface-exposing-a-chimney-of-antarctic-water-rising-in-the-atlantic-85496",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "A New Era Begins For Sabrina The Teenage Witch After Aunt Zelda & Hilda Recast - ScreenRant",
-      "kept_feed": "Google News — afterlife",
-      "kept_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVF9kNmVGS0dYUkVhaHBIRTlpT0hvVFhiMUZXaW1LQUl6MkhrTktURDFXTzEyZHdKQXJ1RmhrOGEtem5QSjhudDIwUjhVWEtWRElvajNfd0ZNOFNlV1l5ZUFXbG0zZHdzaEhTdFR1M3laVmlJNXRxbTBPNFhHODVNTGNWWk1tZWk4Y2hMbkcwdW9vVmU2WV9iU2JQWVZlSEU?oc=5",
-      "dropped_title": "A New Era Begins For Sabrina The Teenage Witch After Aunt Zelda & Hilda Recast",
-      "dropped_feed": "Screen Rant",
-      "dropped_link": "https://screenrant.com/sabrina-the-teenage-witch-aunt-zelda-hilda-recasting-afterlife-with-archie/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Kate Hudson to Lead Amazon Crime Thriller Series ‘Calamities’ From David Weil, Glen Powell",
-      "kept_feed": "Variety",
-      "kept_link": "https://variety.com/2026/tv/news/kate-hudson-amazon-series-calamities-david-weil-glen-powell-1236978830/",
-      "dropped_title": "Kate Hudson To Star In Prime Video Thriller Drama Series ‘Calamities’ From David Weil & Glen Powell",
-      "dropped_feed": "Deadline",
-      "dropped_link": "https://deadline.com/2026/12/kate-hudson-prime-video-drama-calamities-glen-powell-1237253857/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Writing the next chapter on neuroplasticity - The Transmitter: Neuroscience News and Perspectives",
-      "kept_feed": "Google News — neuroscience",
-      "kept_link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNzI2VEpCT1NCRFg4NlZKUVhfT09EbHh2SDJETjBJQ1FrNmtPNU5sRnM4NXhiUE1MNEZjRUF4VzlFeW5xbkx5bk10eUtsMzRFdG5FZ2l5U3FtNUd2QlU1bG9URUJzVXpoMXFmaDROeFQxSUhoVnZDN0FzRWthN1NtOE9mV21ORFI2WFhrSElBNA?oc=5",
-      "dropped_title": "Writing the next chapter on neuroplasticity",
-      "dropped_feed": "The Transmitter",
-      "dropped_link": "https://www.thetransmitter.org/plasticity/writing-the-next-chapter-on-neuroplasticity/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "France drops 'conjugal duty' from civil code",
-      "kept_feed": "Deutsche Welle (all)",
-      "kept_link": "https://www.dw.com/en/france-drops-conjugal-duty-from-civil-code/a-80263733?maca=en-rss-en-all-1573-xml-mrss",
-      "dropped_title": "France drops 'conjugal duty' from civil code",
-      "dropped_feed": "Deutsche Welle Top Stories",
-      "dropped_link": "https://www.dw.com/en/france-drops-conjugal-duty-from-civil-code/a-80263733?maca=en-rss-en-top-1022-xml-mrss",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Box Office: ‘Avengers: Doomsday’ Earns Record-Breaking $75 Million in Previews",
-      "kept_feed": "IndieWire",
-      "kept_link": "https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-record-breaking-75-million-in-previews-dune-3-1235238067/",
-      "dropped_title": "‘Avengers: Doomsday’ Tops ‘Brand New Day’ Box Office Preview Record With $75 Million",
-      "dropped_feed": "The Wrap",
-      "dropped_link": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-tops-brand-new-day-box-office-preview-record-with-75-million/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Pyramids FC vs. Omdurman (19 Dec, 2026) Live Score - ESPN",
-      "kept_feed": "Google News — pyramids",
-      "kept_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXanpEWDAwS3BDOTIydlFRa1J6QmluLXdZSWlhQW1YSVZQWmdnQU5pcEUyX1JBRW5UV0VCeXROZUNLYlJ3N3ktUm5Zc1RGTURvMEZEUi0tdU40Y2Z4SFNLUlFkbkdpbkZn?oc=5",
-      "dropped_title": "Pyramids FC vs. Omdurman (18 Dec, 2026) Live Score - ESPN India",
-      "dropped_feed": "Google News — pyramids",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYaU95WFpKUTBHOXZ6X1pwRnpuX0xja2VoTXhrclBrYlkxaHhpeEZZQk9aRmljLWo2MnlNZnRjSVBjWnhKZm41TzRQSUU5S1JLRGVPcUhNUTJJaDY1dFB1OXFWRQ?oc=5",
+      "kept_title": "NASA and Christmas cheer: ‘Holidays in Space’ drone show at KSC Visitor Complex - Florida Today",
+      "kept_feed": "Google News — space",
+      "kept_link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObVN6OHIySEJDQmJsTnZrV21zMGRFVmpzQnk5elIxdzZwWlk0TjBGZGwtME1RTW1pa3V6M3hqbUZmMnJ1MWsyYm42RWFtalJpRkV2b0pORnI1SVQ4dTRtQW5jdmdtcDJOWjNkX1owcVBxbDM0YkNzSFVmOTJpVU1aWjZkUTFVZ2JmTkcwOEI5UU5KMHVibU9BNUpYclhYSHRpbnh6WkIzQXN5V2V4NWZwVnhnanJ4TVB1ZHBPZEhFXzFBeTR2MXdOb1lKNzl3TWM5Q1lVXzVBOW9FWk9TTEFxRGRzM2hYbWc5djMybklB?oc=5",
+      "dropped_title": "Kennedy Space Center Visitor Complex shows off 'Holidays in Space' drone show - Florida Today",
+      "dropped_feed": "Google News — space",
+      "dropped_link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRzh1ZlQ2cXdNUWhxYmVoVmpsRDhnYVhfdHgwWUlpdEg3c3pzVHdLT0hPUHhwZGJjcGVfYzNVWjZOYUhYN2VpaERTV0VIVXdDc2paOXctUWh3N2Q3Sk1KX0Jzb0o2a3l5dmludjItMzdITHFLWHBWYW5PbnJyTEQtdl9vUjNkQk81QUxRUWI4MkozRldUd3MxdWdFYVdJNzVaNHdCNXB6a1pBTGh3QkJ0RDNVNXJpZG1QdlhGSGZVNWZGd0lhTGJHVDZFZ1V2SXVyQTF2Z2l0ekY5MUlNT0xtSFJNTHZhekMxcVJMUm1rcUJRUHgzYThj?oc=5",
       "signal": "aggregator-event"
     },
     {
-      "kept_title": "Ancient galaxy offers clues to how the universe's first stars formed",
-      "kept_feed": "Phys.org — Space News",
-      "kept_link": "https://phys.org/news/2026-12-ancient-galaxy-clues-universe-stars.html",
-      "dropped_title": "Ancient galaxy offers clues to how the universe's first stars formed - Phys.org",
-      "dropped_feed": "Google News — astronomy",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zdk9lSlU1QVVOQ0IzajIxUlR6UnNtQ1hCajFkaDkwWW8yRjB1enU3MzVpa2lYLWZFVjZVY0JwM0lVNTVTcjNjZ0s5VkN4NDBLUTFjTnZMVlkycDBEY05Pejg4NTl1NndLaTh6b2huYXN4T1hfT3M4eXZn?oc=5",
+      "kept_title": "Did Frank Ocean Just Tease His Comeback With Two Words? - The Early Registration",
+      "kept_feed": "Google News — ocean",
+      "kept_link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdmxpdFhPMTJsLVlMeXZQUEN0U0tyYWFKQVJyMVhSaHp2S2VCYURiMzlTYUhLOHBRaDNxbWw2aVJNZGRWQWlNTndKZWZhY1ZOVjJHV3U5dEladVNHbUw4R3lUaVRuY0NqeGg0VjFlb0s4NmhtWHYybnZ0TFg0RWhuQktQTzRMRGQ4aThQM0ZQak9KcEZQT0IzMGtZRHNpcWN5?oc=5",
+      "dropped_title": "Frank Ocean Shares Cryptic 'Remember Me' Post Amid Christmas Album and Film Rumors: What We Know - Complex",
+      "dropped_feed": "Google News — ocean",
+      "dropped_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYlM2MEU4Z3M3bzJPRkdJbHZCVmwwNW5HS2VvcEhuY1JYM2NKdjJDdGU0TW41ZlVxTWlSQXVtVEY5T09qSF9HMjRUUFFSak5TTkpqV2N3ektvMjhtWWNMSzBmMEpLQ2xRSnp4M1ZDUEJGXy1OekNaNlNfN3ZQS2J4bG83NE9Ycm92cy00NnNxMmtIb2s?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
+      "kept_feed": "Engadget",
+      "kept_link": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
+      "dropped_title": "Meta to Use Muse AI Chats for Facebook and Instagram Ads",
+      "dropped_feed": "MacRumors",
+      "dropped_link": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "OpenAI adds live video chat to ChatGPT with GPT-Live-1.2",
-      "kept_feed": "Crypto Briefing",
-      "kept_link": "https://cryptobriefing.com/openai-gpt-live-video-chat-chatgpt/",
-      "dropped_title": "OpenAI Upgrades ChatGPT’s Live Video With GPT-Live-1.2",
-      "dropped_feed": "The Defiant",
-      "dropped_link": "https://thedefiant.io/frontier/ai/openai-upgrades-chatgpt-s-live-video-with-gpt-live-1-2",
+      "kept_title": "US soldier convicted of fraud over Polymarket bets on Maduro's capture",
+      "kept_feed": "Deutsche Welle (all)",
+      "kept_link": "https://www.dw.com/en/us-soldier-convicted-of-fraud-over-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-xml-mrss",
+      "dropped_title": "US soldier convicted of fraud over Polymarket bets on Maduro's capture",
+      "dropped_feed": "Deutsche Welle Top Stories",
+      "dropped_link": "https://www.dw.com/en/us-soldier-convicted-of-fraud-over-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-top-1022-xml-mrss",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Every Free Game Released On The Epic Games Store (December 2026)",
-      "kept_feed": "GameRant",
-      "kept_link": "https://gamerant.com/epic-games-store-free-games-list/",
-      "dropped_title": "Epic Games Store: Every Free Game In The 2026 Holiday Sale",
-      "dropped_feed": "TheGamer",
-      "dropped_link": "https://www.thegamer.com/every-free-game-epic-games-stores-2026-holiday-sale/",
+      "kept_title": "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
+      "kept_feed": "IGN",
+      "kept_link": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
+      "dropped_title": "Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show",
+      "dropped_feed": "Variety",
+      "dropped_link": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
+      "kept_feed": "IGN",
+      "kept_link": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
+      "dropped_title": "Skydance, Xbox Expand Partnership for Halo Movie, Warcraft TV Series",
+      "dropped_feed": "The Wrap",
+      "dropped_link": "https://www.thewrap.com/media-platforms/tv/skydance-xbox-partnership-halo-film-warcraft-tv/",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Ecuador Extreme Weather - WV News",
+      "kept_feed": "Google News — extreme weather",
+      "kept_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVNVMzhtOWZNbWR2LTl5cG5qcUw3V1FxMGhoUDJ2OXdkRF9Ea2RlTjZLOHJLaE80T2JWeFR2aXhDYnVoc01OMnJENVN2MnRHS3lmSVFuWkFxOUx4THl0ZE9CR29NVmNoZTVNekx1bHlpOWRrUUphQ0RYUkROamFVd3Rqc2dxRW9SMVQ2elU3Wlc3Z1F5V1p1R0lJa3RHNDhWbFNjYWtIcVRkY0N3RUE?oc=5",
+      "dropped_title": "Ecuador Extreme Weather - Messenger-Inquirer",
+      "dropped_feed": "Google News — extreme weather",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRi1EeVJPaURuQTltQnAzVjdoWndKYjB0eEtMY2lEelZ1Y21KWnEwZ0RldUhHeDUwa3RVWlhObG5tMVluSnVSUktWVnpDcGdvalZXaDI0N3pFU3VsN29aTk5sY0huQm5lVk5XSDBPZ3BxZWZGVVItSC13cmJJWkl2WjFJV2s2d0JjYXFhSGVqaEJJWTZBRjlaME5UM3BoU3lmNndydmJJR0djOTNDa2RCOGxHaEZGdXJJbVBGS0ViNEVnR0tJNHAta042aw?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Ecuador Extreme Weather - WV News",
+      "kept_feed": "Google News — extreme weather",
+      "kept_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVNVMzhtOWZNbWR2LTl5cG5qcUw3V1FxMGhoUDJ2OXdkRF9Ea2RlTjZLOHJLaE80T2JWeFR2aXhDYnVoc01OMnJENVN2MnRHS3lmSVFuWkFxOUx4THl0ZE9CR29NVmNoZTVNekx1bHlpOWRrUUphQ0RYUkROamFVd3Rqc2dxRW9SMVQ2elU3Wlc3Z1F5V1p1R0lJa3RHNDhWbFNjYWtIcVRkY0N3RUE?oc=5",
+      "dropped_title": "Ecuador Extreme Weather - The Batesville Daily Guard",
+      "dropped_feed": "Google News — extreme weather",
+      "dropped_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSkJfNTJMY1A0bGk0ZUMwN2c3SDhaeWItMko1QUhxRDEyOURRZHBxN3d1STNEWGJqc1ZkaDFaS2JlU3FBUnpBUnczc0lOenNIRzJjbkdMN1BJSkNDZ083RjVBUDdZUXREQ0RZRE5KTVFsNzRaTnk1Tm5ST29wVHE2aVB2NlA1MmZrQ1ZSZUhDZmI4TzZDeTdRUnlOLVZqVDlnRldpaGJpcS0zWjdSLXow?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer - KOB 4",
+      "kept_feed": "Google News — quantum computing",
+      "kept_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdktzQjRMQVQyR0J3WF9sS0FuVnJDZFBBQzR2RG5nUjloV3gtME41VFQtbkNWdzZ6b0IzeWlaLXIzdEc3VlFaRVQyUW5qdGIxMXRzM0VxdXptTVhxUzRrQ0k2eF9kS05JRWhtemQwYWl1NTRHZlg5MThrdjdEbURYS1pOVlR3Z2NfOUZiRUd5ZG1wQnM3Q2RHYUVZT0c0QU0?oc=5",
+      "dropped_title": "New Mexico quantum computer plans raise encryption security concerns - KOB 4",
+      "dropped_feed": "Google News — quantum computing",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVWRaelJYVmk5dHdMVlpBSTV4ejdnNnFGLXlDOUNrTWZNZklFcG9mbldUZEwtb1FBNlBDcEFlZmlKMDBiWGRoOUNHUUdnc0ZiXzBjRzAyYmsyT1FjWWgyVW52ZFJ1ZC1fbVhYYUI2ZVRJend3TzBaNElQb3J0a3lYcGhxRW8xU0Itc0xjOHRlMzZNREhtUUFteHpMdklCVkljWkE?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "December 19 Birthday Horoscope 2026",
+      "kept_feed": "Cafe Astrology",
+      "kept_link": "https://cafeastrology.com/birthday/december19-2026.html",
+      "dropped_title": "Daily Horoscope for December 19, 2026 - Orlando Sentinel",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZldzRHBodEhzQU5GQXRDM2lqQXVmcVlLRmRlRkY1ZENrQ1kwbXpOMlRzNnFzZm9IV0JHaDlvSDM4YWdHeWNOZm9xYVpMclZpU2pCdGcwa0pUMDMwUnFBelg2eTZjX1JsNWNkQmx0WVdVNmNiN1hLMkRBQV8zd1ZUYjFQdG10Vms?oc=5",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "Trump calls Taiwan-made chips 'made in China'",
+      "kept_feed": "Deutsche Welle (all)",
+      "kept_link": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-xml-mrss",
+      "dropped_title": "Trump calls Taiwan-made chips 'made in China'",
+      "dropped_feed": "Deutsche Welle Top Stories",
+      "dropped_link": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-top-1022-xml-mrss",
+      "signal": "title-similarity"
+    },
+    {
+      "kept_title": "December 19 Birthday Horoscope 2026",
+      "kept_feed": "Cafe Astrology",
+      "kept_link": "https://cafeastrology.com/birthday/december19-2026.html",
+      "dropped_title": "Daily Horoscope for December 19, 2026 - New York Daily News",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ2YzbndlcW0wOGt0LTctSXcyc2RwY0NwWDZqVEZHeDlIWWVJUFZzSnVDLUxJaFZZQUxaT0lHSFJISktMMy1uY01BWTBMZXotZGZUU2c2UU5OWFByWjRyckk1UjV4S0gxaE8zOG5LSzlqMTByaHk5bXpTbnNlS3NIZVhB?oc=5",
       "signal": "title-similarity"
     }
   ],
   "articles_written": 8000,
   "excerpt_over_limit": 0,
-  "images_logged": 227,
-  "images_usable": 2134,
-  "images_hero_eligible": 1,
+  "images_logged": 180,
+  "images_usable": 2502,
+  "images_hero_eligible": 2,
   "terms_breakdown": {
-    "full_text": 2,
+    "full_text": 3,
     "abstract": 0,
-    "excerpt": 7998
+    "excerpt": 7997
   },
   "topic_breakdown": {
-    "Archaeology & Ancient History": 109,
+    "Archaeology & Ancient History": 110,
     "Arts & Culture": 168,
-    "Consciousness": 353,
-    "Contemporary Spirituality": 110,
+    "Consciousness": 359,
+    "Contemporary Spirituality": 109,
     "Energy & Sustainability": 225,
-    "Environment & Climate": 368,
+    "Environment & Climate": 371,
     "Futurism & Transhumanism": 62,
     "Health & Wellness": 97,
     "Mindfulness": 119,
     "Nature & Wildlife": 112,
     "NBIC": 231,
     "Near-Death Experiences": 3,
-    "Oceans & Marine": 149,
+    "Oceans & Marine": 148,
     "Paranormal & Psychic": 2,
     "Philosophy & Ethics": 110,
     "Physics & Preprints": 215,
-    "Science & the Future": 1926,
-    "Space & Astronomy": 518,
-    "Technology & AI": 357,
-    "UFOs & UAPs": 1
+    "Science & the Future": 1917,
+    "Space & Astronomy": 517,
+    "Technology & AI": 356,
+    "UFOs & UAPs": 6
   },
   "articles_without_topic": 0
 }
