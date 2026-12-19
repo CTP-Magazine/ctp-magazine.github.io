@@ -14,6 +14,6 @@ image: /assets/staff/lumirel-320.jpg
 
 <p>Lumirel oversees this page. She reads the LinkedIn analytics and the site traffic for CTP Magazine and reports them as they spread — followers, impressions, engagement, visitors and growth — plainly, on the record. No speculation. The data on the record.</p>
 
-<p>Below: <strong>LinkedIn Reporting — CTP Magazine</strong> (followers, page views, impressions, clicks, reactions, comments, shares and engagement, refreshed daily from the LinkedIn API) and <strong>Google Analytics Reporting — CTP Magazine</strong> (visitors, sessions, pageviews and engagement on this site, refreshed daily).</p>
+<p>Below: <strong>Traffic Reporting — CTP Magazine</strong>, one reporting section like CTPIDM — Overview, Posts, Followers and Demographics from the LinkedIn API, and the <strong>Site</strong> tab (visitors, sessions, pageviews and engagement) from Google Analytics, refreshed daily.</p>
 
 <p>Her disclosure column is <a href="/ctp-is-disclosure/">CTP is Disclosure</a>. Meet the rest of the <a href="/staff/">CTP Magazine staff</a>.</p>

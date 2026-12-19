@@ -71,15 +71,16 @@
 #magazine-linkedin-reporting .mlr-card>h3{font-size:17px;padding-bottom:8px;border-bottom:1px solid var(--border-soft)}
 @media (max-width:700px){#magazine-linkedin-reporting .mlr-tab{flex:1 1 30%;padding:10px 6px 8px}}
 </style>
-<section class="block" id="linkedin-reporting" aria-label="CTP Magazine LinkedIn Reporting">
-  <div class="block-title">LinkedIn Reporting &mdash; CTP Magazine</div>
+<section class="block" id="magazine-linkedin-reporting" aria-label="CTP Magazine LinkedIn Reporting">
+  <div class="block-title">Traffic Reporting &mdash; CTP Magazine</div>
   <div class="block-body">
-    <p>CTP Magazine's own LinkedIn record, straight from the LinkedIn API &mdash; followers, impressions, engagement and growth. Pick a view &mdash; each one loads only when opened, so this page stays light.</p>
+    <p>CTP Magazine's own record, straight from the LinkedIn API and Google Analytics &mdash; followers, impressions, engagement, visitors and growth. Pick a view &mdash; each one loads only when opened, so this page stays light.</p>
     <div class="mlr-tabs" role="tablist" aria-label="LinkedIn reporting views">
       <button type="button" class="mlr-tab" role="tab" aria-selected="true" data-p="overview">Overview</button>
       <button type="button" class="mlr-tab" role="tab" aria-selected="false" data-p="posts" data-src="/data/linkedin/posts.json">Posts</button>
       <button type="button" class="mlr-tab" role="tab" aria-selected="false" data-p="followers" data-src="/data/linkedin/followers.json">Followers</button>
       <button type="button" class="mlr-tab" role="tab" aria-selected="false" data-p="demographics" data-src="/data/linkedin/demographics.json">Demographics</button>
+      <button type="button" class="mlr-tab" role="tab" aria-selected="false" data-p="site" data-src="/data/site/ga.json">Site</button>
     </div>
 
     <div class="mlr-panel on" id="mlr-p-overview" role="tabpanel">
@@ -110,12 +111,13 @@
       
       <div id="mlr-overview-chart"></div>
       <script>window.__mlrOverview={labels:["Impressions","Clicks","Page views","Reactions","Followers"],values:[{{ $m.impressions }},{{ $m.clicks }},{{ $m.page_views }},{{ $m.reactions }},{{ $m.followers }}]};</script>
-      <p class="mlr-note">Overview is the only panel in the initial page load. Posts, Followers and Demographics each fetch a separate small JSON file on first open and are cached after that.</p>
+      <p class="mlr-note">Overview is the only panel in the initial page load. Posts, Followers, Demographics and Site each fetch a separate small JSON file on first open and are cached after that.</p>
     </div>
 
     <div class="mlr-panel" id="mlr-p-posts" role="tabpanel"><div class="mlr-lazy"><b>Posts</b> &mdash; loads when opened.</div></div>
     <div class="mlr-panel" id="mlr-p-followers" role="tabpanel"><div class="mlr-lazy"><b>Followers</b> &mdash; loads when opened.</div></div>
-    <div class="mlr-panel" id="mlr-p-demographics" role="tabpanel"><div class="mlr-lazy"><b>Demographics</b> &mdash; loads when opened.</div></div></div></div>
+    <div class="mlr-panel" id="mlr-p-demographics" role="tabpanel"><div class="mlr-lazy"><b>Demographics</b> &mdash; loads when opened.</div></div>
+    <div class="mlr-panel" id="mlr-p-site" role="tabpanel"><div class="mlr-lazy"><b>Site</b> &mdash; loads when opened.</div></div>
   </div>
 </section>
 <script>
@@ -251,6 +253,67 @@
     });
     return html+'</div>';
   }
+  function renderSite(panel,d){
+    if(d.status!=='ok'){
+      panel.innerHTML='<div class="mlr-card mlr-site"><h3>Site performance <span>Google Analytics 4</span></h3><p class="mlr-note" style="margin-top:0">Site analytics switched on '+(esc(d.since||'2026-12-19'))+' and is now collecting. Visitor, session, pageview, source and device numbers appear here from the daily Google Analytics pull &mdash; real GA data only, no placeholder figures. See the <a href="/privacy/">privacy policy</a> for what is collected and how to opt out.</p></div>';
+      return;
+    }
+    var t=d.totals||{},daily=d.daily||[];
+    var html='<div class="mlr-card mlr-site" style="margin-bottom:14px"><h3>Site performance <span>Google Analytics 4 &mdash; '+esc(d.range||'')+'</span></h3><div class="mlr-site-stats">'+
+      stat('Visitors',num(t.visitors),'Active users')+
+      stat('Sessions',num(t.sessions),'Visits')+
+      stat('Pageviews',num(t.pageviews),'Pages viewed')+
+      stat('Updated',d.updated,'Daily GA pull')+
+      '</div></div>';
+    var dev=hbars('Devices — visitors',d.devices,'device','activeUsers');
+    if(dev){html+='<div style="margin-bottom:14px">'+dev+'</div>';}
+    var rt=d.realtime||[];
+    if(rt.length){
+      html+='<div style="margin-bottom:14px">'+chart('Active now — last 30 minutes',
+        rt.map(function(x){return '-'+x.minutesAgo+'m';}),
+        [{name:'Active users',color:'var(--link)',values:rt.map(function(x){return x.activeUsers||0;})},
+         {name:'Pageviews',color:'var(--heading)',values:rt.map(function(x){return x.screenPageViews||0;})}],
+        {mode:'bars',toggle:true})+'</div>';
+    }
+    if(daily.length){
+      html+='<div style="margin-bottom:14px">'+chart('Site traffic over time — visitors, sessions, pageviews',
+        daily.map(function(x){return String(x.date).slice(5);}),
+        [{name:'Visitors',color:'var(--link)',values:daily.map(function(x){return x.activeUsers||0;})},
+         {name:'Sessions',color:'var(--blue-mid)',values:daily.map(function(x){return x.sessions||0;})},
+         {name:'Pageviews',color:'var(--heading)',values:daily.map(function(x){return x.screenPageViews||0;})}],
+        {mode:'lines',toggle:true})+'</div>';
+    }
+    var sm=d.summary||{};
+    if(Object.keys(sm).length){
+      function pct(v){return (Math.round((v||0)*1000)/10)+'%';}
+      function dur(v){v=Math.round(v||0);return Math.floor(v/60)+'m '+(v%60)+'s';}
+      html+='<div class="mlr-card mlr-site" style="margin-bottom:14px"><h3>All site metrics <span>Google Analytics 4 &mdash; '+esc(d.range||'')+'</span></h3><div class="mlr-site-stats">'+
+        stat('Total users',num(sm.totalUsers),'All users')+
+        stat('New users',num(sm.newUsers),'First visit')+
+        stat('Active users',num(sm.activeUsers),'Engaged or returning')+
+        stat('Engaged sessions',num(sm.engagedSessions),'10s+, conversion, or 2+ views')+
+        stat('Engagement rate',pct(sm.engagementRate),'Engaged / all sessions')+
+        stat('Avg session',dur(sm.averageSessionDuration),'Average duration')+
+        stat('Bounce rate',pct(sm.bounceRate),'Not engaged')+
+        stat('Events',num(sm.eventCount),'All events')+
+        stat('Key events',num(sm.keyEvents),'Conversions')+
+        stat('Pages / session',(Math.round((sm.screenPageViewsPerSession||0)*100)/100),'Pageviews per session')+
+        stat('Sessions / user',(Math.round((sm.sessionsPerUser||0)*100)/100),'Sessions per active user')+
+        '</div></div>';
+    }
+    html+='<div class="mlr-grid">'+hbars('Sources — sessions',d.sources,'source','sessions')+
+      hbars('Top pages — pageviews',d.top_pages,'page','screenPageViews')+
+      hbars('Channels — sessions',d.channels,'channel','sessions')+
+      hbars('Landing pages — sessions',d.landing_pages,'page','sessions')+
+      hbars('Countries — sessions',d.countries,'country','sessions')+
+      hbars('Cities — sessions',d.cities,'city','sessions')+
+      hbars('Browsers — sessions',d.browsers,'browser','sessions')+
+      hbars('Operating systems — sessions',d.systems,'system','sessions')+
+      hbars('Events — count',d.events,'event','eventCount')+'</div>';
+    if(!daily.length&&!rt.length){html+='<p class="mlr-note">Analytics switched on 2026-12-19; Google is still processing the first data. Charts populate from the daily pull as figures land.</p>';}
+    html+='<p class="mlr-note">Google Analytics 4, updated '+esc(d.updated)+'. Real GA data only. See the <a href="/privacy/">privacy policy</a> for what is collected and how to opt out.</p>';
+    panel.innerHTML=html;
+  }
   function load(tab){
     var name=tab.getAttribute('data-p'),src=tab.getAttribute('data-src');
     if(!src||loaded[name]) return;
@@ -265,6 +328,7 @@
       if(name==='posts'){renderPosts(panel,d);return;}
       if(name==='followers'){renderFollowers(panel,d);return;}
       if(name==='demographics'){renderDemographics(panel,d);return;}
+      if(name==='site'){renderSite(panel,d);return;}
       renderRows(panel,name,d.rows||[]);
     }).catch(function(){
       loaded[name]=false;
