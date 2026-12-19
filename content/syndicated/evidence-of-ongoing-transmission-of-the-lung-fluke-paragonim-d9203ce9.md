@@ -1,0 +1,18 @@
+---
+title: "Evidence of ongoing transmission of the lung fluke Paragonimus uterobilateralis in Gabon: A freshwater crab and snail survey"
+date: 2026-12-14T14:00:00+00:00
+publisher: "PLOS"
+feed: "PLOS Neglected Tropical Diseases"
+topic: medicine-biotechnology
+class: "FULL TEXT"
+original_url: "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014628"
+site: "https://journals.plos.org/plosntds/"
+teaser: "by Stefan Fabian Weber, Muriel Rabone, Jonathan D. Ablett, Anne Glaser, Bayodé Roméo Adegbite, Paul A. Nguema Moure, Jenny Mouloungui-Mavoungou, Stravensky Terence Boussougou-Sambe, Guy Arnault Rogue Mfoumbi Ibinda, Sarah Colombe Backanot, N'da Angbeletchi David Aka, Michael Lanzer, Claudia M. …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://journals.plos.org/plosntds/">PLOS</a> &middot; December 14, 2026 &middot; via PLOS Neglected Tropical Diseases</p>
+
+<p>by Stefan Fabian Weber, Muriel Rabone, Jonathan D. Ablett, Anne Glaser, Bayodé Roméo Adegbite, Paul A. Nguema Moure, Jenny Mouloungui-Mavoungou, Stravensky Terence Boussougou-Sambe, Guy Arnault Rogue Mfoumbi Ibinda, Sarah Colombe Backanot, N’da Angbeletchi David Aka, Michael Lanzer, Claudia M. Denkinger, Martin P. Grobusch, Ayola Akim Adegnika, Sabine Bélard, Aidan M. Emery</p>
+Background <p>Paragonimiasis is a foodborne parasitic disease caused by <i>Paragonimus</i> (Braun, 1899) trematodes, which remains a public health concern in endemic regions of Asia, the Americas, and Africa. Human infection occurs through consumption of raw or undercooked freshwater crabs containing <i>Paragonimus</i> metacercariae, leading to pulmonary (and potentially extrapulmonary) manifestations mimicking pulmonary tuberculosis, with reports of misdiagnosis and inappropriate treatment. The African distribution of different <i>Paragonimus</i> species and their intermediate hosts is incompletely understood, leaving the epidemiology and lifecycle poorly characterised. In Gabon, the last report of confirmed parasite detection dates back over 30 years.</p> Methodology/Principal findings <p>Here we report a targeted field survey in Gabon to investigate a suspected transmission focus. Potential intermediate hosts (crabs and snails) were collected and subjected to parasitological examination, characterising species with both morphological and molecular methods. Metacercariae were recovered from two species of freshwater crab (<i>Sudanonautes</i> spp.), and identified as <i>Paragonimus uterobilateralis</i> (Voelker & Vogel, 1965) by morphology and sequencing of DNA markers (ITS2, cox1 and 28S rRNA). Freshwater and terrestrial snails were also collected and similarly characterised, including species closely matching previously proposed <i>Paragonimus</i> hosts, but none were found to be infected with <i>P. uterobilateralis</i>. Two additional species of trematode were found, whose 28S sequences most closely matched <i>Orchipedum</i> (Braun, 1901) (found in crabs) and <i>Brachylaima</i> (Dujardin, 1843) (found in one snail).</p> Conclusions <p>The first detection of <i>P. uterobilateralis</i> in Gabon in over 30 years close to human settlements indicates that transmission of <i>Paragonimus</i> persists in Gabon and that local populations remain at risk. Broader ecological and epidemiological studies are essential to define the full geographic range of paragonimiasis in Central Africa, identify the snail intermediate host, and assess the burden of disease in humans.</p>
+
+<p class="synd-source">Originally published by <a href="https://journals.plos.org/plosntds/">PLOS</a>. Read the original at <a href="https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014628">PLOS</a>.</p>

@@ -1,0 +1,17 @@
+---
+title: "Neuronal-population-specific Nmdar2 signaling differentially shapes startle reactivity and sensorimotor gating in Drosophila"
+date: 2026-11-18T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Behavioral Neuroscience"
+topic: psychology-neuroscience
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fnbeh.2026.1936124"
+site: "https://www.frontiersin.org/journals/behavioral-neuroscience/"
+teaser: "Schizophrenia and related neurodevelopmental disorders are marked by deficits in prepulse inhibition (PPI), the behavioral hallmark of sensorimotor gating. NMDA receptor (NMDAR) hypofunction is widely implicated in this deficit, but which neural populations mediate the link between NMDAR signaling …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/behavioral-neuroscience/">Frontiers Media</a> &middot; November 18, 2026 &middot; via Frontiers in Behavioral Neuroscience</p>
+
+Schizophrenia and related neurodevelopmental disorders are marked by deficits in prepulse inhibition (PPI), the behavioral hallmark of sensorimotor gating. NMDA receptor (NMDAR) hypofunction is widely implicated in this deficit, but which neural populations mediate the link between NMDAR signaling and gating failure remains unclear, largely because mammalian models offer limited genetic access to individual neuronal populations. We addressed this in Drosophila melanogaster, pairing a 2-ms prepulse with a 16-ms startle pulse delivered as discrete flash-off stimuli, a temporal structure considerably closer to mammalian PPI timing than prior fly paradigms have achieved. Startle reactivity varied with genotype and sex across two commonly used laboratory strains, the pigmented wild-type Oregon-R and the white-mutant w1118. Unexpectedly, red flash-off, a wavelength range at the edge of canonical fly photoreceptor sensitivity, elicited startle responses that were behaviorally effective and comparable in magnitude to green flash-off across both genotypes and sexes, although the two wavelengths were not matched for photon flux. Red flash-off was therefore used for all subsequent experiments. Using cell-type-specific Gal4 drivers, we knocked down Nmdar2 pan-neuronally and in glutamatergic, serotonergic, and dopaminergic neurons and measured effects on startle magnitude and PPI independently. Gating collapsed almost completely with glutamatergic knockdown, while serotonergic and dopaminergic knockdown each blunted startle magnitude. Only serotonergic knockdown was associated with a reversal of the inhibition ratio, whereas dopaminergic knockdown did not detectably change gating. Our data suggest that Nmdar2 signaling shapes sensorimotor gating through both glutamatergic and serotonergic neuronal populations in opposite directions, while we did not detect a dopaminergic contribution to gating beyond an effect on startle magnitude. This work establishes a temporally precise, genetically tractable platform for dissecting how NMDAR signaling in defined neuronal populations shapes sensorimotor gating, a process disrupted in schizophrenia and autism spectrum disorder.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/behavioral-neuroscience/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fnbeh.2026.1936124">Frontiers Media</a>.</p>

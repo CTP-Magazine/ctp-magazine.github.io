@@ -1,5 +1,5 @@
 ---
-title: "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The First"
+title: "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One"
 date: 2026-06-18T15:01:00+00:00
 publisher: "GameSpot"
 feed: "GameSpot"
@@ -22,6 +22,6 @@ draft: false
 
 <p>Current free game at Epic</p>
 
-<p>My Time at Sandrock</p>
+<p>It looks like we&#x27;re getting Epic&#x27;s annual tradition of daily freebies, with a new game every day. Today&#x27;s free game is 1000xResist, a sci-fi adventure.</p>
 
 <p class="synd-source">Originally published by <a href="https://www.gamespot.com/">GameSpot</a>. Read the full story at <a href="https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/">GameSpot</a>.</p>

@@ -1,0 +1,17 @@
+---
+title: "Beyond global outcome: patients’ social cognitive functioning as rated by caregivers after severe acquired brain injury"
+date: 2026-12-11T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Human Neuroscience"
+topic: consciousness
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fnhum.2026.2001515"
+site: "https://www.frontiersin.org/journals/human-neuroscience/"
+teaser: "IntroductionSocial cognition remains an underinvestigated aspect of outcomes after severe acquired brain injury. This cross-sectional study examined associations of patients' social cognitive functioning, as rated by primary caregivers, with functional outcome and caregiver burden.MethodsIn total, …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/human-neuroscience/">Frontiers Media</a> &middot; December 11, 2026 &middot; via Frontiers in Human Neuroscience</p>
+
+IntroductionSocial cognition remains an underinvestigated aspect of outcomes after severe acquired brain injury. This cross-sectional study examined associations of patients’ social cognitive functioning, as rated by primary caregivers, with functional outcome and caregiver burden.MethodsIn total, 51 patient–caregiver dyads were included. Approximately 1–5 years after discharge, caregivers completed a telephone interview assessing patients’ social cognitive functioning with the Brain Injury Rehabilitation Trust Social Cognition Questionnaire (BSCQ), functional outcome with the Mayo-Portland Adaptability Inventory-4 (MPAI-4), and Glasgow Outcome Scale–Extended (GOS-E), and their own burden with the Caregiver Burden Inventory. Main associations were examined using partial Spearman correlations and multiple linear regression, adjusting for patient age, length of stay, and Level of Cognitive Functioning at discharge. Inpatient neuropsychological data were available for 33 patients, assessed at a mean of 134 days after the acute event; exploratory regressions examining BSCQ and MPAI-4 outcomes used 22 complete cases.ResultsHigher BSCQ scores, indicating poorer caregiver-rated social cognitive functioning, were associated with greater MPAI-4 limitations (partial ρ = 0.50, Bonferroni-adjusted p = 0.002; BSCQ model: B = 0.27, 95% CI [0.06, 0.48], Holm-adjusted p = 0.026), whereas the adjusted relationship with GOS-E was not statistically significant. Poorer social cognitive functioning was also related to greater caregiver burden after accounting for both functional measures (B = 1.08, 95% CI [0.37, 1.80], Holm-adjusted p = 0.011). Functional limitations were related to burden in partial correlations, although their relationship in the regression models depended on model specification. Exploratory neuropsychological findings varied across analyses and warrant confirmation in larger samples.DiscussionCaregiver-rated social cognitive functioning was related to multidimensional functional outcome and caregiver burden years after severe acquired brain injury. The use of caregiver reports for all follow-up measures and the small neuropsychological sample limit interpretation. Larger longitudinal studies using multiple sources of information and direct assessments of social cognition are needed.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/human-neuroscience/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fnhum.2026.2001515">Frontiers Media</a>.</p>

@@ -1,0 +1,17 @@
+---
+title: "Effects of soybean oil and schizochytrium powder on ruminal fermentation, methane production, and microbial community: an in vitro study"
+date: 2026-12-17T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Genetics"
+topic: medicine-biotechnology
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fgene.2026.2042904"
+site: "https://www.frontiersin.org/journals/genetics/"
+teaser: "BackgroundEnteric methane (CH4) from ruminants contributes substantially to agricultural greenhouse gas emissions and represents an energy loss. Soybean oil (SO) and Schizochytrium powder (SP) individually possess methane-mitigating potential through polyunsaturated fatty acid-mediated pathways, …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/genetics/">Frontiers Media</a> &middot; December 17, 2026 &middot; via Frontiers in Genetics</p>
+
+BackgroundEnteric methane (CH4) from ruminants contributes substantially to agricultural greenhouse gas emissions and represents an energy loss. Soybean oil (SO) and Schizochytrium powder (SP) individually possess methane-mitigating potential through polyunsaturated fatty acid-mediated pathways, yet their combined effects on ruminal fermentation and microbial ecology remain unclear.MethodsThis study evaluated the combined effects of SO and SP on ruminal nutrient disappearance, fermentation profiles, microbial community dynamics, and methanogenesis in vitro.ResultsAmong all treatments, the SO+SP combination enhanced fermentative efficiency, yielding the highest in vitro dry matter disappearance (IVDMD), total volatile fatty acid (T-VFA), and microbial crude protein (MCP), alongside the lowest NH3-N, cumulative gas volume, and CH4 production. SO alone exerted limited effects, while SP4% partially improved fermentation. β-diversity analysis revealed significant community separation among the three sequenced groups (CON, SP4%, and SO+SP), with SO+SP samples clustering distinctly from CON. Genus-level differential analysis identified norank_o__WCHB1-41, norank_f__Bacteroidales_RF16_group, and Verrucomicrobiota-related taxa as SO+SP-enriched biomarkers (LEfSe). Spearman correlations demonstrated that these taxa were positively associated with beneficial fermentation indices (IVDMD, T-VFA, MCP, propionate) and negatively correlated with CH4 and gas production. db-RDA confirmed that the SO+SP grouping aligned with improved fermentative parameters, while CON associated with methanogenic and gas-production indices.ConclusionsCombined SO and SP supplementation enhances in vitro ruminal fermentative efficiency and suppresses methane output, effects that coincide with a treatment-driven restructuring of the bacterial community. These findings indicate that the SO+SP combination may benefit ruminal fermentation, with a methane-mitigating response observed in vitro. Given the limited methanogenesis-specific data, this methane response warrants confirmation through dedicated in vivo studies. The specific underlying mechanisms and the functional roles of the associated microbial taxa require further verification.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/genetics/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fgene.2026.2042904">Frontiers Media</a>.</p>

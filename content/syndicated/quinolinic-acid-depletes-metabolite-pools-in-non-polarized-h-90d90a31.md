@@ -1,0 +1,17 @@
+---
+title: "Quinolinic acid depletes metabolite pools in non-polarized human immortalized microglial (SV40) cells: an exploratory study"
+date: 2026-12-11T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Cellular Neuroscience"
+topic: psychology-neuroscience
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fncel.2026.1988654"
+site: "https://www.frontiersin.org/journals/cellular-neuroscience/"
+teaser: "BackgroundQuinolinic acid (QA), a neuroactive metabolite of the kynurenine pathway, contributes to neurodegeneration through excitotoxicity and oxidative stress. While its neurotoxic effects have been relatively well established, its impact on microglial metabolism remains poorly …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/cellular-neuroscience/">Frontiers Media</a> &middot; December 11, 2026 &middot; via Frontiers in Cellular Neuroscience</p>
+
+BackgroundQuinolinic acid (QA), a neuroactive metabolite of the kynurenine pathway, contributes to neurodegeneration through excitotoxicity and oxidative stress. While its neurotoxic effects have been relatively well established, its impact on microglial metabolism remains poorly understood.MethodsUsing an MTT assay, we identified 120 nM QA as the highest concentration neurons tolerated before viability dropped below 50% and confirmed it was non-lethal to human immortalised (SV40) microglia. Microglial cells were treated with 120 nM QA for 24 h (n = 10) and compared with untreated controls (n = 10) using untargeted GC × GC-TOFMS metabolomics to identify key metabolite changes and assess the effects of a neuronal sub-lethal QA concentration on non-polarised microglia.ResultsQA treatment caused a global reduction in metabolite concentrations (p < 0.001). Metabolites involved in energy metabolism, neurotransmitter synthesis, redox homeostasis, and membrane integrity were significantly depleted. Reductions in amino acids, TCA cycle intermediates, cofactors, and antioxidant-related metabolites suggest alterations in intracellular metabolite pools associated with energy metabolism, amino acid metabolism, and redox homeostasis. However, the functional consequences of these changes remain unclear. Decreased neurotransmitter-related metabolites, membrane lipids, and short-chain fatty acids may further reflect broader alterations in microglial metabolic state.ConclusionAlthough microglial viability was maintained under the conditions investigated, QA exposure was associated with metabolic changes that may reflect altered cellular function and metabolic resilience. These findings are consistent with the possibility that sustained QA exposure could influence microglial bioenergetic and biosynthetic processes, potentially affecting neuroimmune responses under certain conditions. As an exploratory untargeted metabolomics study, these findings identify metabolite classes and metabolic pathways that warrant further investigation using targeted metabolomics and complementary functional assays. Such studies may clarify whether the observed metabolic alterations contribute to, or result from, microglial responses to QA and their potential relevance to QA-associated neurological disorders.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/cellular-neuroscience/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fncel.2026.1988654">Frontiers Media</a>.</p>

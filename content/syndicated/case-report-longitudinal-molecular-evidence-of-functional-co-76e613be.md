@@ -1,0 +1,17 @@
+---
+title: "Case Report: Longitudinal molecular evidence of functional conversion in a silent corticotroph pituitary neuroendocrine tumor"
+date: 2026-12-18T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Endocrinology"
+topic: medicine-biotechnology
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fendo.2026.1977318"
+site: "https://www.frontiersin.org/journals/endocrinology/"
+teaser: "Silent corticotroph pituitary neuroendocrine tumors (PitNETs) may retain corticotroph lineage markers without causing overt hypercortisolism. Functional conversion to Cushing's disease is rare, and longitudinal molecular comparisons within the same patient are exceptional. We report a man diagnosed …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/endocrinology/">Frontiers Media</a> &middot; December 18, 2026 &middot; via Frontiers in Endocrinology</p>
+
+Silent corticotroph pituitary neuroendocrine tumors (PitNETs) may retain corticotroph lineage markers without causing overt hypercortisolism. Functional conversion to Cushing’s disease is rare, and longitudinal molecular comparisons within the same patient are exceptional. We report a man diagnosed in 2010 with an invasive, clinically silent corticotroph PitNET who developed overt Cushing’s disease in 2019 and subsequent aggressive progression despite repeated surgery, radiotherapy, and medical treatment. Serial tumor specimens from 2010, 2018, 2019, and 2025 were evaluated histologically and immunohistochemically. Paired reverse transcription quantitative polymerase chain reaction (RT-qPCR) was performed on a pre-overt 2018 specimen (T0) and a functioning/aggressive 2025 specimen (T1), with ancillary archival Western blot data available only for T0. Ki-67 increased from 1% in 2010 and 2018 to 1.5% in 2019 and 11% in 2025, alongside morphological remodeling. In the primary TATA-box binding protein (TBP)-normalized analysis, T1 showed higher POMC (log₂ fold change (log₂FC) +1.62), PCSK1 (+1.31), and EGFR (+4.02) expression, and lower PCSK2 (−1.08), TBX19 (−1.85), GATA2 (−2.29), and CABLES1 (−3.90) expression. EGFR upregulation and PCSK2, TBX19, GATA2, and CABLES1 downregulation were maintained across six normalization strategies, whereas POMC and PCSK1 changes were sensitive to reference gene selection. SSTR5 transcripts were undetectable at T0 but detectable at T1, although immunohistochemistry already showed extensive SSTR5 positivity at T0 (approximately 75% of tumor cells), increasing to nearly 100% at T1. No confidently detectable sequence alterations were identified within the analyzed USP8 hotspot. Archival T0 Western blot immunoreactive signals were considered exploratory because band specificity was not independently validated; no corresponding T1 protein data were available. This case provides rare within-patient evidence of phenotypic and molecular remodeling during functional conversion, compatible with altered adrenocorticotropic hormone (ACTH) biosynthesis and processing and EGFR-related signaling. However, the single-patient design, treatment exposure, and normalization sensitivity preclude causal conclusions.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/endocrinology/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fendo.2026.1977318">Frontiers Media</a>.</p>

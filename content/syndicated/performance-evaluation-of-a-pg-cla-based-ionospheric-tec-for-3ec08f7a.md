@@ -1,0 +1,17 @@
+---
+title: "Performance evaluation of a PG-CLA-based ionospheric TEC forecasting model under different solar activity levels"
+date: 2026-12-09T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers — Astronomy and Space Sciences"
+topic: physics
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fspas.2026.2011335"
+site: "https://www.frontiersin.org/journals/astronomy-and-space-sciences/"
+teaser: "Accurate prediction of ionospheric total electron content (TEC) is important for ensuring the navigation and positioning accuracy of Global Navigation Satellite Systems (GNSS). This study proposes a Physics-Guided CNN-LSTM-Attention Residual Learning model (PG-CLA) for short-term ionospheric TEC …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/astronomy-and-space-sciences/">Frontiers Media</a> &middot; December 9, 2026 &middot; via Frontiers — Astronomy and Space Sciences</p>
+
+Accurate prediction of ionospheric total electron content (TEC) is important for ensuring the navigation and positioning accuracy of Global Navigation Satellite Systems (GNSS). This study proposes a Physics-Guided CNN-LSTM-Attention Residual Learning model (PG-CLA) for short-term ionospheric TEC prediction. Here, “physics-guided” refers to the use of ionospheric knowledge to inform predictor selection and the hierarchical organization of baseline prediction, nonlinear correction, and neural residual learning. The neural residual network combines multiscale convolutional neural networks (CNN), long short-term memory networks (LSTM), and a self-attention mechanism to extract local and long-term temporal features of TEC. Global Ionospheric Map (GIM) data from the Center for Orbit Determination in Europe (CODE) were used to evaluate model performance for 1-h-ahead TEC forecasting over Europe. During the 32-day test periods covering day of year (DOY) 335–366 in the low solar activity year of 2020 and the high solar activity year of 2024, the PG-CLA model achieved root mean square error (RMSE) values of 0.51 and 1.45 TECU, respectively. Under the respective input and calibration configurations, the complete PG-CLA pipeline achieved RMSE reductions of 24.3%, 27.0%, and 18.3% relative to the standalone CNN–LSTM, Transformer, and residual ConvLSTM baselines in 2020, and 50.1%, 52.1%, and 37.0%, respectively, in 2024. In the seasonal analysis of ionospheric TEC in 2023, during the ascending phase of solar activity, the PG-CLA model achieved the lowest RMSE and highest coefficient of determination (R2) in all four representative months (March, June, September, and December). Its RMSE ranged from 1.18 to 2.36 TECU, with smaller absolute variations across the 4 months than those of the comparison models. During the intense geomagnetic storm interval over DOY 335–337 of 2023, the model achieved a mean hourly RMSE of 1.91 TECU, indicating higher forecasting accuracy than the comparison models. These results indicate that the PG-CLA model maintained relatively low forecasting errors under the evaluated solar activity, seasonal, and geomagnetic storm conditions.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/astronomy-and-space-sciences/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fspas.2026.2011335">Frontiers Media</a>.</p>

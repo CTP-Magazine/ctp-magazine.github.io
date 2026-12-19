@@ -1,0 +1,17 @@
+---
+title: "SpaceX launches Amazon Leo satellites from Florida"
+date: 2026-12-18T22:46:37+00:00
+publisher: "Spaceflight Now"
+feed: "Spaceflight Now"
+topic: space
+class: "EXCERPT + LINK"
+original_url: "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/"
+site: "https://spaceflightnow.com/"
+teaser: "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station occurred at 6:18 a.m. EST (1118 UTC). 179"
+draft: false
+---
+<p class="synd-byline">From <a href="https://spaceflightnow.com/">Spaceflight Now</a> &middot; December 18, 2026 &middot; via Spaceflight Now</p>
+
+<p>The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station occurred at 6:18 a.m. EST (1118 UTC). <a href="https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/" target="_blank" rel="noopener"></a></p>
+
+<p class="synd-source">Originally published by <a href="https://spaceflightnow.com/">Spaceflight Now</a>. Read the full story at <a href="https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/">Spaceflight Now</a>.</p>

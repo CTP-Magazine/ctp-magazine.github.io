@@ -1,0 +1,17 @@
+---
+title: "Interpreting spatial immunity after neoadjuvant therapy in muscle-invasive bladder cancer: viable residual cancer versus cleared tumor beds"
+date: 2026-12-18T00:00:00+00:00
+publisher: "Frontiers Media"
+feed: "Frontiers in Immunology"
+topic: medicine-biotechnology
+class: "FULL TEXT"
+original_url: "https://www.frontiersin.org/articles/10.3389/fimmu.2026.2041707"
+site: "https://www.frontiersin.org/journals/immunology/"
+teaser: "Spatial immune signals in muscle-invasive bladder cancer (MIBC) must be interpreted in the context of the tissue that remains after treatment. Our central proposition is that an identical lymphocyte-rich, stromal, or lymphoid-organized signal answers different biological questions at a viable …"
+draft: false
+---
+<p class="synd-byline">From <a href="https://www.frontiersin.org/journals/immunology/">Frontiers Media</a> &middot; December 18, 2026 &middot; via Frontiers in Immunology</p>
+
+Spatial immune signals in muscle-invasive bladder cancer (MIBC) must be interpreted in the context of the tissue that remains after treatment. Our central proposition is that an identical lymphocyte-rich, stromal, or lymphoid-organized signal answers different biological questions at a viable residual-cancer interface and in a locally cleared tumor bed. Where viable carcinoma persists, spatial organization reflects the conditions permitting tumor survival despite therapy; where local clearance has occurred, the same features record post-treatment immune persistence and tissue remodeling. Because direct head-to-head spatial comparisons across these two post-treatment substrates remain scarce in human cohorts, we present this cross-substrate contrast as an explicit analytical framework requiring empirical testing. Rather than proposing a new classification of immune mechanisms, this narrative review uses three functional questions—access, competence, and maintenance and renewal—to explain why tissue substrate governs biological interpretation. Within maintenance and renewal, we distinguish survival of existing populations, local proliferation and differentiation, and external recruitment, which receive different levels of support across human spatial cohorts, longitudinal studies, and experimental models. We then trace the post-treatment scar-like transcriptomic profile from its foundational description in post-chemotherapy residual tumors to its locked 39-gene classifier validation to illustrate why a reproducible prognostic state and a protective tissue-repair mechanism require separate validation. Finally, we formulate four testable hypotheses and develop one clinical application asking whether intraepithelial CD8+ cell density in viable residual cancer adds recurrence-risk information beyond standard pathology and landmark circulating tumor DNA (ctDNA), with explicit definitions for the tissue denominator, postoperative landmark, assay states, primary analysis before postoperative systemic treatment and secondary analysis of treatment-exposed samples, serial ctDNA comparison, and external validation criteria. This framework offers a substrate-dependent interpretation of established immune biology and specifies the empirical tests needed to separate supported observations from proposed explanations.
+
+<p class="synd-source">Originally published by <a href="https://www.frontiersin.org/journals/immunology/">Frontiers Media</a>. Read the original at <a href="https://www.frontiersin.org/articles/10.3389/fimmu.2026.2041707">Frontiers Media</a>.</p>
