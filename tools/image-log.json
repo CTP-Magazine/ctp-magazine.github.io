@@ -59407,17 +59407,23 @@
  "the-school-of-ibn-arabi-e207a0c7": {
   "slug": "the-school-of-ibn-arabi-e207a0c7",
   "title": "The School of Ibn ʿArabi",
-  "status": "no_match",
-  "queries_tried": [
-   "school ibn arabi",
-   "school ibn",
-   "ibn arabi",
-   "topic:philosopher statue",
-   "topic:library book",
-   "topic:greek statue"
-  ],
-  "date_checked": "2026-12-19",
-  "attempts": 1
+  "status": "ok",
+  "source": "commons",
+  "query": "Ibn Arabi (manual, PD-old portrait; auto-picker width floor 400 rejected 218px file, topic fallback attached wrong-topic image and was removed Dec 19)",
+  "file": "images/the-school-of-ibn-arabi-e207a0c7/Ibn-Arabi.jpg",
+  "pages_url": "https://ctp-magazine.github.io/ctp-magazine-images/images/the-school-of-ibn-arabi-e207a0c7/Ibn-Arabi.jpg",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AIbn_Arabi.jpg",
+  "license": "Public domain",
+  "credit": "Image: Unknown author — Public domain, via Wikimedia Commons",
+  "credit_parts": {
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File%3AIbn_Arabi.jpg",
+   "source_label": "Wikimedia Commons"
+  },
+  "width": 218,
+  "height": 280,
+  "bytes": 11107
  },
  "is-that-api-really-running-model-x-a-manual-fingerprint-chec-1db994db": {
   "slug": "is-that-api-really-running-model-x-a-manual-fingerprint-chec-1db994db",

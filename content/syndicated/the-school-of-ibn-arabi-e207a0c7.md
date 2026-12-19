@@ -9,6 +9,12 @@ original_url: "https://plato.stanford.edu/entries/ibn-arabi-school/"
 site: "https://plato.stanford.edu/"
 teaser: "[New Entry by Fitzroy Morrissey and Ismail Lala on December 18, 2026.] The Andalusian mystical philosopher Muhyi al-Din Ibn 'Arabi (d. 1240) is one of the most influential figures in the post-formative period of Islamic intellectual history (c. thirteenth century CE onwards) (Chittick, \"Ibn …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-school-of-ibn-arabi-e207a0c7/Ibn-Arabi.jpg"
+image_credit: "Unknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AIbn_Arabi.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://plato.stanford.edu/">Stanford Encyclopedia of Philosophy</a> &middot; December 19, 2026 &middot; via Stanford Encyclopedia of Philosophy</p>
 
