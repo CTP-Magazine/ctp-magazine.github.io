@@ -56,3 +56,9 @@ Every decision lands in `tools/image-log.json` (528 entries as of December 8): s
 ## Numbers, verified December 8, 2026
 
 1,073 articles on the live site, 932 with pictures (86.9%). 61 articles cannot be matched under the licence gate — 58 with no Commons match, 3 with truncated downloads — and are not re-run, by rule.
+
+## Permanent fix — December 18–19, 2026 (read this first)
+
+Root causes of imageless homepage cards returning: (1) `aggregate.py` blanks `image: ""` for uncleared publishers by design; (2) `fetch-feeds.py` takes 3 items/feed vs the aggregator's 25/feed, so high-volume entries never got a page and could never get an image; (3) the local pipeline tree held 2,057 syndicated pages while Actions had written 9,475, so it reported 5 imageless and declared success while top cards were blank; (4) urllib truncates large bodies through the proxy (8.3MB index at ~2.9MB; LinkedIn image downloads likewise).
+
+The permanent path is `tools/image-pipeline-run.py`, run every 6 hours, batch 400 (1,600/day capacity vs ~300/day inflow): sync syndicated pages + image log from the live repo first; materialise a page for newest imageless index entries that have none; relevance gate (topic pool off unless explicitly enabled, feed logos rejected, UFO/UAP strict); push images to the media repo FIRST and verify every URL serves; merge into the union of live + repo-HEAD `articles.json` (never shrink entries or image count — abort if it would); push pages + index + log; fail loudly if nothing attached while imageless remain. Index fetches use curl with retries. A lockfile prevents overlapping runs. **Never hundreds imageless again; image must match topic; verify on the live homepage cards, not the run log.**

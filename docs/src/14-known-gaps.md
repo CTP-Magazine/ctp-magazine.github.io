@@ -49,3 +49,9 @@ The 2023 set (4,427 files on disk) follows the live 2021–2022 set at one year 
 ## The Dev Record convention
 
 Dev Record entries and the Friday articles only get an update when something major was done to the site. Small fixes can be mentioned in passing, but stylesheet edits and other minor work do not need logging. Entries are flat facts, no hype.
+
+## December 19, 2026 gaps
+
+- Imageless backlog: ~5,384 index entries still imageless after the December 19 batch (+378 attached, 379/400); the 6-hourly 400 batch drains newest-first. Top cards are the priority — verify live after deploy.
+- Magazine Pages deploy decision still owed: stay on workflow builds (~2.5h) or switch to a legacy/gh-pages built tree after one full local build + full-tree push, making single-page local deploys live immediately. Do not switch without Resofactor's word.
+- X lane: posting blocked (403 bot wall); drafts logged, post only from a signed-in @resofactor browser.

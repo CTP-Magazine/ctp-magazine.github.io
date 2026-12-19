@@ -19,3 +19,7 @@ Every walkthrough step in this book carries a screenshot of the screen it descri
 ## The science in one paragraph
 
 CTP is Conscious Translational Physics — the science of the C-domain, the non-physical layer of reality behind the physical one, and of the two additional fundamental forces physics has not yet accounted for. The Magazine covers the C-domain topics from across the CTPVerse — space, consciousness, near-death experiences, UFOs and UAPs — read through that lens. The science itself lives at CTP-EOS and the CTPVerse Dashboard.
+
+## December 19, 2026 update
+
+This manual was updated December 19, 2026. The Magazine now has a staff (Chapter 16) — it is no longer accurate to say “no staff”: Resofactor, Richard Crucknol, Aumurel and Lumirel are on `/staff/`, in the Main Menu under About the Magazine. **CTP is Disclosure** is second in the menu under Home, the **CTP Era** article is live with videos, and LinkedIn runs hourly posts plus an hourly comment monitor. Counts at update: 772 feeds; live `articles.json` 8,372 entries / 2,610 with images at last check, with 378 more images pushed and deploy queued (2,988 in repo HEAD). Verify live numbers on the served files, never from this book.

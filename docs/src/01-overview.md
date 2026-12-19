@@ -52,3 +52,7 @@ Commercial feeds go out as curated links only: headline, a line or two, and the 
 ## What this book does not cover
 
 The Magazine is one of twelve CTPVerse sites. The operating system (CTP-EOS), the music portal (CTP Music), the networking site (CTPENN), the project tool (CTPETEAMS) and the rest have their own documentation. This book covers the Magazine only — and the shared pieces (themes, CTPCEA, the CTPVerse Sites rotator) only as they appear on the Magazine.
+
+## December 19, 2026 state
+
+772 feeds. Live index 8,372 entries, 2,610 imaged at last check; repo HEAD 2,988 imaged, deploy queued — the gap is Hugo deploy lag (~2.5h full build), not missing work. New since December 8: Staff page + menu link + CTP Magazine™ hero/faces, CTP is Disclosure page second in menu, CTP Era article with videos, Expanding Visions / Visions from C-Domain galleries, hourly LinkedIn posting + comment moderation. See Chapter 16. One-page changes deploy locally (`tools/build-page-local.py`, `[skip ci]`); never rebuild ~25,000 pages for one page.

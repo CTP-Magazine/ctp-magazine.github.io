@@ -49,3 +49,11 @@ The rule for every number on the site: **verify the served value, not the repo c
 - **Daily:** the Boardy report and the reply watches (see the outreach loop; not part of this site).
 - **Fridays:** Dev Record entries and Friday articles — major work only.
 - **Cafe days:** laptop session work — workflow files, sign-ins, LinkedIn message content, and anything needing the GitHub web UI.
+
+## December 19, 2026 operations
+
+- Image pipeline: every 6 hours, batch 400, `tools/image-pipeline-run.py` (Chapter 3 permanent fix). No media-push token needed for this path.
+- LinkedIn: hourly Magazine post 08:00–19:59 ET + hourly comment monitor (Chapter 16). Curl-first image download; failed image moves to next article, un-seen.
+- One page: local build + `[skip ci]` deploy only. Full Hugo workflow ~2.5h; check the run's job steps and the live URL — a stuck/in-progress run is not a live deploy.
+- RSS/XML parsers preserve paragraph structure and auto-clean spacing/punctuation/boilerplate/URLs — never flatten an article into one wall of text.
+- Content never past the lowest homepage column; every article URL clickable in a new window; image + article files pushed in the same run.
