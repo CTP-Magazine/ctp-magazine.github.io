@@ -36,6 +36,12 @@
     "paid": 0
    },
    {
+    "name": "Financial Services",
+    "followers": 1,
+    "organic": 1,
+    "paid": 0
+   },
+   {
     "name": "Construction",
     "followers": 1,
     "organic": 1,
@@ -49,6 +55,12 @@
    },
    {
     "name": "Plastics",
+    "followers": 1,
+    "organic": 1,
+    "paid": 0
+   },
+   {
+    "name": "Media Production",
     "followers": 1,
     "organic": 1,
     "paid": 0
@@ -69,20 +81,20 @@
   "Seniority": [
    {
     "name": "Entry",
-    "followers": 4,
-    "organic": 4,
+    "followers": 5,
+    "organic": 5,
+    "paid": 0
+   },
+   {
+    "name": "Senior",
+    "followers": 3,
+    "organic": 3,
     "paid": 0
    },
    {
     "name": "Manager",
     "followers": 3,
     "organic": 3,
-    "paid": 0
-   },
-   {
-    "name": "Senior",
-    "followers": 2,
-    "organic": 2,
     "paid": 0
    },
    {
@@ -107,8 +119,8 @@
   "Function": [
    {
     "name": "Business Development",
-    "followers": 3,
-    "organic": 3,
+    "followers": 4,
+    "organic": 4,
     "paid": 0
    },
    {
@@ -142,6 +154,12 @@
     "paid": 0
    },
    {
+    "name": "Purchasing",
+    "followers": 1,
+    "organic": 1,
+    "paid": 0
+   },
+   {
     "name": "Research",
     "followers": 1,
     "organic": 1,
@@ -157,8 +175,8 @@
   "Company size": [
    {
     "name": "51–200 employees",
-    "followers": 3,
-    "organic": 3,
+    "followers": 4,
+    "organic": 4,
     "paid": 0
    },
    {
@@ -191,49 +209,37 @@
   "Visitors by seniority": [
    {
     "name": "Senior",
-    "views": 54,
-    "desktop": 29,
+    "views": 45,
+    "desktop": 20,
     "mobile": 25
    },
    {
     "name": "Entry",
-    "views": 13,
+    "views": 14,
     "desktop": 0,
-    "mobile": 13
+    "mobile": 14
    }
   ],
   "Visitors by function": [
    {
-    "name": "Arts and Design",
-    "views": 18,
-    "desktop": 18,
-    "mobile": 0
-   },
-   {
-    "name": "Operations",
-    "views": 16,
-    "desktop": 0,
-    "mobile": 16
-   },
-   {
     "name": "Business Development",
-    "views": 13,
+    "views": 11,
     "desktop": 0,
-    "mobile": 13
+    "mobile": 11
    }
   ],
   "Visitors by company size": [
    {
     "name": "2–10 employees",
-    "views": 28,
-    "desktop": 16,
+    "views": 29,
+    "desktop": 17,
     "mobile": 12
    },
    {
     "name": "51–200 employees",
-    "views": 18,
+    "views": 19,
     "desktop": 0,
-    "mobile": 18
+    "mobile": 19
    }
   ]
  }
