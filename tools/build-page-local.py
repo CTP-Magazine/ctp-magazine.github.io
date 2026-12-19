@@ -11,6 +11,10 @@ shell = (ROOT/"public/about/index.html").read_text()
 shell = shell.replace('<li><a href="#top">Home</a></li>',
  '<li><a href="#top">Home</a></li>\n            <li><a href="/ctp-is-disclosure/">CTP is Disclosure</a></li>', 1)
 # menu: Staff under About the Magazine
+# menu: Site Traffic under Site Manual
+if '/site-traffic/' not in shell:
+    shell = shell.replace('<li><a href="/docs/">Site Manual</a></li>',
+     '<li><a href="/docs/">Site Manual</a></li>\n            <li><a href="/site-traffic/">Site Traffic</a></li>', 1)
 if '/staff/' not in shell:
     shell = shell.replace('<li><a href="/about/">About the Magazine</a></li>',
      '<li><a href="/about/">About the Magazine</a></li>\n            <li><a href="/staff/">Staff</a></li>', 1)
@@ -36,6 +40,9 @@ for arg in sys.argv[1:]:
     fm, body = frontmatter((ROOT/arg).read_text())
     title, url = fm['title'], fm['url'].strip('/')
     content = markdown.markdown(body, extensions=['extra'])
+    if url == 'site-traffic':
+        content += disclosure_partial("magazine-linkedin-reporting.html", "magazine_linkedin.json")
+        content += (ROOT/"layouts/partials/magazine-ga-reporting.html").read_text()
     if url == 'ctp-is-disclosure':
         content += disclosure_partial()
         content += disclosure_partial("magazine-linkedin-reporting.html", "magazine_linkedin.json")
