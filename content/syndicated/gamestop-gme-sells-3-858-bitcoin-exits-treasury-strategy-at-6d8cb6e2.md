@@ -14,6 +14,7 @@ image_credit: "Bitcoin Magazine"
 image_license: "Source image"
 image_source_url: "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin"
 image_source_label: "Bitcoin Magazine"
+
 ---
 <p class="synd-byline">From <a href="https://bitcoinmagazine.com/.rss/full/">Bitcoin Magazine</a> &middot; December 8, 2026 &middot; via Bitcoin Magazine</p>
 

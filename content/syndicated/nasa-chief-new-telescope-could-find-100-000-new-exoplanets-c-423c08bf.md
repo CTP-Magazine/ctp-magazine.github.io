@@ -14,6 +14,7 @@ image_credit: "NASA/Jolearra Tshiteya"
 image_license: "Public domain"
 image_source_url: "https://commons.wikimedia.org/wiki/File%3AOver_the_course_of_several_hours%2C_technicians_meticulously_connected_the_inner_and_outer_segments_of_NASA%E2%80%99s_Nancy_Grace_Roman_Space_Telescope_%28nasas-nancy-grace-roman-space-telescope-completed%29.jpg"
 image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=exoplanets&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 8, 2026 &middot; via Google News — exoplanets</p>
 
