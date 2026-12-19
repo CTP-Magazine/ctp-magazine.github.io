@@ -9,6 +9,12 @@ original_url: "https://linuxiac.com/calibre-9-21-e-book-manager-adds-smarter-hig
 site: "https://linuxiac.com/"
 teaser: "Calibre 9.21 e-book manager adds smarter highlight tracking, optional book-like cover rendering, improved metadata editing, and security fixes."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/calibre-9-21-e-book-manager-adds-smarter-highlights-1a88a209/calibre921.jpg"
+image_credit: "Linuxiac"
+image_license: "Source image"
+image_source_url: "https://linuxiac.com/calibre-9-21-e-book-manager-adds-smarter-highlights/"
+image_source_label: "Linuxiac"
+
 ---
 <p class="synd-byline">From <a href="https://linuxiac.com/">Linuxiac</a> &middot; December 18, 2026 &middot; via Linuxiac</p>
 

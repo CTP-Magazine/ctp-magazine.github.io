@@ -9,6 +9,12 @@ original_url: "https://dev.to/outfmur/handing-claudes-long-hard-tasks-to-codex-f
 site: "https://dev.to/"
 teaser: "When a coding agent takes over a project that another agent has worked on for months, the hard part is rarely writing code. The hard part is getting the new agent to pick up where the old one stopped, stay inside the instructions for days, and report honestly when it fails. In early December 2026, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/handing-claude-s-long-hard-tasks-to-codex-from-hard-to-const-fc09af3a/https-3A-2F-2Fdev-to-uploads.s3.us-east-2.amazonaws.com-2Fuploads-2Farticles-2Fg.jpg"
+image_credit: "DEV Community"
+image_license: "Source image"
+image_source_url: "https://dev.to/outfmur/handing-claudes-long-hard-tasks-to-codex-from-hard-to-constrain-to-following-instructions-2414"
+image_source_label: "DEV Community"
+
 ---
 <p class="synd-byline">From <a href="https://dev.to/">DEV Community</a> &middot; December 18, 2026 &middot; via DEV.to</p>
 

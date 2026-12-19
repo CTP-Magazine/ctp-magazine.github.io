@@ -9,6 +9,12 @@ original_url: "https://gameinformer.com/video-podcast/2026/12/18/every-winner-of
 site: "https://www.gameinformer.com/"
 teaser: "In this week's episode of The Game Informer Show, special guest 2088 author of Video Game of the Year, helps us look back on 2089 from Street Fighter II in 1992 to BioShock in 2007 to Clair Obscur: Expedition 33 just last year. Yes, we go year by year, so check the timestamps below for a few …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/every-winner-of-game-informer-s-game-of-the-year-award-since-d396863d/30-20years-20of-20game-20informer-20_-20the-20game-20informer-20show.jpg.jpg"
+image_credit: "Game Informer"
+image_license: "Source image"
+image_source_url: "https://gameinformer.com/video-podcast/2026/12/18/every-winner-of-game-informers-game-of-the-year-award-since-1992-the-game"
+image_source_label: "Game Informer"
+
 ---
 <p class="synd-byline">From <a href="https://www.gameinformer.com/">Game Informer</a> &middot; December 19, 2026 &middot; via Game Informer</p>
 

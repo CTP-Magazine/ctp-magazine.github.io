@@ -9,6 +9,12 @@ original_url: "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-conf
 site: "https://feeds.ign.com/ign/all/"
 teaser: "Xbox and Skydance are working together to make a Halo movie and Warcraft TV show."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-w-30501f37/xbox-skydance-1797646849733.jpg"
+image_credit: "IGN"
+image_license: "Source image"
+image_source_url: "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance"
+image_source_label: "IGN"
+
 ---
 <p class="synd-byline">From <a href="https://feeds.ign.com/ign/all/">IGN</a> &middot; December 19, 2026 &middot; via IGN</p>
 

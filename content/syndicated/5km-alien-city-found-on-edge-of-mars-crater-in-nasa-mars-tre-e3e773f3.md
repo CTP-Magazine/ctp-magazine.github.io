@@ -9,6 +9,12 @@ original_url: "https://www.ufosightingsdaily.com/2026/12/5km-alien-city-found-on
 site: "https://www.ufosightingsdaily.com/"
 teaser: "Date of discovery: Dec 18, 2026Location of discovery: Mars, on the edge of a crater, approx. 31.887 S, 78.346 WSource: NASA Mars TrekI found a 5km alien city on the edge of a Mars crater in the NASA Mars Trek map. Look closely at the structures circled in the photo above. These are not random …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/5km-alien-city-found-on-edge-of-mars-crater-in-nasa-mars-tre-e3e773f3/Doctored-image-purportedly-showing-a-UFO-sighting-published-in-the-Centralian-Ad.jpg"
+image_credit: "Jim Bowditch"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ADoctored_image_purportedly_showing_a_UFO_sighting%2C_published_in_the_Centralian_Advocate_on_5_February_1954.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.ufosightingsdaily.com/">UFO Sightings Daily</a> &middot; December 18, 2026 &middot; via UFO Sightings Daily</p>
 

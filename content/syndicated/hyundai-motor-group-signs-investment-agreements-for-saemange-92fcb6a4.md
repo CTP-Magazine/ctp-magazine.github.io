@@ -9,6 +9,12 @@ original_url: "https://cleantechnica.com/2026/12/18/hyundai-motor-group-signs-in
 site: "https://cleantechnica.com/"
 teaser: "SEOUL, South Korea — Hyundai Motor Group (the Group) has signed investment agreements with the Saemangeum Development and Investment Agency (SDIA), Jeonbuk State, Gunsan City and other relevant organizations for the development of an artificial intelligence (AI) data center and solar power …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/hyundai-motor-group-signs-investment-agreements-for-saemange-92fcb6a4/Hyundai-AI-Data-Center-Solar.jpg"
+image_credit: "CleanTechnica"
+image_license: "Source image"
+image_source_url: "https://cleantechnica.com/2026/12/18/hyundai-motor-group-signs-investment-agreements-for-saemangeum-ai-data-center-solar-power-projects/"
+image_source_label: "CleanTechnica"
+
 ---
 <p class="synd-byline">From <a href="https://cleantechnica.com/">CleanTechnica</a> &middot; December 19, 2026 &middot; via CleanTechnica</p>
 

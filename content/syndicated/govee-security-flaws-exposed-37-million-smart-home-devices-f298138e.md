@@ -9,6 +9,12 @@ original_url: "https://www.macrumors.com/2026/12/18/govee-security-flaws/"
 site: "https://www.macrumors.com/"
 teaser: "Serious security flaws in the Govee app could have let a hacker access 37 million Govee devices worldwide, reports 1692. Luckily, the hacker who found the flaws shared them with Govee instead of exploiting them. Sammy Azdoufal 1693 in early October and brought the problem to the attention of …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/govee-security-flaws-exposed-37-million-smart-home-devices-f298138e/govee-chromatic-lights-1.jpg"
+image_credit: "MacRumors"
+image_license: "Source image"
+image_source_url: "https://www.macrumors.com/2026/12/18/govee-security-flaws/"
+image_source_label: "MacRumors"
+
 ---
 <p class="synd-byline">From <a href="https://www.macrumors.com/">MacRumors</a> &middot; December 19, 2026 &middot; via MacRumors</p>
 

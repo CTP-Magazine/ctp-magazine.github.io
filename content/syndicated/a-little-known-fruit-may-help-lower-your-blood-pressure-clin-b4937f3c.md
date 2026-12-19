@@ -9,6 +9,12 @@ original_url: "https://www.sciencealert.com/a-little-known-fruit-may-help-lower-
 site: "https://www.sciencealert.com/"
 teaser: "A noticeable drop. 126"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-little-known-fruit-may-help-lower-your-blood-pressure-clin-b4937f3c/Aidan-fruit-also-known-as-perese.jpg"
+image_credit: "Asunke"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAidan_fruit_also_known_as_perese.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.sciencealert.com/">ScienceAlert</a> &middot; December 18, 2026 &middot; via ScienceAlert</p>
 

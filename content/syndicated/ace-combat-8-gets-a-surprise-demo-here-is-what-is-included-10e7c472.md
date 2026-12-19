@@ -9,6 +9,12 @@ original_url: "https://www.dualshockers.com/ace-combat-8-gets-a-surprise-demo-he
 site: "https://www.dualshockers.com/"
 teaser: "The Game Awards have come and gone, and plenty of nominees are doing what they can to stay in the spotlight as long as possible. Sales, Christmas offers, and even free play time have all been offered, with a few providing a more permanent boon to snag potential players who only caught the bug …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ace-combat-8-gets-a-surprise-demo-here-is-what-is-included-10e7c472/ss_21213f14e460fd45dcc765d1d5ac02333b909d99-1920x1080.jpg"
+image_credit: "DualShockers"
+image_license: "Source image"
+image_source_url: "https://www.dualshockers.com/ace-combat-8-gets-a-surprise-demo-here-is-what-is-included/"
+image_source_label: "DualShockers"
+
 ---
 <p class="synd-byline">From <a href="https://www.dualshockers.com/">DualShockers</a> &middot; December 18, 2026 &middot; via DualShockers</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.uploadvr.com/hbo-max-paramount-amc-more-arrive-on-que
 site: "https://www.uploadvr.com/"
 teaser: "HBO Max, Paramount+, AMC+, Kanopy, and Letterboxd have arrived on Quest, while Peacock has added a selection of 3D movies."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/hbo-max-paramount-amc-more-arrive-on-quest-peacock-gets-3d-m-e50019aa/thumb.jpg"
+image_credit: "UploadVR"
+image_license: "Source image"
+image_source_url: "https://www.uploadvr.com/hbo-max-paramount-amc-more-arrive-on-quest-peacock-gets-3d-movies/"
+image_source_label: "UploadVR"
+
 ---
 <p class="synd-byline">From <a href="https://www.uploadvr.com/">UploadVR</a> &middot; December 18, 2026 &middot; via UploadVR</p>
 

@@ -9,6 +9,12 @@ original_url: "https://deadline.com/2026/12/justin-timberlake-didnt-have-final-c
 site: "https://deadline.com/"
 teaser: "As Justin Timberlake elicits strong reactions to his docuseries, director Fisher Stevens admitted the musician and actor wasn't thrilled with the final cut. The Timberlake director noted that the NSYNC alum \"definitely\" wanted some parts cut from the four-part Apple TV series \"but he didn't have …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/justin-timberlake-doc-director-notes-star-didn-t-have-final-92002384/P108QQYF-e1797645316603.jpg"
+image_credit: "Deadline"
+image_license: "Source image"
+image_source_url: "https://deadline.com/2026/12/justin-timberlake-didnt-have-final-cut-doc-wanted-parts-cut-1237254880/"
+image_source_label: "Deadline"
+
 ---
 <p class="synd-byline">From <a href="https://deadline.com/">Deadline</a> &middot; December 19, 2026 &middot; via Deadline</p>
 

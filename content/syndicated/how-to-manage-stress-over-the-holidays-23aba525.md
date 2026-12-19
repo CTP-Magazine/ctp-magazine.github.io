@@ -9,6 +9,12 @@ original_url: "https://www.npr.org/2026/12/18/nx-s1-6045762/how-to-manage-stress
 site: "https://feeds.npr.org/1128/"
 teaser: "The holiday season can bring joy, and stress. Two psychologists offer advice for how to weather this time of the year."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-to-manage-stress-over-the-holidays-23aba525/facebook-default-wide-s1400-c85.jpg"
+image_credit: "NPR"
+image_license: "Source image"
+image_source_url: "https://www.npr.org/2026/12/18/nx-s1-6045762/how-to-manage-stress-over-the-holidays"
+image_source_label: "NPR"
+
 ---
 <p class="synd-byline">From <a href="https://feeds.npr.org/1128/">NPR</a> &middot; December 18, 2026 &middot; via NPR Health</p>
 

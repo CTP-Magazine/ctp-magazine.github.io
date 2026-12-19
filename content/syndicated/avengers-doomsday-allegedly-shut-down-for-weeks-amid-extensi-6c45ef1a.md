@@ -9,6 +9,7 @@ original_url: "https://theplaylist.net/avengers-doomsday-troubled-production-scr
 site: "https://theplaylist.net/"
 teaser: "21812182 Despite a box office that looks poised to shatter records, \"Avengers: Doomsday \"is taking a beating from critics right now. The Marvel Studios blockbuster currently sits at around 40% on Rotten Tomatoes, the lowest score in MCU history, with critics taking issue with its overstuffed …"
 draft: false
+
 ---
 <p class="synd-byline">From <a href="https://theplaylist.net/">The Playlist</a> &middot; December 18, 2026 &middot; via The Playlist</p>
 

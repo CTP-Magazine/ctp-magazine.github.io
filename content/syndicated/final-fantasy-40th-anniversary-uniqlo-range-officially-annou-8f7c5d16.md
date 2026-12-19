@@ -9,6 +9,12 @@ original_url: "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anni
 site: "https://www.nintendolife.com/"
 teaser: "Celebrating 40 years of adventure. The legendary JRPG series 2004 is celebrating its 40th anniversary this week, and to celebrate this, Japanese clothing maker Uniqlo has revealed a new themed collection. Read the 2005"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/final-fantasy-40th-anniversary-uniqlo-range-officially-annou-8f7c5d16/1280x720.jpg"
+image_credit: "Nintendo Life"
+image_license: "Source image"
+image_source_url: "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced"
+image_source_label: "Nintendo Life"
+
 ---
 <p class="synd-byline">From <a href="https://www.nintendolife.com/">Nintendo Life</a> &middot; December 19, 2026 &middot; via Nintendo Life</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.cnet.com/tech/computing/ipad-mini-oled-ifixit-teardow
 site: "https://www.cnet.com/"
 teaser: "Improvements include better adhesive and a \"little screw marathon\" with nothing but a Phillips head."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ifixit-tears-down-oled-ipad-mini-bumps-up-repairability-scor-f4c8cc34/ifixit-ipad-mini-oled.jpg"
+image_credit: "CNET (Ziff Davis)"
+image_license: "Source image"
+image_source_url: "https://www.cnet.com/tech/computing/ipad-mini-oled-ifixit-teardown/"
+image_source_label: "CNET (Ziff Davis)"
+
 ---
 <p class="synd-byline">From <a href="https://www.cnet.com/">CNET (Ziff Davis)</a> &middot; December 19, 2026 &middot; via CNET</p>
 

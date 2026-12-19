@@ -9,6 +9,12 @@ original_url: "https://www.thecooldown.com/green-business/ohio-data-center-power
 site: "https://www.thecooldown.com/"
 teaser: "\"So we're going to have this problem until you fix the supply side of this equation.\""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/data-centers-added-29-4-billion-to-power-costs-in-ohio-and-1-e4c4edfd/Ohio-data-center-power-costsimage-recfgHUA0vCOktunD-1.jpg"
+image_credit: "The Cool Down"
+image_license: "Source image"
+image_source_url: "https://www.thecooldown.com/green-business/ohio-data-center-power-costs-watchdog/"
+image_source_label: "The Cool Down"
+
 ---
 <p class="synd-byline">From <a href="https://www.thecooldown.com/">The Cool Down</a> &middot; December 18, 2026 &middot; via The Cool Down</p>
 

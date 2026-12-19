@@ -9,6 +9,12 @@ original_url: "https://www.polygon.com/dune-3-glossary-ghola-face-dancer-bene-tl
 site: "https://www.polygon.com/"
 teaser: "Confused about the movie's terminology? We've got answers"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/dune-3-glossary-gholas-face-dancers-and-stone-burners-explai-9d8c8c5a/scytale-robert-pattinson-in-dune-part-3.jpg"
+image_credit: "Polygon (Vox Media)"
+image_license: "Source image"
+image_source_url: "https://www.polygon.com/dune-3-glossary-ghola-face-dancer-bene-tleilax-stone-burner/"
+image_source_label: "Polygon (Vox Media)"
+
 ---
 <p class="synd-byline">From <a href="https://www.polygon.com/">Polygon (Vox Media)</a> &middot; December 18, 2026 &middot; via Polygon</p>
 

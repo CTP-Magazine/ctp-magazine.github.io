@@ -9,6 +9,12 @@ original_url: "https://www.csoonline.com/article/4262605/attackers-will-know-mor
 site: "https://www.csoonline.com/"
 teaser: "AI has made it cheap and easy to find the flaws buried in an organization's software. And after twenty years of layering code changes, open-source dependencies and new tools on top, many businesses understand very little about where these flaws actually lie. In 2027, that blind spot will become …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/attackers-will-know-more-about-your-software-s-flaws-than-yo-ddca1a75/3475832-0-77492800-1746599124-worried-concerned-programmer-developer-coder.jpg"
+image_credit: "CSO Online"
+image_license: "Source image"
+image_source_url: "https://www.csoonline.com/article/4262605/attackers-will-know-more-about-your-softwares-flaws-than-you-do-in-2027.html"
+image_source_label: "CSO Online"
+
 ---
 <p class="synd-byline">From <a href="https://www.csoonline.com/">CSO Online</a> &middot; December 18, 2026 &middot; via CSO Online</p>
 

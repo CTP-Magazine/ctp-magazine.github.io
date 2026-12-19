@@ -9,6 +9,12 @@ original_url: "https://www.destructoid.com/best-ways-to-farm-polar-keys-in-the-d
 site: "https://www.destructoid.com/"
 teaser: "Gifts from Santa!"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/best-ways-to-farm-polar-keys-in-the-division-2-polar-light-e-a050a178/Microsoft-Xbox-One-Console-Set-wKinect.jpg"
+image_credit: "Evan-Amos"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMicrosoft-Xbox-One-Console-Set-wKinect.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.destructoid.com/">Destructoid</a> &middot; December 18, 2026 &middot; via Destructoid</p>
 

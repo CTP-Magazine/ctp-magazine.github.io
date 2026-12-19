@@ -9,6 +9,12 @@ original_url: "https://www.pcworld.com/article/3311765/get-your-friday-afternoon
 site: "https://www.pcworld.com/"
 teaser: "TL;DR: Get Gantt charts, timelines, and stakeholder reports with a lifetime license to 2031 for $39.97 (reg. $1,129.99) with code GIFT30. The last few hours of the week tend to go to the least fun part of any project, which is updating the schedule by hand so Monday doesn't start with a surprise. …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/get-your-friday-afternoons-back-with-microsoft-project-2024-9e5b1141/3311765-0-61546400-1797580857-Project-Pro-2024.jpg"
+image_credit: "PCWorld"
+image_license: "Source image"
+image_source_url: "https://www.pcworld.com/article/3311765/get-your-friday-afternoons-back-with-microsoft-project-2024-now-40-for-life.html"
+image_source_label: "PCWorld"
+
 ---
 <p class="synd-byline">From <a href="https://www.pcworld.com/">PCWorld</a> &middot; December 18, 2026 &middot; via PCWorld</p>
 

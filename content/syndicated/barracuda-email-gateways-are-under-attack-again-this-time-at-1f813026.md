@@ -9,6 +9,12 @@ original_url: "https://www.csoonline.com/article/4263329/barracuda-email-gateway
 site: "https://www.csoonline.com/"
 teaser: "The very gateways meant to protect enterprise email continue to be active targets for threat actors in their own right. Case in point: Cybersecurity company Barracuda has disclosed yet another critical flaw affecting its Email Security Gateway (ESG) appliance. If exploited, it could allow a remote, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/barracuda-email-gateways-are-under-attack-again-this-time-at-1f813026/4247162-0-30791500-1794372920-shutterstock_530331409.jpg"
+image_credit: "CSO Online"
+image_license: "Source image"
+image_source_url: "https://www.csoonline.com/article/4263329/barracuda-email-gateways-are-under-attack-again-this-time-attackers-can-erase-the-logs.html"
+image_source_label: "CSO Online"
+
 ---
 <p class="synd-byline">From <a href="https://www.csoonline.com/">CSO Online</a> &middot; December 18, 2026 &middot; via CSO Online</p>
 

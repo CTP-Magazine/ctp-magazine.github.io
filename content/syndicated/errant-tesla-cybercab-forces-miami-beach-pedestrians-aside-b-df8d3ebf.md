@@ -9,6 +9,12 @@ original_url: "https://interestingengineering.com/innovation/errant-tesla-cyberc
 site: "https://interestingengineering.com/"
 teaser: "In yet another instance of driverless cars going AWOL, a Tesla Cybercab reportedly drove onto…"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/errant-tesla-cybercab-forces-miami-beach-pedestrians-aside-b-df8d3ebf/tesla-cybercab-accident.jpg"
+image_credit: "Interesting Engineering"
+image_license: "Source image"
+image_source_url: "https://interestingengineering.com/innovation/errant-tesla-cybercab-in-miami-beach"
+image_source_label: "Interesting Engineering"
+
 ---
 <p class="synd-byline">From <a href="https://interestingengineering.com/">Interesting Engineering</a> &middot; December 18, 2026 &middot; via Interesting Engineering</p>
 

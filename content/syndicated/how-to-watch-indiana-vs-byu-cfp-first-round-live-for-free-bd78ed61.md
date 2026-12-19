@@ -9,6 +9,12 @@ original_url: "https://www.pcmag.com/news/how-to-watch-indiana-vs-byu-cfp-first-
 site: "https://www.pcmag.com/"
 teaser: "Indiana University and Brigham Young University face off in the first round of this year's College Football Playoff. Which team will advance to face Georgia in the Peach Bowl on New Year's Day?"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-to-watch-indiana-vs-byu-cfp-first-round-live-for-free-bd78ed61/04RKbl9ZruS4FnDnR705vat-1.fit_lim.size_1200x630.v1796844075.jpg"
+image_credit: "PCMag"
+image_license: "Source image"
+image_source_url: "https://www.pcmag.com/news/how-to-watch-indiana-vs-byu-cfp-first-round-live-for-free"
+image_source_label: "PCMag"
+
 ---
 <p class="synd-byline">From <a href="https://www.pcmag.com/">PCMag</a> &middot; December 18, 2026 &middot; via PCMag</p>
 

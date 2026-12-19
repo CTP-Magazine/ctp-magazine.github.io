@@ -9,6 +9,12 @@ original_url: "https://cryptoslate.com/a-2-7-billion-etf-attracted-just-1-in-tok
 site: "https://cryptoslate.com/"
 teaser: "The Hong Kong fund's September balances put the focus on what investors pay and how they buy the same strategy through different channels. 2464 Understand the crypto stories that matter and what to watch next. 2465"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-2-7-billion-etf-attracted-just-1-in-tokenized-assets-for-e-1be8a217/Yaroslav-Ivanov-Co-Founder-and-CVO-of-ALTA-Blockchain-Labs-in-Consensus-2024-by-.jpg"
+image_credit: "Jeremy Allenovsky"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AYaroslav_Ivanov%2C_Co-Founder_and_CVO_of_ALTA_Blockchain_Labs_in_Consensus_2024_by_CoinDesk_%2854820486293%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://cryptoslate.com/">CryptoSlate</a> &middot; December 18, 2026 &middot; via CryptoSlate</p>
 

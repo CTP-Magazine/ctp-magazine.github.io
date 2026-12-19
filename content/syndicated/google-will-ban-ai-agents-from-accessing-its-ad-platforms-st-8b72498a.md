@@ -9,6 +9,12 @@ original_url: "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-
 site: "https://the-decoder.com/"
 teaser: "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or custom scripts to interact with Google Ad Manager's web interface will have to switch to official APIs. Google says the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/google-will-ban-ai-agents-from-accessing-its-ad-platforms-st-8b72498a/Belgrad-Museum-of-Science-and-Technology-Bull-computer-rack.jpg"
+image_credit: "Александр Сигачёв"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABelgrad_-_Museum_of_Science_and_Technology_-_Bull_computer_rack.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://the-decoder.com/">The Decoder</a> &middot; December 18, 2026 &middot; via The Decoder</p>
 

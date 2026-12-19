@@ -9,6 +9,12 @@ original_url: "https://www.denofgeek.com/msn/15-people-share-the-fictional-chara
 site: "https://www.denofgeek.com/"
 teaser: "Depending on what you grew up watching, the word \"captain\" might immediately make you think of someone aboard a spaceship or a pirate ship. It might even remind you of a particular box of cereal you used to see at the breakfast table. Someone on AskReddit recently asked people which fictional …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/15-people-share-the-fictional-character-they-think-of-when-t-a7f7b255/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_.jpg"
+image_credit: "Den of Geek"
+image_license: "Source image"
+image_source_url: "https://www.denofgeek.com/msn/15-people-share-the-fictional-character-they-think-of-when-they-hear-the-word-captain/"
+image_source_label: "Den of Geek"
+
 ---
 <p class="synd-byline">From <a href="https://www.denofgeek.com/">Den of Geek</a> &middot; December 19, 2026 &middot; via Den of Geek</p>
 

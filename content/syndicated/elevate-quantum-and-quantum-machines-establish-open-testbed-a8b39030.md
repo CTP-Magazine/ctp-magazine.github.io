@@ -9,6 +9,12 @@ original_url: "https://quantumcomputingreport.com/elevate-quantum-and-quantum-ma
 site: "https://www.quantumcomputingreport.com/"
 teaser: "Elevate Quantum and Quantum Machines are establishing an open quantum hardware testbed in Albuquerque, New Mexico, utilizing a 27-qubit IBM Quantum Falcon processor integrated with Quantum Machines control electronics. They will be taking advantage of a new IBM program to make the legacy IBM …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/elevate-quantum-and-quantum-machines-establish-open-testbed-a8b39030/image-231.jpg"
+image_credit: "Quantum Computing Report"
+image_license: "Source image"
+image_source_url: "https://quantumcomputingreport.com/elevate-quantum-and-quantum-machines-establish-open-testbed-pairing-27-qubit-ibm-quantum-falcon-chip-with-third-party-control/"
+image_source_label: "Quantum Computing Report"
+
 ---
 <p class="synd-byline">From <a href="https://www.quantumcomputingreport.com/">Quantum Computing Report</a> &middot; December 19, 2026 &middot; via Quantum Computing Report</p>
 

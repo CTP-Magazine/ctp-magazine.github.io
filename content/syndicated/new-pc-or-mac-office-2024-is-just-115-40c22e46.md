@@ -9,6 +9,12 @@ original_url: "https://www.pcworld.com/article/3313991/new-pc-or-mac-office-2024
 site: "https://www.pcworld.com/"
 teaser: "TL;DR: Get 2037 with a lifetime Microsoft Office 2024 Home license for $114.97 (reg. $199.99) using code GIFT30. Microsoft 365 keeps Office on a computer only as long as someone keeps paying for it every year. For homework, budgets, and family projects, one payment usually makes more sense. With …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/new-pc-or-mac-office-2024-is-just-115-40c22e46/3313991-0-44769000-1797580861-mso-2024-x-win-11-pro-1.jpg"
+image_credit: "PCWorld"
+image_license: "Source image"
+image_source_url: "https://www.pcworld.com/article/3313991/new-pc-or-mac-office-2024-is-just-115.html"
+image_source_label: "PCWorld"
+
 ---
 <p class="synd-byline">From <a href="https://www.pcworld.com/">PCWorld</a> &middot; December 18, 2026 &middot; via PCWorld</p>
 

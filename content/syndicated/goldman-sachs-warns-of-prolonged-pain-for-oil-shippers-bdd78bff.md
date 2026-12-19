@@ -9,6 +9,12 @@ original_url: "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-
 site: "https://oilprice.com/"
 teaser: "Freight costs for maritime transport will remain elevated until the war in the Middle East ends, Goldman Sachs has forecast, citing soaring tanker rates amid ship-to-ship transfers and attacks on vessels in the Persian Gulf. \"Freight rates remain high because the Mideast conflict has effectively …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/goldman-sachs-warns-of-prolonged-pain-for-oil-shippers-bdd78bff/2026-12-18_t8clia4uq7.jpg"
+image_credit: "Oilprice.com"
+image_license: "Source image"
+image_source_url: "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Warns-of-Prolonged-Pain-for-Oil-Shippers.html"
+image_source_label: "Oilprice.com"
+
 ---
 <p class="synd-byline">From <a href="https://oilprice.com/">Oilprice.com</a> &middot; December 18, 2026 &middot; via Oilprice.com</p>
 

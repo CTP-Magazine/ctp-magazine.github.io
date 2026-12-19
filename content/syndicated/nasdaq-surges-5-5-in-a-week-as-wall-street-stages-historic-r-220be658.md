@@ -9,6 +9,12 @@ original_url: "https://coinpaper.com/40765/nasdaq-surges-5-5-in-a-week-as-wall-s
 site: "https://coinpaper.com/"
 teaser: "The Nasdaq gains 5.5% in a week as technology stocks lead Wall Street's recovery. Explore the rally's drivers and outlook for the Christmas trading week."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasdaq-surges-5-5-in-a-week-as-wall-street-stages-historic-r-220be658/0a4a9087-ba57-4d2d-9201-2f657646eca3.jpg"
+image_credit: "Coinpaper"
+image_license: "Source image"
+image_source_url: "https://coinpaper.com/40765/nasdaq-surges-5-5-in-a-week-as-wall-street-stages-historic-recovery"
+image_source_label: "Coinpaper"
+
 ---
 <p class="synd-byline">From <a href="https://coinpaper.com/">Coinpaper</a> &middot; December 19, 2026 &middot; via Coinpaper</p>
 

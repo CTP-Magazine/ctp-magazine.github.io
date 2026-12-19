@@ -9,6 +9,12 @@ original_url: "https://www.openculture.com/2026/12/kubrick-revolutionary-camera-
 site: "https://www.openculture.com/"
 teaser: "Stanley Kubrick knew how to make a divisive film. Many of his works have been received differently not just from audience to audience, but also from era to era. In that regard, few stand out as much as Barry Lyndon, which, upon its release in 1975, received demerits from certain critics — not least …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-stanley-kubrick-used-revolutionary-camera-technology-to-d9689571/Screenshot-2026-12-17-at-10.01.15-PM-1024x628.jpg"
+image_credit: "Open Culture"
+image_license: "Source image"
+image_source_url: "https://www.openculture.com/2026/12/kubrick-revolutionary-camera-technology-barry-lyndon-painting.html"
+image_source_label: "Open Culture"
+
 ---
 <p class="synd-byline">From <a href="https://www.openculture.com/">Open Culture</a> &middot; December 18, 2026 &middot; via Open Culture</p>
 

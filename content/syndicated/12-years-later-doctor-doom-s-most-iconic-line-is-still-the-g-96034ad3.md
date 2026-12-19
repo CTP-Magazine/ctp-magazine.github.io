@@ -9,6 +9,12 @@ original_url: "https://www.slashfilm.com/2347386/doctor-doom-most-iconic-line-gr
 site: "https://www.slashfilm.com/"
 teaser: "Doctor Doom, the villain of Avengers: Doomsday, has a heck of a quote in Marvel Comics that we still think about 12 years after he first said it."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/12-years-later-doctor-doom-s-most-iconic-line-is-still-the-g-96034ad3/it-DveeE5-1643993567.jpg"
+image_credit: "SlashFilm"
+image_license: "Source image"
+image_source_url: "https://www.slashfilm.com/2347386/doctor-doom-most-iconic-line-greatest-marvel-villain-quote/"
+image_source_label: "SlashFilm"
+
 ---
 <p class="synd-byline">From <a href="https://www.slashfilm.com/">SlashFilm</a> &middot; December 18, 2026 &middot; via SlashFilm</p>
 

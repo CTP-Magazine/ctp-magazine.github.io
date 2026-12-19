@@ -9,6 +9,12 @@ original_url: "https://thedefiant.io/converge/regulation/european-council-appoin
 site: "https://thedefiant.io/"
 teaser: "The outgoing BIS chief will succeed Christine Lagarde on Feb. 8, 2027, ahead of a yearlong digital euro pilot involving 36 payment providers."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/european-council-appoints-hern-ndez-de-cos-to-lead-ecb-a421f114/Yaroslav-Ivanov-Co-Founder-and-CVO-of-ALTA-Blockchain-Labs-in-Consensus-2024-by-.jpg"
+image_credit: "Jeremy Allenovsky"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AYaroslav_Ivanov%2C_Co-Founder_and_CVO_of_ALTA_Blockchain_Labs_in_Consensus_2024_by_CoinDesk_%2854820486293%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://thedefiant.io/">The Defiant</a> &middot; December 18, 2026 &middot; via The Defiant</p>
 

@@ -9,6 +9,7 @@ original_url: "https://www.joblo.com/avengers-secret-wars-release/"
 site: "https://www.joblo.com/"
 teaser: "Avengers: Secret Wars will be released in exactly one year, but the massive Marvel film hasn't even started shooting yet."
 draft: false
+
 ---
 <p class="synd-byline">From <a href="https://www.joblo.com/">JoBlo</a> &middot; December 19, 2026 &middot; via JoBlo</p>
 

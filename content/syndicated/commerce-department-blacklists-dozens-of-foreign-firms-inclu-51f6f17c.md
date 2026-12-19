@@ -9,6 +9,12 @@ original_url: "https://thehill.com/policy/technology/6292331-commerce-department
 site: "https://www.thehill.com/"
 teaser: "The Trump administration added dozens of foreign firms to its trade blacklist Friday, including an Indonesian unit of Megaspeed — the Singaporean cloud computing company at the center of the Nvidia scandal. Megaspeed International Indonesia was added to the Commerce Department's entity list, along …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/commerce-department-blacklists-dozens-of-foreign-firms-inclu-51f6f17c/Doctored-image-purportedly-showing-a-UFO-sighting-published-in-the-Centralian-Ad.jpg"
+image_credit: "Jim Bowditch"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ADoctored_image_purportedly_showing_a_UFO_sighting%2C_published_in_the_Centralian_Advocate_on_5_February_1954.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.thehill.com/">The Hill</a> &middot; December 19, 2026 &middot; via The Hill</p>
 

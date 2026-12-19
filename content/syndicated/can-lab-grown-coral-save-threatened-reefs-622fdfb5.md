@@ -9,6 +9,12 @@ original_url: "https://news.mongabay.com/short-article/2026/12/can-lab-grown-cor
 site: "https://news.mongabay.com/"
 teaser: "As coral reefs around the world face increasing threats to their survival, more scientists are turning to a conservation technique that would help give baby corals a headstart in life. Coral IVF refers to the method where scientists fertilize embryos in the lab, and allow them to grow under a …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/can-lab-grown-coral-save-threatened-reefs-622fdfb5/Mongabay_Thumbnail_CoralSperm_Featured.jpg"
+image_credit: "Mongabay"
+image_license: "Source image"
+image_source_url: "https://news.mongabay.com/short-article/2026/12/can-lab-grown-coral-save-threatened-reefs/"
+image_source_label: "Mongabay"
+
 ---
 <p class="synd-byline">From <a href="https://news.mongabay.com/">Mongabay</a> &middot; December 18, 2026 &middot; via Mongabay</p>
 

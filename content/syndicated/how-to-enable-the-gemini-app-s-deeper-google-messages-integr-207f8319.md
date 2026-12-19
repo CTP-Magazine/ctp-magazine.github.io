@@ -9,6 +9,12 @@ original_url: "https://9to5google.com/2026/12/18/gemini-integration-google-messa
 site: "https://9to5google.com/"
 teaser: "As previewed with the 1715 earlier this week, Google is rolling out a deeper integration for Google Messages on Android. 1716"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-to-enable-the-gemini-app-s-deeper-google-messages-integr-207f8319/Chip-computer-part.jpg"
+image_credit: "Paolo Neo"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AChip_computer_part.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://9to5google.com/">9to5Google</a> &middot; December 18, 2026 &middot; via 9to5Google</p>
 

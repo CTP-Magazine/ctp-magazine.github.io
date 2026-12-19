@@ -9,6 +9,12 @@ original_url: "https://www.newsbtc.com/bitcoin-news/bitcoin-hashrate-mining-reve
 site: "https://www.newsbtc.com/"
 teaser: "Bitcoin's computing power is still near 1,000 EH/s, but average hashprice has fallen 27% so far in December compared with November. Two miners' recent reports reveal why a strong network can coexist with selling pressure."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/bitcoin-hashrate-near-1-000-eh-s-is-hiding-a-mining-revenue-6e79af66/bitcoin-hashrate-mining-pressure-featured-a136b3fc7a5c.jpg"
+image_credit: "NewsBTC"
+image_license: "Source image"
+image_source_url: "https://www.newsbtc.com/bitcoin-news/bitcoin-hashrate-mining-revenue-pressure/"
+image_source_label: "NewsBTC"
+
 ---
 <p class="synd-byline">From <a href="https://www.newsbtc.com/">NewsBTC</a> &middot; December 18, 2026 &middot; via NewsBTC</p>
 

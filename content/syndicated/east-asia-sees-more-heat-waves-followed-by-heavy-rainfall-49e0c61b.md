@@ -9,6 +9,12 @@ original_url: "https://phys.org/news/2026-12-east-asia-heavy-rainfall.html"
 site: "https://phys.org/"
 teaser: "What if a climate disaster expected once every 223 years began striking about once a decade? A new study finds that compound climate extremes, in which a heat wave is followed by bouts of heavy rain, have already become more likely because of climate change and will strike more often as the planet …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/east-asia-sees-more-heat-waves-followed-by-heavy-rainfall-49e0c61b/East-Asian-Heat-Waves-in-July-10-16-2022.jpg"
+image_credit: "Climate Prediction Center of NOAA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AEast_Asian_Heat_Waves_in_July_10-16%2C_2022.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://phys.org/">Science X</a> &middot; December 19, 2026 &middot; via Phys.org — all science</p>
 

@@ -9,6 +9,12 @@ original_url: "https://theplaylist.net/from-anora-to-club-kid-producer-alex-coco
 site: "https://theplaylist.net/"
 teaser: "21752176 A great producer spots talent. Alex Coco spots talent. His Academy Award for producing Sean Baker's \"Anora\" is evidence of enough of that. But he also took a chance on actor and writer Jordan Firstman's directorial debut, \"Club Kid.\" A movie that had universal themes, but a queer …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/from-anora-to-club-kid-producer-alex-coco-focuses-on-keeping-9eee9998/Movie-Town-Haikou-studio-buildings-02.jpg"
+image_credit: "Anna Frodesiak"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMovie_Town_Haikou_-_studio_buildings_-_02.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://theplaylist.net/">The Playlist</a> &middot; December 19, 2026 &middot; via The Playlist</p>
 

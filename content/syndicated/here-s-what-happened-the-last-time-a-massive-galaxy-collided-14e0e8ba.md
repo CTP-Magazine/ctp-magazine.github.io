@@ -9,6 +9,12 @@ original_url: "https://www.universetoday.com/articles/heres-what-happened-the-la
 site: "https://www.universetoday.com/"
 teaser: "One day, far in the future, the Andromeda Galaxy is going to collide with our home, the Milky Way. It's one of the four horsemen of existential dread for many astronomy lovers, alongside the Sun's predicted swallowing of the Earth, the eventual Heat Death of the Universe, and the chance of vacuum …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/here-s-what-happened-the-last-time-a-massive-galaxy-collided-14e0e8ba/Mars-Blender-render-other-side.jpg"
+image_credit: "Wikideas1"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMars_Blender_render_other_side.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.universetoday.com/">Universe Today</a> &middot; December 19, 2026 &middot; via Universe Today</p>
 

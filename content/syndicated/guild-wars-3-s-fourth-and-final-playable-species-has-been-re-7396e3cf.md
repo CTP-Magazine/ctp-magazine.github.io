@@ -9,6 +9,12 @@ original_url: "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-va
 site: "https://www.eurogamer.net/"
 teaser: "The fourth and final playable species coming to Guild Wars 3 at launch has been revealed, as the build up to the upcoming MMO has started to pick up steam. 3038"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/guild-wars-3-s-fourth-and-final-playable-species-has-been-re-7396e3cf/guild-wars-3-vahti.jpg"
+image_credit: "Eurogamer"
+image_license: "Source image"
+image_source_url: "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti"
+image_source_label: "Eurogamer"
+
 ---
 <p class="synd-byline">From <a href="https://www.eurogamer.net/">Eurogamer</a> &middot; December 18, 2026 &middot; via Eurogamer</p>
 

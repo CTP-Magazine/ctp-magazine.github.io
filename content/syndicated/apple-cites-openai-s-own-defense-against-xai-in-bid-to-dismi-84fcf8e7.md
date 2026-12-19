@@ -9,6 +9,12 @@ original_url: "https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-ag
 site: "https://9to5mac.com/"
 teaser: "Apple has filed a motion to dismiss OpenAI's counterclaims of trade secret theft and unfair competition in the lawsuit it brought against the ChatGPT maker earlier this year. Here are the details. 1707"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/apple-cites-openai-s-own-defense-against-xai-in-bid-to-dismi-84fcf8e7/apple-vs-openai-02.jpg"
+image_credit: "9to5Mac"
+image_license: "Source image"
+image_source_url: "https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit/"
+image_source_label: "9to5Mac"
+
 ---
 <p class="synd-byline">From <a href="https://9to5mac.com/">9to5Mac</a> &middot; December 19, 2026 &middot; via 9to5Mac</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.darkhorizons.com/a-from-spin-off-series-being-conside
 site: "https://www.darkhorizons.com/"
 teaser: "After six weeks on top of the Nielsen streaming charts, \"From\" has turned into Netflix's biggest acquisition success story since that run on \"Suits\" a few years ago. The MGM+ series, knocked off the top by \"The Hunting Wives,\" has had major success following those first three seasons going on the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-from-spin-off-series-being-considered-ccd17cc3/Spin-Offs-Macro-Series-GRC-2021-C-00917-.jpg"
+image_credit: "NASA Glenn Research Center / NASA/GRC/Jef Janis"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ASpin_Offs_Macro_Series_%28GRC-2021-C-00917%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.darkhorizons.com/">Dark Horizons</a> &middot; December 19, 2026 &middot; via Dark Horizons</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.iflscience.com/neanderthals-stripped-the-flesh-from-t
 site: "https://www.iflscience.com/"
 teaser: "You probably wouldn't eat your own family, and Neanderthals in France probably didn't either."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/neanderthals-stripped-the-flesh-from-their-dead-but-they-don-ba90bcb9/neanderthal-meta.jpg"
+image_credit: "IFLScience"
+image_license: "Source image"
+image_source_url: "https://www.iflscience.com/neanderthals-stripped-the-flesh-from-their-dead-but-they-dont-seem-to-have-cannibalized-the-remains-85476"
+image_source_label: "IFLScience"
+
 ---
 <p class="synd-byline">From <a href="https://www.iflscience.com/">IFLScience</a> &middot; via IFLScience</p>
 

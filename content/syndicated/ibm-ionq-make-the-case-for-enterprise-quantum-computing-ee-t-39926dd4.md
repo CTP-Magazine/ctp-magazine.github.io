@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUWYyQ3BPQ2xE
 site: "https://news.google.com/search?q=quantum%20computing&hl=en-US&gl=US&ceid=US:en"
 teaser: "458 EE Times"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ibm-ionq-make-the-case-for-enterprise-quantum-computing-ee-t-39926dd4/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc-s0-w.jpg"
+image_credit: "Google News"
+image_license: "Source image"
+image_source_url: "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUWYyQ3BPQ2xEV08zQTdNRlR2cVVSTnBCbzJnUDZBZEZ3QTEzbEx4T0FTNEtxZlBjM09YQWtfRVVhT1F0UFpKanFFb0I5R1pUOGpDMGR3bjIzUHJnYnk3SUFNaFpmQ0h2cUFkblo0eEpkbVY1eUw3c0tqeGl5WFdpcHJUc1EzLVk?oc=5"
+image_source_label: "Google News"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=quantum%20computing&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 18, 2026 &middot; via Google News — quantum computing</p>
 

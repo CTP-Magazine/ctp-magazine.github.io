@@ -9,6 +9,12 @@ original_url: "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-n
 site: "https://www.pcgamer.com/"
 teaser: "Torpedia enters early access after almost nine years of development, on a games platform that's only a couple of months old."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/dean-hall-has-a-new-submarine-management-game-out-and-a-new-d1c71650/MBQUAycfyNooo2Z33Gfk2H-1300-80.jpg"
+image_credit: "PC Gamer"
+image_license: "Source image"
+image_source_url: "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/"
+image_source_label: "PC Gamer"
+
 ---
 <p class="synd-byline">From <a href="https://www.pcgamer.com/">PC Gamer</a> &middot; December 19, 2026 &middot; via PC Gamer</p>
 

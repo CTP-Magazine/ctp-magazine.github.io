@@ -9,6 +9,12 @@ original_url: "https://www.hollywoodreporter.com/movies/movie-news/2027-box-offi
 site: "https://www.hollywoodreporter.com/"
 teaser: "Gower Street Analytics predicts the second-biggest year for the global box office since the pandemic, with 'Frozen 3' and a 'Lord of the Rings'-'Avengers' holiday showdown leading the charge."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/no-dunesday-no-problem-2027-box-office-forecast-to-hit-35b-a904f3ad/Avengers-Secret-WarsThe-Lord-of-the-Rings-The-Hunt-for-GollumFrozen-3-Split-Publ.jpg"
+image_credit: "The Hollywood Reporter"
+image_license: "Source image"
+image_source_url: "https://www.hollywoodreporter.com/movies/movie-news/2027-box-office-forecast-to-hit-35-billion-1236779967/"
+image_source_label: "The Hollywood Reporter"
+
 ---
 <p class="synd-byline">From <a href="https://www.hollywoodreporter.com/">The Hollywood Reporter</a> &middot; December 18, 2026 &middot; via The Hollywood Reporter</p>
 

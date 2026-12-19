@@ -9,6 +9,12 @@ original_url: "https://dev.to/ozrite/how-a-ukrainian-web2-business-can-raise-its
 site: "https://dev.to/"
 teaser: "As of 18 December 2026. Research, not legal or tax advice — verify with your accountant and lawyer before acting. A Ukrainian SME hears \"raise money on Solana\" and pictures a token sale. In practice, in late 2026, most money reaching Ukrainian teams from the Solana ecosystem arrives as grants, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-a-ukrainian-web2-business-can-raise-its-first-10k-100k-o-e28387bb/https-3A-2F-2Fdev-to-uploads.s3.us-east-2.amazonaws.com-2Fuploads-2Farticles-2Fa.jpg"
+image_credit: "DEV Community"
+image_license: "Source image"
+image_source_url: "https://dev.to/ozrite/how-a-ukrainian-web2-business-can-raise-its-first-10k-100k-on-solana-what-is-legal-what-works-2egj"
+image_source_label: "DEV Community"
+
 ---
 <p class="synd-byline">From <a href="https://dev.to/">DEV Community</a> &middot; December 18, 2026 &middot; via DEV.to</p>
 

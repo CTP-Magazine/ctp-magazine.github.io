@@ -9,6 +9,12 @@ original_url: "https://www.thegamer.com/disney-lorcana-into-the-inkdark-enchante
 site: "https://www.thegamer.com/"
 teaser: "Hades, Snow White, and Stitch are among the characters featured on the leaked cards."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/leaked-disney-lorcana-enchanted-cards-feature-hades-snow-whi-43682a6c/hades-dark-usurper-disney-lorcana-artwork.jpg"
+image_credit: "TheGamer"
+image_license: "Source image"
+image_source_url: "https://www.thegamer.com/disney-lorcana-into-the-inkdark-enchanted-leak/"
+image_source_label: "TheGamer"
+
 ---
 <p class="synd-byline">From <a href="https://www.thegamer.com/">TheGamer</a> &middot; December 19, 2026 &middot; via TheGamer</p>
 
