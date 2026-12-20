@@ -9,6 +9,12 @@ original_url: "https://hyperallergic.com/15-defining-museum-acquisitions-of-2026
 site: "https://hyperallergic.com/"
 teaser: "The first-ever YouTube video, an Artemisia painting believed to have been lost for centuries, and frescoes from an Etruscan tomb make this year's list."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/15-defining-museum-acquisitions-of-2026-c75619ea/Del-Curfman_Untitled_HR.jpg"
+image_credit: "Hyperallergic"
+image_license: "Source image"
+image_source_url: "https://hyperallergic.com/15-defining-museum-acquisitions-of-2026/"
+image_source_label: "Hyperallergic"
+
 ---
 <p class="synd-byline">From <a href="https://hyperallergic.com/">Hyperallergic</a> &middot; December 18, 2026 &middot; via Hyperallergic</p>
 

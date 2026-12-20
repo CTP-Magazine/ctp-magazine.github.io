@@ -9,6 +9,12 @@ original_url: "https://www.purexbox.com/news/2026/12/200plus-xbox-games-are-redu
 site: "https://www.purexbox.com/"
 teaser: "MASSIVE discounts for great games! Looking for some cheap Xbox games as we round off December 2026? We've already seen a few sales go live on the Xbox Store this month, with 2120. There are loads more 90-95% reductions where those came from through! Read the 2121"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/200-xbox-games-are-reduced-by-90-95-in-the-xbox-countdown-sa-5d28fd9d/1280x720.jpg"
+image_credit: "Pure Xbox"
+image_license: "Source image"
+image_source_url: "https://www.purexbox.com/news/2026/12/200plus-xbox-games-are-reduced-by-90-95percent-in-the-xbox-countdown-sale-2026"
+image_source_label: "Pure Xbox"
+
 ---
 <p class="synd-byline">From <a href="https://www.purexbox.com/">Pure Xbox</a> &middot; December 18, 2026 &middot; via Pure Xbox</p>
 

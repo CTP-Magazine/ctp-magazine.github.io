@@ -9,6 +9,12 @@ original_url: "https://www.tomshardware.com/pc-components/dram/micron-hits-an-ey
 site: "https://www.tomshardware.com/"
 teaser: "Micron has announced its financial results, seeing revenue jump by 366 percent, but it doesn't sound like it's good news for AI buyers."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/micron-hits-an-eye-watering-86-7-gross-margin-after-a-621-ju-fc71bc88/DHmiBDE6X7D5zmazQqdPfG-2000-80.jpg"
+image_credit: "Tom's Hardware (Future plc)"
+image_license: "Source image"
+image_source_url: "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028"
+image_source_label: "Tom's Hardware (Future plc)"
+
 ---
 <p class="synd-byline">From <a href="https://www.tomshardware.com/">Tom&#x27;s Hardware (Future plc)</a> &middot; December 18, 2026 &middot; via Tom&#x27;s Hardware</p>
 

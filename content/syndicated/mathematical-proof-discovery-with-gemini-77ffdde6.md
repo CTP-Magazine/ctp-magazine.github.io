@@ -9,6 +9,12 @@ original_url: "https://research.google/blog/mathematical-proof-discovery-with-ge
 site: "https://research.google/blog/"
 teaser: "Algorithms & Theory"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/mathematical-proof-discovery-with-gemini-77ffdde6/HO_previewImage1.width-800.format-jpeg.jpg"
+image_credit: "Google Research"
+image_license: "Source image"
+image_source_url: "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
+image_source_label: "Google Research"
+
 ---
 <p class="synd-byline">From <a href="https://research.google/blog/">Google Research</a> &middot; December 18, 2026 &middot; via Google Research Blog</p>
 

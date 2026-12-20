@@ -9,6 +9,12 @@ original_url: "https://www.gamespot.com/articles/gta-6-players-are-getting-very-
 site: "https://www.gamespot.com/"
 teaser: "1978 might be a low-key sequel to The Sims, because as many players have discovered, it's pretty easy to do a little role-playing in Vice City. From being a remorseless six-star criminal to pretending that you're 1979, all the tools you need to enjoy this third space are waiting to be …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/gta-6-players-are-getting-very-serious-about-their-mafia-rol-298c5ac6/Microsoft-Xbox-One-Console-Set-wKinect.jpg"
+image_credit: "Evan-Amos"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMicrosoft-Xbox-One-Console-Set-wKinect.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.gamespot.com/">GameSpot</a> &middot; December 18, 2026 &middot; via GameSpot</p>
 

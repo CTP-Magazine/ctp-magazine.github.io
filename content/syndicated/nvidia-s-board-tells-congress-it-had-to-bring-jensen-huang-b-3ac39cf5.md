@@ -9,6 +9,12 @@ original_url: "https://yro.slashdot.org/story/26/12/19/018254/nvidias-board-tell
 site: "https://slashdot.org/"
 teaser: "An anonymous reader quotes a report from The New York Times: Nvidia told Congress this week that its decision to reinstate Jensen Huang as chief executive was motivated by the realities of the moment: there was no obvious replacement, and they worried about the company's future without him (source …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nvidia-s-board-tells-congress-it-had-to-bring-jensen-huang-b-3ac39cf5/government_64.jpg"
+image_credit: "Slashdot"
+image_license: "Source image"
+image_source_url: "https://yro.slashdot.org/story/26/12/19/018254/nvidias-board-tells-congress-it-had-to-bring-jensen-huang-back?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+image_source_label: "Slashdot"
+
 ---
 <p class="synd-byline">From <a href="https://slashdot.org/">Slashdot</a> &middot; December 19, 2026 &middot; via Slashdot</p>
 

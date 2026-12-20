@@ -9,6 +9,12 @@ original_url: "https://futurism.com/future-society/startup-texas-highways-driver
 site: "https://futurism.com/"
 teaser: "\"This has really been my entire life's work.\""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ai-startup-unleashes-driverless-big-rigs-onto-texas-highways-6929b9b0/startup-driverless-big-rigs-texas-highways.jpg"
+image_credit: "Futurism (Recurrent)"
+image_license: "Source image"
+image_source_url: "https://futurism.com/future-society/startup-texas-highways-driverless-shipping-trucks"
+image_source_label: "Futurism (Recurrent)"
+
 ---
 <p class="synd-byline">From <a href="https://futurism.com/">Futurism (Recurrent)</a> &middot; December 18, 2026 &middot; via Futurism</p>
 

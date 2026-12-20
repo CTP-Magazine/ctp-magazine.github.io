@@ -9,6 +9,12 @@ original_url: "https://thepointsguy.com/deals/points-and-miles-travel-deals/"
 site: "https://www.thepointsguy.com/"
 teaser: "Save, maximize and earn points and miles on various travel purchases this December"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/deal-alert-points-and-miles-travel-deals-for-december-2026-c45898dd/7ab9881b905c98f7a7a5b66fa28adc21187da1f0-1600x1067.jpg"
+image_credit: "The Points Guy"
+image_license: "Source image"
+image_source_url: "https://thepointsguy.com/deals/points-and-miles-travel-deals/"
+image_source_label: "The Points Guy"
+
 ---
 <p class="synd-byline">From <a href="https://www.thepointsguy.com/">The Points Guy</a> &middot; December 18, 2026 &middot; via The Points Guy</p>
 

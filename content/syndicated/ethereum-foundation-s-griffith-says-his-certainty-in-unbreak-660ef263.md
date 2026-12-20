@@ -9,6 +9,12 @@ original_url: "https://unchainedcrypto.com/ethereum-foundations-griffith-says-hi
 site: "https://unchainedcrypto.com/"
 teaser: "Griffith said on Uneasy Money that he is \"less and less surprised\" by cryptography breaks, and described a public call this week on Ethereum's post-quantum transition."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ethereum-foundation-s-griffith-says-his-certainty-in-unbreak-660ef263/2026-12-16-uneasy-money-episode.jpg"
+image_credit: "Unchained"
+image_license: "Source image"
+image_source_url: "https://unchainedcrypto.com/ethereum-foundations-griffith-says-his-certainty-in-unbreakable-keys-is-being-chipped-away/"
+image_source_label: "Unchained"
+
 ---
 <p class="synd-byline">From <a href="https://unchainedcrypto.com/">Unchained</a> &middot; December 18, 2026 &middot; via Unchained</p>
 

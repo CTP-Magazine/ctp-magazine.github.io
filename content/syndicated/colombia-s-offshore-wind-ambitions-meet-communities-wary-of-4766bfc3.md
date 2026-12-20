@@ -9,6 +9,12 @@ original_url: "https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitio
 site: "https://news.mongabay.com/"
 teaser: "In Galerazamba, a tiny coastal town 40 kilometers, about 25 miles, north of Cartagena, Colombia, everything speaks of crumbling prosperity. An old lighthouse sits atop an eroding cliff; huge warehouses with missing roof panels squat at the sea's edge; embankments collapse; and the hospital's …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/colombia-s-offshore-wind-ambitions-meet-communities-wary-of-4766bfc3/galerazamba-saltworks.jpg"
+image_credit: "Mongabay"
+image_license: "Source image"
+image_source_url: "https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitions-meet-communities-wary-of-broken-promises/"
+image_source_label: "Mongabay"
+
 ---
 <p class="synd-byline">From <a href="https://news.mongabay.com/">Mongabay</a> &middot; December 18, 2026 &middot; via Mongabay</p>
 

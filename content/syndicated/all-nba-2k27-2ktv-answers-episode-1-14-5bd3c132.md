@@ -9,6 +9,12 @@ original_url: "https://www.destructoid.com/all-nba-2k27-2ktv-answers-season-13/"
 site: "https://www.destructoid.com/"
 teaser: "Thus begins a new cycle!"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/all-nba-2k27-2ktv-answers-episode-1-14-5bd3c132/Microsoft-Xbox-One-Console-Set-wKinect.jpg"
+image_credit: "Evan-Amos"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMicrosoft-Xbox-One-Console-Set-wKinect.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.destructoid.com/">Destructoid</a> &middot; December 19, 2026 &middot; via Destructoid</p>
 

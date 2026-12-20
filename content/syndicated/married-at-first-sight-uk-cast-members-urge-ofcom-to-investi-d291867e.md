@@ -9,6 +9,12 @@ original_url: "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&a
 site: "https://feeds.bbci.co.uk/news/entertainment_and_arts/"
 teaser: "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/married-at-first-sight-uk-cast-members-urge-ofcom-to-investi-d291867e/f72c0590-4f63-11f1-b55d-0f258dce1735.jpg"
+image_credit: "BBC"
+image_license: "Source image"
+image_source_url: "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss"
+image_source_label: "BBC"
+
 ---
 <p class="synd-byline">From <a href="https://feeds.bbci.co.uk/news/entertainment_and_arts/">BBC</a> &middot; December 19, 2026 &middot; via BBC Culture</p>
 

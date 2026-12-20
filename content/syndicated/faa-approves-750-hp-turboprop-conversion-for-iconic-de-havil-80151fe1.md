@@ -9,6 +9,12 @@ original_url: "https://www.aerotime.aero/articles/faa-approves-de-havilland-bx-t
 site: "https://www.aerotime.aero/"
 teaser: "Nearly 80 years after the de Havilland Canada DHC-2 Beaver first flew, the US Federal Aviation Administration (FAA)…"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/faa-approves-750-hp-turboprop-conversion-for-iconic-de-havil-80151fe1/Recently-Saved-1-of-1-13-1.jpg"
+image_credit: "AeroTime"
+image_license: "Source image"
+image_source_url: "https://www.aerotime.aero/articles/faa-approves-de-havilland-bx-turbo-beaver-conversion"
+image_source_label: "AeroTime"
+
 ---
 <p class="synd-byline">From <a href="https://www.aerotime.aero/">AeroTime</a> &middot; December 18, 2026 &middot; via AeroTime</p>
 

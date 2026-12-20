@@ -9,6 +9,12 @@ original_url: "https://www.freecodecamp.org/news/multi-layered-security-in-aspne
 site: "https://www.freecodecamp.org/news/"
 teaser: "In this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input validation, database security, and monitoring. I'll explain"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/build-a-multi-layered-security-architecture-for-enterprise-w-3b26627e/cd121cd9-ca86-4109-965e-e64123c64d4e.jpg"
+image_credit: "freeCodeCamp"
+image_license: "Source image"
+image_source_url: "https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core/"
+image_source_label: "freeCodeCamp"
+
 ---
 <p class="synd-byline">From <a href="https://www.freecodecamp.org/news/">freeCodeCamp</a> &middot; December 18, 2026 &middot; via freeCodeCamp News</p>
 

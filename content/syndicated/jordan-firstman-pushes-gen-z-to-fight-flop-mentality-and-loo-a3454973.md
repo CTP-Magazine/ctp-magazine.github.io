@@ -9,6 +9,12 @@ original_url: "https://www.thewrap.com/creative-content/movies/jordan-firstman-p
 site: "https://www.thewrap.com/"
 teaser: "\"That's a bad way to frame art,\" the \"Club Kid\" filmmaker adds"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/jordan-firstman-pushes-gen-z-to-fight-flop-mentality-and-loo-a3454973/jordan-firstman.jpg"
+image_credit: "The Wrap"
+image_license: "Source image"
+image_source_url: "https://www.thewrap.com/creative-content/movies/jordan-firstman-pushes-gen-z-to-fight-flop-mentality-look-beyond-box-office/"
+image_source_label: "The Wrap"
+
 ---
 <p class="synd-byline">From <a href="https://www.thewrap.com/">The Wrap</a> &middot; December 19, 2026 &middot; via The Wrap</p>
 

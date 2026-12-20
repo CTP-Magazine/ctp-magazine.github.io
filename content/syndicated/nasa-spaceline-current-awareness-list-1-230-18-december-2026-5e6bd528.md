@@ -9,6 +9,12 @@ original_url: "https://astrobiology.com/2026/12/18/nasa-spaceline-current-awaren
 site: "https://astrobiology.com/"
 teaser: "SPACELINE Current Awareness Lists are distributed via listserv and are available on the NASA Task Book website at https://taskbook.nasa.gov/tbp/spaceline.cfm. Please send any correspondence or request to unsubscribe to Shawna Byrd, […]"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-spaceline-current-awareness-list-1-230-18-december-2026-5e6bd528/31Jul202Spaceline.jpg"
+image_credit: "Astrobiology Web"
+image_license: "Source image"
+image_source_url: "https://astrobiology.com/2026/12/18/nasa-spaceline-current-awareness-list-1230-18-december-2026-space-life-science-research-results/"
+image_source_label: "Astrobiology Web"
+
 ---
 <p class="synd-byline">From <a href="https://astrobiology.com/">Astrobiology Web</a> &middot; December 18, 2026 &middot; via Astrobiology Magazine</p>
 

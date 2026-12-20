@@ -9,6 +9,12 @@ original_url: "https://www.fightaging.org/archives/2026/12/can-the-reverse-devel
 site: "https://www.fightaging.org/"
 teaser: "The small jellyfish species Turritopsis dohrnii exhibits an unusual life cycle, in that individuals can reverse the normal process of development when the environment favors that strategy. Normally a jellyfish develops from an immature larval stage to a polyp colony stage. The polyp colony grows …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/can-the-reverse-development-of-jellyfish-shed-any-light-on-r-6aca6a4a/Ministers-of-the-Fourth-Development-Cabinet-reverse-.jpg"
+image_credit: "Government of Indonesia"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMinisters_of_the_Fourth_Development_Cabinet_%28reverse%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.fightaging.org/">Fight Aging! (Reason)</a> &middot; December 18, 2026 &middot; via Fight Aging!</p>
 

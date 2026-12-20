@@ -9,6 +9,12 @@ original_url: "https://www.darkreading.com/perimeter/max-severity-cisco-barracud
 site: "https://www.darkreading.com/"
 teaser: "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/max-severity-cisco-barracuda-edge-device-flaws-under-attack-ddb522a4/Collage-for-security-method-of-applying-glitter-nail-varnish-to-computer-screws.jpg"
+image_credit: "MarkJFernandes"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACollage_for_security_method_of_applying_glitter_nail_varnish_to_computer_screws.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.darkreading.com/">Dark Reading</a> &middot; December 18, 2026 &middot; via Dark Reading</p>
 

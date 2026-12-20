@@ -9,6 +9,12 @@ original_url: "https://www.thisiscolossal.com/2026/12/portia-munson-her-chamber-
 site: "https://www.thisiscolossal.com/"
 teaser: "Bridal in color and material, \"Her Chamber\" is veiled under a canopy of wedding dresses. Do stories and artists like this matter to you? Become a 902 today and support independent arts publishing for as little as $7 per month."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/portia-munson-s-diaphanous-bridal-chamber-drips-with-lace-an-8155619f/munson-2.jpg"
+image_credit: "Colossal"
+image_license: "Source image"
+image_source_url: "https://www.thisiscolossal.com/2026/12/portia-munson-her-chamber-installation/"
+image_source_label: "Colossal"
+
 ---
 <p class="synd-byline">From <a href="https://www.thisiscolossal.com/">Colossal</a> &middot; December 18, 2026 &middot; via Colossal</p>
 

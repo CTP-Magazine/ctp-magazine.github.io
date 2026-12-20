@@ -9,6 +9,12 @@ original_url: "https://sasquatchchronicles.com/bigfoot-stalks-a-georgia-hunter-a
 site: "https://sasquatchchronicles.com/"
 teaser: "From The Shadows writes \"Lee and his sons are avid hunters who have experienced some strange activity in the woods outside Savannah, Georgia. After several unexplained incidents, Lee believes he finally caught sight of what had been following them. The experience led him down the Bigfoot rabbit …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/bigfoot-stalks-a-georgia-hunter-and-his-sons-3e35f5a7/FROM.jpg"
+image_credit: "Sasquatch Chronicles"
+image_license: "Source image"
+image_source_url: "https://sasquatchchronicles.com/bigfoot-stalks-a-georgia-hunter-and-his-sons/?utm_source=rss&utm_medium=rss&utm_campaign=bigfoot-stalks-a-georgia-hunter-and-his-sons"
+image_source_label: "Sasquatch Chronicles"
+
 ---
 <p class="synd-byline">From <a href="https://sasquatchchronicles.com/">Sasquatch Chronicles</a> &middot; December 18, 2026 &middot; via Sasquatch Chronicles</p>
 

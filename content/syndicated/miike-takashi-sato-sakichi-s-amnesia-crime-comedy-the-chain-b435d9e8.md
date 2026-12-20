@@ -9,6 +9,12 @@ original_url: "https://variety.com/2026/film/news/miike-takashi-sato-sakichi-cha
 site: "https://variety.com/"
 teaser: "Japanese filmmaker Miike Takashi (\"Audition,\" \"13 Assassins\") takes a substantial acting role in Sato Sakichi's \"The Chain of Roses,\" and he appears in a new promo clip that Variety is debuting exclusively. Barcelona-based Low Light Films has taken on worldwide sales of the film outside Japan. The …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/miike-takashi-sato-sakichi-s-amnesia-crime-comedy-the-chain-b435d9e8/The-Chain-of-Roses.jpg"
+image_credit: "Variety"
+image_license: "Source image"
+image_source_url: "https://variety.com/2026/film/news/miike-takashi-sato-sakichi-chain-of-roses-sales-clip-1236977982/"
+image_source_label: "Variety"
+
 ---
 <p class="synd-byline">From <a href="https://variety.com/">Variety</a> &middot; December 19, 2026 &middot; via Variety</p>
 

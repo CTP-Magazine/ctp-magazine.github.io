@@ -9,6 +9,12 @@ original_url: "https://interestingengineering.com/ai-robotics/anthropic-claude-r
 site: "https://interestingengineering.com/"
 teaser: "Anthropic is introducing new restrictions on its Claude models to prevent them from accelerating the…"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/anthropic-restricts-claude-s-research-capabilities-to-slow-a-f500a48f/GettyImages-2271847875.jpg"
+image_credit: "Interesting Engineering"
+image_license: "Source image"
+image_source_url: "https://interestingengineering.com/ai-robotics/anthropic-claude-restricts-llm-research-capabilities"
+image_source_label: "Interesting Engineering"
+
 ---
 <p class="synd-byline">From <a href="https://interestingengineering.com/">Interesting Engineering</a> &middot; December 19, 2026 &middot; via Interesting Engineering</p>
 

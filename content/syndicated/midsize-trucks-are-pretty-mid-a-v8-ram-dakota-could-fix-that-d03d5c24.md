@@ -9,6 +9,12 @@ original_url: "https://www.thedrive.com/news/midsize-trucks-are-pretty-mid-a-v8-
 site: "https://www.thedrive.com/"
 teaser: "The midsize truck segment is, well, mid. Ram has an opportunity to change that, but it's going to take more than a Gladiator clone to pull it off."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/midsize-trucks-are-pretty-mid-a-v8-ram-dakota-could-fix-that-d03d5c24/dakota-broch.jpg"
+image_credit: "The Drive / The War Zone"
+image_license: "Source image"
+image_source_url: "https://www.thedrive.com/news/midsize-trucks-are-pretty-mid-a-v8-ram-dakota-could-fix-that"
+image_source_label: "The Drive / The War Zone"
+
 ---
 <p class="synd-byline">From <a href="https://www.thedrive.com/">The Drive / The War Zone</a> &middot; December 18, 2026 &middot; via The Drive / The War Zone</p>
 

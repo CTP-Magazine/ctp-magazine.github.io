@@ -9,6 +9,12 @@ original_url: "https://hyperallergic.com/beer-with-a-painter-azita-moradkhani/"
 site: "https://hyperallergic.com/"
 teaser: "In the Tehran-born artist's monumental drawings, intricate undergarments are layered with spectral images of feminist protesters in Iran. \"I want to focus on the real picture,\" she said. \"Iranian women are not victims.\""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/beer-with-a-painter-azita-moradkhani-a8fd418b/Azita-in-her-studio-3.jpg"
+image_credit: "Hyperallergic"
+image_license: "Source image"
+image_source_url: "https://hyperallergic.com/beer-with-a-painter-azita-moradkhani/"
+image_source_label: "Hyperallergic"
+
 ---
 <p class="synd-byline">From <a href="https://hyperallergic.com/">Hyperallergic</a> &middot; December 18, 2026 &middot; via Hyperallergic</p>
 

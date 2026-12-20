@@ -9,6 +9,12 @@ original_url: "https://www.themarginalian.org/2026/12/18/heartbreak-hiccups/"
 site: "https://www.themarginalian.org/"
 teaser: "Long before he became the world's most beloved neurologist, Oliver Sacks was a twenty-seven-year-old medical resident on his first hospital post when an operation left one of his patients with an unstoppable hiccup. Already a bridge figure between medicine and literature, he found himself haunted …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-to-get-over-someone-help-for-heartbreak-from-the-evoluti-558fe36a/MPOTY-2014-Helping-someone-get-treatment-for-mental-health-issues.jpg"
+image_credit: "Airman 1st Class Devin N. Boyer"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMPOTY_2014_Helping_someone_get_treatment_for_mental_health_issues.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.themarginalian.org/">The Marginalian</a> &middot; December 18, 2026 &middot; via The Marginalian</p>
 

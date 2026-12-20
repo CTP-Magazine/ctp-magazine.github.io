@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3RGOEM5RGUy
 site: "https://news.google.com/search?q=marine%20biology&hl=en-US&gl=US&ceid=US:en"
 teaser: "361 Duke Today"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/duke-senior-named-marshall-scholar-for-graduate-study-in-uni-a00c34f4/Johann-Frederick-Duke-of-Saxony-1535-by-Hans-Reinhart-Senior-National-Museum-of-.jpg"
+image_credit: "Hans Reinhart"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AJohann_Frederick%2C_Duke_of_Saxony%2C_1535%2C_by_Hans_Reinhart_Senior_-_National_Museum_of_Finland_-_DSC04058.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=marine%20biology&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 18, 2026 &middot; via Google News — marine biology</p>
 

@@ -9,6 +9,12 @@ original_url: "https://3quarksdaily.com/3quarksdaily/2026/12/ashley-gorley-has-w
 site: "https://www.3quarksdaily.com/"
 teaser: ""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ashley-gorley-has-written-more-1-songs-than-anyone-and-it-s-e7db4a81/Ashley-Gorley-at-The-Grand-Ole-Opry.jpg"
+image_credit: "Emmajedow"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AAshley_Gorley_at_The_Grand_Ole_Opry.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.3quarksdaily.com/">3 Quarks Daily</a> &middot; December 18, 2026 &middot; via 3 Quarks Daily</p>
 

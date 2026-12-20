@@ -9,6 +9,12 @@ original_url: "https://www.medievalists.net/2026/12/age-of-crowns-new-medieval-r
 site: "https://www.medievalists.net/"
 teaser: "Lead a mercenary company, recruit troops and rise from sellsword to king in Age of Crowns, a medieval strategy RPG with a free demo available on Steam."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/age-of-crowns-new-medieval-rpg-offers-free-demo-a1a9fe3c/Age_of_Crowns_key_art_1232x706.jpg"
+image_credit: "Medievalists.net"
+image_license: "Source image"
+image_source_url: "https://www.medievalists.net/2026/12/age-of-crowns-new-medieval-rpg-offers-free-demo/"
+image_source_label: "Medievalists.net"
+
 ---
 <p class="synd-byline">From <a href="https://www.medievalists.net/">Medievalists.net</a> &middot; December 18, 2026 &middot; via Medievalists.net</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.caltech.edu/about/news/caltech-alum-joseph-kim-named-
 site: "https://www.caltech.edu/news/"
 teaser: "From a neuroscience lab to NPR's airwaves to the pages of Scientific American, Caltech alum Joseph Kim (BS '24) has worked to connect science and the public. Now, as a 2027 Marshall Scholar, he'll study math and global policy at the University of Oxford, focusing on how both can accelerate medical …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/caltech-alum-joseph-kim-named-marshall-scholar-c6f1839f/Kim_Joseph-Marshall_Scholar_2026-1418.3292841b.width-600.jpg"
+image_credit: "Caltech"
+image_license: "Source image"
+image_source_url: "https://www.caltech.edu/about/news/caltech-alum-joseph-kim-named-marshall-scholar"
+image_source_label: "Caltech"
+
 ---
 <p class="synd-byline">From <a href="https://www.caltech.edu/news/">Caltech</a> &middot; December 18, 2026 &middot; via Caltech News</p>
 

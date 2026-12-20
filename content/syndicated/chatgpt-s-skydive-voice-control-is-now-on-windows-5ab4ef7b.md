@@ -9,6 +9,12 @@ original_url: "https://www.theverge.com/ai-artificial-intelligence/1059712/opena
 site: "https://www.theverge.com/"
 teaser: "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/chatgpt-s-skydive-voice-control-is-now-on-windows-5ab4ef7b/DSC04475_processed.jpg"
+image_credit: "The Verge (Vox Media)"
+image_license: "Source image"
+image_source_url: "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+image_source_label: "The Verge (Vox Media)"
+
 ---
 <p class="synd-byline">From <a href="https://www.theverge.com/">The Verge (Vox Media)</a> &middot; December 18, 2026 &middot; via The Verge</p>
 

@@ -9,6 +9,12 @@ original_url: "https://thenewstack.io/meta-muse-glimmer-1-5-local/"
 site: "https://thenewstack.io/"
 teaser: "On Friday, Meta launched Muse Glimmer 1.5, a new dense 30B open-weight model that easily outperforms recent Chinese models in"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/meta-s-muse-glimmer-1-5-lets-you-run-a-haiku-level-coding-mo-0d7ce258/Code-on-computer-monitor-Unsplash-.jpg"
+image_credit: "Markus Spiske markusspiske"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACode_on_computer_monitor_%28Unsplash%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://thenewstack.io/">The New Stack</a> &middot; December 18, 2026 &middot; via The New Stack</p>
 

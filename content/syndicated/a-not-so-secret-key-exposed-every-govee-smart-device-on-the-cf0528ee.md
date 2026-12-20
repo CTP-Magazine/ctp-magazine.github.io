@@ -9,6 +9,12 @@ original_url: "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-ke
 site: "https://www.malwarebytes.com/blog/"
 teaser: "From smart lights to kettles and water timers, 37.6 million Govee devices were vulnerable to remote takeover."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-cf0528ee/govee-1.jpg"
+image_credit: "Malwarebytes Labs"
+image_license: "Source image"
+image_source_url: "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet"
+image_source_label: "Malwarebytes Labs"
+
 ---
 <p class="synd-byline">From <a href="https://www.malwarebytes.com/blog/">Malwarebytes Labs</a> &middot; December 18, 2026 &middot; via Malwarebytes Labs</p>
 

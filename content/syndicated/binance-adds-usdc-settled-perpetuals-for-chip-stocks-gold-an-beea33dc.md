@@ -9,6 +9,12 @@ original_url: "https://www.theblock.co/news/markets/2026-12-18-binance-adding-us
 site: "https://www.theblock.co/"
 teaser: "Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/binance-adds-usdc-settled-perpetuals-for-chip-stocks-gold-an-beea33dc/GettyImages-2302659444-scaled.jpg"
+image_credit: "The Block"
+image_license: "Source image"
+image_source_url: "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186"
+image_source_label: "The Block"
+
 ---
 <p class="synd-byline">From <a href="https://www.theblock.co/">The Block</a> &middot; December 18, 2026 &middot; via The Block</p>
 

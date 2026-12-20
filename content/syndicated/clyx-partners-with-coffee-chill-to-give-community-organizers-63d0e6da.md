@@ -9,6 +9,12 @@ original_url: "https://hackernoon.com/clyx-partners-with-coffee-and-chill-to-giv
 site: "https://hackernoon.com/"
 teaser: "The partnership makes Clyx the exclusive ticketing platform for Coffee & Chill's events, combining event discovery and ticketing technology with operational sup"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/clyx-partners-with-coffee-chill-to-give-community-organizers-63d0e6da/KqY5Fe1IZpaw5yxrqdMZ7ynJja13-6j83g6s.jpg"
+image_credit: "Hacker Noon"
+image_license: "Source image"
+image_source_url: "https://hackernoon.com/clyx-partners-with-coffee-and-chill-to-give-community-organizers-more-support-and-growth-opportunities?source=rss"
+image_source_label: "Hacker Noon"
+
 ---
 <p class="synd-byline">From <a href="https://hackernoon.com/">Hacker Noon</a> &middot; December 18, 2026 &middot; via Hacker Noon</p>
 

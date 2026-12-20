@@ -9,6 +9,12 @@ original_url: "https://www.bankless.com/read/free-panoptics-perpetual-covered-ca
 site: "https://www.bankless.com/"
 teaser: "Turn idle Uniswap tokens into streaming covered-call income."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/free-panoptic-s-perpetual-covered-calls-1710793d/free-panoptic-s-perpetual-covered-calls-1797626795.jpg"
+image_credit: "Bankless"
+image_license: "Source image"
+image_source_url: "https://www.bankless.com/read/free-panoptics-perpetual-covered-calls"
+image_source_label: "Bankless"
+
 ---
 <p class="synd-byline">From <a href="https://www.bankless.com/">Bankless</a> &middot; December 18, 2026 &middot; via Bankless</p>
 

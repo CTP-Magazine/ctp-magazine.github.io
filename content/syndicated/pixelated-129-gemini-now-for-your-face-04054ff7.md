@@ -9,6 +9,12 @@ original_url: "https://9to5google.com/2026/12/18/pixelated-129-gemini-now-for-yo
 site: "https://9to5google.com/"
 teaser: "Welcome to Pixelated episode 128. This week, Abner discusses his time with Google's new Intelligent Eyewear platform after 1717 Enjoy the show? You can listen to our weekly members-only Pixelated Pro bonus episode by 1718 for just $5 per month, or about $1 per episode. Sponsored by Proton …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/pixelated-129-gemini-now-for-your-face-04054ff7/Pixelated-cover.jpg"
+image_credit: "9to5Google"
+image_license: "Source image"
+image_source_url: "https://9to5google.com/2026/12/18/pixelated-129-gemini-now-for-your-face/"
+image_source_label: "9to5Google"
+
 ---
 <p class="synd-byline">From <a href="https://9to5google.com/">9to5Google</a> &middot; December 18, 2026 &middot; via 9to5Google</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.nano.gov/nnd2026activities/"
 site: "https://www.nano.gov/"
 teaser: "2026 National Nanotechnology Day Highlights National Nanotechnology Day (NND) is an annual celebration receiving increasing attention worldwide. The celebration features a series of community-led events and activities on or around October 9 to raise awareness of nanotechnology, how it is currently …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/2026-national-nanotechnology-day-highlights-dd43bd28/LaShanda-Korley-for-the-National-Nanotechnology-Initiative.jpg"
+image_credit: "United States National Nanotechnology Initiative"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALaShanda_Korley_for_the_National_Nanotechnology_Initiative.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nano.gov/">National Nanotechnology Initiative / US government</a> &middot; December 18, 2026 &middot; via National Nanotechnology Initiative (NNI)</p>
 

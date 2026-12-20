@@ -9,6 +9,12 @@ original_url: "https://www.osnews.com/story/146882/google-at-least-tries-to-impr
 site: "https://www.osnews.com/"
 teaser: "Google launched its Googlebooks and Googlebook OS initiative a few months ago, bringing Android to laptops and possibly desktops later down the line. The reviews so far have been, well, not great, so I doubt they're flying off the shelves, doubly so since they cost as much as a MacBook. Google is …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/google-at-least-tries-to-improve-the-googlebook-experience-51faed74/osnews-share-1200x630.jpg"
+image_credit: "OSNews"
+image_license: "Source image"
+image_source_url: "https://www.osnews.com/story/146882/google-at-least-tries-to-improve-the-googlebook-experience/"
+image_source_label: "OSNews"
+
 ---
 <p class="synd-byline">From <a href="https://www.osnews.com/">OSNews</a> &middot; December 18, 2026 &middot; via OSNews</p>
 

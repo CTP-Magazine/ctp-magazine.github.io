@@ -9,6 +9,12 @@ original_url: "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-stil
 site: "https://decrypt.co/"
 teaser: "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/13-years-ago-a-bitcoin-meme-was-born-who-is-still-hodling-4b36f542/Bitcoin-decrypt-style-14-gID_7.jpg"
+image_credit: "Decrypt"
+image_license: "Source image"
+image_source_url: "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling"
+image_source_label: "Decrypt"
+
 ---
 <p class="synd-byline">From <a href="https://decrypt.co/">Decrypt</a> &middot; December 18, 2026 &middot; via Decrypt</p>
 

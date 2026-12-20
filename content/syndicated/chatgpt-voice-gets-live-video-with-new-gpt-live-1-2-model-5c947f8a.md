@@ -9,6 +9,12 @@ original_url: "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/"
 site: "https://www.macrumors.com/"
 teaser: "OpenAI today announced a new voice model, GPT-Live–1.2. The model gains live video, so it can listen, speak, and see all at once. Users can send live video from the iPhone's camera or use screen sharing during a voice conversation, which OpenAI says is useful for step-by-step guidance, proactive …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/chatgpt-voice-gets-live-video-with-new-gpt-live-1-2-model-5c947f8a/Chip-computer-part.jpg"
+image_credit: "Paolo Neo"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AChip_computer_part.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.macrumors.com/">MacRumors</a> &middot; December 18, 2026 &middot; via MacRumors</p>
 

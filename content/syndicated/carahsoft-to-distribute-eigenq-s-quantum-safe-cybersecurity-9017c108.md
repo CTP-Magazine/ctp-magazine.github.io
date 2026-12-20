@@ -9,6 +9,12 @@ original_url: "https://quantumzeitgeist.com/eigenq-quantum-safe-cybersecurity-ca
 site: "https://quantumzeitgeist.com/"
 teaser: "EigenQ and Carahsoft Technology Corp. announced a partnership on Dec. 15, 2026, making EigenQ's hardware-rooted, quantum-safe cybersecurity solutions available to U.S. government agencies through Carahsoft and its reseller partners. The agreement supports agencies in evaluating solutions, planning …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/carahsoft-to-distribute-eigenq-s-quantum-safe-cybersecurity-9017c108/carahsoft-distribute-eigenqs-quantum-safe-cybersecurity-1200x630.jpg"
+image_credit: "Quantum Zeitgeist"
+image_license: "Source image"
+image_source_url: "https://quantumzeitgeist.com/eigenq-quantum-safe-cybersecurity-carahsoft-distribute/"
+image_source_label: "Quantum Zeitgeist"
+
 ---
 <p class="synd-byline">From <a href="https://quantumzeitgeist.com/">Quantum Zeitgeist</a> &middot; December 18, 2026 &middot; via Quantum Zeitgeist</p>
 

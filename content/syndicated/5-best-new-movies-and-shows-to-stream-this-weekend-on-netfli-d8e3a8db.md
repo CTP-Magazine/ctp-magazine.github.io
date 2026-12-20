@@ -9,6 +9,12 @@ original_url: "https://www.slashfilm.com/2350569/best-movies-tv-shows-streaming-
 site: "https://www.slashfilm.com/"
 teaser: "Skipping Dunesday? Here are some movies and shows you can stream instead, including HBO's latest Gilded Age season finale and much more."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/5-best-new-movies-and-shows-to-stream-this-weekend-on-netfli-d8e3a8db/l-intro-1797611829.jpg"
+image_credit: "SlashFilm"
+image_license: "Source image"
+image_source_url: "https://www.slashfilm.com/2350569/best-movies-tv-shows-streaming-netflix-prime-video-paramount-plus-december-18-20-weekend/"
+image_source_label: "SlashFilm"
+
 ---
 <p class="synd-byline">From <a href="https://www.slashfilm.com/">SlashFilm</a> &middot; December 18, 2026 &middot; via SlashFilm</p>
 

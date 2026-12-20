@@ -9,6 +9,12 @@ original_url: "https://www.livescience.com/space/harvard-professor-claims-myster
 site: "https://www.livescience.com/"
 teaser: "In 2023, a research team dredged tiny metallic spherules from the bottom of the Pacific Ocean. Harvard professor Avi Loeb claims they came from outside our solar system, but others have a different explanation."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/harvard-professor-claims-mysterious-spheres-on-ocean-floor-a-274a0c0d/XcCXVPwXLA4ERqZsYJbvvG-1600-80.jpg"
+image_credit: "Future plc"
+image_license: "Source image"
+image_source_url: "https://www.livescience.com/space/harvard-professor-claims-mysterious-spheres-on-ocean-floor-are-of-interstellar-origin-others-arent-convinced"
+image_source_label: "Future plc"
+
 ---
 <p class="synd-byline">From <a href="https://www.livescience.com/">Future plc</a> &middot; December 18, 2026 &middot; via Live Science</p>
 

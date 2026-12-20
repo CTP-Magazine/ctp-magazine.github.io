@@ -9,6 +9,12 @@ original_url: "https://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-kla
 site: "https://electrek.co/"
 teaser: "664 is making more changes to its lineup as it prepares for a new generation of vehicles, with another gas-powered model now being phased out. 665"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/bmw-drops-another-gas-car-as-its-neue-klasse-evs-roll-out-06c25c20/BMW-230i-discontinued.jpg"
+image_credit: "Electrek"
+image_license: "Source image"
+image_source_url: "https://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-klasse-evs-roll-out/"
+image_source_label: "Electrek"
+
 ---
 <p class="synd-byline">From <a href="https://electrek.co/">Electrek</a> &middot; December 18, 2026 &middot; via Electrek</p>
 

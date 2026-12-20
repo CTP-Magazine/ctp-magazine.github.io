@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc19iWURpRXA1
 site: "https://news.google.com/search?q=paranormal&hl=en-US&gl=US&ceid=US:en"
 teaser: "458 Panama City News Herald"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/bay-county-history-museum-scoped-out-by-paranormal-investiga-b9b6ced3/Cobham-Hall-in-the-County-of-Kent-from-The-History-and-Topographical-Survey-of-t.jpg"
+image_credit: "Creator:John Bayly"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACobham_Hall_in_the_County_of_Kent%2C_from_The_History_and_Topographical_Survey_of_the_County_of_Kent%2C_vols._1-3_MET_DP-12696-054.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=paranormal&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 18, 2026 &middot; via Google News — paranormal</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.indiewire.com/features/interviews/la-gradiva-director
 site: "https://www.indiewire.com/"
 teaser: "Director Marine Atlan tells IndieWire about helping her company of actors become a high school class, with the aid of some overlapping sound."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-john-cassavetes-inspired-la-gradiva-director-marine-atla-497262e8/MCDLAGR_EC054.jpg"
+image_credit: "IndieWire"
+image_license: "Source image"
+image_source_url: "https://www.indiewire.com/features/interviews/la-gradiva-director-marine-atlan-cassavetes-influence-1235237842/"
+image_source_label: "IndieWire"
+
 ---
 <p class="synd-byline">From <a href="https://www.indiewire.com/">IndieWire</a> &middot; December 18, 2026 &middot; via IndieWire</p>
 

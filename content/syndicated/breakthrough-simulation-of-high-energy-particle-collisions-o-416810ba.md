@@ -9,6 +9,12 @@ original_url: "https://www.caltech.edu/about/news/breakthrough-simulation-of-hig
 site: "https://www.caltech.edu/news/"
 teaser: "To study the fundamental properties of matter, physicists accelerate subatomic particles to nearly the speed of light and smash them together. The resulting impacts unleash tremendous bursts of energy that can create new particles. These new particles typically last only a tiny fraction of a second …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/breakthrough-simulation-of-high-energy-particle-collisions-o-416810ba/overview_figure.557b79c4.width-600.jpg"
+image_credit: "Caltech"
+image_license: "Source image"
+image_source_url: "https://www.caltech.edu/about/news/breakthrough-simulation-of-high-energy-particle-collisions-on-a-quantum-computer"
+image_source_label: "Caltech"
+
 ---
 <p class="synd-byline">From <a href="https://www.caltech.edu/news/">Caltech</a> &middot; December 18, 2026 &middot; via Caltech News</p>
 

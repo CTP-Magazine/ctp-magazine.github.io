@@ -9,6 +9,12 @@ original_url: "https://www.theguardian.com/environment/2026/dec/18/tree-ring-dat
 site: "https://www.theguardian.com/environment/"
 teaser: "Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree species Forests have responded to a century of mounting carbon pollution by increasing their rate of photosynthesis, research shows, in an \"encouraging\" finding for efforts to stop the planet from …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-are-forests-responding-to-global-heating-tree-ring-data-602c8efe/1120.jpg"
+image_credit: "The Guardian"
+image_license: "Source image"
+image_source_url: "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating"
+image_source_label: "The Guardian"
+
 ---
 <p class="synd-byline">From <a href="https://www.theguardian.com/environment/">The Guardian</a> &middot; December 18, 2026 &middot; via The Guardian — Environment</p>
 

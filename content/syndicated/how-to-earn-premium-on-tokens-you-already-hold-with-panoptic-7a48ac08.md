@@ -9,6 +9,12 @@ original_url: "https://www.bankless.com/read/how-to-earn-premium-on-tokens-you-a
 site: "https://www.bankless.com/"
 teaser: "Panoptic's perpetual covered calls turn a Uniswap price range into a way to get paid while you wait."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-to-earn-premium-on-tokens-you-already-hold-with-panoptic-7a48ac08/how-to-earn-premium-on-tokens-you-already-hold-with-panoptic-1797618155.jpg"
+image_credit: "Bankless"
+image_license: "Source image"
+image_source_url: "https://www.bankless.com/read/how-to-earn-premium-on-tokens-you-already-hold"
+image_source_label: "Bankless"
+
 ---
 <p class="synd-byline">From <a href="https://www.bankless.com/">Bankless</a> &middot; December 18, 2026 &middot; via Bankless</p>
 

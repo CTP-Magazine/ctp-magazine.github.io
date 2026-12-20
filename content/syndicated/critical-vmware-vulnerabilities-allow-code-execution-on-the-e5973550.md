@@ -9,6 +9,12 @@ original_url: "https://www.csoonline.com/article/4263252/broadcom-issues-advisor
 site: "https://www.csoonline.com/"
 teaser: "Broadcom on Thursday published advisories about four critical vulnerabilities in VMware, but the good news is that there are no reports, yet, of active exploitation, and Broadcom has issued patches for three of the four. 1772 featured 13 fixes, including those for three critical issues: 1773, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/critical-vmware-vulnerabilities-allow-code-execution-on-the-e5973550/4136954-0-05301200-1771981479-VMware-sign.jpg"
+image_credit: "CSO Online"
+image_license: "Source image"
+image_source_url: "https://www.csoonline.com/article/4263252/broadcom-issues-advisories-about-four-critical-vmware-vulnerabilities.html"
+image_source_label: "CSO Online"
+
 ---
 <p class="synd-byline">From <a href="https://www.csoonline.com/">CSO Online</a> &middot; December 18, 2026 &middot; via CSO Online</p>
 

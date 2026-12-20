@@ -9,6 +9,12 @@ original_url: "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-
 site: "https://www.theregister.com/"
 teaser: "Perplexity for Engineering adds to its namesake company's confusing product lineup"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/perplexity-s-new-agent-collaborates-with-a-medley-of-models-dbaa15d4/5317829.jpg"
+image_credit: "The Register"
+image_license: "Source image"
+image_source_url: "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816"
+image_source_label: "The Register"
+
 ---
 <p class="synd-byline">From <a href="https://www.theregister.com/">The Register</a> &middot; December 18, 2026 &middot; via The Register</p>
 

@@ -9,6 +9,12 @@ original_url: "https://cmake.org/"
 site: "https://distrowatch.com/news/"
 teaser: "cmake: a cross-platform, open-source build system"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/cmake-4-5-2-a75b3be9/Strinova-prohibited-software-and-hardware.jpg"
+image_credit: "iDreamSky"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AStrinova_prohibited_software_and_hardware.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://distrowatch.com/news/">DistroWatch</a> &middot; December 18, 2026 &middot; via DistroWatch — Latest upstream packages</p>
 

@@ -9,6 +9,12 @@ original_url: "https://neurosciencenews.com/brain-synch-musician-audience-32505/
 site: "https://neurosciencenews.com/"
 teaser: "312Live concerts do more than synchronize musicians on stage or listeners in the seats. Using synchronized fNIRS during live chamber music performances, researchers found that performer-audience neural coupling bridges ensemble coordination and shared audience experience, even beyond acoustic …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/live-concerts-link-performers-and-audiences-brains-8c661d2a/Musicians-and-Listeners-Share-a-Collective-Brain-State.jpg"
+image_credit: "Neuroscience News"
+image_license: "Source image"
+image_source_url: "https://neurosciencenews.com/brain-synch-musician-audience-32505/"
+image_source_label: "Neuroscience News"
+
 ---
 <p class="synd-byline">From <a href="https://neurosciencenews.com/">Neuroscience News</a> &middot; December 18, 2026 &middot; via Neuroscience News</p>
 

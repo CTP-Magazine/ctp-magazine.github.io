@@ -9,6 +9,12 @@ original_url: "https://lwn.net/Articles/1115151/"
 site: "https://lwn.net/headlines/"
 teaser: "Bastien Nocera has written a 1283 about some of the things he's been working on for the 1284 Linux Bluetooth stack, as well as what's next. He notes the trouble the project has had with the old.org domain for the BlueZ project, working to move to the 1285, documentation improvements, and …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nocera-bluez-news-2026-462a1c3c/Code-on-computer-monitor-Unsplash-.jpg"
+image_credit: "Markus Spiske markusspiske"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACode_on_computer_monitor_%28Unsplash%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://lwn.net/headlines/">LWN.net</a> &middot; December 18, 2026 &middot; via LWN.net</p>
 

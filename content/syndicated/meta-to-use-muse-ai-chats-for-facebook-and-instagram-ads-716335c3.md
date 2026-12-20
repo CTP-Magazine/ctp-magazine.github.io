@@ -9,6 +9,12 @@ original_url: "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting
 site: "https://www.macrumors.com/"
 teaser: "Meta is adding a new \"Interests\" connector to its Muse AI agent that will let Muse share a summary of user interests and shopping preferences with Facebook and Instagram for ad targeting, reports 1687. Existing Muse users will be able to opt in to Interests when it rolls out, but for new Muse …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/meta-to-use-muse-ai-chats-for-facebook-and-instagram-ads-716335c3/meta-muse.jpg"
+image_credit: "MacRumors"
+image_license: "Source image"
+image_source_url: "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/"
+image_source_label: "MacRumors"
+
 ---
 <p class="synd-byline">From <a href="https://www.macrumors.com/">MacRumors</a> &middot; December 19, 2026 &middot; via MacRumors</p>
 

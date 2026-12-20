@@ -9,6 +9,12 @@ original_url: "https://www.bleepingcomputer.com/news/security/polish-energy-gian
 site: "https://www.bleepingcomputer.com/"
 teaser: "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. […]"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-stat-512284c2/energy.jpg"
+image_credit: "BleepingComputer"
+image_license: "Source image"
+image_source_url: "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+image_source_label: "BleepingComputer"
+
 ---
 <p class="synd-byline">From <a href="https://www.bleepingcomputer.com/">BleepingComputer</a> &middot; December 18, 2026 &middot; via BleepingComputer</p>
 

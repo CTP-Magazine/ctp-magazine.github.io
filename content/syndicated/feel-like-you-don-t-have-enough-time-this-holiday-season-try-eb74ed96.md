@@ -9,6 +9,12 @@ original_url: "https://www.mindful.org/feel-like-you-dont-have-enough-time-this-
 site: "https://www.mindful.org/"
 teaser: "If you feel short on time this season, the real question may be where your energy is going. Psychologist Diana Hill offers four questions to help you audit your calendar and protect what matters most."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/feel-like-you-don-t-have-enough-time-this-holiday-season-try-eb74ed96/Article-header_Feel-Like-You-Dont-Have-Enough-Time-This-Holiday-Season-Try-an-En.jpg"
+image_credit: "Mindful.org"
+image_license: "Source image"
+image_source_url: "https://www.mindful.org/feel-like-you-dont-have-enough-time-this-holiday-season-try-an-energy-audit/"
+image_source_label: "Mindful.org"
+
 ---
 <p class="synd-byline">From <a href="https://www.mindful.org/">Mindful.org</a> &middot; December 18, 2026 &middot; via Mindful.org</p>
 

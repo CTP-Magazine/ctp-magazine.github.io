@@ -9,6 +9,12 @@ original_url: "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern
 site: "https://www.nintendolife.com/"
 teaser: "Try campaign, multiplayer and DMZ. If you haven't already tried out 2002 on the Switch 2, Activision has now launched a free trial period from now until 21st December 2026. During this time, Switch Online members will be able to check out the game's multiplayer (including 15+ maps and seven …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-swi-741fa63a/1280x720.jpg"
+image_credit: "Nintendo Life"
+image_license: "Source image"
+image_source_url: "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2"
+image_source_label: "Nintendo Life"
+
 ---
 <p class="synd-byline">From <a href="https://www.nintendolife.com/">Nintendo Life</a> &middot; December 19, 2026 &middot; via Nintendo Life</p>
 

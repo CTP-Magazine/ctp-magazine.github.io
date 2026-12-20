@@ -9,6 +9,12 @@ original_url: "https://www.howtogeek.com/piece-plastic-completely-changed-mornin
 site: "https://www.howtogeek.com/"
 teaser: "A small price to pay for a better wake up."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/how-an-11-piece-of-plastic-completely-changed-my-morning-rou-f84ec20f/well-used-hario-pourover-coffee-scale-with-v60-1.jpg"
+image_credit: "How-To Geek (Static Media)"
+image_license: "Source image"
+image_source_url: "https://www.howtogeek.com/piece-plastic-completely-changed-morning-routine/"
+image_source_label: "How-To Geek (Static Media)"
+
 ---
 <p class="synd-byline">From <a href="https://www.howtogeek.com/">How-To Geek (Static Media)</a> &middot; December 18, 2026 &middot; via How-To Geek</p>
 

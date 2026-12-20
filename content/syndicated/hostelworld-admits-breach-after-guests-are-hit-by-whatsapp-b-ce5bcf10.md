@@ -9,6 +9,12 @@ original_url: "https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld
 site: "https://grahamcluley.com/"
 teaser: "Hostelworld has confirmed that hackers accessed guests' names, phone numbers and booking details. Scammers are now using that data to send convincing WhatsApp messages that ask travellers to pay for their bookings again."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/hostelworld-admits-breach-after-guests-are-hit-by-whatsapp-b-ce5bcf10/hostelworld.jpg"
+image_credit: "Graham Cluley"
+image_license: "Source image"
+image_source_url: "https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam"
+image_source_label: "Graham Cluley"
+
 ---
 <p class="synd-byline">From <a href="https://grahamcluley.com/">Graham Cluley</a> &middot; December 18, 2026 &middot; via Graham Cluley</p>
 

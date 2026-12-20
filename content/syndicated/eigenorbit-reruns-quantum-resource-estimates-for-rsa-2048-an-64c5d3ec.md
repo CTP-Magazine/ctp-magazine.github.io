@@ -9,6 +9,12 @@ original_url: "https://thequantuminsider.com/2026/12/18/eigenorbit-quantum-resou
 site: "https://thequantuminsider.com/"
 teaser: "Insider Brief EigenOrbit has rerun published quantum resource estimates for factoring RSA-2048 and evaluated the cost formula for an Anthropic lattice algorithm, adding the results to its quantum threat register. Its analysis reproduced Craig Gidney's 2025 RSA-2048 estimate and modelled how …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/eigenorbit-reruns-quantum-resource-estimates-for-rsa-2048-an-64c5d3ec/2026-12-18_23-58.jpg"
+image_credit: "The Quantum Insider"
+image_license: "Source image"
+image_source_url: "https://thequantuminsider.com/2026/12/18/eigenorbit-quantum-resource-estimates-rsa-2048-lattice-attacks/"
+image_source_label: "The Quantum Insider"
+
 ---
 <p class="synd-byline">From <a href="https://thequantuminsider.com/">The Quantum Insider</a> &middot; December 18, 2026 &middot; via The Quantum Insider</p>
 

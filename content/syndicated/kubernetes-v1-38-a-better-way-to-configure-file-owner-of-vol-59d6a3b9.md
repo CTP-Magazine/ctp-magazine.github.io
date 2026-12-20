@@ -9,6 +9,12 @@ original_url: "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-wri
 site: "https://kubernetes.io/"
 teaser: "With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap, secret, downwardAPI and projected volumes were promoted to beta. This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate. The problem1303 Many popular software requires strict …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/kubernetes-v1-38-a-better-way-to-configure-file-owner-of-vol-59d6a3b9/Code-on-computer-monitor-Unsplash-.jpg"
+image_credit: "Markus Spiske markusspiske"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ACode_on_computer_monitor_%28Unsplash%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://kubernetes.io/">Kubernetes Blog</a> &middot; December 18, 2026 &middot; via Kubernetes Blog</p>
 

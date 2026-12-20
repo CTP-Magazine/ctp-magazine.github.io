@@ -9,6 +9,12 @@ original_url: "https://www.audubon.org/news/new-farm-bill-win-birds-and-working-
 site: "https://www.audubon.org/"
 teaser: "After years of negotiation, Congress passed the Farm, Food, and National Security Act of 2026. The Farm Bill now heads to the President's desk to be signed into law. Among its provisions are…"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/a-new-farm-bill-a-win-for-birds-and-working-lands-a1aa1775/Aud_Bobolink_240501-33_Photo-Brady-Karg.jpg"
+image_credit: "National Audubon Society"
+image_license: "Source image"
+image_source_url: "https://www.audubon.org/news/new-farm-bill-win-birds-and-working-lands"
+image_source_label: "National Audubon Society"
+
 ---
 <p class="synd-byline">From <a href="https://www.audubon.org/">National Audubon Society</a> &middot; December 18, 2026 &middot; via Audubon</p>
 

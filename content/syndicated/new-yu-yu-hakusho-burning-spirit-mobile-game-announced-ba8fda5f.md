@@ -9,6 +9,12 @@ original_url: "https://www.siliconera.com/new-yu-yu-hakusho-burning-spirit-mobil
 site: "https://www.siliconera.com/"
 teaser: "I bet you $10 it's gonna be an arena fighter."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/new-yu-yu-hakusho-burning-spirit-mobile-game-announced-ba8fda5f/Microsoft-Xbox-One-Console-Set-wKinect.jpg"
+image_credit: "Evan-Amos"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMicrosoft-Xbox-One-Console-Set-wKinect.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.siliconera.com/">Siliconera</a> &middot; December 18, 2026 &middot; via Siliconera</p>
 

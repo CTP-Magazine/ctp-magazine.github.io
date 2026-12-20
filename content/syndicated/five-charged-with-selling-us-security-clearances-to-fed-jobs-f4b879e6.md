@@ -9,6 +9,12 @@ original_url: "https://www.theregister.com/security/2026/12/18/five-charged-with
 site: "https://www.theregister.com/"
 teaser: "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/five-charged-with-selling-us-security-clearances-to-fed-jobs-f4b879e6/229535.jpg"
+image_credit: "The Register"
+image_license: "Source image"
+image_source_url: "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773"
+image_source_label: "The Register"
+
 ---
 <p class="synd-byline">From <a href="https://www.theregister.com/">The Register</a> &middot; December 18, 2026 &middot; via The Register</p>
 

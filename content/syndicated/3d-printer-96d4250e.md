@@ -9,6 +9,12 @@ original_url: "https://www.lesswrong.com/posts/couM5zSZi86b4ox54/3d-printer"
 site: "https://www.lesswrong.com/"
 teaser: "My dad gave me a 3D printer as an early birthday present, and I'm pretty excited about it. So are the kids: 776 It's a used 777 that someone built from a kit before realizing they didn't have time for it, and we did our first print today. A 778, in black PLA: 779 It was neat seeing it go …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/3d-printer-96d4250e/ittartv3mviilzftxxqw.jpg"
+image_credit: "LessWrong"
+image_license: "Source image"
+image_source_url: "https://www.lesswrong.com/posts/couM5zSZi86b4ox54/3d-printer"
+image_source_label: "LessWrong"
+
 ---
 <p class="synd-byline">From <a href="https://www.lesswrong.com/">LessWrong</a> &middot; December 19, 2026 &middot; via LessWrong</p>
 

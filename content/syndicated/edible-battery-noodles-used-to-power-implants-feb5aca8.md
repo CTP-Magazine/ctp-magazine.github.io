@@ -9,6 +9,12 @@ original_url: "https://arstechnica.com/science/2026/12/edible-battery-noodles-us
 site: "https://feeds.arstechnica.com/arstechnica/science/"
 teaser: "A biodegradable battery noodle can link up with devices in the digestive tract."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/edible-battery-noodles-used-to-power-implants-feb5aca8/GettyImages-2237484756-1152x648.jpg"
+image_credit: "Condé Nast"
+image_license: "Source image"
+image_source_url: "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/"
+image_source_label: "Condé Nast"
+
 ---
 <p class="synd-byline">From <a href="https://feeds.arstechnica.com/arstechnica/science/">Condé Nast</a> &middot; December 18, 2026 &middot; via Ars Technica — Science</p>
 

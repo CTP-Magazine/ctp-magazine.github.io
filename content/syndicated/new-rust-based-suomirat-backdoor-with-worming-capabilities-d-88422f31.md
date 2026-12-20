@@ -9,6 +9,12 @@ original_url: "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoo
 site: "https://thehackernews.com/"
 teaser: "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/new-rust-based-suomirat-backdoor-with-worming-capabilities-d-88422f31/click.jpg"
+image_credit: "The Hacker News"
+image_license: "Source image"
+image_source_url: "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+image_source_label: "The Hacker News"
+
 ---
 <p class="synd-byline">From <a href="https://thehackernews.com/">The Hacker News</a> &middot; December 18, 2026 &middot; via The Hacker News</p>
 

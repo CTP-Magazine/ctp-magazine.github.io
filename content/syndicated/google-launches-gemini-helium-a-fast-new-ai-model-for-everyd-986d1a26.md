@@ -9,6 +9,12 @@ original_url: "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-
 site: "https://the-decoder.com/"
 teaser: "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/google-launches-gemini-helium-a-fast-new-ai-model-for-everyd-986d1a26/google_gemini_helium.jpg"
+image_credit: "The Decoder"
+image_license: "Source image"
+image_source_url: "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/"
+image_source_label: "The Decoder"
+
 ---
 <p class="synd-byline">From <a href="https://the-decoder.com/">The Decoder</a> &middot; December 18, 2026 &middot; via The Decoder</p>
 

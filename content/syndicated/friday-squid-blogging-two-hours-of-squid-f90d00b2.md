@@ -9,6 +9,12 @@ original_url: "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogg
 site: "https://www.schneier.com/"
 teaser: "The Monterey Bay Aquarium has a 1743 video from their squid tank. Perfect background video for whatever you're doing. One comment: \"42:59 Slight traffic accident results in ink explosion and zoomies.\" As usual, you can also use this squid post to talk about the security stories in the news that I …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/friday-squid-blogging-two-hours-of-squid-f90d00b2/Network-server-and-technician.jpg"
+image_credit: "Bill Branson (Photographer)"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ANetwork_server_and_technician.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.schneier.com/">Schneier on Security</a> &middot; December 18, 2026 &middot; via Schneier on Security</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dea
 site: "https://www.theguardian.com/film/"
 teaser: "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/genevi-ve-bujold-star-of-anne-of-the-thousand-days-and-coma-080f3df5/4788.jpg"
+image_credit: "The Guardian"
+image_license: "Source image"
+image_source_url: "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead"
+image_source_label: "The Guardian"
+
 ---
 <p class="synd-byline">From <a href="https://www.theguardian.com/film/">The Guardian</a> &middot; December 18, 2026 &middot; via The Guardian — Film</p>
 

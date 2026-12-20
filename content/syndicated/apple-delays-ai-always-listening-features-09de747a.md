@@ -9,6 +9,12 @@ original_url: "https://apple.slashdot.org/story/26/12/18/218249/apple-delays-ai-
 site: "https://slashdot.org/"
 teaser: "Following the privacy backlash, Apple has delayed the public rollout of Live Rewind and Siri Recap, two Apple Watch features that can continuously listen to a wearer's surroundings and generate transcripts or AI summaries. \"The news signals a privacy misstep by Apple, a company that for years has …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/apple-delays-ai-always-listening-features-09de747a/privacy_64.jpg"
+image_credit: "Slashdot"
+image_license: "Source image"
+image_source_url: "https://apple.slashdot.org/story/26/12/18/218249/apple-delays-ai-always-listening-features?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+image_source_label: "Slashdot"
+
 ---
 <p class="synd-byline">From <a href="https://slashdot.org/">Slashdot</a> &middot; December 18, 2026 &middot; via Slashdot</p>
 

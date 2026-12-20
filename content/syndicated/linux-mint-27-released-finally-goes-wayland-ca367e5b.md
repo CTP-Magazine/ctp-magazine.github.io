@@ -9,6 +9,12 @@ original_url: "https://www.osnews.com/story/146880/linux-mint-27-released-finall
 site: "https://www.osnews.com/"
 teaser: "I don't normally pay a lot of attention to random releases of the massive list of Linux distributions, but considering Linux Mint's popularity and the fact their new release finally brings their Cinnamon desktop environment to Wayland, I'm making an exception for Mint 27. The move to Wayland …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/linux-mint-27-released-finally-goes-wayland-ca367e5b/Linux-Mint-13-RC.jpg"
+image_credit: "Madchildfromtheotherside"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALinux_Mint_13_RC.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.osnews.com/">OSNews</a> &middot; December 18, 2026 &middot; via OSNews</p>
 

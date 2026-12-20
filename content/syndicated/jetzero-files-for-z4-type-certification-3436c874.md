@@ -9,6 +9,12 @@ original_url: "https://avweb.com/aviation-news/jetzero-files-for-z4-type-certifi
 site: "https://www.avweb.com/"
 teaser: "The application follows four years of regulatory discussions as the company prepares its full-scale demonstrator for flight."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/jetzero-files-for-z4-type-certification-3436c874/Z4-MOML-in-flight-warm-clouds_smallWeb.jpg"
+image_credit: "AVweb"
+image_license: "Source image"
+image_source_url: "https://avweb.com/aviation-news/jetzero-files-for-z4-type-certification/"
+image_source_label: "AVweb"
+
 ---
 <p class="synd-byline">From <a href="https://www.avweb.com/">AVweb</a> &middot; December 18, 2026 &middot; via AVweb</p>
 

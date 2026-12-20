@@ -9,6 +9,12 @@ original_url: "https://www.audubon.org/magazine/birding-festivals-are-fun-fascin
 site: "https://www.audubon.org/"
 teaser: "From the start, the organizers of the Rio Grande Valley Birding Festival were looking to the future. They knew that loads of birders would attend the inaugural celebration in 1994, drawn by 500-plus…"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/birding-festivals-are-a-fun-fascinating-way-to-support-birds-711fd75a/Audubon_Birding-Festival_QPage2_Final_1.jpg"
+image_credit: "National Audubon Society"
+image_license: "Source image"
+image_source_url: "https://www.audubon.org/magazine/birding-festivals-are-fun-fascinating-way-support-birds-and-local-economies"
+image_source_label: "National Audubon Society"
+
 ---
 <p class="synd-byline">From <a href="https://www.audubon.org/">National Audubon Society</a> &middot; December 18, 2026 &middot; via Audubon</p>
 

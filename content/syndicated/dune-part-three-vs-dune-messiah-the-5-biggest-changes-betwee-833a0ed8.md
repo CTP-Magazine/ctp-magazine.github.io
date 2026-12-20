@@ -9,6 +9,12 @@ original_url: "https://www.space.com/entertainment/space-movies-shows/dune-part-
 site: "https://www.space.com/"
 teaser: "Denis Villeneuve's trilogy capper is mostly convincing and keeps things agile, but it's the loosest adaptation of the source material so far."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/dune-part-three-vs-dune-messiah-the-5-biggest-changes-betwee-833a0ed8/52TQpSLVoNhamVPoepwvJ-2560-80.jpg"
+image_credit: "Future plc"
+image_license: "Source image"
+image_source_url: "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book"
+image_source_label: "Future plc"
+
 ---
 <p class="synd-byline">From <a href="https://www.space.com/">Future plc</a> &middot; December 18, 2026 &middot; via Space.com</p>
 

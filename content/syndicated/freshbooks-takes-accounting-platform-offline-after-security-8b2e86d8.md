@@ -9,6 +9,12 @@ original_url: "https://www.bleepingcomputer.com/news/security/freshbooks-takes-a
 site: "https://www.bleepingcomputer.com/"
 teaser: "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. […]"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/freshbooks-takes-accounting-platform-offline-after-security-8b2e86d8/freshbooks-red-header.jpg"
+image_credit: "BleepingComputer"
+image_license: "Source image"
+image_source_url: "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
+image_source_label: "BleepingComputer"
+
 ---
 <p class="synd-byline">From <a href="https://www.bleepingcomputer.com/">BleepingComputer</a> &middot; December 18, 2026 &middot; via BleepingComputer</p>
 

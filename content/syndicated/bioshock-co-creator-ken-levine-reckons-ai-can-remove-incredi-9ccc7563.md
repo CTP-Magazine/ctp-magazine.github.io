@@ -9,6 +9,12 @@ original_url: "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-s
 site: "https://www.eurogamer.net/"
 teaser: "Original 1985 co-creator and Judas director Ken Levine has chimed in on the AI debate, explaining that the tech can be useful for bypassing the \"incredibly tedious\" parts of game development, though he seems less enthusiastic about using AI for anything creative. 1986"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/bioshock-co-creator-ken-levine-reckons-ai-can-remove-incredi-9ccc7563/JUDAS-Geoff-Plays-Ken-Levine-s-New-Game-in-Boston-0-6-screenshot.jpg"
+image_credit: "Eurogamer"
+image_license: "Source image"
+image_source_url: "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps"
+image_source_label: "Eurogamer"
+
 ---
 <p class="synd-byline">From <a href="https://www.eurogamer.net/">Eurogamer</a> &middot; December 18, 2026 &middot; via Eurogamer</p>
 

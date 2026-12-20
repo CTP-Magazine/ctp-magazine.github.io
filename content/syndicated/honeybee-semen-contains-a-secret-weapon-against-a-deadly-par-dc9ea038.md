@@ -9,6 +9,12 @@ original_url: "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
 site: "https://www.sciencedaily.com/"
 teaser: "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/honeybee-semen-contains-a-secret-weapon-against-a-deadly-par-dc9ea038/honey-bee-close-up.jpg"
+image_credit: "ScienceDaily LLC"
+image_license: "Source image"
+image_source_url: "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+image_source_label: "ScienceDaily LLC"
+
 ---
 <p class="synd-byline">From <a href="https://www.sciencedaily.com/">ScienceDaily LLC</a> &middot; December 19, 2026 &middot; via ScienceDaily — all</p>
 

@@ -9,6 +9,12 @@ original_url: "https://thenextweb.com/news/microsoft-post-quantum-encryption-202
 site: "https://thenextweb.com/"
 teaser: "Microsoft now aims to protect its critical products and services with post-quantum encryption by the end of 2027, Bloomberg reported on Friday. Its previous target was 2029. The company fears AI could find a critical weakness in today's encryption before quantum computers can break it, Azure chief …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/microsoft-moves-its-post-quantum-encryption-deadline-forward-2a209e07/microsoft-stand-gitex-global-2026-dubai.jpg"
+image_credit: "The Next Web"
+image_license: "Source image"
+image_source_url: "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking"
+image_source_label: "The Next Web"
+
 ---
 <p class="synd-byline">From <a href="https://thenextweb.com/">The Next Web</a> &middot; December 18, 2026 &middot; via The Next Web</p>
 

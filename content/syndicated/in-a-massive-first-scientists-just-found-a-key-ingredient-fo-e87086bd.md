@@ -9,6 +9,12 @@ original_url: "https://www.sciencealert.com/in-a-massive-first-scientists-just-f
 site: "https://www.sciencealert.com/"
 teaser: "What's hiding under that hazy atmosphere? 154"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/in-a-massive-first-scientists-just-found-a-key-ingredient-fo-e87086bd/TitanMoon.jpg"
+image_credit: "ScienceAlert"
+image_license: "Source image"
+image_source_url: "https://www.sciencealert.com/in-a-massive-first-scientists-just-found-a-key-ingredient-for-the-chemistry-of-life-on-saturns-moon-titan"
+image_source_label: "ScienceAlert"
+
 ---
 <p class="synd-byline">From <a href="https://www.sciencealert.com/">ScienceAlert</a> &middot; December 18, 2026 &middot; via ScienceAlert</p>
 

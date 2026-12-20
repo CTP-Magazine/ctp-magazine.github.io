@@ -9,6 +9,12 @@ original_url: "https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-be
 site: "https://bitcoinmagazine.com/.rss/full/"
 teaser: "1930 1931 1932 TFTC founder Marty Bent argues frontier AI labs and the government have a strong incentive to fearmonger about AI and quantum threats. This post 1933 first appeared on 1934 and is written by 1935."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic-1bee3121/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic-192E5RG-slE.jpg"
+image_credit: "Bitcoin Magazine"
+image_license: "Source image"
+image_source_url: "https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic"
+image_source_label: "Bitcoin Magazine"
+
 ---
 <p class="synd-byline">From <a href="https://bitcoinmagazine.com/.rss/full/">Bitcoin Magazine</a> &middot; December 18, 2026 &middot; via Bitcoin Magazine</p>
 

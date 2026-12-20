@@ -9,6 +9,12 @@ original_url: "https://www.nasa.gov/aeronautics/quantum-communications-first/"
 site: "https://www.nasa.gov/"
 teaser: "4 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) In October 2026, researchers at NASA's Glenn Research Center in Cleveland prepared to take off in the PC-12 aircraft to test quantum communications links. NASA/Jef Janis In a first for U.S. researchers, NASA experts …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/nasa-takes-quantum-communications-to-skies-22ff1e0b/grc-2026-c-06766.jpg"
+image_credit: "NASA"
+image_license: "Source image"
+image_source_url: "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+image_source_label: "NASA"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/">NASA</a> &middot; December 18, 2026 &middot; via NASA Breaking News</p>
 

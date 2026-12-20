@@ -9,6 +9,12 @@ original_url: "https://archaeology.org/news/2026/12/18/french-citizen-repatriate
 site: "https://www.archaeology.org/"
 teaser: "PARIS, FRANCE—A French antiquities collector repatriated 29 ancient artifacts to Greece in a ceremony in […]"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/french-citizen-repatriates-family-antiquities-collection-to-ed7834d4/News-20261218-Greece-Skyphos.jpg"
+image_credit: "Archaeological Institute of America"
+image_license: "Source image"
+image_source_url: "https://archaeology.org/news/2026/12/18/french-citizen-repatriates-family-antiquities-collection-to-greece/"
+image_source_label: "Archaeological Institute of America"
+
 ---
 <p class="synd-byline">From <a href="https://www.archaeology.org/">Archaeological Institute of America</a> &middot; December 18, 2026 &middot; via Archaeology Magazine</p>
 

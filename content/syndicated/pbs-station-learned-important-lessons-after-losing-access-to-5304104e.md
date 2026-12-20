@@ -9,6 +9,12 @@ original_url: "https://arstechnica.com/information-technology/2026/12/pbs-statio
 site: "https://arstechnica.com/"
 teaser: "Nine PBS couldn't access the data after its cloud service provider ghosted it."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/pbs-station-learned-important-lessons-after-losing-access-to-5304104e/GettyImages-2269291981-1024x648.jpg"
+image_credit: "Ars Technica (Condé Nast)"
+image_license: "Source image"
+image_source_url: "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
+image_source_label: "Ars Technica (Condé Nast)"
+
 ---
 <p class="synd-byline">From <a href="https://arstechnica.com/">Ars Technica (Condé Nast)</a> &middot; December 18, 2026 &middot; via Ars Technica</p>
 

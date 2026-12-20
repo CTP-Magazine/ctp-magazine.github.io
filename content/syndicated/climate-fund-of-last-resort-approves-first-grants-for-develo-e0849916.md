@@ -9,6 +9,12 @@ original_url: "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-a
 site: "https://insideclimatenews.org/"
 teaser: "Developing countries have pushed for decades to have wealthy nations help them pay the costs they are facing from climate change. This week marked a historic—though very small—step in that direction. The United Nations Fund for responding to Loss and Damage approved its first package of grants …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/climate-fund-of-last-resort-approves-first-grants-for-develo-e0849916/2026-Switzerland-Climate-fund-initiative.jpg"
+image_credit: "Electionmapuploader"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3A2026_Switzerland_Climate_fund_initiative.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://insideclimatenews.org/">Inside Climate News</a> &middot; December 18, 2026 &middot; via Inside Climate News</p>
 

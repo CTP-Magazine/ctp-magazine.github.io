@@ -9,6 +9,12 @@ original_url: "https://www.earth.com/animals/panda-pee-may-hold-clues-to-one-of-
 site: "https://www.earth.com/"
 teaser: "Female giant pandas can conceive for just a few days each year. A study explores an unexpected clue that could help keepers track that brief window."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/panda-pee-may-hold-clues-to-one-of-the-shortest-breeding-win-52a25177/Lick-Fire-on-the-Umatilla-National-Forest-burning-at-night.jpg"
+image_credit: "U.S. Forest Service- Pacific Northwest Region"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ALick_Fire_on_the_Umatilla_National_Forest_burning_at_night.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.earth.com/">Earth.com</a> &middot; December 18, 2026 &middot; via Earth.com</p>
 

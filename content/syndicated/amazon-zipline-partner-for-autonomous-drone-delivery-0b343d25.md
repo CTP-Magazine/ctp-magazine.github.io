@@ -9,6 +9,12 @@ original_url: "https://www.flyingmag.com/amazon-zipline-partner-for-autonomous-d
 site: "https://www.flyingmag.com/"
 teaser: "Beginning in 2027, eligible orders from select Amazon Now and Same-Day sites can be dropped off via Zipline's electric UAVs."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/amazon-zipline-partner-for-autonomous-drone-delivery-0b343d25/DFW-Delivery-2.jpg"
+image_credit: "Flying Media"
+image_license: "Source image"
+image_source_url: "https://www.flyingmag.com/amazon-zipline-partner-for-autonomous-drone-delivery/"
+image_source_label: "Flying Media"
+
 ---
 <p class="synd-byline">From <a href="https://www.flyingmag.com/">Flying Media</a> &middot; December 18, 2026 &middot; via Flying Magazine</p>
 

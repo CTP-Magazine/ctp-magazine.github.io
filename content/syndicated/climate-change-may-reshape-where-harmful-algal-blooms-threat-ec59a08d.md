@@ -9,6 +9,12 @@ original_url: "https://phys.org/news/2026-12-climate-reshape-algal-blooms-threat
 site: "https://phys.org/earth-news/"
 teaser: "Scientists are warning that algal blooms are moving significant distances as a result of climate change. Professor Iestyn Woolway, an NERC independent research fellow at Bangor University, is a contributor to the paper, published in Nature Ecology & Evolution, on the redistribution of coastal …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/climate-change-may-reshape-where-harmful-algal-blooms-threat-ec59a08d/algal-blooms-are-on-th.jpg"
+image_credit: "Science X"
+image_license: "Source image"
+image_source_url: "https://phys.org/news/2026-12-climate-reshape-algal-blooms-threaten.html"
+image_source_label: "Science X"
+
 ---
 <p class="synd-byline">From <a href="https://phys.org/earth-news/">Science X</a> &middot; December 18, 2026 &middot; via Phys.org — Earth News</p>
 

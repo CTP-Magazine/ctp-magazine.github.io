@@ -9,6 +9,12 @@ original_url: "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihire
 site: "https://www.theverge.com/"
 teaser: "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/ftc-and-doj-say-that-reverse-acquihires-need-to-go-through-a-a7c752d1/STKS500_FTC_B.jpg"
+image_credit: "The Verge (Vox Media)"
+image_license: "Source image"
+image_source_url: "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+image_source_label: "The Verge (Vox Media)"
+
 ---
 <p class="synd-byline">From <a href="https://www.theverge.com/">The Verge (Vox Media)</a> &middot; December 18, 2026 &middot; via The Verge</p>
 

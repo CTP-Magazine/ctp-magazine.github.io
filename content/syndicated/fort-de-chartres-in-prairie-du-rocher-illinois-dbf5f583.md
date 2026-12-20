@@ -9,6 +9,12 @@ original_url: "https://www.atlasobscura.com/places/fort-de-chartres"
 site: "https://www.atlasobscura.com/"
 teaser: "Long before Illinois became a state, French soldiers guarded the Mississippi River from a massive stone fortress known as Fort de Chartres. Established in 1720 as the seat of French government in the Illinois Country, the fort was eventually rebuilt in limestone in the 1750s after earlier wooden …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/fort-de-chartres-in-prairie-du-rocher-illinois-dbf5f583/Fort-Chartres-1908-dredge-.jpg"
+image_credit: "Unknown authorUnknown author"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AFort_Chartres_%281908_dredge%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.atlasobscura.com/">Atlas Obscura</a> &middot; December 18, 2026 &middot; via Atlas Obscura</p>
 

@@ -9,6 +9,12 @@ original_url: "https://insideclimatenews.org/news/18122026/arizona-utility-major
 site: "https://insideclimatenews.org/"
 teaser: "PHOENIX—The Arizona Corporation Commission voted Thursday to allow Arizona Public Service to raise the rates it charges its roughly 1.4 million customers and granted the utility the ability to annually raise rates without as much input from the public. Starting in the new year, APS will be able to …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/divided-arizona-utility-regulators-pass-major-rate-increase-618f5d17/Major-Greenland-Glacier-Is-Growing.jpg"
+image_credit: "NASA Earth Observatory images by Joshua Stevens, using Landsat data from the U.S. Geological Survey, and data courtesy of Josh Willis/NASA JPL and the Oceans Melting Greenland (OMG) Program. Story by Kathryn Hansen."
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMajor_Greenland_Glacier_Is_Growing.jpeg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://insideclimatenews.org/">Inside Climate News</a> &middot; December 18, 2026 &middot; via Inside Climate News</p>
 

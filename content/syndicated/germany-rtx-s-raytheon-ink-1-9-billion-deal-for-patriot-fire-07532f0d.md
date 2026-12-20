@@ -9,6 +9,12 @@ original_url: "https://www.defensenews.com/industry/techwatch/2026/12/18/germany
 site: "https://www.defensenews.com/"
 teaser: "The deal comes amid Germany's latest $22.16B defense initiative as the nation continues its push to become Europe's strongest military by 2039."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/germany-rtx-s-raytheon-ink-1-9-billion-deal-for-patriot-fire-07532f0d/Patriot-Germany.jpg"
+image_credit: "Sightline Media"
+image_license: "Source image"
+image_source_url: "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/"
+image_source_label: "Sightline Media"
+
 ---
 <p class="synd-byline">From <a href="https://www.defensenews.com/">Sightline Media</a> &middot; December 18, 2026 &middot; via Defense News</p>
 

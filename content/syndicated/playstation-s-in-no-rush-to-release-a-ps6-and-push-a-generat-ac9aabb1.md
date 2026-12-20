@@ -9,6 +9,12 @@ original_url: "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-stron
 site: "https://www.eurogamer.net/"
 teaser: "Memory prices are so uncertain and the PS5 is doing so well, Sony doesn't really feel the need to rush into the next generation of PlayStation consoles. 1988"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/playstation-s-in-no-rush-to-release-a-ps6-and-push-a-generat-ac9aabb1/ps5-pro_TxPAqxO.jpg"
+image_credit: "Eurogamer"
+image_license: "Source image"
+image_source_url: "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong"
+image_source_label: "Eurogamer"
+
 ---
 <p class="synd-byline">From <a href="https://www.eurogamer.net/">Eurogamer</a> &middot; December 18, 2026 &middot; via Eurogamer</p>
 

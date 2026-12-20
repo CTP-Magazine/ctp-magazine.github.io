@@ -9,6 +9,12 @@ original_url: "https://www.theguardian.com/books/2026/dec/18/copernicus-first-ed
 site: "https://www.theguardian.com/science/"
 teaser: "On the Revolutions of the Heavenly Spheres recovered in London after allegedly being smuggled from Poland in 1998 A first-edition copy of Nicolaus Copernicus's 1543 masterpiece that first argued that the Earth orbits the sun and not the other way round has been recovered thanks to a London rare …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/first-edition-copy-of-copernicus-s-landmark-1543-book-found-182f2e69/3600.jpg"
+image_credit: "The Guardian"
+image_license: "Source image"
+image_source_url: "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found"
+image_source_label: "The Guardian"
+
 ---
 <p class="synd-byline">From <a href="https://www.theguardian.com/science/">The Guardian</a> &middot; December 18, 2026 &middot; via The Guardian — Science</p>
 

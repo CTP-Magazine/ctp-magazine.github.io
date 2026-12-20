@@ -9,6 +9,12 @@ original_url: "https://www.dexerto.com/entertainment/hr-company-apologizes-after
 site: "https://www.dexerto.com/"
 teaser: "HR company Deel has apologized after its CEO used a party emoji to celebrate the launch of a new service designed to help businesses fire employees."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/hr-company-apologizes-after-using-party-emoji-to-announce-pr-2326d525/fire-emoji-hr-apologize.jpg"
+image_credit: "Dexerto"
+image_license: "Source image"
+image_source_url: "https://www.dexerto.com/entertainment/hr-company-apologizes-after-using-party-emoji-to-announce-product-that-helps-fire-people-3438111/"
+image_source_label: "Dexerto"
+
 ---
 <p class="synd-byline">From <a href="https://www.dexerto.com/">Dexerto</a> &middot; December 18, 2026 &middot; via Dexerto</p>
 
