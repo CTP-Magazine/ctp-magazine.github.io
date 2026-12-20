@@ -1,4 +1,34 @@
 
+/* Magazine Status — LIVE counts (Dec 20, 2026 permanent fix).
+   Shell variants bake stale build-time numbers (220 feeds / 758
+   articles seen live); every page loads this script, so update the
+   module from /data/site/status.json (written each pipeline batch
+   from rss-feeds.md + articles.json), falling back to counting
+   articles.json directly. Runs whether or not the page has an
+   article list, so every instance everywhere stays current. */
+(function () {
+  function fmt(n) { return Number(n).toLocaleString('en-US'); }
+  function apply(feeds, total, imaged) {
+    var f = document.getElementById('statusFeedsCount');
+    var a = document.getElementById('statusArticleCount');
+    if (f && feeds) f.textContent = fmt(feeds) + ' verified RSS feeds';
+    if (a && total) a.textContent = fmt(total) + ' \u2014 ' + fmt(imaged) + ' with images';
+  }
+  function fromArticles() {
+    fetch('/articles.json').then(function (r) { return r.json(); })
+      .then(function (data) {
+        var arr = Array.isArray(data) ? data : (data.articles || []);
+        var imaged = arr.filter(function (e) { return e && e.image; }).length;
+        apply(null, arr.length, imaged);
+      }).catch(function () {});
+  }
+  fetch('/data/site/status.json', { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error('status'); return r.json(); })
+    .then(function (s) { apply(s.feeds, s.articles, s.with_images); })
+    .catch(fromArticles);
+})();
+
+
 /* Magazine Status counts (Feeds, Articles) are baked in at build time by
    Hugo from the repo itself (rss-feeds.md, content/syndicated/,
    content/topics/) — no runtime fetch overwrites them. The old
