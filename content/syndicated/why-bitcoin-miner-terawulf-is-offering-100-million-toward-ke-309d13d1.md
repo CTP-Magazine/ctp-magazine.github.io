@@ -9,6 +9,12 @@ original_url: "https://cryptoslate.com/bitcoin-miner-terawulf-100-million-electr
 site: "https://cryptoslate.com/"
 teaser: "If you're going to put a Bitcoin miner's name on somebody's electricity bill, the best place to do it is probably right next to a minus sign. TeraWulf has negotiated just such a spot on the winter bills of households across eastern Kentucky. Under a deal now before state regulators, the company …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/why-bitcoin-miner-terawulf-is-offering-100-million-toward-ke-309d13d1/New-Bitcoin-Miners.jpg"
+image_credit: "Steve Rainwater"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ANew_Bitcoin_Miners.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://cryptoslate.com/">CryptoSlate</a> &middot; December 19, 2026 &middot; via CryptoSlate</p>
 

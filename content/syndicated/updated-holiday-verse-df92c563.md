@@ -9,6 +9,12 @@ original_url: "https://www.newyorker.com/cartoons/blitts-kvetchbook/updated-holi
 site: "https://www.newyorker.com/"
 teaser: "Like Elf on a Shelf, but a thousand times worse."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/updated-holiday-verse-df92c563/blitt_kvetch_elf_on_shelf_2.jpg"
+image_credit: "The New Yorker"
+image_license: "Source image"
+image_source_url: "https://www.newyorker.com/cartoons/blitts-kvetchbook/updated-holiday-verse"
+image_source_label: "The New Yorker"
+
 ---
 <p class="synd-byline">From <a href="https://www.newyorker.com/">The New Yorker</a> &middot; December 18, 2026 &middot; via New Yorker — Culture</p>
 

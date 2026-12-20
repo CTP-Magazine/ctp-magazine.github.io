@@ -9,6 +9,12 @@ original_url: "https://www.denofgeek.com/culture/best-episodes-does-it-fly-podca
 site: "https://www.denofgeek.com/"
 teaser: "Does it Fly? from Roddenberry Entertainment is the podcast that puts your favorite pop culture concepts to the test. Hosted by astrophysicist Dr. Hakeem Oluseyi (How the Universe Works) and pop culture expert Tamara Krinsky (Tomorrow's World Today), each episode dives deep into the science, the …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/star-trek-s-transporters-wolverine-s-healing-factor-and-more-e62d8b6d/Hugh-Jackman-as-Wolverine-in-Deadpool-3.jpg"
+image_credit: "Den of Geek"
+image_license: "Source image"
+image_source_url: "https://www.denofgeek.com/culture/best-episodes-does-it-fly-podcast/"
+image_source_label: "Den of Geek"
+
 ---
 <p class="synd-byline">From <a href="https://www.denofgeek.com/">Den of Geek</a> &middot; December 18, 2026 &middot; via Den of Geek</p>
 

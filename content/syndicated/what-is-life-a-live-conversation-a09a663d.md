@@ -9,6 +9,12 @@ original_url: "https://bigthink.com/series/conversations/what-is-life-a-live-con
 site: "https://bigthink.com/"
 teaser: "How would you answer the question \"What is life?\" It's what we asked some of the world's brightest minds for our first-ever Question of the Year magazine. We went live to take you behind the scenes of the magazine and dig deeper into this complex question. Astrophysicist Adam Frank and philosopher …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/what-is-life-a-live-conversation-a09a663d/Deputy-Secretary-Maurice-Jones-featured-in-HUD-Live-Conversation-broadcast-DPLA-.jpg"
+image_credit: "Department of Housing and Urban Development. Office of the Chief Human Capital Office. Office of Broadcasting Operations. Photo Section. (ca. 2011 - ca. 7/18/2014)"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ADeputy_Secretary_Maurice_Jones_%28featured_in_HUD%29_%22Live_Conversation%22_%28broadcast%29_-_DPLA_-_bb937c9c65fdb5c217ca99b939ba997a.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://bigthink.com/">Big Think</a> &middot; December 18, 2026 &middot; via Big Think</p>
 

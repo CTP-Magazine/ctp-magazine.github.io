@@ -9,6 +9,12 @@ original_url: "https://3quarksdaily.com/3quarksdaily/2026/12/the-art-of-telling-
 site: "https://www.3quarksdaily.com/"
 teaser: "Yiyun Li at The Yale Review: Why do I write in English instead of Chinese? Why do I write fiction? Why do I write fiction set in China when I no longer live there? Why do I write fiction set in Canada or France or Britain when I am not from those countries? Why do…"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-art-of-telling-the-full-story-a4c033d9/Past-Imperfect-Yiyun-Li-Jess-Kraft-Getty-Images.jpg"
+image_credit: "3 Quarks Daily"
+image_license: "Source image"
+image_source_url: "https://3quarksdaily.com/3quarksdaily/2026/12/the-art-of-telling-the-full-story.html"
+image_source_label: "3 Quarks Daily"
+
 ---
 <p class="synd-byline">From <a href="https://www.3quarksdaily.com/">3 Quarks Daily</a> &middot; December 18, 2026 &middot; via 3 Quarks Daily</p>
 

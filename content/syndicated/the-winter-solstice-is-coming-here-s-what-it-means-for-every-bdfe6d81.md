@@ -9,6 +9,12 @@ original_url: "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTFdkRmY2dGd1
 site: "https://news.google.com/search?q=astrology&hl=en-US&gl=US&ceid=US:en"
 teaser: "411 Vogue"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-winter-solstice-is-coming-here-s-what-it-means-for-every-bdfe6d81/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc-s0-w.jpg"
+image_credit: "Google News"
+image_license: "Source image"
+image_source_url: "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTFdkRmY2dGd1amNtRzZyeWRjRDlKMXBaeVdfQjRPN29kM0s0Slh0Q01oRFMzVm1yNGZGeUUzTnBJMWIxblF6RFhSZVZFR04xeVQydkZZUVZRTXB4MHJwUTQ4MW9PTGRqN29QOE1PZE00VmR0QUhTNmdQRzVUdEVvRUtCcEs2bGRnUW1lQUVrOA?oc=5"
+image_source_label: "Google News"
+
 ---
 <p class="synd-byline">From <a href="https://news.google.com/search?q=astrology&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Google News</a> &middot; December 18, 2026 &middot; via Google News — astrology</p>
 

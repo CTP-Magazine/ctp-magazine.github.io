@@ -9,6 +9,12 @@ original_url: "https://news.xbox.com/en-us/2026/12/18/take-on-the-horde-in-arcad
 site: "https://news.xbox.com/en-us/"
 teaser: "Welcome to your new favorite arcade extravaganza! I'm Julia Wolbach, and today I'm going to share covert intelligence about Outbreak Vengeance launching on XBOX Series X|S and XBOX Play Anywhere today. If you read on, you may even learn some gameplay tips and secrets to start your adventure off …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/take-on-the-horde-in-arcade-slay-em-up-outbreak-vengeance-av-2a3ad90c/heroimage-1cda4597ee4b5e8cf32b.jpg"
+image_credit: "Xbox Wire"
+image_license: "Source image"
+image_source_url: "https://news.xbox.com/en-us/2026/12/18/take-on-the-horde-in-arcade-slay-em-up-outbreak-vengeance/"
+image_source_label: "Xbox Wire"
+
 ---
 <p class="synd-byline">From <a href="https://news.xbox.com/en-us/">Xbox Wire</a> &middot; December 18, 2026 &middot; via Xbox Wire</p>
 

@@ -9,6 +9,12 @@ original_url: "https://gameinformer.com/feature/2026/12/18/the-top-10-best-video
 site: "https://www.gameinformer.com/"
 teaser: "A game's beginning is often its singular chance to pull players in. That's not unique to games, of course; comics, books, TV shows, movies, and more all play with the same stakes. If you can't pull someone in with an introduction to your art, you could lose them completely. You can argue for …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-top-10-best-video-game-intros-of-all-time-3897ed5f/A-Christmas-Game-Intro.jpg"
+image_credit: "Nicky Case"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AA_Christmas_Game_Intro.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.gameinformer.com/">Game Informer</a> &middot; December 18, 2026 &middot; via Game Informer</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.gamespot.com/articles/where-to-get-the-best-gray-swea
 site: "https://www.gamespot.com/"
 teaser: "Jason, our nonchalant king, has plenty of outfits available to compile in 2047, but there's one staple piece that belongs in every player's wardrobe. While there are many reasons Jason needs to wear gray sweatpants that I may lose my job for explaining on the internet, they're essential for …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/where-to-get-the-best-gray-sweatpants-for-jason-in-gta-6-43c18210/Arcade-video-game-buttons.jpg"
+image_credit: "Xdgx at English Wikipedia"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AArcade_video_game_buttons.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.gamespot.com/">GameSpot (Fandom)</a> &middot; December 18, 2026 &middot; via GameSpot</p>
 

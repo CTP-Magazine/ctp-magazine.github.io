@@ -9,6 +9,12 @@ original_url: "https://www.theinformation.com/articles/secret-making-ai-stick-le
 site: "https://www.theinformation.com/"
 teaser: "This year, 2026, may be remembered as the moment the AI industry turned its attention to the legal profession, with frontier models and startups vying for a place in legal teams' tech stacks. But despite AI's promise, asking lawyers to trade billable hours for time learning new tools is a big ask. …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-secret-to-making-ai-stick-on-legal-teams-82e7b786/Belgrad-Museum-of-Science-and-Technology-Bull-computer-rack.jpg"
+image_credit: "Александр Сигачёв"
+image_license: "CC0"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ABelgrad_-_Museum_of_Science_and_Technology_-_Bull_computer_rack.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.theinformation.com/">The Information</a> &middot; December 18, 2026 &middot; via The Information</p>
 

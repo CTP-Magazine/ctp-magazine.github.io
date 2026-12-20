@@ -9,6 +9,12 @@ original_url: "https://www.sciencenews.org/article/white-tailed-deer-rudolph-san
 site: "https://www.sciencenews.org/"
 teaser: "Like Rudolph's red nose, the tails and some glands of white-tailed deer glow. But only under ultraviolet light."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/white-tailed-deer-could-help-rudolph-pull-santa-s-sleigh-2c6c17f5/White-tailed-deer.jpg"
+image_credit: "Raj Fra at English Wikipedia"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AWhite-tailed_deer.JPG"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.sciencenews.org/">Society for Science</a> &middot; December 18, 2026 &middot; via Science News</p>
 

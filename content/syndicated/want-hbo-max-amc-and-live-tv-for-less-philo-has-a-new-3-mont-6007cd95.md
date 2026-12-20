@@ -9,6 +9,12 @@ original_url: "https://cordcuttersnews.com/want-hbo-max-amc-and-live-tv-for-less
 site: "https://cordcuttersnews.com/"
 teaser: "Are you looking for a cheaper way to watch live TV without signing up for an expensive cable or streaming TV package Philo has a new deal for subscribers looking to save on their entertainment bills heading into 2027. New subscribers can save 20% on their first three months of Philo when they pay …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/want-hbo-max-amc-and-live-tv-for-less-philo-has-a-new-3-mont-6007cd95/Untitled-design-44.jpg"
+image_credit: "Cord Cutters News"
+image_license: "Source image"
+image_source_url: "https://cordcuttersnews.com/want-hbo-max-amc-and-live-tv-for-less-philo-has-a-new-3-month-deal/"
+image_source_label: "Cord Cutters News"
+
 ---
 <p class="synd-byline">From <a href="https://cordcuttersnews.com/">Cord Cutters News</a> &middot; December 18, 2026 &middot; via Cord Cutters News</p>
 

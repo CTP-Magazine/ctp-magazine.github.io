@@ -9,6 +9,12 @@ original_url: "https://www.kaspersky.com/blog/what-to-do-if-you-forgot-password/
 site: "https://www.kaspersky.com/blog/"
 teaser: "Forgot your password? Find out where to look for saved credentials, how to regain access to your account and how to store passwords so you never forget them again."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/what-to-do-if-you-forgot-your-password-kaspersky-official-bl-dfe6a660/what-to-do-if-you-forgot-password.jpg"
+image_credit: "Kaspersky Blog"
+image_license: "Source image"
+image_source_url: "https://www.kaspersky.com/blog/what-to-do-if-you-forgot-password/58918/"
+image_source_label: "Kaspersky Blog"
+
 ---
 <p class="synd-byline">From <a href="https://www.kaspersky.com/blog/">Kaspersky Blog</a> &middot; December 18, 2026 &middot; via Kaspersky Blog</p>
 

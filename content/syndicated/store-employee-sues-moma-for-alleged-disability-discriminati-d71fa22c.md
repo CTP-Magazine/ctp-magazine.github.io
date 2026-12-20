@@ -9,6 +9,12 @@ original_url: "https://www.artforum.com/news/employee-sues-moma-alleged-disabili
 site: "https://www.artforum.com/"
 teaser: "Christy Griffith, an assistant manager at the MoMA Museum Store, has filed suit in the Southern District of New York alleging that the museum denied her requested mental-health accommodations. She also alleges that she faced retaliation and a hostile work environment as a result of her requests. …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/store-employee-sues-moma-for-alleged-disability-discriminati-d71fa22c/51743796.jpg"
+image_credit: "Artforum"
+image_license: "Source image"
+image_source_url: "https://www.artforum.com/news/employee-sues-moma-alleged-disability-discrimination-1234766233/"
+image_source_label: "Artforum"
+
 ---
 <p class="synd-byline">From <a href="https://www.artforum.com/">Artforum</a> &middot; December 18, 2026 &middot; via Artforum</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.thewrap.com/creative-content/movies/tom-cruise-cheerf
 site: "https://www.thewrap.com/"
 teaser: "\"I am all in,\" the movie star declares while holding tickets for both new releases"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/tom-cruise-cheerfully-promotes-dunesday-despite-no-formal-ti-4ce79999/tom-cruise-dunesday.jpg"
+image_credit: "The Wrap"
+image_license: "Source image"
+image_source_url: "https://www.thewrap.com/creative-content/movies/tom-cruise-cheerfully-promotes-dunesday-despite-no-connection-to-either-film/"
+image_source_label: "The Wrap"
+
 ---
 <p class="synd-byline">From <a href="https://www.thewrap.com/">The Wrap</a> &middot; December 19, 2026 &middot; via The Wrap</p>
 

@@ -9,6 +9,12 @@ original_url: "https://youtu.be/wE_hmeP-Q30"
 site: "https://rss.pdrl.fm/d763df/feeds.megaphone.fm/jessemichels/"
 teaser: "Our American Alchemist this week is Greg Mallozzi, a documentary filmmaker and creator of The Cosmic Clock, who uncovers rare recordings and documents from the history of UFOs and consciousness research. --------------------- You can support American Alchemy by signing up with our incredible …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-musical-instrument-that-calls-in-aliens-the-real-close-e-6b3abe0d/Doctored-image-purportedly-showing-a-UFO-sighting-published-in-the-Centralian-Ad.jpg"
+image_credit: "Jim Bowditch"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ADoctored_image_purportedly_showing_a_UFO_sighting%2C_published_in_the_Centralian_Advocate_on_5_February_1954.png"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://rss.pdrl.fm/d763df/feeds.megaphone.fm/jessemichels/">American Alchemy (Jesse Michels)</a> &middot; December 18, 2026 &middot; via American Alchemy</p>
 

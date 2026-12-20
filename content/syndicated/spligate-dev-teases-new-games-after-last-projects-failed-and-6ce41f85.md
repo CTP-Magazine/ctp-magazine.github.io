@@ -9,6 +9,12 @@ original_url: "https://www.gamespot.com/articles/spligate-dev-teases-new-games-a
 site: "https://www.gamespot.com/"
 teaser: "Developer 1047 Games has teased what it's making next, and it's not going to be anything like the studio's past games, it appears. In a 1971, the studio said it is currently prototyping multiple games in different genres, and they are \"much smaller than anything\" the studio has made before. None …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/spligate-dev-teases-new-games-after-last-projects-failed-and-6ce41f85/Microsoft-Xbox-One-Console-Set-wKinect.jpg"
+image_credit: "Evan-Amos"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMicrosoft-Xbox-One-Console-Set-wKinect.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.gamespot.com/">GameSpot</a> &middot; December 18, 2026 &middot; via GameSpot</p>
 

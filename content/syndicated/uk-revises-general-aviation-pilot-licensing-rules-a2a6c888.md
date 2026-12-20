@@ -9,6 +9,12 @@ original_url: "https://avweb.com/aviation-news/uk-revises-general-aviation-pilot
 site: "https://www.avweb.com/"
 teaser: "The changes address pilot medical requirements, instructor privileges and electric aircraft operations."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/uk-revises-general-aviation-pilot-licensing-rules-a2a6c888/shutterstock_1507599629-2-2-1.jpg"
+image_credit: "AVweb"
+image_license: "Source image"
+image_source_url: "https://avweb.com/aviation-news/uk-revises-general-aviation-pilot-license/"
+image_source_label: "AVweb"
+
 ---
 <p class="synd-byline">From <a href="https://www.avweb.com/">AVweb</a> &middot; December 18, 2026 &middot; via AVweb</p>
 

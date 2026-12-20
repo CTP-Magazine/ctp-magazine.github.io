@@ -9,6 +9,12 @@ original_url: "https://kotaku.com/warhammer-40000-dawn-of-war-4-is-the-best-at-f
 site: "https://kotaku.com/"
 teaser: "Or how I learned to stop turtling and embrace the Waaagh!"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/warhammer-40-000-dawn-of-war-4-is-the-best-at-forcing-you-ou-6f3d3c62/daw4kotakureview.jpg"
+image_credit: "Kotaku"
+image_license: "Source image"
+image_source_url: "https://kotaku.com/warhammer-40000-dawn-of-war-4-is-the-best-at-forcing-you-out-of-your-strategy-comfort-zone-2001010829"
+image_source_label: "Kotaku"
+
 ---
 <p class="synd-byline">From <a href="https://kotaku.com/">Kotaku</a> &middot; December 18, 2026 &middot; via Kotaku</p>
 

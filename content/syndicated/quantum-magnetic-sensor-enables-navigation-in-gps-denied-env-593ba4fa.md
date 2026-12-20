@@ -9,6 +9,12 @@ original_url: "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigat
 site: "https://news.mit.edu/"
 teaser: "Technology developed at Lincoln Laboratory, which relies on Earth's magnetic fields and recently transferred to industry, could provide accurate navigation in GPS-denied conditions."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/quantum-magnetic-sensor-enables-navigation-in-gps-denied-env-593ba4fa/mit-Lincoln-Laboratory-MagNav_0.jpg"
+image_credit: "MIT News"
+image_license: "Source image"
+image_source_url: "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218"
+image_source_label: "MIT News"
+
 ---
 <p class="synd-byline">From <a href="https://news.mit.edu/">MIT News</a> &middot; December 18, 2026 &middot; via MIT News — Computing</p>
 

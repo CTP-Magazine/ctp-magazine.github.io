@@ -9,6 +9,12 @@ original_url: "https://decider.com/2026/12/18/tulsa-king-season-5-coming-back-wi
 site: "https://decider.com/"
 teaser: "\"Faith is unknowable. That's why they call it 'faith.' It's like struggling in the dark, lost. But sometimes you're found.\""
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/will-there-be-a-season-5-of-tulsa-king-cfd0f8ef/Tulsa-King_5fdc62.jpg"
+image_credit: "Decider"
+image_license: "Source image"
+image_source_url: "https://decider.com/2026/12/18/tulsa-king-season-5-coming-back-will-there-be-another-season/"
+image_source_label: "Decider"
+
 ---
 <p class="synd-byline">From <a href="https://decider.com/">Decider</a> &middot; December 18, 2026 &middot; via Decider</p>
 

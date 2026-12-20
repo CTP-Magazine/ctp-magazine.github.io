@@ -9,6 +9,12 @@ original_url: "https://www.firstshowing.net/2026/watch-living-with-a-visionary-a
 site: "https://www.firstshowing.net/"
 teaser: "\"It's not a matter of belief, but of perception: I can't see what she sees.\" This wonderful short is now online to watch. Living with a Visionary is a hand-made, animated short film created and written and directed by filmmaker / artist Stephen P. Neary. It first premiered at the 2026 Sundance Film …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/watch-living-with-a-visionary-award-winning-animated-short-f-651d1afa/livingwithavisionarypostermaintw.jpg"
+image_credit: "FirstShowing.net"
+image_license: "Source image"
+image_source_url: "https://www.firstshowing.net/2026/watch-living-with-a-visionary-award-winning-animated-short-film/"
+image_source_label: "FirstShowing.net"
+
 ---
 <p class="synd-byline">From <a href="https://www.firstshowing.net/">FirstShowing.net</a> &middot; December 18, 2026 &middot; via FirstShowing.net</p>
 

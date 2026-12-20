@@ -9,6 +9,12 @@ original_url: "https://www.firstshowing.net/2026/review-villeneuves-dune-part-th
 site: "https://www.firstshowing.net/"
 teaser: "\"We just want to be free!\" This is a great lesson for us all. What does it mean to be free? What does it take to actually achieve freedom? At what cost? These are – and have always been – the core questions at the heart of Denis Villeneuve's epic adaptation of Frank Herbert's book series. After 5 …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/review-villeneuve-s-dune-part-three-is-an-emotionally-rich-f-84356ced/dune3finalreviewabimgbigtw1.jpg"
+image_credit: "FirstShowing.net"
+image_license: "Source image"
+image_source_url: "https://www.firstshowing.net/2026/review-villeneuves-dune-part-three-is-an-emotionally-rich-finale/"
+image_source_label: "FirstShowing.net"
+
 ---
 <p class="synd-byline">From <a href="https://www.firstshowing.net/">FirstShowing.net</a> &middot; December 18, 2026 &middot; via FirstShowing.net</p>
 

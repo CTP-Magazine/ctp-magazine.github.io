@@ -9,6 +9,12 @@ original_url: "https://www.designboom.com/art/top-10-installations-2026/"
 site: "https://www.designboom.com/"
 teaser: "from a monumental fog sculpture in paris to a broken eiffel tower in the nevada desert, these projects turn familiar places into unexpected encounters with art, architecture, and imagination."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/top-10-installations-of-2026-e9c03101/top-10-installations-2026-designboom-1200.jpg"
+image_credit: "Designboom"
+image_license: "Source image"
+image_source_url: "https://www.designboom.com/art/top-10-installations-2026/"
+image_source_label: "Designboom"
+
 ---
 <p class="synd-byline">From <a href="https://www.designboom.com/">Designboom</a> &middot; December 18, 2026 &middot; via Designboom</p>
 

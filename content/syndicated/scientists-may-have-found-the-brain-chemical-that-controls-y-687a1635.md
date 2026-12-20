@@ -9,6 +9,12 @@ original_url: "https://www.sciencealert.com/scientists-may-have-found-the-brain-
 site: "https://www.sciencealert.com/"
 teaser: "This could explain why time is flying. 152"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/scientists-may-have-found-the-brain-chemical-that-controls-y-687a1635/GettyImages-1222840866-2560x1440-1.jpg"
+image_credit: "ScienceAlert"
+image_license: "Source image"
+image_source_url: "https://www.sciencealert.com/scientists-may-have-found-the-brain-chemical-that-controls-your-sense-of-time"
+image_source_label: "ScienceAlert"
+
 ---
 <p class="synd-byline">From <a href="https://www.sciencealert.com/">ScienceAlert</a> &middot; December 19, 2026 &middot; via ScienceAlert</p>
 

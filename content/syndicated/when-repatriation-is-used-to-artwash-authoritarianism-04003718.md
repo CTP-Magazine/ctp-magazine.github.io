@@ -9,6 +9,12 @@ original_url: "https://hyperallergic.com/when-repatriation-is-used-to-artwash-au
 site: "https://hyperallergic.com/"
 teaser: "We too often miss the ways that authoritarian leaders, such as India's Narendra Modi, weaponize cultural heritage to stoke sectarian violence and reclaim artifacts that were looted from the same groups they repress."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/when-repatriation-is-used-to-artwash-authoritarianism-04003718/Prime_Minister_of_Bharat-_Shri_Narendra_Damodardas_Modi_meets_the_President_of_I.jpg"
+image_credit: "Hyperallergic"
+image_license: "Source image"
+image_source_url: "https://hyperallergic.com/when-repatriation-is-used-to-artwash-authoritarianism/"
+image_source_label: "Hyperallergic"
+
 ---
 <p class="synd-byline">From <a href="https://hyperallergic.com/">Hyperallergic</a> &middot; December 18, 2026 &middot; via Hyperallergic</p>
 

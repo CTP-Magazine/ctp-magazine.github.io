@@ -9,6 +9,12 @@ original_url: "https://medicalxpress.com/news/2026-12-psychedelic-medicine-treat
 site: "https://www.medicalxpress.com/"
 teaser: "One of the first things that happens in Andrev Walden's acclaimed account of his childhood, \"Bloody Awful in Different Ways,\" is that his stepfather, the Plant Magician, locks himself in the outhouse and eats magic mushrooms to open doors to other worlds. Sometimes the mushrooms open the wrong …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/psychedelic-medicine-from-trip-to-treatment-415fa57d/psychedelic-medicine-1.jpg"
+image_credit: "Medical Xpress (Science X)"
+image_license: "Source image"
+image_source_url: "https://medicalxpress.com/news/2026-12-psychedelic-medicine-treatment.html"
+image_source_label: "Medical Xpress (Science X)"
+
 ---
 <p class="synd-byline">From <a href="https://www.medicalxpress.com/">Medical Xpress (Science X)</a> &middot; December 19, 2026 &middot; via Medical Xpress</p>
 

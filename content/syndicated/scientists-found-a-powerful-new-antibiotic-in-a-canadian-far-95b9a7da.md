@@ -9,6 +9,12 @@ original_url: "https://www.zmescience.com/medicine/scientists-found-a-powerful-n
 site: "https://www.zmescience.com/"
 teaser: "261The antibiotic attacks tuberculosis bacteria in a way no existing drug does."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/scientists-found-a-powerful-new-antibiotic-in-a-canadian-far-95b9a7da/elly-m-y7mLAsTztQs-unsplash-scaled.jpg"
+image_credit: "ZME Science"
+image_license: "Source image"
+image_source_url: "https://www.zmescience.com/medicine/scientists-found-a-powerful-new-antibiotic-in-a-canadian-farmers-field/"
+image_source_label: "ZME Science"
+
 ---
 <p class="synd-byline">From <a href="https://www.zmescience.com/">ZME Science</a> &middot; December 18, 2026 &middot; via ZME Science</p>
 

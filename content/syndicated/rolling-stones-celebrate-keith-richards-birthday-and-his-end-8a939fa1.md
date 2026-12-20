@@ -9,6 +9,12 @@ original_url: "https://www.rollingstone.com/music/music-news/rolling-stones-cele
 site: "https://www.rollingstone.com/movies/"
 teaser: "The duo played Chuck Berry's \"Beautiful Delilah\" over footage from their nearly eight-decade friendship"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/rolling-stones-celebrate-keith-richards-birthday-and-his-end-8a939fa1/Mick-Jagger-keith-richards-rolling-stones.jpg"
+image_credit: "Rolling Stone"
+image_license: "Source image"
+image_source_url: "https://www.rollingstone.com/music/music-news/rolling-stones-celebrate-keith-richards-birthday-mick-jagger-1235680081/"
+image_source_label: "Rolling Stone"
+
 ---
 <p class="synd-byline">From <a href="https://www.rollingstone.com/movies/">Rolling Stone</a> &middot; December 19, 2026 &middot; via Rolling Stone — Movies</p>
 

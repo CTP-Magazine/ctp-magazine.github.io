@@ -9,6 +9,12 @@ original_url: "https://www.aerotime.aero/articles/whistleblower-us-homeland-secu
 site: "https://www.aerotime.aero/"
 teaser: "A whistleblower has alleged that senior officials at the US Department of Homeland Security (DHS) helped steer a…"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/whistleblower-alleges-misconduct-in-1-4b-us-homeland-securit-313b7d8b/Recently-Saved-1-of-1-15-1200x675.jpg"
+image_credit: "AeroTime"
+image_license: "Source image"
+image_source_url: "https://www.aerotime.aero/articles/whistleblower-us-homeland-security-aircraft-deal"
+image_source_label: "AeroTime"
+
 ---
 <p class="synd-byline">From <a href="https://www.aerotime.aero/">AeroTime</a> &middot; December 18, 2026 &middot; via AeroTime</p>
 

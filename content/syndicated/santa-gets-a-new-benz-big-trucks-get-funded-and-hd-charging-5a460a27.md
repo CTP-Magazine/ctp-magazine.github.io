@@ -9,6 +9,12 @@ original_url: "https://electrek.co/2026/12/18/santa-gets-a-new-benz-big-trucks-g
 site: "https://electrek.co/"
 teaser: "On today's snow-capped episode of 662, we check out Santa's new, 800 hp Mercedes-Benz, ZET Scale's plans to put 2,500 new Tesla electric semi trucks on the road, and talk about how to charge them with Greenlane CEO Patrick MacDonald-King. 663"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/santa-gets-a-new-benz-big-trucks-get-funded-and-hd-charging-5a460a27/image_fdee60e6.jpg"
+image_credit: "Electrek"
+image_license: "Source image"
+image_source_url: "https://electrek.co/2026/12/18/santa-gets-a-new-benz-big-trucks-get-funded-and-hd-charging-with-greenlane/"
+image_source_label: "Electrek"
+
 ---
 <p class="synd-byline">From <a href="https://electrek.co/">Electrek</a> &middot; December 18, 2026 &middot; via Electrek</p>
 

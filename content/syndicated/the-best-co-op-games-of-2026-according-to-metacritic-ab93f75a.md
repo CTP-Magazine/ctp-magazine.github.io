@@ -9,6 +9,12 @@ original_url: "https://www.gamespot.com/articles/the-best-co-op-games-of-2026-ac
 site: "https://www.gamespot.com/"
 teaser: "Video games have made for some of the best social experiences for decades, and in 2026, grabbing a controller and a friend for some high-resolution chaos felt better than ever. Looking back at the year in co-op games, several trends have emerged. For starters, there was heavy reliance on upgrades, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-best-co-op-games-of-2026-according-to-metacritic-ab93f75a/Microsoft-Xbox-One-Console-Set-wKinect.jpg"
+image_credit: "Evan-Amos"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AMicrosoft-Xbox-One-Console-Set-wKinect.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.gamespot.com/">GameSpot (Fandom)</a> &middot; December 18, 2026 &middot; via GameSpot</p>
 

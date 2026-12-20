@@ -9,6 +9,12 @@ original_url: "https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-en
 site: "https://thenextweb.com/"
 teaser: "The US Commerce Department has put Megaspeed's Indonesian company and 46 other entities on its trade blacklist. The move came a day after senators questioned Commerce Secretary Howard Lutnick over the delay. The rule took effect on Friday and went on public inspection at the Federal Register. …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/us-blacklists-megaspeed-s-indonesian-unit-and-46-more-firms-ba3a9e17/us-commerce-department-entrance.jpg"
+image_credit: "The Next Web"
+image_license: "Source image"
+image_source_url: "https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities"
+image_source_label: "The Next Web"
+
 ---
 <p class="synd-byline">From <a href="https://thenextweb.com/">The Next Web</a> &middot; December 18, 2026 &middot; via The Next Web</p>
 

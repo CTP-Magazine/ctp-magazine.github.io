@@ -9,6 +9,12 @@ original_url: "https://www.thewrap.com/media-platforms/tv/skydance-xbox-partners
 site: "https://www.thewrap.com/"
 teaser: "Kilter Films' Jonathan Nolan, Lisa Joy and Athena Wickham will executive produce the \"Warcraft\" series"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/skydance-xbox-expand-partnership-for-halo-movie-warcraft-tv-726fe332/Untitled-Design-2026-12-18T175400.330.jpg"
+image_credit: "The Wrap"
+image_license: "Source image"
+image_source_url: "https://www.thewrap.com/media-platforms/tv/skydance-xbox-partnership-halo-film-warcraft-tv/"
+image_source_label: "The Wrap"
+
 ---
 <p class="synd-byline">From <a href="https://www.thewrap.com/">The Wrap</a> &middot; December 19, 2026 &middot; via The Wrap</p>
 

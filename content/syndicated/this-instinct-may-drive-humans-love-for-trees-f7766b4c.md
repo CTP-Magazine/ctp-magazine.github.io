@@ -9,6 +9,12 @@ original_url: "https://nautil.us/this-instinct-may-drive-humans-love-for-trees-1
 site: "https://nautil.us/"
 teaser: "But it could also derail nature conservation"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/this-instinct-may-drive-humans-love-for-trees-f7766b4c/shutterstock_2661193659.jpg"
+image_credit: "Nautilus"
+image_license: "Source image"
+image_source_url: "https://nautil.us/this-instinct-may-drive-humans-love-for-trees-1287746/"
+image_source_label: "Nautilus"
+
 ---
 <p class="synd-byline">From <a href="https://nautil.us/">Nautilus</a> &middot; December 18, 2026 &middot; via Nautilus</p>
 

@@ -9,6 +9,12 @@ original_url: "https://theconversation.com/streaming-platforms-like-tidal-have-i
 site: "https://theconversation.com/us/"
 teaser: "Sometimes a bop is just a bop, whether it's machine made or not. The Good Brigade/DigitalVision via Getty Images The scale of the artificial intelligence music ban recently implemented by the streaming service Tidal is enormous. The policy took effect on Dec. 9, 2026, and Tidal has said it expects …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/streaming-platforms-like-tidal-have-implemented-ai-music-ban-10d06b2c/file-20261218-76-9h149i.jpg"
+image_credit: "The Conversation"
+image_license: "Source image"
+image_source_url: "https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325"
+image_source_label: "The Conversation"
+
 ---
 <p class="synd-byline">From <a href="https://theconversation.com/us/">The Conversation</a> &middot; December 18, 2026 &middot; via The Conversation — US</p>
 

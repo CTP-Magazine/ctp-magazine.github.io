@@ -9,6 +9,12 @@ original_url: "https://gameinformer.com/opinion/2026/12/18/the-video-games-you-s
 site: "https://www.gameinformer.com/"
 teaser: "Happy Dunesday, everyone! You know, the shared release date of Dune: Part Three and Avengers: Doomsday? Are we still calling it that? I'm gonna keep calling it that. As we approach the year's end, video game releases are becoming fewer and further between, but there's still plenty to check out, …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-video-games-you-should-play-this-weekend-december-18-202-d0923eef/doom-20marvel-20rivals.png.jpg"
+image_credit: "Game Informer"
+image_license: "Source image"
+image_source_url: "https://gameinformer.com/opinion/2026/12/18/the-video-games-you-should-play-this-weekend-december-18-2026"
+image_source_label: "Game Informer"
+
 ---
 <p class="synd-byline">From <a href="https://www.gameinformer.com/">Game Informer</a> &middot; December 18, 2026 &middot; via Game Informer</p>
 

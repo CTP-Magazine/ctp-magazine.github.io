@@ -9,6 +9,12 @@ original_url: "https://www.pushsquare.com/news/2026/12/stranger-than-heavens-ps5
 site: "https://www.pushsquare.com/"
 teaser: "A tough 24 hours. 2008 PS5 demo, released earlier this week 2009, has received an extremely mixed reception. And 2010 from RGG Studio boss Masayoshi Yokoyama have certainly not helped matters. Read the 2011"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/stranger-than-heaven-s-ps5-demo-roasted-as-rgg-studio-boss-i-3ef7b93c/1280x720.jpg"
+image_credit: "Push Square"
+image_license: "Source image"
+image_source_url: "https://www.pushsquare.com/news/2026/12/stranger-than-heavens-ps5-demo-roasted-as-rgg-studio-boss-is-put-on-blast"
+image_source_label: "Push Square"
+
 ---
 <p class="synd-byline">From <a href="https://www.pushsquare.com/">Push Square</a> &middot; December 18, 2026 &middot; via Push Square</p>
 

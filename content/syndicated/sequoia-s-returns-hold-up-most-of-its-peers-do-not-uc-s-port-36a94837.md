@@ -9,6 +9,12 @@ original_url: "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-o
 site: "https://techcrunch.com/"
 teaser: "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/sequoia-s-returns-hold-up-most-of-its-peers-do-not-uc-s-port-36a94837/GettyImages-1957635505.jpg"
+image_credit: "TechCrunch"
+image_license: "Source image"
+image_source_url: "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/"
+image_source_label: "TechCrunch"
+
 ---
 <p class="synd-byline">From <a href="https://techcrunch.com/">TechCrunch</a> &middot; December 18, 2026 &middot; via TechCrunch</p>
 

@@ -9,6 +9,12 @@ original_url: "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-w
 site: "https://www.nasa.gov/"
 teaser: "2 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) The Tilt-Wing Test Rig (TWTR) installed in test section of the 14- by 22-Foot Subsonic Tunnel at NASA Langley Research Center. Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/tilt-wing-test-rig-test-1-twtr1-performance-data-263b2e8c/Tilt-Wing-Propeller-Model-Tested-in-the-Ames-40x80-Foot-Wind-Tunnel-A-26612-.jpg"
+image_credit: "NASA Ames Research Center / NASA"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3ATilt_Wing_Propeller_Model_Tested_in_the_Ames_40x80_Foot_Wind_Tunnel_%28A-26612%29.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.nasa.gov/">NASA</a> &middot; December 19, 2026 &middot; via NASA Breaking News</p>
 

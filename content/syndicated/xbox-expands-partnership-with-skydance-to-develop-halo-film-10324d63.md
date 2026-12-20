@@ -9,6 +9,12 @@ original_url: "https://www.gematsu.com/2026/12/xbox-expands-partnership-with-sky
 site: "https://www.gematsu.com/"
 teaser: "Xbox has expanded its partnership with Skydance to develop a Halo feature film and a …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/xbox-expands-partnership-with-skydance-to-develop-halo-film-10324d63/Xbox-Skydance_12-18-26.jpg"
+image_credit: "Gematsu"
+image_license: "Source image"
+image_source_url: "https://www.gematsu.com/2026/12/xbox-expands-partnership-with-skydance-to-develop-halo-film-warcraft-tv-series"
+image_source_label: "Gematsu"
+
 ---
 <p class="synd-byline">From <a href="https://www.gematsu.com/">Gematsu</a> &middot; December 19, 2026 &middot; via Gematsu</p>
 

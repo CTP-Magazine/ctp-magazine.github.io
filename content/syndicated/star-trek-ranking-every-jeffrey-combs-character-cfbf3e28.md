@@ -9,6 +9,12 @@ original_url: "https://www.denofgeek.com/tv/star-trek-ranking-every-jeffrey-comb
 site: "https://www.denofgeek.com/"
 teaser: "Back in 1987, Jeffrey Combs received bad news. Despite having worked on cult faves like The Man With Two Brains, Re-Animator, and From Beyond, Gene Roddenberry had passed on his audition to play Commander William Riker on Star Trek: The Next Generation. Instead, the part went to TV player Jonathan …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/star-trek-ranking-every-jeffrey-combs-character-cfbf3e28/star-trek-jeffrey-combs-interview.jpg"
+image_credit: "Den of Geek"
+image_license: "Source image"
+image_source_url: "https://www.denofgeek.com/tv/star-trek-ranking-every-jeffrey-combs-character/"
+image_source_label: "Den of Geek"
+
 ---
 <p class="synd-byline">From <a href="https://www.denofgeek.com/">Den of Geek</a> &middot; December 18, 2026 &middot; via Den of Geek</p>
 

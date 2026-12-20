@@ -9,6 +9,12 @@ original_url: "https://www.atlasobscura.com/articles/the-top-10-foods-of-2026"
 site: "https://www.atlasobscura.com/"
 teaser: "At Gastro Obscura, we've been seeking out and sharing the world's most wondrous food for almost ten years now. In that time, we've amassed a collection of nearly 1,400 drinks, dishes, condiments, and produce from around the globe — many of which get shared in our weekly Gastro newsletter (905). …"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/the-top-10-foods-of-2026-cd4f3546/Jan-Vermeer-The-Art-of-Painting-Google-Art-Project.jpg"
+image_credit: "Johannes Vermeer"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AJan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://www.atlasobscura.com/">Atlas Obscura</a> &middot; December 18, 2026 &middot; via Atlas Obscura</p>
 

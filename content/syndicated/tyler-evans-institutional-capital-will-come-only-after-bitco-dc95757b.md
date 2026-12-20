@@ -9,6 +9,12 @@ original_url: "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capi
 site: "https://bitcoinmagazine.com/.rss/full/"
 teaser: "1936 1937 1938 UTXO Management co-founder and CIO Tyler Evans says a lot of institutional capital is sitting on the sidelines waiting on Bitcoin's post-quantum upgrade. This post 1939 first appeared on 1940 and is written by 1941."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/tyler-evans-institutional-capital-will-come-only-after-bitco-dc95757b/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades-ZpCY6NFZ.jpg"
+image_credit: "Bitcoin Magazine"
+image_license: "Source image"
+image_source_url: "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades"
+image_source_label: "Bitcoin Magazine"
+
 ---
 <p class="synd-byline">From <a href="https://bitcoinmagazine.com/.rss/full/">Bitcoin Magazine</a> &middot; December 18, 2026 &middot; via Bitcoin Magazine</p>
 

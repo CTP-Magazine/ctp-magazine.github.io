@@ -9,6 +9,12 @@ original_url: "https://research.google/blog/why-europes-search-data-sharing-mand
 site: "https://research.google/blog/"
 teaser: "Machine Intelligence"
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/why-europe-s-search-data-sharing-mandate-puts-users-privacy-41a9c282/HO_previewImage1.width-800.format-jpeg.jpg"
+image_credit: "Google Research"
+image_license: "Source image"
+image_source_url: "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/"
+image_source_label: "Google Research"
+
 ---
 <p class="synd-byline">From <a href="https://research.google/blog/">Google Research</a> &middot; December 18, 2026 &middot; via Google Research Blog</p>
 

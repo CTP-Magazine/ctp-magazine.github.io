@@ -9,6 +9,12 @@ original_url: "https://www.nytimes.com/2026/12/18/arts/design/trump-eisenhower-b
 site: "https://rss.nytimes.com/services/xml/rss/nyt/"
 teaser: "A fresh lawsuit challenges the president's plans to remake sites around the capital, including the lesser-known Eisenhower Executive Office Building."
 draft: false
+image: "https://ctp-magazine.github.io/ctp-magazine-images/images/trump-s-oddest-decorating-plan-paint-a-granite-landmark-whit-d5faa9fd/Jan-Vermeer-The-Art-of-Painting-Google-Art-Project.jpg"
+image_credit: "Johannes Vermeer"
+image_license: "Public domain"
+image_source_url: "https://commons.wikimedia.org/wiki/File%3AJan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg"
+image_source_label: "Wikimedia Commons"
+
 ---
 <p class="synd-byline">From <a href="https://rss.nytimes.com/services/xml/rss/nyt/">New York Times</a> &middot; December 18, 2026 &middot; via NYT Arts</p>
 
