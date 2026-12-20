@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" data-theme="eos" data-width="nuke">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="/assets/branding/ctp-magazine-1254x1254.png" />
+<script>(function(){try{var q=null;try{q=new URLSearchParams(window.location.search).get('width');}catch(e){}if(q==='full'||q==='nuke'){document.documentElement.setAttribute('data-width',q);return;}var w=localStorage.getItem('ctp-width');if(w==='full'||w==='nuke'){document.documentElement.setAttribute('data-width',w);}}catch(e){}})();</script>
+<script>(function(){try{var VALID=['ctp-phase-i','club-ctp-light','club-ctp-medium','club-ctp-medium-dark','club-ctp-dark','calamares','eos','eos-light','eos-medium','eos-medium-dark','eos-dark','space-cadet-light','space-cadet-medium','space-cadet-medium-dark','space-cadet-dark','founder','founder-light','founder-medium','founder-medium-dark','founder-dark','midnight-blue','midnight','ctpeteams','ctpeteams-ii','ctpenn','ctpenn-ii','tecknotronic-psy','tecknotronic-matrix','ctpix','cdomain-light','cdomain-medium','cdomain-medium-dark','cdomain-dark','cdomain-singularity','cdomain-singularity-light','cdomain-singularity-medium','cdomain-singularity-medium-dark','cdomain-singularity-dark','frey-light','frey-medium','frey-medium-dark','frey-dark','light','medium','dark','nuke-dark','matrix','amber','catppuccin','cerulean','synthwave','dracula','nord','cyberpunk','tokyonight','solarized','void-signal','plasma-field','cathode-green','deep-current','convergence','convergence-light','convergence-medium','convergence-medium-dark','convergence-dark','corporate','l-files-dark','l-files-white','l-files-ctp-light','l-files-ctp-medium','l-files-ctp-medium-dark','l-files-ctp-dark'];var t=localStorage.getItem('ctp-magazine-theme');if(t&&VALID.indexOf(t)>-1){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
+<title>Topic browser, CTPSci section and hero rotator, 34-topic sidebar, CTPCEA four-mode cycle, Visions from C-domain — CTP Magazine</title>
+<meta name="description" content="CTP Magazine™ — Your Gateway into the C-domain. A daily-updating magazine portal curating space, astronomy, consciousness, near-death experiences, UFOs and UAPs from 624 verified feeds, by CTP Energy." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Orbitron:wght@700;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="/css/main.min.b10d41ca7cc84918fd9c2cf59def8de394c930df1b1cbaaec3093368d0b6fe7b.css" />
+
+
+<script src="/js/shell-inject.js"></script>
+</head>
+<body id="top">
+<div class="site-shell">
+<div data-shell="top-4fd5e8f9d1a22a5f"></div><script src="/shell/top-4fd5e8f9d1a22a5f.js"></script><script>__shellInject("top-4fd5e8f9d1a22a5f")</script>
+<div class="layout">
+<div data-shell="left-074f31dfc354de1a"></div><script src="/shell/left-074f31dfc354de1a.js"></script><script>__shellInject("left-074f31dfc354de1a")</script>
+<main class="col col-center">
+  <section class="module" aria-label="Topic browser, CTPSci section and hero rotator, 34-topic sidebar, CTPCEA four-mode cycle, Visions from C-domain">
+    <div class="module-title">Topic browser, CTPSci section and hero rotator, 34-topic sidebar, CTPCEA four-mode cycle, Visions from C-domain</div>
+    <div class="module-body">
+      <p class="art-note">December 8, 2026 · Dev Record</p>
+      <ul>
+<li>Topic browser: new &ldquo;Browse the Topics&rdquo; module on the homepage directly below the hero rotator (all 34 topics) and on every topic page directly above the List/Grid toolbar, under the static hero (33 cards, current topic excluded). Cards are a topic hero thumbnail plus topic name, linking to the topic page. Six visible on desktop, three on mobile, left and right arrows scroll one page, reader-driven, no auto-advance, arrows dim and disable at the ends.</li>
+<li>CTPSci hero rotator: new rotator at the top of /ctpsci/, same hero markup and behaviour as the homepage and topic rotators, random start, auto-advance every 11 seconds, arrows step in order. First asset is the three-orbs image (white, blue and black orbs on a deep blue field), cut to 16:9, served from the media repo in 1920 and 800 widths. CTP Magazine lockup lower right, always visible here. Arrows render only with two or more slides; one asset so far, so no arrows yet. Add assets by dropping crops in the media repo and one line in data/ctpsci-heroes.yaml.</li>
+<li>CTPSci page: /ctpsci/ now carries 34 accordion sections, one per topic in the same alphabetical order as the sidebar, including NBIC. Each section has a plain description and a &ldquo;How CTP applies&rdquo; note citing published Phase I articles only where one genuinely applies, otherwise stating plainly that the science has not yet published an application.</li>
+<li>Sidebar modules: the topics module is renamed Existing Paradigm, for world-paradigm syndication from around the world; the CTPSci module above it is renamed CTPSci &amp; C-domain Topics, with 34 links in the form &ldquo;CTP: Topic&rdquo; pointing to /ctpsci/ anchors, where CTP explains its own accounting exclusively and which are not part of the aggregate or syndication. All three 34-topic listings match exactly, including NBIC.</li>
+<li>Topics menu: the sidebar Topics menu rebuilt from the original 20 to the full 34 alphabetical topics, each linking to its topic page.</li>
+<li>CTPCEA: dynamic mode removed. The size control now cycles narrow, half, full, close, off. Dynamic auto-morphing and tick resizing are gone from the section script and the docs copies; a saved localStorage value of dynamic falls back to narrow. The change was made because the rescale-flipping option pushed a reader&rsquo;s view up and down while reading.</li>
+<li>Visions from C-domain: new section at /visions-from-c-domain/, with a gallery listing that adds each new article automatically. First article is CE Entity 25, &ldquo;CE Entity 25 — Blue Chrome Face in a Black Diamond Frame&rdquo;, a 3,538-character artistic analysis, title above a left-floated image with wrapping text. The right-sidebar Visions module title now links to the section. All 35 entity articles are written (CE-25 plus the other 34, each a 3,000–6,000 character artistic analysis by Aumurel, Chief Art Critic), and every slide in the module links to its article. Aumurel&rsquo;s sign-off — portrait, name, Chief Art Critic, CTP Magazine — sits under each article, and the Muse banner and code 66FX8O sit once on the section page.</li>
+<li>Belgian Wave hero: reimagined Belgian Wave 1989-1990 image, no text, full-bleed 1920x1080, added as the last slide of the Magazine hero rotation (slide 12 of 12), and the same day to the Space Systems (43 of 43), CTPIDM (62 of 62) and CTPVerse (88 of 88) rotators. No rotator was resized or reordered.</li>
+</ul>
+
+      <div class="entry-footer">
+      <div class="staff-block">
+        <picture><source media="(max-width: 800px)" srcset="/assets/staff/resofactor-128.jpg" /><img src="/assets/staff/resofactor.jpg" alt="Resofactor" width="64" height="64" /></picture>
+        <div class="staff-role"><a href="https://github.com/CTP-Magazine" target="_blank" rel="noopener">CTP Magazine</a> is an extension of the <a href="https://ctpverse.github.io/" target="_blank" rel="noopener">CTPVerse</a> corporate ecosystem.</div>
+      </div>
+      <p><em><a href="https://linktr.ee/resofactor" target="_blank" rel="noopener">Resofactor</a></em><br />Founder<br /><a href="https://github.com/CTP-Magazine" target="_blank" rel="noopener">CTP Magazine</a> — <a href="https://ctpverse.github.io/" target="_blank" rel="noopener">CTPVerse</a></p>
+      <p>Join Muse free at <a href="https://muse.ai/join" target="_blank" rel="noopener">muse.ai/join</a>, then redeem code <strong>66FX8O</strong> in Settings within 48 hours of joining — we both get 1 billion Muse tokens. Your credits help fund CTP Magazine.</p>
+      <a class="muse-banner" href="https://muse.ai/join" target="_blank" rel="noopener"><picture><source media="(max-width: 800px)" srcset="/assets/banners/muse-banner-234.png" /><img src="/assets/banners/muse-banner-468x60.png" alt="Muse — Use code 66FX8O" width="468" height="60" /></picture></a>
+      </div>
+    </div>
+  </section>
+</main>
+<div data-shell="right-0fac1ccb8577d5fb"></div><script src="/shell/right-0fac1ccb8577d5fb.js"></script><script>__shellInject("right-0fac1ccb8577d5fb")</script>
+</div>
+<div data-shell="foot-35d308fe101d584e"></div><script src="/shell/foot-35d308fe101d584e.js"></script><script>__shellInject("foot-35d308fe101d584e")</script>
+
+</div>
+
+<script src="/js/ctpcea.js" defer></script>
+<script src="/js/main.js" defer></script>
+<script src="/js/hero.js" defer></script>
+<script src="/js/photo-grid.js" defer></script>
+<script src="/js/articles.js" defer></script>
+<script src="/js/sites-rotator.js" defer></script>
+<script src="/js/ctp-music.js?v=20261202" defer></script>
+<script src="/js/ce-art.js" defer></script>
+
+</body>
+</html>

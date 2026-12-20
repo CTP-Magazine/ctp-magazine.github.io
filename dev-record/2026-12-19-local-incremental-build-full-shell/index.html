@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" data-theme="eos" data-width="nuke">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="/assets/branding/ctp-magazine-1254x1254.png" />
+<script>(function(){try{var q=null;try{q=new URLSearchParams(window.location.search).get('width');}catch(e){}if(q==='full'||q==='nuke'){document.documentElement.setAttribute('data-width',q);return;}var w=localStorage.getItem('ctp-width');if(w==='full'||w==='nuke'){document.documentElement.setAttribute('data-width',w);}}catch(e){}})();</script>
+<script>(function(){try{var VALID=['ctp-phase-i','club-ctp-light','club-ctp-medium','club-ctp-medium-dark','club-ctp-dark','calamares','eos','eos-light','eos-medium','eos-medium-dark','eos-dark','space-cadet-light','space-cadet-medium','space-cadet-medium-dark','space-cadet-dark','founder','founder-light','founder-medium','founder-medium-dark','founder-dark','midnight-blue','midnight','ctpeteams','ctpeteams-ii','ctpenn','ctpenn-ii','tecknotronic-psy','tecknotronic-matrix','ctpix','cdomain-light','cdomain-medium','cdomain-medium-dark','cdomain-dark','cdomain-singularity','cdomain-singularity-light','cdomain-singularity-medium','cdomain-singularity-medium-dark','cdomain-singularity-dark','frey-light','frey-medium','frey-medium-dark','frey-dark','light','medium','dark','nuke-dark','matrix','amber','catppuccin','cerulean','synthwave','dracula','nord','cyberpunk','tokyonight','solarized','void-signal','plasma-field','cathode-green','deep-current','convergence','convergence-light','convergence-medium','convergence-medium-dark','convergence-dark','corporate','l-files-dark','l-files-white','l-files-ctp-light','l-files-ctp-medium','l-files-ctp-medium-dark','l-files-ctp-dark'];var t=localStorage.getItem('ctp-magazine-theme');if(t&&VALID.indexOf(t)>-1){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
+<title>Magazine rebuild format changed — local incremental build, full shell, no more full-site Hugo rebuilds — CTP Magazine</title>
+<meta name="description" content="CTP Magazine™ — Your Gateway into the C-domain. A daily-updating magazine portal curating space, astronomy, consciousness, near-death experiences, UFOs and UAPs from 624 verified feeds, by CTP Energy." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Orbitron:wght@700;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="/css/main.min.b10d41ca7cc84918fd9c2cf59def8de394c930df1b1cbaaec3093368d0b6fe7b.css" />
+
+
+<script src="/js/shell-inject.js"></script>
+</head>
+<body id="top">
+<div class="site-shell">
+<div data-shell="top-4fd5e8f9d1a22a5f"></div><script src="/shell/top-4fd5e8f9d1a22a5f.js"></script><script>__shellInject("top-4fd5e8f9d1a22a5f")</script>
+<div class="layout">
+<div data-shell="left-074f31dfc354de1a"></div><script src="/shell/left-074f31dfc354de1a.js"></script><script>__shellInject("left-074f31dfc354de1a")</script>
+<main class="col col-center">
+  <section class="module" aria-label="Magazine rebuild format changed — local incremental build, full shell, no more full-site Hugo rebuilds">
+    <div class="module-title">Magazine rebuild format changed — local incremental build, full shell, no more full-site Hugo rebuilds</div>
+    <div class="module-body">
+      <p class="art-note">December 19, 2026 · Dev Record</p>
+<h2>The problem</h2>
+<ul>
+<li>CTP Magazine passed 25,000 pages. Every push to the site repository triggered a complete Hugo rebuild of the whole site — about two hours — even when the change was one article batch or one data file. The site is built to reach hundreds of thousands of pages, so a full rebuild for every daily batch does not scale and is no longer the format.</li>
+<li>The rebuild lag compounded the image problem. Hundreds of articles sat imageless while builds queued, and the live index lagged behind what had already been pushed, so fixed articles did not appear fixed.</li>
+<li>December 19, 2026, the order was set permanently: Magazine is local build only. No pushes that trigger a full-site Hugo rebuild. New article batches are automated end to end so nobody has to deal with the build by hand every day.</li>
+</ul>
+<h2>Image parser and pipeline fix</h2>
+<ul>
+<li>The RSS/XML parser now preserves the source paragraph structure — paragraphs, breaks and block closers become real paragraph breaks, with spacing, punctuation, boilerplate and broken URLs cleaned automatically. No article is flattened into one wall of text.</li>
+<li>Every feed is licence-checked before use. Full text runs only where cleared; abstract-plus-link and excerpt-plus-link classes carry a 200-word ceiling for everyone else. The Magazine does not sell syndicated content, and material comes down on publisher request.</li>
+<li>Images must match the article topic. Public-domain, CC0 and NASA sources are tried first, a relevance gate rejects mismatched art, UFO/UAP articles take UFO/UAP or radar imagery only, and feed logos and generic pool images are rejected instead of published.</li>
+<li>Staged images go to the media repository first and every image URL is verified serving before any article references it. Images are never hotlinked from publishers.</li>
+<li>The article index is cumulative and merges as the union of the live index and the repository index, with a guard that aborts if entries or image count would drop. Deploy lag can no longer regress images that were already attached.</li>
+<li>December 19 run: 377 images attached and verified serving, imageless articles down from 486 to 102, index at 10,817 entries with 4,123 images. About 110 imageless articles remain in the local tree and continue through the automated backfill, newest first.</li>
+</ul>
+<h2>Local incremental pipeline</h2>
+<ul>
+<li>One local pipeline now runs the whole batch: fetch feeds, licence check, attach topic-matched images, build only new and changed pages, and stage only the changed built files with a manifest of paths, sizes and hashes.</li>
+<li>Page building is incremental by content hash. Unchanged pages are not rebuilt. The homepage reads the article index at runtime, so refreshing the index is the homepage update.</li>
+<li>Proven December 19: a one-time catch-up built 2,560 pages locally in 18.3 seconds, against about two hours for a full Hugo rebuild. A rerun built 0 changed pages — the pipeline is idempotent. A lockfile makes overlapping runs skip cleanly, and the index guards refuse any run that would shrink entries or images.</li>
+<li>Known limit, recorded plainly: topic and section listing pages and the sitemap are not regenerated per batch. Article pages and homepage cards are the daily surface. A template or menu change refreshes the shell and rebuilds locally in minutes, not hours.</li>
+</ul>
+<h2>Scheduled pushes stopped</h2>
+<ul>
+<li>The scheduled jobs that pushed the Magazine repository were stopped or rewritten local-only on December 19. The image pipeline schedule was disabled after its last push; the LinkedIn and analytics data refreshes now write locally only and push nothing.</li>
+<li>The repository&#x27;s own scheduled workflows — aggregate RSS feeds and fetch-feeds — were disabled through the API, with no push and no workflow file edit. Two in-flight full-site Hugo runs were cancelled the same way.</li>
+<li>The Hugo deploy workflow remains available for a deliberate manual deploy only. With Magazine pushes stopped, nothing scheduled can commit, push, or trigger a full-site rebuild.</li>
+</ul>
+<h2>The size blocker and the full shell</h2>
+<ul>
+<li>The first attempt to switch the site to a built-tree deploy was blocked on size, and the switch was not made. The local built tree measured 7.4GB across 27,212 files. The GitHub Pages published-site limit is 1GB.</li>
+<li>The weight is not article content. Hashtag pages (9,548 files, 3.7GB) and L-Files pages (12,907 files, 3.4GB) each repeat the same roughly 411KB page shell — left and right columns byte-identical on every page — around 0.5 to 1.4KB of actual center content. Minifying alone still left about 2.83GB.</li>
+<li>The decision, December 19: externalize the entire shell to one shared file. Article content stays server-rendered in each page; header, navigation and columns load from the shared shell. The slim tree measures about 315MB and scales to roughly 105,000 more articles before size is a question again — the durable format for a site heading to hundreds of thousands of pages.</li>
+</ul>
+<h2>Deploy format and automation</h2>
+<ul>
+<li>The deploy format is a legacy Pages built tree: a <code>gh-pages</code> branch carrying built files only. A batch deploys by pushing only the manifest&#x27;s changed files to that branch. No Hugo runs in the deploy path, the site address does not change, and the source stays untouched on the main branch.</li>
+<li>Automation runs the pipeline every six hours — fetch, licence check, images to the media repository verified serving, build changed pages only, deploy changed files only. Image capacity is 1,600 per day against roughly 300 new articles per day, so the imageless backlog drains and stays drained. Success is silent; failure reports plainly with counts.</li>
+<li>Rollback is recorded and one step: switch Pages back to the previous Actions configuration and verify live. The main branch is never touched by the new format.</li>
+</ul>
+<h2>Status at writing</h2>
+<ul>
+<li>Full-shell conversion and seeding of the built tree are in progress. The live switch happens only when the slim tree is verified complete — page count, hashes, key pages, article pages, data files and images checked, desktop and mobile.</li>
+<li>Until that verification lands, the live site is unchanged, batches stage locally, and nothing in this record is claimed live before proof.</li>
+</ul>
+    </div>
+  </section>
+  
+<div data-shell="right-0fac1ccb8577d5fb"></div><script src="/shell/right-0fac1ccb8577d5fb.js"></script><script>__shellInject("right-0fac1ccb8577d5fb")</script>
+</div>
+<div data-shell="foot-35d308fe101d584e"></div><script src="/shell/foot-35d308fe101d584e.js"></script><script>__shellInject("foot-35d308fe101d584e")</script>
+
+</div>
+
+<script src="/js/ctpcea.js" defer></script>
+<script src="/js/main.js" defer></script>
+<script src="/js/hero.js" defer></script>
+<script src="/js/photo-grid.js" defer></script>
+<script src="/js/articles.js" defer></script>
+<script src="/js/sites-rotator.js" defer></script>
+<script src="/js/ctp-music.js?v=20261202" defer></script>
+<script src="/js/ce-art.js" defer></script>
+
+</body>
+</html>

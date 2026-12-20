@@ -1,0 +1,74 @@
+/* CTPCEA — CTP Conscious Energy Activator. Docs-local copy of the strip
+   styles used on the main sites (CTP Magazine, CTP-EOS, CTP-PSY, CTPVerse).
+   Same 10 eye-slit strips, same toggle + arrows, same 10s rotator.
+   Scoped under .ctp-site-chrome so these rules cannot touch mdBook's own
+   book styles. The strip images live in the docs' own assets:
+   docs/src/assets/ctpcea/ (built to docs/book/assets/ctpcea/). */
+.ctp-site-chrome .ctpcea { position: relative; width: 100%; aspect-ratio: 1920 / 231; overflow: hidden; background: #000; }
+.ctp-site-chrome .ctpcea.is-off { display: none; }
+.ctp-site-chrome .ctpcea-slide { position: absolute; inset: 0; opacity: 0; transition: opacity 1.2s ease; pointer-events: none; }
+.ctp-site-chrome .ctpcea-slide.is-active { opacity: 1; pointer-events: auto; }
+.ctp-site-chrome .ctpcea-slide.is-leaving { opacity: 0; }
+.ctp-site-chrome .ctpcea-slide picture, .ctp-site-chrome .ctpcea-slide img { display: block; width: 100%; height: 100%; }
+.ctp-site-chrome .ctpcea-slide img { object-fit: cover; object-position: center; }
+.ctp-site-chrome .ctpcea-arrow { position: absolute; top: 6px; transform: none; z-index: 3;
+  background: rgba(0,0,0,.45); color: #fff; border: 1px solid rgba(255,255,255,.35);
+  width: 34px; height: 44px; min-height: 44px; padding: 0; font-size: 20px; line-height: 1;
+  cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.ctp-site-chrome .ctpcea-arrow:hover { background: rgba(0,0,0,.7); }
+.ctp-site-chrome .ctpcea-arrow:focus-visible { outline: 2px solid #5ed4ff; outline-offset: 2px; }
+.ctp-site-chrome .ctpcea-prev { left: 6px; }
+.ctp-site-chrome .ctpcea-next { right: 6px; }
+.ctp-site-chrome .ctpcea-toggle { background: rgba(255,255,255,.14); color: #ffffff; border: 1px solid rgba(255,255,255,.30);
+  font-family: "Rajdhani", sans-serif; font-weight: 700; font-size: 14px; letter-spacing: 1px;
+  text-transform: uppercase; padding: 6px 14px; min-height: 36px; cursor: pointer; }
+.ctp-site-chrome .ctpcea-toggle:hover { background: rgba(255,255,255,.24); }
+.ctp-site-chrome .ctpcea-toggle.is-off { opacity: .55; }
+@media (prefers-reduced-motion: reduce){ .ctp-site-chrome .ctpcea-slide { transition: none; } }
+@media (max-width: 700px){
+  .ctp-site-chrome .ctpcea-arrow { width: 28px; height: 36px; min-height: 36px; font-size: 16px; }
+}
+/* Size cycle (CTPCEA button): narrow is the default slit above — untouched.
+   Half is 2x the slit height, full is 4x. The strip images are the real
+   half/full bands cropped from the same OIG source as the slit, so the
+   taller states reveal real content, never a zoom of the slit. */
+.ctp-site-chrome .ctpcea { container-type: inline-size; }
+.ctp-site-chrome .ctpcea.is-half { aspect-ratio: 1920 / 462; }
+.ctp-site-chrome .ctpcea.is-full { aspect-ratio: 1920 / 924; }
+.ctp-site-chrome .ctpcea { transition: aspect-ratio .35s ease; }
+/* CTP Magazine lockup on the half and full states only, lower right.
+   Locked format: Orbitron CTP over MAGAZINE, both lines sharing the same
+   left/right ink guides, thin rule between spanning the same guides,
+   small Arial TM above the rule at the right edge. White lettering.
+   Hidden on the narrow slit — narrow is untouched.
+   The lockup scales proportionally with the strip via container-relative
+   units (no transform scale): the brand font-size is set in cqw, half and
+   full being different cqw values of the same lockup. Ink guides are
+   enforced by construction from measured Orbitron metrics — CTP 900 has
+   69.03px ink @30px with 1.68px left / 0.45px right bearings, MAGAZINE 700
+   has 65.58px ink @11px with 0.62px left bearing: MAGAZINE letter-spacing
+   0.0448em makes its ink exactly as wide as CTP's, and a 0.0967em left
+   margin lines its ink left edge up with CTP's, so both lines share the
+   same left and right ink guides at every size. The rule is trimmed by
+   the same bearings so it spans exactly the ink. */
+.ctp-site-chrome .ctpcea-brand { display: none; position: absolute; right: 16px; bottom: 14px; z-index: 4;
+  color: #fff; text-align: left; pointer-events: none;
+  font-size: 30px;
+  font-size: clamp(18.6px, 2.5424cqw, 30px);
+  width: 2.372em; }
+.ctp-site-chrome .ctpcea.is-half .ctpcea-brand, .ctp-site-chrome .ctpcea.is-full .ctpcea-brand { display: block; }
+.ctp-site-chrome .ctpcea.is-full .ctpcea-brand { font-size: 40.5px;
+  font-size: clamp(25.5px, 3.4322cqw, 40.5px); }
+.ctp-site-chrome .ctpcea-brand-top { font-family: "Orbitron", sans-serif; font-weight: 900; font-size: 1em;
+  line-height: 1; letter-spacing: 0; color: #fff; text-shadow: 0 1px 5px rgba(0,0,0,.65); }
+.ctp-site-chrome .ctpcea-brand-mid { position: relative; margin: 0.3333em 0 0.1667em; font-size: 1em; }
+.ctp-site-chrome .ctpcea-brand-rule { height: 1px; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.6);
+  margin-left: 0.056em; margin-right: 0.015em; }
+.ctp-site-chrome .ctpcea-brand-tm { position: absolute; right: 0.0562em; bottom: 0.375em; font-family: Arial, sans-serif;
+  font-size: 0.2667em; line-height: 1; letter-spacing: 0; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.65); }
+.ctp-site-chrome .ctpcea-brand-bot { font-family: "Orbitron", sans-serif; font-weight: 700; font-size: 0.3667em;
+  line-height: 1; letter-spacing: 0.0448em; margin-left: 0.0967em; color: #fff; text-shadow: 0 1px 5px rgba(0,0,0,.65); }
+/* Mobile: smaller corner offset; the clamp floors keep the lockup legible. */
+@media (max-width: 700px){
+  .ctp-site-chrome .ctpcea-brand { right: 10px; bottom: 10px; }
+}

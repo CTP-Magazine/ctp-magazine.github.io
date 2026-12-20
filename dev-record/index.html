@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en" data-theme="eos" data-width="nuke">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="/assets/branding/ctp-magazine-1254x1254.png" />
+<script>(function(){try{var q=null;try{q=new URLSearchParams(window.location.search).get('width');}catch(e){}if(q==='full'||q==='nuke'){document.documentElement.setAttribute('data-width',q);return;}var w=localStorage.getItem('ctp-width');if(w==='full'||w==='nuke'){document.documentElement.setAttribute('data-width',w);}}catch(e){}})();</script>
+<script>(function(){try{var VALID=['ctp-phase-i','club-ctp-light','club-ctp-medium','club-ctp-medium-dark','club-ctp-dark','calamares','eos','eos-light','eos-medium','eos-medium-dark','eos-dark','space-cadet-light','space-cadet-medium','space-cadet-medium-dark','space-cadet-dark','founder','founder-light','founder-medium','founder-medium-dark','founder-dark','midnight-blue','midnight','ctpeteams','ctpeteams-ii','ctpenn','ctpenn-ii','tecknotronic-psy','tecknotronic-matrix','ctpix','cdomain-light','cdomain-medium','cdomain-medium-dark','cdomain-dark','cdomain-singularity','cdomain-singularity-light','cdomain-singularity-medium','cdomain-singularity-medium-dark','cdomain-singularity-dark','frey-light','frey-medium','frey-medium-dark','frey-dark','light','medium','dark','nuke-dark','matrix','amber','catppuccin','cerulean','synthwave','dracula','nord','cyberpunk','tokyonight','solarized','void-signal','plasma-field','cathode-green','deep-current','convergence','convergence-light','convergence-medium','convergence-medium-dark','convergence-dark','corporate','l-files-dark','l-files-white','l-files-ctp-light','l-files-ctp-medium','l-files-ctp-medium-dark','l-files-ctp-dark'];var t=localStorage.getItem('ctp-magazine-theme');if(t&&VALID.indexOf(t)>-1){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
+<title>Dev Record — CTP Magazine</title>
+<meta name="description" content="CTP Magazine™ — Your Gateway into the C-domain. A daily-updating magazine portal curating space, astronomy, consciousness, near-death experiences, UFOs and UAPs from 624 verified feeds, by CTP Energy." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Orbitron:wght@700;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="/css/main.min.b10d41ca7cc84918fd9c2cf59def8de394c930df1b1cbaaec3093368d0b6fe7b.css" />
+
+
+<script src="/js/shell-inject.js"></script>
+</head>
+<body id="top">
+<div class="site-shell">
+<div data-shell="top-4fd5e8f9d1a22a5f"></div><script src="/shell/top-4fd5e8f9d1a22a5f.js"></script><script>__shellInject("top-4fd5e8f9d1a22a5f")</script>
+<div class="layout">
+<div data-shell="left-074f31dfc354de1a"></div><script src="/shell/left-074f31dfc354de1a.js"></script><script>__shellInject("left-074f31dfc354de1a")</script>
+<main class="col col-center">
+  <section class="module" aria-label="Dev Record">
+    <div class="module-title">Dev Record</div>
+    <div class="module-body">
+      <p>Dev Record is the flat technical record of CTP Magazine development — what changed, when, and what it is now. One entry per significant day or milestone, from the start of the project. No commentary, no editorial: just the record.</p>
+
+      
+      <article class="article-card">
+        <div class="a-meta">December 19, 2026</div>
+        <h3><a href="/dev-record/2026-12-19-local-incremental-build-full-shell/">Magazine rebuild format changed — local incremental build, full shell, no more full-site Hugo rebuilds</a></h3>
+        <p>CTP Magazine stops rebuilding the whole site for every article batch: images and articles are fetched, licence-checked, imaged and built locally, only new and changed pages are built and deployed, the repeated page shell is externalized to one shared file, and the site moves to a legacy Pages built tree. Full-shell conversion and seeding are in progress; the live switch happens only when the slim tree is verified complete.</p>
+        <a class="a-more" href="/dev-record/2026-12-19-local-incremental-build-full-shell/">Read the record</a>
+      </article>
+      
+      <article class="article-card">
+        <div class="a-meta">December 13, 2026</div>
+        <h3><a href="/dev-record/2026-12-13-expanded-visions-credits-gallery/">Expanded Visions photo credits, sidebar reorder, and the articles gallery</a></h3>
+        <p>Every Expanded Visions slide now credits its StockCake source page, the right sidebar runs Visions from C-domain, Magazine Status, Expanded Visions, and a 104-article Aumurel gallery is being built for the collection.</p>
+        <a class="a-more" href="/dev-record/2026-12-13-expanded-visions-credits-gallery/">Read the record</a>
+      </article>
+      
+      <article class="article-card">
+        <div class="a-meta">December 11, 2026</div>
+        <h3><a href="/dev-record/2026-12-11-linkedin-oauth-magazine-page/">LinkedIn OAuth for the Magazine company page</a></h3>
+        <p>LinkedIn posting is set up for the CTP Magazine company page (147073573), so Magazine content now goes to LinkedIn: OAuth completed for the Magazine app (266843158), access token active with a two-month life, refresh token good for about a year, posting scopes confirmed, token stored in secure storage, and a LinkedIn API connector built for future posts. A first test post went out and was taken down the same day — it was FIN-DSP content, not Magazine content.</p>
+        <a class="a-more" href="/dev-record/2026-12-11-linkedin-oauth-magazine-page/">Read the record</a>
+      </article>
+      
+      <article class="article-card">
+        <div class="a-meta">December 11, 2026</div>
+        <h3><a href="/dev-record/2026-12-11-linkedin-api-integration/">LinkedIn API integration — Magazine posts go out through the API</a></h3>
+        <p>The Magazine now posts to LinkedIn through its own API integration: a LinkedIn connector (custom.linkedin) built on the stored OAuth token, with post, delete and read operations, and the first Magazine post published through it. Also this week: five Singularity themes rolled out, feeds expanded to 544, articles.json reached 1,779, and the image backfill is in progress.</p>
+        <a class="a-more" href="/dev-record/2026-12-11-linkedin-api-integration/">Read the record</a>
+      </article>
+      
+      <article class="article-card">
+        <div class="a-meta">December 8, 2026</div>
+        <h3><a href="/dev-record/2026-12-08-topic-browser-ctpsci-visions-overhaul/">Topic browser, CTPSci section and hero rotator, 34-topic sidebar, CTPCEA four-mode cycle, Visions from C-domain</a></h3>
+        <p>Browse the Topics module live on the homepage and every topic page; CTPSci gets a 34-section page, a CTP:-prefixed sidebar module and a hero rotator with the three-orbs image; sidebar topics menu rebuilt from 20 to the full 34 alphabetical topics; Existing Paradigm renamed for world-paradigm syndication; CTPCEA dynamic mode removed, cycle now narrow, half, full, close, off; Visions from C-domain opens as a section with its first article, CE Entity 25; Belgian Wave hero added to the rotation.</p>
+        <a class="a-more" href="/dev-record/2026-12-08-topic-browser-ctpsci-visions-overhaul/">Read the record</a>
+      </article>
+      
+      <article class="article-card">
+        <div class="a-meta">December 7, 2026</div>
+        <h3><a href="/dev-record/2026-12-07-feed-expansion-aggregator-launch/">Feed expansion to 359 sources and aggregator run; Tags module, L-Files mobile fix, cabin hero, photo grid, green UFO lead</a></h3>
+        <p>139 new RSS feeds added (220 to 359) across new and existing sections, including Linux and Open Source, Psychology and Neuroscience, and Medicine and Biotechnology; aggregator runs bring syndicated pages from 760 to 1076. Tags module restyled to News by Subject and moved to the bottom of the right sidebar. L-Files mobile wrapper fix. Space Systems cabin hero added to the rotation. Rotating photo grid and green UFO lead hero live.</p>
+        <a class="a-more" href="/dev-record/2026-12-07-feed-expansion-aggregator-launch/">Read the record</a>
+      </article>
+      
+      <article class="article-card">
+        <div class="a-meta">December 6, 2026</div>
+        <h3><a href="/dev-record/2026-12-06-rebrand-nav-manual/">Rebrand, nav and Site Manual: new org logo and banner, top-bar and sidebar wiring, UFOs &amp; UAPs (CTPcraft)</a></h3>
+        <p>New CTP Magazine org logo (v7 lockup, dark) and Earth banner across all 12 CTPVerse sites; top nav and sidebar rewired around the Site Manual; the UFOs &amp; UAPs topic renamed to UFOs &amp; UAPs (CTPcraft); Tags module rebuilt to all 20 topics, alphabetized.</p>
+        <a class="a-more" href="/dev-record/2026-12-06-rebrand-nav-manual/">Read the record</a>
+      </article>
+      
+      <article class="article-card">
+        <div class="a-meta">December 6, 2026</div>
+        <h3><a href="/dev-record/2026-12-06-syndication-audit-relevance-gate/">Image pipeline overhaul: hook, relevance gate, retry and fallback</a></h3>
+        <p>Three image-pipeline implementations: automatic image attachment at publish, a deterministic relevance gate, and retry, cap and feed-image fallback. Full syndication audit and duplicate cleanup.</p>
+        <a class="a-more" href="/dev-record/2026-12-06-syndication-audit-relevance-gate/">Read the record</a>
+      </article>
+      
+      <article class="article-card">
+        <div class="a-meta">December 4, 2026</div>
+        <h3><a href="/dev-record/2026-12-04-twenty-topics/">Twenty topics: 14 new sections, 129 feeds</a></h3>
+        <p>Magazine expands from 6 to 20 topics; feed list grows from 114 to 129 verified RSS feeds; 357 syndicated pages.</p>
+        <a class="a-more" href="/dev-record/2026-12-04-twenty-topics/">Read the record</a>
+      </article>
+      
+      <article class="article-card">
+        <div class="a-meta">December 4, 2026</div>
+        <h3><a href="/dev-record/2026-12-04-heroes-ctpcea/">Topic heroes restructured, CTPCEA live, Club CTP nav</a></h3>
+        <p>Heroes moved to per-topic folders with four replaced; CTPCEA live below the masthead; Club CTP last in the nav; CTP Ads and sites rotator updated.</p>
+        <a class="a-more" href="/dev-record/2026-12-04-heroes-ctpcea/">Read the record</a>
+      </article>
+      
+      <article class="article-card">
+        <div class="a-meta">December 4, 2026</div>
+        <h3><a href="/dev-record/2026-12-04-music-fallback/">Music player fallback, pagination and list controls</a></h3>
+        <p>CTP Music player fallback live; article list fills the page automatically, with labelled search and List/Grid toggles.</p>
+        <a class="a-more" href="/dev-record/2026-12-04-music-fallback/">Read the record</a>
+      </article>
+      
+      <article class="article-card">
+        <div class="a-meta">November 30, 2026</div>
+        <h3><a href="/dev-record/2026-11-30-record-to-date/">Magazine record to date</a></h3>
+        <p>Hugo conversion, 57 themes, syndication live on 114 feeds, Substack onboarding.</p>
+        <a class="a-more" href="/dev-record/2026-11-30-record-to-date/">Read the record</a>
+      </article>
+      
+    </div>
+  </section>
+</main>
+<div data-shell="right-0fac1ccb8577d5fb"></div><script src="/shell/right-0fac1ccb8577d5fb.js"></script><script>__shellInject("right-0fac1ccb8577d5fb")</script>
+</div>
+<div data-shell="foot-35d308fe101d584e"></div><script src="/shell/foot-35d308fe101d584e.js"></script><script>__shellInject("foot-35d308fe101d584e")</script>
+
+</div>
+
+<script src="/js/ctpcea.js" defer></script>
+<script src="/js/main.js" defer></script>
+<script src="/js/hero.js" defer></script>
+<script src="/js/photo-grid.js" defer></script>
+<script src="/js/articles.js" defer></script>
+<script src="/js/sites-rotator.js" defer></script>
+<script src="/js/ctp-music.js?v=20261202" defer></script>
+<script src="/js/ce-art.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-theme="eos" data-width="nuke">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="/assets/branding/ctp-magazine-1254x1254.png" />
+<script>(function(){try{var q=null;try{q=new URLSearchParams(window.location.search).get('width');}catch(e){}if(q==='full'||q==='nuke'){document.documentElement.setAttribute('data-width',q);return;}var w=localStorage.getItem('ctp-width');if(w==='full'||w==='nuke'){document.documentElement.setAttribute('data-width',w);}}catch(e){}})();</script>
+<script>(function(){try{var VALID=['ctp-phase-i','club-ctp-light','club-ctp-medium','club-ctp-medium-dark','club-ctp-dark','calamares','eos','eos-light','eos-medium','eos-medium-dark','eos-dark','space-cadet-light','space-cadet-medium','space-cadet-medium-dark','space-cadet-dark','founder','founder-light','founder-medium','founder-medium-dark','founder-dark','midnight-blue','midnight','ctpeteams','ctpeteams-ii','ctpenn','ctpenn-ii','tecknotronic-psy','tecknotronic-matrix','ctpix','cdomain-light','cdomain-medium','cdomain-medium-dark','cdomain-dark','cdomain-singularity','cdomain-singularity-light','cdomain-singularity-medium','cdomain-singularity-medium-dark','cdomain-singularity-dark','frey-light','frey-medium','frey-medium-dark','frey-dark','light','medium','dark','nuke-dark','matrix','amber','catppuccin','cerulean','synthwave','dracula','nord','cyberpunk','tokyonight','solarized','void-signal','plasma-field','cathode-green','deep-current','convergence','convergence-light','convergence-medium','convergence-medium-dark','convergence-dark','corporate','l-files-dark','l-files-white','l-files-ctp-light','l-files-ctp-medium','l-files-ctp-medium-dark','l-files-ctp-dark'];var t=localStorage.getItem('ctp-magazine-theme');if(t&&VALID.indexOf(t)>-1){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
+<title>Feed expansion to 359 sources and aggregator run; Tags module, L-Files mobile fix, cabin hero, photo grid, green UFO lead — CTP Magazine</title>
+<meta name="description" content="CTP Magazine™ — Your Gateway into the C-domain. A daily-updating magazine portal curating space, astronomy, consciousness, near-death experiences, UFOs and UAPs from 624 verified feeds, by CTP Energy." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Orbitron:wght@700;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="/css/main.min.b10d41ca7cc84918fd9c2cf59def8de394c930df1b1cbaaec3093368d0b6fe7b.css" />
+
+
+<script src="/js/shell-inject.js"></script>
+</head>
+<body id="top">
+<div class="site-shell">
+<div data-shell="top-4fd5e8f9d1a22a5f"></div><script src="/shell/top-4fd5e8f9d1a22a5f.js"></script><script>__shellInject("top-4fd5e8f9d1a22a5f")</script>
+<div class="layout">
+<div data-shell="left-074f31dfc354de1a"></div><script src="/shell/left-074f31dfc354de1a.js"></script><script>__shellInject("left-074f31dfc354de1a")</script>
+<main class="col col-center">
+  <section class="module" aria-label="Feed expansion to 359 sources and aggregator run; Tags module, L-Files mobile fix, cabin hero, photo grid, green UFO lead">
+    <div class="module-title">Feed expansion to 359 sources and aggregator run; Tags module, L-Files mobile fix, cabin hero, photo grid, green UFO lead</div>
+    <div class="module-body">
+      <p class="art-note">December 7, 2026 · Dev Record</p>
+      <ul>
+<li>Feed list: rss-feeds.md grows from 220 to 359 verified feeds — 139 added in one day. 109 researched feeds (Space, UFO, Consciousness, Physics, General Science, Health, Mindfulness, Spirituality, Nature, Environment, Tech and AI, Archaeology, Paranormal, Energy, Oceans, Futurism, Philosophy, Arts, NBIC), 3 Nature journal exceptions (Machine Intelligence, Biotechnology, Nanotechnology, filed under NBIC), 21 Linux and Open Source feeds (16 distro news feeds plus 5 DistroWatch feeds, a new section), 5 further Nature journals (Biomedical Engineering, Human Behaviour, Scientific Reports Psychology and Neuroscience, Medicine), and Astronomy Picture of the Day (APOD).</li>
+<li>New sections: Linux and Open Source (§25), Psychology and Neuroscience (§26), Medicine and Biotechnology (§27). GenomeWeb explicitly not added — its terms restrict even displaying headlines.</li>
+<li>Clearance: full text allowed 44 (including Scientific Reports Psychology and Neuroscience, CC-BY 4.0, and APOD public-domain items only), abstract plus link 8, excerpt plus link 307. All other new feeds are excerpt plus link only.</li>
+<li>APOD filter: tools/fetch-feeds.py filters the APOD feed on apod:copyright and apod:credit and keeps public-domain items only (NASA, ESA, or public-domain credits); privately-held images are dropped. Verified on the live feed: 10 of 30 items kept, 20 dropped.</li>
+<li>Fetcher wiring: sections 25, 26 and 27 added to SECTION_GROUP, GROUP_ORDER and GROUP_TITLES in tools/fetch-feeds.py so the fetcher reads them; the fetcher now parses all 359 feeds.</li>
+<li>Aggregator runs: three local runs of tools/fetch-feeds.py (the scheduled workflow&rsquo;s commit step is failing, so the fetch ran locally and the pages were pushed directly). Syndicated pages grow from 760 to 1076; articles.json rebuilt from 759 to 1076 entries, 935 with images. The full 359-feed run stalled on a slow feed after about 40 minutes, so the 30 newest feeds were fetched in a targeted run (tools/fetch-targeted-dec7.py): 30 of 30 feeds succeeded, 0 failed, 90 pages written, 79 images attached.</li>
+<li>Tags module: the existing Tags module was restyled and moved to the bottom of the right sidebar, retitled &ldquo;News by Subject&rdquo;. The cloud is built at Hugo build time from articles.json, sized by topic count, every tag linking to its topic page with a hover count.</li>
+<li>L-Files mobile wrapper fix: html and body overflow-x clip, global image and iframe max-width 100%, module min-width 0, status table fixed layout with wrapping cells, widget max-width 100%, L-Files toolbar and item min-width 0, item links wrap anywhere, grid minmax uses min(260px, 100%).</li>
+<li>Space Systems cabin hero: the CTP Space Systems craft-interior cabin image added as slide 3 of the Magazine hero rotation (after paperboy, before the Cosmo disc), linking to ctp-space-systems.github.io, with desktop and mobile crops.</li>
+<li>Rotating photo grid: the Magazine homepage photo grid now rotates each cell on its own independent random timer (9 to 22 seconds), fade plus rotate and scale, pool of article images plus hero images, pausing when the tab is hidden, instant swap for reduced motion.</li>
+<li>Green UFO lead hero: the green-tinted disc craft over palm trees is the lead hero slide on the Magazine, Space Systems, and CTPIDM, with desktop and mobile crops.</li>
+</ul>
+
+      <div class="entry-footer">
+      <div class="staff-block">
+        <picture><source media="(max-width: 800px)" srcset="/assets/staff/resofactor-128.jpg" /><img src="/assets/staff/resofactor.jpg" alt="Resofactor" width="64" height="64" /></picture>
+        <div class="staff-role"><a href="https://github.com/CTP-Magazine" target="_blank" rel="noopener">CTP Magazine</a> is an extension of the <a href="https://ctpverse.github.io/" target="_blank" rel="noopener">CTPVerse</a> corporate ecosystem.</div>
+      </div>
+      <p><em><a href="https://linktr.ee/resofactor" target="_blank" rel="noopener">Resofactor</a></em><br />Founder<br /><a href="https://github.com/CTP-Magazine" target="_blank" rel="noopener">CTP Magazine</a> — <a href="https://ctpverse.github.io/" target="_blank" rel="noopener">CTPVerse</a></p>
+      <p>Join Muse free at <a href="https://muse.ai/join" target="_blank" rel="noopener">muse.ai/join</a>, then redeem code <strong>66FX8O</strong> in Settings within 48 hours of joining — we both get 1 billion Muse tokens. Your credits help fund CTP Magazine.</p>
+      <a class="muse-banner" href="https://muse.ai/join" target="_blank" rel="noopener"><picture><source media="(max-width: 800px)" srcset="/assets/banners/muse-banner-234.png" /><img src="/assets/banners/muse-banner-468x60.png" alt="Muse — Use code 66FX8O" width="468" height="60" /></picture></a>
+      </div>
+    </div>
+  </section>
+</main>
+<div data-shell="right-0fac1ccb8577d5fb"></div><script src="/shell/right-0fac1ccb8577d5fb.js"></script><script>__shellInject("right-0fac1ccb8577d5fb")</script>
+</div>
+<div data-shell="foot-35d308fe101d584e"></div><script src="/shell/foot-35d308fe101d584e.js"></script><script>__shellInject("foot-35d308fe101d584e")</script>
+
+</div>
+
+<script src="/js/ctpcea.js" defer></script>
+<script src="/js/main.js" defer></script>
+<script src="/js/hero.js" defer></script>
+<script src="/js/photo-grid.js" defer></script>
+<script src="/js/articles.js" defer></script>
+<script src="/js/sites-rotator.js" defer></script>
+<script src="/js/ctp-music.js?v=20261202" defer></script>
+<script src="/js/ce-art.js" defer></script>
+
+</body>
+</html>
