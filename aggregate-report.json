@@ -1,19 +1,13 @@
 {
-  "generated": "2026-12-19T16:14:31.814115+00:00",
-  "date_checked": "2026-12-19",
+  "generated": "2026-12-20T02:45:39.377801+00:00",
+  "date_checked": "2026-12-20",
   "feeds_total": 772,
-  "feeds_succeeded": 682,
+  "feeds_succeeded": 685,
   "feeds_failed": [
     {
       "num": 17,
       "feed": "Space Daily",
       "url": "https://www.spacedaily.com/rss/",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "num": 31,
-      "feed": "arXiv — Astrophysics (all)",
-      "url": "http://arxiv.org/rss/astro-ph",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
@@ -77,6 +71,12 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
+      "num": 227,
+      "feed": "NRAO News",
+      "url": "https://public.nrao.edu/news/feed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
       "num": 246,
       "feed": "Symmetry Magazine",
       "url": "https://www.symmetrymagazine.org/feed",
@@ -125,27 +125,9 @@
       "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
-      "num": 362,
-      "feed": "JAXA Press (English)",
-      "url": "https://global.jaxa.jp/rss/press.rdf",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "num": 381,
-      "feed": "arXiv — Computer Science, Computation and Language (cs.CL)",
-      "url": "https://arxiv.org/rss/cs.CL",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
       "num": 382,
       "feed": "arXiv — Computer Science, Robotics (cs.RO)",
       "url": "https://arxiv.org/rss/cs.RO",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "num": 383,
-      "feed": "arXiv — Computer Science, Cryptography and Security (cs.CR)",
-      "url": "https://arxiv.org/rss/cs.CR",
       "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
@@ -545,96 +527,87 @@
       "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
-  "items_fetched": 11549,
-  "duplicates_removed": 365,
-  "near_duplicates_removed": 9,
+  "items_fetched": 11557,
+  "duplicates_removed": 364,
+  "near_duplicates_removed": 8,
   "near_duplicate_groups": [
     {
-      "kept_title": "Every Free Game Released On The Epic Games Store (December 2026)",
-      "kept_feed": "GameRant",
-      "kept_link": "https://gamerant.com/epic-games-store-free-games-list/",
-      "dropped_title": "Epic Games Store: Every Free Game In The 2026 Holiday Sale",
-      "dropped_feed": "TheGamer",
-      "dropped_link": "https://www.thegamer.com/every-free-game-epic-games-stores-2026-holiday-sale/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Lithuania: Parked Ryanair jet hit by cigarette-smuggling balloon",
+      "kept_title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
       "kept_feed": "Deutsche Welle (all)",
-      "kept_link": "https://www.dw.com/en/lithuania-parked-ryanair-jet-hit-by-cigarette-smuggling-balloon/a-80266622?maca=en-rss-en-all-1573-xml-mrss",
-      "dropped_title": "Lithuania: Parked Ryanair jet hit by cigarette-smuggling balloon",
+      "kept_link": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-xml-mrss",
+      "dropped_title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
       "dropped_feed": "Deutsche Welle Top Stories",
-      "dropped_link": "https://www.dw.com/en/lithuania-parked-ryanair-jet-hit-by-cigarette-smuggling-balloon/a-80266622?maca=en-rss-en-top-1022-xml-mrss",
+      "dropped_link": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-top-1022-xml-mrss",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "FDA clears cancer blood test, but does it save lives?",
-      "kept_feed": "Deutsche Welle (all)",
-      "kept_link": "https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-all-1573-xml-mrss",
-      "dropped_title": "FDA clears cancer blood test, but does it save lives?",
-      "dropped_feed": "Deutsche Welle Top Stories",
-      "dropped_link": "https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-top-1022-xml-mrss",
+      "kept_title": "Powerful Christmas week storm threatens holiday travel for millions with snow, severe storms and flooding - FOX Weather",
+      "kept_feed": "Google News — extreme weather",
+      "kept_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3FPay1RWmZEcms0RUpPcFFIVW9mMXF5cTE4a0ZVQ0RGR1oxZEYzZnJIdFR2V3lGQXdjQTk0N0lucGFPOEV6Ym1TZThoN1IzbFJUbWc1bzZSTGVOd2RMZjVUMFZ1MExnWkhDM2NzRDloeENhaHVMczktTWxNbWFwclFFcENwVlQxc1NKU0V0QUQ0YVJ6RW5ORE5iZ2dFTVZLa2hXZlpR0gGrAUFVX3lxTFBUWXpFYXNtd1JBNFNPWld4dlR6SGhTYlRFU3d6YndwUHVyNW9aR0doU1RsZ1ROUVlxZ0hnS09SbWhfOV8zS3B5S2hjb2g4Um9ZSS1nS0FFSWE3bXlOdjRiNzdRcWZhd0MtRmxhUWtBb0ktZU9GUFV3MGNySmZ4UURrVHZUVnpfRDBONHhWRG85SE9Gc0tVeXQycVA3TjluU1FuZjRVTml2MTdGYw?oc=5",
+      "dropped_title": "A coming storm system could impact preholiday travel: See a day-by-day forecast - The Washington Post",
+      "dropped_feed": "Google News — extreme weather",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUXo1Qi1WRzlqZTk0eXZDWERyaTNkN0U4SkROZ2tGWmtRQ1JrbzV3QTBtVHd2UmxjbWVnSEJWUjdoT1J3RGxqTmFKWllLNXlxdDBiUDY2NTZDbEZQdWFBYnVaMno3cUYwWUFOMnZKNTMwajBUZTA3X0xxYVZmbUVfcTI1T1pnWnNYN1ZKV2MzOU5nZTdtTEhaUXpTM3VydGtwTUxzcGxEZVF5dlU?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Aquarius astrological prediction for December 20, 2026: A bold decision may turn restlessness into focused effort | Astrology - Hindustan Times",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeUUtS3dyYzl2YjhHS2sydXItb0wwV0pGMHNXd3QzUnRwaWhINDlVYXZVXzMzNEZUbzFtTFZGdTZEMEJuYUwwY2M1dFNLSk53VG1La28tbXJYZ2hrX3RwWlhrSklnYUFVM05SbTdwMGs5akJVTXpTbFRmOEVDalhsYlpuUWt1Z1F0a3VsZ3B0SHJuSUNHXzg2aEUzRkdDaHJBbHRnUi1MX2hEZEJtdm95UjlxejRMbWpuVXFjQ1Q1VlAyVDDSAcgBQVVfeXFMTnZVMWh1SGtHNnQ0YjZKWXNoQkdEYUozeXl6TnZRQ01YZTFEdjV3LUE5ejFDYVNGcE9WRTltY19CVzdPWVA3elhpSzIzVTRYd2VWbEJIdWs1TVktUGJLMF8ySWVsbUFrWTJTeG83TzJzYzV3cUF5NTBSanFxVnAzMW81UmtMN1h3OEhSbGxNTFdDYWRLQ2RKeXVnTEpsMmVjbzJ1VGJFNWs4U3VmSWZ6aFNmTHN4RXNpSnl6Si1jaDN0ZmliVlk1U0g?oc=5",
+      "dropped_title": "Virgo astrological prediction for December 20, 2026: Familiar work may feel steadier, but small worries could weigh heavily | Astrology - Hindustan Times",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZThPb0o4aW9tT092TmhjZjFfdW42UWtHQlJpaEVuWmppaFZiT2RYU3pSdTBETFR2SVc5S1RMalJwNG44dzBXSjMtcWhXNnY5U1lfVEFXc0FoYUJXTWlCamR6WWl2R2k4N3RIcVVBQ0FucVJmZVkxZUoteGNrNnA1cVBxa2Y2SENHbjU1a1VGLUJQRnA3QXo3OXBPdWFzd2JPdVlUWEFPMlp6YUVMdk9JU1dsTGljUmtlVzRGNEJnd9IBxAFBVV95cUxPbHpqaFc5NlJmTm80d2pxRDZoQ3pablZtQ2xFRFRwY2trejhoUnBnSm5ZcWxwTjJsMGdRSXJLZ0dhOFJ4QzExQWhYZmxOd2dSSXd3MTN0Rllrd2lmZEk3d25yMi1LN1ByTTl0WVJaMTJ0SVJiQmJaaVZBNUJlMHl6Zkg3S2tPeDhsRzhjU2lzaFI1YzR0a1JwbUkwb2ZvV0pUYXhOQ3RlaFFMQkxpU21NYU9ZNnNtOVgyc3k1NVRqSTVwUXZf?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Aquarius astrological prediction for December 20, 2026: A bold decision may turn restlessness into focused effort | Astrology - Hindustan Times",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeUUtS3dyYzl2YjhHS2sydXItb0wwV0pGMHNXd3QzUnRwaWhINDlVYXZVXzMzNEZUbzFtTFZGdTZEMEJuYUwwY2M1dFNLSk53VG1La28tbXJYZ2hrX3RwWlhrSklnYUFVM05SbTdwMGs5akJVTXpTbFRmOEVDalhsYlpuUWt1Z1F0a3VsZ3B0SHJuSUNHXzg2aEUzRkdDaHJBbHRnUi1MX2hEZEJtdm95UjlxejRMbWpuVXFjQ1Q1VlAyVDDSAcgBQVVfeXFMTnZVMWh1SGtHNnQ0YjZKWXNoQkdEYUozeXl6TnZRQ01YZTFEdjV3LUE5ejFDYVNGcE9WRTltY19CVzdPWVA3elhpSzIzVTRYd2VWbEJIdWs1TVktUGJLMF8ySWVsbUFrWTJTeG83TzJzYzV3cUF5NTBSanFxVnAzMW81UmtMN1h3OEhSbGxNTFdDYWRLQ2RKeXVnTEpsMmVjbzJ1VGJFNWs4U3VmSWZ6aFNmTHN4RXNpSnl6Si1jaDN0ZmliVlk1U0g?oc=5",
+      "dropped_title": "Cancer astrological prediction for December 20, 2026: Work conditions may improve and your spouse’s company could feel especially warm | Astrology - Hindustan Times",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNck1QUE5NWmVRYXRoYlg5dWhkS1MxTFU3Y0dqLUlTSWZuV3VMaWRybGhJY0NNOWVUZ2J2c1pWcTBLVjh4V3J2N1Z0QTJrX1JPX3B4SG0yS0VpenRSQ3R1eWp1NEJrOGFOMkQ3MHlLZldiZ2ladTU2VXBLVU9XYWVPd0Q5UDJ5Yk5YVUQ0NEEyYlVub2RPS1FvbmlFUnhIWWZTNVNfaW9KcHhOYjVDcHhFN1hlaEt3eXBOa3VIWGhPOTjSAcYBQVVfeXFMTlVMaTR1YWN3ZzNQVVRPdkhKcm1lQjhwS2xDNzJtcXRlQ1pXM1ZmdnM0eXV0WVF6UEw3S2M3VGZfYlVGdEU0YkR5bmo0dm1zbWc3M3hKc0tvYlhaNm0yVDE4dnh2a1U5R0Y2WjJjb2RLUGRCblVvWGlaOWJLN0JqX0VicDRGS2pCTldZWEVCSUhWczZXZ2VWWWllcWNSVW13Q2phVTJLcnZuUWhfTDd4VVNpejRBZFZnb21aZkhLR3pFLWVEUzFR?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Aquarius astrological prediction for December 20, 2026: A bold decision may turn restlessness into focused effort | Astrology - Hindustan Times",
+      "kept_feed": "Google News — astrology",
+      "kept_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeUUtS3dyYzl2YjhHS2sydXItb0wwV0pGMHNXd3QzUnRwaWhINDlVYXZVXzMzNEZUbzFtTFZGdTZEMEJuYUwwY2M1dFNLSk53VG1La28tbXJYZ2hrX3RwWlhrSklnYUFVM05SbTdwMGs5akJVTXpTbFRmOEVDalhsYlpuUWt1Z1F0a3VsZ3B0SHJuSUNHXzg2aEUzRkdDaHJBbHRnUi1MX2hEZEJtdm95UjlxejRMbWpuVXFjQ1Q1VlAyVDDSAcgBQVVfeXFMTnZVMWh1SGtHNnQ0YjZKWXNoQkdEYUozeXl6TnZRQ01YZTFEdjV3LUE5ejFDYVNGcE9WRTltY19CVzdPWVA3elhpSzIzVTRYd2VWbEJIdWs1TVktUGJLMF8ySWVsbUFrWTJTeG83TzJzYzV3cUF5NTBSanFxVnAzMW81UmtMN1h3OEhSbGxNTFdDYWRLQ2RKeXVnTEpsMmVjbzJ1VGJFNWs4U3VmSWZ6aFNmTHN4RXNpSnl6Si1jaDN0ZmliVlk1U0g?oc=5",
+      "dropped_title": "Taurus astrological prediction for December 20, 2026: A familiar goal may inch closer, but expenses could stretch your budget | Astrology - Hindustan Times",
+      "dropped_feed": "Google News — astrology",
+      "dropped_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQU1XMUpxMFI0QnZGRGxPLUR6dURDVWcxOGkwcmVMTHlUWWxQenV1RWdUOEg0VDhVbFBuNFhiODgzZi1WSXRIUnhRR0tydEhwSnZfbDY1SGN4ZFdyN0tWdm1RbFlUZnBmTlFTN29kTnB1Rk5aR09EeXNlbDBOU01mZ3ZLNk9KNURiX3J4U04welNCSWNvd2p5LS0wT3ZfRThCWm9wQ2ZwYkVCSWs0NGotekFScEpwOUJzejBoVEJUNErSAcYBQVVfeXFMTU54M0JvNjhtM2pVS0M0UFFqd2JUZDF3OFhjcEgzM0RTRjJ4MHE3UVRRSWNSTUZsOFRzd3c5M1ZLNkFKazJhNzBPaGNQSDk4eVRVVzk5OGlxaGlUUnMzeHpubUJTa0dNcEdVVDNUczA1c0ZWOEkzLUNUcnFoSUF6SVZWMlVxTjhiX1A2RkJwWmExSEdjSUtobV83QURuYjZNWGRJLWhJSUFsV2VLWXlFNTB6blQyd3NEV19RWTZDU21UOUFHN2h3?oc=5",
+      "signal": "aggregator-event"
+    },
+    {
+      "kept_title": "Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 20, #1022",
+      "kept_feed": "CNET",
+      "kept_link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-20-puzzle-1022/",
+      "dropped_title": "Today’s NYT Connections Hints and Answers for Sunday, Dec. 20, #1288",
+      "dropped_feed": "CNET",
+      "dropped_link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-20-puzzle-1288/",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "Thomas Müller wins 36th career trophy with MLS Cup victory",
-      "kept_feed": "Deutsche Welle (all)",
-      "kept_link": "https://www.dw.com/en/thomas-müller-wins-36th-career-trophy-with-mls-cup-victory/a-80266482?maca=en-rss-en-all-1573-xml-mrss",
-      "dropped_title": "Thomas Müller wins 36th career trophy with MLS Cup victory",
-      "dropped_feed": "Deutsche Welle Top Stories",
-      "dropped_link": "https://www.dw.com/en/thomas-müller-wins-36th-career-trophy-with-mls-cup-victory/a-80266482?maca=en-rss-en-top-1022-xml-mrss",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
-      "kept_feed": "Space.com",
-      "kept_link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
-      "dropped_title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos) - Space",
+      "kept_title": "China reportedly fired a missile from a satellite, a first for any nation",
+      "kept_feed": "Space Explored",
+      "kept_link": "https://spaceexplored.com/2026/12/19/china-reportedly-fired-a-missile-from-a-satellite-a-first-for-any-nation/",
+      "dropped_title": "China reportedly fired a missile from a satellite, a first for any nation - Space Explored",
       "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEIyTU5WYWx3VThZdTJKdFJTMmg0Y0FUVW15MDNoVGlhd2tmYVFjX0JIUkp5TlItbktQbTZZcVZWY1J1SXAzb0xjeWprMEUyX0VKZTc3R21JaFl0cTdudGowSk9CakxUSWtmZDR4MGVwUFhkZTNZN25mSWpjS2VCd2FKTGN5VjhIRC1vcDNiZ0xQVndwVUhlNGw1M1BucXJVWEkxOGxkTkRWcFBudFduUHhUajJpZGEybVE?oc=5",
+      "dropped_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdzlzTTU5V29iNUduVlBRSkVIT1F0VnRPQ2ZZYjAyMHZabUJ1b3B1T2p2VWZ0YXg0VGVkTDRLY3EwWWpuWjd0clJyWkVkQ1hKTFQ0dGdmdE1oUE15Ym05NFhPYkllbHJmQ3loSy1faVh0UTh2R3AyRzhMUTNJQUtFalo3VWt4NDdkMGdWdVdXdnZDYl9lbVh5V1pmRmZEczFuaHQwUXFFQ0ZHU1VlQ19B?oc=5",
       "signal": "title-similarity"
     },
     {
-      "kept_title": "El Niño is moving ocean heat around, and the effects reach far beyond the Pacific - Earth.com",
+      "kept_title": "Fourth person dies in Ocean County shooting rampage - ABC7 New York",
       "kept_feed": "Google News — ocean",
-      "kept_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaGpmN3ZKWmxlMzdHTzYycEF2b0ZWNUx1RkNhWHN5R29NZlpUaExxZG5iaWhSSDktWVp1a01KdGRSN0lHZnk5ZGRxczBWNFVHNTB3LVd1UW9CYXhXWGRqRV95TEl1WjNISzZGbkNxeng0U2lFajFmLXhTWDhRLUJKeC1DQVFsM281bTRmQjdZQzlzMC1QTXRGeVgyQVU4M2NkamtHXy15NmVHVVo1Y2R0RA?oc=5",
-      "dropped_title": "El Niño is moving ocean heat around, and the effects reach far beyond the Pacific",
-      "dropped_feed": "Earth.com",
-      "dropped_link": "https://www.earth.com/climate/el-nino-is-moving-ocean-heat-around-and-the-effects-reach-far-beyond-the-pacific/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "Will we ever be able to accurately predict the northern lights?",
-      "kept_feed": "Space.com",
-      "kept_link": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
-      "dropped_title": "Will we ever be able to accurately predict the northern lights? - Space",
-      "dropped_feed": "Google News — space",
-      "dropped_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZFoxNXY4MGFqaEJFTUQyUl9ma1FmQU5WektFSXo0ZG5ncE9oT1gwQ0lJQnNsRFR2cll1b2NzU01FRU1yQ05SejA5T0JPeTFvZHN6VjVSRXcwaFlIZkZKOUhnRlpCWUQwOHpLVmVUdEVRdk9La0dvcGZPUkVWREJESmpjMXlEbVVoOXdiRTJfX1RYZTctaVlXR1hRbTJ2Tk4wb1JNV0ZB?oc=5",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "FAA Officials Quietly Pushing For AI To Take Over Air Traffic Control Duties",
-      "kept_feed": "One Mile at a Time",
-      "kept_link": "https://onemileatatime.com/news/faa-officials-pushing-ai-take-over-air-traffic-control-duties/",
-      "dropped_title": "FAA officials advocate for AI to take over some air traffic control duties: Report",
-      "dropped_feed": "The Hill",
-      "dropped_link": "https://thehill.com/policy/transportation/6292601-faa-ai-controllers-report/",
-      "signal": "title-similarity"
-    },
-    {
-      "kept_title": "National wildlife refuge ‘decimated’ by border wall construction, protesters say - KXAN Austin",
-      "kept_feed": "Google News — wildlife",
-      "kept_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQmhYMElUQjdYcWhXcS14ekJjMjlsX29ZdDYzSU5SdUJnVjc2RzQ5ek8yUERicGRMaGpwaEduQi1LRHhhUEkzRG5fcmc3eWRVUENadlJyQXVpSnJLVENTRWZIOUIweXk0VlNsNmZ6ZmYtSGRvb1pScXFZOXg4aWRldGxYM3Ywdk9pRmMtTEZfYi11U1NYNEY1RUNNWXVpby1OSnVsNElqTdIBrAFBVV95cUxNVlowQmVEcEpKbHJGSUV5bTRMeEpZa0xKMHgxODZhT1RFd3hxYlZUWkJGaXdTU1R6cEdIemxqRFdGcWtuT2xnTXB6WUFPTi1sTGRVdGFvdlNRWmVmN0lGZUtObG9SY2RaMHJNVG5ycndzNTRLQURyUG01RkU4VzE0TWRobTJYcEtMR0xweVVoWUF2T2F0NVB3S051dGJPUWZ0cFdqVzFzSWJ5WFpS?oc=5",
-      "dropped_title": "Wildlife experts say sea and shorebirds losing habitats as building surge increases across Miami-Dade County - WSVN",
-      "dropped_feed": "Google News — wildlife",
-      "dropped_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WTzRpRVBjQ1JfVGZ2N2FROGVSVjJrT3ZzUVhJUFBCM20zTWRKMUlnUC1IbXhDWFlLbm5YbTNiaExRd2dyeHIwLUVlWDl0SGZhU3Y1dWhYOXV6Mkx2TWZ5RVJTY1R3ZC1aRFJFOGZZSWk1WDRHRk9V?oc=5",
+      "kept_link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CM1RCd3F0TGRHV3RhSEFobHpORXM5NFVRZFhMVWx0ZEEwR25HdjRBTkpTYmVlRHNtQ2tRWHNMdkIyTk4xZ1BBdWJROUtHeXc?oc=5",
+      "dropped_title": "THIRD VICTIM IN STAFFORD TOWNSHIP SHOOTING SUCCUMBS TO HER INJURIES\n\nOcean County Prosecutor Bradley D. Billhimer announced that on December 18, 2026, Brenda Monteiro, 69, of Stafford Township, succumbed to the injuries she sustained during the Stafford Township shooting incident that occurred on December 1, 2026. Ms. Monteiro passed away at Jersey Shore University Medical Center in Neptune. Ms. Monteiro was one of the victims of the December 1, 2026, shooting involving Landy Acevedo-Rodriguez, 40, of Barnegat. The incident also claimed the lives of Acevedo-Rodriguez’s daughter and stepson, and left his wife injured. The events of December 1, 2026, also resulted in the tragic death of Barnegat Township Police Officer Evan Sands. Acevedo-Rodriguez was subsequently fatally shot during an encounter with law enforcement in Lacey Township. - Facebook",
+      "dropped_feed": "Google News — ocean",
+      "dropped_link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORC1LYldUQ21ERXZlRTV3QmdLMlZXMzlDQllINVNqTVY2Z0I0UVJSRFhJU2pyRnBXUkZFcWFUX2N1WkxGWlFjcVF2OWd1UWlxRURJdVAzcXJjaml0T2p3X0ZKLUxTcWtpN2ZGLXQxOHdxYWVqWUZvN2hnbTR4VFhDdnk1cEZXQ3dxc1djRnJxa3B6S282Tk1vWFJiSGI5UU1WZjRoRVlteVJGMmpFN2I0NUpKbWd5R0RDNmF6ZkxiZVotRlpscXpFS1I0MTJwU0FjS3c?oc=5",
       "signal": "aggregator-event"
     }
   ],
   "articles_written": 8000,
   "excerpt_over_limit": 0,
-  "images_logged": 205,
-  "images_usable": 2790,
+  "images_logged": 198,
+  "images_usable": 2434,
   "images_hero_eligible": 2,
   "terms_breakdown": {
     "full_text": 3,
@@ -642,25 +615,25 @@
     "excerpt": 7997
   },
   "topic_breakdown": {
-    "Archaeology & Ancient History": 103,
-    "Arts & Culture": 202,
-    "Consciousness": 290,
-    "Contemporary Spirituality": 88,
-    "Energy & Sustainability": 249,
-    "Environment & Climate": 377,
-    "Futurism & Transhumanism": 57,
-    "Health & Wellness": 93,
-    "Mindfulness": 105,
-    "Nature & Wildlife": 92,
-    "NBIC": 214,
-    "Near-Death Experiences": 3,
-    "Oceans & Marine": 101,
+    "Archaeology & Ancient History": 88,
+    "Arts & Culture": 226,
+    "Consciousness": 244,
+    "Contemporary Spirituality": 70,
+    "Energy & Sustainability": 236,
+    "Environment & Climate": 320,
+    "Futurism & Transhumanism": 52,
+    "Health & Wellness": 94,
+    "Mindfulness": 72,
+    "Nature & Wildlife": 77,
+    "NBIC": 174,
+    "Near-Death Experiences": 5,
+    "Oceans & Marine": 68,
     "Paranormal & Psychic": 3,
-    "Philosophy & Ethics": 84,
-    "Physics & Preprints": 208,
-    "Science & the Future": 2191,
-    "Space & Astronomy": 430,
-    "Technology & AI": 330,
+    "Philosophy & Ethics": 80,
+    "Physics & Preprints": 212,
+    "Science & the Future": 2373,
+    "Space & Astronomy": 346,
+    "Technology & AI": 294,
     "UFOs & UAPs": 9
   },
   "articles_without_topic": 0
