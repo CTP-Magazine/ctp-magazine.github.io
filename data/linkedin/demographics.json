@@ -1,10 +1,28 @@
 {
  "status": "ok",
  "view": "demographics",
- "updated": "2026-12-19",
- "followers_total": 36,
+ "updated": "2026-12-21",
+ "followers_total": 37,
  "breakdowns": {
   "Industry": [
+   {
+    "name": "Computer Software",
+    "followers": 3,
+    "organic": 3,
+    "paid": 0
+   },
+   {
+    "name": "Financial Services",
+    "followers": 2,
+    "organic": 2,
+    "paid": 0
+   },
+   {
+    "name": "Construction",
+    "followers": 2,
+    "organic": 2,
+    "paid": 0
+   },
    {
     "name": "Research",
     "followers": 2,
@@ -15,12 +33,6 @@
     "name": "Electrical & Electronic Manufacturing",
     "followers": 2,
     "organic": 2,
-    "paid": 0
-   },
-   {
-    "name": "Computer Software",
-    "followers": 1,
-    "organic": 1,
     "paid": 0
    },
    {
@@ -36,13 +48,43 @@
     "paid": 0
    },
    {
-    "name": "Financial Services",
+    "name": "Automotive",
     "followers": 1,
     "organic": 1,
     "paid": 0
    },
    {
-    "name": "Construction",
+    "name": "Machinery",
+    "followers": 1,
+    "organic": 1,
+    "paid": 0
+   },
+   {
+    "name": "Military",
+    "followers": 1,
+    "organic": 1,
+    "paid": 0
+   },
+   {
+    "name": "Government Administration",
+    "followers": 1,
+    "organic": 1,
+    "paid": 0
+   },
+   {
+    "name": "Environmental Services",
+    "followers": 1,
+    "organic": 1,
+    "paid": 0
+   },
+   {
+    "name": "Maritime",
+    "followers": 1,
+    "organic": 1,
+    "paid": 0
+   },
+   {
+    "name": "Non-profit Organization Management",
     "followers": 1,
     "organic": 1,
     "paid": 0
@@ -55,6 +97,12 @@
    },
    {
     "name": "Plastics",
+    "followers": 1,
+    "organic": 1,
+    "paid": 0
+   },
+   {
+    "name": "Security & Investigations",
     "followers": 1,
     "organic": 1,
     "paid": 0
@@ -81,118 +129,82 @@
   "Seniority": [
    {
     "name": "Entry",
+    "followers": 8,
+    "organic": 8,
+    "paid": 0
+   },
+   {
+    "name": "Senior",
+    "followers": 6,
+    "organic": 6,
+    "paid": 0
+   },
+   {
+    "name": "Manager",
     "followers": 5,
     "organic": 5,
     "paid": 0
    },
    {
-    "name": "Senior",
-    "followers": 3,
-    "organic": 3,
-    "paid": 0
-   },
-   {
-    "name": "Manager",
-    "followers": 3,
-    "organic": 3,
-    "paid": 0
-   },
-   {
     "name": "Director",
-    "followers": 1,
-    "organic": 1,
+    "followers": 4,
+    "organic": 4,
     "paid": 0
    },
    {
     "name": "VP",
-    "followers": 1,
-    "organic": 1,
+    "followers": 3,
+    "organic": 3,
     "paid": 0
    },
    {
     "name": "CXO",
-    "followers": 1,
-    "organic": 1,
+    "followers": 2,
+    "organic": 2,
     "paid": 0
    }
   ],
   "Function": [
    {
     "name": "Business Development",
-    "followers": 4,
-    "organic": 4,
-    "paid": 0
-   },
-   {
-    "name": "Engineering",
-    "followers": 1,
-    "organic": 1,
-    "paid": 0
-   },
-   {
-    "name": "Entrepreneurship",
-    "followers": 1,
-    "organic": 1,
-    "paid": 0
-   },
-   {
-    "name": "Healthcare Services",
-    "followers": 1,
-    "organic": 1,
-    "paid": 0
-   },
-   {
-    "name": "Military and Protective Services",
-    "followers": 1,
-    "organic": 1,
-    "paid": 0
-   },
-   {
-    "name": "Program and Project Management",
-    "followers": 1,
-    "organic": 1,
-    "paid": 0
-   },
-   {
-    "name": "Purchasing",
-    "followers": 1,
-    "organic": 1,
-    "paid": 0
-   },
-   {
-    "name": "Research",
-    "followers": 1,
-    "organic": 1,
-    "paid": 0
-   },
-   {
-    "name": "Sales",
-    "followers": 1,
-    "organic": 1,
+    "followers": 7,
+    "organic": 7,
     "paid": 0
    }
   ],
   "Company size": [
    {
     "name": "51–200 employees",
-    "followers": 4,
-    "organic": 4,
+    "followers": 6,
+    "organic": 6,
     "paid": 0
    },
    {
     "name": "2–10 employees",
-    "followers": 3,
-    "organic": 3,
-    "paid": 0
-   },
-   {
-    "name": "11–50 employees",
-    "followers": 1,
-    "organic": 1,
+    "followers": 6,
+    "organic": 6,
     "paid": 0
    },
    {
     "name": "10,001+ employees",
+    "followers": 5,
+    "organic": 5,
+    "paid": 0
+   },
+   {
+    "name": "11–50 employees",
+    "followers": 2,
+    "organic": 2,
+    "paid": 0
+   },
+   {
+    "name": "5,001–10,000 employees",
+    "followers": 2,
+    "organic": 2,
+    "paid": 0
+   },
+   {
+    "name": "1 employee",
     "followers": 1,
     "organic": 1,
     "paid": 0
@@ -209,9 +221,9 @@
   "Visitors by seniority": [
    {
     "name": "Senior",
-    "views": 45,
+    "views": 46,
     "desktop": 20,
-    "mobile": 25
+    "mobile": 26
    },
    {
     "name": "Entry",
@@ -223,23 +235,23 @@
   "Visitors by function": [
    {
     "name": "Business Development",
-    "views": 11,
+    "views": 13,
     "desktop": 0,
-    "mobile": 11
+    "mobile": 13
    }
   ],
   "Visitors by company size": [
    {
     "name": "2–10 employees",
-    "views": 29,
-    "desktop": 17,
-    "mobile": 12
+    "views": 36,
+    "desktop": 25,
+    "mobile": 11
    },
    {
     "name": "51–200 employees",
-    "views": 19,
+    "views": 22,
     "desktop": 0,
-    "mobile": 19
+    "mobile": 22
    }
   ]
  }
