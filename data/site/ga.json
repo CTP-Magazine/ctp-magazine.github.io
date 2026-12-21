@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "realtime": [],
  "range": "last 28 days",
  "totals": {
@@ -20,10 +20,6 @@
   {
    "source": "(direct) / (none)",
    "sessions": 13
-  },
-  {
-   "source": "(not set)",
-   "sessions": 3
   },
   {
    "source": "linkedin.com / referral",
@@ -88,7 +84,7 @@
   "activeUsers": 9,
   "engagedSessions": 9,
   "engagementRate": 0.6428571428571429,
-  "averageSessionDuration": 176.43195885714286,
+  "averageSessionDuration": 324.2045733571428,
   "bounceRate": 0.35714285714285715,
   "eventCount": 129,
   "keyEvents": 0,
@@ -129,7 +125,7 @@
    "sessions": 3
   },
   {
-   "city": "",
+   "city": "(not set)",
    "activeUsers": 2,
    "sessions": 2
   },
@@ -190,11 +186,6 @@
    "engagedSessions": 9
   },
   {
-   "channel": "Unassigned",
-   "sessions": 3,
-   "engagedSessions": 0
-  },
-  {
    "channel": "Organic Social",
    "sessions": 1,
    "engagedSessions": 0
@@ -208,18 +199,18 @@
   },
   {
    "page": "/ctp-is-disclosure",
-   "sessions": 3,
-   "engagedSessions": 2
-  },
-  {
-   "page": "/site-traffic",
    "sessions": 2,
-   "engagedSessions": 1
+   "engagedSessions": 2
   },
   {
    "page": "/expanding-visions-c-domain/ev-50",
    "sessions": 1,
    "engagedSessions": 0
+  },
+  {
+   "page": "/site-traffic",
+   "sessions": 1,
+   "engagedSessions": 1
   },
   {
    "page": "/topics",
