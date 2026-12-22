@@ -1,12 +1,98 @@
 {
  "status": "ok",
- "updated": "2026-12-21",
- "realtime": [],
+ "updated": "2026-12-22",
+ "realtime": [
+  {
+   "minutesAgo": "19",
+   "activeUsers": 3,
+   "screenPageViews": 3
+  },
+  {
+   "minutesAgo": "18",
+   "activeUsers": 2,
+   "screenPageViews": 2
+  },
+  {
+   "minutesAgo": "17",
+   "activeUsers": 4,
+   "screenPageViews": 4
+  },
+  {
+   "minutesAgo": "16",
+   "activeUsers": 5,
+   "screenPageViews": 5
+  },
+  {
+   "minutesAgo": "15",
+   "activeUsers": 2,
+   "screenPageViews": 2
+  },
+  {
+   "minutesAgo": "14",
+   "activeUsers": 4,
+   "screenPageViews": 4
+  },
+  {
+   "minutesAgo": "13",
+   "activeUsers": 2,
+   "screenPageViews": 2
+  },
+  {
+   "minutesAgo": "12",
+   "activeUsers": 4,
+   "screenPageViews": 4
+  },
+  {
+   "minutesAgo": "11",
+   "activeUsers": 3,
+   "screenPageViews": 3
+  },
+  {
+   "minutesAgo": "10",
+   "activeUsers": 5,
+   "screenPageViews": 5
+  },
+  {
+   "minutesAgo": "09",
+   "activeUsers": 3,
+   "screenPageViews": 3
+  },
+  {
+   "minutesAgo": "08",
+   "activeUsers": 2,
+   "screenPageViews": 2
+  },
+  {
+   "minutesAgo": "07",
+   "activeUsers": 3,
+   "screenPageViews": 3
+  },
+  {
+   "minutesAgo": "06",
+   "activeUsers": 5,
+   "screenPageViews": 5
+  },
+  {
+   "minutesAgo": "05",
+   "activeUsers": 10,
+   "screenPageViews": 10
+  },
+  {
+   "minutesAgo": "04",
+   "activeUsers": 2,
+   "screenPageViews": 2
+  },
+  {
+   "minutesAgo": "03",
+   "activeUsers": 2,
+   "screenPageViews": 2
+  }
+ ],
  "range": "last 28 days",
  "totals": {
-  "visitors": 9,
-  "sessions": 14,
-  "pageviews": 54
+  "visitors": 69,
+  "sessions": 74,
+  "pageviews": 121
  },
  "daily": [
   {
@@ -14,12 +100,24 @@
    "activeUsers": 9,
    "sessions": 14,
    "screenPageViews": 54
+  },
+  {
+   "date": "2026-12-21",
+   "activeUsers": 20,
+   "sessions": 20,
+   "screenPageViews": 24
+  },
+  {
+   "date": "2026-12-22",
+   "activeUsers": 40,
+   "sessions": 40,
+   "screenPageViews": 43
   }
  ],
  "sources": [
   {
    "source": "(direct) / (none)",
-   "sessions": 13
+   "sessions": 73
   },
   {
    "source": "linkedin.com / referral",
@@ -44,34 +142,34 @@
    "screenPageViews": 6
   },
   {
-   "page": "/topics/",
+   "page": "/syndicated/domestic-violence-survivors-need-housing-and-legal-support-y-fc432b86/",
    "screenPageViews": 2
   },
   {
-   "page": "/ctpsci/",
-   "screenPageViews": 1
+   "page": "/syndicated/erasing-photon-number-correlations-through-hong-ou-mandel-in-b7d64fca/",
+   "screenPageViews": 2
   },
   {
-   "page": "/expanding-visions-c-domain/ev-50/",
-   "screenPageViews": 1
+   "page": "/syndicated/german-industry-association-divqsec-publishes-position-paper-55d84d93/",
+   "screenPageViews": 2
   },
   {
-   "page": "/syndicated/upi-iv-day-14-living-as-a-fully-conscious-being-f22b70f2/",
-   "screenPageViews": 1
+   "page": "/syndicated/new-digital-editions-of-kant-s-writings-575482dd/",
+   "screenPageViews": 2
   },
   {
-   "page": "/topics/amiga/",
-   "screenPageViews": 1
+   "page": "/syndicated/pan-episteme-dialogue-v-the-psychophysical-cosmic-mind-6bdf53d2/",
+   "screenPageViews": 2
   },
   {
-   "page": "/topics/contemporary-spirituality/",
-   "screenPageViews": 1
+   "page": "/syndicated/targeting-g-protein-coupled-receptor-networks-for-healthy-ag-45e99a1b/",
+   "screenPageViews": 2
   }
  ],
  "devices": [
   {
    "device": "desktop",
-   "activeUsers": 5
+   "activeUsers": 65
   },
   {
    "device": "mobile",
@@ -79,28 +177,28 @@
   }
  ],
  "summary": {
-  "totalUsers": 9,
-  "newUsers": 9,
-  "activeUsers": 9,
-  "engagedSessions": 9,
-  "engagementRate": 0.6428571428571429,
-  "averageSessionDuration": 324.2045733571428,
-  "bounceRate": 0.35714285714285715,
-  "eventCount": 129,
+  "totalUsers": 69,
+  "newUsers": 76,
+  "activeUsers": 69,
+  "engagedSessions": 16,
+  "engagementRate": 0.21621621621621623,
+  "averageSessionDuration": 61.53810795945945,
+  "bounceRate": 0.7837837837837838,
+  "eventCount": 335,
   "keyEvents": 0,
-  "screenPageViewsPerSession": 3.857142857142857,
-  "sessionsPerUser": 1.5555555555555556
+  "screenPageViewsPerSession": 1.635135135135135,
+  "sessionsPerUser": 1.0724637681159421
  },
  "countries": [
+  {
+   "country": "Singapore",
+   "activeUsers": 63,
+   "sessions": 63
+  },
   {
    "country": "United States",
    "activeUsers": 3,
    "sessions": 8
-  },
-  {
-   "country": "Singapore",
-   "activeUsers": 3,
-   "sessions": 3
   },
   {
    "country": "United Kingdom",
@@ -115,14 +213,14 @@
  ],
  "cities": [
   {
+   "city": "Singapore",
+   "activeUsers": 63,
+   "sessions": 63
+  },
+  {
    "city": "Clearwater",
    "activeUsers": 2,
    "sessions": 5
-  },
-  {
-   "city": "Singapore",
-   "activeUsers": 3,
-   "sessions": 3
   },
   {
    "city": "(not set)",
@@ -153,8 +251,8 @@
  "browsers": [
   {
    "browser": "Chrome",
-   "activeUsers": 7,
-   "sessions": 12
+   "activeUsers": 67,
+   "sessions": 72
   },
   {
    "browser": "Safari (in-app)",
@@ -165,8 +263,8 @@
  "systems": [
   {
    "system": "Windows",
-   "activeUsers": 5,
-   "sessions": 7
+   "activeUsers": 65,
+   "sessions": 67
   },
   {
    "system": "Android",
@@ -182,8 +280,8 @@
  "channels": [
   {
    "channel": "Direct",
-   "sessions": 13,
-   "engagedSessions": 9
+   "sessions": 73,
+   "engagedSessions": 16
   },
   {
    "channel": "Organic Social",
@@ -203,32 +301,42 @@
    "engagedSessions": 2
   },
   {
+   "page": "/c-domain-topics",
+   "sessions": 1,
+   "engagedSessions": 0
+  },
+  {
+   "page": "/expanding-visions-c-domain/ev-29",
+   "sessions": 1,
+   "engagedSessions": 0
+  },
+  {
+   "page": "/expanding-visions-c-domain/ev-39",
+   "sessions": 1,
+   "engagedSessions": 0
+  },
+  {
+   "page": "/expanding-visions-c-domain/ev-40",
+   "sessions": 1,
+   "engagedSessions": 0
+  },
+  {
    "page": "/expanding-visions-c-domain/ev-50",
    "sessions": 1,
    "engagedSessions": 0
   },
   {
-   "page": "/site-traffic",
-   "sessions": 1,
-   "engagedSessions": 1
-  },
-  {
-   "page": "/topics",
+   "page": "/expanding-visions-c-domain/ev-68",
    "sessions": 1,
    "engagedSessions": 0
   },
   {
-   "page": "/topics/amiga",
-   "sessions": 1,
-   "engagedSessions": 1
-  },
-  {
-   "page": "/topics/environment-climate",
+   "page": "/expanding-visions-c-domain/ev-84",
    "sessions": 1,
    "engagedSessions": 0
   },
   {
-   "page": "/topics/physics-preprints",
+   "page": "/l-files/posts/2026/11/2026-11-29-exactly",
    "sessions": 1,
    "engagedSessions": 0
   }
@@ -236,19 +344,19 @@
  "events": [
   {
    "event": "page_view",
-   "eventCount": 54
-  },
-  {
-   "event": "user_engagement",
-   "eventCount": 48
+   "eventCount": 121
   },
   {
    "event": "session_start",
-   "eventCount": 14
+   "eventCount": 81
   },
   {
    "event": "first_visit",
-   "eventCount": 9
+   "eventCount": 76
+  },
+  {
+   "event": "user_engagement",
+   "eventCount": 53
   },
   {
    "event": "scroll",
