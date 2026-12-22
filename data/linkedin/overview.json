@@ -1,23 +1,23 @@
 {
  "status": "ok",
  "view": "overview",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "page": "CTP Magazine",
  "vanity": "ctp-magazine",
  "org_id": "147073573",
  "linkedin_url": "https://www.linkedin.com/company/ctp-magazine/",
  "followers": 37,
- "organic": 28,
+ "organic": 29,
  "paid": 0,
- "page_views": 108,
+ "page_views": 109,
  "page_views_desktop": 32,
- "page_views_mobile": 76,
+ "page_views_mobile": 77,
  "page_views_by_section": [
   {
    "name": "Overview",
-   "views": 88,
+   "views": 89,
    "desktop": 22,
-   "mobile": 66
+   "mobile": 67
   },
   {
    "name": "About",
@@ -63,14 +63,14 @@
   }
  ],
  "total_posts": 117,
- "impressions": 19067,
- "unique_impressions": 13023,
- "clicks": 735,
- "reactions": 93,
- "comments": 20,
+ "impressions": 19187,
+ "unique_impressions": 13056,
+ "clicks": 740,
+ "reactions": 94,
+ "comments": 21,
  "shares": 4,
  "comment_mentions": 0,
  "share_mentions": 0,
- "engagement_pct": 4.47,
+ "engagement_pct": 4.48,
  "source": "LinkedIn API"
 }

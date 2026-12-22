@@ -1,7 +1,7 @@
 {
  "status": "ok",
  "view": "demographics",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "followers_total": 37,
  "breakdowns": {
   "Industry": [
@@ -43,6 +43,12 @@
    },
    {
     "name": "Management Consulting",
+    "followers": 1,
+    "organic": 1,
+    "paid": 0
+   },
+   {
+    "name": "Leisure, Travel & Tourism",
     "followers": 1,
     "organic": 1,
     "paid": 0
@@ -129,8 +135,8 @@
   "Seniority": [
    {
     "name": "Entry",
-    "followers": 8,
-    "organic": 8,
+    "followers": 9,
+    "organic": 9,
     "paid": 0
    },
    {
@@ -167,8 +173,26 @@
   "Function": [
    {
     "name": "Business Development",
-    "followers": 7,
-    "organic": 7,
+    "followers": 8,
+    "organic": 8,
+    "paid": 0
+   },
+   {
+    "name": "Sales",
+    "followers": 3,
+    "organic": 3,
+    "paid": 0
+   },
+   {
+    "name": "Engineering",
+    "followers": 2,
+    "organic": 2,
+    "paid": 0
+   },
+   {
+    "name": "Military and Protective Services",
+    "followers": 2,
+    "organic": 2,
     "paid": 0
    }
   ],
@@ -180,15 +204,15 @@
     "paid": 0
    },
    {
-    "name": "2–10 employees",
+    "name": "10,001+ employees",
     "followers": 6,
     "organic": 6,
     "paid": 0
    },
    {
-    "name": "10,001+ employees",
-    "followers": 5,
-    "organic": 5,
+    "name": "2–10 employees",
+    "followers": 6,
+    "organic": 6,
     "paid": 0
    },
    {
@@ -221,37 +245,43 @@
   "Visitors by seniority": [
    {
     "name": "Senior",
-    "views": 46,
-    "desktop": 20,
-    "mobile": 26
+    "views": 48,
+    "desktop": 21,
+    "mobile": 27
    },
    {
     "name": "Entry",
     "views": 14,
     "desktop": 0,
     "mobile": 14
+   },
+   {
+    "name": "Director",
+    "views": 8,
+    "desktop": 0,
+    "mobile": 8
    }
   ],
   "Visitors by function": [
    {
     "name": "Business Development",
-    "views": 13,
+    "views": 12,
     "desktop": 0,
-    "mobile": 13
+    "mobile": 12
    }
   ],
   "Visitors by company size": [
    {
     "name": "2–10 employees",
-    "views": 36,
-    "desktop": 25,
-    "mobile": 11
+    "views": 30,
+    "desktop": 18,
+    "mobile": 12
    },
    {
     "name": "51–200 employees",
-    "views": 22,
+    "views": 21,
     "desktop": 0,
-    "mobile": 22
+    "mobile": 21
    }
   ]
  }
