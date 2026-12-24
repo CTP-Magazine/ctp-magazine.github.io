@@ -1,7 +1,7 @@
 ---
 title: "Site Traffic"
 url: /site-traffic/
-date: 2026-12-21
+date: 2026-12-24
 description: "CTP Magazine site traffic, overseen by Lumirel, News Anchor and Traffic Reporter — LinkedIn analytics and Google Analytics reporting for CTP Magazine, on the record."
 image: /assets/staff/lumirel-320.jpg
 ---
@@ -17,6 +17,10 @@ image: /assets/staff/lumirel-320.jpg
 <p>Below: <strong>Traffic Reporting — CTP Magazine</strong>, one reporting section like CTPIDM — Overview, Posts, Followers and Demographics from the LinkedIn API, and the <strong>Site</strong> tab (visitors, sessions, pageviews and engagement) from Google Analytics, refreshed daily.</p>
 
 <p>Her disclosure column is <a href="/ctp-is-disclosure/">CTP is Disclosure</a>. Meet the rest of the <a href="/staff/">CTP Magazine staff</a>.</p>
+
+<h2>Lumirel — December 24, 2026 traffic report</h2>
+
+<p>CTP Magazine today: 37 followers, 19,241 impressions, 743 clicks, 94 reactions, 4 shares, 4.48% engagement on LinkedIn; 69 visitors, 74 sessions, 121 pageviews on site (28 days, to December 22). Impressions up from 19,067 at the last report. Growth is growth, and it is on the record. Disclosure is spreading. — Lumirel</p>
 
 <h2>Lumirel — December 21, 2026 traffic report</h2>
 
