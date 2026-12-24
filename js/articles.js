@@ -41,8 +41,12 @@
          list, so the articles fill the site and the count scales
          dynamically with the viewport. */
       (function () {
-        var PAGE = 10;
-        var PAGE_MIN = 4, PAGE_MAX = 60;
+        /* Start at the minimum and let the fit grow the page up to the
+           stop point — starting big could render past the side columns
+           before the first fit runs. */
+        var PAGE = 2;
+        var PAGE_DEFAULT = 10; /* stacked/mobile layout, where no fit applies */
+        var PAGE_MIN = 2, PAGE_MAX = 60;
         var listEl = document.getElementById('articleList');
         /* Pages without the Latest Articles section (e.g. /legal.html) have
            no article list — the Magazine Status article count is baked in
@@ -69,17 +73,39 @@
           if (gridViewBtn) gridViewBtn.classList.toggle('is-active', grid);
           scheduleFit();
         }
-        /* Auto page size — the list fills the gap in the center column.
-           The bottom of the RIGHT column is the stop point: the list
-           grows until the center column reaches it, and never pushes
-           below it. Measure the tallest rendered item, work out how
-           many whole rows fit in the gap (rounded DOWN, so it never
-           overshoots), and grow PAGE by that many rows (clamped).
-           Recomputed on resize and on view change. It only ever
-           grows — it never shrinks the list back down. */
+        /* Auto page size — column balance (Dec 18, 2026): content
+           items NEVER go past the left/right column, whichever is
+           longer. The stop point is the longer sidebar's bottom (the
+           left column alone in the two-column layout, where the right
+           column drops below). The page size is fitted BOTH ways:
+           grow by whole rows that fit in the gap (rounded DOWN), and
+           shrink by whole rows when the centre column overshoots —
+           the old grow-only fit left the list trailing past the rails
+           whenever it started too big, the window shrank, the view
+           changed, or card images loaded after the fit. Recomputed on
+           resize, view/page/filter change, image load, and whenever
+           a sidebar's height moves (column-balance.js caps the centre
+           column at the same stop point as a hard backstop). */
+        function colEl(cls) {
+          return document.querySelector('.col-' + cls);
+        }
         function colH(cls) {
-          var el = document.querySelector('.col-' + cls);
+          var el = colEl(cls);
           return el ? el.offsetHeight : 0;
+        }
+        function stopHeight() {
+          var w = window.innerWidth || document.documentElement.clientWidth || 0;
+          if (w <= 720) return 0; /* stacked — columns run in sequence */
+          if (w <= 1080) return colH('left');
+          return Math.max(colH('left'), colH('right'));
+        }
+        function centerHeight() {
+          var el = colEl('center');
+          if (!el) return 0;
+          /* When column-balance.js has capped the centre column, its
+             offsetHeight is the cap; scrollHeight is the full content
+             height the fit has to bring back under the stop point. */
+          return Math.max(el.offsetHeight, el.scrollHeight || 0);
         }
         function itemsPerRow() {
           var kids = listEl.children;
@@ -108,27 +134,44 @@
           return maxItemH();
         }
         function computePageSize() {
+          var stopH = stopHeight();
+          if (!stopH) return PAGE_DEFAULT;
           var kids = listEl.children;
           if (!kids || !kids.length) return PAGE;
           var h = rowPitch();
           if (!h) return PAGE;
           var perRow = itemsPerRow();
-          var stopH = colH('right');
-          var deficit = stopH - colH('center');
-          if (deficit <= 0) return PAGE;
-          var rows = Math.floor(deficit / h);
-          if (rows <= 0) return PAGE;
-          var size = PAGE + rows * perRow;
-          if (size < PAGE_MIN) size = PAGE_MIN;
+          var deficit = stopH - centerHeight();
+          var size;
+          if (deficit >= 0) {
+            size = PAGE + Math.floor(deficit / h) * perRow;
+          } else {
+            size = PAGE - Math.ceil(-deficit / h) * perRow;
+          }
           if (size > PAGE_MAX) size = PAGE_MAX;
+          /* Whole rows only, never below the minimum. */
+          size = Math.floor(size / perRow) * perRow;
+          if (size < PAGE_MIN) size = PAGE_MIN;
           return size;
         }
         var fitTimer = null;
         function fitAndRender() {
-          for (var i = 0; i < 3; i++) {
+          var seen = {};
+          for (var i = 0; i < 8; i++) {
             var size = computePageSize();
-            if (size === PAGE) break;
+            if (size === PAGE || seen[size]) break;
+            seen[PAGE] = true;
             PAGE = size;
+            render();
+          }
+          /* Hard guarantee: if the centre column still overshoots the
+             longer sidebar, drop whole rows until it does not (or the
+             minimum page is reached — column-balance.js then caps and
+             scrolls the centre column at the stop point). */
+          var stopH = stopHeight();
+          var guard = 0;
+          while (stopH && centerHeight() > stopH && PAGE > PAGE_MIN && guard++ < 40) {
+            PAGE = Math.max(PAGE_MIN, PAGE - itemsPerRow());
             render();
           }
         }
@@ -137,6 +180,14 @@
           fitTimer = setTimeout(fitAndRender, 200);
         }
         window.addEventListener('resize', scheduleFit);
+        window.addEventListener('load', scheduleFit);
+        document.addEventListener('ctp:column-stop', scheduleFit);
+        /* Card thumbnails load lazily and change card heights after the
+           first fit — re-fit as they arrive (capture: load/error do
+           not bubble). */
+        listEl.addEventListener('load', scheduleFit, true);
+        listEl.addEventListener('error', scheduleFit, true);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(scheduleFit);
         if (listViewBtn) listViewBtn.addEventListener('click', function () { setView(false); });
         if (gridViewBtn) gridViewBtn.addEventListener('click', function () { setView(true); });
         setView(true);
@@ -348,12 +399,13 @@
         function goToPage(n) {
           page = n;
           render();
+          scheduleFit(); /* this page's cards may be taller than the last */
           var mod = document.getElementById('articles');
           if (mod && mod.scrollIntoView) mod.scrollIntoView({ block: 'start' });
         }
         if (prevBtn) prevBtn.addEventListener('click', function () { if (page > 1) goToPage(page - 1); });
         if (nextBtn) nextBtn.addEventListener('click', function () { goToPage(page + 1); });
-        searchEl.addEventListener('input', function () { clearSearchTagHighlight(); page = 1; render(); });
+        searchEl.addEventListener('input', function () { clearSearchTagHighlight(); page = 1; render(); scheduleFit(); });
         /* Topic filter — clicking a topic shows only that topic's stories
            (from the already-loaded articles.json; no new fetch). The
            link's href="#articles" still scrolls to the list; the handler
@@ -386,6 +438,7 @@
             clearSearchTagHighlight();
             page = 1;
             render();
+            scheduleFit();
           });
         }
         /* Tags cloud — a topic tag works exactly like the Topics menu; a
@@ -410,6 +463,7 @@
             }
             page = 1;
             render();
+            scheduleFit();
           });
         }
 
