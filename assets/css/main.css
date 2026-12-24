@@ -1856,3 +1856,19 @@ button, [role="button"], select, summary, input:not([type="checkbox"], [type="ra
 .comments-module{margin-top:14px}
 .giscus-wrap{min-height:120px;overflow-wrap:anywhere}
 .giscus-wrap iframe{width:100%;border:0}
+
+/* Embed overflow fix (Dec 20 2026): LinkedIn/any embed never wider than its column, never pushes page. */
+html,body{overflow-x:clip}
+@supports not (overflow-x:clip){html,body{overflow-x:hidden}}
+.layout>*,.col-center,.col-left,.col-right,.block,.block-body,.article-body,.entry-content,article,main{min-width:0;max-width:100%}
+iframe,embed,object,video{max-width:100%!important;box-sizing:border-box}
+.block-body iframe,.article-body iframe,.entry-content iframe,article iframe,main iframe{width:100%;display:block}
+img,table,pre{max-width:100%}
+pre{overflow-x:auto}
+
+/* Player-flex guard (Dec 24 2026, never again): laut.fm widget capped at
+   399px in every column context; layout columns can never be widened by
+   player/embed flex content. Dev Record pages: </main> before right col. */
+.mp-widget, .mp-fallback { max-width: 399px !important; }
+.layout > * { min-width: 0; }
+.col-center, .col-right { min-width: 0; max-width: 100%; }

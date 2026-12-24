@@ -53,5 +53,21 @@ for arg in sys.argv[1:]:
     page = re.sub(r'<div class="module-body article-body">.*?</div>\n\n</section>',
                   '<div class="module-body article-body">' + content.replace('\\','\\\\') + '</div>\n\n</section>',
                   page, count=1, flags=re.S)
+    # Player/flex guard (Dec 24 2026, never again): the right-column
+    # laut.fm player is shell-injected, so 'mp-widget' is NOT in the page
+    # HTML — the cap must be unconditional. Widget collapses above 399px
+    # and leaves a white band in a 190px frame.
+    if 'local-mp-widget-flex-fix' not in page:
+        page = page.replace('</head>', '<style id="local-mp-widget-flex-fix">.mp-widget,.mp-fallback{width:100%;max-width:399px!important;height:190px;margin:0 auto}.layout>*{min-width:0}.col-center,.col-right{min-width:0;max-width:100%}.photo-panel .panel-link{display:block;line-height:0}.photo-panel .panel-link img{display:block;width:100%;height:auto}</style>\n</head>', 1)
+    # Structure guard: </main> MUST close before the right shell, or the
+    # right column (player included) renders inside the centre column,
+    # the third grid track sits empty, and the page breaks. Fail loud.
+    right = page.find('data-shell="right-')
+    if right != -1 and page.find('</main>') == -1:
+        page = page[:right] + '</main>\n' + page[right:]
+    assert page.find('</main>') != -1 and (right == -1 or page.find('</main>') < page.find('data-shell="right-')), \
+        'BROKEN PAGE: </main> missing/after right shell — do not deploy'
+    if 'dev-record' in url:
+        assert 'entry-footer' in page, 'BROKEN DEV RECORD: entry-footer missing — do not deploy'
     out = ROOT/"public"/url/"index.html"; out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page); print(out, len(page))
