@@ -332,8 +332,14 @@ def main():
           f"index={floor} imageless_md={imageless_count()} "
           f"syndicated_md={len(list(SYND.glob('*.md')))}")
     state = load_state()
-    shell = shell_template()
-    shell_sha = sha256_bytes(shell.encode())
+    # Shell only needed to build pages. Images/fetch stages run in
+    # GitHub Actions where public/ has no built shell (Dec 31 bundle
+    # failure) — never require it there.
+    if args.stage in ("all", "build", "stage", "local"):
+        shell = shell_template()
+        shell_sha = sha256_bytes(shell.encode())
+    else:
+        shell, shell_sha = "", state.get("shell_sha", "")
     if args.seed_state and not args.dry_run:
         seeded = 0
         for p in SYND.glob("*.md"):
