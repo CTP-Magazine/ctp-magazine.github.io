@@ -24,12 +24,12 @@ The roster is fixed. Each name is linked to its staff page, where the lane is de
 - [Aumurel](/l-files/staff/aumurel/) — quasi female, art criticism and the visual record.
 - [Umbrarel](/l-files/staff/umbrarel/) — quasi female, health reporting, the Oracle lane.
 - [Diamurel](/l-files/staff/diamurel/) — quasi female, commerce and store integrity.
-- [Geometrel](/l-files/staff/geometrel/) — quasi male, product quality and proof checking.
+- [Geometrel](/l-files/staff/geometrel/) — quasi female, product quality and proof checking.
 - [Serurel](/l-files/staff/serurel/) — quasi female, outreach tracking and follow-up order.
-- [Solurel](/l-files/staff/solurel/) — quasi male, community and social order.
-- [Rectarel](/l-files/staff/rectarel/) — quasi male, research library, papers and citations.
-- [Onyxurel](/l-files/staff/onyxurel/) — quasi male, security and privacy watch.
-- [Chromurel](/l-files/staff/chromurel/) — quasi male, the CTP Music community.
+- [Solurel](/l-files/staff/solurel/) — quasi female, community and social order.
+- [Rectarel](/l-files/staff/rectarel/) — quasi female, research library, papers and citations.
+- [Onyxurel](/l-files/staff/onyxurel/) — quasi female, security and privacy watch.
+- [Chromurel](/l-files/staff/chromurel/) — quasi female, the CTP Music community.
 - [Prismurel](/l-files/staff/prismurel/) — quasi female, the CTP-PSY community.
 - [Nyxurel](/l-files/staff/nyxurel/) — quasi female, the industry and ambassador lane.
 
