@@ -1,25 +1,22 @@
-# CTP Magazine — syndicated-news fetcher
-# Runs every 12 hours (and on demand): fetches all cleared feeds in
-# rss-feeds.md, generates one Hugo content page per syndicated item
-# under content/syndicated/, and commits them back to main if anything
-# changed. The commit triggers the Hugo deploy workflow, so the
-# /topics/ aggregate and the syndicated article pages stay fresh.
-# Runs offset from the aggregate.yml schedule (00:00/12:00 UTC) so the
-# two jobs never push at the same time. Stdlib-only Python.
-name: Fetch feeds and publish syndicated pages
+# CTP Magazine — feed fetch bundle (Dec 31, 2026)
+# ALL external fetching (772 RSS domains, Commons/NASA images) runs HERE
+# in GitHub Actions, never on Resofactor's machine: local fetching fired
+# one approval card per domain (~300 cards slamming his phone in a park).
+# Local side talks only to api.github.com (one already-approved domain):
+# dispatch this workflow, download the artifact bundle, unpack, build.
+# Dispatch-only, no schedule. Commits nothing, triggers no Hugo deploy.
+name: Fetch feeds bundle
 
 on:
-  schedule:
-    # Every 12 hours, at 03:00 and 15:00 UTC.
-    - cron: "0 3,15 * * *"
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   fetch:
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     steps:
       - name: Check out repo
         uses: actions/checkout@v4
@@ -29,34 +26,32 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Run feed fetcher
-        run: python3 tools/fetch-feeds.py
+      - name: Install image tool dependency
+        run: pip install Pillow
 
-      # A push clash (another job landed on main first) used to fail the
-      # whole run and email the owner. The pages are regenerated from the
-      # feeds on every run, so a failed push is now a warning, not a
-      # failure: retry once, then leave it for the next run.
-      - name: Commit syndicated pages if changed
+      - name: Fetch feeds (aggregate + syndicated pages, no inline images)
+        env:
+          CTP_FETCH_FEEDS_IMAGE_CAP: "0"
         run: |
-          git config user.name "CTP Magazine feed fetcher"
-          git config user.email "actions@github.com"
-          git add -A content/syndicated/ data/fetch-report.json tools/image-log.json
-          if git diff --cached --quiet; then
-            echo "No changes to syndicated pages — nothing to commit."
-          else
-            git commit -m "Update syndicated pages ($(date -u +%Y-%m-%d\ %H:%M\ UTC))"
-            if ! git pull --rebase; then
-              echo "Rebase hit a conflict — aborting; the next run regenerates these pages."
-              git rebase --abort || true
-              exit 0
-            fi
-            if ! git push; then
-              echo "Push rejected — retrying once after a fresh pull."
-              if git pull --rebase && git push; then
-                echo "Push succeeded on retry."
-              else
-                git rebase --abort || true
-                echo "Push still failing — leaving pages for the next run."
-              fi
-            fi
-          fi
+          python3 aggregate.py
+          python3 tools/fetch-feeds.py
+          python3 tools/regen-articles.py
+
+      - name: Images stage (materialise, topic images, guard; no media push)
+        run: python3 tools/local-pipeline.py --stage images --batch 400 --jobs 6
+
+      - name: Bundle changed files only
+        run: |
+          git status --porcelain | sed 's/^...//' > bundle-manifest.txt
+          wc -l bundle-manifest.txt
+          tar -czf feed-bundle.tar.gz bundle-manifest.txt \
+            $(cat bundle-manifest.txt | tr '\n' ' ') 2>/dev/null || \
+          tar -czf feed-bundle.tar.gz bundle-manifest.txt
+          ls -lh feed-bundle.tar.gz
+
+      - name: Upload bundle artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: feed-bundle
+          path: feed-bundle.tar.gz
+          retention-days: 2
