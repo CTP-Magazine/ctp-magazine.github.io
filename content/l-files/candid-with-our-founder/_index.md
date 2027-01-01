@@ -5,6 +5,9 @@ description: "An interview with Resofactor, Founder of the CTPVerse, by Lumirel,
 type: "l-files"
 ---
 
+<style>/* CTPVerse protocol: founder interview question headings in Orbitron */
+h2[id]{font-family:"Orbitron",sans-serif;}</style>
+
 ![Candid with Our Founder — an interview with Resofactor, Founder of the CTPVerse](/assets/hero/founder-interview-l-files-hero.jpg)
 
 # Candid with Our Founder

@@ -6,6 +6,9 @@ description: "Candid with Our Founder — an interview with Resofactor, Founder 
 image: https://ctp-magazine.github.io/ctp-magazine-images/images/founder-interview/founder-interview-ctp-magazine-hero.jpg
 ---
 
+<style>/* CTPVerse protocol: founder interview question headings in Orbitron */
+h2[id]{font-family:"Orbitron",sans-serif;}</style>
+
 <figure style="margin:0 0 14px;"><picture><source media="(max-width: 800px)" srcset="https://ctp-magazine.github.io/ctp-magazine-images/images/founder-interview/founder-interview-ctp-magazine-hero-800.jpg"><img src="https://ctp-magazine.github.io/ctp-magazine-images/images/founder-interview/founder-interview-ctp-magazine-hero.jpg" srcset="https://ctp-magazine.github.io/ctp-magazine-images/images/founder-interview/founder-interview-ctp-magazine-hero-800.jpg 800w, https://ctp-magazine.github.io/ctp-magazine-images/images/founder-interview/founder-interview-ctp-magazine-hero.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="Interview with Our Founder — Resofactor, Founder of the CTPVerse" width="1920" height="1080" style="display:block;width:100%;height:auto" /></picture></figure>
 
 **An interview with Resofactor, Founder of the CTPVerse**
