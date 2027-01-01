@@ -81,7 +81,13 @@ POLITE_SLEEP = 0.2
 # min at 300). NOTE: the image tool needs Pillow — the workflow must
 # `pip install Pillow` before running the fetcher (see
 # tools/fetch-images-workflow-step.md).
-IMAGE_CAP = 120  # Dec 17: 300 attempts = 36min run, push clash lost the commit
+IMAGE_CAP = int(os.environ.get("CTP_FETCH_FEEDS_IMAGE_CAP", "120"))
+# Dec 17: 300 attempts = 36min run, push clash lost the commit.
+# Dec 20, 2026: local-pipeline sets CTP_FETCH_FEEDS_IMAGE_CAP=0 —
+# inline serial Commons lookups here stalled the fetch stage on
+# cirrussearch-too-busy, the run was killed/salvaged, and the batch
+# deployed imageless. Images attach in the pipeline's single bounded
+# parallel images stage, same batch, before build/deploy.
 
 DESCRIPTIVE_UA = ('CTPMagazineAggregator/1.0 '
                   '(+https://ctp-magazine.github.io/)')
@@ -903,22 +909,26 @@ def parse_date(raw):
     if not raw:
         return None
     raw = raw.strip()
+    dt = None
     try:
         dt = parsedate_to_datetime(raw)
-        if dt is not None:
-            if dt.tzinfo is None:
-                dt = dt.replace(tzinfo=timezone.utc)
-            return dt.astimezone(timezone.utc).isoformat()
     except (ValueError, TypeError):
-        pass
-    try:
-        s = raw.replace('Z', '+00:00')
-        dt = datetime.fromisoformat(s)
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=timezone.utc)
-        return dt.astimezone(timezone.utc).isoformat()
-    except ValueError:
-        return None
+        dt = None
+    if dt is None:
+        try:
+            dt = datetime.fromisoformat(raw.replace('Z', '+00:00'))
+        except ValueError:
+            return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    dt = dt.astimezone(timezone.utc)
+    # Future-date clamp (Jan 1, 2027): event-dated feed items (e.g. a
+    # Feb 9 virtual event) must never top Latest Articles. Any parsed
+    # date in the future clamps to now.
+    now = datetime.now(timezone.utc)
+    if dt > now:
+        dt = now
+    return dt.isoformat()
 
 
 def _is_image_url(url):
@@ -1391,7 +1401,21 @@ def fetch_url(url):
                 with urllib.request.urlopen(req,
                                            timeout=FETCH_TIMEOUT) as resp:
                     ctype = resp.headers.get('Content-Type', '')
-                    raw = resp.read(2_000_000)
+                    # Total deadline, not just per-socket timeout: a
+                    # trickling feed otherwise hangs the whole batch
+                    # (Dec 22, 2026: one feed dripped for ~50 minutes).
+                    deadline = time.time() + FETCH_TIMEOUT + 10
+                    chunks, total = [], 0
+                    while total < 2_000_000:
+                        if time.time() > deadline:
+                            raise TimeoutError(
+                                'feed read exceeded total deadline')
+                        chunk = resp.read(min(65536, 2_000_000 - total))
+                        if not chunk:
+                            break
+                        chunks.append(chunk)
+                        total += len(chunk)
+                    raw = b''.join(chunks)
                 if raw[:2] == b'\x1f\x8b':  # gzip magic bytes
                     raw = gzip.decompress(raw)
                 # A feed URL that returns an HTML page is not a feed.
@@ -1403,9 +1427,12 @@ def fetch_url(url):
                 if exc.code not in (403, 406, 415) or attempt == 2:
                     break
             except Exception as exc:  # timeouts, disconnects, bad XML
+                # No retry: retrying a timed-out/trickling feed three
+                # times stacked ~100s per dead feed and stretched the
+                # batch tail for hours (Dec 22, 2026). Header retries
+                # above still handle 403/406/415.
                 last_exc = exc
-                if attempt == 2:
-                    break
+                break
             time.sleep(2 * (attempt + 1))
     raise last_exc
 

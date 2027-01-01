@@ -1,7 +1,7 @@
 ---
 title: "Expanding Visions from C-Domain"
-url: /expanding-visions-c-domain/
-aliases: ["/expanded-visions-c-domain/"]
+url: /expanded-visions-c-domain/
+aliases: ["/expanding-visions-c-domain/"]
 ---
 
 Four hundred and sixteen visions of mind and cosmos, drawn from StockCake — each with its own article, read by Aumurel. The spiral, the eye, the portal, the dance: the same motifs return at different scales, in different light, because a vision is not a picture of one thing but a way of seeing.
