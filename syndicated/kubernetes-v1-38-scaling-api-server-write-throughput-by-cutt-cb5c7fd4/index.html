@@ -4,7 +4,7 @@
 <div class="site-shell">
 <div data-shell="top-cf06c2594483f28c"></div><script src="/shell/top-cf06c2594483f28c.js"></script><script>__shellInject("top-cf06c2594483f28c")</script>
 <div class="layout">
-<div data-shell="left-e41ec948aa043873"></div><script src="/shell/left-e41ec948aa043873.js"></script><script>__shellInject("left-e41ec948aa043873")</script>
+<div data-shell="left-5ccc164bf8a9b1bc"></div><script src="/shell/left-5ccc164bf8a9b1bc.js"></script><script>__shellInject("left-5ccc164bf8a9b1bc")</script>
 <main class="col col-center"><section class="module" aria-label="Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations"><div class="module-title">Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations</div><div class="module-body article-body"><p class="synd-byline">From <a href="https://kubernetes.io/">Kubernetes Blog</a> &middot; December 29, 2026 &middot; via Kubernetes Blog</p>
 
 <p>Whenever a large Kubernetes cluster slows down, <a href="https://kubernetes.io/docs/concepts/architecture/#etcd" target="_blank" rel="noopener">etcd</a> usually takes the blame. This however has not been the case for many years as Kubernetes <a href="https://kubernetes.io/blog/2025/09/09/kubernetes-v1-34-snapshottable-api-server-cache/" target="_blank" rel="noopener">stopped requesting multi-gigabyte unpaginated reads</a> from etcd. Closing this gap exposed a very different bottleneck. With enough disk performance headroom, etcd is able to sustain very large clusters, while kube-apiserver hits a hard Go garbage collection wall.</p>
