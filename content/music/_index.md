@@ -6,7 +6,7 @@ description: "Music on CTP Magazine — FIN-DSP instruments and research, CTP Mu
 image: https://ctp-magazine.github.io/ctp-magazine-images/images/music/ctp-magazine-music-hero.jpg
 ---
 
-<figure style="margin:0 0 14px;"><picture><source media="(max-width: 800px)" srcset="https://ctp-magazine.github.io/ctp-magazine-images/images/music/ctp-magazine-music-hero-800.jpg"><img src="https://ctp-magazine.github.io/ctp-magazine-images/images/music/ctp-magazine-music-hero.jpg" srcset="https://ctp-magazine.github.io/ctp-magazine-images/images/music/ctp-magazine-music-hero-800.jpg 800w, https://ctp-magazine.github.io/ctp-magazine-images/images/music/ctp-magazine-music-hero.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="CTP Magazine — Music" width="1920" height="1080" style="display:block;width:100%;height:auto" /></picture></figure>
+<figure style="margin:0 0 14px;"><picture><source media="(max-width: 800px)" srcset="https://ctp-magazine.github.io/ctp-magazine-images/images/music/ctp-magazine-music-hero-800.jpg"><img src="https://ctp-magazine.github.io/ctp-magazine-images/images/music/ctp-magazine-music-hero.jpg" srcset="https://ctp-magazine.github.io/ctp-magazine-images/images/music/ctp-magazine-music-hero-800.jpg 800w, https://ctp-magazine.github.io/ctp-magazine-images/images/music/ctp-magazine-music-hero.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="CTP Magazine — Music" width="1920" height="1080" fetchpriority="high" decoding="async" style="display:block;width:100%;height:auto" /></picture></figure>
 
 Music is where the CTPVerse becomes audible.
 

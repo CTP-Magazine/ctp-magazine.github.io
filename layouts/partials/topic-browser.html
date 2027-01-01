@@ -7,7 +7,8 @@
        exclude — (optional) RelPermalink of the topic page this browser sits
                  on; that topic is left out ("other topics" only).
      Each card links to its topic page, same as the topic heroes. Images
-     reuse the per-topic hero-800.jpg files; nothing new is generated. */}}
+     use the per-topic hero-400.jpg card variant (hero-800.jpg in srcset
+     for larger slots); cards render about 118px wide on a 390px phone. */}}
 {{ $topics := sort (where .site.RegularPages "Params.topic_page" true) "Title" }}
 {{ $exclude := .exclude }}
 <section class="module topic-browser" aria-label="Browse the topics">
@@ -17,7 +18,7 @@
       {{ range $topics }}
       {{ if ne .RelPermalink $exclude }}
       <a class="topic-browser-card" href="{{ .RelPermalink }}">
-        <img src="/assets/topics/{{ .File.BaseFileName }}/hero-800.jpg" alt="" loading="lazy" width="800" height="450" />
+        <img src="/assets/topics/{{ .File.BaseFileName }}/hero-400.jpg" srcset="/assets/topics/{{ .File.BaseFileName }}/hero-400.jpg 400w, /assets/topics/{{ .File.BaseFileName }}/hero-800.jpg 800w" sizes="(max-width: 800px) 33vw, 200px" alt="" loading="lazy" decoding="async" width="400" height="225" />
         <span class="topic-browser-name">{{ .Title }}</span>
       </a>
       {{ end }}
