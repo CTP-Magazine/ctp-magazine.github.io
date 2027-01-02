@@ -1,14 +1,14 @@
 {
  "status": "ok",
  "view": "demographics",
- "updated": "2026-12-22",
- "followers_total": 37,
+ "updated": "2027-01-02",
+ "followers_total": 38,
  "breakdowns": {
   "Industry": [
    {
     "name": "Computer Software",
-    "followers": 3,
-    "organic": 3,
+    "followers": 4,
+    "organic": 4,
     "paid": 0
    },
    {
@@ -48,7 +48,7 @@
     "paid": 0
    },
    {
-    "name": "Leisure, Travel & Tourism",
+    "name": "Real Estate",
     "followers": 1,
     "organic": 1,
     "paid": 0
@@ -158,13 +158,13 @@
     "paid": 0
    },
    {
-    "name": "VP",
+    "name": "CXO",
     "followers": 3,
     "organic": 3,
     "paid": 0
    },
    {
-    "name": "CXO",
+    "name": "VP",
     "followers": 2,
     "organic": 2,
     "paid": 0
@@ -178,21 +178,75 @@
     "paid": 0
    },
    {
+    "name": "Engineering",
+    "followers": 3,
+    "organic": 3,
+    "paid": 0
+   },
+   {
     "name": "Sales",
     "followers": 3,
     "organic": 3,
     "paid": 0
    },
    {
-    "name": "Engineering",
+    "name": "Military and Protective Services",
     "followers": 2,
     "organic": 2,
     "paid": 0
    },
    {
-    "name": "Military and Protective Services",
+    "name": "Program and Project Management",
     "followers": 2,
     "organic": 2,
+    "paid": 0
+   },
+   {
+    "name": "Arts and Design",
+    "followers": 1,
+    "organic": 1,
+    "paid": 0
+   },
+   {
+    "name": "Entrepreneurship",
+    "followers": 1,
+    "organic": 1,
+    "paid": 0
+   },
+   {
+    "name": "Healthcare Services",
+    "followers": 1,
+    "organic": 1,
+    "paid": 0
+   },
+   {
+    "name": "Media and Communication",
+    "followers": 1,
+    "organic": 1,
+    "paid": 0
+   },
+   {
+    "name": "Operations",
+    "followers": 1,
+    "organic": 1,
+    "paid": 0
+   },
+   {
+    "name": "Product Management",
+    "followers": 1,
+    "organic": 1,
+    "paid": 0
+   },
+   {
+    "name": "Purchasing",
+    "followers": 1,
+    "organic": 1,
+    "paid": 0
+   },
+   {
+    "name": "Research",
+    "followers": 1,
+    "organic": 1,
     "paid": 0
    }
   ],
@@ -204,21 +258,21 @@
     "paid": 0
    },
    {
-    "name": "10,001+ employees",
-    "followers": 6,
-    "organic": 6,
-    "paid": 0
-   },
-   {
     "name": "2–10 employees",
     "followers": 6,
     "organic": 6,
     "paid": 0
    },
    {
+    "name": "10,001+ employees",
+    "followers": 4,
+    "organic": 4,
+    "paid": 0
+   },
+   {
     "name": "11–50 employees",
-    "followers": 2,
-    "organic": 2,
+    "followers": 3,
+    "organic": 3,
     "paid": 0
    },
    {
@@ -245,24 +299,30 @@
   "Visitors by seniority": [
    {
     "name": "Senior",
-    "views": 48,
+    "views": 53,
     "desktop": 21,
-    "mobile": 27
+    "mobile": 32
    },
    {
     "name": "Entry",
-    "views": 14,
+    "views": 13,
     "desktop": 0,
-    "mobile": 14
-   },
-   {
-    "name": "Director",
-    "views": 8,
-    "desktop": 0,
-    "mobile": 8
+    "mobile": 13
    }
   ],
   "Visitors by function": [
+   {
+    "name": "Arts and Design",
+    "views": 28,
+    "desktop": 17,
+    "mobile": 11
+   },
+   {
+    "name": "Operations",
+    "views": 17,
+    "desktop": 0,
+    "mobile": 17
+   },
    {
     "name": "Business Development",
     "views": 12,
@@ -273,15 +333,15 @@
   "Visitors by company size": [
    {
     "name": "2–10 employees",
-    "views": 30,
+    "views": 32,
     "desktop": 18,
-    "mobile": 12
+    "mobile": 14
    },
    {
     "name": "51–200 employees",
-    "views": 21,
+    "views": 23,
     "desktop": 0,
-    "mobile": 21
+    "mobile": 23
    }
   ]
  }
